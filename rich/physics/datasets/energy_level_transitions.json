@@ -1,0 +1,70 @@
+{
+  "record_id": "PHYS-DS-GRAPH-LEVELS-001",
+  "record_type": "physics.state_transition_graph",
+  "topic": "atomic_physics",
+  "subtopic": "energy_level_diagram",
+  "tags": [
+    "graph",
+    "energy_levels",
+    "transitions"
+  ],
+  "confidence": 0.95,
+  "source_ref": "synthetic hydrogen-like fixture",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "1s",
+      "energy_eV": -13.6
+    },
+    {
+      "id": "n2",
+      "label": "2s",
+      "energy_eV": -3.4
+    },
+    {
+      "id": "n2p",
+      "label": "2p",
+      "energy_eV": -3.4
+    },
+    {
+      "id": "n3",
+      "label": "3d",
+      "energy_eV": -1.51
+    },
+    {
+      "id": "cont",
+      "label": "continuum",
+      "energy_eV": 0.0
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "type": "absorption",
+      "wavelength_nm": 121.6,
+      "label": "Lyman-alpha"
+    },
+    {
+      "from": "n1",
+      "to": "n2p",
+      "type": "absorption",
+      "wavelength_nm": 121.6,
+      "label": "Lyman-alpha (degenerate)"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "type": "emission",
+      "wavelength_nm": 656.3,
+      "label": "Balmer-alpha H-alpha"
+    },
+    {
+      "from": "n1",
+      "to": "cont",
+      "type": "ionization",
+      "threshold_eV": 13.6,
+      "label": "photoionization"
+    }
+  ]
+}

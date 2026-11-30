@@ -1,0 +1,16 @@
+{"id":"river_nile","name":"Nile","category":"river","location":"Africa","length_km":6650,"discharge_m3_s":"~2,800","notes":"world's longest river; drains into Mediterranean","verification_status":"verified"}
+{"id":"river_amazon","name":"Amazon","category":"river","location":"South America","length_km":6400,"discharge_m3_s":"~209,000","notes":"largest discharge; largest by some measures","verification_status":"verified"}
+{"id":"river_yangtze","name":"Yangtze (Chang Jiang)","category":"river","location":"China","length_km":6300,"discharge_m3_s":"~30,000","notes":"longest in Asia; Three Gorges Dam","verification_status":"verified"}
+{"id":"river_mississippi","name":"Mississippi-Missouri","category":"river","location":"USA","length_km":6275,"discharge_m3_s":"~16,800","notes":"largest North American drainage","verification_status":"verified"}
+{"id":"river_yenisei","name":"Yenisei","category":"river","location":"Russia/Mongolia","length_km":5539,"discharge_m3_s":"~19,600","notes":"largest Arctic Ocean drainage","verification_status":"verified"}
+{"id":"river_yellow","name":"Yellow River (Huang He)","category":"river","location":"China","length_km":5464,"discharge_m3_s":"~2,571","notes":"high sediment load","verification_status":"verified"}
+{"id":"river_ob","name":"Ob-Irtysh","category":"river","location":"Russia/Kazakhstan","length_km":5410,"discharge_m3_s":"~12,800","notes":"major Siberian river","verification_status":"verified"}
+{"id":"river_parana","name":"Paraná","category":"river","location":"South America","length_km":4880,"discharge_m3_s":"~17,300","notes":"major South American river","verification_status":"verified"}
+{"id":"river_congo","name":"Congo","category":"river","location":"Africa","length_km":4700,"discharge_m3_s":"~41,000","notes":"second largest discharge; crosses equator twice","verification_status":"verified"}
+{"id":"river_amur","name":"Amur","category":"river","location":"Russia/China","length_km":4444,"discharge_m3_s":"~11,400","notes":"major transboundary river","verification_status":"verified"}
+{"id":"river_lena","name":"Lena","category":"river","location":"Russia","length_km":4400,"discharge_m3_s":"~16,800","notes":"Arctic drainage","verification_status":"verified"}
+{"id":"river_mekong","name":"Mekong","category":"river","location":"Southeast Asia","length_km":4350,"discharge_m3_s":"~16,000","notes":"major transboundary river","verification_status":"verified"}
+{"id":"river_volga","name":"Volga","category":"river","location":"Russia","length_km":3530,"discharge_m3_s":"~8,060","notes":"longest European river","verification_status":"verified"}
+{"id":"river_ganges","name":"Ganges","category":"river","location":"India/Bangladesh","length_km":2525,"discharge_m3_s":"~12,000 (with Brahmaputra)","notes":"holy river; major delta","verification_status":"verified"}
+{"id":"river_orinoco","name":"Orinoco","category":"river","location":"South America","length_km":2100,"discharge_m3_s":"~38,600","notes":"major drainage","verification_status":"verified"}
+{"id":"river_fly_river","name":"Fly River","category":"river","location":"Papua New Guinea","length_km":1050,"discharge_m3_s":"~6,600","notes":"lowland river with large discharge","verification_status":"verified"}

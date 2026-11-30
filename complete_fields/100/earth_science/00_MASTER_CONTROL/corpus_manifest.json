@@ -1,0 +1,25 @@
+{
+  "corpus": "EARTH_SCIENCES_KNOWLEDGE_CORPUS",
+  "version": "1.0.0",
+  "created": "2026-11-24",
+  "last_updated": "2026-11-25",
+  "root": "north/earth_science/",
+  "departments_total": 33,
+  "status": "first_edition_complete",
+  "treatise_target_words_per_department": "50000-100000 (aspirational; session outputs are substantial first-pass treatises)",
+  "counts": {
+    "markdown_files_total": 209,
+    "markdown_content_files": 204,
+    "treatises_completed": 204,
+    "treatises_partial": 0,
+    "reference_databases_started": 21,
+    "reference_database_jsonl_files": 17,
+    "reference_database_markdown_files": 4,
+    "knowledge_graph_entities": 1183,
+    "knowledge_graph_relationships": 1670,
+    "jsonl_files_total": 19,
+    "jsonl_records_total": 3325,
+    "country_profiles": 49
+  },
+  "notes": "First edition complete (2026-11-25): all 19 JSONL files parse cleanly (3,325 records), all 209 .md files carry title + authoring_agent metadata, progress_register.csv regenerated (228 data rows), final integrity audit at 25_QUALITY_ASSURANCE/final_integrity_audit.md. reference_databases_started = 17 JSONL databases in 20_REFERENCE_DATABASES/ + 4 database-content markdown files (formations, hazards, minerals_extended, time_scale). treatises_completed counts content .md files excluding the 5 control docs in 00_MASTER_CONTROL/."
+}

@@ -1,0 +1,33 @@
+{
+  "record_id": "PHYS-WEB-EXTRACT-002",
+  "record_type": "web.extraction_target",
+  "source_url_fixture": "web/arxiv_abstract_raw.html",
+  "clean_version": "web/arxiv_abstract_clean.md",
+  "page_title": "[2601.12345] Precision Measurement of the Series RC Time Constant via Oversampled Digital Fitting",
+  "arxiv_id": "2601.12345",
+  "expected_authors": ["Amara Okafor", "Wei Liu"],
+  "expected_subjects": ["Instrumentation and Detectors (physics.ins-det)", "Classical Physics (physics.class-ph)"],
+  "boilerplate_to_remove": [
+    "arXiv header/logo/nav",
+    "login/signup links",
+    "PDF download banner",
+    "analytics script",
+    "footer acknowledgments and admin links"
+  ],
+  "expected_quantities": [
+    {"name": "R", "value": "1.00 ± 0.01 kOhm"},
+    {"name": "C", "value": "47.0 ± 0.5 uF"},
+    {"name": "sample_rate", "value": "1 MSa/s"},
+    {"name": "tau_fitted", "value": "48.2 ± 1.0 ms"},
+    {"name": "tau_nominal", "value": "47.0 ms"},
+    {"name": "deviation_pct", "value": "2.6%"},
+    {"name": "residual_threshold", "value": "0.1%"}
+  ],
+  "expected_equations": ["r_i = (V_i - V_fit,i) / V_0"],
+  "references_expected": 3,
+  "comments_expected": "8 pages, 3 figures. Submitted to Review of Scientific Instruments.",
+  "related_records": [
+    "PHYS-DS-SERIES-RC-001", "PHYS-DS-UNC-001", "PHYS-ART-EM-001",
+    "PHYS-TR-SUMMARY-001", "PHYS-ASSET-META-008"
+  ]
+}

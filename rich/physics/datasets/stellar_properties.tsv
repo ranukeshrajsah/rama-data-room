@@ -1,0 +1,11 @@
+record_id	record_type	topic	subtopic	tags	confidence	source_ref	spectral_type	t_eff_K	radius_rsun	mass_msun	luminosity_lsun	note
+PHYS-DS-STAR-001	physics.stellar_property	astrophysics	hertzsprung_russell	star;O-type	0.95	standard_tables	O5V	42000	16	60	5e5	main sequence hot
+PHYS-DS-STAR-002	physics.stellar_property	astrophysics	hertzsprung_russell	star;B-type	0.95	standard_tables	B0V	30000	7	18	2e4	main sequence
+PHYS-DS-STAR-003	physics.stellar_property	astrophysics	hertzsprung_russell	star;A-type	0.94	standard_tables	A0V	9500	2.5	2.9	40	main sequence
+PHYS-DS-STAR-004	physics.stellar_property	astrophysics	hertzsprung_russell	star;F-type	0.94	standard_tables	F5V	6500	1.4	1.4	3.5	main sequence
+PHYS-DS-STAR-005	physics.stellar_property	astrophysics	hertzsprung_russell	star;G-type	0.96	standard_tables	G2V	5800	1.0	1.0	1.0	solar analog
+PHYS-DS-STAR-006	physics.stellar_property	astrophysics	hertzsprung_russell	star;K-type	0.95	standard_tables	K0V	5200	0.85	0.78	0.4	main sequence
+PHYS-DS-STAR-007	physics.stellar_property	astrophysics	hertzsprung_russell	star;M-type	0.94	standard_tables	M0V	3800	0.6	0.5	0.03	main sequence
+PHYS-DS-STAR-008	physics.stellar_property	astrophysics	hertzsprung_russell	star;red_giant	0.93	standard_tables	K5III	4000	25	1.2	400	evolved
+PHYS-DS-STAR-009	physics.stellar_property	astrophysics	hertzsprung_russell	star;white_dwarf	0.92	standard_tables	DA	15000	0.01	0.6	0.001	degenerate remnant
+PHYS-DS-STAR-010	physics.stellar_property	astrophysics	hertzsprung_russell	star;pulsar	0.9	literature	neutron_star	1e6	1e-5	1.4	1e-4	rotating neutron star

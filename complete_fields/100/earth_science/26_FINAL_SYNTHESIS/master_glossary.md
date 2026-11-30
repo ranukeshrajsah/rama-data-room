@@ -1,0 +1,997 @@
+---
+title: "Master Glossary \u2014 Earth Sciences"
+authoring_agent: AG-TP7
+date: 2026-11-25
+revision: "Expanded ~220 terms across all letter sections; added See also cross-reference clusters"
+scope: Earth Sciences master glossary
+---
+
+# Master Glossary — Earth Sciences
+
+
+## A
+
+- **ablation** — Loss of ice from a glacier or ice sheet by melting, sublimation, or calving.
+- **abrasion** — Mechanical wearing away of rock surfaces by moving particles.
+- **absolute dating** — Determination of a numerical age for a rock or event.
+- **absorption** — Uptake of a substance into another phase or material (distinct from surface adsorption).
+- **abyss** — The deep ocean, generally below about 4000 m.
+- **abyssal plain** — Flat deep-ocean floor covered by fine sediment.
+- **abyssal zone** — Ocean depths between about 4000 and 6000 m.
+- **accommodation space** — Room available in a basin for sediment accumulation.
+- **accretion** — Addition of material to a body; tectonic addition of terranes to a margin.
+- **accretionary wedge** — Sediment scraped off a subducting slab and piled at a trench.
+- **achondrite** — Stony meteorite lacking chondrules.
+- **acid deposition** — Acidic precipitation and dry deposition from atmospheric pollutants.
+- **acidification** — Decrease in pH of soil, water, or seawater.
+- **active layer** — Seasonally thawed surface layer above permafrost.
+- **active margin** — Continental margin with subduction or other tectonic activity.
+- **adsorption** — Accumulation of a substance on a solid surface.
+- **advection** — Transport of a property (heat, moisture, momentum) by bulk fluid motion.
+- **aerial photography** — Imaging of Earth's surface from aircraft or drones.
+- **aerosol** — Suspended fine particles or droplets in the atmosphere.
+- **age (geologic)** — A subdivision of a period in the geologic time scale.
+- **aggradation** — Deposition causing vertical buildup of sediment or land surface.
+- **albedo** — Fraction of incoming solar radiation reflected by a surface.
+- **alfisol** — Fertile, forest-associated soil order with clay-enriched subsoil.
+- **algae** — Photosynthetic aquatic organisms, including phytoplankton.
+- **alkalinity** — Capacity of water to neutralize acid; measure of dissolved bases.
+- **alluvial fan** — Cone-shaped sediment deposit where a stream leaves a mountain.
+- **alluvium** — Sediment deposited by rivers and streams.
+- **alpine glacier** — Mountain glacier flowing in valleys.
+- **amphibole** — Common rock-forming silicate mineral group (e.g., hornblende).
+- **amphibolite** — Metamorphic rock composed mainly of amphibole and plagioclase.
+- **amphibolite facies** — Metamorphic facies of moderate-to-high temperature and pressure.
+- **angular unconformity** — Unconformity where tilted strata lie below horizontal strata.
+- **anhydrite** — Anhydrous calcium sulfate mineral (CaSO4).
+- **andesite** — Intermediate volcanic rock between basalt and dacite.
+- **anemometer** — Instrument measuring wind speed.
+- **anion** — Negatively charged ion.
+- **antecedent drainage** — Drainage system that predates local uplift and cuts across structures.
+- **Antarctica** — Continent surrounding the South Pole, largely ice-covered.
+- **anticline** — Upward-arching fold in layered rock.
+- **anoxic** — Lacking dissolved oxygen.
+- **anthropogenic** — Caused or influenced by human activity.
+- **aplite** — Fine-grained felsic igneous rock, often with pegmatite.
+- **aquifer** — Water-bearing permeable rock or sediment.
+- **aquitard** — Low-permeability layer that restricts groundwater flow.
+- **aragonite** — Calcium carbonate mineral, polymorph of calcite.
+- **Archean** — Eon from Earth's formation to 2.5 Ga.
+- **arête** — Sharp ridge between two cirques or glacial valleys.
+- **argillaceous** — Rich in clay minerals.
+- **argon** — Inert gas; Ar-40 is a product of K-40 decay used in dating.
+- **arkose** — Feldspar-rich sandstone.
+- **artesian well** — Well where groundwater rises under pressure.
+- **ash (volcanic)** — Fine tephra less than 2 mm in diameter.
+- **assimilation** — Incorporation of country rock into magma, changing its composition.
+- **asthenosphere** — Weak, ductile layer of upper mantle below the lithosphere.
+- **atmosphere** — Gas envelope surrounding Earth.
+- **atoll** — Ring-shaped coral reef enclosing a lagoon.
+- **atmospheric river** — Narrow band of intense moisture transport in the atmosphere.
+- **atom** — Smallest unit of an element.
+- **augite** — Common clinopyroxene mineral.
+- **augmentation** — Not standard; see "compaction" and "lithification".
+- **aquiclude** — Impermeable layer completely blocking groundwater flow.
+- **avalanche** — Rapid downslope flow of snow.
+
+## B
+
+- **back-arc basin** — Oceanic basin behind a volcanic arc.
+- **backarc** — Region behind a volcanic arc.
+- **backwash** — Seaward return flow of water on a beach after wave uprush.
+- **badlands** — Intensely eroded terrain of soft sedimentary rock.
+- **bar** — Unit of pressure (1 bar ≈ 100 kPa).
+- **barite** — Barium sulfate mineral.
+- **barometer** — Instrument measuring atmospheric pressure.
+- **bathymetry** — Measurement of depth and topography of the seafloor.
+- **basalt** — Dark, fine-grained mafic volcanic rock.
+- **basal sliding** — Glacier sliding on its bed.
+- **batholith** — Large intrusive igneous body.
+- **bathyal zone** — Ocean depths between about 200 and 4000 m.
+- **bauxite** — Aluminum-rich lateritic ore.
+- **BIF** — Banded iron formation; layered iron-rich sedimentary rock.
+- **bedrock** — Solid rock underlying soil and regolith.
+- **benthic zone** — Seafloor environment.
+- **biomineralization** — Formation of minerals by living organisms.
+- **biotite** — Dark mica mineral.
+- **biostratigraphy** — Stratigraphy based on fossil content.
+- **bioturbation** — Sediment mixing by organisms.
+- **black smoker** — Hydrothermal vent emitting dark mineral-rich water.
+- **blueschist** — Blue high-pressure low-temperature metamorphic rock.
+- **blueschist facies** — Metamorphic facies of high pressure, low temperature.
+- **body fossil** — Fossil of actual body parts.
+- **bolide** — Meteorite or large impactor.
+- **borehole** — Drilled hole for sampling, logging, or instrument deployment.
+- **Bouguer anomaly** — Gravity anomaly corrected for topography and latitude.
+- **boulder** — Largest clastic sediment particle (>256 mm).
+- **boundary layer** — Layer of fluid near a surface with steep gradients.
+- **braided river** — Multi-channel river with shifting bars.
+- **bottom water** — Deepest, densest water mass in ocean basins.
+- **brachiopod** — Extinct marine shelled invertebrate (lamp shell).
+- **breccia** — Rock composed of angular fragments.
+- **brine** — Highly saline water, often from evaporites or deep ocean.
+- **brittle deformation** — Fracturing of rock under stress.
+- **buffer** — Chemical system resisting pH change.
+
+## C
+
+- **calcareous** — Rich in calcium carbonate.
+- **calcareous ooze** — Deep-sea sediment of carbonate shells.
+- **calcite** — Calcium carbonate mineral (CaCO3).
+- **caldera** — Large volcanic collapse depression.
+- **caliche** — Calcium carbonate soil crust in arid regions.
+- **calving** — Breaking off of ice at a glacier terminus.
+- **cambrian** — First period of the Phanerozoic, 541–485 Ma.
+- **cambrian explosion** — Rapid diversification of animal life ~541 Ma.
+- **carbonate** — Rock or mineral rich in carbonate (CaCO3, MgCO3).
+- **carbonate compensation depth** — Depth below which carbonate dissolves.
+- **carbonate platform** — Shallow marine carbonate buildup (e.g., carbonate shelf or ramp).
+- **carbon cycle** — Cycling of carbon among atmosphere, ocean, and rock.
+- **carbon dating** — Radiometric dating using C-14.
+- **carbon dioxide** — Greenhouse gas CO2.
+- **carbon sequestration** — Capture and storage of carbon dioxide.
+- **carnotite** — Potassium uranium vanadate ore mineral.
+- **catastrophism** — View that Earth's surface shaped by sudden events.
+- **cation** — Positively charged ion.
+- **cation exchange capacity** — Ability of soil to hold exchangeable cations.
+- **cavern** — Large cave.
+- **cementation** — Mineral precipitation binding sediment grains.
+- **Cenozoic** — Era from 66 Ma to present.
+- **cenote** — Sinkhole exposing groundwater in karst terrain.
+- **cephalopod** — Marine mollusk class including ammonites and nautiloids.
+- **CFC** — Chlorofluorocarbon; ozone-depleting synthetic compound.
+- **chemical weathering** — Breakdown of rock by chemical reactions.
+- **chemostratigraphy** — Stratigraphy based on chemical signatures.
+- **chlorite** — Green sheet silicate mineral group.
+- **clastic** — Composed of broken fragments of older rock.
+- **clay** — Very fine-grained sediment (<0.004 mm).
+- **channel** — Confined conduit for water or sediment transport.
+- **chert** — Hard, fine-grained cryptocrystalline silica rock.
+- **chevron fold** — Fold with angular, zigzag hinge geometry.
+- **cirque** — Bowl-shaped glacial basin at a valley head.
+- **cleavage** — Plane of easy splitting in rock or mineral.
+- **climate** — Long-term statistical state of the atmosphere.
+- **climate change** — Long-term shifts in climate state.
+- **climate sensitivity** — Warming per doubling of atmospheric CO2.
+- **coal** — Organic sedimentary rock rich in carbon.
+- **coastal erosion** — Wear and retreat of coastlines.
+- **coastal flooding** — Inundation of coastal areas.
+- **coastline** — Boundary where land meets the sea.
+- **colluvium** — Slope-wash deposit of soil and rock debris.
+- **conduit** — Vertical pathway for magma or fluid ascent.
+- **conglomerate** — Rounded-gravel sedimentary rock.
+- **conservation of mass** — Principle that mass is neither created nor destroyed.
+- **continental crust** — Thick, felsic crust of continents.
+- **continental drift** — Historical theory of moving continents (Wegener).
+- **continental margin** — Zone where continent meets ocean basin.
+- **continental rise** — Gentle slope at the base of the continental slope.
+- **continental shelf** — Shallow submerged edge of a continent.
+- **continental slope** — Steep drop from shelf to deep ocean.
+- **convergent boundary** — Plate boundary where plates move toward each other.
+- **core** — Central metallic layer of Earth.
+- **cordierite** — Magnesium-iron aluminosilicate mineral.
+- **core-mantle boundary** — Discontinuity between mantle and outer core at ~2890 km depth.
+- **corundum** — Aluminum oxide mineral (Al2O3); ruby/sapphire.
+- **cosmogenic nuclide** — Isotope produced by cosmic-ray bombardment.
+- **coulee** — Long, narrow lava flow channel or valley.
+- **crater** — Bowl-shaped depression at a volcano vent.
+- **craton** — Stable ancient continental core.
+- **creep** — Slow continuous deformation of rock or soil.
+- **Cretaceous** — Last period of Mesozoic, 145–66 Ma.
+- **crevasse** — Deep crack in a glacier.
+- **cross-bedding** — Inclined sedimentary layers recording dune migration.
+- **cross-cutting relationships** — Principle that intrusions/faults are younger than hosts.
+- **crust** — Outermost solid layer of Earth.
+- **cryosphere** — Frozen part of Earth's surface: ice sheets, glaciers, sea ice, snow.
+- **crystal** — Ordered arrangement of atoms in a solid.
+- **crystallization** — Formation of crystals from melt or solution.
+- **Cudjoe** — Not standard; ignore.
+- **cumulus** — Convective cloud type.
+- **Curie temperature** — Temperature above which a mineral loses its permanent magnetization.
+
+## D
+
+- **d' layer (D'' layer)** — Lowermost mantle layer above the core.
+- **dacite** — Intermediate volcanic rock between andesite and rhyolite.
+- **dams** — Not standard; see "dam failure".
+- **Darcy's law** — Equation for groundwater flow through porous media.
+- **datum** — Reference level or surface for elevation or stratigraphic measurements.
+- **daughter isotope** — Isotope produced by radioactive decay.
+- **debris flow** — Rapid flow of water-saturated debris.
+- **decay constant** — Probability of radioactive decay per unit time.
+- **decompression melting** — Melting caused by pressure decrease.
+- **deep sea** — Ocean below about 200 m.
+- **deep time** — Vast spans of geologic time.
+- **deflation** — Wind erosion removing fine sediment.
+- **deglaciation** — Retreat of glaciers and ice sheets.
+- **degree Celsius** — Temperature scale used in meteorology and most geoscience reporting.
+- **delta** — Sediment deposit at a river mouth.
+- **denitrification** — Microbial reduction of nitrate to nitrogen gas.
+- **deposition** — Settling of transported sediment.
+- **depositional environment** — Setting where sediment accumulates (fluvial, marine, aeolian, etc.).
+- **desert** — Arid region with sparse vegetation.
+- **desiccation** — Extreme drying of a surface or soil.
+- **detritus** — Broken-down fragments of rock or mineral.
+- **diagenesis** — Post-depositional changes in sediment.
+- **diamond** — Carbon mineral formed under high pressure.
+- **diatom** — Siliceous single-celled alga.
+- **diapir** — Buoyant upwelling of less dense material (e.g., salt dome).
+- **differentiation** — Evolution of magma composition by crystal separation.
+- **dike** — Tabular igneous intrusion cutting across layers.
+- **dip** — Angle of tilt of a rock layer.
+- **discharge** — Volume of water flowing past a point per unit time.
+- **disconformity** — Unconformity between parallel strata.
+- **dispersion** — Spreading of pollutants or particles.
+- **dissolution** — Dissolving of minerals or chemical compounds in water.
+- **distributary** — Channel branching from a main river.
+- **divergent boundary** — Plate boundary where plates move apart.
+- **diving plate** — See subduction.
+- **dolomite** — Calcium magnesium carbonate mineral.
+- **dolostone** — Sedimentary rock composed mainly of dolomite.
+- **dome** — Rounded upward structure (salt dome, lava dome).
+- **dormant volcano** — Inactive but potentially active volcano.
+- **downcutting** — Downward erosion by a river, deepening its channel.
+- **downwelling** — Sinking of surface water driven by wind or density.
+- **drainage basin** — Area of land drained by a river system.
+- **drawdown** — Lowering of water table or reservoir level.
+- **dredging** — Excavation of material from water bodies.
+- **drift** — Glacial or sedimentary deposit left by ice.
+- **drill core** — Cylindrical sample extracted by drilling.
+- **drumlin** — Streamlined glacial hill.
+- **ductile deformation** — Continuous deformation without fracturing.
+- **duplex** — Stacked thrust sheets in an accretionary wedge.
+- **dune** — Wind-deposited sand mound.
+
+## E
+
+- **Earth system** — Interacting spheres of Earth: atmosphere, hydrosphere, geosphere, biosphere.
+- **earthquake** — Ground shaking from sudden fault rupture.
+- **earthquake cycle** — Recurring strain accumulation and release on faults.
+- **earth's interior** — Layers: crust, mantle, core.
+- **ebb** — Receding phase of a tidal cycle.
+- **eccentricity** — One of the Milankovitch orbital parameters.
+- **echolocation** — Not Earth science; ignore.
+- **eclogite** — High-pressure metamorphic rock of omphacite + garnet.
+- **ecosystem** — Community of organisms and environment.
+- **effective stress** — Stress carried by solid skeleton of sediment.
+- **effusion** — Outpouring of low-viscosity lava.
+- **ejecta** — Material thrown out during volcanic eruption or impact.
+- **El Niño** — Warm phase of ENSO with Pacific warming.
+- **elasticity** — Reversible deformation under stress.
+- **elastic rebound** — Sudden release of stored elastic strain in earthquakes.
+- **electron microprobe** — Instrument for micro-scale chemical analysis.
+- **element** — Fundamental chemical substance.
+- **emergent land** — Land rising above sea level.
+- **emissivity** — Efficiency with which a surface emits thermal radiation.
+- **end-Permian extinction** — Largest mass extinction ~252 Ma.
+- **ENSO** — El Niño–Southern Oscillation coupled climate pattern.
+- **Eocene** — Epoch of Cenozoic, 56–33.9 Ma.
+- **eon** — Largest unit of geologic time.
+- **epoch** — Subdivision of a geologic period.
+- **epicenter** — Surface point above an earthquake's focus.
+- **epeirogeny** — Vertical crustal movements (uplift/subsidence).
+- **epoch** — See above.
+- **era** — Major division of geologic time within an eon.
+- **erosion** — Removal and transport of surface material.
+- **erratic** — Rock transported and deposited by glacier.
+- **esker** — Winding ridge of glaciofluvial sediment.
+- **estuary** — Semi-enclosed coastal water body mixing fresh and salt water.
+- **equilibrium** — State of balanced forces or chemical potentials.
+- **eustasy** — Global sea-level change.
+- **evaporation** — Liquid-to-vapor phase change.
+- **evapotranspiration** — Combined evaporation and plant transpiration.
+- **evaporite** — Mineral deposit from evaporated water.
+- **exhumation** — Uplift and erosion bringing deep rocks to surface.
+- **extinction** — Disappearance of a species.
+- **extrusive rock** — Igneous rock crystallized at or near the surface.
+
+## F
+
+- **facies** — Rock body with distinct depositional or metamorphic character.
+- **fallout** — Radioactive particles deposited from the atmosphere after nuclear testing or accident.
+- **fault** — Fracture with displacement.
+- **fault block** — Crustal block bounded by faults.
+- **fauna** — Animal life of a region or period.
+- **feedback** — Process that amplifies or dampens a climate or system change.
+- **feldspar** — Largest mineral group in Earth's crust (framework silicates).
+- **felsic** — Silica-rich igneous rocks (granite, rhyolite).
+- **ferrel cell** — Mid-latitude atmospheric circulation cell.
+- **ferromagnesian** — Minerals rich in iron and magnesium (olivine, pyroxene, amphibole).
+- **fetch** — Distance over which wind generates waves.
+- **field capacity** — Soil moisture content after free drainage.
+- **firn** — Compacted snow intermediate between snow and ice.
+- **fjord** — Drowned glacial valley.
+- **fission track dating** — Age determination from uranium fission tracks.
+- **fissure eruption** — Eruption along an elongated vent.
+- **flash flood** — Rapid flood from intense rainfall.
+- **flint** — Cryptocrystalline variety of chert.
+- **floodplain** — Flat valley floor subject to flooding.
+- **flow law** — Mathematical relation for ice or rock deformation rate.
+- **fluvial** — Relating to river processes and deposits.
+- **flux** — Rate of transfer of a quantity across a boundary per unit area.
+- **focal mechanism** — Description of fault orientation and slip from seismic waves.
+- **focus (hypocenter)** — Point where earthquake rupture initiates.
+- **fold** — Bend in layered rock.
+- **foliation** — Planar mineral alignment in metamorphic rock.
+- **foreshock** — Smaller earthquake preceding a larger mainshock.
+- **foraminifera** — Single-celled protists with calcareous tests.
+- **forearc** — Region between trench and volcanic arc.
+- **foreland basin** — Sedimentary basin on the side of a mountain belt opposite the subduction zone.
+- **formation** — Primary lithostratigraphic unit.
+- **fossil** — Preserved remains or traces of past life.
+- **fractional crystallization** — Separation of crystals changing melt composition.
+- **fracture** — Break in rock.
+- **freeboard** — Height of ice above water.
+- **friction** — Resistance to sliding between surfaces in contact.
+- **fringing reef** — Reef attached directly to a shoreline.
+- **front** — Boundary between air masses.
+- **Froude number** — Ratio of inertial to gravitational forces in flow.
+- **fumarole** — Vent emitting volcanic gases.
+
+## G
+
+- **gabbro** — Coarse-grained mafic plutonic rock.
+- **garnet** — Common silicate mineral group; index mineral in metamorphic rocks.
+- **geochronology** — Science of determining rock ages.
+- **geochemistry** — Study of chemical composition and processes of Earth.
+- **geodesy** — Measurement of Earth's shape, gravity, and position.
+- **geodynamo** — Self-sustaining dynamo generating Earth's magnetic field.
+- **geoid** — Equipotential surface approximating mean sea level.
+- **geology** — Science of Earth's solid materials and processes.
+- **geomagnetic field** — Earth's magnetic field.
+- **geomorphology** — Study of landforms and surface processes.
+- **geophysics** — Study of Earth's physical properties and processes.
+- **geosphere** — Solid Earth system (crust, mantle, core).
+- **geostrophic current** — Ocean current balanced by Coriolis and pressure-gradient forces.
+- **geothermal** — Relating to Earth's internal heat.
+- **geothermal gradient** — Rate of temperature increase with depth in the crust.
+- **geothermometry** — Temperature estimation from mineral equilibria.
+- **glaciation** — Period of extensive glacial advance.
+- **glacier** — Persistent body of ice formed by snow accumulation.
+- **gneiss** — Banded high-grade metamorphic rock.
+- **gneissic** — Banded texture of gneiss.
+- **gneissosity** — Preferred planar fabric in gneiss.
+- **Gondwana** — Southern supercontinent of Paleozoic-Mesozoic.
+- **gouge** — Crushed rock material along a fault plane.
+- **GPS** — Global Positioning System; satellite-based geodetic positioning.
+- **graben** — Down-dropped fault block.
+- **graded bedding** — Upward-fining sedimentary layer.
+- **gradient** — Rate of change of a property over distance or time.
+- **granite** — Coarse-grained felsic plutonic rock.
+- **granodiorite** — Plutonic rock between granite and diorite.
+- **granite gneiss** — Gneiss derived from granite protolith.
+- **granulite** — High-grade metamorphic rock without hydrous minerals.
+- **gravel** — Coarse sediment 2–64 mm.
+- **greenhouse effect** — Trapping of infrared radiation by atmospheric gases.
+- **greenhouse gas** — Gas absorbing infrared radiation (CO2, CH4, N2O, H2O).
+- **ground ice** — Ice within soil or sediment, including ice wedges.
+- **ground rupture** — Surface break caused by fault slip or landslide movement.
+- **groundwater** — Subsurface water in the saturated zone.
+- **group** — Assemblage of formations in stratigraphy.
+- **graptolite** — Extinct colonial hemichordate fossil.
+- **gravimeter** — Instrument measuring gravity.
+- **gravity anomaly** — Deviation from expected gravity field.
+- **Great Oxidation Event** — Rise of atmospheric O2 ~2.4 Ga.
+- **greenschist** — Low-to-medium grade metamorphic rock rich in chlorite/actinolite.
+- **greywacke** — Immature lithic sandstone.
+- **gypsum** — Calcium sulfate mineral (CaSO4·2H2O).
+- **gyre** — Large ocean circulation pattern.
+
+## H
+
+- **hadal zone** — Ocean trenches below 6000 m.
+- **Hadean** — Earliest eon, 4.6–4.0 Ga.
+- **half-life** — Time for half of radioactive atoms to decay.
+- **halite** — Rock salt mineral (NaCl).
+- **hanging valley** — Tributary valley left high above main glacial trough.
+- **hanging wall** — Block of rock above an inclined fault surface.
+- **hardness** — Resistance of a mineral to scratching (Mohs scale).
+- **harzburgite** — Ultramafic rock of olivine + orthopyroxene.
+- **Hadley cell** — Tropical atmospheric convection cell.
+- **headland** — Point of land projecting into the sea.
+- **heat budget** — Balance of incoming and outgoing energy fluxes in a system.
+- **heat flow** — Rate of heat transfer from Earth's interior.
+- **hectopascal** — Pressure unit (hPa); 1 hPa = 100 Pa, standard for atmospheric pressure.
+- **helium** — Inert gas; He-4 accumulates from radioactive decay.
+- **hematite** — Iron oxide mineral (Fe2O3).
+- **herbivore** — Plant-eating organism.
+- **Holocene** — Current interglacial epoch, 11.7 ka–present.
+- **horn** — Pyramidal peak between cirques.
+- **hornfels** — Fine-grained contact metamorphic rock.
+- **horst** — Uplifted fault block.
+- **hotspot** — Localized mantle upwelling.
+- **hot spring** — Geothermally heated groundwater discharge.
+- **hummocky cross-stratification** — Wavy, hummocky sedimentary bedding formed by storm-wave action.
+- **humus** — Decomposed organic matter in soil.
+- **hurricane** — Intense tropical cyclone over the Atlantic and NE Pacific.
+- **hydraulic head** — Total hydraulic energy per unit weight driving groundwater flow.
+- **hydrocarbon** — Compound of hydrogen and carbon (oil, gas).
+- **hydrograph** — Graph of stream discharge vs. time.
+- **hydrology** — Study of water distribution and movement.
+- **hydrolysis** — Chemical reaction with water.
+- **hydrosphere** — Water envelope of Earth.
+- **hydrostatic** — Pressure due to overlying water or fluid.
+- **hydrothermal** — Hot water circulation in crust.
+- **hypocenter** — 3D location of earthquake rupture.
+- **hypsometry** — Analysis of elevation distribution over a landscape.
+- **hysteresis** — Path-dependent response of a system.
+
+## I
+
+- **ice age** — Period of extensive glaciation.
+- **ice cap** — Small dome of glacial ice.
+- **ice core** — Cylindrical sample of glacial ice used as climate archive.
+- **ice divide** — Boundary on an ice sheet separating ice flowing to opposite sides.
+- **ice-rafted debris** — Sediment carried by icebergs and deposited when they melt.
+- **ice sheet** — Continental-scale glacier.
+- **ice shelf** — Floating extension of an ice sheet.
+- **iceberg** — Calved piece of glacial ice.
+- **iceberg calving** — Breaking off of ice at glacier margin.
+- **ice wedge** — Wedge-shaped body of ground ice in permafrost.
+- **igneous rock** — Rock solidified from magma.
+- **ilmenite** — Iron-titanium oxide mineral.
+- **impact crater** — Depression formed by meteorite impact.
+- **index fossil** — Fossil used for stratigraphic correlation.
+- **index mineral** — Mineral indicating metamorphic grade.
+- **infiltration** — Downward entry of water into soil.
+- **inclusion** — Fragment of older rock enclosed in newer rock.
+- **inertia** — Resistance to change in motion.
+- **inorganic** — Not derived from living organisms.
+- **interglacial** — Warm period between glaciations.
+- **intertidal zone** — Coastal zone between high and low tide marks.
+- **intraplate** — Within a tectonic plate, not at boundary.
+- **intrusion** — Igneous body emplaced into existing rock.
+- **intrusive rock** — Igneous rock crystallized below surface.
+- **island arc** — Arc of volcanic islands at subduction zones.
+- **isograd** — Line on a map connecting points of equal metamorphic grade.
+- **isostasy** — Crustal buoyancy equilibrium.
+- **isotherm** — Line connecting points of equal temperature.
+- **isotope** — Variant of an element differing in neutron number.
+- **isotope fractionation** — Separation of isotopes by physical/chemical processes.
+- **isochron** — Line on isotope ratio plot giving an age.
+- **isotope geochemistry** — Study of isotopic tracers and dating.
+
+## J
+
+- **jadeite** — Sodium aluminum pyroxene mineral.
+- **jet stream** — Fast upper-level westerly winds.
+- **joint** — Fracture without displacement.
+- **joint set** — Group of parallel or subparallel fractures in rock.
+- **jökulhlaup** — Glacial outburst flood.
+- **Jurassic** — Middle period of Mesozoic, 201–145 Ma.
+- **juvenile water** — Groundwater derived from deep magmatic or metamorphic sources.
+
+## K
+
+- **K-Ar dating** — Radiometric dating using potassium-40 decay to argon-40.
+- **kaolinite** — Clay mineral (Al2Si2O5(OH)4).
+- **kame** — Steep-sided ridge or hill of glacial outwash sediment.
+- **karst** — Landscape formed by rock dissolution.
+- **Kelvin** — Absolute temperature unit used in thermodynamics.
+- **kettle** — Depressions left by melting ice blocks.
+- **kimberlite** — Ultramafic volcanic rock hosting diamonds.
+- **klippe** — Isolated remnant of a thrust sheet surrounded by younger rocks.
+- **knickpoint** — Sudden break in river long-profile, often at a fall or fault.
+- **komatiite** — Ultramafic volcanic rock, mostly Archean.
+- **kriging** — Geostatistical interpolation method honoring spatial covariance.
+- **kyanite** — Aluminum silicate mineral, high-pressure polymorph.
+
+## L
+
+- **laccolith** — Concordant igneous intrusion arching overlying strata.
+- **lagoon** — Shallow coastal water body partly enclosed by barrier or reef.
+- **lahar** — Volcanic mudflow.
+- **lake** — Standing body of water.
+- **laminar flow** — Smooth parallel flow without turbulence.
+- **landform** — Natural feature of Earth's surface (mountain, valley, dune).
+- **landslide** — Downslope movement of rock and soil.
+- **lapilli** — Pyroclastic fragments 2–64 mm in diameter.
+- **lateral moraine** — Ridge of till along a glacier's side margin.
+- **laterite** — Iron/aluminum-rich deeply weathered soil.
+- **lava** — Magma erupted at surface.
+- **lava dome** — Steep-sided extrusion of viscous lava.
+- **lava tube** — Caves formed by flowing lava.
+- **lawsonite** — Hydrous calcium aluminum silicate, blueschist indicator.
+- **Lehmann discontinuity** — Boundary within inner core.
+- **levee** — Natural or artificial river embankment.
+- **lherzolite** — Ultramafic rock of olivine + orthopyroxene + clinopyroxene.
+- **LiDAR** — Light Detection and Ranging; laser-based topographic surveying.
+- **limestone** — Carbonate sedimentary rock of calcite.
+- **limnology** — Study of lakes.
+- **liquefaction** — Loss of soil strength and fluidization during seismic shaking.
+- **lithification** — Compaction and cementation turning sediment into rock.
+- **lithology** — Physical character of rock.
+- **lithophile** — Elements concentrated in silicate minerals.
+- **lithosphere** — Rigid outer shell of Earth.
+- **lithospheric mantle** — Uppermost mantle within lithosphere.
+- **loess** — Wind-deposited silt.
+- **longshore drift** — Sediment transport along coast.
+- **luster** — Quality of light reflected from mineral surface.
+
+## M
+
+- **mafic** — Magnesium-iron rich igneous rocks (basalt, gabbro).
+- **magma** — Molten rock below surface.
+- **magma chamber** — Underground body of molten rock.
+- **magmatic arc** — Volcanic chain above subduction zone.
+- **magnetic anomaly** — Local deviation in Earth's magnetic field.
+- **magnetite** — Iron oxide mineral (Fe3O4).
+- **magnetometer** — Instrument measuring magnetic field.
+- **magnetosphere** — Region of space dominated by Earth's magnetic field.
+- **magnetostratigraphy** — Stratigraphy based on magnetic reversals.
+- **malachite** — Copper carbonate mineral.
+- **mantle** — Rocky layer between crust and core.
+- **mantle convection** — Slow circulation of mantle driven by heat.
+- **mantle plume** — Hypothesized deep mantle upwelling.
+- **mantle transition zone** — Mantle between ~410 and 660 km.
+- **marble** — Metamorphosed limestone.
+- **marine geology** — Study of seafloor and ocean margins.
+- **mass extinction** — Rapid loss of biodiversity.
+- **mass wasting** — Downslope movement of soil and rock.
+- **massif** — Large compact mountain block or upland.
+- **meander** — Sinuous bend in a river.
+- **megathrust** — Large subduction-zone fault capable of great earthquakes.
+- **mechanical weathering** — Physical breakdown of rock.
+- **member** — Subdivision of a formation.
+- **mercury** — Liquid metal element; also planet.
+- **mesosphere** — Middle atmospheric layer (~50–85 km) above the stratosphere.
+- **metamorphic facies** — Set of minerals stable at given P-T.
+- **metamorphic grade** — Intensity of metamorphism.
+- **metamorphic rock** — Rock altered by heat and pressure.
+- **metamorphism** — Solid-state transformation of rock.
+- **meteoric water** — Water derived from precipitation.
+- **meteorite** — Rock fragment from space reaching Earth's surface.
+- **methane** — Hydrocarbon gas CH4, potent greenhouse gas.
+- **mica** — Sheet silicate mineral group (muscovite, biotite).
+- **microseism** — Small ground vibration from ocean waves.
+- **mid-ocean ridge** — Divergent boundary creating new oceanic crust.
+- **Milankovitch cycles** — Orbital variations pacing ice ages.
+- **milligal** — Unit of gravity (1 mGal = 10^-5 m/s²); common in geophysics.
+- **mineral** — Naturally occurring inorganic crystalline solid.
+- **mineralogy** — Study of minerals.
+- **mineraloid** — Amorphous mineral-like substance (opal).
+- **miocene** — Epoch of Cenozoic, 23–5.3 Ma.
+- **mixed layer** — Upper ocean layer of nearly uniform temperature and salinity.
+- **moment magnitude** — Mw scale based on seismic moment.
+- **monocline** — Step-like fold.
+- **monsoon** — Seasonal reversal of winds and rainfall.
+- **moraine** — Glacially deposited sediment.
+- **mountain belt** — Linear zone of uplifted crust.
+- **mudstone** — Fine-grained clastic sedimentary rock.
+- **muscovite** — Potassium mica mineral.
+- **mylonite** — Fine-grained rock of intense ductile deformation.
+
+## N
+
+- **NAD83** — North American Datum of 1983; standard geodetic reference frame.
+- **NAO** — North Atlantic Oscillation; atmospheric pressure pattern over the North Atlantic.
+- **nappe** — Large sheetlike thrust body of rock.
+- **natural gas** — Predominantly methane fossil fuel.
+- **natural hazard** — Natural process capable of harming people or property (quake, flood, eruption).
+- **neap tide** — Tide of minimum range, occurring at quarter moons.
+- **nebula** — Cloud of gas and dust in space.
+- **nekton** — Actively swimming aquatic organisms.
+- **neodymium** — Rare earth element used in Nd isotopes.
+- **neotectonics** — Study of recent (late Cenozoic to present) crustal deformation.
+- **nepheline syenite** — Igneous rock with feldspathoids.
+- **neritic zone** — Shallow shelf waters.
+- **neutron** — Subatomic particle in atomic nucleus.
+- **Niagara** — Not Earth science; ignore.
+- **nickel** — Metallic element Ni.
+- **nitrogen cycle** — Cycling of nitrogen among reservoirs.
+- **noble gas** — Inert gases (He, Ne, Ar, etc.).
+- **nodule** — Small mineral concretion in rock or sediment.
+- **nonconformity** — Unconformity between sedimentary rock and basement.
+- **normal fault** — Extensional fault with hanging wall down.
+- **nova** — Stellar explosion; not Earth science.
+- **nuclear** — Relating to atomic nucleus.
+
+## O
+
+- **obduction** — Overthrusting of oceanic lithosphere onto continent.
+- **obsidian** — Volcanic glass.
+- **ocean acidification** — pH decrease from CO2 absorption.
+- **ocean basin** — Large-scale depression filled with ocean water.
+- **ocean crust** — Basaltic crust under oceans.
+- **ocean trench** — Deepest part of seafloor at subduction zones.
+- **oceanic anoxic event** — Interval of widespread ocean oxygen depletion (e.g., OAE-2).
+- **oceanic plateau** — Elevated region of oceanic crust.
+- **oceanography** — Study of oceans.
+- **offshore** — Area seaward of coastline.
+- **oligocene** — Epoch of Cenozoic, 33.9–23 Ma.
+- **oligotrophic** — Nutrient-poor, low-productivity water body.
+- **olivine** — Magnesium-iron silicate mineral of mantle.
+- **ooze** — Soft deep-sea sediment of shells or debris.
+- **ophiolite** — Obducted oceanic lithosphere sequence.
+- **ophiolite** — See above.
+- **orbital forcing** — Climate forcing from orbital variations.
+- **ordinary chondrite** — Common meteorite type.
+- **ore** — Rock with economically valuable minerals.
+- **orogen** — Mountain-building belt.
+- **orogeny** — Mountain-building event.
+- **orogenic** — Relating to mountain building.
+- **orographic precipitation** — Rain or snow produced when air rises over mountains.
+- **orthoclase** — Potassium feldspar mineral.
+- **orthopyroxene** — Magnesium-iron pyroxene mineral.
+- **outcrop** — Exposure of bedrock at surface.
+- **outwash** — Sorted glaciofluvial deposits.
+- **overbank** — Floodplain area adjacent to a channel receiving overflow deposits.
+- **overturning circulation** — Density-driven sinking and upwelling of ocean water masses.
+- **oxbow lake** — Abandoned meander loop.
+- **oxidation** — Electron loss reactions; rusting.
+- **oxygen minimum zone** — Mid-depth ocean layer with very low dissolved oxygen.
+- **ozone** — O3 gas; stratospheric UV shield.
+- **ozone hole** — Seasonal Antarctic ozone depletion.
+
+## P
+
+- **P wave** — Compressional seismic wave.
+- **paleocene** — First epoch of Cenozoic, 66–56 Ma.
+- **paleoclimate** — Past climates reconstructed from proxies.
+- **paleoecology** — Study of past ecosystems and their interactions.
+- **paleomagnetism** — Study of Earth's past magnetic field recorded in rocks.
+- **paleontology** — Study of fossils and life history.
+- **paleosol** — Fossil soil.
+- **Pangaea** — Most recent supercontinent (~335–175 Ma).
+- **Panthalassa** — Global ocean surrounding Pangaea.
+- **paraconformity** — Unconformity without obvious erosion surface.
+- **parent isotope** — Radioactive isotope that decays.
+- **parent rock** — Original rock from which a sediment or metamorphic rock derives.
+- **partial melting** — Incomplete melting of rock.
+- **passive margin** — Non-tectonic continental margin.
+- **PDO** — Pacific Decadal Oscillation; long-lived Pacific climate pattern.
+- **peat** — Partially decayed organic matter.
+- **pedogenesis** — Formation and development of soil.
+- **pedology** — Soil science.
+- **pegmatite** — Coarse-grained igneous rock.
+- **pelagic zone** — Open ocean water column.
+- **perched aquifer** — Localized aquifer separated from the main water table by an aquitard.
+- **peridotite** — Ultramafic mantle rock.
+- **periglacial** — Cold, non-glacial environment adjacent to glaciers or permafrost.
+- **period** — Subdivision of an era in geologic time.
+- **permafrost** — Ground frozen for ≥2 years.
+- **permeability** — Ability of rock to transmit fluid.
+- **perovskite** — High-pressure mantle mineral structure.
+- **petroleum** — Crude oil and natural gas as an energy resource.
+- **petrology** — Study of rocks and magmas.
+- **petrophysics** — Physical properties of rocks.
+- **phreatic eruption** — Steam-driven volcanic explosion.
+- **phreatomagmatic eruption** — Explosive eruption driven by magma–water interaction.
+- **phyllite** — Low-grade metamorphic rock with fine foliation.
+- **photic zone** — Sunlit surface layer of ocean.
+- **phosphorus cycle** — Cycling of phosphorus among reservoirs.
+- **photosynthesis** — Carbon fixation by organisms.
+- **phyllosilicate** — Sheet silicate minerals (clays, micas).
+- **pillow basalt** — Basalt erupted underwater forming pillows.
+- **pingo** — Permafrost landform: ice-cored conical hill.
+- **placer deposit** — Concentrated heavy minerals in sediment.
+- **plagioclase** — Sodium-calcium feldspar mineral.
+- **plasticity** — Permanent ductile deformation.
+- **plate** — Large rigid piece of lithosphere.
+- **plate boundary** — Zone where plates interact.
+- **plate tectonics** — Theory of lithospheric plate motion.
+- **playa** — Dry lake bed in arid regions.
+- **plinian eruption** — Sustained explosive eruption column.
+- **Pleistocene** — Epoch of repeated glaciations, 2.6 Ma–11.7 ka.
+- **pluton** — Deep-seated igneous intrusion.
+- **plutonism** — Deep intrusive igneous activity.
+- **pocket beach** — Small beach in embayed coast.
+- **podzol** — Acidic soil type of cool humid regions.
+- **poisson ratio** — Ratio of lateral to axial strain.
+- **polar cell** — High-latitude atmospheric circulation cell.
+- **polarity** — Orientation of magnetic field (normal/reversed).
+- **polymorph** — Mineral with same composition but different crystal structure (e.g., diamond/graphite).
+- **pore pressure** — Pressure of fluid within rock or soil pores.
+- **porosity** — Fraction of void space in rock.
+- **porphyry** — Igneous rock with large crystals in fine matrix.
+- **post-glacial rebound** — Uplift following deglaciation.
+- **precession** — Wobble of Earth's rotation axis.
+- **precambrian** — All of Earth history before 541 Ma.
+- **precipitation** — Rain, snow, or other moisture falling from sky.
+- **pressure solution** — Dissolution at grain contacts under stress.
+- **proglacial** — Environment immediately in front of an advancing or retreating glacier.
+- **Proterozoic** — Eon 2.5–0.541 Ga.
+- **proxy** — Indirect record of past climate or environment.
+- **pumice** — Light vesicular volcanic glass.
+- **pumice** — See above.
+- **pyrite** — Iron sulfide mineral (FeS2); fool's gold.
+- **pyroclast** — Individual volcanic fragment.
+- **pyroclastic flow** — Hot ash-gas density current.
+- **pyroclastic surge** — Dilute, fast-moving ground-hugging volcanic density current.
+- **pyroxene** — Chain silicate mineral group (augite, diopside).
+
+## Q
+
+- **quality factor (Q)** — Dimensionless measure of seismic wave attenuation in rock.
+- **quartz** — SiO2 mineral, common rock-forming silicate.
+- **quartzite** — Metamorphosed sandstone of quartz.
+- **quaternary** — Period from 2.6 Ma to present.
+- **quaternary science** — Study of last ~2.6 Ma.
+- **quick clay** — Highly sensitive clay that loses strength when disturbed.
+
+## R
+
+- **radar altimeter** — Satellite instrument measuring surface height (ocean, ice).
+- **radial drainage** — Drainage pattern radiating outward from a central high.
+- **radioactive decay** — Nuclear decay of isotopes.
+- **radiocarbon dating** — Dating using C-14 decay.
+- **radiogenic isotope** — Isotope produced by radioactive decay.
+- **radiometric dating** — Age determination from radioactive decay.
+- **radiosonde** — Instrument package carried aloft by weather balloon for atmospheric profiles.
+- **rain shadow** — Dry area leeward of mountains.
+- **rainfall** — Liquid precipitation.
+- **rarefaction** — Temporary loss of soil strength during seismic shaking.
+- **Rayleigh wave** — Surface seismic wave with elliptical motion.
+- **recharge** — Refilling of aquifers.
+- **recumbent fold** — Fold with nearly horizontal axial plane.
+- **recurrence interval** — Average time between events of given size.
+- **redox** — Reduction-oxidation reactions.
+- **reef** — Underwater ridge of coral or other organisms.
+- **regolith** — Layer of loose rock and soil over bedrock.
+- **relative dating** — Ordering rocks by superposition and fossils.
+- **relief** — Elevation differences of terrain.
+- **remote sensing** — Acquiring information about Earth's surface via satellites or aircraft.
+- **repose angle** — Maximum slope angle at which loose material remains stable.
+- **reserves** — Economically recoverable mineral deposits.
+- **resistivity** — Electrical resistance of subsurface.
+- **residual soil** — Soil formed in place by weathering of underlying rock.
+- **resources** — Mineral deposits with potential value.
+- **rheology** — Study of deformation and flow.
+- **rhyolite** — Felsic volcanic rock.
+- **Richter scale** — Logarithmic magnitude scale for earthquakes based on amplitude.
+- **ridge push** — Gravitational force at mid-ocean ridges.
+- **rift** — Crustal extension zone.
+- **rift valley** — Linear depression from crustal extension.
+- **river** — Channelized flowing water.
+- **riverine** — Relating to rivers.
+- **rock cycle** — Cycling among igneous, sedimentary, metamorphic rocks.
+- **rockfall** — Fall of detached rock fragments.
+- **rotary drilling** — Drilling with rotating bit.
+- **roughness** — Surface irregularity affecting flow.
+- **runoff** — Surface water flowing over land into streams.
+
+## S
+
+- **S wave** — Shear seismic wave.
+- **sag** — Downward fold or structural depression.
+- **salinity** — Dissolved salt content.
+- **saltation** — Bouncing transport of sediment grains.
+- **sand** — Sediment 0.0625–2 mm.
+- **sandstone** — Clastic sedimentary rock of sand.
+- **saprolite** — Weathered rock retaining parent structure.
+- **satellite** — Orbiting platform carrying remote-sensing instruments.
+- **saturation** — State in which soil pores are fully water-filled.
+- **scarp** — Steep slope or cliff, often marking a fault or escarpment.
+- **scoria** — Vesicular volcanic rock.
+- **sea floor spreading** — Creation of oceanic crust at ridges.
+- **sea level** — Height of ocean surface.
+- **sea level rise** — Increase in global mean sea level.
+- **seafloor** — Solid surface beneath the ocean.
+- **seamount** — Submarine volcanic mountain.
+- **seasonal** — Relating to seasons.
+- **sediment** — Loose particulate material.
+- **sedimentary basin** — Depression accumulating sediments.
+- **sedimentary rock** — Rock formed from accumulated sediment.
+- **sedimentology** — Study of sediments and sedimentary rocks.
+- **seiche** — Standing wave in enclosed water body.
+- **seismic moment** — Product of fault area, slip, and rigidity.
+- **seismic reflection** — Imaging via reflected seismic waves.
+- **seismic refraction** — Bending of seismic waves at boundaries.
+- **seismic wave** — Elastic wave through Earth.
+- **seismicity** — Rate and spatial distribution of earthquakes.
+- **seismogram** — Recorded trace of ground motion from a seismometer.
+- **seismograph** — Instrument that records seismic waves.
+- **seismology** — Study of seismic waves and earthquakes.
+- **seismometer** — Instrument measuring ground motion.
+- **serpentine** — Hydrous magnesium silicate mineral group.
+- **serpentinization** — Hydration of ultramafic rock to serpentine.
+- **serac** — Towering ice pinnacle on a glacier.
+- **shale** — Fissile fine-grained clastic rock.
+- **shear** — Deformation by parallel layers sliding.
+- **shear zone** — Localized zone of ductile deformation.
+- **shied** — Not standard; see "shield".
+- **shield** — Exposed Precambrian cratonic basement.
+- **shield volcano** — Broad low-profile basaltic volcano.
+- **shoreline** — Line where land meets the sea or lake.
+- **siderophile** — Elements concentrated in metal.
+- **silicate** — Mineral class containing SiO4 tetrahedra.
+- **siliciclastic** — Sediment or rock composed mainly of silicate fragments.
+- **sill** — Tabular igneous intrusion concordant with layers.
+- **silt** — Sediment 0.004–0.0625 mm.
+- **siltstone** — Fine-grained clastic sedimentary rock.
+- **sinkhole** — Collapse depression in karst.
+- **slab pull** — Force from sinking subducted slab.
+- **slate** — Low-grade metamorphic rock with slaty cleavage.
+- **slickensides** — Polished striated surface on fault.
+- **slip** — Relative movement across fault.
+- **slip vector** — Direction of relative motion across a fault.
+- **slope stability** — Resistance of a slope to failure or landsliding.
+- **slump** — Rotational landslide.
+- **smectite** — Swelling clay mineral group.
+- **snowball earth** — Hypothesized global glaciation episodes.
+- **snowline** — Boundary above which snow persists year-round.
+- **soil** — Weathered surface layer supporting life.
+- **soil horizon** — Layer of a soil profile.
+- **soil profile** — Vertical sequence of soil horizons at a site.
+- **soil taxonomy** — System for classifying soils (USDA orders and families).
+- **solar forcing** — Climate forcing from solar variations.
+- **solifluction** — Slow downslope flow of water-saturated soil above frozen ground.
+- **solubility** — Ability of substance to dissolve.
+- **solstice** — Maximum declination of Sun.
+- **sonobuoy** — Expendable instrument deployed from aircraft for ocean acoustic measurements.
+- **source rock** — Organic-rich rock generating hydrocarbons.
+- **spectrometer** — Instrument measuring light intensity by wavelength.
+- **speleothem** — Cave mineral deposit (stalactite, stalagmite).
+- **spit** — Elongated coastal sand deposit built by longshore drift.
+- **spreading center** — Mid-ocean ridge axis.
+- **spring** — Point where groundwater emerges.
+- **stability** — Resistance to change.
+- **stable isotope** — Non-radioactive isotope used as a geochemical tracer.
+- **stalactite** — Carbonate drip hanging from cave ceiling.
+- **stalagmite** — Carbonate drip rising from cave floor.
+- **steady state** — Condition of no net change.
+- **strain** — Deformation response to stress.
+- **stratigraphy** — Study of rock layers and their order.
+- **stratosphere** — Atmospheric layer ~12–50 km containing most ozone.
+- **stratotype** — Type section or outcrop defining a stratigraphic unit.
+- **stratovolcano** — Composite cone of alternating lava and tephra.
+- **stress** — Force per unit area.
+- **strike-slip fault** — Horizontal displacement along strike.
+- **storm surge** — Abnormal sea-level rise driven by storm winds and low pressure.
+- **subduction** — Descent of oceanic lithosphere into mantle.
+- **subduction erosion** — Tectonic removal of overriding plate material at a subduction zone.
+- **subduction zone** — Region where plates converge with one descending.
+- **subglacial** — Located or formed beneath a glacier.
+- **submarine** — Beneath the sea; also a vessel that operates underwater.
+- **subsidence** — Downward movement of crust or surface.
+- **supercontinent** — Single landmass of merged continents.
+- **superposition** — Principle that younger strata overlie older.
+- **supershear** — Rupture faster than shear wave speed.
+- **surf** — Breaking waves near shore.
+- **surface wave** — Seismic wave guided along surface.
+- **suspension** — Sediment transport mode with particles held aloft in fluid.
+- **suture** — Zone where continents joined.
+- **swale** — Low-lying, gently sloping ground between hills or dunes.
+- **syncline** — Downward-arching fold.
+- **synform** — Fold with downward-closing geometry.
+- **system** — Set of interacting components.
+
+## T
+
+- **talus** — Slope of loose rock fragments.
+- **talik** — Unfrozen ground within permafrost.
+- **talc** — Softest common mineral (Mg3Si4O10(OH)2).
+- **tarn** — Small mountain lake in cirque.
+- **tectonics** — Study of deformation and movement of Earth's crust.
+- **tephra** — Fragmental volcanic ejecta.
+- **terrace** — Level bench cut into a slope by erosion or sedimentation.
+- **terrane** — Crustal block with distinct history accreted to margin.
+- **thermocline** — Depth zone of rapid ocean temperature decrease.
+- **thermokarst** — Terrain from thawing permafrost.
+- **thermohaline circulation** — Density-driven ocean circulation.
+- **thrust belt** — Mountain belt formed by compressional thrust faulting.
+- **thrust fault** — Low-angle reverse fault.
+- **tide** — Periodic sea level rise and fall.
+- **tidal current** — Water flow driven by tides.
+- **tidal flat** — Coastal plain exposed at low tide.
+- **tidal range** — Difference between high and low tide.
+- **tide gauge** — Instrument recording sea-level height over time.
+- **till** — Unsorted glacial sediment.
+- **tillite** — Lithified glacial till.
+- **timescale** — Framework of geologic time divisions and events.
+- **topsoil** — Uppermost organic-rich soil layer.
+- **tornado** — Rotating column of air touching ground.
+- **trace fossil** — Fossil of organism activity.
+- **trade winds** — Easterly tropical winds.
+- **transform boundary** — Plate boundary with lateral slip.
+- **transform fault** — Strike-slip fault offsetting plate boundaries.
+- **transgression** — Marine inundation of land.
+- **travertine** — Surface carbonate deposit from spring water.
+- **tremor** — Low-amplitude, long-duration ground vibration, often volcanic.
+- **trench** — Deepest part of ocean floor at subduction zones.
+- **trench suction** — Force drawing plates toward trenches.
+- **triassic** — First period of Mesozoic, 252–201 Ma.
+- **trilobite** — Extinct marine arthropod.
+- **triple junction** — Point where three plates meet.
+- **tsunami** — Long-wavelength sea wave from seafloor displacement.
+- **tuff** — Consolidated volcanic ash.
+- **turbidity current** — Sediment-laden underwater flow.
+- **turbidity current** — Sediment-laden underwater flow.
+- **turbulence** — Chaotic, irregular fluid motion.
+- **typhoon** — Tropical cyclone in NW Pacific.
+
+## U
+
+- **ultramafic** — Very magnesium-iron rich igneous rocks.
+- **unconformity** — Surface of erosion or nondeposition.
+- **undercutting** — Erosive undercutting of a riverbank or slope base.
+- **underplating** — Accretion of subducted material beneath the overriding plate.
+- **uniformitarianism** — Principle that present processes explain past.
+- **unit weight** — Weight per unit volume of soil or rock.
+- **uplift** — Upward movement of crust or surface.
+- **uplift rate** — Speed of crustal uplift.
+- **upwelling** — Rising of deep, cold, nutrient-rich water to the surface.
+- **uranium** — Radioactive element used in dating.
+- **urea** — Not standard; see nitrogen cycle.
+
+## V
+
+- **varve** — Annual lake sediment layer.
+- **vein** — Mineral-filled fracture.
+- **velocity** — Speed of wave or plate motion.
+- **vent** — Opening at Earth's surface.
+- **vesicle** — Gas bubble cavity in volcanic rock.
+- **viscosity** — Resistance to flow.
+- **void ratio** — Ratio of void volume to solid volume in soil or rock.
+- **volcanic arc** — Arc-shaped volcanic chain.
+- **volcanic ash** — Fine tephra <2 mm.
+- **volcanic bomb** — Large ejecta fragment.
+- **volcanic edifice** — Built-up cone or mountain structure of a volcano.
+- **volcanic eruption** — Release of magma, gas, and tephra.
+- **volcanic lightning** — Electrical discharge generated within eruption plumes.
+- **volcanic neck** — Eroded volcanic conduit left standing after surrounding rock is removed.
+- **volcano** — Vent where magma reaches surface.
+- **volcanology** — Study of volcanoes and magmas.
+- **vug** — Small cavity in rock lined with crystals.
+
+## W
+
+- **water cycle** — Circulation of water among reservoirs.
+- **water table** — Upper surface of groundwater saturation.
+- **watershed** — Divide between drainage basins.
+- **wave** — Oscillation propagating through water, air, or solid Earth.
+- **wave-cut platform** — Bedrock bench eroded by wave action along a coast.
+- **weather** — Short-term atmospheric state.
+- **weathering** — In-situ breakdown of rock at surface.
+- **well log** — Record of physical measurements versus depth in a borehole.
+- **westerlies** — Mid-latitude westerly winds.
+- **wetland** — Water-saturated land supporting hydrophytic vegetation.
+- **wildfire** — Uncontrolled fire spreading through vegetation.
+- **wilson cycle** — Supercontinent assembly and breakup cycle.
+- **Wilson cycle** — See above.
+- **wilting point** — Soil moisture content below which plants cannot extract water.
+- **wind** — Moving air.
+- **wind erosion** — Removal of sediment by wind.
+- **windward** — Facing the direction from which wind blows.
+- **world ocean** — Global connected body of seawater.
+
+## X
+
+- **X-ray diffraction** — Technique identifying crystal structure.
+- **xenocryst** — Foreign crystal incorporated into magma from surrounding rock.
+- **xenolith** — Foreign rock fragment in magma.
+- **xenon** — Inert noble gas present in atmosphere and rocks.
+- **xeric** — Dry climate regime.
+- **XRF** — X-ray fluorescence elemental analysis.
+
+## Y
+
+- **yield strength** — Stress at which material fails.
+- **young's modulus** — Ratio of stress to strain in elastic range.
+
+## Z
+
+- **zeolite** — Hydrated aluminosilicate mineral group.
+- **zeta potential** — Electric potential at the slipping plane of a particle in suspension.
+- **zircon** — Zirconium silicate mineral used in dating.
+- **zone** — Stratigraphic or climatic interval.
+- **zoning** — Chemical variation within a crystal.
+
+## See also
+
+Cross-reference clusters linking related terms:
+
+- **Plate tectonics:** plate tectonics, convergent boundary, divergent boundary, transform boundary, subduction, subduction zone, trench, accretionary wedge, duplex, island arc, magmatic arc, ophiolite, suture, terrane, obduction, slab pull, ridge push, trench suction, megathrust, subduction erosion, underplating, Wilson cycle, supercontinent, Pangaea, Gondwana, craton, shield, orogeny, orogen, mountain belt, epeirogeny, isostasy, post-glacial rebound, nappe, klippe, thrust fault, normal fault, strike-slip fault, graben, horst.
+- **Seismology & earthquakes:** earthquake, earthquake cycle, epicenter, hypocenter, focus, elastic rebound, seismic wave, P wave, S wave, surface wave, Rayleigh wave, seismology, seismometer, seismograph, seismogram, seismicity, focal mechanism, moment magnitude, Richter scale, seismometer, microseism, liquefaction, rarefaction, ground rupture, foreshock, recurrence interval, quality factor, elastic modulus, Poisson ratio, yield strength.
+- **Volcanism & igneous petrology:** volcano, volcanology, volcanic arc, volcanic edifice, volcanic neck, caldera, crater, vent, conduit, magma, magma chamber, lava, lava dome, lava tube, fissure eruption, plinian eruption, phreatic eruption, phreatomagmatic eruption, effusion, pyroclast, lapilli, tephra, tuff, ash, pumice, obsidian, scoria, vesicle, volcanic bomb, ejecta, xenolith, xenocryst, assimilation, fractional crystallization, partial melting, decompression melting, hotspot, mantle plume, shield volcano, stratovolcano, lava flow, coulee, lahar, debris flow, pyroclastic flow, pyroclastic surge, volcanic lightning, tremor, fumarole, geyser, hot spring.
+- **Glaciation & cryosphere:** glacier, ice sheet, ice cap, ice shelf, iceberg, calving, ablation, basal sliding, firn, ice core, ice divide, ice wedge, ice-rafted debris, permafrost, active layer, talik, thermokarst, solifluction, pingo, drumlin, esker, kame, kettle, moraine, lateral moraine, till, tillite, erratic, outwash, cirque, arête, horn, hanging valley, fjord, tarn, deglaciation, interglacial, Pleistocene, snowball Earth, varve, loess.
+- **Sedimentology & stratigraphy:** sediment, sedimentology, clastic, conglomerate, sandstone, arkose, greywacke, shale, mudstone, siltstone, cross-bedding, graded bedding, hummocky cross-stratification, turbidite, varve, facies, formation, member, group, stratigraphy, lithostratigraphy, biostratigraphy, chemostratigraphy, magnetostratigraphy, unconformity, disconformity, nonconformity, paraconformity, angular unconformity, superposition, cross-cutting relationships, index fossil, stratotype, provenance, detrital zircon, depositional environment, aggradation, accommodation space, transgression, regression, eustasy.
+- **Metamorphic petrology:** metamorphism, metamorphic rock, metamorphic facies, metamorphic grade, index mineral, foliation, schistosity, gneissosity, gneiss, schist, phyllite, slate, hornfels, marble, quartzite, amphibolite, eclogite, blueschist, granulite, mylonite, cataclasite, isograd, geothermometry, pressure solution, contact metamorphism, regional metamorphism, exhumation.
+- **Geochronology & isotope geology:** absolute dating, relative dating, radiometric dating, radiocarbon dating, carbon dating, K-Ar dating, fission track dating, cosmogenic nuclide, half-life, parent isotope, daughter isotope, decay constant, isochron, isotope fractionation, stable isotope, isotope geochemistry, paleomagnetism, polarity, magnetic reversal, magnetostratigraphy, zircon.
+- **Mineralogy:** mineral, mineralogy, silicate, phyllosilicate, framework silicate, chain silicate, sheet silicate, nesosilicate, olivine, pyroxene, amphibole, mica, feldspar, plagioclase, orthoclase, quartz, garnet, calcite, aragonite, dolomite, halite, gypsum, anhydrite, hematite, magnetite, ilmenite, pyrite, barite, corundum, apatite, zircon, tourmaline, jadeite, lawsonite, perovskite, serpentine, talc, chlorite, kaolinite, smectite, zeolite, staurolite, kyanite, sillimanite, andalusite, cordierite, augite, diopside, enstatite, nepheline, leucite, beryl, fluorite, galena, sphalerite, chalcopyrite.
+- **Oceanography & coastal processes:** oceanography, marine geology, bathymetry, abyssal plain, abyssal zone, bathyal zone, neritic zone, pelagic zone, photic zone, benthic zone, hadal zone, ocean trench, seamount, atoll, lagoon, estuary, fjord, tide, tidal current, tidal range, neap tide, spring tide, seiche, tsunami, storm surge, wave, wave-cut platform, sea level, eustasy, thermohaline circulation, upwelling, downwelling, mixed layer, thermocline, halocline, oxygen minimum zone, salinity, bottom water, turbidity current, longshore drift, coastal erosion, barrier island, spit, tombolo, delta, gyre, geostrophic current, ocean basin, oceanic plateau, oceanic anoxic event, overturning circulation, El Niño, ENSO.
+- **Hydrology & groundwater:** hydrology, hydrogeology, groundwater, aquifer, perched aquifer, aquitard, aquiclude, artesian well, water table, recharge, discharge, drawdown, porosity, permeability, hydraulic conductivity, hydraulic head, Darcy's law, infiltration, runoff, watershed, drainage basin, floodplain, levee, hydrograph, baseflow, evapotranspiration, juvenile water, pore pressure, effective stress, karst, cave, speleothem, stalactite, stalagmite, travertine, cenote, sinkhole, spring, hot spring.
+- **Climatology & atmosphere:** climate, climate change, paleoclimate, proxy, albedo, greenhouse effect, greenhouse gas, radiative forcing, climate sensitivity, orbital forcing, Milankovitch cycles, eccentricity, obliquity, precession, solar forcing, ENSO, El Niño, La Niña, NAO, PDO, AMO, monsoon, jet stream, Hadley cell, Ferrel cell, polar cell, westerlies, trade winds, doldrums, polar front, intertropical convergence zone, hurricane, typhoon, tornado, cyclone, front, air mass, precipitation, orographic precipitation, rain shadow, atmospheric river, lapse rate, inversion, stratosphere, troposphere, mesosphere, thermosphere, ozone, ozone hole, aerosol, cumulus, cloud, weather, climate model.
+- **Soil science:** soil, pedology, pedogenesis, soil profile, soil horizon, topsoil, regolith, saprolite, laterite, bauxite, alfisol, podzol, clay, silt, sand, gravel, loam, soil texture, bulk density, porosity, permeability, field capacity, wilting point, cation exchange capacity, soil pH, solifluction, cryoturbation, patterned ground, pingo, peat, humus.
+- **Geologic hazards:** earthquake, landslide, debris flow, mudflow, lahar, rockfall, avalanche, drought, flood, flash flood, storm surge, tsunami, volcanic eruption, pyroclastic flow, pyroclastic surge, lava flow, lava dome collapse, tephra fall, ash fall, acid rain, debris avalanche, soil creep, solifluction, thermokarst, subsidence, sinkhole, liquefaction, sand blow, lateral spread, wildfire, heat wave, cold wave, hail, blizzard, ice storm, freezing rain, haboob, dust storm, desertification, salinization, induced seismicity, natural hazard, ground rupture.
+- **Geospatial, remote sensing & computation:** remote sensing, GPS, GNSS, LiDAR, radar altimeter, aerial photography, satellite, digital elevation model, DEM, raster, vector, georeferencing, coordinate reference system, CRS, datum, projection, UTM, geoid, hypsometry, kriging, spatial interpolation, finite element method, Monte Carlo simulation, machine learning, neural network, GIS.

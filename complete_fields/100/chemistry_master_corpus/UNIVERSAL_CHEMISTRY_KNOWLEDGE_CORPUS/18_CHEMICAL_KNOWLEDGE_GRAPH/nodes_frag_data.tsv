@@ -1,0 +1,377 @@
+id	type	label	domain_ref	file_ref	status
+FORM-000001	FORM	Ideal gas equation of state	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000002	FORM	Boyle's law / Charles's law / Gay-Lussac's law	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000003	FORM	Avogadro's law and molar volume	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000004	FORM	van der Waals equation of state	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000005	FORM	Compressibility factor and virial expansion	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000006	FORM	Graham's law of effusion	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000007	FORM	Pressure from kinetic theory	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000008	FORM	Joule–Thomson coefficient	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000009	FORM	Dalton's law of partial pressures	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000010	FORM	Mean free path	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000011	FORM	Maxwell–Boltzmann speed distribution	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000012	FORM	Internal energy and enthalpy of ideal gas	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000013	FORM	Gibbs, Helmholtz, and enthalpy defining relations	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000014	FORM	Maxwell relations	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000015	FORM	Thermodynamic equation of state (generalized)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000016	FORM	Clapeyron equation	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000017	FORM	Kirchhoff's law	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000018	FORM	Hess's law (statement as working equation)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000019	FORM	Clausius–Clapeyron equation	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_gas_thermo.md	archive
+FORM-000020	FORM	Equilibrium constant from thermodynamics	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000021	FORM	van 't Hoff equation	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000022	FORM	Reaction quotient and spontaneity criterion	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000023	FORM	Rate law and rate of reaction	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000024	FORM	Integrated rate laws and half-lives	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000025	FORM	Arrhenius equation	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000026	FORM	Eyring (transition-state theory) rate equation	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000027	FORM	Collision-theory rate constant	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000028	FORM	Lindemann–Hinshelwood unimolecular mechanism	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000029	FORM	Equilibrium constant in terms of $K_c$, $K_p$, $K_x$	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000030	FORM	Steady-state (Bodenstein) approximation	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000031	FORM	Pre-equilibrium approximation	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000032	FORM	van 't Hoff factor and colligative equilibrium (osmotic pressure)	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000033	FORM	Raoult's law and vapor-pressure lowering	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000034	FORM	Henry's law	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000035	FORM	Equilibrium in solution: activity and standard states	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000036	FORM	Gibbs phase rule	D005	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000037	FORM	Reaction cross-section and rate from molecular flux (gas phase)	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000038	FORM	Chain-reaction steady-state (H₂ + Br₂ type)	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000039	FORM	Temperature dependence of equilibrium constant via $\Delta C_P$ (extended van't Hoff)	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_equilibrium_kinetics.md	archive
+FORM-000040	FORM	Faraday's laws of electrolysis	D028	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000041	FORM	Nernst equation (reduction potential)	D028	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000042	FORM	Cell EMF and thermodynamic linkage	D028	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000043	FORM	Butler–Volmer equation	D028	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000044	FORM	Tafel equation	D028	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000045	FORM	Mass-transport-limited current (Levich/Cottrell context)	D028	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000046	FORM	Cottrell equation (chronoamperometry)	D028	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000047	FORM	Time-dependent Schrödinger equation (TDSE)	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000048	FORM	Time-independent Schrödinger equation	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000049	FORM	Expectation values and commutators	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000050	FORM	Bohr model and hydrogenic energy levels	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000051	FORM	Particle in a 1D box	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000052	FORM	Harmonic oscillator (quantum)	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000053	FORM	Morse potential (anharmonic oscillator)	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000054	FORM	Born–Oppenheimer approximation	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000055	FORM	Fermi's golden rule (transition rate)	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000056	FORM	Photoelectric effect / photon energy	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000057	FORM	de Broglie wavelength	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000058	FORM	Hydrogen molecular ion / Coulomb integral (worked example record)	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000059	FORM	Spin and Pauli exclusion (statement record)	D007	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md	archive
+FORM-000060	FORM	Beer–Lambert–Bouguer law	D088	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000061	FORM	Molar absorptivity and oscillator strength	D088	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000062	FORM	Fluorescence quantum yield and lifetime	D088	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000063	FORM	Chromatographic resolution	D024	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000064	FORM	Retention factor and selectivity	D024	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000065	FORM	Plate number and height equivalent to a theoretical plate	D024	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000066	FORM	van Deemter equation	D024	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000067	FORM	Distribution constant and retention thermodynamics	D024	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000068	FORM	Fick's first law	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000069	FORM	Fick's second law	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000070	FORM	Stokes–Einstein and Einstein–Smoluchowski relations	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000071	FORM	Electrophoretic mobility and Nernst–Planck flux	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000072	FORM	Debye–Hückel limiting law and Debye length	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000073	FORM	NMR Larmor frequency and chemical shift	D087	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000074	FORM	J-coupling and multiplet analysis	D087	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000075	FORM	NOE and relaxation (steady-state NOE)	D087	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000076	FORM	Mass spectrometry: resolution and m/z	D086	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000077	FORM	Beer–Lambert in gas phase / astrophysical column density	D088	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000078	FORM	Diffusion-limited reaction rate (Smoluchowski)	D026	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000079	FORM	Electrophoresis: mobility–size relations (free solution vs sieving)	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_analytical_transport.md	archive
+FORM-000080	FORM	Michaelis–Menten equation	D081	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000081	FORM	Lineweaver–Burk and other linearizations	D081	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000082	FORM	Catalytic efficiency and specificity constant	D081	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000083	FORM	Hill equation (cooperative binding)	D081	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000084	FORM	Enzyme inhibition patterns (competitive/noncompetitive/uncompetitive)	D081	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000085	FORM	Polymer number- and weight-average molar masses	D037	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000086	FORM	Degree of polymerization and chain statistics	D037	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000087	FORM	Fox equation and glass transition of mixtures	D037	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000088	FORM	Langmuir adsorption isotherm	D059	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000089	FORM	BET isotherm (multilayer)	D059	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000090	FORM	Freundlich isotherm (empirical)	D059	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000091	FORM	Mark–Houwink equation (intrinsic viscosity)	D037	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000092	FORM	Flory–Huggins interaction parameter	D037	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000093	FORM	Laplace pressure and Young–Laplace equation	D058	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000094	FORM	Young's equation and contact angle	D058	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000095	FORM	Gibbs adsorption equation	D058	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000096	FORM	Surface tension temperature dependence and Eötvös rule	D058	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000097	FORM	Micelle critical concentration and mass-action model	D057	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000098	FORM	Osmotic pressure of polymer solutions (Flory–Huggins / van't Hoff limits)	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+FORM-000099	FORM	Protein folding stability (two-state ΔG)	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_biochem_polymer_surface.md	archive
+SPEC-000001	SPEC	Water, liquid, mid-IR	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000002	SPEC	Acetone (propanone), neat liquid, mid-IR	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000003	SPEC	Benzene, neat liquid, mid-IR	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000004	SPEC	Polystyrene thin film, mid-IR (wavenumber standard)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000005	SPEC	Carbon dioxide gas, mid-IR (atmospheric reference)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000006	SPEC	Sodium chloride, solid (far-IR / lattice)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000007	SPEC	Poly(methyl methacrylate) (PMMA), film, mid-IR	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000008	SPEC	Ammonia gas, mid-IR (ν₂/ν₄ region)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md	archive
+SPEC-000201	SPEC	Water molecular ion region (MS reference)	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000202	SPEC	Methane, EI 70 eV	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000203	SPEC	Benzene, EI 70 eV	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000204	SPEC	Caffeine, EI 70 eV	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000205	SPEC	Glucose, EI/CI or LC-MS	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000206	SPEC	Tetrapeptide MRFA (methionyl-arginyl-phenylalanyl-alanine)	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000207	SPEC	Phosphazene (HN₃P₃N₃) calibrant cluster, ESI	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000208	SPEC	Insulin chain B (peptide), ESI intact mass	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md	archive
+SPEC-000101	SPEC	Benzene, ¹H NMR (CDCl₃, 25 °C)	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000102	SPEC	Ethanol, ¹H NMR (CDCl₃, 25 °C)	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000103	SPEC	Acetone, ¹H NMR (CDCl₃)	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000104	SPEC	Residual solvent peaks (¹H, ppm, common deuterated solvents)	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000105	SPEC	TMS (tetramethylsilane), ¹H/¹³C reference	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000106	SPEC	Adamantane, ¹H/¹³C NMR	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000107	SPEC	p-Dichlorobenzene / common aromatic references	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000108	SPEC	Alanine (L-alanine), ¹H NMR in D₂O (pH ~6–7)	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_nmr.md	archive
+SPEC-000501	SPEC	Silicon wafer, Raman (520.7 cm⁻¹ calibration line)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000502	SPEC	Polystyrene film, Raman (wavenumber + intensity standard)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000503	SPEC	Graphene, monolayer on SiO₂/Si (G/D bands)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000504	SPEC	Carbon nanotube (SWCNT), radial breathing + G/D	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000505	SPEC	Water, Raman (liquid, 25 °C)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000506	SPEC	Diamond, Raman (first-order + second-order)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000507	SPEC	Hemoglobin (oxy- and deoxy-), resonance Raman	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000508	SPEC	DPPH (diphenylpicrylhydrazyl), EPR g-value standard	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000509	SPEC	Mn²⁺ in MgO (or aqueous MnSO₄), EPR hyperfine standard	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000510	SPEC	TEMPOL (4-hydroxy-2,2,6,6-tetramethylpiperidine-1-oxyl)	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000511	SPEC	Fe³⁺ high-spin in rhombic site (e.g., FeCl₃·6H₂O), EPR	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000512	SPEC	α-Helical protein, far-UV CD	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000513	SPEC	β-Sheet protein, far-UV CD	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md	archive
+SPEC-000301	SPEC	Benzene, UV–Vis absorption (hexane/cyclohexane)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000302	SPEC	Naphthalene, UV–Vis (hexane)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000303	SPEC	trans-Stilbene, UV–Vis (hexane)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000304	SPEC	β-Carotene, UV–Vis (hexane/ethanol)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000305	SPEC	Chlorophyll a, UV–Vis (diethyl ether/methanol)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000306	SPEC	Hemoglobin, UV–Vis (aqueous, pH 7.4)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000307	SPEC	NADH, UV–Vis (aqueous)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000308	SPEC	Tryptophan, UV–Vis (aqueous)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000309	SPEC	Fluorescein, absorption + fluorescence	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000310	SPEC	Quinidine sulfate / quinine sulfate, fluorescence standard	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000311	SPEC	Rhodamine B, absorption + fluorescence	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000312	SPEC	Phenolphthalein, UV–Vis (basic solution)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000313	SPEC	Methyl orange, UV–Vis	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000314	SPEC	Water Raman band (fluorescence artifact reference)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md	archive
+SPEC-000401	SPEC	Silicon powder, NIST SRM 640d (line-position standard)	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+SPEC-000402	SPEC	α-Al₂O₃ corundum, NIST SRM 676a (intensity + position)	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+SPEC-000403	SPEC	Quartz (SiO₂), P3₂21, common phase-ID reference	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+SPEC-000404	SPEC	Calcite (CaCO₃), R-3c, common carbonate reference	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+SPEC-000405	SPEC	Rutile TiO₂, P4₂/mnm, anatase/rutile pair reference	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+SPEC-000406	SPEC	Hematite (α-Fe₂O₃), R-3c, iron-oxide reference	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+SPEC-000407	SPEC	Graphite, P6₃/mmc, carbon reference	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+SPEC-000408	SPEC	NaCl (halite), Fm-3m, classic ionic-crystal reference	D089	07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md	archive
+PROP-000012	PROP	Planck constant (h)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000013	PROP	Speed of light in vacuum (c)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000014	PROP	Elementary charge (e)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000015	PROP	Boltzmann constant (kB)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000016	PROP	Avogadro constant (NA)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000017	PROP	Molar gas constant (R = NA·kB)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000018	PROP	Faraday constant (F = NA·e)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000019	PROP	Electron-volt in joules (eV = e×1 V)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000020	PROP	Reduced Planck constant (ħ = h/2π)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000021	PROP	wavenumber–energy factor (hc)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000022	PROP	Boltzmann constant in eV/K (kB/e)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000023	PROP	First radiation constant (spectral radiance per unit wavelength) (c1L = 2hc²)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000024	PROP	Second radiation constant (c2 = hc/kB)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000025	PROP	Electron mass (me)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000026	PROP	Proton mass (mp)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000027	PROP	Neutron mass (mn)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000028	PROP	Atomic mass constant (u (= 1/12 m(¹²C)))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000029	PROP	Molar mass constant (Mu = NA·u)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000030	PROP	Electron rest energy (me·c²)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000031	PROP	Proton rest energy (mp·c²)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000032	PROP	Bohr magneton (μB = eħ/2me)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000033	PROP	Nuclear magneton (μN = eħ/2mp)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000034	PROP	Electron g-factor (ge)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000035	PROP	Proton g-factor (gp)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000036	PROP	Bohr radius (a0 = 4πε₀ħ²/me·e²)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000037	PROP	Rydberg constant (infinite mass) (R∞)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000038	PROP	Rydberg constant (hydrogen) (RH = R∞/(1+me/mp))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000039	PROP	Rydberg energy (Ry∞·hc = me·e⁴/(8ε₀²h³c))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000040	PROP	Fine-structure constant (α = e²/(4πε₀ħc))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000041	PROP	Inverse fine-structure constant (1/α)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000042	PROP	Hartree energy (Eh = 2Ry∞·hc)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000043	PROP	Classical electron radius (re = e²/(4πε₀mec²))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000044	PROP	Thomson scattering cross-section (σT = (8π/3)re²)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000045	PROP	Permittivity of vacuum (ε₀)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000046	PROP	Permeability of vacuum (μ₀)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000047	PROP	Vacuum impedance (Z₀ = √(μ₀/ε₀))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000048	PROP	Gyromagnetic ratio (¹H) (γ(¹H))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000049	PROP	Gyromagnetic ratio (¹³C) (γ(¹³C))	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000050	PROP	Larmor frequency constant (¹H) (γ(¹H)/2π)	D002	08_CONSTANTS_AND_PROPERTIES/constants_atomic_molecular.md	archive
+PROP-000162	PROP	Water	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000163	PROP	Benzoic acid	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000164	PROP	Naphthalene	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000165	PROP	Acetanilide	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000166	PROP	Indium	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000167	PROP	Tin	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000168	PROP	Zinc	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000169	PROP	Aluminum	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000170	PROP	Lead	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000171	PROP	Copper	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000172	PROP	Iron	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000173	PROP	Sodium chloride	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000174	PROP	Sulfur	D025	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000175	PROP	Melting point	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000176	PROP	Triple point	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000177	PROP	Normal boiling point	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000178	PROP	Boiling point at 1 bar	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000179	PROP	Density (max)	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000180	PROP	Density at 4 °C	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000181	PROP	Density at 25 °C	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000182	PROP	Specific heat capacity	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000183	PROP	Viscosity	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000184	PROP	Surface tension	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000185	PROP	Thermal conductivity	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000186	PROP	Vapor pressure	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000187	PROP	Vapor pressure	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000188	PROP	Dielectric constant	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000189	PROP	pKw	D002	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000190	PROP	Methanol	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000191	PROP	Ethanol	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000192	PROP	1-Propanol	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000193	PROP	Isopropanol	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000194	PROP	Acetone	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000195	PROP	Acetonitrile	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000196	PROP	Acetic acid	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000197	PROP	Formic acid	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000198	PROP	Dichloromethane (DCM)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000199	PROP	Chloroform	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000200	PROP	Carbon tetrachloride	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000201	PROP	1,2-Dichloroethane	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000202	PROP	Toluene	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000203	PROP	Benzene	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000204	PROP	Xylene (mixed isomers)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000205	PROP	n-Hexane	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000206	PROP	n-Pentane	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000207	PROP	Cyclohexane	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000208	PROP	Diethyl ether	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000209	PROP	Tetrahydrofuran (THF)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000210	PROP	1,4-Dioxane	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000211	PROP	Ethyl acetate	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000212	PROP	Butyl acetate	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000213	PROP	Dimethylformamide (DMF)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000214	PROP	Dimethyl sulfoxide (DMSO)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000215	PROP	Dimethylacetamide (DMAc)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000216	PROP	N-Methyl-2-pyrrolidone (NMP)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000217	PROP	Pyridine	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000218	PROP	Triethylamine	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000219	PROP	Aniline	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000220	PROP	Nitromethane	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000221	PROP	Ethylene glycol	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000222	PROP	Glycerol	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000223	PROP	2-Methoxyethanol	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000224	PROP	Sulfuric acid (98%)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000225	PROP	Phosphoric acid (85%)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000226	PROP	Hydrochloric acid (37%)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000227	PROP	Nitric acid (70%)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000228	PROP	Ammonia (liquid)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000229	PROP	Hydrazine (hydrazine hydrate)	D056	08_CONSTANTS_AND_PROPERTIES/constants_physical.md	archive
+PROP-000051	PROP	H₂O	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000052	PROP	H₂O	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000053	PROP	CO₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000054	PROP	CH₄	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000055	PROP	NH₃	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000056	PROP	CO	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000057	PROP	NO	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000058	PROP	N₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000059	PROP	O₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000060	PROP	H₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000061	PROP	C (graphite)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000062	PROP	C (diamond)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000063	PROP	SO₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000064	PROP	HCl	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000065	PROP	H₂S	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000066	PROP	O₃	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000067	PROP	NaCl	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000068	PROP	NaOH	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000069	PROP	Na₂CO₃	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000070	PROP	NaHCO₃	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000071	PROP	CaCO₃	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000072	PROP	CaO	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000073	PROP	Ca(OH)₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000074	PROP	MgO	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000075	PROP	SiO₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000076	PROP	Al₂O₃	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000077	PROP	Fe₂O₃	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000078	PROP	Fe₃O₄	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000079	PROP	TiO₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000080	PROP	ZnO	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000081	PROP	NH₄Cl	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000082	PROP	CuSO₄	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000083	PROP	CaSO₄	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000084	PROP	H₂SO₄	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000085	PROP	CH₃OH	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000086	PROP	C₂H₅OH	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000087	PROP	CH₃COOH	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000088	PROP	C₆H₆	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000089	PROP	C₆H₆	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000090	PROP	C₆H₁₂O₆	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000091	PROP	CH₂O	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000092	PROP	C₂H₄	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000093	PROP	C₂H₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000094	PROP	C₃H₈	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000095	PROP	n-C₈H₁₈	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000096	PROP	urea CO(NH₂)₂	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000097	PROP	Ion product of water	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000098	PROP	Kw temperature dependence	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000099	PROP	Acetic acid CH₃COOH	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000100	PROP	Hydrofluoric acid HF	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000101	PROP	Hydrocyanic acid HCN	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000102	PROP	Carbonic acid H₂CO₃ Ka1	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000103	PROP	Carbonic acid H₂CO₃ Ka2	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000104	PROP	Phosphoric acid H₃PO₄ Ka1	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000105	PROP	Phosphoric acid H₃PO₄ Ka2	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000106	PROP	Phosphoric acid H₃PO₄ Ka3	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000107	PROP	Ammonium ion NH₄⁺	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000108	PROP	Sulfuric acid H₂SO₄ Ka2	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000109	PROP	Nitric acid HNO₃	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000110	PROP	Hydrochloric acid HCl	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000111	PROP	Benzoic acid C₆H₅COOH	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000112	PROP	Phenol C₆H₅OH	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000113	PROP	Water as acid (H₂O → H⁺ + OH⁻)	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000114	PROP	Oxalic acid H₂C₂O₄ Ka1	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000115	PROP	Oxalic acid H₂C₂O₄ Ka2	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000116	PROP	Formic acid HCOOH	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000117	PROP	Trifluoroacetic acid CF₃COOH	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000118	PROP	Citric acid Ka1	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000119	PROP	Citric acid Ka2	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000120	PROP	Citric acid Ka3	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000121	PROP	Ascorbic acid Ka1	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000122	PROP	EDTA (H₄Y) Ka values	D005	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000123	PROP	H–H	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000124	PROP	C–H (avg, sp³)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000125	PROP	C–C (single)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000126	PROP	C=C (double)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000127	PROP	C≡C (triple)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000128	PROP	C–O (single, alcohol/ether)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000129	PROP	C=O (double, carbonyl)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000130	PROP	C–N (single)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000131	PROP	C≡N (triple, nitrile)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000132	PROP	N≡N	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000133	PROP	O=O	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000134	PROP	O–H	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000135	PROP	N–H	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000136	PROP	O–O (peroxide)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000137	PROP	F–F	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000138	PROP	Cl–Cl	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000139	PROP	Br–Br	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000140	PROP	I–I	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000141	PROP	C–F	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000142	PROP	C–Cl	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000143	PROP	C–Br	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000144	PROP	C–I	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000145	PROP	C–S	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000146	PROP	S–H	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000147	PROP	Si–H	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000148	PROP	Si–O	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000149	PROP	P–H	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000150	PROP	N–N (single)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000151	PROP	N=N (double)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000152	PROP	O–S (sulfate S=O etc.)	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000153	PROP	C–P	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000154	PROP	B–H	D009	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000155	PROP	H₂(g) + ½O₂(g) → H₂O(l)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000156	PROP	H₂(g) + ½O₂(g) → H₂O(g)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000157	PROP	C(s,graphite) + O₂(g) → CO₂(g)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000158	PROP	C(s,graphite) + 2H₂(g) → CH₄(g)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000159	PROP	N₂(g) + 3H₂(g) → 2NH₃(g)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000160	PROP	CaCO₃(s) → CaO(s) + CO₂(g)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive
+PROP-000161	PROP	C₆H₁₂O₆(s) + 6O₂(g) → 6CO₂(g) + 6H₂O(l)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_bond.md	archive

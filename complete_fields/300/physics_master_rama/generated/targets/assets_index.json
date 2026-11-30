@@ -1,0 +1,1624 @@
+{
+ "record_id": "PHYS-PHYSICS-MASTER-ASSET-INDEX",
+ "record_type": "corpus.asset_index",
+ "domain": "physics_master_rama",
+ "asset_count": 54,
+ "assets": [
+  {
+   "record_id": "PHYS-PHYS-D01-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/projectile_drag.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D01 Classical Mechanics: Projectile range vs drag coefficient",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Classical Mechanics: Projectile range vs drag coefficient (m dv/dt = −mg ĵ − k|v|v ; SI units)",
+   "ocr_text": "Projectile range vs drag coefficient; time t (s); range x (m); m dv/dt = −mg ĵ − k|v|v ; SI units",
+   "related_records": [
+    "PHYS-D01"
+   ],
+   "topic": "classical_mechanics",
+   "concept_tags": [
+    "projectile",
+    "drag",
+    "motion",
+    "kinematic"
+   ],
+   "source_formula_or_dataset": "m dv/dt = −mg ĵ − k|v|v",
+   "linked_md_files": [
+    "installments/PHYS-D01-ERRATA-01.md",
+    "installments/PHYS-D01-Inst-01.md",
+    "installments/PHYS-D01-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D02-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/pendulum_phase.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D02 Analytical Mechanics: Pendulum phase portrait (nonlinear)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Analytical Mechanics: Pendulum phase portrait (nonlinear) (θ̈=−(g/L)sinθ, L=1 m)",
+   "ocr_text": "Pendulum phase portrait (nonlinear); θ (rad); ω (rad/s); θ̈=−(g/L)sinθ, L=1 m",
+   "related_records": [
+    "PHYS-D02"
+   ],
+   "topic": "analytical_mechanics",
+   "concept_tags": [
+    "pendulum",
+    "phase",
+    "lagrangian",
+    "hamiltonian"
+   ],
+   "source_formula_or_dataset": "θ̈=−(g/L)sinθ",
+   "linked_md_files": [
+    "installments/PHYS-D02-Inst-01.md",
+    "installments/PHYS-D02-Inst-02.md",
+    "installments/PHYS-D02-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D03-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/bands_e_k.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D03 Mathematical Physics: Nearly-free electron bands E(k) — 1D lattice",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Mathematical Physics: Nearly-free electron bands E(k) — 1D lattice (|V_G|=0.3 opens gap at zone boundary k=±π/a)",
+   "ocr_text": "Nearly-free electron bands E(k) — 1D lattice; k (π/a units); E (scaled ℏ²/2ma²); |V_G|=0.3 opens gap at zone boundary k=±π/a",
+   "related_records": [
+    "PHYS-D03"
+   ],
+   "topic": "mathematical_physics",
+   "concept_tags": [
+    "fourier",
+    "eigenfunction",
+    "separation",
+    "hilbert"
+   ],
+   "source_formula_or_dataset": "nearly-free electron E(k)",
+   "linked_md_files": [
+    "installments/PHYS-D03-ERRATA-01.md",
+    "installments/PHYS-D03-Inst-01.md",
+    "installments/PHYS-D03-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D04-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/dimensional_scaling.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D04 Dimensional Analysis and Physical Measurement: Sphere drag crisis C_D(Re)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Dimensional Analysis and Physical Measurement: Sphere drag crisis C_D(Re) (Stokes C_D=24/Re + inertial plateau; crisis ~3×10⁵)",
+   "ocr_text": "Sphere drag crisis C_D(Re); Re (log10); C_D; Stokes C_D=24/Re + inertial plateau; crisis ~3×10⁵",
+   "related_records": [
+    "PHYS-D04"
+   ],
+   "topic": "dimensional_analysis_and_physical_measurement",
+   "concept_tags": [
+    "dimension",
+    "unit",
+    "scaling",
+    "buckingham"
+   ],
+   "source_formula_or_dataset": "Buckingham Π scaling",
+   "linked_md_files": [
+    "installments/PHYS-D04-ERRATA-01.md",
+    "installments/PHYS-D04-Inst-01.md",
+    "installments/PHYS-D04-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D05-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/entropy_mixing.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D05 Foundations and Philosophy of Physics: Entropy of free expansion ΔS=k_B ln(V₂/V₁)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Foundations and Philosophy of Physics: Entropy of free expansion ΔS=k_B ln(V₂/V₁) (ideal gas, isothermal)",
+   "ocr_text": "Entropy of free expansion ΔS=k_B ln(V₂/V₁); V₂/V₁; ΔS (J/K); ideal gas, isothermal",
+   "related_records": [
+    "PHYS-D05"
+   ],
+   "topic": "foundations_and_philosophy_of_physics",
+   "concept_tags": [
+    "entropy",
+    "irreversib",
+    "foundation",
+    "law"
+   ],
+   "source_formula_or_dataset": "ΔS=k_B ln(V₂/V₁)",
+   "linked_md_files": [
+    "installments/PHYS-D05-ERRATA-01.md",
+    "installments/PHYS-D05-ERRATA-02.md",
+    "installments/PHYS-D05-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D06-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/blackbody.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D06 Thermodynamics: Planck blackbody spectra B_ν(T)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Thermodynamics: Planck blackbody spectra B_ν(T) (B_ν=2hν³/c²·1/(e^{hν/kT}−1))",
+   "ocr_text": "Planck blackbody spectra B_ν(T); ν (THz); B_ν (×10⁻²⁰ W m⁻² Hz⁻¹ sr⁻¹); B_ν=2hν³/c²·1/(e^{hν/kT}−1)",
+   "related_records": [
+    "PHYS-D06"
+   ],
+   "topic": "thermodynamics",
+   "concept_tags": [
+    "heat",
+    "engine",
+    "carnot",
+    "entropy"
+   ],
+   "source_formula_or_dataset": "Planck B_ν",
+   "linked_md_files": [
+    "installments/PHYS-D06-ERRATA-01.md",
+    "installments/PHYS-D06-Inst-01.md",
+    "installments/PHYS-D06-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D07-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/maxwell_speed.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D07 Statistical Mechanics: Maxwell–Boltzmann speed distribution f(v) — H₂",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Statistical Mechanics: Maxwell–Boltzmann speed distribution f(v) — H₂ (f(v)=4π(m/2πkT)^{3/2}v²e^{−mv²/2kT})",
+   "ocr_text": "Maxwell–Boltzmann speed distribution f(v) — H₂; v (m/s); f(v) (s/m); f(v)=4π(m/2πkT)^{3/2}v²e^{−mv²/2kT}",
+   "related_records": [
+    "PHYS-D07"
+   ],
+   "topic": "statistical_mechanics",
+   "concept_tags": [
+    "statistical",
+    "ensemble",
+    "partition",
+    "boltzmann"
+   ],
+   "source_formula_or_dataset": "Maxwell–Boltzmann f(v)",
+   "linked_md_files": [
+    "installments/PHYS-D07-ERRATA-01.md",
+    "installments/PHYS-D07-Inst-01.md",
+    "installments/PHYS-D07-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D08-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/poiseuille.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D08 Fluid Mechanics and Hydrodynamics: Poiseuille pipe flow u(r)=2ū(1−r²/R²)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Fluid Mechanics and Hydrodynamics: Poiseuille pipe flow u(r)=2ū(1−r²/R²) (laminar, Re<2300)",
+   "ocr_text": "Poiseuille pipe flow u(r)=2ū(1−r²/R²); r/R; u/ū; laminar, Re<2300",
+   "related_records": [
+    "PHYS-D08"
+   ],
+   "topic": "fluid_mechanics_and_hydrodynamics",
+   "concept_tags": [
+    "fluid",
+    "flow",
+    "navier",
+    "stokes"
+   ],
+   "source_formula_or_dataset": "Poiseuille u(r)=2ū(1−r²/R²)",
+   "linked_md_files": [
+    "installments/PHYS-D08-ERRATA-01.md",
+    "installments/PHYS-D08-ERRATA-02.md",
+    "installments/PHYS-D08-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D09-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/stress_strain.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D09 Continuum Mechanics and Elasticity: Structural steel stress–strain curve",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Continuum Mechanics and Elasticity: Structural steel stress–strain curve (E≈200 GPa, σ_y≈250 MPa, UTS≈550 MPa)",
+   "ocr_text": "Structural steel stress–strain curve; strain ε; stress σ (MPa); E≈200 GPa, σ_y≈250 MPa, UTS≈550 MPa",
+   "related_records": [
+    "PHYS-D09"
+   ],
+   "topic": "continuum_mechanics_and_elasticity",
+   "concept_tags": [
+    "elastic",
+    "stress",
+    "strain",
+    "continuum"
+   ],
+   "source_formula_or_dataset": "σ–ε curve E=200 GPa",
+   "linked_md_files": [
+    "installments/PHYS-D09-ERRATA-2026-11-24.md",
+    "installments/PHYS-D09-Inst-01.md",
+    "installments/PHYS-D09-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D10-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/acoustic_resonance.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D10 Acoustics and Wave Mechanics: Driven oscillator steady-state amplitude",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Acoustics and Wave Mechanics: Driven oscillator steady-state amplitude (m=1 kg, k=40 N/m, c=0.5 N·s/m, ω₀=6.32)",
+   "ocr_text": "Driven oscillator steady-state amplitude; drive ω (rad/s); |x| amplitude (m, unit force); m=1 kg, k=40 N/m, c=0.5 N·s/m, ω₀=6.32",
+   "related_records": [
+    "PHYS-D10"
+   ],
+   "topic": "acoustics_and_wave_mechanics",
+   "concept_tags": [
+    "acoustic",
+    "sound",
+    "wave",
+    "resonance"
+   ],
+   "source_formula_or_dataset": "driven oscillator A(ω)",
+   "linked_md_files": [
+    "installments/PHYS-D10-ERRATA-01.md",
+    "installments/PHYS-D10-Inst-01.md",
+    "installments/PHYS-D10-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D11-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/rc_rl.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D11 Electromagnetism: RC charge & RL current step response",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Electromagnetism: RC charge & RL current step response (R=1 kΩ, C=47 µF, L=0.1 H, V0=5 V)",
+   "ocr_text": "RC charge & RL current step response; t (s); V_C (V) / I_L (mA); R=1 kΩ, C=47 µF, L=0.1 H, V0=5 V",
+   "related_records": [
+    "PHYS-D11"
+   ],
+   "topic": "electromagnetism",
+   "concept_tags": [
+    "maxwell",
+    "coulomb",
+    "field",
+    "current"
+   ],
+   "source_formula_or_dataset": "RC/RL step response",
+   "linked_md_files": [
+    "installments/PHYS-D11-ERRATA-01.md",
+    "installments/PHYS-D11-Inst-01.md",
+    "installments/PHYS-D11-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D12-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/dipole_field.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D12 Electrodynamics: Axial E-field of ±q dipole (arbitrary units)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Electrodynamics: Axial E-field of ±q dipole (arbitrary units) (charges ±1 at x=±1 mm)",
+   "ocr_text": "Axial E-field of ±q dipole (arbitrary units); x (mm); |E| (kq units); charges ±1 at x=±1 mm",
+   "related_records": [
+    "PHYS-D12"
+   ],
+   "topic": "electrodynamics",
+   "concept_tags": [
+    "electrodynamic",
+    "radiation",
+    "retarded",
+    "field"
+   ],
+   "source_formula_or_dataset": "Coulomb superposition",
+   "linked_md_files": [
+    "installments/PHYS-D12-ERRATA-01.md",
+    "installments/PHYS-D12-Inst-01.md",
+    "installments/PHYS-D12-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D13-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/rlc_resonance.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D13 Electronics and Circuit Physics: Series RLC |Z(ω)| — resonance at ω₀=1/√(LC)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Electronics and Circuit Physics: Series RLC |Z(ω)| — resonance at ω₀=1/√(LC) (R=10.0Ω, L=0.1H, C=1e-06F → ω₀=3162 rad/s)",
+   "ocr_text": "Series RLC |Z(ω)| — resonance at ω₀=1/√(LC); ω (rad/s, log); |Z| (Ω); R=10.0Ω, L=0.1H, C=1e-06F → ω₀=3162 rad/s",
+   "related_records": [
+    "PHYS-D13"
+   ],
+   "topic": "electronics_and_circuit_physics",
+   "concept_tags": [
+    "circuit",
+    "inductor",
+    "capacitor",
+    "resonance"
+   ],
+   "source_formula_or_dataset": "|Z(ω)|=√(R²+(ωL−1/ωC)²)",
+   "linked_md_files": [
+    "installments/PHYS-D13-ERRATA-01.md",
+    "installments/PHYS-D13-Inst-01.md",
+    "installments/PHYS-D13-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D14-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/double_slit.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D14 Classical Optics: Double-slit intensity λ=550 nm, d=50 µm",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Classical Optics: Double-slit intensity λ=550 nm, d=50 µm (I∝sinc²(β)·cos²(α), Fraunhofer)",
+   "ocr_text": "Double-slit intensity λ=550 nm, d=50 µm; sin θ; I/I₀; I∝sinc²(β)·cos²(α), Fraunhofer",
+   "related_records": [
+    "PHYS-D14"
+   ],
+   "topic": "classical_optics",
+   "concept_tags": [
+    "optics",
+    "interference",
+    "diffraction",
+    "lens"
+   ],
+   "source_formula_or_dataset": "Fraunhofer I∝sinc²βcos²α",
+   "linked_md_files": [
+    "installments/PHYS-D14-ERRATA-01.md",
+    "installments/PHYS-D14-Inst-01.md",
+    "installments/PHYS-D14-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D15-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/rabi.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D15 Modern and Quantum Optics: Rabi oscillations P_e(t)=sin²(Ωt/2)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Modern and Quantum Optics: Rabi oscillations P_e(t)=sin²(Ωt/2) (Ω=2π×1 MHz, resonant drive)",
+   "ocr_text": "Rabi oscillations P_e(t)=sin²(Ωt/2); t (µs); excited-state probability; Ω=2π×1 MHz, resonant drive",
+   "related_records": [
+    "PHYS-D15"
+   ],
+   "topic": "modern_and_quantum_optics",
+   "concept_tags": [
+    "photon",
+    "coherence",
+    "laser",
+    "squeez"
+   ],
+   "source_formula_or_dataset": "P_e=sin²(Ωt/2)",
+   "linked_md_files": [
+    "installments/PHYS-D15-ERRATA-01.md",
+    "installments/PHYS-D15-Inst-01.md",
+    "installments/PHYS-D15-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D15-REAL-SVG-02",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/diagrams/waveguide_profile.svg",
+   "asset_kind": "diagram",
+   "caption": "PHYS-D15 Modern and Quantum Optics: Slab waveguide TE₀ profile",
+   "width_px": 800,
+   "height_px": 420,
+   "format": "svg",
+   "alt_text": "Slab waveguide TE₀ profile",
+   "ocr_text": "Slab waveguide TE₀ profile",
+   "related_records": [
+    "PHYS-D15"
+   ],
+   "topic": "modern_and_quantum_optics",
+   "concept_tags": [
+    "photon",
+    "waveguide",
+    "mode",
+    "optics"
+   ],
+   "source_formula_or_dataset": "computed SVG (see script)",
+   "linked_md_files": [
+    "installments/PHYS-D15-ERRATA-01.md",
+    "installments/PHYS-D15-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D16-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/lorentz.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D16 Special Relativity: Relativistic γ and contraction vs β=v/c",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Special Relativity: Relativistic γ and contraction vs β=v/c (SR kinematics; L′=L/γ)",
+   "ocr_text": "Relativistic γ and contraction vs β=v/c; β=v/c; γ / L′/L; SR kinematics; L′=L/γ",
+   "related_records": [
+    "PHYS-D16"
+   ],
+   "topic": "special_relativity",
+   "concept_tags": [
+    "lorentz",
+    "special relativity",
+    "time dilation",
+    "length contraction"
+   ],
+   "source_formula_or_dataset": "γ=1/√(1−β²)",
+   "linked_md_files": [
+    "installments/PHYS-D16-Inst-01.md",
+    "installments/PHYS-D16-Inst-02.md",
+    "installments/PHYS-D16-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D17-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/grav_redshift.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D17 General Relativity: Gravitational time dilation & effective potential",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for General Relativity: Gravitational time dilation & effective potential (Schwarzschild weak-field approx; ISCO at r=3 r_s)",
+   "ocr_text": "Gravitational time dilation & effective potential; r (units of r_s); dτ/dt and V_eff (arb.); Schwarzschild weak-field approx; ISCO at r=3 r_s",
+   "related_records": [
+    "PHYS-D17"
+   ],
+   "topic": "general_relativity",
+   "concept_tags": [
+    "general relativity",
+    "gravit",
+    "metric",
+    "curvature"
+   ],
+   "source_formula_or_dataset": "dτ/dt=(1−r_s/r)^½",
+   "linked_md_files": [
+    "installments/PHYS-D17-ERRATA-01.md",
+    "installments/PHYS-D17-Inst-01.md",
+    "installments/PHYS-D17-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D17-REAL-SVG-02",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/diagrams/potential_well.svg",
+   "asset_kind": "diagram",
+   "caption": "PHYS-D17 General Relativity: Schwarzschild effective potential",
+   "width_px": 800,
+   "height_px": 420,
+   "format": "svg",
+   "alt_text": "Schwarzschild effective potential",
+   "ocr_text": "Schwarzschild effective potential",
+   "related_records": [
+    "PHYS-D17"
+   ],
+   "topic": "general_relativity",
+   "concept_tags": [
+    "general relativity",
+    "gravit",
+    "metric",
+    "curvature"
+   ],
+   "source_formula_or_dataset": "computed SVG (see script)",
+   "linked_md_files": [
+    "installments/PHYS-D17-ERRATA-01.md",
+    "installments/PHYS-D17-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D18-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/bohr_levels.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D18 Atomic Physics: Bohr levels E_n=−13.6/n² eV & series wavelengths",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Atomic Physics: Bohr levels E_n=−13.6/n² eV & series wavelengths (R_H=1.097×10⁷ m⁻¹; H atom)",
+   "ocr_text": "Bohr levels E_n=−13.6/n² eV & series wavelengths; n / transition index; E (eV) / λ (nm); R_H=1.097×10⁷ m⁻¹; H atom",
+   "related_records": [
+    "PHYS-D18"
+   ],
+   "topic": "atomic_physics",
+   "concept_tags": [
+    "atomic",
+    "bohr",
+    "rydberg",
+    "spectrum"
+   ],
+   "source_formula_or_dataset": "E_n=−13.6/n² eV",
+   "linked_md_files": [
+    "installments/PHYS-D18-ERRATA-01.md",
+    "installments/PHYS-D18-ERRATA-02.md",
+    "installments/PHYS-D18-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D19-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/morse.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D19 Molecular Physics: Morse potential V(r)=D(1−e^(−a(r−r₀)))² + levels",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Molecular Physics: Morse potential V(r)=D(1−e^(−a(r−r₀)))² + levels (D=5, a=2, r₀=1 (scaled molecular units))",
+   "ocr_text": "Morse potential V(r)=D(1−e^(−a(r−r₀)))² + levels; r (scaled); V (scaled); D=5, a=2, r₀=1 (scaled molecular units)",
+   "related_records": [
+    "PHYS-D19"
+   ],
+   "topic": "molecular_physics",
+   "concept_tags": [
+    "molecular",
+    "vibration",
+    "rotation",
+    "bond"
+   ],
+   "source_formula_or_dataset": "Morse V(r)",
+   "linked_md_files": [
+    "installments/PHYS-D19-ERRATA-01.md",
+    "installments/PHYS-D19-GLOSSARY-ADD-01.md",
+    "installments/PHYS-D19-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D20-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/square_well.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D20 Quantum Mechanics: Infinite square well eigenfunctions",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Quantum Mechanics: Infinite square well eigenfunctions (L=1; E_n=n²π²ℏ²/2mL²)",
+   "ocr_text": "Infinite square well eigenfunctions; x/L; ψ_n(x); L=1; E_n=n²π²ℏ²/2mL²",
+   "related_records": [
+    "PHYS-D20"
+   ],
+   "topic": "quantum_mechanics",
+   "concept_tags": [
+    "wavefunction",
+    "hilbert",
+    "observable",
+    "measurement"
+   ],
+   "source_formula_or_dataset": "ψ_n=√(2/L)sin(nπx/L)",
+   "linked_md_files": [
+    "installments/PHYS-D20-Inst-01.md",
+    "installments/PHYS-D20-Inst-02.md",
+    "installments/PHYS-D20-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D21-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/sho_psi.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D21 Quantum Field Theory: Harmonic oscillator wavefunctions ψ₀,ψ₁,ψ₂",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Quantum Field Theory: Harmonic oscillator wavefunctions ψ₀,ψ₁,ψ₂ (E_n=ℏω(n+½))",
+   "ocr_text": "Harmonic oscillator wavefunctions ψ₀,ψ₁,ψ₂; x (ℏ/mω)^½; ψ_n(x); E_n=ℏω(n+½)",
+   "related_records": [
+    "PHYS-D21"
+   ],
+   "topic": "quantum_field_theory",
+   "concept_tags": [
+    "field",
+    "quantum field",
+    "vacuum",
+    "propagator"
+   ],
+   "source_formula_or_dataset": "QHO ψ_n Hermite",
+   "linked_md_files": [
+    "installments/PHYS-D21-ERRATA-01.md",
+    "installments/PHYS-D21-Inst-01.md",
+    "installments/PHYS-D21-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D22-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/decay_chain.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D22 Particle Physics: Bateman decay chain A→B→C (t½=1, 3 units)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Particle Physics: Bateman decay chain A→B→C (t½=1, 3 units) (λ=ln2/t½; N_B=λ_A N_0/(λ_B−λ_A)(e^{−λ_A t}−e^{−λ_B t}))",
+   "ocr_text": "Bateman decay chain A→B→C (t½=1, 3 units); t; N (arb.); λ=ln2/t½; N_B=λ_A N_0/(λ_B−λ_A)(e^{−λ_A t}−e^{−λ_B t})",
+   "related_records": [
+    "PHYS-D22"
+   ],
+   "topic": "particle_physics",
+   "concept_tags": [
+    "particle",
+    "decay",
+    "cross section",
+    "standard model"
+   ],
+   "source_formula_or_dataset": "Bateman N_B(t)",
+   "linked_md_files": [
+    "installments/PHYS-D22-ERRATA-01.md",
+    "installments/PHYS-D22-Inst-01.md",
+    "installments/PHYS-D22-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D23-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/binding_energy.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D23 Nuclear Physics: Binding energy per nucleon (semi-empirical mass formula)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Nuclear Physics: Binding energy per nucleon (semi-empirical mass formula) (Weizsäcker coefficients aV=15.8,aS=18.3,aC=0.714,aA=23.2 MeV)",
+   "ocr_text": "Binding energy per nucleon (semi-empirical mass formula); mass number A; B/A (MeV); Weizsäcker coefficients aV=15.8,aS=18.3,aC=0.714,aA=23.2 MeV",
+   "related_records": [
+    "PHYS-D23"
+   ],
+   "topic": "nuclear_physics",
+   "concept_tags": [
+    "nuclear",
+    "binding",
+    "fission",
+    "fusion"
+   ],
+   "source_formula_or_dataset": "Weizsäcker B/A",
+   "linked_md_files": [
+    "installments/PHYS-D23-ERRATA-01.md",
+    "installments/PHYS-D23-Inst-01.md",
+    "installments/PHYS-D23-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D24-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/qubit_rabi.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D24 Quantum Information Physics: Rabi oscillations P_e(t)=sin²(Ωt/2)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Quantum Information Physics: Rabi oscillations P_e(t)=sin²(Ωt/2) (Ω=2π×1 MHz, resonant drive)",
+   "ocr_text": "Rabi oscillations P_e(t)=sin²(Ωt/2); t (µs); excited-state probability; Ω=2π×1 MHz, resonant drive",
+   "related_records": [
+    "PHYS-D24"
+   ],
+   "topic": "quantum_information_physics",
+   "concept_tags": [
+    "qubit",
+    "quantum information",
+    "entangle",
+    "gate"
+   ],
+   "source_formula_or_dataset": "Rabi flops",
+   "linked_md_files": [
+    "installments/PHYS-D24-ERRATA-01.md",
+    "installments/PHYS-D24-Inst-01.md",
+    "installments/PHYS-D24-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D25-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/which_way.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D25 Foundations of Quantum Theory: Double-slit intensity λ=550 nm, d=50 µm",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Foundations of Quantum Theory: Double-slit intensity λ=550 nm, d=50 µm (I∝sinc²(β)·cos²(α), Fraunhofer)",
+   "ocr_text": "Double-slit intensity λ=550 nm, d=50 µm; sin θ; I/I₀; I∝sinc²(β)·cos²(α), Fraunhofer",
+   "related_records": [
+    "PHYS-D25"
+   ],
+   "topic": "foundations_of_quantum_theory",
+   "concept_tags": [
+    "foundation",
+    "interpretation",
+    "measurement",
+    "collapse"
+   ],
+   "source_formula_or_dataset": "double-slit buildup",
+   "linked_md_files": [
+    "installments/PHYS-D25-ERRATA-01.md",
+    "installments/PHYS-D25-Inst-01.md",
+    "installments/PHYS-D25-Inst-011.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D26-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/bands.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D26 Condensed Matter Physics: Nearly-free electron bands E(k) — 1D lattice",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Condensed Matter Physics: Nearly-free electron bands E(k) — 1D lattice (|V_G|=0.3 opens gap at zone boundary k=±π/a)",
+   "ocr_text": "Nearly-free electron bands E(k) — 1D lattice; k (π/a units); E (scaled ℏ²/2ma²); |V_G|=0.3 opens gap at zone boundary k=±π/a",
+   "related_records": [
+    "PHYS-D26"
+   ],
+   "topic": "condensed_matter_physics",
+   "concept_tags": [
+    "condensed",
+    "band",
+    "fermi",
+    "electron"
+   ],
+   "source_formula_or_dataset": "E(k) bands",
+   "linked_md_files": [
+    "installments/PHYS-D26-ERRATA-01.md",
+    "installments/PHYS-D26-Inst-01.md",
+    "installments/PHYS-D26-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D26-REAL-SVG-02",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/diagrams/band_structure.svg",
+   "asset_kind": "diagram",
+   "caption": "PHYS-D26 Condensed Matter Physics: Nearly-free electron bands",
+   "width_px": 800,
+   "height_px": 420,
+   "format": "svg",
+   "alt_text": "Nearly-free electron bands",
+   "ocr_text": "Nearly-free electron bands",
+   "related_records": [
+    "PHYS-D26"
+   ],
+   "topic": "condensed_matter_physics",
+   "concept_tags": [
+    "condensed",
+    "band",
+    "crystal",
+    "lattice"
+   ],
+   "source_formula_or_dataset": "computed SVG (see script)",
+   "linked_md_files": [
+    "installments/PHYS-D26-ERRATA-01.md",
+    "installments/PHYS-D26-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D27-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/phonon_dispersion.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D27 Solid State Physics: Phonon dispersion — Debye acoustic + optical branch",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Solid State Physics: Phonon dispersion — Debye acoustic + optical branch (Debye model ω=v_s k up to k_D)",
+   "ocr_text": "Phonon dispersion — Debye acoustic + optical branch; k/k_D; ω/ω_D; Debye model ω=v_s k up to k_D",
+   "related_records": [
+    "PHYS-D27"
+   ],
+   "topic": "solid_state_physics",
+   "concept_tags": [
+    "solid state",
+    "crystal",
+    "band",
+    "phonon"
+   ],
+   "source_formula_or_dataset": "Debye ω(k)",
+   "linked_md_files": [
+    "installments/PHYS-D27-Inst-01.md",
+    "installments/PHYS-D27-Inst-02.md",
+    "installments/PHYS-D27-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D28-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/material_curve.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D28 Materials Physics: Structural steel stress–strain curve",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Materials Physics: Structural steel stress–strain curve (E≈200 GPa, σ_y≈250 MPa, UTS≈550 MPa)",
+   "ocr_text": "Structural steel stress–strain curve; strain ε; stress σ (MPa); E≈200 GPa, σ_y≈250 MPa, UTS≈550 MPa",
+   "related_records": [
+    "PHYS-D28"
+   ],
+   "topic": "materials_physics",
+   "concept_tags": [
+    "material",
+    "crystal",
+    "defect",
+    "stress"
+   ],
+   "source_formula_or_dataset": "σ–ε",
+   "linked_md_files": [
+    "installments/PHYS-D28-ERRATA-01.md",
+    "installments/PHYS-D28-Inst-01.md",
+    "installments/PHYS-D28-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D29-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/bcs_gap.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D29 Superconductivity & Superfluidity: BCS superconducting gap Δ(T) vs T",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Superconductivity & Superfluidity: BCS superconducting gap Δ(T) vs T (Nb T_c=9.2 K; BCS weak-coupling form)",
+   "ocr_text": "BCS superconducting gap Δ(T) vs T; T (K); Δ (meV); Nb T_c=9.2 K; BCS weak-coupling form",
+   "related_records": [
+    "PHYS-D29"
+   ],
+   "topic": "superconductivity_&_superfluidity",
+   "concept_tags": [
+    "superconduct",
+    "meissner",
+    "flux",
+    "cooper"
+   ],
+   "source_formula_or_dataset": "Δ(T) BCS",
+   "linked_md_files": [
+    "installments/PHYS-D29-Inst-01.md",
+    "installments/PHYS-D29-Inst-02.md",
+    "installments/PHYS-D29-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D30-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/quantum_dot.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D30 Nanophysics and Mesoscopic Physics: Particle-in-a-box E_n ∝ 1/L² (quantum dot)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Nanophysics and Mesoscopic Physics: Particle-in-a-box E_n ∝ 1/L² (quantum dot) (E_n=n²π²ℏ²/2mL², electron)",
+   "ocr_text": "Particle-in-a-box E_n ∝ 1/L² (quantum dot); L (nm); E_n (eV); E_n=n²π²ℏ²/2mL², electron",
+   "related_records": [
+    "PHYS-D30"
+   ],
+   "topic": "nanophysics_and_mesoscopic_physics",
+   "concept_tags": [
+    "nanophys",
+    "quantum dot",
+    "confinement",
+    "size"
+   ],
+   "source_formula_or_dataset": "E_n∝1/L²",
+   "linked_md_files": [
+    "installments/PHYS-D30-ERRATA-01.md",
+    "installments/PHYS-D30-Inst-01.md",
+    "installments/PHYS-D30-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D31-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/kepler_orbit.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D31 Astrophysics: Kepler orbit e=0.6, a=1.0 AU — vis-viva dynamics",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Astrophysics: Kepler orbit e=0.6, a=1.0 AU — vis-viva dynamics (E−e·sinE=M solved by Newton iteration)",
+   "ocr_text": "Kepler orbit e=0.6, a=1.0 AU — vis-viva dynamics; x (AU); y (AU); E−e·sinE=M solved by Newton iteration",
+   "related_records": [
+    "PHYS-D31"
+   ],
+   "topic": "astrophysics",
+   "concept_tags": [
+    "astro",
+    "orbit",
+    "kepler",
+    "planet"
+   ],
+   "source_formula_or_dataset": "Kepler orbit",
+   "linked_md_files": [
+    "installments/PHYS-D31-ERRATA-01.md",
+    "installments/PHYS-D31-Inst-01.md",
+    "installments/PHYS-D31-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D32-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/stellar_spectra.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D32 Stellar Physics: Planck blackbody spectra B_ν(T)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Stellar Physics: Planck blackbody spectra B_ν(T) (B_ν=2hν³/c²·1/(e^{hν/kT}−1))",
+   "ocr_text": "Planck blackbody spectra B_ν(T); ν (THz); B_ν (×10⁻²⁰ W m⁻² Hz⁻¹ sr⁻¹); B_ν=2hν³/c²·1/(e^{hν/kT}−1)",
+   "related_records": [
+    "PHYS-D32"
+   ],
+   "topic": "stellar_physics",
+   "concept_tags": [
+    "stellar",
+    "star",
+    "fusion",
+    "luminosity"
+   ],
+   "source_formula_or_dataset": "Planck T series",
+   "linked_md_files": [
+    "installments/PHYS-D32-Inst-01.md",
+    "installments/PHYS-D32-Inst-02.md",
+    "installments/PHYS-D32-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D33-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/scale_factor.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D33 Cosmology: Scale factor a(t) — matter+Λ CDM",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Cosmology: Scale factor a(t) — matter+Λ CDM (Ωm=0.3, ΩΛ=0.7, H0=70)",
+   "ocr_text": "Scale factor a(t) — matter+Λ CDM; t (Gyr); a(t); Ωm=0.3, ΩΛ=0.7, H0=70",
+   "related_records": [
+    "PHYS-D33"
+   ],
+   "topic": "cosmology",
+   "concept_tags": [
+    "cosmo",
+    "expansion",
+    "hubble",
+    "cmb"
+   ],
+   "source_formula_or_dataset": "a(t) CDM",
+   "linked_md_files": [
+    "installments/PHYS-D33-ERRATA-01.md",
+    "installments/PHYS-D33-Inst-01.md",
+    "installments/PHYS-D33-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D34-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/hawking.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D34 Black Hole Physics & Relativistic Astrophysics: Hawking temperature vs mass",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Black Hole Physics & Relativistic Astrophysics: Hawking temperature vs mass (log–log; solar-mass BH ~6×10⁻⁸ K)",
+   "ocr_text": "Hawking temperature vs mass; M (kg, log); T_H (K, log); log–log; solar-mass BH ~6×10⁻⁸ K",
+   "related_records": [
+    "PHYS-D34"
+   ],
+   "topic": "black_hole_physics_&_relativistic_astrophysics",
+   "concept_tags": [
+    "black hole",
+    "hawking",
+    "event horizon",
+    "singularity"
+   ],
+   "source_formula_or_dataset": "T_H(M)",
+   "linked_md_files": [
+    "installments/PHYS-D34-ERRATA-01.md",
+    "installments/PHYS-D34-ERRATA-02.md",
+    "installments/PHYS-D34-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D35-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/grav_potential.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D35 Gravitational Physics and Gravitational Waves: Gravitational time dilation & effective potential",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Gravitational Physics and Gravitational Waves: Gravitational time dilation & effective potential (Schwarzschild weak-field approx; ISCO at r=3 r_s)",
+   "ocr_text": "Gravitational time dilation & effective potential; r (units of r_s); dτ/dt and V_eff (arb.); Schwarzschild weak-field approx; ISCO at r=3 r_s",
+   "related_records": [
+    "PHYS-D35"
+   ],
+   "topic": "gravitational_physics_and_gravitational_waves",
+   "concept_tags": [
+    "gravitational wave",
+    "ligo",
+    "radiation",
+    "wave"
+   ],
+   "source_formula_or_dataset": "V_eff(r)",
+   "linked_md_files": [
+    "installments/PHYS-D35-ERRATA-01.md",
+    "installments/PHYS-D35-Inst-01.md",
+    "installments/PHYS-D35-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D36-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/plasma_dispersion.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D36 Plasma Physics: Plasma dispersion ω(k) (Bohm–Gross)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Plasma Physics: Plasma dispersion ω(k) (Bohm–Gross) (ω_p= plasma freq, thermal correction)",
+   "ocr_text": "Plasma dispersion ω(k) (Bohm–Gross); k λ_D; ω/ω_p; ω_p= plasma freq, thermal correction",
+   "related_records": [
+    "PHYS-D36"
+   ],
+   "topic": "plasma_physics",
+   "concept_tags": [
+    "plasma",
+    "ion",
+    "electron",
+    "debye"
+   ],
+   "source_formula_or_dataset": "Bohm–Gross ω(k)",
+   "linked_md_files": [
+    "installments/PHYS-D36-ERRATA-01.md",
+    "installments/PHYS-D36-ERRATA-02.md",
+    "installments/PHYS-D36-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D37-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/seismic_travel.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D37 Geophysics: P-wave travel time vs epicentral distance (simplified)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Geophysics: P-wave travel time vs epicentral distance (simplified) (v≈5.8+0.04√d km/s scaled)",
+   "ocr_text": "P-wave travel time vs epicentral distance (simplified); distance (°); travel time (min, scaled); v≈5.8+0.04√d km/s scaled",
+   "related_records": [
+    "PHYS-D37"
+   ],
+   "topic": "geophysics",
+   "concept_tags": [
+    "geo",
+    "earth",
+    "seismic",
+    "wave"
+   ],
+   "source_formula_or_dataset": "t(d) travel time",
+   "linked_md_files": [
+    "installments/PHYS-D37-ERRATA-01.md",
+    "installments/PHYS-D37-Inst-01.md",
+    "installments/PHYS-D37-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D38-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/folding.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D38 Biophysics: Rugged folding landscape V(x) (Boltzmann-weighted)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Biophysics: Rugged folding landscape V(x) (Boltzmann-weighted) (p(x)∝e^{−V/kT}; glassy landscape)",
+   "ocr_text": "Rugged folding landscape V(x) (Boltzmann-weighted); reaction coordinate; V (kT units); p(x)∝e^{−V/kT}; glassy landscape",
+   "related_records": [
+    "PHYS-D38"
+   ],
+   "topic": "biophysics",
+   "concept_tags": [
+    "bio",
+    "protein",
+    "molecular",
+    "membrane"
+   ],
+   "source_formula_or_dataset": "V(x) landscape",
+   "linked_md_files": [
+    "installments/PHYS-D38-ERRATA-01.md",
+    "installments/PHYS-D38-Inst-01.md",
+    "installments/PHYS-D38-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D39-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/arrhenius.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D39 Chemical Physics: Arrhenius rate constant vs temperature",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Chemical Physics: Arrhenius rate constant vs temperature (A=10¹³ s⁻¹, E_a=80 kJ/mol)",
+   "ocr_text": "Arrhenius rate constant vs temperature; T (K); k (s⁻¹, log); A=10¹³ s⁻¹, E_a=80 kJ/mol",
+   "related_records": [
+    "PHYS-D39"
+   ],
+   "topic": "chemical_physics",
+   "concept_tags": [
+    "chemical",
+    "reaction",
+    "kinetic",
+    "rate"
+   ],
+   "source_formula_or_dataset": "k(T)=Ae^{−Ea/RT}",
+   "linked_md_files": [
+    "installments/PHYS-D39-ERRATA-01.md",
+    "installments/PHYS-D39-Inst-01.md",
+    "installments/PHYS-D39-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D40-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/bragg_peak.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D40 Medical Physics: Proton stopping power vs depth (Bethe–Bloch approx)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Medical Physics: Proton stopping power vs depth (Bethe–Bloch approx) (150 MeV proton, water-like medium)",
+   "ocr_text": "Proton stopping power vs depth (Bethe–Bloch approx); depth (mm); dE/dx (arb.); 150 MeV proton, water-like medium",
+   "related_records": [
+    "PHYS-D40"
+   ],
+   "topic": "medical_physics",
+   "concept_tags": [
+    "medical",
+    "radiation",
+    "dose",
+    "therapy"
+   ],
+   "source_formula_or_dataset": "Bethe–Bloch dE/dx",
+   "linked_md_files": [
+    "installments/PHYS-D40-ERRATA-01.md",
+    "installments/PHYS-D40-Inst-01.md",
+    "installments/PHYS-D40-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D41-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/photon_stats.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D41 Experimental Physics: Photon counts per 50 ms bin (Poisson λ=8)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Experimental Physics: Photon counts per 50 ms bin (Poisson λ=8) (⟨N⟩=λt; σ=√(λt))",
+   "ocr_text": "Photon counts per 50 ms bin (Poisson λ=8); t (s); counts; ⟨N⟩=λt; σ=√(λt)",
+   "related_records": [
+    "PHYS-D41"
+   ],
+   "topic": "experimental_physics",
+   "concept_tags": [
+    "experiment",
+    "measurement",
+    "detector",
+    "uncertainty"
+   ],
+   "source_formula_or_dataset": "Poisson N(t)",
+   "linked_md_files": [
+    "installments/PHYS-D41-ERRATA-01.md",
+    "installments/PHYS-D41-Inst-01.md",
+    "installments/PHYS-D41-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D42-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/convergence.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D42 Computational Physics: Richardson convergence — trapezoid error vs h",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Computational Physics: Richardson convergence — trapezoid error vs h (∫₀¹ sin x dx = 1−cos1)",
+   "ocr_text": "Richardson convergence — trapezoid error vs h; h; |error| (log); ∫₀¹ sin x dx = 1−cos1",
+   "related_records": [
+    "PHYS-D42"
+   ],
+   "topic": "computational_physics",
+   "concept_tags": [
+    "computational",
+    "numerical",
+    "finite difference",
+    "convergence"
+   ],
+   "source_formula_or_dataset": "trapezoid error vs h",
+   "linked_md_files": [
+    "installments/PHYS-D42-ERRATA-01.md",
+    "installments/PHYS-D42-Inst-01.md",
+    "installments/PHYS-D42-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D43-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/solar_cell.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D43 Applied Physics: Solar cell I–V and power curve (diode equation)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Applied Physics: Solar cell I–V and power curve (diode equation) (I=I_ph−I_0(e^{V/V_T}−1)−V/R_s)",
+   "ocr_text": "Solar cell I–V and power curve (diode equation); V (V); I (A) / P (W); I=I_ph−I_0(e^{V/V_T}−1)−V/R_s",
+   "related_records": [
+    "PHYS-D43"
+   ],
+   "topic": "applied_physics",
+   "concept_tags": [
+    "applied",
+    "device",
+    "semiconductor",
+    "solar"
+   ],
+   "source_formula_or_dataset": "diode I–V",
+   "linked_md_files": [
+    "installments/PHYS-D43-ERRATA-01.md",
+    "installments/PHYS-D43-ERRATA-02.md",
+    "installments/PHYS-D43-Inst-01.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D44-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/dark_counts.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D44 Atomic, Molecular and Optical Experimental Physics: Detector output: dark counts + calibration pulses",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Atomic, Molecular and Optical Experimental Physics: Detector output: dark counts + calibration pulses (Poisson dark rate + Gaussian pulses)",
+   "ocr_text": "Detector output: dark counts + calibration pulses; t (s); counts/bin; Poisson dark rate + Gaussian pulses",
+   "related_records": [
+    "PHYS-D44"
+   ],
+   "topic": "atomic,_molecular_and_optical_experimental_physics",
+   "concept_tags": [
+    "amo",
+    "detector",
+    "photon",
+    "count"
+   ],
+   "source_formula_or_dataset": "Poisson+Gaussian",
+   "linked_md_files": [
+    "installments/PHYS-D44-ERRATA-01.md",
+    "installments/PHYS-D44-Inst-01.md",
+    "installments/PHYS-D44-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D45-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/synchrotron.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D45 Accelerator Physics and Beam Physics: Synchrotron critical frequency ω_c ∝ E²B",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Accelerator Physics and Beam Physics: Synchrotron critical frequency ω_c ∝ E²B (ω_c=(3/2)γ²eB/m in scaled units)",
+   "ocr_text": "Synchrotron critical frequency ω_c ∝ E²B; E (eV, log); ω_c/2π (log, scaled); ω_c=(3/2)γ²eB/m in scaled units",
+   "related_records": [
+    "PHYS-D45"
+   ],
+   "topic": "accelerator_physics_and_beam_physics",
+   "concept_tags": [
+    "accelerator",
+    "synchrotron",
+    "beam",
+    "rf"
+   ],
+   "source_formula_or_dataset": "ω_c∝E²B",
+   "linked_md_files": [
+    "installments/PHYS-D45-Inst-01.md",
+    "installments/PHYS-D45-Inst-02.md",
+    "installments/PHYS-D45-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D46-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/precession.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D46 Quantum Gravity: Schwarzschild orbit precession (Mercury-like, exaggerated)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Quantum Gravity: Schwarzschild orbit precession (Mercury-like, exaggerated) (Δω=6πGM/c²a(1−e²) per orbit; shown ×10⁴)",
+   "ocr_text": "Schwarzschild orbit precession (Mercury-like, exaggerated); x (AU); y (AU); Δω=6πGM/c²a(1−e²) per orbit; shown ×10⁴",
+   "related_records": [
+    "PHYS-D46"
+   ],
+   "topic": "quantum_gravity",
+   "concept_tags": [
+    "quantum gravity",
+    "loop",
+    "string",
+    "planck"
+   ],
+   "source_formula_or_dataset": "1PN precession",
+   "linked_md_files": [
+    "installments/PHYS-D46-Inst-01.md",
+    "installments/PHYS-D46-Inst-02.md",
+    "installments/PHYS-D46-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D46-REAL-SVG-02",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/diagrams/orbit_precession.svg",
+   "asset_kind": "diagram",
+   "caption": "PHYS-D46 Quantum Gravity: Schwarzschild orbit precession",
+   "width_px": 800,
+   "height_px": 420,
+   "format": "svg",
+   "alt_text": "Schwarzschild orbit precession",
+   "ocr_text": "Schwarzschild orbit precession",
+   "related_records": [
+    "PHYS-D46"
+   ],
+   "topic": "quantum_gravity",
+   "concept_tags": [
+    "quantum gravity",
+    "gravit",
+    "orbit",
+    "precession"
+   ],
+   "source_formula_or_dataset": "computed SVG (see script)",
+   "linked_md_files": [
+    "installments/PHYS-D46-Inst-01.md",
+    "installments/PHYS-D46-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D47-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/string_spectrum.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D47 String Theory and Higher-Dimensional Physics: Open-string excitation spectrum m²=4N/α′",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for String Theory and Higher-Dimensional Physics: Open-string excitation spectrum m²=4N/α′ (bosonic string, α′=1)",
+   "ocr_text": "Open-string excitation spectrum m²=4N/α′; oscillator level N; m² (units 1/α′); bosonic string, α′=1",
+   "related_records": [
+    "PHYS-D47"
+   ],
+   "topic": "string_theory_and_higher-dimensional_physics",
+   "concept_tags": [
+    "string",
+    "branes",
+    "extra dimension",
+    "calabi"
+   ],
+   "source_formula_or_dataset": "m²=4N/α′",
+   "linked_md_files": [
+    "installments/PHYS-D47-Inst-01.md",
+    "installments/PHYS-D47-Inst-02.md",
+    "installments/PHYS-D47-Inst-03.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D48-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/dm_exclusion.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D48 Dark Matter and Dark Energy Physics: Spin-independent WIMP-nucleon σ vs mass (schematic exclusion)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Dark Matter and Dark Energy Physics: Spin-independent WIMP-nucleon σ vs mass (schematic exclusion) (∝m⁻¹ scaling; actual limits experiment-specific)",
+   "ocr_text": "Spin-independent WIMP-nucleon σ vs mass (schematic exclusion); m_χ (GeV, log); σ_SI (cm², log); ∝m⁻¹ scaling; actual limits experiment-specific",
+   "related_records": [
+    "PHYS-D48"
+   ],
+   "topic": "dark_matter_and_dark_energy_physics",
+   "concept_tags": [
+    "dark matter",
+    "dark energy",
+    "axion",
+    "wimp"
+   ],
+   "source_formula_or_dataset": "σ_SI vs m_χ",
+   "linked_md_files": [
+    "installments/PHYS-D48-ERRATA-02.md",
+    "installments/PHYS-D48-Inst-01.md",
+    "installments/PHYS-D48-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D49-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/lorenz.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D49 Nonlinear Dynamics and Chaos Theory: Lorenz attractor (σ=10, ρ=28, β=8/3) — x–z projection",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Nonlinear Dynamics and Chaos Theory: Lorenz attractor (σ=10, ρ=28, β=8/3) — x–z projection (chaotic; RK4 dt=0.005)",
+   "ocr_text": "Lorenz attractor (σ=10, ρ=28, β=8/3) — x–z projection; x; z; chaotic; RK4 dt=0.005",
+   "related_records": [
+    "PHYS-D49"
+   ],
+   "topic": "nonlinear_dynamics_and_chaos_theory",
+   "concept_tags": [
+    "nonlinear",
+    "chaos",
+    "bifurcation",
+    "attractor"
+   ],
+   "source_formula_or_dataset": "Lorenz σ=10 ρ=28",
+   "linked_md_files": [
+    "installments/PHYS-D49-ERRATA-01.md",
+    "installments/PHYS-D49-Inst-01.md",
+    "installments/PHYS-D49-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  },
+  {
+   "record_id": "PHYS-PHYS-D50-REAL-01",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/plots/percolation.png",
+   "asset_kind": "plot",
+   "caption": "PHYS-D50 Emergent Physics and Complex Systems: 2-D bond percolation p=0.55 — spanning cluster (green)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Real-data plot for Emergent Physics and Complex Systems: 2-D bond percolation p=0.55 — spanning cluster (green) (p_c≈0.5 bond; spanning fraction=17.03%)",
+   "ocr_text": "2-D bond percolation p=0.55 — spanning cluster (green); x; y; p_c≈0.5 bond; spanning fraction=17.03%",
+   "related_records": [
+    "PHYS-D50"
+   ],
+   "topic": "emergent_physics_and_complex_systems",
+   "concept_tags": [
+    "emergent",
+    "complex",
+    "self-organiz",
+    "criticality"
+   ],
+   "source_formula_or_dataset": "bond percolation p=0.55",
+   "linked_md_files": [
+    "installments/PHYS-D50-ERRATA-01.md",
+    "installments/PHYS-D50-Inst-01.md",
+    "installments/PHYS-D50-Inst-02.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "scripts/build_real_assets.py"
+  }
+ ]
+}

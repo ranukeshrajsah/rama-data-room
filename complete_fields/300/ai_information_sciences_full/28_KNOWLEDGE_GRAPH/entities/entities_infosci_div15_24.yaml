@@ -1,0 +1,562 @@
+# AIIS Knowledge Graph — Entity Registry (Info-Sci + cross-cutting: Divisions 15–24)
+# author_agent: agent-support-collections
+#
+# Division legend:
+#   15 Information Organization and Knowledge Structures
+#   16 Information Retrieval and Search
+#   17 Databases, Data Engineering and Information Systems
+#   18 Knowledge Management and Digital Libraries
+#   19 Human–Computer Interaction and Human-Centered AI
+#   20 AI Infrastructure and Systems Engineering
+#   21 AI Evaluation, Reliability and Safety
+#   22 AI Ethics, Law, Governance and Society
+#   23 Applied AI and Domain Intelligence
+#   24 Research Frontiers, History and Future Directions
+
+metadata:
+  corpus: AIIS
+  version: "0.1"
+  created: 2026-11-29
+  author_agent: agent-support-collections
+  entity_id_scheme: "ENT-<slug>"
+
+entities:
+
+  # ---------------- Division 15 — Information Organization ----------------
+  - id: ENT-rdf
+    name: RDF
+    type: Standard
+    division: "15"
+    aliases: [Resource Description Framework]
+    description: W3C standard for graph-based knowledge representation using subject-predicate-object triples; foundation of the Semantic Web and linked data.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-rdfs
+    name: RDFS
+    type: Standard
+    division: "15"
+    aliases: [RDF Schema]
+    description: Lightweight vocabulary description language for RDF providing classes, properties, and basic inference; the pragmatic middle layer below OWL.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-owl
+    name: OWL
+    type: Standard
+    division: "15"
+    aliases: [Web Ontology Language]
+    description: W3C ontology language built on RDF/RDFS with description-logic semantics (OWL 2, 2012); supports rich classes, restrictions, and automated reasoning.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-sparql
+    name: SPARQL
+    type: Protocol
+    division: "15"
+    aliases: [SPARQL 1.1]
+    description: W3C query language and protocol for RDF graphs (SPARQL 1.1, 2013); the standard interface for querying knowledge graphs and linked data endpoints.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-skos
+    name: SKOS
+    type: Standard
+    division: "15"
+    aliases: [Simple Knowledge Organization System]
+    description: W3C standard for representing thesauri, taxonomies, and classification schemes in RDF; bridges library KOS with the Semantic Web.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-dublin-core
+    name: Dublin Core
+    type: Standard
+    division: "15"
+    aliases: [DCMI, Dublin Core Metadata Element Set]
+    description: Simple 15-element metadata standard (1995, DCMI) for resource description; widely used in digital libraries, repositories, and web metadata.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-marc
+    name: MARC21
+    type: Standard
+    division: "15"
+    aliases: [MARC, Machine-Readable Cataloging]
+    description: Library of Congress bibliographic record format; dominant cataloging exchange format for libraries worldwide since the 1960s.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-frbr
+    name: FRBR
+    type: Standard
+    division: "15"
+    aliases: [Functional Requirements for Bibliographic Records, IFLA FRBR]
+    description: IFLA conceptual model (1998) distinguishing Work, Expression, Manifestation, Item; reshaped modern cataloging theory and RDA.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-rda
+    name: RDA
+    type: Standard
+    division: "15"
+    aliases: [Resource Description and Access]
+    description: Cataloging standard (2010, successor to AACR2) implementing FRBR entities and relationships; current basis for library cataloging.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-ddc
+    name: Dewey Decimal Classification
+    type: Standard
+    division: "15"
+    aliases: [DDC]
+    description: Enumerative decimal library classification system (OCLC); among the most widely used subject classification schemes globally.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-lcc
+    name: Library of Congress Classification
+    type: Standard
+    division: "15"
+    aliases: [LCC]
+    description: Enumerative classification used primarily by the Library of Congress and large research libraries; alternative to DDC for detailed shelf organization.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-udc
+    name: Universal Decimal Classification
+    type: Standard
+    division: "15"
+    aliases: [UDC]
+    description: Faceted derivative of Dewey developed for international documentation; historically important in information science and still used in libraries.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-schema-org
+    name: schema.org
+    type: Standard
+    division: "15"
+    aliases: [schema.org vocabulary]
+    description: Shared vocabulary for structured web data maintained by Google, Microsoft, Yahoo, Yandex (2011–); embedded in pages as JSON-LD/microdata and consumed by search engines.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-linked-open-data
+    name: Linked Open Data
+    type: Concept
+    division: "15"
+    aliases: [LOD, linked data]
+    description: Practice of publishing structured data as interlinked RDF datasets on the web using URIs; operationalizes Berners-Lee's linked-data principles.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-controlled-vocabulary
+    name: Controlled Vocabulary
+    type: Concept
+    division: "15"
+    aliases: [authority file, subject headings, thesaurus]
+    description: Curated set of preferred terms controlling synonyms and variants; ancestor of modern knowledge organization and metadata quality.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-faceted-classification
+    name: Faceted Classification
+    type: Theory
+    division: "15"
+    aliases: [faceted classification, colon classification]
+    description: Classification by combining independent facets (Ranganathan's PMEST tradition); more flexible than enumerative schemes for complex subjects.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 16 — IR & Search ----------------
+  - id: ENT-bm25
+    name: BM25
+    type: Algorithm
+    division: "16"
+    aliases: [Okapi BM25, BM25F]
+    description: Probabilistic bag-of-words ranking function (Robertson & Walker 1994; Robertson et al. 2009); remarkably durable — still a core baseline and production component in search engines.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-tf-idf
+    name: TF-IDF
+    type: Algorithm
+    division: "16"
+    aliases: [term frequency-inverse document frequency, vector space model weighting]
+    description: Classic weighting scheme (tf × idf) for bag-of-words retrieval, rooted in the vector space model (Salton; Sparck Jones 1972 idf); historically dominant before BM25.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-inverted-index
+    name: Inverted Index
+    type: Architecture
+    division: "16"
+    aliases: [posting list index]
+    description: Core IR data structure mapping terms to document postings; enables efficient keyword retrieval at web scale.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-dense-retrieval
+    name: Dense Retrieval
+    type: Method
+    division: "16"
+    aliases: [neural retrieval, embedding-based retrieval, bi-encoder retrieval]
+    description: Retrieval using learned dense representations and approximate nearest-neighbor search; complements sparse lexical methods in hybrid systems.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-ann-index
+    name: Approximate Nearest Neighbor Index
+    type: Architecture
+    division: "16"
+    aliases: [ANN index, vector index, HNSW, IVF, FAISS index]
+    description: Index structures (HNSW, IVF, product quantization, FAISS) enabling scalable similarity search over embedding vectors.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-pagerank
+    name: PageRank
+    type: Algorithm
+    division: "16"
+    aliases: [PageRank algorithm]
+    description: Link-analysis ranking algorithm modeling web navigation as a Markov chain (Brin & Page 1998); foundational to early Google and still influential in graph ranking.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-search-engine
+    name: Web Search Engine
+    type: System
+    division: "16"
+    aliases: [search engine, web search]
+    description: Large-scale system for crawling, indexing, ranking, and presenting web information; exemplified by Google, Bing, and domain-specific engines.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-trec
+    name: TREC
+    type: Benchmark
+    division: "16"
+    aliases: [Text REtrieval Conference]
+    description: Long-running IR evaluation initiative (NIST, since 1992) providing shared tasks and qrels; cornerstone of IR evaluation methodology.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-ndcg
+    name: NDCG
+    type: Method
+    division: "16"
+    aliases: [Normalized Discounted Cumulative Gain]
+    description: Rank-sensitive IR evaluation metric accounting for graded relevance and position discounting (Järvelin & Kekäläinen 2002); standard in ranking evaluation.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-conversational-search
+    name: Conversational Search
+    type: Method
+    division: "16"
+    aliases: [conversational information seeking, dialogue-based search]
+    description: Information seeking through multi-turn dialogue; intersects IR, dialogue systems, and generative QA.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 17 — Databases / Info Systems ----------------
+  - id: ENT-relational-model
+    name: Relational Model
+    type: Theory
+    division: "17"
+    aliases: [relational database model, Codd's model]
+    description: Data model organizing information in relations (tables) with declarative query semantics (Codd 1970); foundation of modern databases.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-sql
+    name: SQL
+    type: Protocol
+    division: "17"
+    aliases: [Structured Query Language]
+    description: Declarative language for defining, querying, and manipulating relational databases (SQL-92 standardized); the dominant data interface.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-vector-database
+    name: Vector Database
+    type: System
+    division: "17"
+    aliases: [vector store, embedding database]
+    description: Database optimized for storing and approximately searching high-dimensional vectors; core infrastructure for RAG and semantic search (FAISS, Milvus, Pinecone, pgvector, etc.).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-knowledge-graph-db
+    name: Graph Database
+    type: System
+    division: "17"
+    aliases: [graph database, RDF store, triplestore]
+    description: Database optimized for graph-structured data and traversal; includes RDF triplestores and property-graph systems (Neo4j, RDF stores).
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 18 — KM / Digital Libraries ----------------
+  - id: ENT-digital-library
+    name: Digital Library
+    type: Concept
+    division: "18"
+    aliases: [DL, electronic library]
+    description: Curated collection of digital information with services for access, preservation, and discovery; extends library science to networked environments.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-institutional-repository
+    name: Institutional Repository
+    type: System
+    division: "18"
+    aliases: [IR, university repository]
+    description: Digital archive preserving and disseminating an institution's scholarly output; key infrastructure for open access.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-preprint-server
+    name: Preprint Server
+    type: System
+    division: "18"
+    aliases: [arXiv, bioRxiv, SSRN]
+    description: Repository for sharing research manuscripts prior to peer review; arXiv (1991) transformed scholarly communication speed in physics, CS, and beyond.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-wikipedia
+    name: Wikipedia
+    type: Dataset
+    division: "18"
+    aliases: [Wikipedia encyclopedia]
+    description: Crowdsourced multilingual encyclopedia; simultaneously a major public knowledge resource and the largest corpus feeding foundation-model training data.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-wikidata
+    name: Wikidata
+    type: System
+    division: "18"
+    aliases: [Wikidata knowledge base]
+    description: Collaborative, multilingual, structured knowledge base (Wikimedia, launched 2012); provides machine-readable facts used across Wikimedia and by external applications.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-oa-model
+    name: Open Access Model
+    type: Concept
+    division: "18"
+    aliases: [OA, open access publishing]
+    description: Movement and models making scholarly literature freely available; spans green (repositories) and gold/hybrid (publisher) routes.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-information-behavior
+    name: Information Behavior
+    type: Concept
+    division: "18"
+    aliases: [information seeking behavior, ISB]
+    description: Study of how people need, seek, use, and share information; bridges library science, HCI, and cognitive science.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 19 — HCI ----------------
+  - id: ENT-usability
+    name: Usability
+    type: Concept
+    division: "19"
+    aliases: [usability engineering, user-centered design]
+    description: Extent to which a system can be used effectively, efficiently, and satisfactorily; foundational HCI construct (ISO 9241) applied to AI systems as well.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-explainable-ai
+    name: Explainable AI
+    type: Method
+    division: "19"
+    aliases: [XAI, interpretable AI]
+    description: Methods and interfaces making AI decisions understandable to users and stakeholders; effectiveness depends on audience and task — contested as a complete solution to accountability.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-human-ai-collaboration
+    name: Human-AI Collaboration
+    type: Concept
+    division: "19"
+    aliases: [human-AI teaming, mixed-initiative systems]
+    description: Design paradigm where humans and AI share tasks with complementary strengths; evidence shows gains are task-dependent and can fail under automation bias.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 20 — AI Infrastructure ----------------
+  - id: ENT-mlops
+    name: MLOps
+    type: Method
+    division: "20"
+    aliases: [MLOps lifecycle, LLMOps]
+    description: Engineering discipline for reliably building, deploying, monitoring, and maintaining ML systems; extends DevOps practices to model pipelines.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-gpu-cluster
+    name: GPU/Accelerator Cluster
+    type: System
+    division: "20"
+    aliases: [AI accelerator infrastructure, TPU cluster]
+    description: Hardware infrastructure (GPUs, TPUs, and interconnects) enabling large-scale model training and inference; central bottleneck in foundation-model economics.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-inference-optimization
+    name: Inference Optimization
+    type: Method
+    division: "20"
+    aliases: [model serving optimization, quantization, distillation, speculative decoding]
+    description: Techniques (quantization, pruning, distillation, KV caching, speculative decoding, batching) reducing cost and latency of model inference.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 21 — Evaluation / Safety ----------------
+  - id: ENT-glue
+    name: GLUE
+    type: Benchmark
+    division: "21"
+    aliases: [General Language Understanding Evaluation]
+    description: Multi-task NLP benchmark (Wang et al. 2018) that drove rapid progress in transfer learning; largely saturated and being superseded by broader benchmarks.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-mmlu
+    name: MMLU
+    type: Benchmark
+    division: "21"
+    aliases: [Massive Multitask Language Understanding]
+    description: Academic multiple-choice benchmark across 57 subjects (Hendrycks et al. 2021); widely reported for LLM comparison though now saturated by frontier models and subject to contamination concerns.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-model-evaluation
+    name: Model Evaluation
+    type: Concept
+    division: "21"
+    aliases: [LLM evaluation, AI benchmarking]
+    description: Science of measuring model capability, reliability, and safety; includes benchmarks, human eval, red teaming, and continuous monitoring. Benchmark validity remains contested.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-alignment
+    name: AI Alignment
+    type: Concept
+    division: "21"
+    aliases: [value alignment, specification gaming]
+    description: Effort to ensure AI systems pursue intended objectives; includes RLHF, constitutional methods, and research on specification gaming and deceptive alignment.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-red-teaming
+    name: Red Teaming
+    type: Method
+    division: "21"
+    aliases: [adversarial evaluation, AI red teaming]
+    description: Adversarial testing of AI systems for safety, security, and failure modes; standard practice in frontier-model deployment.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 22 — Ethics / Law / Governance ----------------
+  - id: ENT-nist-ai-rmf
+    name: NIST AI Risk Management Framework
+    type: Standard
+    division: "22"
+    aliases: [NIST AI RMF, AI RMF 1.0]
+    description: Voluntary framework (NIST, 2023) for governing, mapping, measuring, and managing AI risks across organizations; increasingly referenced in regulation and procurement.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-eu-ai-act
+    name: EU AI Act
+    type: Regulation
+    division: "22"
+    aliases: [AI Act, Regulation (EU) 2024/1689]
+    description: Comprehensive EU regulation (entered into force 2024) establishing risk-tiered obligations for AI systems; first major horizontal AI law, phased implementation through 2026+.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-gdpr
+    name: GDPR
+    type: Regulation
+    division: "22"
+    aliases: [General Data Protection Regulation]
+    description: EU data protection regulation (2018) governing personal data processing; directly constrains AI training data, profiling, and automated decisions.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-ai-governance
+    name: AI Governance
+    type: Concept
+    division: "22"
+    aliases: [algorithmic governance, AI assurance]
+    description: Institutional arrangements for oversight, accountability, risk management, and compliance of AI systems; spans organizational, sectoral, and national levels.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-algorithmic-fairness
+    name: Algorithmic Fairness
+    type: Concept
+    division: "22"
+    aliases: [algorithmic bias, fairness metrics, disparate impact]
+    description: Study and mitigation of discriminatory outcomes from algorithmic systems; formal fairness criteria often conflict with each other and with accuracy.
+    evidence: [ESTABLISHED, CONTESTED]
+
+  - id: ENT-personal-data
+    name: Personal Data
+    type: Concept
+    division: "22"
+    aliases: [personally identifiable information, PII]
+    description: Data relating to an identified or identifiable person; central object of privacy law (GDPR, CCPA) and AI data governance.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 23 — Applied AI ----------------
+  - id: ENT-recommendation-system
+    name: Recommender System
+    type: Architecture
+    division: "23"
+    aliases: [recommender, recommendation engine, RecSys]
+    description: "System predicting user preferences to rank items; canonical examples: Netflix, Amazon, Spotify. Combines collaborative filtering, content features, and ranking models."
+    evidence: [ESTABLISHED]
+
+  - id: ENT-predictive-maintenance
+    name: Predictive Maintenance
+    type: Application
+    division: "23"
+    aliases: [PdM, condition-based maintenance, prognostics and health management]
+    description: AI-driven anticipation of equipment failure from sensor data; deployed in aviation, manufacturing, and energy with documented ROI case studies.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-fraud-detection
+    name: Fraud Detection
+    type: Application
+    division: "23"
+    aliases: [financial fraud detection, payment fraud]
+    description: Real-time identification of fraudulent transactions/behavior; combines rules, anomaly detection, and graph ML in production financial systems.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-content-moderation
+    name: Content Moderation
+    type: Application
+    division: "23"
+    aliases: [trust and safety automation, automated moderation]
+    description: Automated detection and enforcement of policy violations at platform scale (hate speech, CSAM, misinformation, violence); high-stakes ML application with documented error-rate tradeoffs.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-medical-imaging-ai
+    name: Medical Imaging AI
+    type: Application
+    division: "23"
+    aliases: [radiology AI, diagnostic imaging AI]
+    description: AI for analyzing medical images (retinopathy screening, radiology, pathology); FDA-cleared devices exist but real-world generalization and workflow integration remain challenging.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-autonomous-vehicle
+    name: Autonomous Vehicle
+    type: System
+    division: "23"
+    aliases: [self-driving car, AV, automated driving]
+    description: Vehicle navigating without continuous human control; combines perception, prediction, planning, and control. Deployment remains geographically constrained; safety validation is an open problem.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 24 — Frontiers ----------------
+  - id: ENT-agi-debate
+    name: AGI Debate
+    type: Problem
+    division: "24"
+    aliases: [artificial general intelligence debate, AGI timelines]
+    description: Dispute over whether current trajectories lead to human-level general AI and on what timescale; definitions of "general" intelligence are themselves contested.
+    evidence: [CONTESTED]
+
+  - id: ENT-continuous-learning
+    name: Continual Learning
+    type: Method
+    division: "24"
+    aliases: [lifelong learning, incremental learning, catastrophic forgetting]
+    description: Learning that accumulates knowledge over time without catastrophic forgetting; remains unsolved for large models and a stated goal for next-generation systems.
+    evidence: [EMERGING]
+
+  - id: ENT-world-models-frontier
+    name: Learned World Models for Planning
+    type: Concept
+    division: "24"
+    aliases: [Dreamer-style world models, JEPA]
+    description: Research direction training agents on learned simulators of environment dynamics; demonstrated in games and robotics sim2real, open for real-world generality.
+    evidence: [EMERGING]
+
+  # ---------------- Cross-cutting institutions ----------------
+  - id: ENT-openai
+    name: OpenAI
+    type: Institution
+    division: "06"
+    aliases: []
+    description: AI research company (founded 2015); developer of the GPT family, ChatGPT, DALL·E, and Sora; notable for both research releases and commercial deployment.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-deepmind
+    name: DeepMind
+    type: Institution
+    division: "10"
+    aliases: [Google DeepMind]
+    description: AI research lab (founded 2010, acquired by Google 2014); known for AlphaGo/AlphaZero, AlphaFold, and reinforcement-learning research.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-google
+    name: Google
+    type: Institution
+    division: "16"
+    aliases: [Alphabet/Google research]
+    description: Technology company whose search ranking (PageRank onward) and deployment of BERT, Gemini, and PaLM shaped both IR and foundation-model practice.
+    evidence: [ESTABLISHED]

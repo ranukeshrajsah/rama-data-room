@@ -1,0 +1,67 @@
+{
+ "record_id": "PHYS-CS-MAIN-SMALL_WORLD",
+ "record_type": "chart.series",
+ "series_name": "Average path length: small-world vs lattice",
+ "x_label": "n (nodes)",
+ "y_label": "L (log)",
+ "series": [
+  {
+   "series": "small-world",
+   "points": [
+    [
+     10.0,
+     1.660964
+    ],
+    [
+     20.0,
+     2.160964
+    ],
+    [
+     50.0,
+     2.821928
+    ],
+    [
+     100.0,
+     3.321928
+    ],
+    [
+     200.0,
+     3.821928
+    ]
+   ]
+  },
+  {
+   "series": "lattice",
+   "points": [
+    [
+     10.0,
+     1.581139
+    ],
+    [
+     20.0,
+     2.236068
+    ],
+    [
+     50.0,
+     3.535534
+    ],
+    [
+     100.0,
+     5.0
+    ],
+    [
+     200.0,
+     7.071068
+    ]
+   ]
+  }
+ ],
+ "topic": "cs_main",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "log n vs √n scaling"
+}

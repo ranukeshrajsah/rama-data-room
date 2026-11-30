@@ -1,0 +1,339 @@
+{
+ "record_id": "PHYS-ASTRONOMY-AS-ASSET-INDEX",
+ "record_type": "corpus.asset_index",
+ "domain": "astronomy_astrophysics_main",
+ "asset_count": 12,
+ "assets": [
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-DARK_ENERGY",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/dark_energy.png",
+   "asset_kind": "plot",
+   "caption": "Dark-energy equation of state w(z) (ΛCDM baseline w=−1)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Dark-energy equation of state w(z) (ΛCDM baseline w=−1)",
+   "ocr_text": "deviations probe quintessence",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "dark energy",
+    "equation of state",
+    "quintessence",
+    "lambda"
+   ],
+   "source_formula_or_dataset": "deviations probe quintessence",
+   "linked_md_files": [
+    "03_HISTORY_AND_PHILOSOPHY/discovery_of_galaxies_expanding_universe.md",
+    "13_STELLAR_ASTROPHYSICS/white_dwarfs.md",
+    "25_TRANSIENT_ASTRONOMY/optical_transient_surveys.md",
+    "25_TRANSIENT_ASTRONOMY/README.md",
+    "07_OBSERVATIONAL_ASTRONOMY/optical_astronomy.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-GW_CHIRP",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/gw_chirp.png",
+   "asset_kind": "plot",
+   "caption": "GW chirp waveform h(t) — inspiral to merger",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "GW chirp waveform h(t) — inspiral to merger",
+   "ocr_text": "quadrupole-order chirp, f:35→250 Hz",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "gravitational wave",
+    "ligo",
+    "chirp",
+    "merger"
+   ],
+   "source_formula_or_dataset": "quadrupole-order chirp, f:35→250 Hz",
+   "linked_md_files": [
+    "03_HISTORY_AND_PHILOSOPHY/kepler_planetary_motion.md",
+    "27_ASTROBIOLOGY/474_exobiology.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-HAWKING",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/hawking.png",
+   "asset_kind": "plot",
+   "caption": "Hawking temperature vs mass",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Hawking temperature vs mass",
+   "ocr_text": "log–log; solar-mass BH ~6×10⁻⁸ K",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "black hole",
+    "hawking",
+    "horizon",
+    "singularity"
+   ],
+   "source_formula_or_dataset": "log–log; solar-mass BH ~6×10⁻⁸ K",
+   "linked_md_files": [
+    "03_HISTORY_AND_PHILOSOPHY/newtonian_celestial_mechanics.md",
+    "27_ASTROBIOLOGY/461_scientific_foundations_of_astrobiology.md",
+    "07_OBSERVATIONAL_ASTRONOMY/millimeter_submillimeter_astronomy.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-HR_DIAGRAM",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/hr_diagram.png",
+   "asset_kind": "plot",
+   "caption": "Main-sequence mass–luminosity & Teff trends",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Main-sequence mass–luminosity & Teff trends",
+   "ocr_text": "empirical scalings, solar units",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "hr diagram",
+    "main sequence",
+    "stellar",
+    "luminosity"
+   ],
+   "source_formula_or_dataset": "empirical scalings, solar units",
+   "linked_md_files": [],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-KEPLER_ORBIT",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/kepler_orbit.png",
+   "asset_kind": "plot",
+   "caption": "Kepler orbit e=0.6, a=1.0 AU — vis-viva dynamics",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Kepler orbit e=0.6, a=1.0 AU — vis-viva dynamics",
+   "ocr_text": "E−e·sinE=M solved by Newton iteration",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "orbit",
+    "kepler",
+    "planet",
+    "gravity"
+   ],
+   "source_formula_or_dataset": "E−e·sinE=M solved by Newton iteration",
+   "linked_md_files": [
+    "03_HISTORY_AND_PHILOSOPHY/ancient_indian_astronomy.md",
+    "03_HISTORY_AND_PHILOSOPHY/README.md",
+    "13_STELLAR_ASTROPHYSICS/red_giants.md",
+    "13_STELLAR_ASTROPHYSICS/README.md",
+    "27_ASTROBIOLOGY/470_atmospheric_biosignatures.md",
+    "27_ASTROBIOLOGY/README.md",
+    "25_TRANSIENT_ASTRONOMY/synchrotron_sources.md",
+    "01_CORPUS_ARCHITECTURE/TAXONOMY_MAP.md",
+    "35_MISSION_ARCHIVE/README.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-PHOTON_COUNTS",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/photon_counts.png",
+   "asset_kind": "plot",
+   "caption": "Photon counts per 50 ms bin (Poisson λ=8)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Photon counts per 50 ms bin (Poisson λ=8)",
+   "ocr_text": "⟨N⟩=λt; σ=√(λt)",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "photon",
+    "detector",
+    "count",
+    "telescope"
+   ],
+   "source_formula_or_dataset": "⟨N⟩=λt; σ=√(λt)",
+   "linked_md_files": [],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-PRECESSION",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/precession.png",
+   "asset_kind": "plot",
+   "caption": "Schwarzschild orbit precession (Mercury-like, exaggerated)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Schwarzschild orbit precession (Mercury-like, exaggerated)",
+   "ocr_text": "Δω=6πGM/c²a(1−e²) per orbit; shown ×10⁴",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "precession",
+    "mercury",
+    "relativity",
+    "orbit"
+   ],
+   "source_formula_or_dataset": "Δω=6πGM/c²a(1−e²) per orbit; shown ×10⁴",
+   "linked_md_files": [
+    "35_MISSION_ARCHIVE/README.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-ROTATION_CURVE",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/rotation_curve.png",
+   "asset_kind": "plot",
+   "caption": "Galaxy rotation curve: Keplerian decline vs observed flat",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Galaxy rotation curve: Keplerian decline vs observed flat",
+   "ocr_text": "flat curve → dark matter halo",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "galaxy",
+    "rotation",
+    "dark matter",
+    "halo"
+   ],
+   "source_formula_or_dataset": "flat curve → dark matter halo",
+   "linked_md_files": [],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-SCALE_FACTOR",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/scale_factor.png",
+   "asset_kind": "plot",
+   "caption": "Scale factor a(t) — matter+Λ CDM",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Scale factor a(t) — matter+Λ CDM",
+   "ocr_text": "Ωm=0.3, ΩΛ=0.7, H0=70",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "cosmolog",
+    "expansion",
+    "hubble",
+    "cmb"
+   ],
+   "source_formula_or_dataset": "Ωm=0.3, ΩΛ=0.7, H0=70",
+   "linked_md_files": [
+    "35_MISSION_ARCHIVE/missions.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-STELLAR_EVOLUTION",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/stellar_evolution.png",
+   "asset_kind": "plot",
+   "caption": "Solar-like stellar evolution track (Teff vs L, schematic-real)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Solar-like stellar evolution track (Teff vs L, schematic-real)",
+   "ocr_text": "main sequence → RGB → He flash",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "stellar evolution",
+    "red giant",
+    "main sequence",
+    "life cycle"
+   ],
+   "source_formula_or_dataset": "main sequence → RGB → He flash",
+   "linked_md_files": [
+    "03_HISTORY_AND_PHILOSOPHY/discovery_of_galaxies_expanding_universe.md",
+    "27_ASTROBIOLOGY/464_habitable_environments.md",
+    "25_TRANSIENT_ASTRONOMY/pulsar_astronomy.md",
+    "07_OBSERVATIONAL_ASTRONOMY/millimeter_submillimeter_astronomy.md",
+    "30_COMPUTATIONAL_ASTROPHYSICS/computational_relativity.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-STELLAR_SPECTRA",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/stellar_spectra.png",
+   "asset_kind": "plot",
+   "caption": "Planck blackbody spectra B_ν(T)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Planck blackbody spectra B_ν(T)",
+   "ocr_text": "B_ν=2hν³/c²·1/(e^{hν/kT}−1)",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "star",
+    "spectrum",
+    "blackbody",
+    "temperature"
+   ],
+   "source_formula_or_dataset": "B_ν=2hν³/c²·1/(e^{hν/kT}−1)",
+   "linked_md_files": [
+    "03_HISTORY_AND_PHILOSOPHY/ancient_indian_astronomy.md",
+    "03_HISTORY_AND_PHILOSOPHY/README.md",
+    "13_STELLAR_ASTROPHYSICS/red_giants.md",
+    "13_STELLAR_ASTROPHYSICS/README.md",
+    "27_ASTROBIOLOGY/470_atmospheric_biosignatures.md",
+    "27_ASTROBIOLOGY/README.md",
+    "25_TRANSIENT_ASTRONOMY/synchrotron_sources.md",
+    "01_CORPUS_ARCHITECTURE/TAXONOMY_MAP.md",
+    "35_MISSION_ARCHIVE/missions.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-ASTRONOMY-AS-TRANSIT",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/transit.png",
+   "asset_kind": "plot",
+   "caption": "Exoplanet transit light curve (depth≈1.2%, ingress/egress)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Exoplanet transit light curve (depth≈1.2%, ingress/egress)",
+   "ocr_text": "R_p/R_*≈0.11 → depth≈1.2%",
+   "related_records": [],
+   "topic": "astronomy_astrophysics_main",
+   "concept_tags": [
+    "exoplanet",
+    "transit",
+    "light curve",
+    "planet"
+   ],
+   "source_formula_or_dataset": "R_p/R_*≈0.11 → depth≈1.2%",
+   "linked_md_files": [],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  }
+ ]
+}

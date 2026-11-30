@@ -1,0 +1,33 @@
+# Ingest exclusion list for complete_fields corpus
+# Patterns (gitignore-style) to exclude from Rama AI ingestion/indexing.
+# Non-content noise and tool caches only — no corpus documents are excluded.
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Python caches / build artifacts
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# VCS / editor / OS noise
+.git/
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+*.swp
+*~
+
+# Hidden helper dirs that are not corpus content
+earth_science/.hidden/
+
+# Tag/marker sidecar files used by corpus tooling, not content
+**/TAG

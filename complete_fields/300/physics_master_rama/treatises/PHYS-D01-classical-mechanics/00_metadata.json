@@ -1,0 +1,75 @@
+{
+  "document_id": "PHYS-D01",
+  "department": "I — Foundations of Physics",
+  "domain": "Classical Mechanics",
+  "domain_number": 1,
+  "slug": "classical-mechanics",
+  "version": "1.7",
+  "status": "complete_audited",
+  "target_words": 75000,
+  "actual_words": 60273,
+  "word_count_verified": "2026-11-24 via wc -w: Inst-01–13 = 54,995 words; ERRATA-01 = 5,278 words; cumulative total 60,273 (includes LaTeX/markdown tokens)",
+  "installments": [
+    "PHYS-D01-Inst-01.md", "PHYS-D01-Inst-02.md", "PHYS-D01-Inst-03.md",
+    "PHYS-D01-Inst-04.md", "PHYS-D01-Inst-05.md", "PHYS-D01-Inst-06.md",
+    "PHYS-D01-Inst-07.md", "PHYS-D01-Inst-08.md", "PHYS-D01-Inst-09.md",
+    "PHYS-D01-Inst-10.md", "PHYS-D01-Inst-11.md", "PHYS-D01-Inst-12.md",
+    "PHYS-D01-Inst-13.md", "PHYS-D01-ERRATA-01.md"
+  ],
+  "installments_pending": [],
+  "parts_completed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+  "parts_pending": [],
+  "parts_note": "All parts exist; Parts 3–6 depth shortfall waived per ERR-05/ERRATA-01 §4 (scope-and-length waiver recorded)",
+  "sections_completed": [
+    "Part 1 (all)", "Part 2 §§2.1–2.11", "Part 3 (all)", "Part 4 (all)",
+    "Part 5 (all)", "Part 6 (all)", "Part 7 §§7.1–7.12", "Part 8 (all)",
+    "Part 9 (all)", "Part 10 (all)", "Part 11 (all)", "Part 12 (all)",
+    "Part 13 (all)", "Part 14 (all)", "Part 15 (all)", "ERRATA-01 (all, F1–F28 dispositioned)"
+  ],
+  "equations": [
+    "Newton's three laws", "F = Gm1m2/r^2 + shell theorems",
+    "conservation theorems (P, L, E, CM)", "Lagrange equations",
+    "Hamilton equations", "Euler rigid-body equations", "V_eff central force",
+    "Tsiolkovsky rocket equation", "Rutherford dσ/dΩ",
+    "elastic/inelastic collision formulas", "projectile equations",
+    "damped oscillator classification", "action-angle variables (intro)",
+    "Euler-Lagrange equation", "rotating-frame derivative"
+  ],
+  "concepts": [
+    "inertial frame", "three masses / equivalence principle", "force taxonomy",
+    "momentum/energy/angular momentum", "center of mass", "SHM/oscillations",
+    "5 mechanics frameworks", "integrability", "model hierarchy",
+    "correspondence limits", "impulse vs work", "effective potential",
+    "scattering cross-section", "KAM theorem", "Noether theorem",
+    "Hamilton-Jacobi equation", "post-Newtonian mechanics", "Mercury precession"
+  ],
+  "scientists": [
+    "Archimedes", "Buridan", "Oresme", "Copernicus", "Kepler", "Galileo",
+    "Descartes", "Gassendi", "Newton", "Huygens", "Leibniz", "Euler",
+    "d'Alembert", "Lagrange", "Hamilton", "Jacobi", "Poisson", "Coriolis",
+    "Foucault", "Helmholtz", "Mayer", "Joule", "Mach", "Hertz", "Poincaré",
+    "Noether", "Lorenz", "Chenciner", "Montgomery", "Hill", "Euler (three-body)"
+  ],
+  "experiments": [
+    "Galileo inclined plane", "Kepler/Tycho data", "Newton lunar test",
+    "Cavendish 1798", "Foucault pendulum 1851", "Eötvös torsion balance",
+    "MICROSCOPE 2017/2022", "Lunar Laser Ranging", "DART 2022"
+  ],
+  "references": "plan/BIBLIOGRAPHY.md (45 entries)",
+  "related_domains": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16, 17, 20, 31, 35, 42, 49],
+  "open_problems": [
+    "G measurement discrepancy", "equivalence principle precision tests",
+    "three-body problem", "quantum-classical boundary", "Mach's principle",
+    "arrow of time", "dark matter / modified gravity", "extreme-scale Newton tests",
+    "KAM/Arnold diffusion frontiers"
+  ],
+  "known_limitations": [
+    "Parts 3–6 delivered at ~40–55% of TOC word allocation; scope-and-length waiver recorded in ERRATA-01 ERR-05 (instalment supplement Inst-13 carries the graduate-level content under .S numbering)",
+    "Total length 60,273 words incl. errata = ~80% of 75,000 target; waiver covers the residual shortfall",
+    "Prior installments are not edited in place; ERRATA-01 supersedes them wherever they conflict",
+    "Inst-03..06 word-count headers corrected 2026-11-24",
+    "Installments 07-12 produced by subagents; spot verification done on 07-11"
+  ],
+  "last_revised": "2026-11-24",
+  "research_cutoff": "2026-11-24"
+}

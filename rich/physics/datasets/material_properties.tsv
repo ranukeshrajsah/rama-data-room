@@ -1,0 +1,9 @@
+record_id	record_type	topic	subtopic	tags	confidence	source_ref	material	class	density_kg_m3	specific_heat_J_kgK	thermal_conductivity_W_mK	electrical_resistivity_ohm_m	poisson_ratio	note
+PHYS-DS-MAT-001	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	copper	metal	8960	385	401	2.0	0.385	annealed
+PHYS-DS-MAT-002	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	aluminium_6061	metal	2700	896	167	9.0	0.33	T6 temper
+PHYS-DS-MAT-003	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	steel_1018	metal	7870	486	205	12.0	0.29	mild steel
+PHYS-DS-MAT-004	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	soda_lime_glass	insulator	2500	840	72	9.0	0.23	window glass
+PHYS-DS-MAT-005	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	nylon_6_6	polymer	1140	1700	0.25	80.0	0.39	dry
+PHYS-DS-MAT-006	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	fused_silica	insulator	2203	740	0.014	0.55	0.17	UV grade
+PHYS-DS-MAT-007	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	concrete	composite	2400	880	1.7	12.0	0.2	normal weight
+PHYS-DS-MAT-008	physics.material_property	materials	basic_properties	material;reference	0.9	standard handbooks	diamond	insulator	3515	502	2200	0.1	0.07	natural, type Ia

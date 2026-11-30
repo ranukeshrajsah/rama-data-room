@@ -1,0 +1,43 @@
+{
+  "record_id": "PHYS-TR-SUMMARY-001",
+  "record_type": "transcript.extraction_target",
+  "session_id": "PHYS-TR-SESSION-001",
+  "source_files": [
+    "transcripts/lab_session_2026-11-20.jsonl",
+    "transcripts/lab_session_2026-11-20.tsv",
+    "transcripts/lab_session_2026-11-20.srt",
+    "transcripts/lab_session_2026-11-20.vtt"
+  ],
+  "title": "Lab session 2026-11-20 — RC calibration, QHO, projectile drag",
+  "summary": "Dr. Okafor and Tech Liu calibrated a series RC circuit (R=1kOhm, C=47uF, tau=47ms nominal, fitted 48.2ms within 2%), reviewed quantum harmonic oscillator level spacing E_n = hbar*omega*(n+1/2) including zero-point energy, and analyzed projectile data showing quadratic-drag range reduction and a shifted optimal launch angle below 45 degrees.",
+  "key_quantities": [
+    {"quantity": "RC time constant", "value": 0.047, "unit": "s", "fitted_value": 0.0482, "deviation_pct": 2.0},
+    {"quantity": "hbar", "value": 1.054571817e-34, "unit": "J s"},
+    {"quantity": "fine_structure_constant_alpha", "value": 7.2973525693e-3, "unit": "dimensionless"},
+    {"quantity": "Wien displacement constant", "value": 2.897e-3, "unit": "m K"},
+    {"quantity": "drag coefficient", "value": 0.001, "unit": "1/m (quadratic model)"},
+    {"quantity": "vacuum projectile range", "value": 254.8, "unit": "m"},
+    {"quantity": "drag projectile range", "value": 214.4, "unit": "m"}
+  ],
+  "action_items": [
+    {"owner": "tech_liu", "action": "Log tau fit residuals from RC calibration run", "due": null},
+    {"owner": "tech_liu", "action": "Re-run projectile simulation with measured drag coefficient", "due": null},
+    {"owner": "dr_okafor", "action": "Update physical constants table to CODATA 2022 values", "due": null}
+  ],
+  "decisions": [
+    "RC calibration accepted (fitted tau within 2% of nominal)",
+    "Vacuum 45-degree launch rule documented as special case, not general law"
+  ],
+  "low_confidence_terms": [
+    {"asr_text": "h-bar", "intended": "hbar", "segment": "PHYS-TR-SEG-0006", "confidence": 0.58},
+    {"asr_text": "V naught", "intended": "V0", "segment": "PHYS-TR-SEG-0004", "confidence": 0.55},
+    {"asr_text": "tau", "asr_alternates": ["tow", "Tao"], "segment": "PHYS-TR-SEG-0002", "confidence": 0.62},
+    {"asr_text": "fine structure", "intended": "fine-structure constant alpha", "segment": "PHYS-TR-SEG-0015", "confidence": 0.66}
+  ],
+  "topic_tags": ["rc_circuit", "quantum_harmonic_oscillator", "projectile_drag", "blackbody", "physical_constants"],
+  "related_records": [
+    "PHYS-DS-CONST-001", "PHYS-DS-CONST-002", "PHYS-DS-CONST-003", "PHYS-DS-CONST-006",
+    "PHYS-DS-SERIES-RC-001", "PHYS-DS-SERIES-QHO-001", "PHYS-DS-SERIES-PROJ-001",
+    "PHYS-ART-EM-001", "PHYS-ART-QM-001", "PHYS-ART-MECH-001"
+  ]
+}

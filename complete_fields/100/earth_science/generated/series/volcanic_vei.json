@@ -1,0 +1,58 @@
+{
+ "record_id": "PHYS-EARTH-SCIENC-VOLCANIC_VEI",
+ "record_type": "chart.series",
+ "series_name": "Volcanic explosivity index frequency (log counts)",
+ "x_label": "VEI",
+ "y_label": "events/yr (log)",
+ "series": [
+  {
+   "series": "freq",
+   "points": [
+    [
+     0.0,
+     3.0
+    ],
+    [
+     1.0,
+     2.2
+    ],
+    [
+     2.0,
+     1.4
+    ],
+    [
+     3.0,
+     0.6
+    ],
+    [
+     4.0,
+     -0.2
+    ],
+    [
+     5.0,
+     -1.0
+    ],
+    [
+     6.0,
+     -1.8
+    ],
+    [
+     7.0,
+     -2.0
+    ],
+    [
+     8.0,
+     -2.0
+    ]
+   ]
+  }
+ ],
+ "topic": "earth_science",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "each VEI ≈ ×10 energy"
+}

@@ -1,0 +1,116 @@
+path	record_id	kind	title	features	refs_count
+.DS_Store	PHYS-FILE-DS-STORE	file	.DS_Store		0
+README.md	PHYS-FILE-README-MD	doc	Corpus README — conventions and ingestion guide	documentation	1
+articles/astrophysics.md	PHYS-FILE-ARTICLES-ASTROPHYSICS-MD	article	Astrophysics & cosmology notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers;hubble_tension;dark_matter	16
+articles/condensed_matter.md	PHYS-FILE-ARTICLES-CONDENSED-MATTER-MD	article	Condensed matter notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers;bcs;topology	8
+articles/electromagnetism.md	PHYS-FILE-ARTICLES-ELECTROMAGNETISM-MD	article	Electromagnetism notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;citation_anchors;epistemic_markers	10
+articles/fluid_dynamics.md	PHYS-FILE-ARTICLES-FLUID-DYNAMICS-MD	article	Fluid dynamics notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers;navier_stokes;reynolds	5
+articles/measurement_uncertainty.md	PHYS-FILE-ARTICLES-MEASUREMENT-UNCERTAINTY-MD	article	Measurement & uncertainty notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers;GUM;error_propagation	9
+articles/newtonian_mechanics.md	PHYS-FILE-ARTICLES-NEWTONIAN-MECHANICS-MD	article	Newtonian mechanics notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers	11
+articles/nuclear_physics.md	PHYS-FILE-ARTICLES-NUCLEAR-PHYSICS-MD	article	Nuclear & particle physics notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers;binding_energy;standard_model	13
+articles/optics_waves.md	PHYS-FILE-ARTICLES-OPTICS-WAVES-MD	article	Optics & wave phenomena notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;citation_anchors;epistemic_markers;interference;lasers	7
+articles/quantum_mechanics.md	PHYS-FILE-ARTICLES-QUANTUM-MECHANICS-MD	article	Quantum mechanics notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;bra_ket;citation_anchors;epistemic_markers	8
+articles/special_relativity.md	PHYS-FILE-ARTICLES-SPECIAL-RELATIVITY-MD	article	Special & general relativity notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tensor;citation_anchors;epistemic_markers;gps	7
+articles/statistical_mechanics.md	PHYS-FILE-ARTICLES-STATISTICAL-MECHANICS-MD	article	Statistical mechanics notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers;ising;ensembles	6
+articles/streaming_stress.md	PHYS-FILE-ARTICLES-STREAMING-STRESS-MD	article	Streaming stress fixture	streaming;nested_lists;code_fences;latex_edge_cases;tables;unclosed_delimiters;currency_vs_math;citation_battery	31
+articles/thermodynamics.md	PHYS-FILE-ARTICLES-THERMODYNAMICS-MD	article	Thermodynamics notes	markdown;headings;blockquote_callouts;latex_inline;latex_display;tables;citation_anchors;epistemic_markers	6
+assets/.DS_Store	PHYS-FILE-ASSETS-DS-STORE	file	assets/.DS_Store		0
+assets/diagrams/apparatus_flow.svg	PHYS-FILE-ASSETS-DIAGRAMS-APPARATUS-FLOW-SVG	asset	Apparatus signal flow SVG	image;svg;diagram;signal_flow	0
+assets/diagrams/band_structure.svg	PHYS-FILE-ASSETS-DIAGRAMS-BAND-STRUCTURE-SVG	asset	Band structure diagram SVG	image;svg;diagram;semiconductor	0
+assets/diagrams/binding_energy_curve.svg	PHYS-FILE-ASSETS-DIAGRAMS-BINDING-ENERGY-CURVE-SVG	asset	Binding energy curve SVG	image;svg;diagram;nuclear	0
+assets/diagrams/energy_levels.svg	PHYS-FILE-ASSETS-DIAGRAMS-ENERGY-LEVELS-SVG	asset	Energy level diagram SVG	image;svg;diagram;transitions	0
+assets/diagrams/lens_system.svg	PHYS-FILE-ASSETS-DIAGRAMS-LENS-SYSTEM-SVG	asset	Lens ray diagram SVG	image;svg;diagram;optics	0
+assets/diagrams/orbit_diagram.svg	PHYS-FILE-ASSETS-DIAGRAMS-ORBIT-DIAGRAM-SVG	asset	Planetary orbit diagram SVG	image;svg;diagram;orbit	0
+assets/diagrams/rc_circuit.svg	PHYS-FILE-ASSETS-DIAGRAMS-RC-CIRCUIT-SVG	asset	RC circuit schematic SVG	image;svg;schematic;vector	0
+assets/diagrams/solar_system.svg	PHYS-FILE-ASSETS-DIAGRAMS-SOLAR-SYSTEM-SVG	asset	Solar system orbits SVG	image;svg;diagram;planets	0
+assets/diagrams/wave_superposition.svg	PHYS-FILE-ASSETS-DIAGRAMS-WAVE-SUPERPOSITION-SVG	asset	Wave superposition SVG	image;svg;diagram;waves	0
+assets/diagrams/waveguide_modes.svg	PHYS-FILE-ASSETS-DIAGRAMS-WAVEGUIDE-MODES-SVG	asset	Waveguide modes SVG	image;svg;diagram;photonics	0
+assets/images.jsonl	PHYS-FILE-ASSETS-IMAGES-JSONL	asset_index	Asset metadata records	jsonl;image_metadata;ocr;alt_text	61
+assets/plots/absorption_lines.png	PHYS-FILE-ASSETS-PLOTS-ABSORPTION-LINES-PNG	asset	Absorption lines plot PNG	image;png;plot;spectroscopy	0
+assets/plots/blackbody_spectrum.png	PHYS-FILE-ASSETS-PLOTS-BLACKBODY-SPECTRUM-PNG	asset	Blackbody plot PNG	image;png;plot;spectrum	0
+assets/plots/cmb_spectrum.png	PHYS-FILE-ASSETS-PLOTS-CMB-SPECTRUM-PNG	asset	CMB spectrum plot PNG	image;png;plot;cmb	0
+assets/plots/damped_oscillator.png	PHYS-FILE-ASSETS-PLOTS-DAMPED-OSCILLATOR-PNG	asset	DHO plot PNG	image;png;plot;zoom	0
+assets/plots/free_body_diagram.png	PHYS-FILE-ASSETS-PLOTS-FREE-BODY-DIAGRAM-PNG	asset	Free-body diagram PNG	image;png;diagram;forces	0
+assets/plots/hr_diagram.png	PHYS-FILE-ASSETS-PLOTS-HR-DIAGRAM-PNG	asset	HR diagram scatter PNG	image;png;plot;scatter	0
+assets/plots/ising_transition.png	PHYS-FILE-ASSETS-PLOTS-ISING-TRANSITION-PNG	asset	Ising transition plot PNG	image;png;plot;phase_transition	0
+assets/plots/kepler_orbit.png	PHYS-FILE-ASSETS-PLOTS-KEPLER-ORBIT-PNG	asset	Kepler orbit plot PNG	image;png;plot;orbit	0
+assets/plots/lab_readout_scope.png	PHYS-FILE-ASSETS-PLOTS-LAB-READOUT-SCOPE-PNG	asset	Synthetic scope readout PNG	image;png;instrument;ocr	0
+assets/plots/logistic_growth.png	PHYS-FILE-ASSETS-PLOTS-LOGISTIC-GROWTH-PNG	asset	Logistic growth plot PNG	image;png;plot;sigmoid	0
+assets/plots/maxwell_speed.png	PHYS-FILE-ASSETS-PLOTS-MAXWELL-SPEED-PNG	asset	Maxwell speed plot PNG	image;png;plot;distribution	0
+assets/plots/noise_psd.png	PHYS-FILE-ASSETS-PLOTS-NOISE-PSD-PNG	asset	Noise PSD plot PNG	image;png;plot;noise	0
+assets/plots/orbital_decay.png	PHYS-FILE-ASSETS-PLOTS-ORBITAL-DECAY-PNG	asset	Orbital decay plot PNG	image;png;plot;decay	0
+assets/plots/pendulum_phase.png	PHYS-FILE-ASSETS-PLOTS-PENDULUM-PHASE-PNG	asset	Pendulum phase portrait PNG	image;png;plot;phase_portrait	0
+assets/plots/projectile_drag.png	PHYS-FILE-ASSETS-PLOTS-PROJECTILE-DRAG-PNG	asset	Projectile drag plot PNG	image;png;plot;trajectory	0
+assets/plots/qho_levels.png	PHYS-FILE-ASSETS-PLOTS-QHO-LEVELS-PNG	asset	QHO levels bar chart PNG	image;png;plot;bar_chart	0
+assets/plots/rc_step_response.png	PHYS-FILE-ASSETS-PLOTS-RC-STEP-RESPONSE-PNG	asset	RC step plot PNG	image;png;plot;transient	0
+code/blackbody_fit.py	PHYS-FILE-CODE-BLACKBODY-FIT-PY	code	Blackbody temperature fit	python;numpy;fitting;planck;runnable	0
+code/heat_equation_1d.py	PHYS-FILE-CODE-HEAT-EQUATION-1D-PY	code	1-D heat equation solver	python;numpy;pde;diffusion;runnable	0
+code/ising_2d.py	PHYS-FILE-CODE-ISING-2D-PY	code	2-D Ising Monte Carlo	python;numpy;simulation;stat_mech;runnable	0
+code/kepler_orbits.py	PHYS-FILE-CODE-KEPLER-ORBITS-PY	code	Kepler orbit solver	python;simulation;kepler;runnable	1
+code/logistic_map.py	PHYS-FILE-CODE-LOGISTIC-MAP-PY	code	Logistic map chaos demo	python;chaos;bifurcation;runnable	0
+code/nuclear_binding.py	PHYS-FILE-CODE-NUCLEAR-BINDING-PY	code	Semi-empirical mass formula	python;nuclear;binding_energy;runnable	0
+code/pendulum_sim.py	PHYS-FILE-CODE-PENDULUM-SIM-PY	code	Pendulum RK4 sim	python;simulation;rk4;runnable	0
+code/projectile_sim.py	PHYS-FILE-CODE-PROJECTILE-SIM-PY	code	Projectile sim (numpy-free)	python;simulation;runnable	1
+code/wave_equation_1d.py	PHYS-FILE-CODE-WAVE-EQUATION-1D-PY	code	1-D wave equation solver	python;numpy;simulation;pde;runnable	0
+datasets/circuit_measurements.tsv	PHYS-FILE-DATASETS-CIRCUIT-MEASUREMENTS-TSV	dataset	RC bench measurement log (200 rows)	tsv;measurements;time_series	200
+datasets/decay_chains.jsonl	PHYS-FILE-DATASETS-DECAY-CHAINS-JSONL	dataset	Radioactive decay chains/modes	jsonl;nuclear;half_life	8
+datasets/emission_lines.jsonl	PHYS-FILE-DATASETS-EMISSION-LINES-JSONL	dataset	Atomic spectral lines	jsonl;spectroscopy;elements	8
+datasets/energy_level_transitions.json	PHYS-FILE-DATASETS-ENERGY-LEVEL-TRANSITIONS-JSON	dataset	Energy-level transition graph	json;graph;nodes_edges;transitions	1
+datasets/exoplanet_candidates.jsonl	PHYS-FILE-DATASETS-EXOPLANET-CANDIDATES-JSONL	dataset	Exoplanet transit candidates	jsonl;exoplanets;transit;low_snr	5
+datasets/force_freebody_graph.json	PHYS-FILE-DATASETS-FORCE-FREEBODY-GRAPH-JSON	dataset	Free-body force graph	json;graph;nodes_edges;forces	1
+datasets/harmonic_oscillator.tsv	PHYS-FILE-DATASETS-HARMONIC-OSCILLATOR-TSV	dataset	Oscillator parameter sweep	tsv;oscillators;regimes	4
+datasets/material_properties.tsv	PHYS-FILE-DATASETS-MATERIAL-PROPERTIES-TSV	dataset	Material properties table	tsv;schema;materials;sorting	8
+datasets/nuclear_binding_energy.tsv	PHYS-FILE-DATASETS-NUCLEAR-BINDING-ENERGY-TSV	dataset	Nuclear binding energy table	tsv;nuclear;mass_excess;AME	12
+datasets/physical_constants.jsonl	PHYS-FILE-DATASETS-PHYSICAL-CONSTANTS-JSONL	dataset	CODATA physical constants (JSONL)	jsonl;schema;constants;sorting;filtering	10
+datasets/physical_constants.tsv	PHYS-FILE-DATASETS-PHYSICAL-CONSTANTS-TSV	dataset	Physical constants mirror (TSV)	tsv;schema;constants;export	10
+datasets/planetary_bodies.tsv	PHYS-FILE-DATASETS-PLANETARY-BODIES-TSV	dataset	Solar system bodies table	tsv;planets;orbital_elements;sorting	10
+datasets/projectile_trajectories.jsonl	PHYS-FILE-DATASETS-PROJECTILE-TRAJECTORIES-JSONL	dataset	Projectile benchmark rows	jsonl;kinematics;benchmarks	5
+datasets/series/PHYS-DS-SERIES-BB-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-BB-001-JSON	chart_series	Blackbody spectrum multi-series	json;chart;line_plot;grouped_series	1
+datasets/series/PHYS-DS-SERIES-CMB-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-CMB-001-JSON	chart_series	CMB blackbody + foreground	json;chart;line_plot;cmb	1
+datasets/series/PHYS-DS-SERIES-DECAY-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-DECAY-001-JSON	chart_series	Satellite altitude decay	json;chart;line_plot;decay	1
+datasets/series/PHYS-DS-SERIES-DHO-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-DHO-001-JSON	chart_series	Damped oscillator series	json;chart;line_plot;decay	1
+datasets/series/PHYS-DS-SERIES-GROWTH-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-GROWTH-001-JSON	chart_series	Logistic growth curve	json;chart;line_plot;sigmoid	1
+datasets/series/PHYS-DS-SERIES-HR-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-HR-001-JSON	chart_series	HR diagram scatter series	json;chart;scatter;grouped_series	1
+datasets/series/PHYS-DS-SERIES-ISING-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-ISING-001-JSON	chart_series	Ising magnetization curve	json;chart;line_plot;phase_transition	1
+datasets/series/PHYS-DS-SERIES-KEPLER-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-KEPLER-001-JSON	chart_series	Kepler orbit parametric series	json;chart;scatter;orbit	1
+datasets/series/PHYS-DS-SERIES-MB-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-MB-001-JSON	chart_series	Maxwell-Boltzmann speed distribution	json;chart;line_plot;distribution	1
+datasets/series/PHYS-DS-SERIES-NOISE-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-NOISE-001-JSON	chart_series	Instrument noise PSD	json;chart;line_plot;log_log	1
+datasets/series/PHYS-DS-SERIES-PROJ-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-PROJ-001-JSON	chart_series	Projectile drag trajectory series	json;chart;scatter;trajectory	1
+datasets/series/PHYS-DS-SERIES-QHO-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-QHO-001-JSON	chart_series	QHO discrete level series	json;chart;bar_chart;discrete	1
+datasets/series/PHYS-DS-SERIES-RC-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-RC-001-JSON	chart_series	RC step response series	json;chart;line_plot;transient	1
+datasets/series/PHYS-DS-SERIES-SPEC-001.json	PHYS-FILE-DATASETS-SERIES-PHYS-DS-SERIES-SPEC-001-JSON	chart_series	Solar absorption line spectrum	json;chart;line_plot;spectroscopy	1
+datasets/stellar_properties.tsv	PHYS-FILE-DATASETS-STELLAR-PROPERTIES-TSV	dataset	Stellar properties table	tsv;astrophysics;stars;sorting	10
+datasets/uncertainty_budget.jsonl	PHYS-FILE-DATASETS-UNCERTAINTY-BUDGET-JSONL	dataset	Measurement uncertainty records	jsonl;uncertainty;GUM;hubble_tension	8
+index.tsv	PHYS-FILE-INDEX-TSV	index	Flat index table	index;tabular	96
+manifest.json	PHYS-FILE-MANIFEST-JSON	manifest	Corpus manifest / index	index	436
+schemas/asset.schema.json	PHYS-FILE-SCHEMAS-ASSET-SCHEMA-JSON	schema	Asset metadata schema	json_schema	0
+schemas/dataset.schema.json	PHYS-FILE-SCHEMAS-DATASET-SCHEMA-JSON	schema	Dataset record schema	json_schema	0
+schemas/manifest.schema.json	PHYS-FILE-SCHEMAS-MANIFEST-SCHEMA-JSON	schema	Manifest schema	json_schema	0
+schemas/record.schema.json	PHYS-FILE-SCHEMAS-RECORD-SCHEMA-JSON	schema	Generic record schema	json_schema	0
+schemas/transcript.schema.json	PHYS-FILE-SCHEMAS-TRANSCRIPT-SCHEMA-JSON	schema	Transcript segment schema	json_schema	0
+scripts/build_corpus_assets.py	PHYS-FILE-SCRIPTS-BUILD-CORPUS-ASSETS-PY	tool	Corpus asset/data generator	python;generator;deterministic	45
+scripts/build_manifest.py	PHYS-FILE-SCRIPTS-BUILD-MANIFEST-PY	tool	Manifest/index generator	python;generator	16
+transcripts/astro_seminar_2026-11-22.jsonl	PHYS-FILE-TRANSCRIPTS-ASTRO-SEMINAR-2026-11-22-JSONL	transcript	Astro seminar transcript (JSONL)	transcript;jsonl;timestamps;speakers;confidence;asr_errors;cosmology	17
+transcripts/astro_seminar_2026-11-22.srt	PHYS-FILE-TRANSCRIPTS-ASTRO-SEMINAR-2026-11-22-SRT	transcript	Astro seminar transcript (SRT)	transcript;srt;subtitles;timestamps	0
+transcripts/astro_seminar_2026-11-22.tsv	PHYS-FILE-TRANSCRIPTS-ASTRO-SEMINAR-2026-11-22-TSV	transcript	Astro seminar transcript (TSV)	transcript;tsv;timestamps;speakers;confidence	17
+transcripts/astro_seminar_2026-11-22.vtt	PHYS-FILE-TRANSCRIPTS-ASTRO-SEMINAR-2026-11-22-VTT	transcript	Astro seminar transcript (VTT)	transcript;vtt;webvtt;timestamps	0
+transcripts/lab_session_2026-11-20.jsonl	PHYS-FILE-TRANSCRIPTS-LAB-SESSION-2026-11-20-JSONL	transcript	Lab session transcript (JSONL)	transcript;jsonl;timestamps;speakers;confidence;asr_errors	21
+transcripts/lab_session_2026-11-20.srt	PHYS-FILE-TRANSCRIPTS-LAB-SESSION-2026-11-20-SRT	transcript	Lab session transcript (SRT)	transcript;srt;subtitles;timestamps	0
+transcripts/lab_session_2026-11-20.tsv	PHYS-FILE-TRANSCRIPTS-LAB-SESSION-2026-11-20-TSV	transcript	Lab session transcript (TSV)	transcript;tsv;timestamps;speakers;confidence	21
+transcripts/lab_session_2026-11-20.vtt	PHYS-FILE-TRANSCRIPTS-LAB-SESSION-2026-11-20-VTT	transcript	Lab session transcript (VTT)	transcript;vtt;webvtt;timestamps	0
+transcripts/nuclear_lecture_2026-11-23.jsonl	PHYS-FILE-TRANSCRIPTS-NUCLEAR-LECTURE-2026-11-23-JSONL	transcript	Nuclear lecture transcript (JSONL)	transcript;jsonl;timestamps;single_speaker;disfluencies;self_corrections	12
+transcripts/nuclear_lecture_2026-11-23.srt	PHYS-FILE-TRANSCRIPTS-NUCLEAR-LECTURE-2026-11-23-SRT	transcript	Nuclear lecture transcript (SRT)	transcript;srt;subtitles;timestamps	0
+transcripts/nuclear_lecture_2026-11-23.tsv	PHYS-FILE-TRANSCRIPTS-NUCLEAR-LECTURE-2026-11-23-TSV	transcript	Nuclear lecture transcript (TSV)	transcript;tsv;timestamps;confidence	12
+transcripts/nuclear_lecture_2026-11-23.vtt	PHYS-FILE-TRANSCRIPTS-NUCLEAR-LECTURE-2026-11-23-VTT	transcript	Nuclear lecture transcript (VTT)	transcript;vtt;webvtt;timestamps	0
+transcripts/summary_targets.json	PHYS-FILE-TRANSCRIPTS-SUMMARY-TARGETS-JSON	extraction_target	Transcript summary/action-item ground truth	extraction;summary;action_items;ground_truth	16
+transcripts/summary_targets_astro.json	PHYS-FILE-TRANSCRIPTS-SUMMARY-TARGETS-ASTRO-JSON	extraction_target	Astro transcript summary ground truth	extraction;summary;action_items;ground_truth;hubble_tension	16
+transcripts/summary_targets_nuclear.json	PHYS-FILE-TRANSCRIPTS-SUMMARY-TARGETS-NUCLEAR-JSON	extraction_target	Nuclear lecture summary ground truth	extraction;summary;homework;ground_truth;nuclear	13
+web/arxiv_abstract_clean.md	PHYS-FILE-WEB-ARXIV-ABSTRACT-CLEAN-MD	web_fixture	Clean extracted arXiv page	markdown;extracted_text;abstract	2
+web/arxiv_abstract_raw.html	PHYS-FILE-WEB-ARXIV-ABSTRACT-RAW-HTML	web_fixture	Raw arXiv abstract page HTML	html;arxiv;abstract;metadata;references;boilerplate	2
+web/extraction_targets.json	PHYS-FILE-WEB-EXTRACTION-TARGETS-JSON	extraction_target	Web page extraction ground truth	extraction;entities;quantities;ground_truth	7
+web/extraction_targets_arxiv.json	PHYS-FILE-WEB-EXTRACTION-TARGETS-ARXIV-JSON	extraction_target	arXiv page extraction ground truth	extraction;entities;quantities;ground_truth;arxiv	6
+web/extraction_targets_wiki.json	PHYS-FILE-WEB-EXTRACTION-TARGETS-WIKI-JSON	extraction_target	Wikipedia page extraction ground truth	extraction;entities;quantities;ground_truth;wikipedia	4
+web/lab_page_clean.md	PHYS-FILE-WEB-LAB-PAGE-CLEAN-MD	web_fixture	Clean extracted lab page	markdown;extracted_text;reader_mode	1
+web/lab_page_raw.html	PHYS-FILE-WEB-LAB-PAGE-RAW-HTML	web_fixture	Raw lab page HTML with boilerplate	html;boilerplate;nav;ads;footnotes;entities	1
+web/wiki_double_slit_clean.md	PHYS-FILE-WEB-WIKI-DOUBLE-SLIT-CLEAN-MD	web_fixture	Clean extracted Wikipedia article	markdown;extracted_text;article	0
+web/wiki_double_slit_raw.html	PHYS-FILE-WEB-WIKI-DOUBLE-SLIT-RAW-HTML	web_fixture	Raw Wikipedia-style article HTML	html;wikipedia;infobox;toc;references;boilerplate	0

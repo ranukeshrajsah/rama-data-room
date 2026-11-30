@@ -1,0 +1,681 @@
+# Advanced Glossary — Universal Chemistry Knowledge Corpus
+
+- Compiled: 2026-11-25 (agent GLOSS2)
+- Scope: ~410 advanced and specialized terms NOT covered in `glossary_chemistry.md`
+  (546 base terms). Organized by field rather than alphabetically; each entry links
+  to the treatise domains (`D###`) where the concept is developed.
+- Companion files: `glossary_chemistry.md` (core vocabulary + symbol table) and
+  `acronym_index.md` (368 acronym expansions). Terms that exist in those files are
+  deliberately excluded here (e.g., Hammett equation, hapticity, trans effect,
+  agostic interaction, 18-electron rule, Curtin–Hammett, FMO theory, RRKM theory,
+  Lindemann mechanism, Kramers theory, Tafel slope, Butler–Volmer, Nernst equation,
+  Peierls distortion, charge-transfer salt, spin crossover, operando spectroscopy).
+- Scientific-integrity notes: qualitative rules and named equations are stated as
+  established; contested or regime-limited claims are flagged inline.
+
+## 1. Physical Organic Chemistry and Reaction Theory
+
+- **Aromaticity (Hückel 4n+2 rule)** — Cyclic, planar, fully conjugated systems with 4n+2 π electrons are stabilized; 4n systems are antiaromatic and destabilized. *Domains:* D008 D017.
+- **Anti-Hückel aromaticity** — Möbius-topology (twisted) cyclic arrays where 4n π electrons confer aromatic stabilization, inverting the Hückel rule. *Domains:* D017.
+- **Anti-substituent effect** — Reaction outcome that inverts the expectation from electronic substituent constants, usually via conformational or steric factors (e.g., part of the Thorpe–Ingold vs strain debate). *Domains:* D017.
+- **Antibonding orbital** — Molecular orbital with a nodal plane between nuclei; higher in energy than the corresponding atomic orbitals. *Domains:* D009.
+- **Avoided crossing** — Interaction that splits two same-symmetry potential-energy surfaces so they cannot cross; produces a conical intersection or an avoided crossing in the adiabatic representation. *Domains:* D055.
+- **Berry curvature** — Gauge field in momentum space whose integral gives the Berry phase; source of anomalous velocities and topological invariants. *Domains:* D050 D055.
+- **Berry phase / geometric phase** — Phase acquired by a quantum state transported around a closed path in parameter space, independent of dynamics. *Domains:* D055.
+- **Bigeleisen equation** — TST isotope-effect expression factorizing KIE into zero-point, excitation, and mass-moment terms. *Domains:* D026 D054.
+- **Bond dissociation energy (BDE)** — Enthalpy required to break a bond homolytically at 298 K; tabulated for radical chemistry. *Domains:* D063.
+- **Brown acidity function (H₀, H₋)** — Hammett-style acidity scales for superacid media, extending pKa to non-aqueous concentrated-acid systems. *Domains:* D017.
+- **Brønsted catalysis law** — log k_cat vs pKa_base slope β between 0 and 1 for general acid/base catalysis; deviation indicates mechanism change. *Domains:* D027.
+- **Charton equation** — LFER σ_I + ψ·δ separating inductive and steric substituent contributions. *Domains:* D017.
+- **Cleland isotope-exchange method** — Uses isotopic exchange to identify reversible steps and commitment factors in enzyme kinetics. *Domains:* D026.
+- **Derivative coupling** — Nonadiabatic coupling term ∂/∂R acting on the electronic wavefunction; mediates transitions between Born–Oppenheimer surfaces. *Domains:* D055.
+- **Duschinsky rotation** — Mixing of normal modes between ground and excited electronic states; complicates Franck–Condon analysis. *Domains:* D088.
+- **Eckart tunneling correction** — Analytical correction to TST rates for parabolic/barrier tunneling using an asymmetric Eckart potential fit. *Domains:* D054.
+- **Energy gap law** — Nonradiative decay rate falls exponentially with the energy gap between electronic states; explains fluorescence vs phosphorescence yields. *Domains:* D055.
+- **Equilibrium isotope effect (EIE)** — Isotopic fractionation at equilibrium rather than in rates; used to probe bond changes in transition states. *Domains:* D026.
+- **Franck–Condon factor** — Squared overlap integral between vibrational wavefunctions of initial and final electronic states; sets vibronic band intensities. *Domains:* D055 D088.
+- **Franck–Condon principle** — Electronic transitions are vertical (nuclei stationary); transition probability peaks where ground- and excited-state PESs vertically align. *Domains:* D055.
+- **Grunwald–Winstein equation** — log(k/k₀) = mY + lN; solvent ionizing-power (Y) and nucleophilicity (N) scales for SN1/SN2. *Domains:* D017.
+- **Hammond postulate** — For related reactions, the transition state resembles the species (reactant or product) closer in energy; early vs late TS. *Domains:* D027.
+- **Hansen solubility parameters** — δ_d, δ_p, δ_h decomposition of cohesive energy density for predicting miscibility. *Domains:* D056.
+- **Hartree–Fock exchange** — Exact exchange term in HF; its admixture defines hybrid functionals and exact-exchange limits. *Domains:* D046.
+- **Hückel molecular orbital (HMO) theory** — π-only LCAO model with α/β parameters; basis of aromaticity rules and simple spectra. *Domains:* D009.
+- **Hyperconjugation** — Delocalization of σ(C–H/C–C) electrons into adjacent empty/partially filled orbitals; stabilizes carbocations and explains anomeric effects. *Domains:* D016.
+- **Imaginary frequency** — Single negative curvature (i·ν) at a first-order saddle point on the PES; used to verify TSs and tunneling modes. *Domains:* D054.
+- **Intramolecular KIE (intermolecular competition)** — Isotope effect measured within one molecule via product ratios; eliminates medium effects. *Domains:* D026.
+- **Isokinetic relationship** — Plot of ΔH‡ vs ΔS‡ with slope T_iso; mechanistic change indicated by off-line points. *Domains:* D026.
+- **Isotope effect types** — Primary KIE (bond broken at TS), secondary α/β KIE (adjacent positions), equilibrium IE, solvent IE (H₂O vs D₂O). *Domains:* D026.
+- **Karplus equation** — ³J_HH = A cos²θ + B cosθ + C relating vicinal coupling to dihedral angle; cornerstone of NMR stereochemistry. *Domains:* D087.
+- **Kinetic isotope effect (KIE)** — k_light/k_heavy from ZPE differences; primary KIEs up to ~7 for C–H cleavage at 298 K. *Domains:* D026 D027.
+- **Kochi reaction** — Free-radical C–C coupling of organocuprates with alkyl halides. *Domains:* D063.
+- **Marcus cross relation** — k₁₂ = √(k₁₁k₂₂K₁₂f₁₂) for outer-sphere electron transfer between different couples. *Domains:* D027.
+- **Marcus inverted region** — For −ΔG° > λ, ET rate decreases as driving force increases; confirmed for some rigid donors/acceptors. *Domains:* D027.
+- **Marcus theory** — Nonadiabatic ET rate k_ET ∝ exp[−(ΔG°+λ)²/4λk_BT]; λ = λ_inner + λ_outer reorganization energy. *Domains:* D027.
+- **Methylene blue / Weller probe** — Standard photoinduced electron-transfer test pair for Rehm–Weller calibration. *Domains:* D030.
+- **Microscopic reversibility** — Forward and reverse rates of an elementary step are related by equilibrium; forbids mechanisms violating detailed balance. *Domains:* D027.
+- **Northrop method** — KIE vs substrate-concentration extrapolation separating forward and reverse commitments in enzyme kinetics. *Domains:* D026.
+- **Nonadiabatic electron transfer** — ET slower than nuclear motion; rate set by electronic coupling V and Franck–Condon weighted density (golden-rule). *Domains:* D027.
+- **Onsager reaction field** — Continuum solvent polarization model with cavity field factor; ancestor of PCM/SMD solvation. *Domains:* D056.
+- **Orbital symmetry control** — Selection rules arising from conservation of orbital symmetry (Woodward–Hoffmann) vs steric/electronic factors. *Domains:* D018.
+- **Pseudorotation** — Degenerate rearrangement interconverting equivalent conformers (e.g., Berry pseudorotation of PF₅). *Domains:* D016.
+- **Quasi-classical trajectory (QCT)** — Newtonian trajectories on an ab initio PES with ZPE sampling; workhorse of reaction dynamics. *Domains:* D054.
+- **Rehm–Weller equation** — ΔG_ET = E_ox(D) − E_red(A) − E₀₀ − C; predicts exergonic vs endergonic photoinduced ET. *Domains:* D030.
+- **Resonance energy** — Extra stabilization of a conjugated system vs a localized reference; benzene ≈ 150 kJ·mol⁻¹ (estimates vary by method). *Domains:* D009.
+- **Rotational–vibrational coupling (Coriolis, l-type doubling)** — Interactions splitting rotational levels in polyatomic molecules; complicates high-resolution spectra. *Domains:* D088.
+- **Secondary kinetic isotope effect (SKIE)** — Isotope effect at a position not undergoing bond cleavage; α (hyperconjugation, usually normal) vs β (usually inverse). *Domains:* D026.
+- **Solvent isotope effect (SIE)** — Rate/pK shift on H₂O→D₂O exchange; mixes medium (solvent reorganization) and intrinsic KIE contributions. *Domains:* D026.
+- **Solvent-separated ion pair (SSIP)** — Ion pair with at least one solvent molecule between ions; intermediate between CIP and free ions. *Domains:* D005.
+- **Swain–Lupton equation** — σ_F + f·σ_R dual-parameter LFER separating field/inductive and resonance effects. *Domains:* D017.
+- **Swain–Schaad relationship** — Exponent relations between primary, secondary, and equilibrium KIEs; tests tunneling vs ZPE mechanisms. *Domains:* D026.
+- **Tight ion pair (contact ion pair, CIP)** — Ion pair with no intervening solvent; strong electrostatic and orbital interactions, distinct kinetics vs free ions. *Domains:* D005.
+- **Transition-state theory (TST)** — Rate = (k_BT/h)·exp(−ΔG‡/RT)·κ; assumes thermalized reactants and a dividing surface. *Domains:* D054.
+- **Tunneling correction (Wigner, Eckart, Bell)** — Multiplicative factors restoring quantum tunneling lost in classical TST; essential for H transfer below ~200 K. *Domains:* D054.
+- **Vibrationally enhanced tunneling (VET)** — Tunneling promoted by vibrational excitation; compressed-path/corner-cutting mechanisms. *Domains:* D054.
+- **Yukawa–Tsuno equation** — log(k/k₀) = ρ[σ + r(σ⁺−σ)]; interpolates normal and enhanced resonance demand. *Domains:* D017.
+- **ZPE difference** — Difference in zero-point vibrational energies between isotopologues; origin of primary KIEs. *Domains:* D054.
+
+## 2. Pericyclic Reactions and Photophysics
+
+- **1,3-Dipolar cycloaddition** — Concerted [3+2] cycloaddition of a 1,3-dipole (ozone, nitrile ylide, azomethine ylide, diazomethane) to a dipolarophile. *Domains:* D027.
+- **Alder endo rule** — Secondary orbital interactions favor the endo TS in normal-electron-demand Diels–Alder reactions; kinetic, not thermodynamic, control. *Domains:* D018.
+- **[2+2] Cycloaddition** — Four-electron suprafacial–suprafacial cycloaddition thermally forbidden; allowed photochemically or antarafacially. *Domains:* D027.
+- **Cheletropic reaction** — Both new σ bonds form at the same atom of one fragment (e.g., SO₂ extrusion, carbene addition to alkenes). *Domains:* D027.
+- **Claisen rearrangement** — [3,3]-Sigmatropic rearrangement of allyl vinyl ethers to γ,δ-unsaturated carbonyls; chair-like TS. *Domains:* D027.
+- **Cope rearrangement** — [3,3]-Sigmatropic rearrangement of 1,5-dienes; degenerate for unsubstituted substrate. *Domains:* D027.
+- **Conrotatory / disrotatory** — Terminal p-orbital rotations in electrocyclic ring opening/closing; selection set by electron count (4n vs 4n+2). *Domains:* D018.
+- **Diels–Alder reaction** — [4+2] cycloaddition of a diene and dienophile; suprafacial–suprafacial, stereospecific. *Domains:* D027.
+- **Ene reaction** — Six-electron pericyclic H transfer + new σ bond formation; eneophile + ene. *Domains:* D027.
+- **HOMO–LUMO gap control** — Pericyclic rates/allowedness governed by the gap between interacting frontier orbitals; substituents tune it. *Domains:* D027.
+- **Inverse electron demand Diels–Alder (IEDDA)** — Dienophile HOMO–diene LUMO interaction dominates; electron-poor dienes with electron-rich dienophiles. *Domains:* D027.
+- **Ireland–Claisen rearrangement** — Ireland silyl ketene acetal variant of the Claisen; substrate-controlled stereoselectivity. *Domains:* D027.
+- **Möbius aromaticity** — Antiperiplanar (twisted) cyclic orbital array giving 4n aromaticity; rare, e.g., in some expanded porphyrins. *Domains:* D051.
+- **Nazarov cyclization** — 4π electrocyclization of divinyl ketones to cyclopentenones; cationic, conrotatory. *Domains:* D027.
+- **Normal electron demand Diels–Alder** — Diene HOMO–dienophile LUMO interaction; electron-rich diene + electron-poor dienophile. *Domains:* D027.
+- **Oxy-Cope rearrangement** — Cope of 1,5-dien-3-ols; product tautomerizes to enol/enolate, pulling equilibrium. *Domains:* D027.
+- **Pericyclic selection rules** — Conservation of orbital symmetry under thermal vs photochemical activation; Woodward–Hoffmann rules (see glossary.md). *Domains:* D027.
+- **Sigmatropic rearrangement** — Migration of a σ bond across a π system ([i,j] nomenclature); [1,5]-H shifts most common. *Domains:* D027.
+- **Suprafacial / antarafacial** — New bonds form on same vs opposite faces of a π system; antarafacial allowedness resolves symmetry-forbidden cases (rare geometrically). *Domains:* D018.
+- **Torquoselectivity** — Preferential conrotatory direction in electrocyclic openings controlled by donor/acceptor substituents. *Domains:* D018.
+- **Vinylcyclopropane–cyclopentene rearrangement** — Formal [1,3]-sigmatropic rearrangement; HOMO–LUMO allowed as suprafacial process. *Domains:* D027.
+- **Woodward–Hoffmann rules** — Orbital-symmetry selection rules predicting allowed/forbidden pericyclic reactions; Nobel 1981 (with Fukui). *Domains:* D027.
+- **Birge–Sponer plot** — Successive vibrational quanta vs level index; intercept gives D_e, curvature gives anharmonicity. *Domains:* D088.
+- **Carrier-envelope phase (CEP)** — Phase offset between pulse envelope and carrier wave; controls few-cycle pulse electric field. *Domains:* D055.
+- **Chirped pulse** — Pulse with time-dependent frequency; enables CPA and coherent control. *Domains:* D055.
+- **Coherent anti-Stokes Raman scattering (CARS)** — Third-order nonlinear Raman technique; background-free chemical imaging. *Domains:* D088.
+- **Conical intersection** — Degeneracy of two PESs; ultrafast internal conversion funnels through CI geometries. *Domains:* D055.
+- **Four-wave mixing (FWM)** — Third-order nonlinear process generating signal at ω₁+ω₂−ω₃; basis of CARS, transient grating. *Domains:* D055.
+- **Franck–Condon envelope** — Intensity distribution of vibronic bands set by FC factors; diagnostic of excited-state geometry. *Domains:* D055.
+- **Group velocity dispersion (GVD)** — Wavelength-dependent group velocity; broadens or compresses ultrashort pulses. *Domains:* D055.
+- **Herzberg–Teller intensity borrowing** — Vibronic coupling that borrows intensity from allowed transitions; explains formally forbidden bands. *Domains:* D055.
+- **Jahn–Teller effect** — Degenerate electronic states distort to remove degeneracy; strong for Cu(II), low-spin d⁹, some Fe(II) SCO systems. *Domains:* D012 D055.
+- **Landau–Zener formula** — P = exp(−2πV²/ħv|ΔF|) for nonadiabatic transition probability at avoided crossings. *Domains:* D055.
+- **Nonadiabatic coupling** — Coupling between BO electronic states via nuclear kinetic energy; enables surface hopping. *Domains:* D055.
+- **Optical parametric amplifier (OPA/NOPA)** — χ⁽²⁾ crystal converts pump to signal+idler; tunable ultrafast sources. *Domains:* D055.
+- **Photoinduced electron transfer (PET)** — Excited-state electron transfer to donor/acceptor; basis of photoredox catalysis and solar cells. *Domains:* D030.
+- **Stimulated emission depletion (STED)** — Saturation-based resolution enhancement in fluorescence microscopy. *Domains:* D090.
+- **Supercontinuum generation** — Spectral broadening of fs pulses in nonlinear media; white-light probe source. *Domains:* D055.
+- **Thermally activated delayed fluorescence (TADF)** — Reverse ISC repopulates S₁ from T₁; enables 100% IQE OLEDs. *Domains:* D030.
+- **Time-correlated single photon counting (TCSPC)** — Fluorescence lifetime measurement by photon-arrival histogramming; ps resolution. *Domains:* D022.
+- **Transient absorption (TA) spectroscopy** — Pump–probe measurement of excited-state absorption/stimulated emission; maps kinetics. *Domains:* D055.
+- **Two-photon absorption (2PA)** — Simultaneous absorption of two photons; cross-section δ in GM units; bioimaging and materials. *Domains:* D030.
+- **Vibronic coupling** — Interaction between electronic and vibrational states; drives non-radiative decay and Jahn–Teller distortions. *Domains:* D055.
+
+## 3. Organometallic Chemistry
+
+- **α-Hydride abstraction** — Removal of an α-H from an alkyl ligand as H· or H⁻; key step in olefin polymerization chain transfer. *Domains:* D013.
+- **β-Hydride elimination** — Syn-coplanar β-H transfers to metal with alkene formation; microscopic reverse of migratory insertion. *Domains:* D013.
+- **Bridging ligand (μ)** — Ligand bonded to two or more metal centers; μ₂, μ₃ notation; common for CO, H, halides. *Domains:* D013.
+- **Carbene complex** — Metal–carbon double-bond species; Fischer ( electrophilic, π-acceptor substituents) vs Schrock (nucleophilic, alkyl/aryl). *Domains:* D013.
+- **Chain walking** — Repeated β-H elimination/reinsertion moving a metal along a hydrocarbon chain; isomerizes products in hydroformylation/oligomerization. *Domains:* D013.
+- **Chelate effect** — Enhanced stability of chelated complexes vs analogous monodentate ligands; largely entropic. *Domains:* D012.
+- **Covalent (neutral) electron counting** — Ligands donate their neutral valence electrons (L=2, X=1); total VE count for 18e rule. *Domains:* D013.
+- **C–H activation** — Functionalization of unactivated C–H via OA, σ-bond metathesis, or 1,2-addition; holy grail of catalysis. *Domains:* D013.
+- **Dewar–Chatt–Duncanson model** — Synergistic σ-donation/π-backdonation description of metal–olefin bonding. *Domains:* D013.
+- **Fischer carbene** — Electrophilic heteroatom-stabilized carbene (e.g., (CO)₅Cr=C(OMe)Ph); π-acceptor character. *Domains:* D013.
+- **Grubbs catalyst** — Ru–benzylidene olefin metathesis catalyst; tolerant of functional groups, H₂O, air. *Domains:* D013.
+- **Half-sandwich complex** — η⁵-Cp or η⁶-arene ligand occupying one face; piano-stool geometry. *Domains:* D013.
+- **Homogeneous catalysis cycle** — Closed sequence of OA, insertion, RE, decoordination regenerating active species; e.g., hydroformylation, hydrogenation. *Domains:* D013.
+- **Hydroformylation** — Alkene + CO + H₂ → aldehyde over Co/Rh catalysts; industrial propylene→butyraldehyde. *Domains:* D013 D036.
+- **Hydrosilylation** — Addition of Si–H across C=C/C=O catalyzed by Rh, Pt, or Fe; silicone production. *Domains:* D013.
+- **Ionic electron counting** — Ligands treated as closed-shell ions (L neutral, X⁻); formal oxidation state + d-electron count. *Domains:* D013.
+- **Insertion vs migration** — Formal syn addition of M–R into unsaturated ligand; microscopic reverse of β-H elimination/chain walking. *Domains:* D013.
+- **Kumada coupling** — Ni/Pd-catalyzed cross-coupling of Grignard reagents with aryl/vinyl halides. *Domains:* D013.
+- **Migratory insertion** — Intramolecular migration of hydride/alkyl into coordinated alkene/CO; chain-propagation step in polymerization. *Domains:* D013.
+- **Monsanto/Cativa process** — Rh/Ir-catalyzed carbonylation of methanol to acetic acid; carbonyl insertion + reductive elimination. *Domains:* D013 D036.
+- **N-heterocyclic carbene (NHC)** — Stable singlet carbene ligand (IMes, IPr); strong σ-donor, poor π-acceptor; backbone of modern catalysis. *Domains:* D013.
+- **Non-innocent ligand** — Ligand that changes oxidation state or bonding during reaction (NO, O₂, dioxolenes); complicates electron bookkeeping. *Domains:* D013.
+- **Olefin metathesis** — Exchange of alkylidene fragments between alkenes; Chauvin mechanism via metallacyclobutane. *Domains:* D013.
+- **Pincer ligand** — Meridional tridentate ligand (e.g., PCP, NNN) conferring thermal stability and defined coordination sphere. *Domains:* D013.
+- **π-complex** — Side-on bound alkene/alkyne/arene via donation+backbonding; Dewar–Chatt–Duncanson description. *Domains:* D013.
+- **Ring-closing metathesis (RCM)** — Intramolecular olefin metathesis forming rings; Nobel-winning application in synthesis. *Domains:* D013.
+- **Schrock carbene** — Nucleophilic alkylidene (e.g., Schrock Mo/W catalysts); high oxidation state, no π-acceptor stabilization. *Domains:* D013.
+- **Scorpionate ligand** — Tripodal N,N,N or N,O,N ligand wrapping a metal like a scorpion's tail; bioinspired. *Domains:* D013.
+- **σ-Bond metathesis** — Four-center exchange between M–R and H–R′ without OS change; dominant for d⁰ metals (Zr, Ta) and lanthanides. *Domains:* D013.
+- **Suzuki–Miyaura coupling** — Pd-catalyzed cross-coupling of organoboron reagents with halides; mild, aqueous-tolerant. *Domains:* D013.
+- **Tolman cone angle** — Measure of ligand steric bulk from Ni(CO)₃L dissociation; quantifies %Vburied. *Domains:* D013.
+- **Trans influence** — Ground-state weakening of bond trans to strong σ-donor/π-acceptor ligand; distinct from kinetic trans effect. *Domains:* D013.
+- **Wilkinson's catalyst** — RhCl(PPh₃)₃; archetypal homogeneous hydrogenation catalyst via OA/ migratory insertion/RE. *Domains:* D013.
+- **Ziegler–Natta catalyst** — TiCl₄/AlEt₃ or supported Ti for stereospecific ethylene/propylene polymerization. *Domains:* D013 D065.
+- **Bridging carbonyl** — μ₂-CO spanning two metals; ν(CO) red-shifts vs terminal CO, diagnostic of metal–metal bonding. *Domains:* D013.
+- **Capping principle** — Adding a vertex-capping fragment preserves parent cluster geometry; basis of cluster growth rules. *Domains:* D066.
+- **Electron-precise cluster** — Cluster obeying 18e rule at every metal; vs electron-deficient borane-like clusters. *Domains:* D066.
+- **Heterolytic vs homolytic cleavage** — Bond breaking to ions vs radicals; determines mechanism and solvent role. *Domains:* D063.
+- **Ligand substitution mechanisms** — Dissociative (D), associative (A), or interchange (I_a/I_d); rates vs [L] distinguish. *Domains:* D012.
+- **Metal–metal multiple bonds** — δ-bonds in paddlewheel complexes; quadruple Cr–Cr, quintuple Mo–Mo (shortest bonds known). *Domains:* D067.
+- **Mixed-valence complex** — Same metal in different OS; Class I/II/III per Robin–Day; intervalence charge transfer. *Domains:* D012.
+- **Photochemical ligand substitution** — Photosensitized or direct M–L cleavage via MLCT/LMCT states; bypasses thermal barriers. *Domains:* D013.
+- **Reductive coupling** — Two unsaturated ligands couple with OS decrease; reverse of oxidative addition across alkenes. *Domains:* D013.
+- **Syn β-hydride requirement** — β-H must be coplanar with M–C for elimination; stereoelectronic constraint. *Domains:* D013.
+- **Tolman electronic parameter (ν_CO)** — A₁ CO stretching frequency in LNi(CO)₃; quantifies ligand donor strength. *Domains:* D013.
+
+## 4. Bioinorganic and Coordination Chemistry
+
+- **Angular overlap model (AOM)** — Ligand-field splitting parameterized by e_σ, e_π overlap integrals; handles low-symmetry complexes. *Domains:* D012.
+- **Charge-transfer transition (LMCT/MLCT)** — Ligand-to-metal or metal-to-ligand charge transfer; intense, solvent-dependent bands. *Domains:* D012.
+- **Contact shift** — Isotropic NMR shift from through-bond hyperfine coupling to unpaired spin; ∝ 1/T. *Domains:* D087.
+- **Crystal field theory (CFT)** — Purely electrostatic d-orbital splitting by ligand point charges; ignores covalency (see LFT). *Domains:* D012.
+- **Curie relaxation** — Paramagnetic NMR relaxation mechanism dominated by dipolar coupling; T₁/T₂ ∝ 1/T. *Domains:* D087.
+- **Dzyaloshinskii–Moriya (DMI) interaction** — Antisymmetric exchange S_i×S_j allowed in non-centrosymmetric lattices; stabilizes skyrmions. *Domains:* D052.
+- **EPR g-tensor** — Anisotropic g matrix (g_xx, g_yy, g_zz) reporting spin–orbit coupling and site symmetry. *Domains:* D087.
+- **Exchange coupling (J)** — Heisenberg H = −2JΣS_i·S_j; sign and magnitude from magnetism/susceptibility fits. *Domains:* D052.
+- **Hyperfine coupling (A-tensor)** — Electron–nucleus magnetic interaction splitting EPR lines; isotropic A_iso + anisotropic dipolar. *Domains:* D087.
+- **Intervalence charge transfer (IVCT)** — Optical transition between mixed-valence centers; energy ∝ electronic coupling H_ab. *Domains:* D012.
+- **Kramers doublet** — Time-reversal pair of degenerate states for half-integer spin; protected from certain perturbations. *Domains:* D052.
+- **Ligand field stabilization energy (LFSE)** — CFSE plus pairing-energy correction; predicts spin state and geometry preferences. *Domains:* D012.
+- **Mössbauer spectroscopy** — Recoil-free γ-ray absorption probing Fe oxidation state, spin state, and hyperfine field; isomer shift, quadrupole splitting. *Domains:* D089.
+- **Nephelauxetic effect** — Covalency reduces interelectronic repulsion (Racah B′ < B_free ion); spectrochemical nephelauxetic series. *Domains:* D012.
+- **Nephelauxetic ratio (β)** — β = B_complex/B_free ion; quantitative measure of ligand covalency. *Domains:* D012.
+- **Orgel diagrams** — d-orbital energy vs ligand-field splitting diagrams for d¹–d⁹ configurations. *Domains:* D012.
+- **Pairing energy (Π)** — Electron-pairing cost in LFSE; decides high-spin vs low-spin at Δ ≈ Π. *Domains:* D012.
+- **Racah parameters (B, C)** — Interelectronic repulsion integrals for d-electron terms; nephelauxetic reduction tracks covalency. *Domains:* D012.
+- **Single-ion anisotropy (D, E/D)** — Zero-field splitting of S > ½ spins; axial D and rhombic E define easy/hard axes. *Domains:* D052.
+- **Tanabe–Sugano diagrams** — d-orbital term energies vs Δ/B; predict spin-allowed d–d transitions and spin crossover. *Domains:* D012.
+- **Zero-field splitting (ZFS)** — Splitting of spin degeneracy without external field; D and E parameters for S ≥ 1. *Domains:* D052.
+- **Double exchange** — Ferromagnetic coupling via delocalized electron hopping between mixed-valence sites (Mn³⁺/Mn⁴⁺ oxides). *Domains:* D052.
+- **Heavy fermion** — f-electron compound with effective mass up to ~1000 m_e from Kondo lattice coherence; quantum criticality common. *Domains:* D052.
+- **Kondo effect** — Screening of a magnetic impurity by conduction electrons; resistivity minimum and enhanced γ. *Domains:* D052.
+- **Kondo temperature (T_K)** — Characteristic scale below which impurity moment is screened; sets heavy-fermion coherence. *Domains:* D052.
+- **Metal–ligand covalency** — Orbital mixing beyond ionic model; quantified by nephelauxetic ratio, EPR g-shifts, XAS. *Domains:* D012.
+- **SMM relaxation pathways** — Orbach (phonon-assisted), Raman, direct, and quantum tunneling routes to magnetization reversal. *Domains:* D052.
+- **Tetragonal distortion** — Axial elongation/compression of octahedral coordination; lifts t₂g/eg degeneracy. *Domains:* D012.
+- **XANES / XAFS** — X-ray absorption near-edge and extended fine structure; probe oxidation state and coordination geometry. *Domains:* D089.
+- **XPS chemical shift** — Binding-energy shift reporting oxidation state and chemical environment in X-ray photoelectron spectroscopy. *Domains:* D090.
+- **EXAFS oscillations** — Photoelectron backscattering from neighbors; Fourier transform gives radial distribution around absorber. *Domains:* D089.
+- **RIXS** — Resonant inelastic X-ray scattering; element- and site-selective electronic structure probe. *Domains:* D089.
+- **NEXAFS** — Near-edge X-ray absorption fine structure; orientation-sensitive probe of unoccupied states. *Domains:* D089.
+- **Ambient-pressure XPS (AP-XPS)** — XPS at near-ambient gas pressures; bridges UHV spectroscopy and operando catalysis. *Domains:* D090.
+- **In situ / quasi in situ** — Measurement under reaction conditions vs after transfer to UHV; operando is fully operational. *Domains:* D090.
+- **XES (X-ray emission spectroscopy)** — Element-selective emission probing occupied states and spin/orbital character. *Domains:* D089.
+- **UPS (ultraviolet photoelectron spectroscopy)** — Valence-band photoemission with high resolution; measures work function and DOS near E_F. *Domains:* D090.
+- **AES (Auger electron spectroscopy)** — Electron emission after core relaxation; surface-sensitive elemental and chemical-state analysis. *Domains:* D090.
+- **Tender X-rays** — ~2–5 keV photons penetrating gas layers; enable ambient-pressure XPS and operando studies. *Domains:* D090.
+
+## 5. Magnetism, Condensed Matter, and Quantum Materials
+
+- **Abrikosov vortex** — Flux quantum Φ₀ = h/2e penetrates type-II superconductors as quantized vortices in a lattice. *Domains:* D038 D052.
+- **Anderson impurity model** — Localized magnetic impurity hybridizing with a conduction band; basis of Kondo physics. *Domains:* D052.
+- **Andreev reflection** — Electron converts to hole at N–S interface, transferring Cooper pair; basis of point-contact spectroscopy. *Domains:* D052.
+- **Anyons** — Quasiparticles with fractional braid statistics in 2D; Abelian (Laughlin) vs non-Abelian (Moore–Read, Majorana). *Domains:* D052.
+- **BCS theory** — Bardeen–Cooper–Schrieffer phonon-mediated pairing; explains conventional superconductivity and isotope effect. *Domains:* D052.
+- **Berry phase in solids** — Zak phase/Berry connection in band structure; underlies polarization and topological invariants. *Domains:* D050.
+- **Bloch theorem** — ψ_k(r) = e^{ik·r}u_k(r) for periodic potentials; foundation of band theory. *Domains:* D015.
+- **Bogoliubov transformation** — Canonical transformation diagonalizing paired Hamiltonians; used in BCS, magnon, and BdG theories. *Domains:* D052.
+- **Brillouin zone** — Wigner–Seitz cell of reciprocal lattice; zone boundaries at Bragg planes where gaps open. *Domains:* D015.
+- **Charge density wave (CDW)** — Periodic modulation of charge density driven by Fermi-surface nesting or electron–phonon coupling; Peierls distortion in 1D. *Domains:* D052.
+- **Cooper pair** — Bound electron pair (opposite spins/momenta) mediated by phonons; condenses below T_c. *Domains:* D052.
+- **Critical current density (J_c)** — Maximum dissipationless current a superconductor carries; set by vortex pinning. *Domains:* D038.
+- **Curie temperature (T_C)** — Ferromagnetic ordering temperature; above it only paramagnetic response remains. *Domains:* D052.
+- **Curie–Weiss law** — χ = C/(T−θ); Curie constant C and Weiss temperature θ report exchange interactions. *Domains:* D052.
+- **d-wave / p-wave / s-wave pairing** — Symmetry of superconducting gap; cuprates d-wave, Sr₂RuO₄ candidate p-wave, conventional s-wave. *Domains:* D052.
+- **Density of states (DOS)** — Number of states per unit energy; van Hove singularities at band edges/critical points. *Domains:* D015.
+- **Effective mass (m*)** — Curvature of band dispersion ∂²E/∂k²; renormalizes transport and thermodynamics. *Domains:* D015.
+- **Eliashberg theory** — Strong-coupling extension of BCS with frequency-dependent gap and pairing interaction. *Domains:* D052.
+- **Exchange stiffness** — Energy cost of twisting magnetization direction; sets spin-wave velocity and domain-wall width. *Domains:* D052.
+- **Fermi liquid** — Landau quasiparticle picture with m* renormalization; breaks down in non-Fermi liquids/strange metals. *Domains:* D052.
+- **Fermi surface** — Surface in k-space separating occupied/unoccupied states at T=0; topology governs transport. *Domains:* D015.
+- **Flux creep / flux flow** — Thermally activated vortex hopping vs viscous vortex motion under Lorentz force; limits J_c. *Domains:* D038.
+- **Flux pinning** — Defects anchoring vortices; determines critical current in type-II superconductors. *Domains:* D038.
+- **Fractional quantum Hall effect (FQHE)** — Plateaus at fractional ν with fractionally charged excitations; Laughlin wavefunction ground state. *Domains:* D052.
+- **Ginzburg–Landau theory** — Phenomenological order-parameter theory of superconductivity/magnetism; GL parameter κ = λ/ξ classifies type I/II. *Domains:* D052.
+- **Goodenough–Kanamori rules** — Orbital-overlap rules predicting sign of superexchange; explains perovskite magnetism. *Domains:* D052.
+- **Heavy-fermion superconductor** — f-electron compounds with T_c ~ 1 K and huge effective masses; quantum critical pairing. *Domains:* D052.
+- **Hubbard model** — Minimal lattice model of correlated electrons with on-site U; parent of Mott physics. *Domains:* D052.
+- **Kagome lattice** — Corner-sharing triangles; hosts flat bands, Dirac points, and spin-liquid candidates. *Domains:* D038.
+- **Kitaev chain** — 1D p-wave superconductor model hosting Majorana zero modes at ends. *Domains:* D052.
+- **Landau level** — Quantized cyclotron orbits in magnetic field; basis of quantum Hall effect. *Domains:* D052.
+- **Laughlin state** — Trial wavefunction for FQHE at ν=1/(2m+1); fractional charge e/(2m+1) excitations. *Domains:* D052.
+- **London equations** — Local electrodynamics of superconductors relating current to vector potential; penetration depth λ_L. *Domains:* D052.
+- **Magic angle** — Twist angle (~1.1°) in bilayer graphene maximizing flat-band correlation; superconductivity/magnetism emerge. *Domains:* D050.
+- **Majorana zero mode (MZM)** — Self-conjugate zero-energy quasiparticle; candidate for topological quantum computing. *Domains:* D052.
+- **Magnon** — Quantized spin wave; dispersion from Heisenberg exchange, probed by neutron scattering. *Domains:* D052.
+- **Mean-field theory** — Replaces interacting spins with an average field; fails near critical points and in low dimensions. *Domains:* D052.
+- **Meissner effect** — Perfect diamagnetism expelling flux below T_c; distinguishes superconductors from perfect conductors. *Domains:* D052.
+- **Moiré superlattice** — Long-wavelength interference pattern from lattice mismatch/twist; renormalizes bands (twistronics). *Domains:* D050.
+- **Mott insulator** — Insulator driven by electron correlation (U > bandwidth), not band filling; parent of cuprates/nickelates. *Domains:* D052.
+- **Non-Fermi liquid / strange metal** — Linear-in-T resistivity and anomalous exponents above pseudogap; quantum-critical or Planckian dissipation. *Domains:* D052.
+- **Néel temperature (T_N)** — Antiferromagnetic ordering temperature; χ peaks at T_N. *Domains:* D052.
+- **Phonon dispersion** — ω(q) relation for lattice vibrations; acoustic/optical branches, Kohn anomalies at nesting vectors. *Domains:* D015.
+- **Phonon-glass electron-crystal (PGEC)** — Thermoelectric design: glassy phonons (low κ) + crystalline electrons (high σ). *Domains:* D038.
+- **Pseudogap** — Partial gap in normal state of cuprates above T_c; precursor to d-wave pairing. *Domains:* D052.
+- **Quantum anomalous Hall effect (QAHE)** — Quantized Hall conductance without external B, driven by intrinsic magnetization+SOC. *Domains:* D050.
+- **Quantum critical point (QCP)** — Zero-temperature phase transition tuned by pressure/field/doping; non-Fermi-liquid fan above it. *Domains:* D052.
+- **Quantum Hall effect (QHE)** — Quantized σ_xy = νe²/h in 2DEGs under B; integer and fractional variants. *Domains:* D052.
+- **Quantum spin liquid (QSL)** — Disordered yet entangled spin state without symmetry breaking; spinon excitations. *Domains:* D052.
+- **Quantum spin Hall effect (QSHE)** — 2D topological insulator with helical edge states protected by TRS; Z₂ invariant. *Domains:* D050.
+- **RKKY interaction** — Oscillatory exchange via conduction electrons between local moments; R ∝ cos(2k_FR)/R³. *Domains:* D052.
+- **Random phase approximation (RPA)** — Summation of bubble diagrams for response functions; underlies spin-wave and superconducting gaps. *Domains:* D052.
+- **Single-ion magnet (SIM)** — Molecular complex with slow spin relaxation and hysteresis; uniaxial anisotropy barrier. *Domains:* D052.
+- **Spin density wave (SDW)** — Periodic modulation of spin density from nesting; antiferromagnetic CDW analog. *Domains:* D052.
+- **Spin wave theory (SWT)** — Holstein–Primakoff/Dyson–Maleev bosonization of spin deviations; magnon dispersions. *Domains:* D052.
+- **Spin–orbit torque (SOT)** — Torque on magnetization from spin–orbit coupling (Rashba, spin Hall); enables SOT-MRAM. *Domains:* D052.
+- **Spin Hall effect (SHE)** — Transverse spin accumulation from charge current via SOC; inverse SHE converts spin→charge. *Domains:* D052.
+- **Spin ice** — Pyrochlore Ising spins obeying ice rules; emergent magnetic monopoles and Coulomb phase. *Domains:* D052.
+- **Spin transfer torque (STT)** — Spin-polarized current transfers angular momentum to local moments; STT-MRAM switching. *Domains:* D052.
+- **Strange metal** — Linear-in-T resistivity over decades of T; Planckian dissipation bound τ ≥ ħ/k_BT. *Domains:* D052.
+- **Superexchange** — Antiferromagnetic coupling via virtual hopping through ligands; strongest near 180° M–O–M. *Domains:* D052.
+- **Superparamagnetism** — Single-domain particle thermally flipping over anisotropy barrier; blocking temperature T_B ∝ KV/k_B ln(τ/τ₀). *Domains:* D052.
+- **Surface code** — Topological quantum error-correcting code on 2D qubit lattice; threshold ~1%. *Domains:* D099.
+- **Symmetry-protected topological (SPT) phase** — Phase distinct from trivial only with protecting symmetry; e.g., topological insulator. *Domains:* D050.
+- **t–J model** — Strong-coupling limit of Hubbard model; parent of cuprate theory. *Domains:* D052.
+- **Topological insulator** — Bulk insulator with protected metallic surface states from band inversion+SOC; Bi₂Se₃, Bi₂Te₃. *Domains:* D050.
+- **Topological superconductor** — Superconductor hosting Majorana modes; candidate platforms: nanowires, Sr₂RuO₄, Fe-based. *Domains:* D052.
+- **Torricelli? / vortex lattice** — Abrikosov lattice of quantized vortices; imaged by STM/SANS. *Domains:* D038.
+- **Triplon / bimagnon** — Bound two-magnon excitation; probes exchange anisotropy and frustration. *Domains:* D052.
+- **Twistronics** — Engineering of moiré bands by twisting 2D materials; superconductivity, correlated insulators, Chern bands. *Domains:* D050.
+- **Unconventional superconductivity** — Pairing beyond phonon-mediated s-wave; d-wave cuprates, p-wave candidates, heavy fermions. *Domains:* D052.
+- **Van Hove singularity** — Divergence in DOS at saddle points/critical k-points; enhances correlations and pairing. *Domains:* D015.
+- **Weyl semimetal** — 3D band-touching with opposite-chirality Weyl nodes; Fermi-arc surface states. *Domains:* D050.
+- **Zero-field cooled / field cooled** — Magnetization measurement protocols distinguishing irreversible magnetism. *Domains:* D052.
+
+## 6. Materials, Thermoelectrics, and Phonons
+
+- **Acoustic phonon branch** — Long-wavelength lattice vibrations with ω→0 at Γ; carries heat and sound. *Domains:* D015.
+- **AlLOY scattering** — Carrier scattering from random alloy potential fluctuations; dominant in solid solutions. *Domains:* D038.
+- **Band convergence** — Aligning multiple band valleys to increase valley degeneracy and power factor; PbTe, Mg₃Sb₂ strategies. *Domains:* D038.
+- **Bandgap (direct vs indirect)** — Energy separation valence→conduction band; direct allows efficient radiative recombination (LEDs), indirect needs phonons. *Domains:* D038.
+- **Boltzmann transport equation (BTE)** — Semiclassical equation for distribution function f(r,k,t); basis of transport theory. *Domains:* D038.
+- **Callaway model** — Phenomenological phonon thermal conductivity model summing Normal/Umklapp scattering; fits insulators. *Domains:* D015.
+- **Deformation potential scattering** — Carrier scattering from acoustic-phonon lattice strain; dominant in nonpolar semiconductors. *Domains:* D038.
+- **Dielectric function ε(q,ω)** — Linear response of electrons to perturbations; screening, plasmons, electron–phonon coupling. *Domains:* D015.
+- **Effective mass approximation** — Parabolic band E = ħ²k²/2m* near extrema; simplifies transport and optical models. *Domains:* D015.
+- **Energy filtering** — Selective scattering of low-energy carriers by potential barriers/quantum dots; boosts S. *Domains:* D038.
+- **Exciton** — Bound electron–hole pair via Coulomb attraction; Frenkel (tight) vs Wannier–Mott (large radius). *Domains:* D050.
+- **Exciton binding energy** — Coulomb stabilization of e–h pair; sets excitonic absorption and photovoltaic voltage limits. *Domains:* D050.
+- **Grain boundary scattering** — Carrier/phonon scattering at crystallite interfaces; dominates nanocrystalline transport. *Domains:* D038.
+- **Hall coefficient (R_H)** — R_H = V_H·t/(I·B) = 1/(ne) for single carrier; sign gives carrier type. *Domains:* D038.
+- **Herring–Vogt relation** — Mass anisotropy scaling of mobilities along different crystal axes; warps bands. *Domains:* D038.
+- **Ionized impurity scattering** — Coulomb scattering from charged dopants/defects; dominant at low T and high doping. *Domains:* D038.
+- **Interface scattering** — Carrier/phonon scattering at heterointerfaces; key in nanostructured thermoelectrics. *Domains:* D038.
+- **Kohn anomaly** — Phonon softening at wavevector matching Fermi-surface nesting; precursor to CDW. *Domains:* D015.
+- **Lorenz number (L)** — κ_e = LσT with L = (π²/3)(k_B/e)² ≈ 2.44×10⁻⁸ WΩK⁻² for degenerate electrons. *Domains:* D038.
+- **LO/TO splitting** — Longitudinal/transverse optical phonon frequency splitting from macroscopic polarization; polar crystals. *Domains:* D015.
+- **Nanostructuring** — Size reduction below phonon mean free path to scatter phonons more than electrons; ZT enhancement strategy. *Domains:* D038.
+- **Optical phonon branch** — Zone-center vibrations with ω≠0; Raman/IR active, scatter carriers via polar coupling. *Domains:* D015.
+- **Phonon Boltzmann equation** — Transport equation for phonon distribution; iteratively solved for κ_L. *Domains:* D015.
+- **Piezoelectric scattering** — Carrier scattering from piezoelectric polarization of acoustic phonons; important in III–V compounds. *Domains:* D038.
+- **Polar optical phonon scattering** — Fröhlich coupling to LO phonons; dominant carrier scattering in polar semiconductors (GaAs, oxides). *Domains:* D038.
+- **Polaron** — Carrier dressed by lattice polarization cloud; large (Fröhlich) vs small (Holstein) polarons. *Domains:* D052.
+- **Resonant level** — Impurity level near band edge enhancing DOS without heavy doping; In in SnTe, Tl in PbTe. *Domains:* D038.
+- **Relaxation time approximation (RTA)** — Single τ approximation to BTE; fails when scattering is anisotropic/energy-dependent. *Domains:* D038.
+- **Seebeck effect** — Voltage from temperature gradient; S = −ΔV/ΔT; thermoelectric figure of merit ZT = S²σT/κ. *Domains:* D038.
+- **Spin caloritronics** — Thermoelectric/spin-caloric phenomena: spin Seebeck, Peltier spin torque, magnon drag. *Domains:* D052.
+- **Spin Seebeck effect** — Spin current from temperature gradient via magnon–phonon drag; detected by ISHE. *Domains:* D052.
+- **Thermal conductivity (κ)** — κ = κ_L + κ_e; lattice (phonon) + electronic parts, Wiedemann–Franz for metals. *Domains:* D038.
+- **Trion** — Charged exciton (X±) with three particles; important in doped 2D semiconductors. *Domains:* D050.
+- **Wiedemann–Franz law** — κ_e/σT = L for degenerate metals; fails in correlated/non-Fermi-liquid systems. *Domains:* D038.
+- **Zone folding** — Superlattice/supercell periodicity folds bands into reduced BZ; creates minibands and gaps. *Domains:* D015.
+
+## 7. Spectroscopy, Optics, and Surface Analysis
+
+- **Anharmonicity** — Deviations from harmonic oscillator; Morse potential, Dunham coefficients Y_kl. *Domains:* D088.
+- **Attosecond spectroscopy** — Sub-femtosecond pump–probe of electron dynamics; streaking, HHG-based. *Domains:* D055.
+- **Aharonov–Bohm effect** — Phase shift from vector potential along closed path; flux quantization, interference. *Domains:* D052.
+- **Angular momentum coupling** — Russell–Saunders (LS) vs jj coupling schemes for atomic term energies. *Domains:* D006.
+- **Atomic force microscopy (AFM)** — Scanning probe measuring tip–sample force; topography, KPFM, chemical force. *Domains:* D090.
+- **Auger parameter** — α = KE(Auger) + BE(photoelectron); separates chemical shift from relaxation energy. *Domains:* D090.
+- **Birefringence** — Direction-dependent refractive index; linear/circular, used in polarimetry and LC devices. *Domains:* D088.
+- **CARS microscopy** — Coherent anti-Stokes Raman scattering imaging; label-free chemical contrast at video rate. *Domains:* D088.
+- **Chirp / chirped pulse** — Time-dependent frequency sweep; CPA stretches/compresses fs pulses. *Domains:* D055.
+- **Circular dichroism (CD)** — Differential absorption of left/right circularly polarized light; probes chirality and secondary structure. *Domains:* D088.
+- **Cotton–Mouton effect** — Magnetic-field-induced birefringence in liquids; Cotton constant C measures alignment. *Domains:* D088.
+- **Doppler broadening** — Gaussian line width from thermal velocity distribution; dominates gas-phase spectra. *Domains:* D010.
+- **Dunham coefficients** — Y_kl parameters of rovibrational term values; Morse-like potential fits. *Domains:* D088.
+- **EELS** — Electron energy-loss spectroscopy in TEM; nm-resolved electronic structure (ELNES/EXELFS). *Domains:* D090.
+- **Ellipsometry** — Measurement of polarized light reflection changes (Ψ, Δ); determines film thickness and dielectric function. *Domains:* D022.
+- **Fluorescence correlation spectroscopy (FCS)** — Autocorrelation of fluorescence fluctuations; diffusion coefficients, concentrations at nM. *Domains:* D030.
+- **Fourier-transform spectroscopy** — Interferogram→spectrum via FT (FTIR, FT-NMR); multiplex (Fellgett) advantage. *Domains:* D022.
+- **Franck–Condon progression** — Vibronic band series whose intensities follow FC factors; reveals excited-state geometry. *Domains:* D055.
+- **Frequency comb** — Phase-coherent equidistant spectral lines; enables absolute frequency metrology and dual-comb spectroscopy. *Domains:* D010.
+- **Gouy–Chapman layer** — Diffuse ionic atmosphere at charged interface; potential decays exponentially with Debye length. *Domains:* D058.
+- **Hyperfine structure** — Splitting of spectral lines by nuclear spin–electron/nucleus interactions; EPR/NMR/Mössbauer. *Domains:* D087.
+- **Isotope shift** — Spectral line shift from nuclear mass/volume changes; nuclear structure and trace analysis. *Domains:* D010.
+- **Kerr effect** — Intensity-dependent refractive index n = n₀ + n₂I; self-focusing, solitons, optical switching. *Domains:* D055.
+- **Kramers–Kronig relations** — Hilbert-transform links between real and imaginary parts of response functions (ε, χ). *Domains:* D022.
+- **Laser-induced fluorescence (LIF)** — Resonant excitation + fluorescence detection; species-selective combustion diagnostics. *Domains:* D043.
+- **Lamb dip** — Saturation dip at line center in Doppler-broadened gas; sub-Doppler resolution. *Domains:* D010.
+- **Magnetic circular dichroism (MCD)** — Differential absorption in magnetic field; probes paramagnetic centers, spin states. *Domains:* D088.
+- **Mutual exclusion rule** — For centrosymmetric molecules, IR-active modes are Raman-inactive and vice versa. *Domains:* D088.
+- **Non-centrosymmetric** — Crystal/molecule lacking inversion center; required for SHG, piezoelectricity, ferroelectricity. *Domains:* D051.
+- **Optical parametric oscillator (OPO)** — χ⁽²⁾ cavity converting pump to tunable signal/idler; IR spectroscopy source. *Domains:* D055.
+- **Pockels effect** — Linear electro-optic effect; voltage-controlled birefringence for modulators/Q-switches. *Domains:* D055.
+- **Polarization modulation** — Rapid polarization switching for artifact-free CD/ORD measurements. *Domains:* D088.
+- **Raman optical activity (ROA)** — Differential Raman scattering of circular polarizations; chiral vibrational spectra. *Domains:* D088.
+- **Resonance fluorescence** — Elastic re-emission at excitation wavelength; single-molecule and ion-trap readout. *Domains:* D030.
+- **Rotational constant (B)** — B = h/(8π²I); inversely proportional to moment of inertia, sets microwave line spacing. *Domains:* D010.
+- **Second harmonic generation (SHG)** — χ⁽²⁾ doubling of frequency; requires non-centrosymmetric medium; surface-specific. *Domains:* D055.
+- **Stark effect** — Electric-field splitting/shifting of spectral lines; Stark tuning spectroscopy for local fields. *Domains:* D010.
+- **Sum-frequency generation (SFG)** — χ⁽²⁾ ω₁+ω₂→ω₃; interface-selective because centrosymmetric bulk cancels. *Domains:* D058.
+- **Terahertz spectroscopy** — 0.1–10 THz probes of phonons, hydrogen bonds, and collective modes. *Domains:* D010.
+- **Three-photon absorption (3PA)** — Third-order nonlinear absorption; deeper tissue penetration than 2PA. *Domains:* D030.
+- **Time-of-flight mass spectrometry (TOF-MS)** — Ion separation by flight time; unlimited m/z range, high resolution with reflectrons. *Domains:* D086.
+- **Transient grating spectroscopy** — FWM excitation of spatial interference pattern; measures diffusion and thermal transport. *Domains:* D055.
+- **Two-dimensional electronic spectroscopy (2DES)** — Sequence of femtosecond pulses mapping electronic couplings and coherences. *Domains:* D055.
+- **Vibrational circular dichroism (VCD)** — Differential IR absorption of circular polarizations; absolute configuration probe. *Domains:* D088.
+- **Voigt effect** — Magnetic-field-induced linear birefringence perpendicular to B and propagation; Voigt constant. *Domains:* D088.
+- **X-ray photoelectron spectroscopy (XPS)** — Core-level photoemission; binding energies report oxidation state and speciation. *Domains:* D090.
+- **Zeeman effect** — Magnetic splitting of spectral lines; anomalous Zeeman for fine structure, Paschen–Back at high field. *Domains:* D010.
+- **Zero-phonon line** — Electronic transition without vibrational quanta; sharp line in absorption/emission. *Domains:* D088.
+
+## 8. Analytical Chemistry and Mass Spectrometry
+
+- **Affinity chromatography** — Ligand-specific binding (antibody, enzyme, receptor) for purification; highest selectivity mode. *Domains:* D024.
+- **Collision cross-section (CCS)** — Ion–neutral momentum-transfer area from ion-mobility MS; gas-phase structural probe. *Domains:* D086.
+- **Collision-induced dissociation (CID)** — Activation by collisions with inert gas; backbone cleavage in peptides. *Domains:* D086.
+- **Comprehensive two-dimensional chromatography (LC×LC)** — Full transfer of fractions from first to second dimension; peak capacity multiplicative. *Domains:* D024.
+- **Data-independent acquisition (DIA)** — All ions fragmented in windows without precursor selection; reproducible, complete MS/MS. *Domains:* D086.
+- **Differential mobility spectrometry (DMS/FAIMS)** — Ion separation by mobility difference between high/low electric fields; orthogonal to m/z. *Domains:* D086.
+- **Electron-capture dissociation (ECD)** — Low-energy electron capture cleaves backbone C–N bonds; preserves labile modifications. *Domains:* D086.
+- **Electron-detachment dissociation (EDD)** — Electron detachment from multiply charged anions; radical-driven cleavage. *Domains:* D086.
+- **Electron-transfer dissociation (ETD)** — Electron transfer to multiply protonated peptides; radical cleavage mechanism. *Domains:* D086.
+- **Extracted ion chromatogram (XIC)** — Reconstructed chromatogram for specific m/z; quantitation in complex matrices. *Domains:* D086.
+- **Field-flow fractionation (FFF)** — Separation by hydrodynamic flow in thin channel; separates nanoparticles/biopolymers by size. *Domains:* D024.
+- **Fourier-transform ion cyclotron resonance (FT-ICR)** — Trapped ions' cyclotron frequency measured by FT; highest mass resolution (>10⁶). *Domains:* D086.
+- **Fragmentation pathways** — Characteristic cleavages: α-cleavage, McLafferty, retro-Diels–Alder, benzylic. *Domains:* D086.
+- **GC×GC (comprehensive GC)** — Two-dimensional gas chromatography with thermal modulation; orders-of-magnitude peak capacity. *Domains:* D024.
+- **Higher-energy collisional dissociation (HCD)** — HCD = beam-type CID in Orbitrap instruments; standardized proteomics fragmentation. *Domains:* D086.
+- **Hydrophilic interaction chromatography (HILIC)** — Polar stationary phase with aqueous–organic mobile phase; separates sugars, metabolites. *Domains:* D024.
+- **Hydrophobic interaction chromatography (HIC)** — Separation by hydrophobic adsorption on weakly polar ligands; purifies proteins by surface hydrophobicity. *Domains:* D024.
+- **IM-MS (ion mobility–mass spectrometry)** — CCS measurement coupled to MS; distinguishes isomers and protein conformers. *Domains:* D086.
+- **In-source decay** — Fragmentation in ion source before mass analysis; complicates spectra but aids structural info. *Domains:* D086.
+- **Internal energy deposition** — Distribution of internal energy among ions; affects fragmentation patterns and kinetic shifts. *Domains:* D086.
+- **Ion mobility spectrometry (IMS)** — Separation by ion mobility through drift gas; orthogonal to chromatography and MS. *Domains:* D086.
+- **IRMPD** — Infrared multiphoton dissociation; vibrational spectroscopy and fragmentation in ion traps. *Domains:* D086.
+- **Isotope dilution mass spectrometry (IDMS)** — Quantitation by adding isotopically labeled internal standard; primary-ratio method. *Domains:* D025.
+- **Isotopic envelope** — Cluster of M, M+1, M+2 peaks from natural isotopes; Cl/Br patterns diagnostic. *Domains:* D086.
+- **Kinetic shift** — Rate-limiting dissociation causes metastable ions to survive; energy-dependent broadening. *Domains:* D086.
+- **Limit of detection (LOD)** — Lowest signal distinguishable from blank; 3σ criterion typical. *Domains:* D025.
+- **Mass analyzer types** — Quadrupole, ion trap, TOF, Orbitrap, FT-ICR, magnetic sector; resolution/sensitivity trade-offs. *Domains:* D086.
+- **Matrix effect** — Signal suppression/enhancement from co-eluting matrix; corrected by isotope dilution or matrix matching. *Domains:* D086.
+- **Metastable ion** — Fragment formed in source but decaying before detector; appears at non-integer m/z in magnetic sectors. *Domains:* D086.
+- **Middle-down proteomics** — Analysis of large peptides (5–20 kDa) by limited proteolysis; balances coverage and modification mapping. *Domains:* D086.
+- **Mixed-mode chromatography (MMC)** — Combined reversed-phase/ion-exchange/HILIC retention; separates diverse analytes. *Domains:* D024.
+- **Monoisotopic mass** — Mass using most abundant isotope of each element; basis of accurate-mass formula assignment. *Domains:* D086.
+- **MRM/SRM** — Multiple reaction monitoring / selected reaction monitoring; quantitative MS/MS transitions for targeted analysis. *Domains:* D022 D086.
+- **Nitrogen rule** — Odd nominal mass → odd number of N atoms for organic molecules with C,H,N,O,S,halogens. *Domains:* D086.
+- **Orbitrap mass analyzer** — Electrostatic ion trap with image-current detection; high resolution, mass accuracy. *Domains:* D086.
+- **Post-source decay (PSD)** — Fragmentation after leaving ion source; TOF-PSD for peptide sequencing. *Domains:* D086.
+- **Quadrupole mass filter** — RF/DC fields select stable m/z trajectories; unit resolution, triple-quadrupole MS/MS. *Domains:* D086.
+- **Resolution (mass)** — m/Δm at 50% valley or FWHM; Orbitrap/FT-ICR achieve >100,000. *Domains:* D086.
+- **Selected reaction monitoring (SRM)** — Precursor→product transition quantitation; gold standard for targeted MS. *Domains:* D086.
+- **Shotgun proteomics** — Unfractionated digest + LC-MS/MS; identifies thousands of proteins per run. *Domains:* D086.
+- **Sidecar chromatography** — Parallel second-dimension separation without full comprehensive modulation. *Domains:* D024.
+- **Solid-phase extraction (SPE)** — Cartridge-based sample cleanup/concentration; reversed-phase, ion-exchange, mixed-mode sorbents. *Domains:* D024.
+- **Surface-induced dissociation (SID)** — Activation on surfaces; gentler than CID, preserves noncovalent complexes. *Domains:* D086.
+- **Tandem mass spectrometry (MS/MS)** — Two-stage m/z selection and fragmentation; structure elucidation and quantitation. *Domains:* D086.
+- **Top-down proteomics** — Intact protein MS/MS; preserves proteoform information but lower sensitivity. *Domains:* D086.
+- **Traveling-wave ion mobility** — Ions surf RF waves through gas; separates by mobility at low pressure. *Domains:* D086.
+- **UV photodissociation (UVPD)** — 193–355 nm laser fragmentation; complementary to CID/HCD. *Domains:* D086.
+- **Knox equation** — Plate-height vs flow-rate models for packed vs monolithic columns. *Domains:* D024.
+
+## 9. Computational Chemistry and Statistical Mechanics
+
+- **Ab initio molecular dynamics (AIMD)** — MD with forces from on-the-fly quantum calculations; captures bond breaking/formation. *Domains:* D046.
+- **Active space** — Subset of orbitals/electrons treated by full CI in multireference methods; CASSCF, CASPT2. *Domains:* D046.
+- **Adiabatic connection** — Exact DFT path from noninteracting KS to interacting system; basis of hybrid functionals. *Domains:* D046.
+- **Auxiliary field QMC** — Path-integral QMC with Hubbard–Stratonovich fields; sign-problem-free for some models. *Domains:* D052.
+- **Basin hopping** — Global optimization via random perturbation + local minimization; explores PES minima. *Domains:* D046.
+- **Bond dimension (χ)** — MPS entanglement capacity; χ controls accuracy vs cost in tensor networks. *Domains:* D052.
+- **Born–Oppenheimer molecular dynamics (BOMD)** — Classical nuclei on ground-state PES; standard MD approximation. *Domains:* D046.
+- **Canonical ensemble (NVT)** — Fixed N,V,T; partition function Z = Σe^(−E/kT); most common simulation ensemble. *Domains:* D052.
+- **CASPT2** — Complete active space second-order perturbation theory; dynamic correlation on CASSCF reference. *Domains:* D046.
+- **CASSCF** — Complete active space SCF; multireference treatment of near-degenerate states. *Domains:* D046.
+- **Centroid molecular dynamics (CMD)** — Path-integral approximation for quantum nuclei in thermal rates. *Domains:* D054.
+- **Cluster algorithm** — Collective Monte Carlo updates (Swendsen–Wang, Wolff) reducing critical slowing down. *Domains:* D052.
+- **Configuration interaction (CI)** — Linear combination of Slater determinants; size-consistent only at full CI. *Domains:* D046.
+- **Coupled cluster (CC)** — Exponential ansatz e^T|HF⟩; CCSD(T) gold standard for thermochemistry. *Domains:* D046.
+- **Density matrix renormalization group (DMRG)** — Variational optimization of MPS; gold standard for 1D quantum systems. *Domains:* D052.
+- **Dimer method** — Saddle-point search without Hessian; finds TSs on PES. *Domains:* D046.
+- **Dispersion correction (D3, D4)** — Empirical −C₆/r⁶ terms for vdW interactions missing in standard DFT. *Domains:* D046.
+- **Effective core potential (ECP)** — Replaces core electrons with pseudopotential; enables heavy-element relativistic calculations. *Domains:* D046.
+- **Elusive free energy methods** — Umbrella sampling, metadynamics, REMD for rare events and high barriers. *Domains:* D046.
+- **Entropy–enthalpy compensation** — Linear ΔH‡–ΔS‡ correlation; mechanistic changes show off-line points. *Domains:* D026.
+- **Feynman–Kac / path-integral methods** — Quantum partition functions as sums over paths; basis of RPMD/CMD. *Domains:* D054.
+- **Fragment molecular orbital (FMO)** — Divide-and-conquer QM for large systems; pairwise fragment interactions. *Domains:* D046.
+- **Free energy perturbation (FEP)** — Alchemical λ-coupling for binding/solvation free energies; RBFE in drug discovery. *Domains:* D046.
+- **Gaussian-type orbital (GTO)** — exp(−αr²) basis functions; standard in quantum chemistry codes. *Domains:* D046.
+- **Gibbs free energy surface** — G(q) along collective coordinates; defines metastable states and barriers. *Domains:* D046.
+- **Grand canonical ensemble (μVT)** — Fixed μ,V,T; appropriate for open systems and adsorption. *Domains:* D052.
+- **Green's function** — Propagator for excitations; GW/BSE methods use one- and two-particle Green's functions. *Domains:* D052.
+- **Hybrid Monte Carlo (HMC)** — MD proposals + Metropolis acceptance; standard for lattice field theory and ab initio QMC. *Domains:* D052.
+- **Ising model** — Binary spins with nearest-neighbor coupling; exactly solved in 2D (Onsager), universal critical behavior. *Domains:* D052.
+- **Iterative BTE** — Self-consistent solution of phonon/electron Boltzmann equation beyond RTA. *Domains:* D015.
+- **Isothermal–isobaric ensemble (NPT)** — Fixed N,P,T; natural for experiments and phase equilibria. *Domains:* D052.
+- **Kinetic Monte Carlo (kMC)** — Event-driven simulation of activated processes; reaches experimental timescales. *Domains:* D052.
+- **Kohn–Sham DFT** — Map interacting electrons to noninteracting KS system with same density; E_xc approximations define accuracy. *Domains:* D046.
+- **Langevin dynamics** — Stochastic thermostat mimicking solvent friction; samples NVT with random forces. *Domains:* D046.
+- **Linear response theory** — Perturbation-induced response = susceptibility × perturbation; basis of spectra and transport. *Domains:* D046.
+- **Machine-learned interatomic potential (MLIP)** — Neural-network/GP fit to ab initio energies; near-DFT accuracy at MD speed. *Domains:* D046.
+- **Markov chain Monte Carlo (MCMC)** — Sampling via transition probabilities satisfying detailed balance; Metropolis, Gibbs, HMC. *Domains:* D052.
+- **Matsubara formalism** — Finite-temperature Green's functions on imaginary-time axis; analytic continuation to real frequencies. *Domains:* D052.
+- **Maximum entropy method (MEM)** — Analytic continuation of imaginary-time QMC data to spectra; avoids Padé artifacts. *Domains:* D052.
+- **Metadynamics** — History-dependent bias filling free-energy wells; samples rare events. *Domains:* D046.
+- **Microcanonical ensemble (NVE)** — Fixed N,V,E; molecular dynamics natural ensemble. *Domains:* D052.
+- **Minimum energy path (MEP)** — Steepest-descent path on PES connecting minima via TS; IRC in mass-weighted coords. *Domains:* D054.
+- **Møller–Plesset perturbation theory (MPn)** — Rayleigh–Schrödinger perturbation on HF reference; MP2 fast, MP4/5 accurate but costly. *Domains:* D046.
+- **Molecular dynamics (MD)** — Numerical integration of Newton's equations on PES; classical or path-integral for nuclei. *Domains:* D046.
+- **Multireference methods** — CASSCF, CASPT2, NEVPT2 for near-degenerate/diradical states; single-reference fails. *Domains:* D046.
+- **Nudged elastic band (NEB)** — Chain-of-images optimization of MEP; climbing-image variant finds exact TS. *Domains:* D046.
+- **On-the-fly correction** — Dual-level methods: cheap method for sampling, accurate for energetics. *Domains:* D046.
+- **OpenMM / LAMMPS / GROMACS** — Major MD packages for biomolecular/soft-matter simulation. *Domains:* D046.
+- **Padé approximants** — Rational-function approximations for analytic continuation; unstable for noisy QMC data. *Domains:* D052.
+- **Parallel tempering (replica exchange)** — Swaps configurations across temperatures; escapes metastable traps. *Domains:* D052.
+- **Particle mesh Ewald (PME)** — FFT-based Ewald summation for long-range electrostatics in periodic MD. *Domains:* D046.
+- **Path-integral molecular dynamics (PIMD)** — Ring-polymer representation of quantum nuclei; exact for harmonic systems. *Domains:* D054.
+- **Phonon dispersion calculation** — DFPT/frozen-phonon phonons from force constants; dynamical matrix diagonalization. *Domains:* D046.
+- **QM/MM** — Quantum region embedded in classical environment; additive, subtractive, or polarized embedding. *Domains:* D046.
+- **Quantum Monte Carlo (QMC)** — Stochastic solution of Schrödinger equation; DMC, VMC, AFQMC variants. *Domains:* D052.
+- **Quasi-harmonic approximation (QHA)** — Phonon free energies including thermal expansion; finite-T thermodynamics from 0 K phonons. *Domains:* D046.
+- **Reaction path Hamiltonian** — Effective 1D Hamiltonian along MEP; basis of TST/RPMD rates. *Domains:* D054.
+- **Ring polymer molecular dynamics (RPMD)** — PIMD with thermostatting for approximate quantum reaction rates. *Domains:* D054.
+- **Scaling laws (computational)** — System-size/time scaling of algorithms; linear-scaling DFT, O(N) methods. *Domains:* D046.
+- **Simulated annealing** — Metropolis sampling with decreasing T schedule; global optimization. *Domains:* D052.
+- **Stochastic series expansion (SSE)** — Diagrammatic QMC for spin systems; loop updates reduce autocorrelation. *Domains:* D052.
+- **String method** — Minimum-energy-path optimization via string evolution; NEB alternative. *Domains:* D046.
+- **Tensor network** — MPS/MPO/PEPS representations compressing quantum states; DMRG foundation. *Domains:* D052.
+- **Time-dependent DFT (TD-DFT)** — Linear-response DFT for excited states; adiabatic approximation limits charge transfer. *Domains:* D046.
+- **Umbrella sampling** — Biased MD windows along reaction coordinate; WHAM reconstructs PMF. *Domains:* D046.
+- **Variational principle** — Trial wavefunction energy ≥ exact ground state; foundation of HF, DFT, VMC. *Domains:* D046.
+- **Well-tempered metadynamics** — Metadynamics with bias-factor tempering; converges free energies rigorously. *Domains:* D046.
+- **Zero-point energy (ZPE)** — ħω/2 per mode; major contributor to KIEs and tunneling. *Domains:* D054.
+
+## 10. Polymer Chemistry and Materials
+
+- **Azeotropic copolymerization** — Compositions where both monomer feed and copolymer have same ratio; r₁r₂ = 1. *Domains:* D065.
+- **Chain-growth polymerization** — Active center adds monomer repeatedly; initiation–propagation–termination–transfer. *Domains:* D065.
+- **Chain transfer agent** — Molecule donating radical/ion to polymer chain; controls MW in radical polymerization. *Domains:* D065.
+- **Copolymers** — Random, alternating, graft, block architectures; composition drift controlled by reactivity ratios. *Domains:* D065.
+- **Controlled radical polymerization (CRP)** — ATRP, RAFT, NMP; living character with dormant species. *Domains:* D065.
+- **Crosslinking / vulcanization** — Covalent network formation; elastomer elasticity via entropy elasticity. *Domains:* D037.
+- **Degree of polymerization (DP)** — Number of repeat units per chain; X_n (number) vs X_w (weight average). *Domains:* D065.
+- **Dispersity (Đ)** — M_w/M_n; 1.0 for living, 2.0 for ideal step-growth, >2 for uncontrolled. *Domains:* D065.
+- **Elastomer** — Entropy-elastic rubber (crosslinked amorphous polymer); Tg well below use T. *Domains:* D037.
+- **Flory–Huggins theory** — Polymer solution thermodynamics with χ parameter; predicts coil–globule and phase separation. *Domains:* D037.
+- **Flory exponent (ν)** — Radius-of-gyration scaling R_g ~ N^ν; ν=0.588 good solvent, 0.5 θ, 1/3 collapsed. *Domains:* D037.
+- **Free volume** — Unoccupied space enabling segmental motion; WLF/Doolittle models of Tg. *Domains:* D060.
+- **Graft copolymer** — Backbone with side chains; comb/brush architectures. *Domains:* D037.
+- **Glass transition temperature (T_g)** — Amorphous-to-rubbery transition; DSC, DMA, or dilatometry measured. *Domains:* D037.
+- **Hyperbranched polymer** — Dendritic but imperfect branching; lower viscosity than linear analogs. *Domains:* D037.
+- **Lamellar crystal** — Folded-chain crystallite in semicrystalline polymers; thickness sets melting point. *Domains:* D037.
+- **Living polymerization** — No irreversible termination; chains grow uniformly, allowing block copolymers. *Domains:* D065.
+- **Mark–Houwink equation** — [η] = K·M^a; relates intrinsic viscosity to molar mass for GPC calibration. *Domains:* D037.
+- **Mayo–Lewis equation** — Instantaneous copolymer composition vs feed and reactivity ratios r₁, r₂. *Domains:* D065.
+- **Melt temperature (T_m)** — Crystalline melting point; depends on lamellar thickness and perfection. *Domains:* D037.
+- **Number-average molar mass (M_n)** — ΣN_iM_i/ΣN_i; sensitive to low-MW tail. *Domains:* D037.
+- **Persistence length (l_p)** — Length over which chain direction decorrelates; stiff vs flexible polymers. *Domains:* D060.
+- **Reactivity ratio (r_i)** — k_ii/k_ij for monomer i adding to radical ending in i; determines sequence. *Domains:* D065.
+- **Reptation** — Tube-model chain motion by snake-like diffusion; governs melt viscosity. *Domains:* D060.
+- **Ring-opening metathesis polymerization (ROMP)** — Metathesis of cyclic olefins; norbornene polymers with narrow dispersity. *Domains:* D065.
+- **Semicrystalline polymer** — Mixed crystalline/amorphous morphology; PE, PP, PET, nylon. *Domains:* D037.
+- **Spherulite** — Radial crystalline superstructure in polymers; Maltese-cross extinction under polarized light. *Domains:* D037.
+- **Step-growth polymerization** — Bifunctional monomers condense; Carothers equation X_n = 1/(1−p). *Domains:* D065.
+- **Star polymer** — Central core with many arms; compact structure, low viscosity. *Domains:* D037.
+- **Tacticity** — Isotactic/syndiotactic/atactic stereoregularity; affects crystallinity and properties. *Domains:* D065.
+- **Thermoplastic vs thermoset** — Remeltable linear/crosslinked-low polymer vs permanently networked; processing distinction. *Domains:* D037.
+- **Tie molecule** — Chain spanning multiple lamellae; toughens semicrystalline polymers. *Domains:* D037.
+- **Tube model** — Doi–Edwards entanglement model; predicts melt rheology scaling. *Domains:* D060.
+- **Weight-average molar mass (M_w)** — ΣN_iM_i²/ΣN_iM_i; sensitive to high-MW tail, governs viscosity. *Domains:* D037.
+- **Ziegler–Natta / metallocene** — Stereoselective olefin polymerization catalysts; single-site metallocenes give uniform tacticity. *Domains:* D065.
+
+## 11. Electrochemistry and Energy
+
+- **Charge transfer resistance (R_ct)** — η/i at small overpotential; EIS semicircle diameter, electron-transfer kinetics. *Domains:* D028.
+- **Constant phase element (CPE)** — Non-ideal capacitor Q(jω)^n; accounts for surface heterogeneity in EIS. *Domains:* D028.
+- **Cottrell equation** — i(t) = nFAD^(1/2)C/(πt)^(1/2); diffusion-controlled chronoamperometry. *Domains:* D023.
+- **Cyclic voltammetry (CV)** — Triangular potential scan; peak currents/positions diagnose redox couples and kinetics. *Domains:* D028.
+- **Differential pulse voltammetry (DPV)** — Pulsed amplitude differentiation; ppb sensitivity for trace metals. *Domains:* D023.
+- **Double-layer capacitance (C_dl)** — Stern-layer + diffuse-layer capacitance; ~20–60 µF/cm² for clean metals. *Domains:* D028.
+- **Electrochemical impedance spectroscopy (EIS)** — Small-signal AC perturbation over frequency; separates charge transfer, diffusion, capacitance. *Domains:* D028.
+- **Electrochemical quartz crystal microbalance (EQCM)** — Frequency shift measures mass change during electrochemistry; ng/cm² sensitivity. *Domains:* D028.
+- **Exchange current density (i₀)** — Equilibrium forward/reverse rate at η=0; measures intrinsic kinetics. *Domains:* D028.
+- **Faradaic efficiency** — Fraction of charge producing desired product; critical for electrosynthesis and CO₂ reduction. *Domains:* D028.
+- **Hydrogen underpotential deposition (HUPD)** — H adsorption below equilibrium potential; probes surface sites and catalysts. *Domains:* D028.
+- **Levich equation** — i_lim = 0.62nFAD^(2/3)ων^(1/2)C; mass-transport limit at rotating disk. *Domains:* D028.
+- **Linear sweep voltammetry (LSV)** — Single forward scan; measures corrosion potential and limiting currents. *Domains:* D028.
+- **Microelectrode** — µm-scale electrode with radial diffusion and steady-state voltammograms; in vivo/neural probes. *Domains:* D023.
+- **Nernst diffusion layer** — Stagnant layer near electrode where transport is purely diffusive; thickness δ ~ 10–500 µm. *Domains:* D028.
+- **Nyquist plot** — −Z″ vs Z′ from EIS; semicircle diameter = R_ct, low-freq tail = Warburg. *Domains:* D028.
+- **Overpotential (η)** — E_applied − E_equilibrium; drives net current, causes energy loss. *Domains:* D028.
+- **Randles circuit** — R_s + (C_dl ∥ (R_ct + W)); standard EIS model for electrochemical interfaces. *Domains:* D028.
+- **Rotating disk electrode (RDE)** — Hydrodynamic electrode with controlled mass transport; Koutecký–Levich analysis. *Domains:* D028.
+- **Rotating ring–disk electrode (RRDE)** — RDE with concentric ring collecting products; measures selectivity (ORR H₂O₂ yield). *Domains:* D028.
+- **Square wave voltammetry (SWV)** — Differential pulse + square wave; high sensitivity, low background. *Domains:* D023.
+- **Ultramicroelectrode (UME)** — Sub-µm electrode; steady-state diffusion, low charging current, single-cell analysis. *Domains:* D023.
+- **Warburg impedance** — Z_W = σ(1−j)/√ω; semi-infinite diffusion signature in EIS low-frequency region. *Domains:* D028.
+
+## 12. Environmental, Geochemical, and Atmospheric Chemistry
+
+- **Advective–dispersive transport** — Solute transport by groundwater flow + hydrodynamic dispersion; ADE governs plume migration. *Domains:* D079.
+- **Biodegradation** — Microbial breakdown of contaminants; first-order rate constants fit field data. *Domains:* D079.
+- **Biogeochemical cycle** — Elemental flux through atmosphere, hydrosphere, lithosphere, biosphere; C, N, P, S cycles. *Domains:* D044.
+- **Brown carbon (BrC)** — Light-absorbing organic aerosol from biomass burning; climate-relevant chromophores. *Domains:* D043.
+- **Carbonate system** — CO₂/HCO₃⁻/CO₃²⁻ equilibrium; buffers ocean pH, controls CaCO₃ saturation. *Domains:* D044.
+- **Clausius–Clapeyron** — d ln P/dT = ΔH_vap/RT; vapor pressure temperature dependence for distillation. *Domains:* D004.
+- **Criegee intermediate** — Carbonyl oxide from alkene ozonolysis; key to secondary organic aerosol formation. *Domains:* D043.
+- **Darcy's law** — q = −(k/μ)∇h; groundwater flux proportional to hydraulic gradient. *Domains:* D079.
+- **DNAPL** — Dense non-aqueous phase liquid (chlorinated solvents); sinks through aquifers, persistent source. *Domains:* D079.
+- **Enhanced attenuation** — Natural attenuation accelerated by amendments (electron donors, nutrients, oxygen); monitored by MNA. *Domains:* D079.
+- **Fate and transport** — Contaminant partitioning, transformation, and migration through environmental compartments. *Domains:* D079.
+- **Fenton reaction** — Fe²⁺ + H₂O₂ → •OH + OH⁻ + Fe³⁺; advanced oxidation for soil/groundwater remediation. *Domains:* D079.
+- **First-order decay** — C(t) = C₀e^(−kt); standard model for contaminant dissipation and radioactive decay. *Domains:* D079.
+- **Hydraulic conductivity (K)** — K = kρg/μ; intrinsic permeability corrected for fluid properties; m/s units. *Domains:* D079.
+- **Hydrodynamic dispersion** — Mechanical dispersion + molecular diffusion spreading contaminant plumes; D = D* + α_L·v. *Domains:* D079.
+- **Isotope fractionation** — Kinetic/equilibrium isotope separation; CSIA fingerprints degradation pathways. *Domains:* D079.
+- **LNAPL** — Light non-aqueous phase liquid (oil, gasoline); floats on groundwater, forms smear zones. *Domains:* D079.
+- **Mass balance** — Conservation of contaminant mass across compartments; fate models require it. *Domains:* D079.
+- **Mineralization** — Complete oxidation of organic contaminants to CO₂ + H₂O; ultimate biodegradation endpoint. *Domains:* D079.
+- **Monitored natural attenuation (MNA)** — Documented reliance on natural processes (sorption, biodegradation, dilution) for plume control. *Domains:* D079.
+- **Ozonolysis** — O₃ + alkene → carbonyls + Criegee intermediates; indoor/outdoor oxidant chemistry. *Domains:* D043.
+- **Particulate matter (PM)** — PM2.5/PM10 size-fractionated aerosol; health and climate impacts. *Domains:* D043.
+- **Photolysis** — Light-driven bond cleavage; direct (absorbed photon) vs sensitized (photosensitizer). *Domains:* D030.
+- **Plume** — Contaminant cloud migrating with groundwater; source zone + plume fringe + dissolved/adsorbed phases. *Domains:* D079.
+- **Redox potential (Eh)** — Electrode potential of redox couples in natural waters; pe = Eh/59.16 mV at 25 °C. *Domains:* D080.
+- **Retardation factor (R)** — R = v_water/v_contaminant; accounts for sorption in transport equations. *Domains:* D079.
+- **Secondary organic aerosol (SOA)** — Oxidation products of VOCs condensing to particles; major aerosol component. *Domains:* D043.
+- **Volatilization** — Transfer from water/soil to air; driven by Henry's law and wind/wave action. *Domains:* D079.
+
+## 13. Nuclear and Radiochemistry
+
+- **Alpha decay** — Emission of ⁴He nucleus; heavy elements, discrete α energies, heavy recoil. *Domains:* D045.
+- **Beta decay** — β⁻ (n→p + e⁻ + ν̄) or β⁺ (p→n + e⁺ + ν); continuous spectrum to endpoint energy. *Domains:* D045.
+- **Delayed neutron** — Neutrons emitted seconds after fission from neutron-rich precursors; control reactor kinetics. *Domains:* D045.
+- **Electron capture (EC)** — Orbital electron captured by nucleus; competing with β⁺ for proton-rich isotopes. *Domains:* D045.
+- **Fission product** — Nuclides from nuclear fission; decay chains produce reactor poisons and activation products. *Domains:* D045.
+- **Gamma emission** — Nuclear de-excitation via γ-ray; discrete energies fingerprint nuclide identity. *Domains:* D045.
+- **Geiger–Müller counter** — Gas-filled tube counting ionization events; simple but energy-insensitive. *Domains:* D045.
+- **Internal conversion** — Nuclear de-excitation by ejecting atomic electron instead of γ emission. *Domains:* D045.
+- **Neutron activation analysis (NAA)** — Irradiate sample, measure induced γ rays; trace-element analysis without chemistry. *Domains:* D045.
+- **Nuclear reaction** — Projectile + target → products; (n,γ), (n,p), (d,n) notation for isotope production. *Domains:* D045.
+- **Pair production** — γ > 1.022 MeV → e⁻ + e⁺ near nucleus; high-energy photon interaction. *Domains:* D045.
+- **Photoelectric effect (nuclear)** — Photon absorbed by atom ejecting photoelectron; dominates low-energy γ interactions. *Domains:* D045.
+- **Prompt gamma** — Instantaneous γ emission during neutron capture; PGAA for elemental analysis. *Domains:* D045.
+- **Radiochemical purity** — Fraction of activity from desired nuclide; checked by γ spectroscopy and half-life. *Domains:* D045.
+- **Radiolysis** — Bond cleavage by radiation; water radiolysis produces •OH, e⁻_aq, H• for AOPs. *Domains:* D045.
+- **Secular equilibrium** — Parent/daughter activities equal when t₁/₂(parent) >> t₁/₂(daughter); Bateman solutions. *Domains:* D045.
+- **Spontaneous fission** — Heavy nucleus splits without neutron induction; ²⁵²Cf source, heavy-element synthesis. *Domains:* D045.
+
+## 14. Biochemistry, Chemical Biology, and Neuroscience-Adjacent
+
+- **Allosteric regulation** — Effector binding at distal site modulates active site; cooperative enzymes (hemoglobin model). *Domains:* D031.
+- **Anfinsen's dogma** — Amino-acid sequence determines native 3D structure; folding is thermodynamic. *Domains:* D031.
+- **Binding polynomial** — Grand partition function for ligand binding; Adair equation for multiple sites. *Domains:* D031.
+- **Catalytic triad** — Ser–His–Asp (chymotrypsin) or Cys–His–Asp (papain) charge-relay; classic enzyme mechanism. *Domains:* D031.
+- **Cooperativity** — Ligand binding at one site affects affinity at others; positive (Hb) or negative. *Domains:* D031.
+- **Covalent catalysis** — Enzyme forms transient covalent intermediate (acyl-enzyme, Schiff base); lowers barrier. *Domains:* D031.
+- **Crosslinking / chemical crosslinker** — Reagent covalently linking proximal residues; maps protein–protein interactions. *Domains:* D083.
+- **General acid/base catalysis** — Catalysis by proton donors/acceptors other than water; enzyme active sites. *Domains:* D031.
+- **Hills equation** — v = V_max·[S]^n/(K_0.5^n + [S]^n); cooperative enzyme kinetics. *Domains:* D031.
+- **Induced fit** — Substrate binding induces enzyme conformational change; Koshland model vs lock-and-key. *Domains:* D031.
+- **Isoelectric focusing (IEF)** — Electrophoretic separation by pI; 2D-PAGE first dimension. *Domains:* D024.
+- **Isoenzymes** — Multiple forms of same enzyme with different kinetics/tissue distribution; LDH, CK. *Domains:* D031.
+- **Kinetic proofreading** — Energy-consuming error correction (tRNA synthetases, T cells); increases specificity at ATP cost. *Domains:* D031.
+- **Levinthal paradox** — Random search can't find protein fold in biological time; funnel landscape solves it. *Domains:* D031.
+- **Mechanism-based inhibition** — Suicide inhibitor activated by enzyme to reactive intermediate; covalent modification. *Domains:* D031.
+- **Michaelis–Menten kinetics** — v = k_cat[E][S]/(K_M + [S]); hyperbolic saturation, Briggs–Haldane derivation. *Domains:* D031.
+- **pH–rate profile** — Bell-shaped or plateau enzyme activity vs pH; reveals catalytic residues and pK_a shifts. *Domains:* D031.
+- **Ping-pong mechanism** — Enzyme substitutes one substrate for another without ternary complex; aminotransferases. *Domains:* D031.
+- **Protein folding funnel** — Energy landscape guides unfolded→native; molten globule intermediates. *Domains:* D031.
+- **Proximity effect** — Rate enhancement from bringing reactants together; entropic advantage in enzyme active sites. *Domains:* D031.
+- **Rate enhancement** — k_cat/k_uncatalyzed ~10⁶–10¹⁷ for enzymes; transition-state stabilization + proximity + orientation. *Domains:* D031.
+- **Sequential mechanism** — Both substrates bind before products release; ordered or random Bi Bi. *Domains:* D031.
+- **Substrate channeling** — Direct transfer of intermediate between active sites without diffusion; multi-enzyme complexes. *Domains:* D031.
+- **Transition-state analogue** — Stable molecule mimicking TS geometry; potent inhibitor design strategy. *Domains:* D031.
+- **Uncompetitive inhibition** — Inhibitor binds ES complex only; K_M and V_max both decrease. *Domains:* D031.
+- **Zymogen** — Inactive enzyme precursor activated by proteolytic cleavage; trypsinogen→trypsin, pepsinogen→pepsin. *Domains:* D031.
+- **Aequorin / aequorin-like photoproteins** — Ca²⁺-regulated bioluminescence; GFP chromophore chemistry. *Domains:* D031.
+- **CRISPR–Cas9** — RNA-guided DNA cleavage; gene editing via guide RNA + Cas9 nuclease. *Domains:* D031.
+- **Fluorescence recovery after photobleaching (FRAP)** — Measures diffusion/immobile fractions in cells; GFP-tagged proteins. *Domains:* D090.
+- **Förster resonance energy transfer (FRET)** — Dipole–dipole energy transfer ∝ 1/r⁶; molecular ruler 1–10 nm. *Domains:* D030.
+- **Split GFP / split fluorescent protein** — Complementation of nonfluorescent fragments reports protein–protein interaction. *Domains:* D083.
+- **Surface plasmon resonance (SPR)** — Evanescent-field biosensing at metal–dielectric interface; label-free kinetics (ka, kd, KD). *Domains:* D090.
+- **Total internal reflection fluorescence (TIRF)** — Evanescent excitation ~100 nm depth; single-molecule imaging. *Domains:* D090.
+
+## 15. Environmental Remediation and Water Treatment (Advanced)
+
+- **Advanced oxidation process (AOP)** — •OH-generating processes (O₃/H₂O₂, UV/H₂O₂, Fenton, photocatalysis) for recalcitrant contaminants. *Domains:* D079.
+- **Adsorption capacity (q_e)** — q_e = Q_max·K_L·C_e/(1+K_L·C_e) from Langmuir fit; mg/g loading. *Domains:* D059.
+- **Biological activated carbon (BAC)** — GAC colonized by biofilm; adsorption + biodegradation combined. *Domains:* D080.
+- **Biosolids** — Treated sewage sludge; land application vs incineration vs landfill disposal. *Domains:* D080.
+- **Cation exchange capacity (CEC)** — cmol charge/kg soil; controls nutrient retention and contaminant sorption. *Domains:* D076.
+- **Chelating resin** — Functionalized ion-exchange resin with iminodiacetate groups; selective for heavy metals. *Domains:* D024.
+- **Coagulation–flocculation** — Charge neutralization + bridging to form settleable flocs; alum, FeCl₃, polyelectrolytes. *Domains:* D080.
+- **Column dynamics** — Mass-transfer zone (MTZ) length determines usable capacity vs total capacity. *Domains:* D059.
+- **Desorption hysteresis** — Adsorption/desorption branches differ; pore-blocking or chemisorption causes irreversibility. *Domains:* D059.
+- **Electrocoagulation** — Sacrificial anode (Al/Fe) generates coagulant in situ; no chemical addition. *Domains:* D080.
+- **Electro-Fenton** — Electrochemically regenerated Fe²⁺ for continuous •OH generation; avoids Fe sludge. *Domains:* D080.
+- **Granular activated carbon (GAC)** — 0.5–4 mm activated carbon; fixed-bed adsorption for drinking water and air. *Domains:* D059.
+- **Hardness (Ca²⁺ + Mg²⁺)** — Expressed as mg/L CaCO₃; causes scale and soap inefficiency. *Domains:* D080.
+- **Hydraulic loading rate** — Flow per unit area (m³/m²·h); determines contact time and footprint. *Domains:* D080.
+- **Ion exchange (IX)** — Selective uptake of ions by functionalized resin; softening, nitrate removal, radionuclide cleanup. *Domains:* D080.
+- **Membrane bioreactor (MBR)** — Membrane filtration + activated sludge; high MLSS, small footprint. *Domains:* D080.
+- **Micropollutant** — ng/L–µg/L contaminants (pharmaceuticals, pesticides, PFAS); challenging for conventional treatment. *Domains:* D080.
+- **Nitrate removal** — Biological denitrification, IX, or electrodialysis; MCL 10 mg/L as N. *Domains:* D080.
+- **Powdered activated carbon (PAC)** — Fine GAC dosed directly to water; shorter contact time, single-use. *Domains:* D080.
+- **Pressure-driven membrane** — MF/UF/NF/RO by hydraulic pressure; pore-size cutoff MWCO 1–1000 kDa. *Domains:* D080.
+- **Reverse osmosis (RO)** — Semipermeable membrane rejecting >99% salts; desalination and ultrapure water. *Domains:* D080.
+- **Sludge age (SRT)** — Mean cell residence time; controls nitrification, phosphorus removal, settling. *Domains:* D080.
+- **Surface complexation model** — Speciation of metals at oxide surfaces via inner/outer-sphere complexes; PHREEQC-based. *Domains:* D005.
+- **Taste and odor (T&O)** — Geosmin, 2-MIB from cyanobacteria; activated carbon or AOP treatment. *Domains:* D080.
+- **UV dose** — mJ/cm² for disinfection; log inactivation credits for Giardia, Cryptosporidium, viruses. *Domains:* D080.
+- **Wastewater effluent limits** — N, P, TSS, BOD, COD, pathogens regulated per discharge permit. *Domains:* D080.
+
+*End of advanced glossary. Count: ~410 terms.*

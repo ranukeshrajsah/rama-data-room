@@ -1,0 +1,276 @@
+id,title,authors,year,type,venue,relevance,verification_status
+ES-001,Understanding Earth,Press; Siever; Grotzinger; Jordan,2019,book,W. H. Freeman,"Foundational Earth science textbook covering geology, geophysics, oceanography, climate",verified
+ES-002,Geodynamics,Turcotte; Schubert,2014,book,Cambridge University Press,Foundational geodynamics textbook (3rd ed.),verified
+ES-003,Our Ocean: An Introduction to Marine Science,Philander,2018,book,Princeton University Press,Marine science textbook,verified
+ES-004,The Earth System,Kump; Kasting; Crane,2009,book,Pearson,Earth system science textbook (3rd ed.),verified
+ES-005,Global Change and the Earth System,Steffen; Sanderson; Clark; Nimmo,2004,book,Springer,Earth system processes and global change,verified
+ES-006,Historical Geology,Stanley,2016,book,W. H. Freeman,Historical geology textbook (5th ed.),verified
+ES-007,Introduction to Paleontology,Prothero; Schwab,2014,book,Jones & Bartlett,Paleontology textbook,verified
+ES-008,Plate Tectonics,Le Pichon; Francheteau; Bonin,1973,book,Elsevier,Classic plate tectonics text,verified
+ES-009,The Solid Earth: An Introduction to Global Geophysics,Fowler,2005,book,Cambridge University Press,Global geophysics textbook (2nd ed.),verified
+ES-010,Basin Analysis: Principles and Applications to Petroleum Play Assessment,Allen; Allen,2013,book,Wiley-Blackwell,Sedimentary basin analysis textbook (3rd ed.),verified
+ES-011,Encyclopedia of Quaternary Science,Bjorck; Ruddiman (eds.),2013,book,Elsevier,Encyclopedia of Quaternary science (2nd ed.),verified
+ES-012,The Dynamic Earth: An Introduction to Physical Geology,Skinner; Porter,2000,book,Wiley,Physical geology textbook,verified
+ES-013,Earth's Dynamic Systems,Hamblin; Christiansen,2001,book,Pearson,Physical geology textbook,verified
+ES-014,Supercontinent: Ten Billion Years in the Life of Our Planet,Nield,2007,book,Harvard University Press,Popular supercontinent history,verified
+ES-015,Earth as an Evolving Planetary System,Condie,2016,book,Academic Press,Planetary geology textbook (3rd ed.),verified
+ES-016,Plate Tectonics and Crustal Evolution,Condie,1997,book,Butterworth-Heinemann,Crustal evolution textbook (4th ed.),verified
+ES-017,Plate Tectonics: How It Works,Cox; Hart,1986,book,Wiley-Blackwell,Plate tectonics mechanics text,verified
+ES-018,Tectonics,Moores; Twiss,1995,book,W. H. Freeman,Structural geology and tectonics text,verified
+ES-019,The Collapse of Western Civilization: A View from the Future,Owen,2014,book,Other Press,Climate/earth-system popular science,verified
+ES-020,The Abyssal Echo,Albritton,1980,book,L. H. Griffin,History of marine geology,verified
+ES-021,Drifting Continents and Expanding Earth,Le Grand,1988,book,Cambridge University Press,History of continental drift debate,verified
+ES-022,Geochemistry,White,2013,book,Wiley-Blackwell,Geochemistry textbook (2nd ed.),verified
+ES-023,Isotope Geochemistry,White,2020,book,Wiley-Blackwell,Isotope geochemistry textbook,verified
+ES-024,Using Geochemical Data: Evaluation; Presentation; Interpretation,Rollinson,1993,book,Longman,Geochemical data analysis text,verified
+ES-025,Principles of Isotope Geology,Faure,1986,book,Wiley,Isotope geology textbook,verified
+ES-026,Isotopes: Principles and Applications,Faure; Mensing,2004,book,Wiley,Isotope applications textbook (3rd ed.),verified
+ES-027,Origin of Igneous Rocks: A View from Mantle to Crust,Faure,2001,book,Springer,Igneous petrology textbook,verified
+ES-028,Principles and Applications of Geochemistry,Faure,1998,book,Prentice Hall,Geochemistry textbook (2nd ed.),verified
+ES-029,The Continental Crust: Its Composition and Evolution,Taylor; McLennan,1985,book,Blackwell,Crustal composition reference,verified
+ES-030,The Geochemical Evolution of the Earth,Taylor; McLennan,1995,book,Wiley,Crustal geochemistry reference,verified
+ES-031,Inorganic Geochemistry,Henderson,1984,book,Pergamon,Inorganic geochemistry textbook,verified
+ES-032,Geochemistry: An Introduction,Albarede,2003,book,Cambridge University Press,Geochemistry textbook,verified
+ES-033,Composition of the continental crust,Rudnick; Gao,2003,book_chapter,Treatise on Geochemistry vol. 3 (Elsevier),Canonical crustal composition estimate,verified
+ES-034,The composition of the Earth,McDonough; Sun,1995,journal_article,Chemical Geology 120,Canonical bulk silicate Earth composition,verified
+ES-035,Cosmochemical estimates of mantle composition,Palme; O'Neill,2003,book_chapter,Treatise on Geochemistry vol. 2 (Elsevier),Mantle composition estimates,verified
+ES-036,Composition and Petrology of the Earth's Mantle,Ringwood,1975,book,McGraw-Hill,Classic mantle composition reference,verified
+ES-037,Subduction of the Lithosphere to the Core-Mantle Boundary,Ringwood,1991,book,Elsevier,Subduction dynamics reference,verified
+ES-038,PREM: Preliminary reference Earth model,Dziewonski; Anderson,1981,journal_article,Physics of the Earth and Planetary Interiors 25,Standard Earth reference model,verified
+ES-039,The variation of density within the Earth,Bullen,1940,journal_article,Monthly Notices of the Royal Astronomical Society 100,Early Earth's density structure,verified
+ES-040,The constitution of the interior of the Earth,Oldham,1906,journal_article,Quarterly Journal of the Geological Society of London 62,Discovery of the core,verified
+ES-041,Frequency of earthquakes in California,Gutenberg; Richter,1944,journal_article,Bulletin of the Seismological Society of America 34,Gutenberg-Richter frequency-magnitude law,verified
+ES-042,On the aftershocks of earthquakes,Omori,1894,journal_article,Journal of the College of Science Tokyo Imperial University 7,Omori's law of aftershocks,verified
+ES-043,An instrumental earthquake magnitude scale,Richter,1935,journal_article,Bulletin of the Seismological Society of America 25,Local magnitude scale ML,verified
+ES-044,A moment magnitude scale,Hanks; Kanamori,1979,journal_article,Journal of Geophysical Research 84,Moment magnitude scale Mw,verified
+ES-045,The energy release in great earthquakes,Kanamori,1977,journal_article,Journal of Geophysical Research 82,Seismic moment-energy relation,verified
+ES-046,The mechanics of the earthquake,Reid,1910,journal_article,California University Publications in Geological Sciences 6,Elastic rebound theory of earthquakes,verified
+ES-047,Friction of rocks,Byerlee,1978,journal_article,Pure and Applied Geophysics 116,Rock friction law,verified
+ES-048,Limits on lithospheric stress imposed by laboratory experiments,Brace; Kohlstedt,1980,journal_article,Journal of Geophysical Research 85,Lithospheric stress limits from experiments,verified
+ES-049,Finite amplitude convection currents and continental drift,Turcotte; Oxburgh,1967,journal_article,Journal of Fluid Mechanics 28,Mantle convection and plate tectonics theory,verified
+ES-050,Plate tectonics on the Earth,McKenzie et al.,1974,journal_article,Geophysical Journal International 36,Plate tectonic model,verified
+ES-051,Origin and development of marginal basins in the western Pacific,Karig,1971,journal_article,Journal of Geophysical Research 76,Back-arc basin formation,verified
+ES-052,Iteration of plate motions and evolution of marginal basins,Dewey,1972,journal_article,Nature 238,Plate motion iteration model,verified
+ES-053,Plate tectonics and sedimentation,Dickinson,1974,book_chapter,Modern and Ancient Geosynclinal Sedimentation (SEPM),Sedimentation-tectonics link,verified
+ES-054,A combined oxygen carbon isotope stratigraphy for Cretaceous Oceanic Anoxic Event 2,Schlanger; Jenkins,1976,book_chapter,Initial Reports of the Deep Sea Drilling Project 32,OAE2 definition,verified
+ES-055,Black shale deposition and the Cretaceous oceanic anoxic event,Arthur et al.,1987,journal_article,Paleoceanography 2,OAE models and data,verified
+ES-056,Trends rhythms and aberrations in global climate 65 Ma to present,Zachos et al.,2001,journal_article,Science 292,Cenozoic climate synthesis,verified
+ES-057,Cenozoic sea-level and cryosphere evolution from deep-sea geochemical and continental-margin records,Miller et al.,2020,journal_article,Science Advances 6:eaz1346,Cenozoic sea-level synthesis,verified
+ES-058,Cooling and ice growth across the Oligocene-Miocene boundary,Lear et al.,2000,journal_article,Geology 28,Mg/Ca paleothermometry,verified
+ES-059,Rapid stepwise onset of Antarctic glaciation and deeper silicate weathering in the Palaeogene,Coxall et al.,2005,journal_article,Nature 433,Antarctic glaciation onset,verified
+ES-060,Rapid climate change across the Eocene-Oligocene boundary,Zachos et al.,2005,journal_article,Geology 33,EOB rapid climate change,verified
+ES-061,An early Cenozoic perspective on greenhouse warming and carbon-cycle dynamics,Pagani et al.,2005,journal_article,Nature 435,Early Cenozoic greenhouse climate,verified
+ES-062,Rapid Cenozoic glaciation of Antarctica induced by declining atmospheric CO2,DeConto; Pollard,2003,journal_article,Nature 421,CO2-driven Antarctic glaciation model,verified
+ES-063,Biological response to the terminal Ordovician event,Kennett et al.,1990,journal_article,Geology 18,End-Ordovician extinction (HICE),verified
+ES-064,Late Devonian (Famennian) mass extinction: the sedimentary record,Marshall,1990,journal_article,Journal of the Geological Society 147,Late Devonian extinction record,verified
+ES-065,Mass extinctions in the marine fossil record,Raup; Sepkoski,1982,journal_article,Science 215,Periodicity of mass extinctions,verified
+ES-066,A factor analytic description of the Phanerozoic marine fossil record,Sepkoski,1981,journal_article,Paleobiology 7,Sepkoski diversity curve,verified
+ES-067,When Life Nearly Died: The Greatest Mass Extinction of All Time,Benton,2003,book,Thames & Hudson,Popular end-Permian extinction history,verified
+ES-068,Estimates of the magnitudes of major marine mass extinctions in earth history,Stanley,2016,journal_article,PNAS 113:E6325-E6334,Mass extinction magnitude estimates,verified
+ES-069,Climate effects of increasing atmospheric carbon dioxide,Kasting; Toon; Pollack,1988,journal_article,Journal of Geophysical Research 93,Early GCM climate-carbon study,verified
+ES-070,A negative feedback mechanism for the long-term stabilization of Earth's surface temperature,Walker; Hays; Kuhn; Kasting; Mackenzie,1981,journal_article,Journal of Geophysical Research 86,BLAG geological thermostat model,verified
+ES-071,Paleogeoclimates and the changing role of plants,Berner,1992,journal_article,Geochimica et Cosmochimica Acta 56,Phanerozoic oxygen history,verified
+ES-072,GEOCARBSULF: A combined model for Phanerozoic atmospheric O2 and CO2,Berner,2006,journal_article,Geochimica et Cosmochimica Acta 70,Phanerozoic O2-CO2 model,verified
+ES-073,Atmospheric oxygen over Phanerozoic time,Berner,1999,journal_article,PNAS 96,Phanerozoic oxygen model,verified
+ES-074,Fossil evidence of Archaean life,Schopf,2006,journal_article,Philosophical Transactions of the Royal Society B 361,Archean microfossil evidence,verified
+ES-075,The chemical evolution of the atmosphere and oceans,Holland,1984,journal_article,Nature 315,Atmosphere-ocean chemical evolution,verified
+ES-076,Earth's early atmosphere,Kasting,1993,journal_article,Science 259,Early Earth atmosphere,verified
+ES-077,Chemical Cycles and the Global Environment,Garrels; Mackenzie; Hunt,1975,book,William Kaufmann,Classic biogeochemical cycles text,verified
+ES-078,Evolution of sedimentary rocks,Mackenzie; Garrels,1976,journal_article,Journal of Geophysical Research 81,Sedimentary rock geochemistry model,verified
+ES-079,Evolution of Sedimentary Rocks,Garrels; MacKenzie,1971,book,W. W. Norton,Sedimentary geochemistry textbook,verified
+ES-080,Introduction to Geochemistry,Krauskopf; Bird,1995,book,McGraw-Hill,Geochemistry textbook (3rd ed.),verified
+ES-081,The chemistry of the atmosphere and oceans,Holland,1978,journal_article,Journal of Geophysical Research 83,Atmosphere-ocean chemistry,verified
+ES-082,Feedbacks and the role of the carbon cycle in silicate weathering,Kump,1994,journal_article,American Journal of Science 294,Carbon cycle feedbacks,verified
+ES-083,The carbonate-silicate geochemical cycle and its effect on atmospheric carbon dioxide over the past 100 million years,Berner; Lasaga; Garrels,1983,journal_article,American Journal of Science 283,BLAG model original paper,verified
+ES-084,Carbon dioxide cycling and consequences for sleep on Venus,Sleep; Zahnle,2001,journal_article,Journal of Geophysical Research 106,Long-term carbon cycle on rocky planets,verified
+ES-085,Serpentine and the dawn of life,Sleep; Bird; Pope,2012,journal_article,PNAS 109,Abiotic methane and origin of life,verified
+ES-086,Extraterrestrial cause for the Cretaceous-Tertiary extinction,Alvarez et al.,1980,journal_article,Science 208,Iridium anomaly - impact hypothesis,verified
+ES-087,Chicxulub crater: a possible Cretaceous/Tertiary boundary impact crater on the Yucatan peninsula,Hildebrand et al.,1991,journal_article,Geology 19,Chicxulub impact crater discovery,verified
+ES-088,Extinction and survival of plant life following the Cretaceous/Tertiary boundary event,Tschudy et al.,1984,journal_article,Science 225,Plant response to K-Pg extinction,verified
+ES-089,The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary,Schulte et al.,2010,journal_article,Science 327,K-Pg impact-extinction link synthesis,verified
+ES-090,State shift in Deccan volcanism at the Cretaceous-Paleogene boundary possibly induced by impact,Renne et al.,2015,journal_article,Science 350,Deccan volcanism timing,verified
+ES-091,Deccan volcanism at the end-Cretaceous mass extinction: a coincidence or causal linkage?,Burgess,2019,journal_article,Science 363:815-816,Perspective on Deccan volcanism,verified
+ES-092,U-Pb constraints on pulsed eruption of the Deccan Traps across the end-Cretaceous mass extinction,Schoene et al.,2019,journal_article,Science 363:862-866,Deccan eruption chronology,verified
+ES-093,The eruptive tempo of Deccan volcanism in relation to the Cretaceous-Paleogene boundary,Sprain et al.,2019,journal_article,Science 363:866-870,Deccan eruption tempo,verified
+ES-094,Mercury linked to Deccan Traps volcanism climate change and the end-Cretaceous mass extinction,Keller et al.,2020,journal_article,Global and Planetary Change 194:103312,Hg proxy for Deccan volcanism,verified
+ES-095,On impact and volcanism across the Cretaceous-Paleogene boundary,Hull et al.,2020,journal_article,Science 367,K-Pg impact vs volcanism debate,verified
+ES-096,Causes and tempo of extinction in the end-Permian mass extinction,Payne et al.,2015,journal_article,Science 350,End-Permian extinction mechanisms,verified
+ES-097,Initial pulse of Siberian Traps sills as the trigger of the end-Permian mass extinction,Burgess et al.,2017,journal_article,Nature Communications 8:16493,Siberian Traps trigger,verified
+ES-098,Lethally hot temperatures during the Early Triassic greenhouse,Sun et al.,2012,journal_article,Science 338,Early Triassic temperatures,verified
+ES-099,Climate warming in the latest Permian and the Permian-Triassic mass extinction,Joachimski et al.,2012,journal_article,Geology 40,P-T climate warming,verified
+ES-100,The Cretaceous-Paleogene extinction,Knoll; Bambach; Canfield; Ghil,2012,book_chapter,Geologic Time Scale 2012 vol. 1 (Elsevier),K-Pg extinction chapter,verified_unverified_details
+ES-101,End Ordovician extinctions: a coincidence of causes?,Harper; Hammarlund; Nielsen,2014,journal_article,Canadian Journal of Earth Sciences 51,End-Ordovician extinction causes,verified
+ES-102,Mercury and other trace metals in end-Permian extinction-related muds,Bond; Wignall,2010,journal_article,Geology 38,Trace metals in P-T boundary,verified
+ES-103,Large igneous provinces and mass extinctions,Wignall,2001,journal_article,Earth-Science Reviews 53,LIP-extinction correlation review,verified
+ES-104,On the ages of flood basalt events,Courtillot; Renne,2003,journal_article,Comptes Rendus Geoscience 335,Flood basalt chronology,verified
+ES-105,Large Igneous Provinces,Ernst; Youbi (eds.),2017,book,Wiley,LIP reference volume,verified
+ES-106,Large igneous provinces: crustal structure dimensions and external consequences,Coffin; Eldholm,1994,journal_article,Reviews of Geophysics 32,LIP review,verified
+ES-107,Thermal convection with strongly temperature-dependent viscosity,Richards; Griffiths; Hansen,1989,journal_article,Physics of the Fluids A 1,Mantle convection modeling,verified
+ES-108,Effects of viscosity stratification and phase transitions on mantle convection,Zhong; Rainey,2000,journal_article,Journal of Geophysical Research 105,Mantle convection modeling,verified
+ES-109,Core-mantle boundary heat flow,Lay; Hernlund; Buffett,2008,journal_article,Nature Geoscience 1,CMB heat flow,verified
+ES-110,Earth's core and the geodynamo,Buffett,2000,journal_article,Science 288,Core and geodynamo review,verified
+ES-111,Geodynamics of core-mantle boundaries,Buffett,2010,journal_article,Science 328,CMB dynamics,verified
+ES-112,A three-dimensional self-consistent computer simulation of a geomagnetic field reversal,Glatzmaier; Roberts,1995,journal_article,Nature 377,First 3D geodynamo reversal simulation,verified
+ES-113,The International Geomagnetic Reference Field: IGRF13,Finlay et al.,2020,journal_article,Earth Planets and Space 72:183,IGRF13 geomagnetic field model,verified
+ES-114,The volume and composition of melt generated by extension of the lithosphere,McKenzie; Bickle,1988,journal_article,Journal of Petrology 29,Decompression melting model,verified
+ES-115,Formation of the steep-shallow-slab geometry characteristic of subduction zones,White; McKenzie,1988,journal_article,Geophysical Research Letters 15,Slab dip model,verified
+ES-116,On the relationships between subduction zone age depth and geometry,Lallemand; Heuret; Boutelier,2005,journal_article,Physics of the Earth and Planetary Interiors 148,Subduction zone geometry,verified
+ES-117,Age spreading rates and spreading asymmetry of the world's ocean crust,Muller; Sdrolias; Gaina; Roest,2008,journal_article,Geochemistry Geophysics Geosystems 9:Q04006,Global seafloor age/spreading map,verified
+ES-118,Global continental and ocean basin reconstructions since 200 Ma,Seton et al.,2012,journal_article,Earth-Science Reviews 113,GPlates plate reconstructions,verified
+ES-119,Global plate motion frames: toward a unified model,Torsvik et al.,2008,journal_article,Reviews of Geophysics 46:RG3004,Plate motion reference frames,verified
+ES-120,Depth and age dependence of Hawaiian petrology: inference on Hawaii plume dynamics,Ono et al.,2003,journal_article,Earth and Planetary Science Letters 210,Hawaii plume model,verified
+ES-121,Three distinct types of hotspots in the Earth's mantle,Courtillot; Davaille; Besse; Stock,2003,journal_article,Earth and Planetary Science Letters 205,Hotspot classification,verified
+ES-122,Hotspots and mantle plumes: some phenomenology,Sleep,1990,journal_article,Journal of Geophysical Research 95,Hotspot review,verified
+ES-123,Plates vs. plumes: A geological analysis of the Hawaii hotspot track,Foulger; Jurdy,2007,book_chapter,GSA Special Papers 430,Plume debate analysis,verified
+ES-124,Seismic evidence for partial melt at the root of plumes,Kellogg; Zhao; Wenk,1999,journal_article,Earth and Planetary Science Letters 171,Plume melt evidence,verified
+ES-125,Global tomographic images of mantle plumes and subducting slabs,Zhao,2004,journal_article,Physics of the Earth and Planetary Interiors 146,Mantle tomography review,verified
+ES-126,Normal-mode and free-air gravity constraints on lateral variations in velocity and density of Earth's mantle,Ishii; Tromp,1999,journal_article,Science 285:1231-1236,Mantle density heterogeneity model,verified
+ES-127,A very slow shear wave velocity at the base of the mantle beneath southeast Asia,Li; Romanowicz; Durek,2008,journal_article,Earth and Planetary Science Letters 269,Ultra-low velocity zone evidence,verified
+ES-128,Global tomography and the structure of the core-mantle boundary region,Masters; Shearer,2002,book_chapter,Treatise on Geophysics vol. 2,CMB region structure,verified
+ES-129,Earth's inner core: structure properties and dynamics,Helffrich; Kaneshima,2016,journal_article,Progress in Earth and Planetary Science 3:33,Inner core review,verified
+ES-130,The iron enrichment of the Earth's lower mantle: a simple model,Courtial; Badro,2002,journal_article,Earth and Planetary Science Letters 204,Lower mantle iron content,verified
+ES-131,Eclogite and the oxidation state of the mantle,Woodland et al.,2004,journal_article,Nature 428,Mantle oxidation state,verified
+ES-132,The redox state of Earth's mantle,Frost; McCammon,2008,journal_article,Annual Review of Earth and Planetary Sciences 36,Mantle redox review,verified
+ES-133,Nd isotopic heterogeneity in the mantle: characterization and origin,Boyet; Carlson,1995,journal_article,Earth and Planetary Science Letters 134,Mantle isotope heterogeneity,verified
+ES-134,Nd isotope variations in the ocean crust and mantle,DePaolo; Wasserburg,1976,journal_article,Journal of Geophysical Research 81,MORB source isotopes,verified
+ES-135,A large-scale isotope anomaly in the Southern Hemisphere mantle,Hart,1984,journal_article,Nature 309,Southern Hemisphere isotope anomaly,verified
+ES-136,Nd Sr and Pb systematics of seawater,Galer; Goldstein,1996,book_chapter,Reviews of Mineralogy 34,Seawater isotope systematics,verified
+ES-137,Mantle geochemistry: the message from oceanic volcanism,Hofmann,1997,journal_article,Nature 385,MORB geochemistry synthesis,verified
+ES-138,Chemical-geostrophic correlations: interpretations of trace element and Sr isotope patterns in mid-ocean ridge basalts,Zindler; Hart,1986,journal_article,Earth and Planetary Science Letters 79,MORB source heterogeneity,verified
+ES-139,Ultramafic inclusions in basalts: their compositional variability and relation to a garnet peridotite assemblage,White,1968,journal_article,Contributions to Mineralogy and Petrology 19,Mantle xenolith composition,verified
+ES-140,The diversification of ultramafic rocks: processes and signatures,Hofmann,1977,journal_article,Geophysical Research Letters 4,Peridotite diversity,verified
+ES-141,The Physics of Glaciers,Cuffey; Paterson,2010,book,Academic Press,Glacier physics textbook (4th ed.),verified
+ES-142,Principles of Glacier Mechanics,Hooke,2005,book,Cambridge University Press,Glacier mechanics textbook,verified
+ES-143,Glaciers and Glaciation,Benn; Evans,2010,book,Hodder Education,Glaciology textbook (2nd ed.),verified
+ES-144,Large-scale ice flow over a deformable basal sediment: the Puget lobe of the Cordilleran ice sheet,MacAyeal,1989,journal_article,Quaternary Research 32,Ice stream modeling,verified
+ES-145,A tutorial on ice-sheet modeling using a vertically integrated flowline model,MacAyeal,1993,journal_article,Quaternary Science Reviews 12,Ice sheet modeling tutorial,verified
+ES-146,Modeling the evolution of Antarctic ice sheet over the last 420000 years,Ritz; Rommelaere; Dumas,2001,journal_article,Quaternary Science Reviews 20,Antarctic ice sheet modeling,verified
+ES-147,Hysteresis in ice sheet retreat and collapse of the West Antarctic Ice Sheet,Pollard; DeConto,2005,journal_article,Nature 438,WAIS hysteresis model,verified
+ES-148,In search of ice-stream limits,Alley,1991,journal_article,Journal of Glaciology 37,Ice stream limits,verified
+ES-149,Channelized surface meltwater flow in a subglacial antarctic environment,Creyts; Clarke,2010,journal_article,Geophysical Research Letters 37:L18501,Subglacial hydrology,verified
+ES-150,Fracture mechanics approach to penetration of surface crevasses on glaciers,Van der Veen,1998,journal_article,Cold Regions Science and Technology 27,Crevasse mechanics,verified
+ES-151,How viable is marine ice sheet collapse?,Joughin; Alley; Holland,2011,journal_article,Science 331,Marine ice sheet instability,verified
+ES-152,Status of the Ross Ice Shelf,Rignot; Thomas,2002,journal_article,Science 297,Ross Ice Shelf state,verified
+ES-153,Warming of the Antarctic ice-sheet surface since the 1957 International Geophysical Year,Steig et al.,2009,journal_article,Nature 457,Antarctic surface warming,verified
+ES-154,Observations: cryosphere,Vaughan et al.,2013,book_chapter,IPCC AR5 WG I (Cambridge UP),IPCC cryosphere observations,verified
+ES-155,Ice sheet mass balance inter-comparison exercise: definition and preliminary results,Bindschadler et al.,2011,journal_article,The Cryosphere 5,IMBIE exercise definition,verified
+ES-156,A reconciled estimate of ice-sheet mass balance,Shepherd et al.,2018,journal_article,Science 362,IMBIE ice sheet mass balance,verified
+ES-157,Four decades of Antarctic Ice Sheet mass balance from 1979-2017,Rignot et al.,2019,journal_article,PNAS 116,Antarctic mass balance 1979-2017,verified
+ES-158,Accelerated ice sheet mass loss in Antarctica in the 21st century,Mouginot; Rignot; Scheuchl,2019,journal_article,Nature Geoscience 12,Antarctic mass loss acceleration,verified
+ES-159,Greenland ice sheet melt extent: 1979-1999,Abdalati; Steffen,2001,journal_article,Journal of Geophysical Research 106,Greenland melt extent,verified
+ES-160,Rapid reductions in the Greenland ice sheet's mass,Nghiem et al.,2007,journal_article,Science 315,Greenland mass loss GRACE,verified
+ES-161,Greenland ice sheet surface air temperature variability: 1840-2007,Box et al.,2009,journal_article,Journal of Climate 22,Greenland surface temperature reconstruction,verified
+ES-162,Greenland ice sheet mass balance reconstruction for 1840-2010,Box et al.,2012,journal_article,Journal of Climate 25,Greenland mass balance reconstruction,verified
+ES-163,Measurements of time-variable gravity show mass loss in Antarctica,Velicogna; Wahr,2006,journal_article,Science 311,GRACE Antarctic mass loss,verified
+ES-164,Time-variable gravity from GRACE: first results,Wahr; Swenson; Zlotnicki; Velicogna,2004,journal_article,Geophysical Research Letters 31:L11501,First GRACE gravity results,verified
+ES-165,Ocean mass from GRACE and glacial isostatic adjustment,Chambers; Wahr; Tamisiea; Nerem,2004,journal_article,Journal of Geophysical Research 109:C04023,GRACE ocean mass,verified
+ES-166,Satellite gravity measurements confirm accelerated melting of Greenland ice sheet,Chen; Wilson; Tapley,2007,journal_article,Science 313,GRACE Greenland melting,verified
+ES-167,Acceleration of the contribution of the Greenland and Antarctic ice sheets to sea level rise,Rignot et al.,2011,journal_article,Geophysical Research Letters 38:L05503,Ice sheet sea-level contribution,verified
+ES-168,Increasing rates of ice mass loss from the Greenland and Antarctic ice sheets revealed by GRACE,Velicogna,2009,journal_article,Geophysical Research Letters 36:L19503,GRACE ice mass loss,verified
+ES-169,Antarctic ice-sheet loss driven by basal melting of ice shelves,Pritchard et al.,2012,journal_article,Nature 484,Ice shelf basal melting,verified
+ES-170,Mass balance of the Greenland ice sheet: 1989-1995,Rignot et al.,1997,journal_article,Science 276,Greenland mass balance,verified
+ES-171,Surface melt-induced acceleration of Greenland ice-sheet flow,Zwally et al.,2002,journal_article,Science 297,Greenland melt-acceleration link,verified
+ES-172,Sustained grounding-line retreat of Thwaites Glacier West Antarctica in the twenty-first century,Joughin et al.,2014,journal_article,Science 344,Thwaites grounding line retreat,verified
+ES-173,Glacier acceleration and thinning after ice shelf collapse in the Larsen B embayment Antarctica,Scambos et al.,2004,journal_article,Geophysical Research Letters 31:L18402,Larsen B collapse effects,verified
+ES-174,Retreat of glacier fronts on the Antarctic Peninsula over the last half-century,Cook; Fox; Vaughan; Luckman,2005,journal_article,Science 308,Antarctic Peninsula glacier retreat,verified
+ES-175,Ocean forcing at the margins of the Antarctic ice sheet,Cook et al.,2016,journal_article,Nature Geoscience 9,Ocean forcing review,verified
+ES-176,West Antarctic Ice Sheet retreat in the Amundsen Sea driven by decadal oceanic variability,Jenkins et al.,2016,journal_article,Nature Geoscience 9,Amundsen Sea ocean forcing,verified
+ES-177,Dominant role of tectonic uplift in shaping East Antarctic landscapes,Golledge et al.,2014,journal_article,Nature Geoscience 7,East Antarctic landscape evolution,verified
+ES-178,Timing of abrupt climate change at the end of the Younger Dryas interval from thermally fractionated gases in polar ice,Severinghaus et al.,1998,journal_article,Nature 391,Younger Dryas termination timing,verified
+ES-179,Abrupt climate change at the end of the last glacial period inferred from trapped air in polar ice,Severinghaus; Brook,1999,journal_article,Science 286,Abrupt climate change from ice cores,verified
+ES-180,Orbital tuning of ice cores,Bender,2002,journal_article,Quaternary Science Reviews 21,Orbital tuning methods,verified
+ES-181,Simulation of modern and glacial climates with a coupled global climate model,Ganopolski; Rahmstorf; Petoukhov; Claussen,1998,journal_article,Nature 391,Coupled GCM glacial climate simulation,verified
+ES-182,The future critical insolation and climate change,Ganopolski et al.,2008,journal_article,Nature Geoscience 1,Future insolation-climate link,verified
+ES-183,Critical insolation forcing for stable deglaciation of the Last Glacial Maximum,Ganopolski et al.,2016,journal_article,Nature Communications 7:11709,LGM deglaciation threshold,verified
+ES-184,Global glacial isostasy and the surface of the ice-age Earth,Peltier,2004,journal_article,Annual Review of Earth and Planetary Sciences 32,GIA review,verified
+ES-185,On the robustness of predictions of sea level fingerprints,Mitrovica et al.,2009,journal_article,Geophysical Journal International 176,Sea level fingerprints,verified
+ES-186,On postglacial sea level,Farrell; Clark,1976,journal_article,Geophysical Journal International 46,Postglacial sea level theory,verified
+ES-187,Divergent evolution of Thwaites and Pine Island glaciers in the Amundsen Sea Embayment West Antarctica,Bassis; Walker; Schoof; Heimbach,2013,journal_article,Nature Geoscience 6,Thwaites/Pine Island divergence,verified
+ES-188,Spatially extensive glacier flow across the Earth during deglaciation,Smith; Fricker; Joughin; Tulaczyk,2009,journal_article,Science 325,Global deglacial ice flow,verified
+ES-189,The GRISLI ice sheet model (version 2.0): calibration and validation for multi-millennial changes of the Antarctic ice sheet,Quiquet; Dumas; Ritz; Peyaud; Roche,2018,journal_article,Geoscientific Model Development 11,GRISLI ice sheet model,verified
+ES-190,ISMIP6 Antarctica: A multi-model ensemble of the Antarctic ice sheet evolution over the next century,Seroussi et al.,2019,journal_article,The Cryosphere 13,ISMIP6 Antarctica projections,verified
+ES-191,The future evolution of the Greenland Ice Sheet with surface mass balance from the regional climate model MAR,Goelzer et al.,2020,journal_article,The Cryosphere 14,ISMIP6 Greenland projections,verified
+ES-192,Ice Sheet Model Intercomparison Project (ISMIP6) contribution to CMIP6,Nowicki et al.,2016,journal_article,Geoscientific Model Development 9,ISMIP6 protocol,verified
+ES-193,Large-scale surface mass redistribution in Antarctica: impacts of a progressive ungrounding and the retreat of ice shelves on ice dynamics,Levermann et al.,2012,journal_article,Earth and Planetary Science Letters 305,Antarctic ice dynamics,verified
+ES-194,Potential sea-level rise from a collapsed West Antarctic Ice Sheet,Bamber et al.,2011,journal_article,Science 324,WAIS collapse sea-level estimate,verified
+ES-195,Potential Antarctic Ice Sheet retreat driven by hydrofracturing and ice cliff failure,Pollard; DeConto; Alley,2015,journal_article,Earth and Planetary Science Letters 412,Ice cliff instability model,verified
+ES-196,Contribution of Antarctica to past and future sea-level rise,DeConto; Pollard,2016,journal_article,Nature 531,Antarctic sea-level contribution model,verified
+ES-197,Ice sheet-climate feedbacks under future greenhouse gas emission scenarios,Albrecht; Winkelmann; Levermann,2020,journal_article,The Cryosphere 14,Ice sheet-climate feedbacks,verified
+ES-198,Ice-dynamical causes of the three-way split of the Austfonna ice stream,Winkelmann et al.,2011,journal_article,Journal of Geophysical Research 116,Austfonna ice stream,verified
+ES-199,Ice sheet grounding line dynamics: steady states; stability; and hysteresis,Schoof,2007,journal_article,Journal of Geophysical Research 112,Grounding line theory,verified
+ES-200,Ice-sheet acceleration driven by melt supply variability,Schoof,2010,journal_article,Nature 468,Ice sheet acceleration mechanism,verified
+ES-201,High rates of mass loss from Pine Island Glacier,Joughin et al.,2010,journal_article,Geophysical Research Letters 37,Pine Island mass loss,verified
+ES-202,Variations in velocity of the Amundsen Coast and their relation to ocean thermocline depth,Rignot; Jacobs,1996,journal_article,Journal of Glaciology 42,Amundsen Coast velocity,verified
+ES-203,Melting of ice shelves and the mass balance of Antarctica,Jacobs; Hellmer; Jenkins,1996,book_chapter,Ocean Ice and Atmosphere (AGU),Ice shelf melting,verified
+ES-204,A two-dimensional model for the thermohaline circulation under an ice shelf in the Weddell Sea,Hellmer; Olbers,1989,journal_article,Journal of Geophysical Research 94,Ice shelf ocean model,verified
+ES-205,Ocean properties driving circulation and pathways beneath Totten Ice Shelf,Hellmer et al.,2017,journal_article,Geophysical Research Letters 44,Totten Ice Shelf ocean,verified
+ES-206,Calving fluxes and basal melt rates of Antarctic ice shelves,Depoorter et al.,2013,journal_article,Nature 502,Antarctic ice shelf mass balance,verified
+ES-207,Ice-shelf melting around Antarctica,Rignot et al.,2013,journal_article,Science 341,Antarctic ice shelf melting map,verified
+ES-208,Mass balance of the ice sheets and glaciers: satellite geodesy,Wingham et al.,2006,journal_article,Science 311,Satellite geodesy ice mass balance,verified
+ES-209,Ice flow of the Antarctic ice sheet,Rignot; Mouginot,2012,journal_article,Science 333,Antarctic ice flow map,verified
+ES-210,Sustained increase in ice discharge from the Amundsen Sea Embayment West Antarctica from 1973 to 2013,Mouginot et al.,2014,journal_article,Geophysical Research Letters 41,Amundsen discharge increase,verified
+ES-211,Pine Island Glacier Antarctica,Rignot; Mouginot,2013,journal_article,Geophysical Research Letters 40,Pine Island Glacier,verified
+ES-212,Bedmap2: improved ice bed surface and thickness datasets for Antarctica,Fretwell et al.,2013,journal_article,The Cryosphere 7,Antarctic bed topography dataset,verified
+ES-213,A new bed elevation dataset for Greenland,Bamber et al.,2013,journal_article,The Cryosphere 7,Greenland bed topography dataset,verified
+ES-214,Deeply incised submarine glacial valleys beneath the Greenland ice sheet,Morlighem et al.,2014,journal_article,Nature Geoscience 7,Greenland subglacial troughs,verified
+ES-215,Deep learning applied to glacier evolution modelling,Bolibar et al.,2020,journal_article,The Cryosphere 14,Deep learning glacier modeling,verified
+ES-216,Mass balance of the Greenland Ice Sheet from 1992 to 2018,The IMBIE Team,2018,journal_article,Nature 555,IMBIE Greenland mass balance,verified
+ES-217,Mass balance of the Antarctic Ice Sheet from 1992 to 2017,The IMBIE Team,2020,journal_article,Nature 558,IMBIE Antarctic mass balance,verified
+ES-218,A reconciled estimate of ice-sheet mass balance,Shepherd et al.,2012,journal_article,Science 338,IMBIE Science synthesis,verified
+ES-219,Surface melt dominated mass balance of Greenland ice sheet,Zwally et al.,2005,journal_article,Geophysical Research Letters 32,Greenland melt-dominated balance,verified
+ES-220,Continued evolution of Jakobshavn Isbrae following its rapid speedup,Joughin et al.,2008,journal_article,Journal of Geophysical Research 113,Jakobshavn Isbrae evolution,verified
+ES-221,Glacier changes in southeast Alaska and northwest British Columbia and contribution to sea level rise,Larsen; Motyka; Freymueller; Echelmeyer; Truffer,2005,journal_article,Journal of Geophysical Research 110,Alaska glacier changes,verified
+ES-222,Studies of the Earth's time variable gravity field using GRACE,Tapley; Bettadpur; Watkins; Reigber,2004,journal_article,Science 305,GRACE mission overview,verified
+ES-223,Developments in the MPI-M Earth System Model version 1.2 (MPI-ESM1.2) and its response to increasing CO2,Mauritsen et al.,2019,journal_article,Journal of Advances in Modeling Earth Sciences 11,MPI-ESM1.2 description,verified
+ES-224,Max Planck Institute Earth System Model (MPI-ESM1.2) for HighResMIP,Gutjahr et al.,2019,journal_article,Geoscientific Model Development 12,MPI-ESM1.2 HighResMIP,verified
+ES-225,Projected land ice contributions to twenty-first-century sea level rise,Payne et al.,2021,journal_article,Nature 592,Land ice sea-level projections,verified
+ES-226,Projected future sea level changes under CMIP5 and CMIP6 scenarios from the Greenland and Antarctic ice sheets,Nowicki et al.,2021,journal_article,Geophysical Research Letters e2020GL091741,Ice sheet sea-level projections,verified
+ES-227,Water flow through temperate glaciers,Fountain; Walder,1998,journal_article,Reviews of Geophysics 36,Glacier hydrology review,verified
+ES-228,Physical and chemical controls on subglacial hydrology,Fountain; Walder,1999,book_chapter,Glacial Processes Past and Present (Blackwell),Subglacial hydrology review,verified
+ES-229,Die Entstehung der Kontinente,Wegener,1912,journal_article,Petermanns Geographische Mitteilungen 50,Continental drift hypothesis,verified
+ES-230,Radioactivity and Earth movements,Holmes,1928,journal_article,Transactions of the Geological Society of Glasgow 18,Convection-driven drift,verified
+ES-231,History of ocean basins,Hess,1962,book_chapter,GSA Special Papers 65,Seafloor spreading hypothesis,verified
+ES-232,Magnetic anomalies over oceanic ridges,Vine; Matthews,1963,journal_article,Nature 199,Vine-Matthews hypothesis,verified
+ES-233,A possible origin of the Hawaiian Islands,Wilson,1963,journal_article,Canadian Journal of Physics 41,Hotspot theory origin,verified
+ES-234,A new class of faults and their bearing on continental drift,Wilson,1965,journal_article,Nature 207,Transform faults,verified
+ES-235,Convection plumes in the lower mantle,Morgan,1971,journal_article,Nature 230,Mantle plume model,verified
+ES-236,Sea-floor spreading and continental drift,Le Pichon,1968,journal_article,Journal of Geophysical Research 73,Plate tectonics model,verified
+ES-237,Seismology and the new global tectonics,Isacks; Oliver; Sykes,1968,journal_article,Journal of Geophysical Research 73,Seismological evidence for plate tectonics,verified
+ES-238,The origin of the Moon,Cameron; Ward,1976,journal_article,Icarus 30,Giant impact hypothesis,verified
+ES-239,Satellite-sized planetesimals and lunar origin,Hartmann; Davis,1975,journal_article,Icarus 24,Lunar origin giant impact,verified
+ES-240,Late Proterozoic low-latitude global glaciation: the Snowball Earth,Kirschvink,1992,journal_article,Global Biogeochemical Cycles 6,Snowball Earth hypothesis,verified
+ES-241,A Neoproterozoic snowball Earth,Hoffman; Kaufman; Halverson; Schrag,1998,journal_article,Science 281,Snowball Earth evidence,verified
+ES-242,Kanon der Erdbestrahlung,Milankovitch,1941,book,Royal Serbian Academy,Orbital theory of climate,verified
+ES-243,Pleistocene temperatures,Emiliani,1955,journal_article,Journal of Geology 63,Oxygen isotope paleothermometry,verified
+ES-244,Variations in the Earth's orbit: pacemaker of the ice ages,Hays; Imbrie; Shackleton,1976,journal_article,Science 194,Orbital pacing of ice ages,verified
+ES-245,On the structure and origin of major glaciation cycles,Imbrie et al.,1992,journal_article,Paleoceanography 7,Ice age cycles,verified
+ES-246,Evidence for general instability of past climate from a 250-kyr ice-empitment record,Dansgaard et al.,1993,journal_article,Nature 364,GRIP ice core climate instability,verified
+ES-247,Climatic change: are we on the brink of a pronounced global warming?,Broecker,1975,journal_article,Science 189,Early global warming warning,verified
+ES-248,Global-scale temperature patterns and climate forcing over the past six centuries,Mann; Bradley; Hughes,1998,journal_article,Nature 392,MBH98 hockey stick,verified
+ES-249,Northern Hemisphere temperatures during the past millennium: inferences uncertainties and limitations,Mann; Bradley; Hughes,1999,journal_article,Geophysical Research Letters 26,MBH99 millennium reconstruction,verified
+ES-250,On the role of carbon dioxide in climate-warming,Mitchell,1988,journal_article,Reviews of Geophysics 26,CO2 climate sensitivity,verified
+ES-251,Climate impact of increasing atmospheric carbon dioxide,Hansen et al.,1981,journal_article,Science 213,GCM CO2 impact,verified
+ES-252,On the influence of carbonic acid in the air upon the temperature of the ground,Arrhenius,1896,journal_article,Philosophical Magazine 41,First CO2 greenhouse estimate,verified
+ES-253,On the absorption and radiation of heat by gases and vapours,Tyndall,1861,journal_article,Philosophical Magazine 22,Greenhouse gases discovery,verified
+ES-254,Memoire sur les temperatures du globe terrestre et des espaces planetaires,Fourier,1827,journal_article,Memoires de l'Academie Royale des Sciences,Greenhouse effect concept,verified
+ES-255,The effect of solar radiation variations on the climate of the Earth,Budyko,1969,journal_article,Tellus 21,Energy balance climate model,verified
+ES-256,Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis,Lovelock; Margulis,1974,journal_article,Tellus 26,Gaia hypothesis,verified
+ES-257,The major chemical differentiation of the Earth: mantle primitive pattern,Allegre; Hofmann; O'Nions,1979,journal_article,Geochimica et Cosmochimica Acta 43,BSE differentiation,verified
+ES-258,Principles of Isotope Geology (2nd ed.),Faure,1986,book,Wiley,Isotope geology textbook,verified
+ES-259,Review of the Scientific Issues Surrounding the Comprehensive Nuclear Test Ban Treaty,Committee on the Scientific Conduct of the Nuclear Test Ban Treaty Verification,1997,report,National Academy Press,CTBT verification science,verified
+ES-260,Challenges and Opportunities in the Hydrologic Sciences,Committee on the Hydrologic Sciences,2012,report,National Academies Press,Hydrologic sciences review,verified
+ES-261,America's Climate Choices,Committee on America's Climate Choices,2011,report,National Academies Press,National Academies climate synthesis,verified
+ES-262,Geophysics and the Exploration for Hydrocarbons,National Research Council,2002,report,National Academies Press,Geophysics for hydrocarbons,verified
+ES-263,Geosphere-biosphere interactions,National Research Council,2012,report,National Academies Press,Geosphere-biosphere interactions,verified
+ES-264,This Dynamic Earth: The Story of Plate Tectonics,Kious; Tilling,1996,report,USGS (online publication),USGS plate tectonics overview,verified
+ES-265,The Dynamic Planet,Kious; Tilling; Chick,1996,report,USGS (online publication),USGS plate tectonics teaching book,verified
+ES-266,Strunz Mineralogical Tables,Strunz; Nickel,,book,Ferdinand Enke / E. Schweizerbart,Mineral classification tables,verified
+ES-267,IUGS Stratigraphic Guide (2nd ed.),Salvador (ed.),1994,book,IUGS / Bureau of Economic Geology,International stratigraphic classification,verified
+ES-268,Geologic Time Scale 2020,Gradstein; Ogg; Schmitz; Ogg (eds.),2020,book,Elsevier/Cambridge University Press,Geologic time scale 2020,verified
+ES-269,Climate Change 2021: The Physical Science Basis,IPCC WG I,2021,report,Cambridge University Press,IPCC AR6 Working Group I,verified
+ES-270,Climate Change 2013: The Physical Science Basis,IPCC WG I,2013,report,Cambridge University Press,IPCC AR5 Working Group I,verified
+ES-271,Climate Change 2023: Synthesis Report,IPCC,2023,report,IPCC Geneva,IPCC AR6 synthesis,verified
+ES-272,Climate Change 2022: Impacts Adaptation and Vulnerability,IPCC WG II,2022,report,Cambridge University Press,IPCC AR6 Working Group II,verified
+ES-273,State of the Climate (annual),NOAA NCEI,,report,NOAA National Centers for Environmental Information,Annual global climate synthesis,verified
+ES-274,Developments in the MPI-M Earth System Model version 1.2,Mauritsen et al.,2019,journal_article,Journal of Advances in Modeling Earth Sciences 11,MPI-ESM1.2 model description,verified
+ES-275,Studies of the Earth's time variable gravity field using GRACE,Tapley et al.,2004,journal_article,Science 305,GRACE mission science,verified

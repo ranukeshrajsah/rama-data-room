@@ -1,0 +1,24 @@
+{"id":"inst_seismometer","name":"Seismometer","category":"field instrument","description":"measures ground motion; three-component typical","domain":"seismology","verification_status":"verified"}
+{"id":"inst_gps","name":"GPS/GNSS Receiver","category":"field instrument","description":"precise positioning; used for geodesy, plate motion","domain":"geodesy","verification_status":"verified"}
+{"id":"inst_magnetometer","name":"Magnetometer","category":"field/lab instrument","description":"measures magnetic field; used in surveys and paleomagnetism","domain":"geophysics","verification_status":"verified"}
+{"id":"inst_gravimeter","name":"Gravimeter","category":"field instrument","description":"measures gravitational acceleration; used in mineral exploration","domain":"geophysics","verification_status":"verified"}
+{"id":"inst_hand_specimen","name":"Hand Lens","category":"field instrument","description":"10x magnification for mineral identification","domain":"field geology","verification_status":"verified"}
+{"id":"inst_compass","name":"Geologic Compass","category":"field instrument","description":"measures strike/dip, dip direction","domain":"field geology","verification_status":"verified"}
+{"id":"inst_acid_bottle","name":"Acid Bottle (HCl)","category":"field instrument","description":"tests carbonate minerals","domain":"field geology","verification_status":"verified"}
+{"id":"inst_streak_plate","name":"Streak Plate","category":"field instrument","description":"porcelain plate for streak test","domain":"mineralogy","verification_status":"verified"}
+{"id":"inst_mohs","name":"Mohs Hardness Kit","category":"field instrument","description":"set of minerals for hardness testing","domain":"mineralogy","verification_status":"verified"}
+{"id":"inst_xrf","name":"X-Ray Fluorescence (XRF) Spectrometer","category":"lab instrument","description":"elemental analysis of rocks/minerals","domain":"geochemistry","verification_status":"verified"}
+{"id":"inst_icp","name":"ICP-MS","category":"lab instrument","description":"trace element analysis; very sensitive","domain":"geochemistry","verification_status":"verified"}
+{"id":"inst_sem","name":"Scanning Electron Microscope (SEM)","category":"lab instrument","description":"high-resolution imaging and chemistry","domain":"petrology, mineralogy","verification_status":"verified"}
+{"id":"inst_xrd","name":"X-Ray Diffractometer (XRD)","category":"lab instrument","description":"identifies crystalline phases","domain":"mineralogy, petrology","verification_status":"verified"}
+{"id":"inst_microscope","name":"Petrographic Microscope","category":"lab instrument","description":"polarized light microscopy for thin sections","domain":"petrology","verification_status":"verified"}
+{"id":"inst_mass_spec","name":"Mass Spectrometer","category":"lab instrument","description":"isotope ratio measurements","domain":"geochronology","verification_status":"verified"}
+{"id":"inst_lidar","name":"LiDAR","category":"remote sensing","description":"laser ranging for topography","domain":"geomorphology","verification_status":"verified"}
+{"id":"inst_inclinometer","name":"Inclinometer","category":"field instrument","description":"measures slope angle, tilt","domain":"geotechnical","verification_status":"verified"}
+{"id":"inst_vane","name":"Vane Shear Test","category":"field instrument","description":"measures soil shear strength","domain":"geotechnical","verification_status":"verified"}
+{"id":"inst_core","name":"Core Sampler","category":"field instrument","description":"extracts sediment cores","domain":"sedimentology","verification_status":"verified"}
+{"id":"inst_ctd","name":"CTD (Conductivity-Temperature-Depth)","category":"oceanographic instrument","description":"profiles water column properties","domain":"oceanography","verification_status":"verified"}
+{"id":"inst_drifter","name":"Drifter Float","category":"oceanographic instrument","description":"tracks surface currents","domain":"oceanography","verification_status":"verified"}
+{"id":"inst_barometer","name":"Barometer","category":"atmospheric instrument","description":"measures atmospheric pressure","domain":"meteorology","verification_status":"verified"}
+{"id":"inst_radiosonde","name":"Radiosonde","category":"atmospheric instrument","description":"upper-air profiles of T, P, humidity","domain":"meteorology","verification_status":"verified"}
+{"id":"inst_radiometer","name":"Radiometer","category":"atmospheric/oceanic instrument","description":"measures radiation fluxes","domain":"climate","verification_status":"verified"}

@@ -1,0 +1,12 @@
+{
+  "corpus": "computer_science_master_corpus",
+  "root": "/Users/northiamran/Desktop/North/cs_main",
+  "built": "2026-11-25",
+  "status": "COMPLETE (v0.1) — corpus built; independent verification pending",
+  "scale": {"words_md": 2106809, "files": 915, "size": "18M", "sections": 66},
+  "treatises": "~700 markdown treatises, target >=3000 words each; ~21 files may remain marginally under target (see CONTINUATION.md)",
+  "databases": {"algorithms": "50_ALGORITHM_DATABASE/algorithms.json + tested implementations", "languages": 36, "hardware": 51, "protocols": 34, "benchmarks": 43, "standards": 86, "literature": 91, "scientists": 88, "institutions": 24, "knowledge_graph": {"entities": 639, "relationships": 863}},
+  "code": {"tests_passing": 129, "packages": 18, "interpreter": "/opt/anaconda3/bin/python3"},
+  "verification": "code tested; treatise content is expert draft — formal verification of proofs/claims NOT performed",
+  "agents_used": "~110 subagent runs across 3 waves (coverage, depth expansion, verification)"
+}

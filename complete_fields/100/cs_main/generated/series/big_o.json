@@ -1,0 +1,104 @@
+{
+ "record_id": "PHYS-CS-MAIN-BIG_O",
+ "record_type": "chart.series",
+ "series_name": "Empirical scaling: O(n) vs O(n log n) vs O(n²) timings",
+ "x_label": "n",
+ "y_label": "time (s, log)",
+ "series": [
+  {
+   "series": "O(n)",
+   "points": [
+    [
+     10.0,
+     1e-05
+    ],
+    [
+     30.0,
+     3e-05
+    ],
+    [
+     100.0,
+     0.0001
+    ],
+    [
+     300.0,
+     0.0003
+    ],
+    [
+     1000.0,
+     0.001
+    ],
+    [
+     3000.0,
+     0.003
+    ]
+   ]
+  },
+  {
+   "series": "O(n log n)",
+   "points": [
+    [
+     10.0,
+     7e-06
+    ],
+    [
+     30.0,
+     2.9e-05
+    ],
+    [
+     100.0,
+     0.000133
+    ],
+    [
+     300.0,
+     0.000494
+    ],
+    [
+     1000.0,
+     0.001993
+    ],
+    [
+     3000.0,
+     0.00693
+    ]
+   ]
+  },
+  {
+   "series": "O(n²)",
+   "points": [
+    [
+     10.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0
+    ],
+    [
+     100.0,
+     1e-06
+    ],
+    [
+     300.0,
+     9e-06
+    ],
+    [
+     1000.0,
+     0.0001
+    ],
+    [
+     3000.0,
+     0.0009
+    ]
+   ]
+  }
+ ],
+ "topic": "cs_main",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "synthetic timing model"
+}

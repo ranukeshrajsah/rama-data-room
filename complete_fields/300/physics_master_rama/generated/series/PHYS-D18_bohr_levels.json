@@ -1,0 +1,105 @@
+{
+ "record_id": "PHYS-PHYS-D18-SERIES-BOHR_LEVELS",
+ "record_type": "chart.series",
+ "series_name": "Bohr levels E_n=−13.6/n² eV & series wavelengths",
+ "x_label": "n / transition index",
+ "y_label": "E (eV) / λ (nm)",
+ "series": [
+  {
+   "series": "E_n (eV)",
+   "points": [
+    [
+     1.0,
+     -13.6
+    ],
+    [
+     2.0,
+     -3.4
+    ],
+    [
+     3.0,
+     -1.511111
+    ],
+    [
+     4.0,
+     -0.85
+    ],
+    [
+     5.0,
+     -0.544
+    ],
+    [
+     6.0,
+     -0.377778
+    ],
+    [
+     7.0,
+     -0.277551
+    ],
+    [
+     8.0,
+     -0.2125
+    ]
+   ]
+  },
+  {
+   "series": "Lyman λ (nm)",
+   "points": [
+    [
+     2.0,
+     121.543604
+    ],
+    [
+     3.0,
+     102.552416
+    ],
+    [
+     4.0,
+     97.234883
+    ],
+    [
+     5.0,
+     94.95594
+    ],
+    [
+     6.0,
+     93.762209
+    ]
+   ]
+  },
+  {
+   "series": "Balmer λ (nm)",
+   "points": [
+    [
+     3.0,
+     656.33546
+    ],
+    [
+     4.0,
+     486.174415
+    ],
+    [
+     5.0,
+     434.084299
+    ],
+    [
+     6.0,
+     410.209663
+    ],
+    [
+     7.0,
+     397.042439
+    ]
+   ]
+  }
+ ],
+ "topic": "PHYS-D18-atomic-physics",
+ "tags": [
+  "generated",
+  "chart_series",
+  "treatise"
+ ],
+ "confidence": 1.0,
+ "source_ref": "physics_master_rama/scripts/build_real_assets.py",
+ "source_formula_or_dataset": "E_n=−13.6/n² eV"
+}

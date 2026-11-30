@@ -1,0 +1,204 @@
+{
+  "database": "cs_corpus_research_gaps",
+  "version": "0.1",
+  "created": "2026-11-24",
+  "note": "Known gaps observed by agent_references during corpus construction (sections 54-63). Other agents may have filled some treatise-level gaps concurrently; this file covers reference-layer gaps and cross-cutting issues.",
+  "gaps": [
+    {
+      "id": "gap-01",
+      "category": "missing_implementation",
+      "description": "No executable B-tree or LSM-tree implementation exists in the corpus projects; kvstore uses whole-file JSON snapshots only. A real storage-engine lab (B-tree insert/split, LSM compaction) is the highest-value missing implementation.",
+      "severity": "high",
+      "suggested_action": "Add project: toy B-tree with insert/search/delete + tests; extend kvstore with append-only log."
+    },
+    {
+      "id": "gap-02",
+      "category": "missing_implementation",
+      "description": "No real networking stack implementation: toyhttp wraps http.server (not raw sockets); mini_network lab only does echo. Missing: HTTP/1.1 request parser on raw sockets, or a minimal TCP state machine.",
+      "severity": "medium",
+      "suggested_action": "Extend lab04 or new project: parse HTTP request bytes manually, emit response."
+    },
+    {
+      "id": "gap-03",
+      "category": "unverified_claim",
+      "description": "scientists_db.json and literature_db.json contain bibliographic details (years, venues, DOIs) verified from memory, not against primary sources. DOIs especially should be spot-checked.",
+      "severity": "medium",
+      "suggested_action": "Cross-check DOIs/venues via doi.org or DBLP before marking status beyond DRAFT."
+    },
+    {
+      "id": "gap-04",
+      "category": "missing_coverage",
+      "description": "58_SCIENTISTS coverage skews to Anglophone male pioneers; women/underrepresented figures thin (Lovelace, Hamilton, Liskov, Perlman, Fei-Fei Li present; missing Frances Allen, Jean Sammet, Adele Goldberg, Karen Spärck Jones, Mary Allen Wilkes). No industry figures (Torvalds, Stallman, Gates).",
+      "severity": "medium",
+      "suggested_action": "Add ~10 dossiers next pass; also non-CS computing historians."
+    },
+    {
+      "id": "gap-05",
+      "category": "missing_coverage",
+      "description": "55_BENCHMARKS contains no measured results by design; there is no corpus mechanism yet for recording actual benchmark runs with hardware provenance. MLPerf/SPEC numbers cited elsewhere cannot be verified against this DB.",
+      "severity": "low",
+      "suggested_action": "Define a results-record schema (hardware, date, config, raw output) for future measured entries."
+    },
+    {
+      "id": "gap-06",
+      "category": "kg_coverage",
+      "description": "knowledge_graph has 218 entities concentrated in theory/AI/networking; thin coverage of: formal methods (TLA+, Coq, Isabelle), security tooling, databases internals (B-tree, WAL, MVCC), graphics pipeline, embedded/real-time, quantum algorithms.",
+      "severity": "medium",
+      "suggested_action": "Extend gen_kg.py with ~50 more entities from sections 34-38, 21-23 once treatises exist to cite."
+    },
+    {
+      "id": "gap-07",
+      "category": "kg_semantics",
+      "description": "KG relation semantics are informal: 'related_to' carries authorship/affiliation notes rather than dedicated relations; 'proves'/'implements' usage is loose in places (e.g., AES 'implements' FIPS 197 is really 'specified_by' reversed). No OWL/RDF export or SHACL validation exists.",
+      "severity": "low",
+      "suggested_action": "Consider adding 'authored', 'affiliated_with', 'specified_by' relation types or an edge-properties schema; emit RDF Turtle for interoperability."
+    },
+    {
+      "id": "gap-08",
+      "category": "lab_coverage",
+      "description": "Labs cover algorithms/OS-theory/crypto/NN/DB/parsing but none for: concurrency (threads/races), formal verification, performance profiling, git/version control workflows, container basics, or a capstone project.",
+      "severity": "medium",
+      "suggested_action": "Add labs 08-10: race-condition demo with threading, a git-workflow lab, profiling lab with cProfile/perf."
+    },
+    {
+      "id": "gap-09",
+      "category": "unverified_claim",
+      "description": "is_prime Miller-Rabin bound is documented as finite-but-large; exact deterministic bound for the 12-base witness set is not stated precisely in code (hedged in README). cryptopanel depends on this for correctness claims.",
+      "severity": "low",
+      "suggested_action": "Either cite the exact known bound (Jaeschke/others) with source, or switch to sympy.isprime for guaranteed correctness in tests."
+    },
+    {
+      "id": "gap-10",
+      "category": "missing_coverage",
+      "description": "No treatise-style .md files were produced by this agent — all deliverables are databases/code/labs. Treatise coverage depends entirely on other agents (02-53 sections).",
+      "severity": "info",
+      "suggested_action": "None for this agent; audit section 00_MASTER_INDEX once all agents report."
+    },
+    {
+      "id": "gap-11",
+      "category": "testing_gap",
+      "description": "toyhttp tests use http.client against ephemeral port — good; but no test covers concurrent requests, large bodies, or malformed HTTP. kvstore has no concurrency test. scheduler has no randomized stress test against a reference implementation.",
+      "severity": "low",
+      "suggested_action": "Add property-based tests (hypothesis) for scheduler invariants and exprcalc vs Python eval."
+    },
+    {
+      "id": "gap-12",
+      "category": "versioning",
+      "description": "Standards DB versions (e.g., 'PCIe 7.0 released 2025', 'Unicode 16.0', 'ECMA-262 15th ed') reflect knowledge cutoff; fast-moving standards (Vulkan 1.4, Bluetooth 5.4) may have newer revisions.",
+      "severity": "low",
+      "suggested_action": "Re-verify version strings against official sources at each corpus release."
+    },
+    {
+      "id": "gap-13",
+      "category": "missing_lab",
+      "section": "60_PRACTICAL_LABORATORIES",
+      "detail": "Corpus audit: only 7 labs exist (sorting/DS, TM simulator, hash crypto, mini network, NN scratch, DB engine, expression parser). No lab covers: concurrency/race conditions, compiler construction end-to-end, OS scheduler/VM, performance profiling, version-control workflows, container fundamentals, or a security exploit demo. Treatise sections 10-18 have substantial content but zero hands-on labs.",
+      "priority": "high",
+      "suggested_agent": "agent_labs"
+    },
+    {
+      "id": "gap-14",
+      "category": "missing_implementation",
+      "section": "61_REFERENCE_IMPLEMENTATIONS",
+      "detail": "Only 4 reference projects exist (mini_lang, raftsim, pathfinder, bloomfilter). Missing executable counterparts for high-traffic treatise topics: a toy compiler (parser->IR->x86), a mini OS kernel or shell, a git-like VCS, a crypto protocol (TLS handshake or PAKE), a small quantum simulator, a neural-network training loop beyond lab05's XOR scope.",
+      "priority": "high",
+      "suggested_agent": "agent_implementations"
+    },
+    {
+      "id": "gap-15",
+      "category": "thin_content",
+      "section": "15_HARDWARE_DESIGN",
+      "detail": "Word-count audit: 15_HARDWARE_DESIGN is the thinnest treatise section (~6,018 words / 9 files, ~600 words per file vs 1,000-3,000 elsewhere). Topics like processor families, DRAM controllers, lithography, and security mechanisms are covered only at survey depth — no microarchitecture-level detail (pipeline stages, ROB, TLB walk examples).",
+      "priority": "high",
+      "suggested_agent": "agent_hardware"
+    },
+    {
+      "id": "gap-16",
+      "category": "thin_content",
+      "section": "39_SCIENTIFIC_COMPUTING",
+      "detail": "~6,784 words / 11 files; several files under 600 words (comp physics/bio/neuro 534, HPC supercomputing 566). Missing depth: no worked numerical examples, no code listings for FEM/FD schemes, HPC content lacks scheduling (Slurm) and I/O (MPI-IO, parallel HDF5) depth.",
+      "priority": "medium",
+      "suggested_agent": "agent_scientific"
+    },
+    {
+      "id": "gap-17",
+      "category": "thin_content",
+      "section": "40_INTERDISCIPLINARY_COMPUTING",
+      "detail": "~6,865 words / 12 files; thinnest interdisciplinary coverage (~500-550 words/file). Computational biology, GIS, CSS, and edtech files are sketch-level — likely need expansion or explicit scoping notes to avoid implying depth.",
+      "priority": "medium",
+      "suggested_agent": "agent_interdisciplinary"
+    },
+    {
+      "id": "gap-18",
+      "category": "thin_content",
+      "section": "43_SOFTWARE_ECOSYSTEMS + 45_RELIABILITY_AND_SAFETY + 42_EMERGING_COMPUTATION",
+      "detail": "Secondary-thin cluster: 43 (~9,351 words / 8 files, ~1,000/file but only 8 topics), 45 (~9,082 / 10), 42 (~9,525 / 14). 43 has no treatise on package-registry security/typosquatting depth; 45 lacks FMEA/FTA worked examples; 42 thin on neuromorphic and DNA-storage specifics.",
+      "priority": "medium",
+      "suggested_agent": "agent_ecosystems / agent_reliability / agent_emerging"
+    },
+    {
+      "id": "gap-19",
+      "category": "unverified",
+      "section": "14_DIGITAL_LOGIC + 04_MATHEMATICAL_FOUNDATIONS",
+      "detail": "Both sections are mid-thin (~9,103 and ~9,626 words) and contain hardware/numerical claims (timing diagrams, numerical stability bounds) that should be cross-checked against primary sources — no inline citations were verified in the audit.",
+      "priority": "medium",
+      "suggested_agent": "agent_audit"
+    },
+    {
+      "id": "gap-20",
+      "category": "missing_topic",
+      "section": "19_COMPUTER_NETWORKS + 53_PROTOCOL_DATABASE",
+      "detail": "Treatises cover TCP/IP/HTTP well, but cross-check shows thin explicit coverage of: QUIC/HTTP3 internals (loss recovery, connection migration), BGP route-leak/RPKI security operations, and P4/ programmable data planes. Verify presence in 19/20 before assigning.",
+      "priority": "medium",
+      "suggested_agent": "agent_networking"
+    },
+    {
+      "id": "gap-21",
+      "category": "missing_topic",
+      "section": "26-28 (ML/DL/GenAI)",
+      "detail": "Heavy coverage exists, but audit flags probable gaps: mechanistic interpretability, RLHF/DPO failure modes at depth, retrieval-augmented generation evaluation methodology, and efficient-inference techniques (quantization formats GPTQ/AWQ/GGUF comparisons) — spot-check 27/28 treatises before scheduling.",
+      "priority": "medium",
+      "suggested_agent": "agent_ml"
+    },
+    {
+      "id": "gap-22",
+      "category": "missing_lab",
+      "section": "34_CYBERSECURITY + 35_CRYPTOGRAPHY",
+      "detail": "lab03 covers hash crypto but there is no lab for: TLS handshake inspection (openssl s_client + Wireshark), symmetric cipher modes (AES-CBC vs GCM padding oracle demo), or a small public-key protocol (Diffie-Hellman MITM demo). High pedagogical value, low implementation cost.",
+      "priority": "medium",
+      "suggested_agent": "agent_labs"
+    },
+    {
+      "id": "gap-23",
+      "category": "no_implementation",
+      "section": "07_THEORY_OF_COMPUTATION + 08_COMPUTATIONAL_COMPLEXITY",
+      "detail": "07 is the largest section (~31.7k words) but reference layer has no implementations: no NP-completeness reduction playground, no SAT solver toy, no complexity-classification tool. A SAT-solver-from-scratch project would tie 07+08 together.",
+      "priority": "low",
+      "suggested_agent": "agent_implementations"
+    },
+    {
+      "id": "gap-24",
+      "category": "thin_content",
+      "section": "16_MEMORY_AND_STORAGE + 17_OPERATING_SYSTEMS",
+      "detail": "Treatise depth is adequate (~25k/18k words) but filesystems.md and storage engines content may lack worked I/O-path walkthroughs (syscall->VFS->page cache->device). Cross-check against lab06 DB engine scope for overlap.",
+      "priority": "low",
+      "suggested_agent": "agent_storage"
+    },
+    {
+      "id": "gap-25",
+      "category": "unverified",
+      "section": "56_STANDARDS/standards_db.json",
+      "detail": "Standards DB now has 86 entries but many new entries cite version strings (e.g., 'PCIe 7.0 (2025)', 'IEEE 802.15.4-2020', 'USB4 v2.0', 'OpenAPI 3.1.x') recorded from knowledge cutoff. Fast-moving specs (3GPP releases, NVMe spec versions, ACPI revisions) need verification against official sources before publication.",
+      "priority": "medium",
+      "suggested_agent": "agent_audit"
+    },
+    {
+      "id": "gap-26",
+      "category": "missing_topic",
+      "section": "02-09 foundations",
+      "detail": "Foundations are well-covered by word count, but cross-reference check shows possible gaps: no dedicated treatise on information theory (entropy/coding) — verify under 03/04/49; no explicit numerical-analysis section (would belong to 39 or 04); graph theory coverage exists in 03 but algorithms in 05 should cross-link.",
+      "priority": "low",
+      "suggested_agent": "agent_foundations"
+    }
+  ]
+}

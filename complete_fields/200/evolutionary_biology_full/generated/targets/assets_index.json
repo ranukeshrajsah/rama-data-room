@@ -1,0 +1,254 @@
+{
+ "record_id": "PHYS-EVOLUTIONARY-ASSET-INDEX",
+ "record_type": "corpus.asset_index",
+ "domain": "evolutionary_biology_full",
+ "asset_count": 9,
+ "assets": [
+  {
+   "record_id": "PHYS-EVOLUTIONARY-EPIDEMIC",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/epidemic.png",
+   "asset_kind": "plot",
+   "caption": "SIR epidemic model (β=0.4, γ=0.1)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "SIR epidemic model (β=0.4, γ=0.1)",
+   "ocr_text": "dS/dt=−βSI/N, dI/dt=βSI/N−γI, dR/dt=γI",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "epidemic",
+    "disease",
+    "spread",
+    "infection"
+   ],
+   "source_formula_or_dataset": "dS/dt=−βSI/N, dI/dt=βSI/N−γI, dR/dt=γI",
+   "linked_md_files": [
+    "11_PALEONTOLOGY_AND_THE_FOSSIL_RECORD/45_foundations_of_evolutionary_paleontology.md",
+    "18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/74_molecular_and_genomic_research_methods.md",
+    "18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/README.md",
+    "00_CORPUS_ARCHITECTURE/MASTER_INDEX.md",
+    "14_HUMAN_EVOLUTION/57_origins_of_primates.md",
+    "14_HUMAN_EVOLUTION/README.md",
+    "08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/31_phenotypic_plasticity.md",
+    "08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/README.md",
+    "09_MOLECULAR_AND_GENOMIC_EVOLUTION/37_transposable_elements_and_genome_dynamics.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-EXTINCTION",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/extinction.png",
+   "asset_kind": "plot",
+   "caption": "Species extinction trajectory (background + pulse events)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Species extinction trajectory (background + pulse events)",
+   "ocr_text": "end-Permian style drop",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "extinction",
+    "mass extinction",
+    "diversity",
+    "fossil"
+   ],
+   "source_formula_or_dataset": "end-Permian style drop",
+   "linked_md_files": [
+    "08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/32_evolution_of_morphology_and_body_plans.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-GENETIC_DRIFT",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/genetic_drift.png",
+   "asset_kind": "plot",
+   "caption": "Genetic drift: heterozygosity decay H_t=H_0 e^{−t/2N}",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Genetic drift: heterozygosity decay H_t=H_0 e^{−t/2N}",
+   "ocr_text": "N_e=50 diploid",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "drift",
+    "heterozygosity",
+    "population genetics",
+    "neutral"
+   ],
+   "source_formula_or_dataset": "N_e=50 diploid",
+   "linked_md_files": [],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-HARDY_WEINBERG",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/hardy_weinberg.png",
+   "asset_kind": "plot",
+   "caption": "Hardy–Weinberg genotype frequencies vs allele freq p",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Hardy–Weinberg genotype frequencies vs allele freq p",
+   "ocr_text": "p²+2pq+q²=1",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "allele",
+    "genotype",
+    "frequency",
+    "population genetics"
+   ],
+   "source_formula_or_dataset": "p²+2pq+q²=1",
+   "linked_md_files": [
+    "14_HUMAN_EVOLUTION/58_hominin_evolution.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-MOLECULAR_CLOCK",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/molecular_clock.png",
+   "asset_kind": "plot",
+   "caption": "Molecular clock: neutral divergence d≈μt",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Molecular clock: neutral divergence d≈μt",
+   "ocr_text": "μ≈10⁻⁸/site/yr",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "molecular clock",
+    "divergence",
+    "evolution",
+    "speciation"
+   ],
+   "source_formula_or_dataset": "μ≈10⁻⁸/site/yr",
+   "linked_md_files": [
+    "README.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-POPULATION_GROWTH",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/population_growth.png",
+   "asset_kind": "plot",
+   "caption": "Logistic population growth P(t)=K/(1+((K−P0)/P0)e^{−rt})",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Logistic population growth P(t)=K/(1+((K−P0)/P0)e^{−rt})",
+   "ocr_text": "K=100, r=2, P0=5",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "population",
+    "growth",
+    "carrying capacity",
+    "logistic"
+   ],
+   "source_formula_or_dataset": "K=100, r=2, P0=5",
+   "linked_md_files": [
+    "00_CORPUS_ARCHITECTURE/EVIDENCE_AND_SCIENTIFIC_RELIABILITY_SYSTEM.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-PREDATOR_PREY",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/predator_prey.png",
+   "asset_kind": "plot",
+   "caption": "Lotka–Volterra predator–prey oscillations",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Lotka–Volterra predator–prey oscillations",
+   "ocr_text": "dx/dt=ax−bxy, dy/dt=−cy+dxy",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "predator",
+    "prey",
+    "population",
+    "oscillation"
+   ],
+   "source_formula_or_dataset": "dx/dt=ax−bxy, dy/dt=−cy+dxy",
+   "linked_md_files": [
+    "11_PALEONTOLOGY_AND_THE_FOSSIL_RECORD/45_foundations_of_evolutionary_paleontology.md",
+    "18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/74_molecular_and_genomic_research_methods.md",
+    "18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/README.md",
+    "00_CORPUS_ARCHITECTURE/EVIDENCE_AND_SCIENTIFIC_RELIABILITY_SYSTEM.md",
+    "14_HUMAN_EVOLUTION/57_origins_of_primates.md",
+    "14_HUMAN_EVOLUTION/README.md",
+    "08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/31_phenotypic_plasticity.md",
+    "08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/README.md",
+    "09_MOLECULAR_AND_GENOMIC_EVOLUTION/37_transposable_elements_and_genome_dynamics.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-SELECTION",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/selection.png",
+   "asset_kind": "plot",
+   "caption": "Selection gradient: fitness w(s) vs trait value s",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Selection gradient: fitness w(s) vs trait value s",
+   "ocr_text": "stabilizing selection",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "selection",
+    "fitness",
+    "trait",
+    "natural selection"
+   ],
+   "source_formula_or_dataset": "stabilizing selection",
+   "linked_md_files": [],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  },
+  {
+   "record_id": "PHYS-EVOLUTIONARY-SPECIATION",
+   "record_type": "asset.metadata",
+   "asset_path": "assets/speciation.png",
+   "asset_kind": "plot",
+   "caption": "Species accumulation curve S(t) (speciation-extinction balance)",
+   "width_px": 880,
+   "height_px": 460,
+   "format": "png",
+   "alt_text": "Species accumulation curve S(t) (speciation-extinction balance)",
+   "ocr_text": "rarefaction-style saturation",
+   "related_records": [],
+   "topic": "evolutionary_biology_full",
+   "concept_tags": [
+    "speciation",
+    "species",
+    "diversity",
+    "accumulation"
+   ],
+   "source_formula_or_dataset": "rarefaction-style saturation",
+   "linked_md_files": [
+    "README.md"
+   ],
+   "confidence": 1.0,
+   "generated_by": "complete_fields/scripts/build_domain_assets.py"
+  }
+ ]
+}

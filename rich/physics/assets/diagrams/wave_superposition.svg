@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" fill="white"/>
+  <text x="20" y="28" font-family="Helvetica" font-size="16" fill="#222">Superposition y1 + y2 — standing-wave fixture</text>
+  <g stroke="#bbb" stroke-width="1">
+    <line x1="40" y1="150" x2="600" y2="150"/>
+    <line x1="40" y1="80" x2="40" y2="220"/>
+    <line x1="600" y1="80" x2="600" y2="220"/>
+  </g>
+  <path d="M40,150 C120,60 200,240 280,150 S440,60 520,150 S600,120 600,150" fill="none" stroke="#1f4e79" stroke-width="2"/>
+  <path d="M40,150 C120,240 200,60 280,150 S440,240 520,150 S600,180 600,150" fill="none" stroke="#d62728" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M40,150 C120,150 200,150 280,150 S440,150 520,150 S600,150 600,150" fill="none" stroke="#2ca02c" stroke-width="3"/>
+  <text x="500" y="100" font-family="Helvetica" font-size="12" fill="#1f4e79">y1 = sin(kx-wt)</text>
+  <text x="500" y="270" font-family="Helvetica" font-size="12" fill="#a02020">y2 = sin(kx+wt) dashed</text>
+  <text x="500" y="290" font-family="Helvetica" font-size="12" fill="#2d7a2d">sum (green)</text>
+</svg>

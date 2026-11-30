@@ -1,0 +1,11 @@
+record_id	record_type	topic	subtopic	tags	confidence	source_ref	body	semimajor_axis_AU	period_days	eccentricity	inclination_deg	note
+PHYS-DS-PLNT-001	physics.planetary_body	solar_system	terrestrial	planet;mercury	0.99	JPL Horizons approx	Mercury	0.387	87.97	0.206	7.0	small, hot, eccentric
+PHYS-DS-PLNT-002	physics.planetary_body	solar_system	terrestrial	planet;venus	0.99	JPL Horizons approx	Venus	0.723	224.70	0.007	3.4	retrograde rotation
+PHYS-DS-PLNT-003	physics.planetary_body	solar_system	terrestrial	planet;earth	0.99	JPL Horizons approx	Earth	1.000	365.25	0.017	0.0	reference body
+PHYS-DS-PLNT-004	physics.planetary_body	solar_system	terrestrial	planet;mars	0.99	JPL Horizons approx	Mars	1.524	686.98	0.093	1.85	Olympus Mons host
+PHYS-DS-PLNT-005	physics.planetary_body	solar_system	gas_giant	planet;jupiter	0.99	JPL Horizons approx	Jupiter	5.203	4332.6	0.049	1.3	Great Red Spot
+PHYS-DS-PLNT-006	physics.planetary_body	solar_system	gas_giant	planet;saturn	0.99	JPL Horizons approx	Saturn	9.537	10759	0.056	2.5	rings
+PHYS-DS-PLNT-007	physics.planetary_body	solar_system	ice_giant	planet;uranus	0.99	JPL Horizons approx	Uranus	19.19	30687	0.046	0.77	extreme axial tilt
+PHYS-DS-PLNT-008	physics.planetary_body	solar_system	ice_giant	planet;neptune	0.99	JPL Horizons approx	Neptune	30.07	60190	0.010	1.77	fastest winds
+PHYS-DS-PLNT-009	physics.planetary_body	solar_system	dwarf	planet;pluto	0.95	JPL Horizons approx	Pluto	39.48	90560	0.249	17.1	reclassified 2006
+PHYS-DS-PLNT-010	physics.planetary_body	solar_system	small_body	moon;moon	0.99	JPL Horizons approx	Moon	0.00257	27.32	0.055	5.1	tidal locking

@@ -1,0 +1,1068 @@
+{
+ "database": "hardware_db",
+ "version": "0.2",
+ "created": "2026-11-24",
+ "updated": "2026-12-01",
+ "description": "Curated database of hardware architectures, ISAs, and major hardware components. Each entry records purpose, architecture, interfaces, performance class, power/thermal notes, limitations, standards, documentation sources, and verification date. Product-specific benchmark numbers are approximate and should be verified against vendor sources before citation.",
+ "entries": [
+  {
+   "id": "hw-x86-64",
+   "name": "x86-64 (Intel/AMD)",
+   "category": "ISA / CPU family",
+   "purpose": "General-purpose computing for desktop, laptop, workstation, and server",
+   "architecture": "CISC ISA, variable-length instructions (1-15 bytes), 16 architectural GP registers, TSO memory model, ring-0..3 privilege, extensive SIMD extensions (SSE/AVX/AVX-512), microcoded legacy instructions",
+   "interfaces": "PCIe (device attach), DDR4/DDR5 memory, SATA/NVMe storage, USB, PCIe-attached GPUs and accelerators",
+   "performance_class": "High single-thread and multi-thread throughput; desktop 4-16 cores, server 32-128+ cores; IPC typically 3-6 on modern OOO cores",
+   "power_thermal": "High-performance cores 65W-250W+ TDP; mobile variants (Atom, efficiency cores) 5-15W; thermal throttling common on sustained all-core loads",
+   "limitations": "Complex decode for variable-length ISA; high power vs. Arm/RISC-V at same performance; backward-compatibility legacy instructions; AVX-512 downclocking on some early implementations",
+   "standards": [
+    "Intel 64 and IA-32 Architectures Software Developer Manuals",
+    "AMD64 Architecture Programmer's Manual",
+    "PC System Design Guide"
+   ],
+   "doc_sources": [
+    "intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html",
+    "amd.com/en/support/tech-docs.html"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-armv8-a",
+   "name": "Armv8-A / Armv9-A (Arm)",
+   "category": "ISA / CPU family",
+   "purpose": "General-purpose computing across mobile, embedded, IoT, and server segments",
+   "architecture": "RISC ISA, fixed 32-bit A64 instructions, 31 GP registers + SP/PC/PSTATE, weakly-ordered memory model, privilege EL0-EL3, mandatory/optional extensions (NEON, SVE, SME, crypto, PAC, MTE)",
+   "interfaces": "AMBA AXI/CHI on-chip interconnects, PCIe/CXL off-chip, LPDDR/DDR memory, vendor-specific SoC integration",
+   "performance_class": "Broad range: in-order microcontroller-class (Cortex-M) to out-of-order application cores (Cortex-X, Neoverse) competitive with x86 in server/workload-specific benchmarks",
+   "power_thermal": "Leading performance-per-watt in mobile/embedded; server parts (Neoverse V/N2) 100-300W class; SVE/SME improve perf/watt for vector workloads",
+   "limitations": "Per-core licensing royalty model; implementation fragmentation across licensees; weak memory model increases software complexity vs x86 TSO",
+   "standards": [
+    "Arm Architecture Reference Manual (Armv8-A, Armv9-A)"
+   ],
+   "doc_sources": [
+    "developer.arm.com/documentation/ddi0487/latest"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-riscv",
+   "name": "RISC-V",
+   "category": "ISA / CPU family",
+   "purpose": "Open, royalty-free general-purpose ISA for embedded, research, and emerging high-performance markets",
+   "architecture": "Open RISC ISA; RV32/RV64/RV128 widths; base integer ISAs (I/M/A/F/D/C) plus modular extensions (V vector, B bitmanip, Zicsr, etc.); weakly-ordered memory model; M/S/U privilege modes; compressed 16-bit instructions",
+   "interfaces": "TileLink/AXI-class on-chip fabrics; standard off-chip interfaces defined by platform vendors (PCIe for application-class cores)",
+   "performance_class": "Extremely broad: microcontroller cores (<50MHz-500MHz) to application-class out-of-order cores (SiFive P-series, Ventana Veyron) approaching Arm/x86 class performance",
+   "power_thermal": "Ultra-low-power microcontroller implementations (PULP) at mW levels; high-performance cores comparable to Arm in perf/watt claims",
+   "limitations": "Software/toolchain ecosystem less mature than x86/Arm; extension fragmentation across implementations; fewer shipping high-volume application-class parts",
+   "standards": [
+    "RISC-V Unprivileged ISA Specification",
+    "RISC-V Privileged ISA Specification",
+    "RISC-V Vector Extension v1.0"
+   ],
+   "doc_sources": [
+    "riscv.org/technical/specifications/"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-apple-silicon",
+   "name": "Apple Silicon (M-series)",
+   "category": "SoC family",
+   "purpose": "Apple's custom Arm-based SoCs for Mac, iPad, iPhone; unified CPU+GPU+Neural Engine",
+   "architecture": "Armv8/Armv9-compatible cores with Apple custom microarchitecture (Avalanche/Blizzard performance cores, Sawtooth efficiency cores); unified memory architecture shared by CPU/GPU/ANE; AMX matrix coprocessor",
+   "interfaces": "LPDDR5/LPDDR5X unified memory; Thunderbolt/USB4; custom Neural Engine interface",
+   "performance_class": "Among the highest performance-per-watt in client computing; CPU competitive with x86 flagships; GPU ~desktop discrete class on Max/Ultra variants",
+   "power_thermal": "7-100W class depending on SKU (base M to Ultra); sustained performance strong due to efficiency-core design",
+   "limitations": "Apple-only ecosystem; memory bandwidth shared across CPU/GPU limits GPU-heavy workloads vs discrete GPUs; macOS-only software stack",
+   "standards": [
+    "Armv8/9-A compatibility",
+    "Apple platform documentation (limited public detail)"
+   ],
+   "doc_sources": [
+    "support.apple.com/mac"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-nvidia-gpu",
+   "name": "NVIDIA GPU Architecture Family (Ampere/Ada/Hopper/Blackwell)",
+   "category": "GPU family",
+   "purpose": "Graphics rendering and massively parallel compute (CUDA) for gaming, datacenter, and AI training/inference",
+   "architecture": "SIMT execution; GPC\u2192SM hierarchy; warp schedulers; CUDA cores + Tensor Cores + RT cores; HBM2e/HBM3 memory; NVLink interconnect",
+   "interfaces": "PCIe Gen4/5 host attach; NVLink/NVSwitch GPU-GPU fabric; DisplayPort/HDMI video out; CXL emerging",
+   "performance_class": "Flagship datacenter parts (H100/B200 class) deliver hundreds of TFLOPS FP16/BF16 dense with tensor cores; consumer parts tens of TFLOPS class",
+   "power_thermal": "Datacenter GPUs 350-1000W TDP requiring liquid/advanced air cooling; consumer 75-450W; significant thermal design constraints",
+   "limitations": "CUDA ecosystem lock-in; high power and cost; memory capacity (80-192GB HBM) limits very large models; latency poor for serial code",
+   "standards": [
+    "CUDA programming model",
+    "PCIe Base Spec",
+    "Vulkan/DirectX graphics APIs"
+   ],
+   "doc_sources": [
+    "docs.nvidia.com/cuda",
+    "nvidia.com/en-us/data-center/"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-amd-gpu",
+   "name": "AMD GPU Architecture Family (RDNA/CDNA)",
+   "category": "GPU family",
+   "purpose": "Graphics (RDNA) and datacenter compute (CDNA) for gaming, HPC, and AI",
+   "architecture": "SIMT-like wavefront execution (64-thread wavefronts); WGP/CU hierarchy; matrix cores on CDNA/RDNA3+; HBM2e/HBM3 on datacenter; Infinity Fabric interconnect",
+   "interfaces": "PCIe Gen4/5; Infinity Fabric GPU-GPU; DisplayPort video out",
+   "performance_class": "CDNA datacenter parts (MI300X class) rival NVIDIA H100 in FP16/BF16 matrix workloads; RDNA consumer parts competitive for rasterization",
+   "power_thermal": "Datacenter 750W-1400W class (MI300X); consumer 150-350W; aggressive perf/watt improvements per generation",
+   "limitations": "ROCm software stack less mature than CUDA; smaller datacenter install base; memory capacity lower than NVIDIA flagship on some SKUs",
+   "standards": [
+    "ROCm/HIP programming model",
+    "Vulkan/DirectX"
+   ],
+   "doc_sources": [
+    "amd.com/en/products/software/rocm",
+    "rocm.docs.amd.com"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-google-tpu",
+   "name": "Google TPU (Tensor Processing Unit)",
+   "category": "AI accelerator",
+   "purpose": "Datacenter-scale acceleration of neural network training and inference",
+   "architecture": "Systolic-array matrix multiply units; MXU (matrix unit) + vector/scalar units; high-bandwidth interconnect (ICI) between chips; designed for dense GEMM workloads",
+   "interfaces": "PCIe host attach (earlier gen) or direct host interconnect; proprietary ICI chip-to-chip fabric; GCP integration",
+   "performance_class": "Trillions of OPS class per pod; optimized specifically for transformer/ML workloads; not competitive for general compute",
+   "power_thermal": "Pod-level power in the MW range; individual chips ~100-300W class; designed for datacenter cooling",
+   "limitations": "Not user-accessible hardware (GCP only); specialized for ML workloads; limited programmability outside TensorFlow/JAX ecosystem",
+   "standards": [
+    "Proprietary Google design; XLA/TF/JAX software stack"
+   ],
+   "doc_sources": [
+    "cloud.google.com/tpu/docs",
+    "Jouppi et al., 'In-Datacenter Performance Analysis of a Tensor Processing Unit' (ISCA 2017)"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-intel-gaudi",
+   "name": "Intel Gaudi / Gaudi3",
+   "category": "AI accelerator",
+   "purpose": "Datacenter AI training and inference acceleration, positioned as NVIDIA alternative",
+   "architecture": "Tensor processor cores (TPCs) with matrix/vector engines; 2D mesh of cores; high-bandwidth memory (HBM2e/HBM3); Ethernet-based interconnect",
+   "interfaces": "PCIe Gen5 host attach; RoCE/Ethernet inter-chip fabric",
+   "performance_class": "Gaudi3 claims ~1 PFLOP FP8 sparse per chip class; competitive with NVIDIA H100 in specific ML benchmarks",
+   "power_thermal": "~600-900W class per accelerator; requires datacenter cooling",
+   "limitations": "Smaller ecosystem than NVIDIA; software stack (SynapseAI, PyTorch support) still maturing; market traction unproven vs incumbents",
+   "standards": [
+    "PyTorch/TensorFlow integration",
+    "RoCE networking"
+   ],
+   "doc_sources": [
+    "intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi3.html"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-xilinx-fpga",
+   "name": "AMD/Xilinx FPGA Families (7-Series, UltraScale+, Versal)",
+   "category": "FPGA family",
+   "purpose": "Reconfigurable logic for prototyping, acceleration, aerospace/defense, and data center offload",
+   "architecture": "CLB-based fabric (6-input LUTs + flip-flops), block RAM, DSP slices, SerDes transceivers, hardened processor blocks (Versal has ARM cores + AI engines)",
+   "interfaces": "PCIe, DDR4/DDR5/HBM (high-end), 100G Ethernet, CXL emerging, JTAG configuration",
+   "performance_class": "From low-end Artix (hundreds of K LUTs) to Versal Premium (millions of LUTs + hardened AI engines); performance between MCU and ASIC",
+   "power_thermal": "5W (Artix) to 400W+ (Versal Premium VC1902); reconfigurable power overhead vs ASIC ~3-10x",
+   "limitations": "Higher power/perf overhead than ASIC; timing closure complexity; NRE lower than ASIC but unit cost higher at volume",
+   "standards": [
+    "Vivado design suite",
+    "IEEE 1800 SystemVerilog",
+    "PCIe/DDR standards"
+   ],
+   "doc_sources": [
+    "docs.amd.com",
+    "docs.xilinx.com"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-intel-fpga",
+   "name": "Intel FPGA Families (Cyclone, Arria, Stratix, Agilex)",
+   "category": "FPGA family",
+   "purpose": "Reconfigurable logic for communications, industrial, and data center acceleration",
+   "architecture": "CLB fabric (ALMs/LABs), M20K/MLAB memory, DSP blocks, hardened PCIe/DDR controllers, transceivers up to 116Gbps",
+   "interfaces": "PCIe Gen5, DDR5, 100G/400G Ethernet, PCIe/CXL",
+   "performance_class": "Agilex 7/9 families reach ~10M LEs class; positioned for 5G, cloud, edge",
+   "power_thermal": "10W (Cyclone 10) to 200W+ (Agilex); Intel emphasizes perf/watt vs prior gen",
+   "limitations": "Smaller market share than Xilinx historically; Intel FPGA business divested to Aptera (2024) \u2014 product roadmap continuity uncertain",
+   "standards": [
+    "Quartus Prime design suite",
+    "IEEE 1800 SystemVerilog"
+   ],
+   "doc_sources": [
+    "intel.com/content/www/us/en/products/details/fpga.html"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-arm-cortex-m",
+   "name": "ARM Cortex-M Family (Microcontrollers)",
+   "category": "Microcontroller family",
+   "purpose": "Embedded real-time control: IoT, automotive, industrial, consumer devices",
+   "architecture": "Armv6-M/Armv7-M/Armv8-M Thumb-2 ISA (16/32-bit mixed), in-order pipeline, 2-stage pipeline on M0/M0+, 3-stage on M3/M4/M7, optional FPU, optional DSP/SIMD extensions, optional TrustZone-M",
+   "interfaces": "AMBA APB/AHB internal fabric; vendor SoC defines external (SPI, I2C, UART, USB, Ethernet, CAN)",
+   "performance_class": "M0+: <1 DMIPS/MHz class; M7/M55/M85 up to ~600+ DMIPS at ~400-600MHz with DSP extensions; real-time deterministic",
+   "power_thermal": "Sub-mW to tens of mW active; deep sleep currents in \u00b5A range; no active cooling",
+   "limitations": "No MMU on most variants (MPU only); limited OS support vs application processors; vendor fragmentation of peripherals",
+   "standards": [
+    "Armv6-M/7-M/8-M Architecture Reference Manuals"
+   ],
+   "doc_sources": [
+    "developer.arm.com/ip-products/processors/cortex-m"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-arm-cortex-a",
+   "name": "ARM Cortex-A Family (Application Processors)",
+   "category": "CPU core family",
+   "purpose": "Application-class embedded and mobile SoC cores (smartphones, automotive, networking)",
+   "architecture": "Armv7-A/Armv8-A/Armv9-A; range from in-order (A35, A53) to out-of-order (A77, A78, X1/X2/X3); optional SVE/SME on Neoverse; big.LITTLE/DynamIQ clustering",
+   "interfaces": "AMBA AXI/CHI/NoC fabrics; SoC vendor integrates peripherals, GPU, NPU",
+   "performance_class": "A53-class ~2-4 DMIPS/MHz; X-class cores competitive with x86 mobile cores; Neoverse V/N for servers",
+   "power_thermal": "Efficiency cores 1-5W class per cluster; performance cores up to ~10W+ per core in mobile SoCs",
+   "limitations": "Licensing cost per core; vendor must license separately from foundry; feature fragmentation across implementers",
+   "standards": [
+    "Armv8-A/Armv9-A Architecture Reference Manual"
+   ],
+   "doc_sources": [
+    "developer.arm.com/ip-products/processors/cortex-a"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-riscv-mcu",
+   "name": "RISC-V Microcontroller Cores (PULP, SweRV, CV32/CV64)",
+   "category": "Microcontroller family",
+   "purpose": "Ultra-low-power embedded, IoT, sensor nodes, and research platforms",
+   "architecture": "RV32IMC/RV64IMAC subsets; in-order pipelines; 2-5 stage pipelines typical; optional F/D extensions; PULP adds hardware loop extensions and DSP",
+   "interfaces": "APB/AHB-class internal; vendor SoC peripherals (SPI/I2C/UART/USB)",
+   "performance_class": "10-500+ DMIPS depending on core and clock (typically <200MHz); PULP parallel clusters scale to hundreds of cores",
+   "power_thermal": "\u00b5W-mW active power; industry-leading energy efficiency for ML-at-edge (PULPissimo/PULPino platforms)",
+   "limitations": "Smaller software ecosystem than Arm Cortex-M; vendor toolchain maturity varies; fewer shipping products than established Arm MCUs",
+   "standards": [
+    "RISC-V Unprivileged/Privileged specs",
+    "PULP platform documentation"
+   ],
+   "doc_sources": [
+    "pulp-platform.org",
+    "riscv.org"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-ddr5",
+   "name": "DDR5 SDRAM",
+   "category": "Memory standard",
+   "purpose": "Main memory for desktops, servers, and high-end mobile (LPDDR5/5X variant)",
+   "architecture": "JEDEC-standard DRAM; 32/64-bit channels; on-die ECC; decision feedback equalization (DFE); double data rate; densities 8-64Gb per die; burst length 16",
+   "interfaces": "288-pin DIMM (desktop/server) or WLCSP/PoP (mobile); memory controller in CPU/SoC",
+   "performance_class": "JEDEC base speeds 3200-8800 MT/s (module-dependent overclocking beyond spec); typical desktop 4800-6400 MT/s; server RDIMM 4800-8800 MT/s",
+   "power_thermal": "1.1V core (down from 1.2V DDR4); improved power management states; module-level power ~5-15W per DIMM under load",
+   "limitations": "Early adoption issues (stability on some platforms); density-limited capacity vs DDR4 RDIMM in some SKUs; cost premium over DDR4",
+   "standards": [
+    "JEDEC JESD79-5 DDR5 SDRAM Standard"
+   ],
+   "doc_sources": [
+    "jedec.org/standards-documents/docs/jesd79-5"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-ddr4",
+   "name": "DDR4 SDRAM",
+   "category": "Memory standard",
+   "purpose": "Main memory for desktops, servers, and mainstream systems (still widely deployed)",
+   "architecture": "JEDEC-standard DRAM; 64-bit channels; densities 4-32Gb per die; burst length 8; bank groups for parallelism",
+   "interfaces": "288-pin DIMM (UDIMM/RDIMM/LRDIMM); memory controller in CPU/SoC",
+   "performance_class": "1600-3200 MT/s JEDEC; overclocked modules to ~4000-5000 MT/s; mature ecosystem",
+   "power_thermal": "1.2V core; ~3-10W per DIMM under load",
+   "limitations": "Superseded by DDR5 for new designs; lower bandwidth ceiling; aging platform support being phased out",
+   "standards": [
+    "JEDEC JESD79-4 DDR4 SDRAM Standard"
+   ],
+   "doc_sources": [
+    "jedec.org/standards-documents/docs/jesd79-4"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-lpddr5",
+   "name": "LPDDR5 / LPDDR5X",
+   "category": "Memory standard",
+   "purpose": "Low-power memory for mobile phones, tablets, IoT, and power-constrained devices",
+   "architecture": "JEDEC LPDDR standard; 16/32-bit channels; WLCSP or PoP packaging; improved power states; LPDDR5X adds PAM3 signaling and higher rates",
+   "interfaces": "Package-on-package (PoP) or discrete WLCSP; SoC-integrated controller",
+   "performance_class": "LPDDR5: 5500 MT/s; LPDDR5X: 8533 MT/s class (JEDEC); bandwidth 34-68 GB/s depending on channel config",
+   "power_thermal": "~0.5-1.1V operation; among the lowest-power DRAM standards; critical for battery life",
+   "limitations": "Not socketed/upgradable; bandwidth shared with CPU/GPU on SoC; capacity typically 8-16GB per package",
+   "standards": [
+    "JEDEC JESD209-5 LPDDR5",
+    "JESD209-5B LPDDR5X"
+   ],
+   "doc_sources": [
+    "jedec.org/standards-documents/docs/jesd209-5"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-hbm3",
+   "name": "HBM3 / HBM3E",
+   "category": "Memory standard",
+   "purpose": "High-bandwidth stacked memory for GPUs, AI accelerators, and HPC",
+   "architecture": "3D-stacked DRAM dies (8-12 high) with TSVs; 1024-bit interface per stack; PHY-on-logic-base-die; wide-and-short interconnect",
+   "interfaces": "Silicon interposer or organic substrate attach; not socketed",
+   "performance_class": "HBM3: ~819 GB/s per stack; HBM3E: up to ~1.2 TB/s per stack; 8-24GB capacity per stack; 4-8 stacks per GPU",
+   "power_thermal": "~4-7W per stack; integrated cooling via package substrate; major contributor to GPU power",
+   "limitations": "Very expensive; supply constrained (SK Hynix, Samsung, Micron); not user-replaceable; capacity limited vs DDR5 RDIMM",
+   "standards": [
+    "JEDEC JESD238 HBM3",
+    "JESD238A HBM3E"
+   ],
+   "doc_sources": [
+    "jedec.org/standards-documents/docs/jesd238"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-nvme",
+   "name": "NVMe SSD (PCIe-attached)",
+   "category": "Storage device",
+   "purpose": "High-performance solid-state storage for client and enterprise systems",
+   "architecture": "NAND flash + NVMe controller; PCIe electrical interface (Gen3/4/5); parallel command queues (up to 64K queues \u00d7 64K commands); form factors M.2/U.2/U.3/E1.S",
+   "interfaces": "PCIe Gen3 x4 (~3.5 GB/s), Gen4 x4 (~7 GB/s), Gen5 x4 (~14 GB/s); enterprise U.3 adds 12-24Gbps sideband",
+   "performance_class": "Consumer: 3,500-14,000 MB/s sequential, ~1M IOPS; enterprise: up to ~25GB/s and multi-million IOPS on high-end U.2/U.3/E1.S parts",
+   "power_thermal": "5-25W active; thermal throttling on sustained writes without heatsink; power management via APST",
+   "limitations": "Finite write endurance (TBW ratings); performance degrades as drive fills; cost per GB still ~5-10x HDD; DRAM-less budget drives slower under sustained load",
+   "standards": [
+    "NVM Express Base Specification 2.x",
+    "PCIe Base Specification"
+   ],
+   "doc_sources": [
+    "nvmexpress.org/specifications/"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-sata-ssd",
+   "name": "SATA SSD",
+   "category": "Storage device",
+   "purpose": "Cost-effective solid-state storage for legacy/budget systems",
+   "architecture": "NAND flash + SATA controller; SATA 3.0 (6 Gbps) interface; AHCI command protocol; 2.5\" form factor",
+   "interfaces": "SATA 3.0 6Gbps; backward compatible with SATA 1.5/3.0 Gb/s",
+   "performance_class": "~550 MB/s sequential max (SATA bandwidth limit); ~80-100K IOPS typical",
+   "power_thermal": "2-5W active; minimal cooling needed",
+   "limitations": "Bandwidth capped at 6Gbps; AHCI protocol overhead limits IOPS vs NVMe; being displaced by NVMe for new designs",
+   "standards": [
+    "Serial ATA 3.1 Specification",
+    "AHCI specification"
+   ],
+   "doc_sources": [
+    "sata-io.org"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-hdd",
+   "name": "HDD (Hard Disk Drive)",
+   "category": "Storage device",
+   "purpose": "High-capacity, low-cost bulk storage for archives, backups, and media",
+   "architecture": "Magnetic platters + read/write heads on actuator arm; SATA or SAS interface; perpendicular recording; SMR (shingled) on some high-capacity drives",
+   "interfaces": "SATA 6Gbps (~600 MB/s), SAS 12/24Gbps (~1.2-2.4 GB/s); enterprise SAS dominant for servers",
+   "performance_class": "Sequential ~250-300 MB/s (7200rpm), ~150-200 MB/s (5400rpm); IOPS ~100-200 (terrible for random)",
+   "power_thermal": "6-10W active, ~5W idle; 3.5\" enterprise or 2.5\" laptop variants; significant acoustic noise",
+   "limitations": "Mechanical latency (~5-10ms seek); poor random I/O; power/space inefficient vs SSD; failure rates increase with capacity",
+   "standards": [
+    "SATA/SAS specifications",
+    "T10 T13 standards"
+   ],
+   "doc_sources": [
+    "sata-io.org",
+    "t10.org"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-pcie",
+   "name": "PCI Express (PCIe)",
+   "category": "Interconnect standard",
+   "purpose": "General-purpose high-speed serial interconnect for GPUs, SSDs, NICs, and accelerators",
+   "architecture": "Layered protocol (transaction, data link, physical); serial point-to-point lanes; lane widths x1-x16; packet-switched with credit-based flow control",
+   "interfaces": "Card edge connectors, cable, or on-package (OCP NIC); backward compatible within generation",
+   "performance_class": "Gen3 x16: ~16 GB/s; Gen4 x16: ~32 GB/s; Gen5 x16: ~64 GB/s; Gen6 x16: ~128 GB/s (one-way)",
+   "power_thermal": "Slot power 75W (Gen3/4) up to 600W (Gen5 12V-2x6 connector); active cable power for long reaches",
+   "limitations": "Protocol overhead ~20-30% of raw bandwidth; point-to-point requires switches for fan-out; latency higher than on-chip fabrics",
+   "standards": [
+    "PCIe Base Specification (PCI-SIG)"
+   ],
+   "doc_sources": [
+    "pcisig.com"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-cxl",
+   "name": "CXL (Compute Express Link)",
+   "category": "Interconnect standard",
+   "purpose": "Coherent device attachment: memory expansion/pooling and accelerator coherence over PCIe physical layer",
+   "architecture": "Three sub-protocols: CXL.io (PCIe-compatible), CXL.cache (device cache over host memory), CXL.mem (host memory over device); runs on PCIe physical/electrical layer",
+   "interfaces": "PCIe card-edge or OCP form factors; requires CXL-capable host root complex",
+   "performance_class": "CXL 2.0/3.0: ~64 GB/s per x16 link (Gen5); memory pooling reduces TCO in datacenters",
+   "power_thermal": "Similar to PCIe devices; memory expander modules ~20-75W class",
+   "limitations": "Ecosystem still early (2023+ products); software support for pooling immature; latency penalty vs local memory for some workloads",
+   "standards": [
+    "CXL Specification 2.0/3.0 (CXL Consortium)"
+   ],
+   "doc_sources": [
+    "computeexpresslink.org"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-usb4",
+   "name": "USB4 / Thunderbolt",
+   "category": "I/O interconnect",
+   "purpose": "Unified high-speed I/O: data, video, and PCIe tunneling on a single connector",
+   "architecture": "USB4 based on Thunderbolt 3/4 protocol; 40 Gbps bidirectional; PCIe and DisplayPort tunneling; USB 3.2 fallback",
+   "interfaces": "USB-C connector; daisy-chain up to 6 devices; docking stations",
+   "performance_class": "40 Gbps (~3,800 MB/s) bidirectional; PCIe tunneling up to Gen3 x4 equivalent",
+   "power_thermal": "15W (USB-PD standard), up to 100W (USB-PD 3.1 EPR) charging",
+   "limitations": "Cable quality matters; compatibility matrix complexity (USB4 vs TB3 vs TB4 vs USB 3.x); bandwidth shared across tunneled protocols",
+   "standards": [
+    "USB4 Specification v2.x",
+    "Thunderbolt 4/5 Specification (Intel)"
+   ],
+   "doc_sources": [
+    "usb.org",
+    "thunderbolttechnology.net"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-infiniband",
+   "name": "InfiniBand / RoCE",
+   "category": "Network interconnect",
+   "purpose": "High-performance cluster and datacenter interconnect for HPC and AI workloads",
+   "architecture": "InfiniBand: switched fabric, RDMA, reliable transport; RoCE: RDMA over Ethernet (converged); both provide kernel-bypass, zero-copy networking",
+   "interfaces": "QSFP56/112/192 ports, 100G-800G per port; NIC/HCA cards (Mellanox/NVIDIA, Intel, Broadcom)",
+   "performance_class": "NDR 400G, XDR 800G per port (2024-25); end-to-end latency ~1-2\u03bcs vs ~10-50\u03bcs TCP",
+   "power_thermal": "NICs 10-75W; switches several kW; significant datacenter power",
+   "limitations": "Expensive vs Ethernet; requires specialized switches/HCA; RoCE has Ethernet congestion-management complexity (DCQCN)",
+   "standards": [
+    "InfiniBand Architecture Specification (IBTA)",
+    "RoCEv2 over Ethernet"
+   ],
+   "doc_sources": [
+    "infinibandta.org"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-ethernet-800g",
+   "name": "800GbE / 400GbE Ethernet",
+   "category": "Network standard",
+   "purpose": "Datacenter and AI-fabric networking at highest current speeds",
+   "architecture": "IEEE 802.3 Ethernet evolution; PAM4 signaling; parallel lanes (8x50G, 8x100G); FEC; switch ASICs from Broadcom/Marvell/Intel",
+   "interfaces": "QSFP-DD/OSFP transceivers, DAC/AEC cables, fiber (SR/LR/DR)",
+   "performance_class": "400GbE: ~50 GB/s per port; 800GbE: ~100 GB/s per port; AI clusters use hundreds-thousands of ports",
+   "power_thermal": "Optics 15-30W each; switch ASICs 1-2kW; major datacenter power consumer",
+   "limitations": "Power/cooling intensive; optics supply chain constraints; protocol stack overhead vs RDMA fabrics for some workloads",
+   "standards": [
+    "IEEE 802.3bs (400G), 802.3ck (100G/200G), 802.3dj/cu (800G)"
+   ],
+   "doc_sources": [
+    "ieee802.org"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-intel-xeon",
+   "name": "Intel Xeon Scalable (Sapphire Rapids/Granite Rapids)",
+   "category": "Server CPU family",
+   "purpose": "Datacenter compute: general servers, virtualization, databases, HPC",
+   "architecture": "x86-64; P-cores (Golden Cove/Raptor Cove) + E-cores (Gracemont) in some SKUs; AMX matrix engine; HBM option on Max SKUs; PCIe Gen5 + CXL 1.1/2.0",
+   "interfaces": "8-channel DDR5 (1.5TB/s max class); PCIe Gen5 x16 slots; UPI inter-socket; CXL memory",
+   "performance_class": "Up to 60 cores (SPR); Granite Rapids up to ~128 E-core-class cores; SPEC/STREAM leaders in x86 class",
+   "power_thermal": "350W base TDP, up to 500W+ turbo; requires heavy server cooling",
+   "limitations": "Facing strong Arm server competition (Graviton, EPYC); high power vs Arm equivalents; foundry delays impacted roadmap",
+   "standards": [
+    "Intel SDM",
+    "PCIe/CXL specs"
+   ],
+   "doc_sources": [
+    "intel.com/content/www/us/en/products/details/processors/xeon.html"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-amd-epyc",
+   "name": "AMD EPYC (Genoa/Bergamo/Turin)",
+   "category": "Server CPU family",
+   "purpose": "Datacenter compute; strong in core density, memory bandwidth, and perf/watt",
+   "architecture": "x86-64 Zen 4/Zen 5 cores; chiplet design (CCD+IOD); 12-channel DDR5; PCIe Gen5; CXL 2.0; up to 128-192 cores per socket",
+   "interfaces": "12-channel DDR5 RDIMM (~460 GB/s); 128 PCIe Gen5 lanes; UALink emerging for GPU coherence",
+   "performance_class": "Up to 128 cores (Bergamo) / 192 (Turin dense); leading multi-thread x86 performance per socket",
+   "power_thermal": "280-500W TDP class; competitive perf/watt vs Intel",
+   "limitations": "Single-thread perf trails Intel flagship slightly; UALink ecosystem less mature than NVLink",
+   "standards": [
+    "AMD64 Architecture Programmer's Manual"
+   ],
+   "doc_sources": [
+    "amd.com/en/products/processors/server/epyc.html"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-aws-graviton",
+   "name": "AWS Graviton (Arm server CPUs)",
+   "category": "Server CPU family",
+   "purpose": "Arm-based cloud instances on AWS; price/perf alternative to x86",
+   "architecture": "Arm Neoverse cores (V1/N2/V3 class); custom AWS silicon; DDR5; Nitro offload cards handle VPC/storage",
+   "interfaces": "PCIe Gen4/5; EFA (Elastic Fabric Adapter) for HPC networking; Nitro system",
+   "performance_class": "Graviton3/4 competitive with mid-range x86 on price/perf; strong in web serving, containerized workloads",
+   "power_thermal": "Lower power per instance vs x86 equivalents; ~100-200W per socket class",
+   "limitations": "AWS-only availability; some x86-optimized software needs porting; single-vendor Arm server ecosystem",
+   "standards": [
+    "Armv8/9-A",
+    "PCIe/CXL"
+   ],
+   "doc_sources": [
+    "aws.amazon.com/ec2/graviton/"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-cortex-x",
+   "name": "ARM Cortex-X / Neoverse V (High-Performance Cores)",
+   "category": "CPU core IP",
+   "purpose": "Licensed CPU cores for smartphone SoCs (Cortex-X) and servers (Neoverse)",
+   "architecture": "Armv9-A; out-of-order; 5-wide+ decode; large ROB; SVE2/SME support; designed for max single-thread performance",
+   "interfaces": "AMBA AXI/CHI/NoC; vendor integrates into SoC",
+   "performance_class": "Cortex-X4/X925 class: ~3.8-4.3GHz, competitive with x86 mobile cores; Neoverse V2 ~3.2GHz server cores",
+   "power_thermal": "Mobile X-cores 5-10W+ burst; Neoverse V2 ~90-130W socket-class",
+   "limitations": "License + royalty cost; only available integrated in vendor SoCs (not sold standalone)",
+   "standards": [
+    "Armv9-A ARM ARM"
+   ],
+   "doc_sources": [
+    "developer.arm.com/ip-products/processors"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-esp32",
+   "name": "Espressif ESP32 / ESP32-S3",
+   "category": "Microcontroller / SoC",
+   "purpose": "Low-cost Wi-Fi/Bluetooth IoT SoCs for consumer and industrial IoT",
+   "architecture": "Dual-core Xtensa LX6 (ESP32) or LX7 (S3) @240MHz; ESP32-C3 uses RISC-V RV32IMC single core; integrated Wi-Fi 4/802.11n + BLE; rich peripheral set",
+   "interfaces": "GPIO, SPI, I2C, UART, USB (S3), ADC, PWM, camera interface (S3); Wi-Fi/BLE radios",
+   "performance_class": "~600 DMIPS (ESP32 dual core); sufficient for IoT protocols, web servers, edge ML (ESP-DL)",
+   "power_thermal": "Active ~100-300mA @3.3V; deep sleep ~10\u00b5A; no cooling needed",
+   "limitations": "Xtensa toolchain (though C3 is RISC-V); single-board-computer performance limited; Wi-Fi coexistence issues in dense deployments",
+   "standards": [
+    "IEEE 802.11n",
+    "Bluetooth 4.2/5.0",
+    "ESP-IDF framework"
+   ],
+   "doc_sources": [
+    "espressif.com/en/products/socs"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-stm32",
+   "name": "STMicroelectronics STM32 (Cortex-M Microcontrollers)",
+   "category": "Microcontroller family",
+   "purpose": "General-purpose embedded MCUs across industrial, automotive, consumer, IoT",
+   "architecture": "Arm Cortex-M0/M3/M4/M7/M33 cores; STM32F (mainstream), H7 (high-perf), U5 (low-power), MP (multicore), WL (wireless); extensive HAL/LL libraries",
+   "interfaces": "SPI, I2C, UART, USB, CAN, Ethernet (H7), camera (DCMI), SDIO, extensive GPIO",
+   "performance_class": "M7 @480MHz ~600 DMIPS; wide range from M0+ @48MHz ultra-low-power to H7 dual-core",
+   "power_thermal": "Run ~30-100mA; stop/standby ~\u00b5A; LDO/SMPS options; no cooling",
+   "limitations": "Peripheral register-level complexity; HAL adds abstraction overhead for critical loops; vendor lock-in on STM32CubeIDE",
+   "standards": [
+    "Armv6-M/7-M/8-M",
+    "IEC 60730 (safety)"
+   ],
+   "doc_sources": [
+    "st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-nordic-nrf",
+   "name": "Nordic Semiconductor nRF52/nRF53/nRF91",
+   "category": "Wireless MCU",
+   "purpose": "Bluetooth/BLE and cellular IoT SoCs with ultra-low power",
+   "architecture": "Arm Cortex-M4 (nRF52) / Cortex-M33 + Cortex-M33 application core (nRF53) / Cortex-M33 (nRF91); integrated BLE 5.x radio; nRF91 adds LTE-M/NB-IoT modem",
+   "interfaces": "GPIO, SPI, I2C, UART, USB, NFC (some), QSPI flash; BLE/Bluetooth/Wi-Fi (nRF70) radios",
+   "performance_class": "64-128MHz Cortex-M; BLE protocol stack on-chip; BLE 5.3 long range",
+   "power_thermal": "Industry-leading low power: ~1-5\u00b5A sleep, ~3-10mA active; coin-cell battery operation for years",
+   "limitations": "Small flash/RAM (512KB-1MB); BLE-focused (Wi-Fi via companion nRF70); cellular variant expensive",
+   "standards": [
+    "Bluetooth 5.3",
+    "Armv8-M",
+    "3GPP LTE-M/NB-IoT"
+   ],
+   "doc_sources": [
+    "nordicsemi.com/Products"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-ti-dsp",
+   "name": "Texas Instruments C6000 DSP Family",
+   "category": "DSP family",
+   "purpose": "High-performance digital signal processing for communications, radar, audio, industrial",
+   "architecture": "VLIW architecture \u2014 compiler schedules parallel operations across 8-16 functional units; Harvard memory organization; C66x/C67x floating-point capable",
+   "interfaces": "EMIF/DDR external memory; SRIO, PCIe, USB, Gigabit Ethernet peripherals; McASP audio serial ports",
+   "performance_class": "C6678: 8 cores @1.25GHz, ~160 GMACS; optimized for fixed-point DSP workloads",
+   "power_thermal": "TMS320C6678 ~10W; C6000 low-power variants for embedded",
+   "limitations": "VLIW requires careful programming; floating-point weaker than dedicated GPU/FPGA for some workloads; declining market vs GPU/FPGA for new DSP designs",
+   "standards": [
+    "TI DSP/BIOS",
+    "EDMA",
+    "McBSP/McASP"
+   ],
+   "doc_sources": [
+    "ti.com/product-category/dsp/overview.html"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-asic-illustrative",
+   "name": "Custom ASIC / SoC (representative entry)",
+   "category": "ASIC family",
+   "purpose": "Fixed-function silicon for specific applications: network ASICs, AI inference chips, sensor interfaces, crypto",
+   "architecture": "Varies: standard-cell digital, full-custom analog, hardened IP blocks (CPU cores, PHYs, memory controllers); 7nm-16nm typical process nodes; chiplet integration common",
+   "interfaces": "Application-specific: PCIe/CXL, HBM/GDDR, SerDes, DDR5, custom protocols",
+   "performance_class": "Orders of magnitude better perf/watt than programmable alternatives for target workload; e.g., network ASICs Tbps switching, inference ASICs TOPS/W class",
+   "power_thermal": "Wide range: 1W (sensor) to 1000W+ (AI training ASIC); optimized for target TDP",
+   "limitations": "NRE $10M-100M+; months-years design cycle; zero flexibility post-tapeout; yield risk; only viable at volume",
+   "standards": [
+    "Process-node dependent (TSMC/Samsung/Intel Foundry PDKs)",
+    "Application-specific protocols"
+   ],
+   "doc_sources": [
+    "Representative: Broadcom Tomahawk, Google Edge TPU, AWS Inferentia/Trainium"
+   ],
+   "verification_date": "2026-11-24",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-arm-biglittle-dynamiq",
+   "name": "Arm big.LITTLE / DynamIQ",
+   "category": "CPU core family",
+   "purpose": "Heterogeneous multicore: high-performance 'big' cores paired with power-efficient 'LITTLE' cores on one SoC",
+   "architecture": "Same Armv8-A/Armv9-A ISA across core types; big cores are superscalar OOO, LITTLE cores are in-order or narrow-issue; DynamIQ shares a coherent cluster-level cache/L3 instead of per-cluster split",
+   "interfaces": "AMBA CHI/CCIX-class coherent interconnect between clusters; LPDDR5/LPDDR5X memory",
+   "performance_class": "Mobile/embedded SoCs; big cores ~2-3 GHz class, LITTLE ~1-2 GHz; scheduling decides placement (Linux EAS, vendor governors)",
+   "power_thermal": "Efficiency-focused; LITTLE cores run background/light tasks at a fraction of big-core power",
+   "limitations": "Thread migration overhead; ISA-identical but microarchitecturally divergent cores complicate performance prediction; vendor-specific cluster configs vary widely",
+   "standards": [
+    "Arm DynamIQ Shared Unit architecture",
+    "AMBA 5 CHI"
+   ],
+   "doc_sources": [
+    "developer.arm.com architecture docs",
+    "linux.dev EAS documentation"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-apple-m4-family",
+   "name": "Apple M4 / M4 Pro / M4 Max (Apple Silicon)",
+   "category": "SoC family",
+   "purpose": "Apple's ARM-based SoC family for Mac and iPad \u2014 CPU+GPU+Neural Engine+media engines on one package",
+   "architecture": "Armv8.6-A+ custom Apple microarchitecture; up to 10-14 CPU cores (performance+efficiency mix), up to 40-core GPU, 16-core Neural Engine; AMX matrix coprocessor; unified memory",
+   "interfaces": "LPDDR5X unified memory (up to ~546 GB/s class on Max), Thunderbolt/USB4, PCIe for Pro/Max expansion",
+   "performance_class": "Leading single-thread and GPU performance per watt in client computing (vendor-claimed class)",
+   "power_thermal": "Fanless-capable on base M4; Max variants need active cooling at sustained load",
+   "limitations": "Closed ecosystem; no user-upgradeable memory; performance figures are vendor-published, not independently standardized",
+   "standards": [
+    "Armv8.6-A+",
+    "PCIe 4.0/Thunderbolt"
+   ],
+   "doc_sources": [
+    "apple.com/mac technical specifications",
+    "apple.com/newsroom silicon announcements"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-amd-zen-client",
+   "name": "AMD Zen Core Family (Zen 4 / Zen 5)",
+   "category": "CPU core family",
+   "purpose": "Client and server CPU cores; Zen 4/5 underpin Ryzen 7000/9000 and EPYC Genoa/Turin",
+   "architecture": "x86-64, 5nm/4nm-class TSMC process; OOO superscalar (~6-wide decode class); dual 256-bit AVX-512 units (client) / 512-bit (server); chiplet design (CCD+I/O die via Infinity Fabric)",
+   "interfaces": "DDR5 (12-channel on EPYC server), PCIe 5.0, Infinity Fabric die-to-die",
+   "performance_class": "High single-thread and multi-thread throughput; EPYC Turin up to 128 cores/socket class",
+   "power_thermal": "Zen 5 improved perf/Watt vs Zen 4; server parts 400W+ class TDP",
+   "limitations": "Chiplet interconnect adds latency vs. monolithic; AVX-512 heavy use historically raised power on earlier Zen 4",
+   "standards": [
+    "x86-64 ISA",
+    "AVX-512",
+    "DDR5",
+    "PCIe 5.0"
+   ],
+   "doc_sources": [
+    "amd.com/en/products/processors",
+    "amd.com/en/technologies/zen.html"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-intel-core-p-e",
+   "name": "Intel Core P-core / E-core (Alder Lake+)",
+   "category": "CPU core family",
+   "purpose": "Hybrid x86 client SoCs pairing performance cores with efficiency cores on one die",
+   "architecture": "P-cores (Raptor Cove/Arrow Lake class) are wide OOO; E-cores (Gracemont/Skymont class) are narrow in-order-ish; same x86-64 ISA; Thread Director (on-package ML) guides OS scheduling",
+   "interfaces": "DDR5/LPDDR5X, PCIe 5.0/4.0, on-package Arc-class iGPU on some SKUs",
+   "performance_class": "Leading client desktop/laptop performance; heterogeneous scheduling critical to realized performance",
+   "power_thermal": "Mobile variants target 15-45W; desktop 65-125W+; efficiency cores enable fanless thin-and-light designs",
+   "limitations": "Hybrid scheduling complexity; E-core-heavy workloads can underperform homogeneous designs; Thread Director is a black box",
+   "standards": [
+    "x86-64 ISA",
+    "DDR5",
+    "PCIe 5.0",
+    "Intel Thread Director"
+   ],
+   "doc_sources": [
+    "intel.com/content/www/us/en/products/details/processors.html",
+    "ark.intel.com"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-nvidia-hopper-blackwell",
+   "name": "NVIDIA Hopper / Blackwell Datacenter GPUs (H100/B200 class)",
+   "category": "GPU family",
+   "purpose": "Accelerated computing for AI training/inference and HPC",
+   "architecture": "Hopper: H100 SXM \u2014 80GB HBM3 (~3.35 TB/s), 4th-gen Tensor Cores, NVLink 4 (900 GB/s), Transformer Engine (FP8). Blackwell: B200/B100 \u2014 dual-die, up to 192GB HBM3e (~8 TB/s class), 5th-gen Tensor Cores, NVLink 5",
+   "interfaces": "NVLink 4/5 GPU-GPU, PCIe 5.0 host attach, NVSwitch fabric",
+   "performance_class": "~700-1000 TFLOPS FP16/BF16 dense class (vendor-reported); orders of magnitude above CPU for matmul-class workloads",
+   "power_thermal": "700W (H100 SXM) to 1000W+ (B200) class; requires liquid or high-capacity air cooling",
+   "limitations": "Vendor lock-in (CUDA); high power and cost; memory capacity limits model size without parallelism",
+   "standards": [
+    "CUDA",
+    "NVLink",
+    "HBM3/HBM3e",
+    "PCIe 5.0"
+   ],
+   "doc_sources": [
+    "nvidia.com/en-us/data-center/",
+    "nvidia.com/gtc sessions on Hopper/Blackwell"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-google-tpu-v5-v6",
+   "name": "Google TPU v5 / v6 (Trillium / Ironwood class)",
+   "category": "AI accelerator",
+   "purpose": "Google's custom ML accelerators for TPU pods and Cloud TPUs",
+   "architecture": "Systolic-array matrix units; v5 (Trillium) adds FP8, larger HBM; v6 (Ironwood) doubles per-chip compute, 4th-gen TensorCore-class, 2\u00d7 HBM capacity class; designed for large-scale training/inference pods",
+   "interfaces": "ICI (inter-chip interconnect) for pod-scale fabric; TPU VM/Cloud TPU host attach via PCIe",
+   "performance_class": "Trillium ~4\u00d7 v4 per-chip perf class; Ironwood ~2\u00d7 Trillium class (vendor-reported); pod-scale thousands of chips",
+   "power_thermal": "Per-chip ~300-500W class; liquid-cooled in datacenter deployments",
+   "limitations": "Proprietary to Google Cloud; no retail/DIY path; software stack (JAX/TensorFlow) required for full performance",
+   "standards": [
+    "JAX/XLA stack",
+    "ICI fabric",
+    "HBM"
+   ],
+   "doc_sources": [
+    "cloud.google.com/tpu/docs",
+    "blog.google/products/google-cloud/tpu/"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-aws-trainium-inferentia",
+   "name": "AWS Trainium / Inferentia",
+   "category": "AI accelerator",
+   "purpose": "AWS-custom silicon for EC2 model training (Trainium) and inference (Inferentia) on SageMaker/EC2",
+   "architecture": "Trainium2: ~101.5 TFLOPS FP16 dense class per chip (vendor-reported), 3D stacked HBM (~96GB class), NeuronLink chip-to-chip fabric, 2TB/s+ interconnect class; Inferentia2 targets cost-efficient inference",
+   "interfaces": "NeuronLink/EFA networking, PCIe host attach, Nitro system integration",
+   "performance_class": "Trainium2 clusters scale to ~100K chips class (Trainium2 UltraServer claims); inference chips optimized for $/inference",
+   "power_thermal": "Per-chip ~200-400W class; integrated into AWS Nitro rack designs",
+   "limitations": "AWS-ecosystem only; requires Neuron SDK (NxD); less flexible than CUDA for arbitrary models",
+   "standards": [
+    "Neuron SDK",
+    "EFA networking",
+    "PCIe"
+   ],
+   "doc_sources": [
+    "aws.amazon.com/machine-learning/trainium/",
+    "aws.amazon.com/machine-learning/inferentia/"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-cerebras-groq",
+   "name": "Cerebras WSE / Groq LPU",
+   "category": "AI accelerator",
+   "purpose": "Wafer-scale and deterministic-inference accelerators for large-model training (Cerebras) and ultra-low-latency inference (Groq)",
+   "architecture": "Cerebras WSE-3: wafer-scale engine (~900K AI cores, 4 trillion transistors, 44GB on-wafer SRAM, ~21 PB/s memory bandwidth class). Groq LPU: deterministic dataflow architecture \u2014 no caches, compile-time scheduled, single-digit-microsecond inference latency class",
+   "interfaces": "Cerebras: SwarmX/SwarmScale fabric; Groq: PCIe host attach",
+   "performance_class": "Cerebras claims ~50\u00d7 GPU training perf on GPT-class workloads (vendor-reported); Groq claims fastest token generation class",
+   "power_thermal": "Cerebras WSE systems are rack-scale, ~MW-class datacenter deployments; Groq LPUs are PCIe cards ~75-150W class",
+   "limitations": "Niche ecosystems (Cerebras CS-3 stack, GroqWare); wafer-scale cost/availability limited; Groq best for inference not training",
+   "standards": [
+    "Cerebras Software Platform",
+    "GroqWare",
+    "PCIe"
+   ],
+   "doc_sources": [
+    "cerebras.ai",
+    "groq.com"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-riscv-visionfive",
+   "name": "StarFive VisionFive 2 / VisionFive 2 Lite (RISC-V SBC)",
+   "category": "Microcontroller / SoC",
+   "purpose": "RISC-V single-board computers for embedded, edge AI, and RISC-V software ecosystem development",
+   "architecture": "JH7110 SoC \u2014 quad-core SiFive U74 application cores (RV64GC) + Vision DSP; 4-8GB LPDDR4; 2D/3D GPU (VeriSilicon); PCIe 2.0/3.0, GbE, M.2, SATA",
+   "interfaces": "40-pin GPIO header, MIPI DSI/CSI, PCIe, USB 3.0, GbE",
+   "performance_class": "Comparable to mid-range ARM SBCs (~1-2 GHz U74); Vision DSP for edge vision workloads",
+   "power_thermal": "5V USB-C powered, fanless typical, ~5-15W class",
+   "limitations": "Young software ecosystem; some peripherals/driver gaps vs. Raspberry Pi; Vision DSP toolchain less mature",
+   "standards": [
+    "RV64GC",
+    "Linux",
+    "Debian"
+   ],
+   "doc_sources": [
+    "starfivetech.com",
+    "github.com/starfive-tech"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-riscv-hifive",
+   "name": "SiFive HiFive boards (HiFive1 Rev B / HiFive Unmatched)",
+   "category": "Microcontroller / SoC",
+   "purpose": "RISC-V development boards \u2014 HiFive1 for FE310 microcontroller, HiFive Unmatched for U74 application-class SoC",
+   "architecture": "HiFive1: FE310-G003 (RV32IMAC, 16-320MHz, 16KB SRAM, QSPI flash). HiFive Unmatched: FU740 SoC \u2014 quad U74 + dual S7 cores (RV64GC), 16GB DDR4, PCIe, GbE, USB 3.0",
+   "interfaces": "HiFive1: Arduino/chipKIT headers, JTAG. Unmatched: PCIe x8, GbE, USB-C, HDMI",
+   "performance_class": "Unmatched ~ comparable to mid-range ARM dev boards; HiFive1 is entry-level embedded",
+   "power_thermal": "USB powered, fanless, ~2-15W class",
+   "limitations": "HiFive Unmatched production status has varied over time; smaller community than Raspberry Pi; some Linux distro support gaps",
+   "standards": [
+    "RV32IMAC",
+    "RV64GC",
+    "Freedom platforms"
+   ],
+   "doc_sources": [
+    "sifive.com/boards",
+    "documentation.sifive.com"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-rp2040",
+   "name": "Raspberry Pi RP2040 (RP2350 announced)",
+   "category": "Microcontroller family",
+   "purpose": "Low-cost dual-core microcontroller; RP2350 adds RISC-V Hazard3 cores as an option alongside Arm Cortex-M33",
+   "architecture": "RP2040: dual Cortex-M0+ @133MHz, 264KB SRAM, 2MB external flash, PIO (programmable I/O), USB 1.1. RP2350: Cortex-M33 + optional Hazard3 RISC-V cores, security features",
+   "interfaces": "26\u00d7 GPIO, 2\u00d7 SPI, 2\u00d7 I2C, 2\u00d7 UART, 12\u00d7 PWM, USB, ADC",
+   "performance_class": "~0.15 DMIPS/MHz class; PIO enables custom protocols without CPU load; ubiquitous in hobbyist/embedded",
+   "power_thermal": "3.3V, <1W typical, passive cooling",
+   "limitations": "No native USB device high-speed, limited SRAM vs. competitors, single-precision FPU absent",
+   "standards": [
+    "Arm Cortex-M0+",
+    "RV32IMC (RP2350)",
+    "MicroPython/C SDK"
+   ],
+   "doc_sources": [
+    "raspberrypi.com/products/rp2040",
+    "datasheets.raspberrypi.com"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-raspberry-pi-cm",
+   "name": "Raspberry Pi Compute Module 4 / 5",
+   "category": "SoC family",
+   "purpose": "Solder-down Raspberry Pi for embedded/industrial products",
+   "architecture": "CM4: BCM2711 \u2014 quad Cortex-A72 @1.5GHz, VideoCore VI GPU, 1-8GB LPDDR4, PCIe 1-lane, GbE. CM5: BCM2712 \u2014 quad Cortex-A76 @2.4GHz, VideoCore VII, PCIe 2.0 x1, LPDDR4X-4267",
+   "interfaces": "200-pin SODIMM, PCIe, GbE, 2\u00d7 HDMI, 2\u00d7 CSI, 2\u00d7 DSI, USB 2.0",
+   "performance_class": "CM5 ~2\u00d7 CM4 CPU perf class; CM4 ~Pi 4 performance; both support 4K display",
+   "power_thermal": "5V/5A via connector; passive cooling typical for CM4, active recommended for CM5 sustained loads",
+   "limitations": "Closed firmware blob for VideoCore boot; single-lane PCIe limits NVMe bandwidth vs. full Pi 5; no official industrial temp rating",
+   "standards": [
+    "Armv8.2-A (A72) / Armv8.2-A (A76)",
+    "PCIe",
+    "HDMI"
+   ],
+   "doc_sources": [
+    "raspberrypi.com/products/compute-module-4",
+    "raspberrypi.com/products/compute-module-5"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-qualcomm-snapdragon",
+   "name": "Qualcomm Snapdragon (X Elite / 8 Gen mobile)",
+   "category": "SoC family",
+   "purpose": "Mobile and Windows-on-Arm application processors",
+   "architecture": "Snapdragon X Elite: Oryon CPU cores (custom, ~12 cores, up to ~3.8GHz class), Adreno GPU, Hexagon NPU (~45 TOPS class). Mobile 8 Gen: Kryo cores, Adreno GPU, Hexagon NPU (~45 TOPS class)",
+   "interfaces": "LPDDR5X (~136 GB/s class on X Elite), PCIe 4.0, USB4, sub-6GHz/mmWave 5G",
+   "performance_class": "X Elite competitive with x86 ultrabooks in CPU/GPU class (vendor-claimed); Hexagon NPU for on-device AI",
+   "power_thermal": "Snapdragon X Elite ~23-40W class; mobile ~5-10W",
+   "limitations": "Windows-on-Arm app compatibility still maturing; Linux support weaker than x86/ARM-server; NPU requires vendor SDK",
+   "standards": [
+    "Armv8.7-A+ (X Elite)",
+    "Qualcomm Oryon",
+    "Hexagon NPU"
+   ],
+   "doc_sources": [
+    "qualcomm.com/products/processors",
+    "qualcomm.com/news/releases"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-gddr6x",
+   "name": "GDDR6X / GDDR7 Graphics Memory",
+   "category": "Memory standard",
+   "purpose": "High-bandwidth DRAM for discrete GPUs \u2014 wide bus, high clock, lower density than HBM",
+   "architecture": "GDDR6X (Micron): 16Gbps/pin PAM4 signaling, 256-bit bus \u2192 ~1 TB/s class. GDDR7 (JEDEC 2024): 32Gbps/pin PAM3, ~1.5 TB/s class on 256-bit bus; both use pseudo-channel architecture",
+   "interfaces": "256-bit (or 384-bit on some SKUs) point-to-point to GPU memory controller",
+   "performance_class": "GDDR6X ~1 TB/s; GDDR7 ~1.5 TB/s \u2014 vs. HBM3 ~1 TB/s per stack but GDDR is cheaper per GB",
+   "power_thermal": "~1.2-1.4V operation; significant power for bandwidth (~5-7 pJ/bit class)",
+   "limitations": "Board-level (not stacked) \u2014 larger footprint, higher latency than HBM; bandwidth still below HBM3e stacks",
+   "standards": [
+    "JEDEC GDDR6X",
+    "JEDEC GDDR7"
+   ],
+   "doc_sources": [
+    "jedec.org/standards-documents/docs/jesd239",
+    "micron.com/products/dram/gddr"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-nand-flash",
+   "name": "NAND Flash Types (SLC/MLC/TLC/QLC)",
+   "category": "Memory standard",
+   "purpose": "Non-volatile storage in SSDs, eMMC/UFS, and embedded devices",
+   "architecture": "Charge-trap or floating-gate cells store 1-4 bits/cell (SLC/MLC/TLC/QLC); organized die\u2192plane\u2192block\u2192page; erase is block-level (~128-256 pages), program is page-level (~16KB)",
+   "interfaces": "ONFI/Toggle for raw NAND; NVMe/SATA/UFS for packaged SSDs; parallel channels/dies for bandwidth",
+   "performance_class": "TLC ~3K P/E cycles, QLC ~1-3K; sequential read ~3-7 GB/s per SSD; random read ~50-100 \u00b5s latency class",
+   "power_thermal": "~0.5-1W active per SSD; QLC needs more ECC/overprovisioning \u2192 lower endurance",
+   "limitations": "Write amplification (erase-before-write), limited P/E endurance, read disturb, retention degradation; QLC slower write than TLC",
+   "standards": [
+    "ONFI",
+    "Toggle",
+    "NVMe",
+    "UFS",
+    "eMMC"
+   ],
+   "doc_sources": [
+    "jedec.org standards",
+    "snand.com/sandisk technology briefs"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-ualink",
+   "name": "UALink (Ultra Accelerator Link)",
+   "category": "Interconnect standard",
+   "purpose": "Open industry spec for coherent GPU-to-GPU and GPU-to-CPU interconnect \u2014 intended open alternative to NVIDIA NVLink",
+   "architecture": "Packet-based coherent interconnect; supports GPU-GPU and CPU-GPU coherence; targets scale-up domains ( racks of accelerators); member companies include AMD, Intel, Microsoft, Meta, Broadcom (public announcements)",
+   "interfaces": "Optical or copper PHYs (spec-level); targets \u22651 TB/s per GPU class bandwidth",
+   "performance_class": "Specification stage (announced 2024); products expected 2025+; aims at NVLink-class bandwidth with open licensing",
+   "power_thermal": "Not yet shipping; targets comparable or better perf/Watt than proprietary links",
+   "limitations": "Still pre-silicon as of early products; ecosystem adoption uncertain vs. entrenched NVLink; spec details evolve",
+   "standards": [
+    "UALink specification (UALink Consortium)"
+   ],
+   "doc_sources": [
+    "ualinkconsortium.org",
+    "prnewswire UALink announcements"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  },
+  {
+   "id": "hw-optical-interconnect",
+   "name": "Optical Interconnects (CPO / Silicon Photonics)",
+   "category": "Interconnect standard",
+   "purpose": "Optical chip-to-chip and rack-scale interconnects to overcome copper bandwidth/power limits at scale",
+   "architecture": "Co-Packaged Optics (CPO): optical engines integrated on switch/GPU package substrate; silicon photonics waveguides convert electrical\u2194optical; targets 3.2T/6.4T/12.8T transceivers and chip-to-chip links",
+   "interfaces": "Single-mode fiber, on-package optical I/O; targets 100m-2km reaches depending on form factor",
+   "performance_class": "CPO claims ~30-50% power reduction vs. pluggable optics; bandwidth density orders of magnitude above copper at rack scale",
+   "power_thermal": "Lower power/bit than electrical SerDes at long reach; thermal design of co-packaged optics is active research",
+   "limitations": "Early deployment; yield/cost of optical engines; ecosystem (multi-vendor CPO) still forming; not a drop-in for existing copper links",
+   "standards": [
+    "OIF CPO MSA",
+    "IEEE 802.3",
+    "OIF 800G/1.6T specifications"
+   ],
+   "doc_sources": [
+    "oiforum.com",
+    "ieee802.org/3",
+    "lightmatter.co / ayaralabs.com examples"
+   ],
+   "verification_date": "2026-12-01",
+   "status": "DRAFT"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:00,000 --> 00:00:04,200
+DR_OKAFOR: Alright, let's calibrate the RC board before we trust any numbers.
+
+2
+00:00:04,400 --> 00:00:09,800
+DR_OKAFOR: Resistor is one kilo-ohm, capacitor is forty-seven microfarads, so tau should be forty-seven milliseconds.
+
+3
+00:00:10,100 --> 00:00:14,500
+TECH_LIU: Scope shows the cap voltage climbing, looks exponential-ish.
+
+4
+00:00:15,000 --> 00:00:20,300
+DR_OKAFOR: Good. Fit Vc equals V naught times one minus e to the minus t over RC.
+
+5
+00:00:21,000 --> 00:00:26,700
+TECH_LIU: Fitted tau came out at forty-eight point two milliseconds, within two percent.
+
+6
+00:00:27,500 --> 00:00:33,100
+DR_OKAFOR: Acceptable. Now the interesting part — h-bar. Planck's constant over two pi.
+
+7
+00:00:33,800 --> 00:00:38,400
+TECH_LIU: One point oh five four times ten to the minus thirty-four joule seconds.
+
+8
+00:00:39,200 --> 00:00:45,600
+DR_OKAFOR: Right. Quantum harmonic oscillator levels — E sub n equals h-bar omega n plus one half.
+
+9
+00:00:46,300 --> 00:00:51,000
+TECH_LIU: So there's a zero-point energy we can't turn off? Half h-bar omega at n equals zero.
+
+10
+00:00:51,800 --> 00:00:57,900
+DR_OKAFOR: Exactly. Casimir effect is the cleanest proof it's real, not bookkeeping.
+
+11
+00:00:58,500 --> 00:01:03,200
+TECH_LIU: Switching topics — projectile data. Drag coefficient came back at point zero zero one.
+
+12
+00:01:04,000 --> 00:01:10,400
+DR_OKAFOR: That's the quadratic drag regime. Range dropped from two fifty-six meters vacuum to about about two fourteen with drag.
+
+13
+00:01:11,100 --> 00:01:15,500
+TECH_LIU: And optimal launch angle is no longer forty-five degrees.
+
+14
+00:01:16,000 --> 00:01:22,800
+DR_OKAFOR: Correct — noticeably below forty-five degrees for this drag. Vacuum forty-five is a special case, not a law of nature.
+
+15
+00:01:23,600 --> 00:01:28,000
+TECH_LIU: One more — the fine structure constant. Alpha. Seven point two nine seven e minus three.
+
+16
+00:01:28,900 --> 00:01:35,300
+DR_OKAFOR: Seven two nine seven three five two five six nine three e minus three — write it down carefully, it's CODATA.
+
+17
+00:01:36,000 --> 00:01:40,700
+TECH_LIU: Blackbody next? Planck curve peaks shift with temperature.
+
+18
+00:01:41,400 --> 00:01:48,200
+DR_OKAFOR: Wien's law — lambda max T equals two point eight nine seven e minus three meter-kelvin. Sun peaks around five hundred nanometers.
+
+19
+00:01:48,900 --> 00:01:53,600
+TECH_LIU: And the ultraviolet catastrophe is why Planck invented the quantum.
+
+20
+00:01:54,500 --> 00:02:01,000
+DR_OKAFOR: Debatable how 'invented' — but yes, E equals h nu fixed the divergence. Action items: log the tau fit residuals, re-run the projectile with measured drag, and update the constants table with CODATA twenty twenty-two.
+

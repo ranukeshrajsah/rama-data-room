@@ -1,0 +1,380 @@
+id	type	label	domain_ref	file_ref	status
+ISO-000098	ISO	Hydrogen-2 (2H) — stable, 0.0115% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000099	ISO	Hydrogen-3 (3H) — t1/2 12.312 y; fusion fuel (DT)	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000100	ISO	Lithium-6 (6Li) — stable, 7.59% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000101	ISO	Lithium-7 (7Li) — stable, 92.41% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000102	ISO	Boron-10 (10B) — stable, 19.9% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000103	ISO	Boron-11 (11B) — stable, 80.1% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000104	ISO	Carbon-13 (13C) — stable, 1.07% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000105	ISO	Carbon-14 (14C) — t1/2 5,730 ± 40 y; radiocarbon dating (conventional gas-pr...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000106	ISO	Nitrogen-15 (15N) — stable, 0.364% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000107	ISO	Oxygen-17 (17O) — stable, 0.038% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000108	ISO	Oxygen-18 (18O) — stable, 0.205% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000109	ISO	Argon-39 (39Ar) — t1/2 269 y; ³⁹Ar groundwater dating (young groundwa...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000110	ISO	Potassium-40 (40K) — t1/2 1.248 × 10⁹ y; geologic heat production (~20 µW/kg in...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000111	ISO	Potassium-41 (41K) — stable, 6.7302% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000112	ISO	Iron-55 (55Fe) — t1/2 2.7371 y; ⁵⁵Fe Mössbauer source (⁵⁵Mn daughter	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000113	ISO	Iron-59 (59Fe) — t1/2 44.495 d; classic metabolic tracer for iron uptak...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000114	ISO	Cobalt-60 (60Co) — t1/2 5.2713 y; external-beam radiotherapy (⁶⁰Co teleth...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000115	ISO	Nickel-63 (63Ni) — t1/2 98.7 y; electron-capture detectors (ECD) — the...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000116	ISO	Zinc-65 (65Zn) — t1/2 243.66 d; zinc-metabolism tracer (⁶⁵Zn used histo...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000117	ISO	Selenium-75 (75Se) — t1/2 119.79 d; radiolabeling proteins via selenomethio...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000118	ISO	Rubidium-87 (87Rb) — t1/2 4.88 × 10¹⁰ y; geologic heat (minor	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000119	ISO	Strontium-87 (87Sr) — stable, 7.00% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000120	ISO	Strontium-89 (89Sr) — t1/2 50.57 d; palliative bone-pain therapy for metast...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000121	ISO	Indium-111 (111In) — t1/2 67.31 h; ¹¹¹In-oxine labeled leukocyte scintigra...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000122	ISO	Iodine-123 (123I) — t1/2 13.22 h; thyroid imaging at much lower dose than...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000123	ISO	Iodine-125 (125I) — t1/2 59.49 d; prostate brachytherapy seeds (¹²⁵I tita...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000124	ISO	Iodine-131 (131I) — t1/2 8.0252 d; hyperthyroidism/thyroid-cancer therapy...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000125	ISO	Xenon-133 (133Xe) — t1/2 5.243 d; lung ventilation/perfusion imaging (¹³³...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000126	ISO	Samarium-147 (147Sm) — t1/2 1.066 × 10¹¹ y; Sm–Nd geochronology (see dating)	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000127	ISO	Neodymium-143 (143Nd) — stable, 12.18% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000128	ISO	Gadolinium-153 (153Gd) — t1/2 240.4 d; β-decay standard/calibration source (¹⁵...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000129	ISO	Terbium-155 (155Tb) — t1/2 5.32 d; SPECT imaging isotope — ¹⁵⁵Tb-labeled p...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000130	ISO	Gadolinium-157 (157Gd) — stable, 15.65% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000131	ISO	Holmium-166 (166Ho) — t1/2 26.83 h; ¹⁶⁶Ho microspheres (QuiremScout/Scarcie...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000132	ISO	Lutetium-176 (176Lu) — t1/2 3.78 × 10¹⁰ y; Lu–Hf geochronology (see dating)	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000133	ISO	Lutetium-177 (177Lu) — t1/2 6.647 d; ¹⁷⁷Lu-DOTATATE/DOTATOC for neuroendocri...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000134	ISO	Hafnium-176 (176Hf) — stable, 5.26% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000135	ISO	Hafnium-177 (177Hf) — stable, 18.60% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000136	ISO	Osmium-186 (186Os) — stable, 1.59% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000137	ISO	Osmium-187 (187Os) — stable, 1.96% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000138	ISO	Rhenium-187 (187Re) — t1/2 4.33 × 10¹⁰ y; Re–Os geochronology parent	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000139	ISO	Iridium-190 (190Ir) — t1/2 11.78 h; early brachytherapy/radiotherapy source...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000140	ISO	Gold-198 (198Au) — t1/2 2.695 d; historic/interstitial brachytherapy see...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000141	ISO	Thallium-201 (201Tl) — t1/2 73.10 h; myocardial perfusion imaging (²⁰¹Tl-chl...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000142	ISO	Lead-210 (210Pb) — t1/2 22.30 y; ²¹⁰Pb geochronology of sediments/peat/i...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000143	ISO	Radium-226 (226Ra) — t1/2 1600 y; historical radium therapy (pre-1920s ca...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000144	ISO	Thorium-230 (230Th) — t1/2 75,584 y; ²³⁰Th/²³⁴U coral/speleothem dating (U-s...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000145	ISO	Thorium-232 (232Th) — t1/2 1.405 × 10¹⁰ y; fertile nuclear fuel (²³²Th + n → ²³³Th...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000146	ISO	Uranium-235 (235U) — t1/2 7.038 × 10⁸ y; THE fissile isotope — reactor fuel (enr...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000147	ISO	Uranium-238 (238U) — t1/2 4.468 × 10⁹ y; depleted uranium (DU ~99.8 % ²³⁸U) — ra...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000148	ISO	Plutonium-239 (239Pu) — t1/2 24,110 y; weapons fissile material	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000149	ISO	Americium-241 (241Am) — t1/2 432.2 y; household smoke detectors (ionization c...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000150	ISO	Californium-252 (252Cf) — t1/2 2.645 y; intense neutron source — reactor startu...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000151	ISO	Lead-204 (204Pb) — stable, 1.4% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000152	ISO	Lead-206 (206Pb) — stable, 24.1% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000153	ISO	Lead-207 (207Pb) — stable, 22.1% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000154	ISO	Lead-208 (208Pb) — stable, 52.4% abundance	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000155	ISO	Gallium-68 (68Ga) — t1/2 67.71 min; PET imaging — ⁶⁸Ga-DOTATATE/DOTATOC for...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000156	ISO	Fluorine-18 (18F) — t1/2 109.77 min; THE clinical PET isotope — [¹⁸F]FDG (fl...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ISO-000157	ISO	Plutonium-238 (238Pu) — t1/2 87.7 y; radioisotope thermoelectric generators...	D006	02_ELEMENT_ARCHIVE/isotopes_detailed.md	archive
+ENZ-000051	ENZ	Kallikrein-3 / prostate-specific antigen (PSA)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000052	ENZ	Angiotensin-converting enzyme (ACE)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000053	ENZ	Neprilysin (NEP / neutral endopeptidase / MME)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000054	ENZ	Catechol-O-methyltransferase (COMT)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000055	ENZ	Acetylcholinesterase (AChE)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000056	ENZ	Butyrylcholinesterase (BChE / pseudocholinesterase)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000057	ENZ	Phospholipase A2 (PLA2 family)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000058	ENZ	Cyclooxygenase-2 (COX-2 / PTGS2)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000059	ENZ	5-Lipoxygenase (ALOX5)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000060	ENZ	Cytochrome P450 3A4 (CYP3A4)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000061	ENZ	Cytochrome P450 2D6 (CYP2D6)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000062	ENZ	UDP-glucuronosyltransferase 1A1 (UGT1A1)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000063	ENZ	Glutathione S-transferase (GST)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000064	ENZ	NAD(P)H:quinone oxidoreductase 1 (NQO1)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000065	ENZ	Glutathione peroxidase (GPX1/GPX4)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000066	ENZ	Thioredoxin reductase (TXNRD1/2)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000067	ENZ	Protein disulfide isomerase (PDI)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000068	ENZ	Caspase-3 (CASP3)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000069	ENZ	Matrix metalloproteinase-9 (MMP-9 / gelatinase B)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000070	ENZ	Dipeptidyl peptidase-4 (DPP-4 / CD26)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000071	ENZ	Trypsin (pancreatic serine protease)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000072	ENZ	Pancreatic lipase (PNLIP)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000073	ENZ	Thrombin (factor IIa)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000074	ENZ	Coagulation factor Xa	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+ENZ-000075	ENZ	Xanthine oxidoreductase (xanthine oxidase/dehydrogenase)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_3.md	archive
+DATA-000055	DATA	Environmental contaminant profile — Benzene	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000056	DATA	Environmental contaminant profile — Toluene	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000057	DATA	Environmental contaminant profile — Ethylbenzene	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000058	DATA	Environmental contaminant profile — Xylenes (o-, m-, p-)	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000059	DATA	Environmental contaminant profile — Styrene	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000060	DATA	Environmental contaminant profile — Tetrachloroethene (PCE / perchloroethylene)	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000061	DATA	Environmental contaminant profile — Trichloroethene (TCE) + cis/trans-1,2-DCE	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000062	DATA	Environmental contaminant profile — Vinyl chloride	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000063	DATA	Environmental contaminant profile — 1,2-Dichloroethane + chloroethanes	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000064	DATA	Environmental contaminant profile — Petroleum hydrocarbons / TPH class	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000065	DATA	Environmental contaminant profile — Naphthalene	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000066	DATA	Environmental contaminant profile — Pyrene	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000067	DATA	Environmental contaminant profile — Benzo[a]pyrene	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000068	DATA	Environmental contaminant profile — Polychlorinated biphenyls (PCB / Aroclor class)	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000069	DATA	Environmental contaminant profile — Dioxins & furans (2,3,7,8-TCDD reference)	D041	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000070	DATA	Environmental contaminant profile — Atrazine	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000071	DATA	Environmental contaminant profile — Glyphosate	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000072	DATA	Environmental contaminant profile — Chlorpyrifos	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000073	DATA	Environmental contaminant profile — Other organophosphorus insecticides (diazinon, parathion, malathion)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000074	DATA	Environmental contaminant profile — DDT and metabolites (DDD, DDE)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000075	DATA	Environmental contaminant profile — Legacy organochlorine pesticides (dieldrin, aldrin, chlordane, heptachlor, lindane/BHC, endosulfan, methoxychlor)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000076	DATA	Environmental contaminant profile — Carbamate insecticides (carbaryl, aldicarb, methomyl, oxamyl)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000077	DATA	Environmental contaminant profile — Pyrethroid insecticides (permethrin, cypermethrin, deltamethrin, bifenthrin)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000078	DATA	Environmental contaminant profile — Neonicotinoid insecticides (imidacloprid, thiamethoxam, clothianidin, acetamiprid)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000079	DATA	Environmental contaminant profile — Fipronil	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000080	DATA	Environmental contaminant profile — Bipyridyl herbicides (paraquat, diquat)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000081	DATA	Environmental contaminant profile — Auxin-mimic herbicides (2,4-D, MCPA, dicamba, triclopyr, fluroxypyr, picloram, clopyralid, aminopyralid, quinclorac)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000082	DATA	Environmental contaminant profile — ALS-inhibitor herbicides (sulfonylureas, imidazolinones, pyrimidinyloxybenzoates — tribenuron, metsulfuron, sulfosulfuron, pyroxsulam, penoxsulam, florasulam, bispyribac)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000083	DATA	Environmental contaminant profile — ACCase-inhibitor herbicides ("fop"/"dim"/pinoxaden — fenoxaprop, quizalofop, clethodim, sethoxydim, fluazifop, cyhalofop, butroxydim, tepraloxydim, haloxyfop, propaquizafop, clodinafop, pinoxaden)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+DATA-000084	DATA	Environmental contaminant profile — PPO-inhibitor herbicides (diphenyl ethers, N-phenylphthalimides, triazolopyrimidines — oxyfluorfen, lactofen, acifluorfen, fomesafen, saflufenacil, carfentrazone, sulfentrazone, flumioxazin, flumiclorac, pyraflufen)	D078	14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md	archive
+SAFE-000020	SAFE	Methanol	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000021	SAFE	Ethanol	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000022	SAFE	Isopropanol (isopropyl alcohol)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000023	SAFE	Acetone	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000024	SAFE	Acetonitrile	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000025	SAFE	Dichloromethane (methylene chloride, DCM)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000026	SAFE	Chloroform	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000027	SAFE	Carbon tetrachloride (tetrachloromethane, CCl4)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000028	SAFE	1,4-Dioxane	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000029	SAFE	THF (tetrahydrofuran)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000030	SAFE	DMF (N,N-dimethylformamide)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000031	SAFE	DMSO (dimethyl sulfoxide)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000032	SAFE	Pyridine	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000033	SAFE	Aniline	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000034	SAFE	Phenol	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000035	SAFE	Formaldehyde (formalin solutions)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000036	SAFE	Acetaldehyde	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000037	SAFE	Glutaraldehyde (glutaric dialdehyde)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000038	SAFE	Hydrogen peroxide (H2O2, solutions)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000039	SAFE	Sodium hypochlorite (NaOCl, bleach solutions)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000040	SAFE	Ammonia (anhydrous and solutions)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000041	SAFE	Hydrazine (and hydrazine hydrate)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000042	SAFE	Hydroxylamine (and salts)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000043	SAFE	Hydrogen cyanide (HCN, cyanide salts)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000044	SAFE	Hydrogen sulfide (H2S)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000045	SAFE	Sulfur dioxide (SO2)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000046	SAFE	Nitrogen oxides class (NO, NO2, N2O4)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000047	SAFE	Carbon monoxide (CO)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000048	SAFE	Phosgene (COCl2)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000049	SAFE	Mercury (elemental, Hg0)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000050	SAFE	Lead compounds (inorganic Pb)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000051	SAFE	Cadmium compounds (Cd)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000052	SAFE	Chromium(VI) compounds (hexavalent chromium)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000053	SAFE	Arsenic compounds (inorganic As)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000054	SAFE	Beryllium compounds (Be)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000055	SAFE	Asbestos (all forms — chrysotile, amosite, crocidolite, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000056	SAFE	Benzene	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000057	SAFE	Toluene	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000058	SAFE	Xylene (all isomers)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000059	SAFE	Styrene	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000060	SAFE	Vinyl chloride (VCM)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000061	SAFE	Acrylamide	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000062	SAFE	Ethylene oxide (EtO)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000063	SAFE	Propylene oxide (PO)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000064	SAFE	Bisphenol A (BPA)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000065	SAFE	Phthalates class (DEHP, DBP, DINP, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000066	SAFE	PFAS class (PFOA, PFOS, GenX, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000067	SAFE	Microplastics (class note)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000068	SAFE	Glyphosate	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000069	SAFE	Atrazine	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000070	SAFE	Chlorpyrifos	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000071	SAFE	DDT (dichlorodiphenyltrichloroethane)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000072	SAFE	Neonicotinoids class (imidacloprid, clothianidin, thiamethoxam, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000073	SAFE	Pyrethroids class (permethrin, cypermethrin, deltamethrin, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000074	SAFE	Organophosphates class (malathion, parathion, diazinon, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000075	SAFE	Carbamates class (carbaryl, aldicarb, methomyl, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000076	SAFE	Triazines class (atrazine, simazine, propazine, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000077	SAFE	Dinitroanilines class (trifluralin, pendimethalin, oryzalin, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000078	SAFE	Ammonium nitrate explosives class (ANFO, AN-based explosives)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000079	SAFE	Nitroglycerin	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000080	SAFE	TNT (2,4,6-trinitrotoluene)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000081	SAFE	PETN (pentaerythritol tetranitrate)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000082	SAFE	RDX (cyclotrimethylenetrinitramine)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000083	SAFE	HMX (octogen)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000084	SAFE	Primary explosives class (lead azide, mercury fulminate, DDNP, etc.)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000085	SAFE	Pyrophorics class (alkyllithiums, alkylmagnesiums, white phosphorus, alkali metals)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000086	SAFE	Peroxide-formers class (ethers, dioxanes, THF, isopropanol, vinyl compounds)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SAFE-000087	SAFE	Air/moisture-sensitive class (organometallics general)	D093	15_SAFETY_AND_TOXICOLOGY/safety_chemical_profiles.md	archive
+SPEC-000600	SPEC	IR: O–H, alcohols and phenols (free vs H-bonded)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000601	SPEC	IR: O–H, carboxylic acid (H-bonded dimer)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000602	SPEC	IR: N–H, primary amines	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000603	SPEC	IR: N–H, secondary amines and amides	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000604	SPEC	IR: C–H, sp³ (aliphatic)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000605	SPEC	IR: C–H, sp² (alkene / aromatic)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000606	SPEC	IR: C–H and C≡C, terminal alkyne	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000607	SPEC	IR: C=O, aldehydes and ketones	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000608	SPEC	IR: C=O, esters and lactones	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000609	SPEC	IR: C=O / N–H, amides	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000610	SPEC	IR: C=O, carboxylic acid	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000611	SPEC	IR: C≡N, nitriles	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000612	SPEC	IR: C≡C, internal alkynes	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000613	SPEC	IR: NO₂, nitro group	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000614	SPEC	IR: SO₂, sulfonyl group	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000615	SPEC	IR: P–O / B–O / Si–O, oxoanions and silicates	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000616	SPEC	IR: Aromatic ring modes (mono- and polysubstituted)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000617	SPEC	NMR: Alkanes / alkyl C–H	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000618	SPEC	NMR: Allylic protons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000619	SPEC	NMR: Propargylic protons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000620	SPEC	NMR: α-Carbonyl protons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000621	SPEC	NMR: α-Oxygen protons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000622	SPEC	NMR: α-Nitrogen protons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000623	SPEC	NMR: Aromatic / vinylic protons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000624	SPEC	NMR: Heteroaromatic protons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000625	SPEC	NMR: Aldehyde proton	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000626	SPEC	NMR: Carboxylic acid and enol OH	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000627	SPEC	NMR: Saturated alkyl carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000628	SPEC	NMR: α-Oxygen carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000629	SPEC	NMR: α-Nitrogen carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000630	SPEC	NMR: Alkene carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000631	SPEC	NMR: Aromatic carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000632	SPEC	NMR: Heteroaromatic carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000633	SPEC	NMR: Carbonyl carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000634	SPEC	NMR: Other functional-group carbons	D087	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000635	SPEC	UV-Vis: Conjugated diene (1,3-butadiene system)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000636	SPEC	UV-Vis: Extended polyene / carotenoid	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000637	SPEC	UV-Vis: Benzene / aromatic π→π*	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000638	SPEC	UV-Vis: Fused aromatic (naphthalene and higher)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000639	SPEC	UV-Vis: Carbonyl n→π* (lowest-energy, weak)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000640	SPEC	UV-Vis: Carbonyl π→π*	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000641	SPEC	UV-Vis: Azo / nitro chromophores	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000642	SPEC	UV-Vis: Porphyrin / chlorophyll-type (extended macrocycle)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000643	SPEC	MS: McLafferty rearrangement (carbonyls)	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000644	SPEC	MS: α-Cleavage at heteroatoms	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000645	SPEC	MS: Retro-Diels–Alder (cyclohexene / cyclic systems)	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000646	SPEC	MS: Benzylic cleavage / tropylium ion	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000647	SPEC	MS: Nitrogen rule applications	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000648	SPEC	MS: Isotope cluster / molecular-ion region	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000649	SPEC	MS: Common low-mass fragment series (hydrocarbon)	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000650	SPEC	MS: Alcohol/amine dehydration and characteristic losses	D086	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000651	SPEC	Raman: Diamond (lattice / first-order phonon)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000652	SPEC	Raman: Silicon (first-order optical phonon)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000653	SPEC	Raman: Graphene / graphitic carbon (G and D bands)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000654	SPEC	Raman: Polystyrene (wavenumber calibration film)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+SPEC-000655	SPEC	Raman: Water (bending and stretching)	D088	07_SPECTROSCOPY_ARCHIVE/spectroscopy_reference_data.md	archive
+FORM-000100	FORM	Eyring thermodynamic form of transition-state theory	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000101	FORM	RRKM rate constant	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000102	FORM	Variational transition-state theory (VTST)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000103	FORM	Kramers turnover (moderate-to-high friction)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000104	FORM	Marcus electron-transfer rate equation	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000105	FORM	Marcus–Hush / Levich–Dogonadze nonadiabatic ET rate	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000106	FORM	Hammett equation	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000107	FORM	Taft equation (steric + polar LFER)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000108	FORM	Grunwald–Winstein equation (solvolysis LFER)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000109	FORM	Brønsted catalysis law	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000110	FORM	Bell–Evans–Polanyi (BEP) relation	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000111	FORM	Curtin–Hammett principle	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000112	FORM	Rayleigh fractionation and isotope effects	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000113	FORM	Antoine equation	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000114	FORM	Wagner vapor-pressure equation	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000115	FORM	Lee–Kesler generalized compressibility correlation	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000116	FORM	Pitzer equation of state (virial-type)	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000117	FORM	Peng–Robinson equation of state	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000118	FORM	Soave–Redlich–Kwong equation of state	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000119	FORM	Fugacity coefficient from an EOS	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000120	FORM	Margules equations (activity coefficients)	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000121	FORM	van Laar equations	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000122	FORM	Wilson equation	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000123	FORM	NRTL equation	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000124	FORM	UNIQUAC equation	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000125	FORM	UNIFAC group-contribution model	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000126	FORM	Setschenow equation (salt effect on solubility)	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000127	FORM	Henry's law constant and Ostwald solubility	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000128	FORM	Nernst distribution coefficient (liquid–liquid partition)	D056	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000129	FORM	Free-energy perturbation (FEP) and MBAR reweighting	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000130	FORM	Weighted-histogram analysis method (WHAM)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000131	FORM	Jarzynski equality (nonequilibrium work)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000132	FORM	Crooks fluctuation theorem	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000133	FORM	Thermodynamic uncertainty relation (TUR)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000134	FORM	Entropy production (de Groot formulation)	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000135	FORM	Flory–Rehner swelling equilibrium	D060	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000136	FORM	Korsmeyer–Peppas release model	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000137	FORM	Higuchi release equation	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000138	FORM	Avrami / Johnson–Mehl–Avrami–Kolmogorov (JMAK) kinetics	D002	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000139	FORM	Cahn–Hilliard equation (phase separation)	D060	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md	archive
+FORM-000140	FORM	Allen–Cahn equation (non-conserved order parameter)	D060	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000141	FORM	Stefan–Maxwell equations (multicomponent diffusion)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000142	FORM	Dusty-gas model (porous media)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000143	FORM	Onsager reciprocal relations	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000144	FORM	Green–Kubo and Einstein relations	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000145	FORM	Fokker–Planck and Kramers–Moyal equations	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000146	FORM	Gillespie stochastic simulation algorithm (SSA)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000147	FORM	Tau-leaping (approximate SSA)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000148	FORM	Monod growth kinetics	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000149	FORM	Chemostat mass balances	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000150	FORM	Luedeking–Piret equation (growth-associated product formation)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000151	FORM	Generalized effectiveness factor for catalyst pellets	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000152	FORM	Weisz–Prater criterion	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000153	FORM	Biot and Hatta numbers (mass transfer with reaction)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000154	FORM	Penetration and surface-renewal theory	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000155	FORM	McCabe–Thiele graphical method	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000156	FORM	Fenske–Underwood–Gilliland (FUG) shortcut	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000157	FORM	Kremser equation (absorber/stripper)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000158	FORM	HTU/NTU method	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000159	FORM	Souders–Brown flooding correlation	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000160	FORM	Fan affinity laws	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000161	FORM	Polytropic and isentropic efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000162	FORM	Carnot cycle efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000163	FORM	Otto cycle efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000164	FORM	Diesel cycle efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000165	FORM	Brayton cycle efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000166	FORM	Rankine cycle efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000167	FORM	Pinch analysis	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000168	FORM	Heat-exchanger effectiveness–NTU method	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000169	FORM	Log-mean temperature difference (LMTD) and correction factor	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000170	FORM	Agitation power number and mixing correlations	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000171	FORM	Volumetric mass transfer coefficient kLa, OTR, OUR	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000172	FORM	Andrews substrate inhibition	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000173	FORM	Diauxic growth (two-substrate Monod)	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000174	FORM	Energy charge	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000175	FORM	Adenylate kinase equilibrium and adenylate pool relations	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000176	FORM	Nernst equation for biochemical couples and transformed ΔG'°	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000177	FORM	Adair equation (stepwise ligand binding)	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000178	FORM	Monod–Wyman–Changeux (MWC) model	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000179	FORM	Haldane relationships (enzyme kinetic constraints)	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000180	FORM	King–Altman method (steady-state enzyme distributions)	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000181	FORM	Flux balance analysis (FBA)	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000182	FORM	Metabolic control analysis (MCA) coefficients	D031	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000183	FORM	Weibull survival analysis and bathtub curve	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000184	FORM	LOPA / SIL / IPL risk reduction framework	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000185	FORM	SIS reliability: PFD_avg for MooN voted architecture	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000186	FORM	Coded-factor response surface model	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000187	FORM	Central composite and Box–Behnken designs	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000188	FORM	Desirability function for multi-response optimization	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000189	FORM	Scheffé mixture model	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_b.md	archive
+FORM-000190	FORM	Individual risk (location-specific fatality risk)	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000191	FORM	Societal risk (F–N curve)	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000192	FORM	Average probability of failure on demand (PFDavg)	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000193	FORM	Risk reduction factor and SIL assignment	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000194	FORM	LOPA independent protection layer (IPL) credit	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000195	FORM	Mean time to repair and steady-state availability	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000196	FORM	Probit (dose–response) model for lethality	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000197	FORM	TNT equivalence and blast energy scaling	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000198	FORM	Cube-root (Hopkinson–Cranz) overpressure scaling	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000199	FORM	Friedlander blast waveform	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000200	FORM	Gaussian plume dispersion with Pasquill–Gifford sigmas	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000201	FORM	Pool/jet fire solid-flame radiation and Heskestad flame height	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000202	FORM	Pool fire burning rate and duration	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000203	FORM	Thermal radiation dose probit (burn injury)	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000204	FORM	EPA human-health risk equations (HQ, CR, ED, MOE)	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000205	FORM	Life-cycle functional unit and reference flow	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000206	FORM	LCI mass balance and characterization-factor aggregation	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000207	FORM	Global warming potential GWP100 vs GWP20	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000208	FORM	Conditional probability of fatality (CPf) and vapor-cloud fire modeling	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000209	FORM	BLEVE fireball energy and thermal dose	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000210	FORM	Dense-gas/vapor-cloud dispersion: Richardson number regime check	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000211	FORM	ALARP cost-effectiveness criterion	D085	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000212	FORM	Life-cycle assessment inventory: input–output mass balance	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000213	FORM	Net present value and discounted payback (TEA)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000214	FORM	Internal rate of return (IRR)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000215	FORM	Levelized cost of energy/hydrogen/availability (LCOE/LCOH/LCOA)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000216	FORM	Minimum selling price (MSP) and break-even price	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000217	FORM	Capacity factor	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000218	FORM	EROEI and energy payback time (EPBT)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000219	FORM	Green chemistry metrics: atom economy, E-factor, PMI, RME, carbon efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000220	FORM	LCA allocation methods and system expansion	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000221	FORM	Hybrid / EEIO LCA: Leontief inverse	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000222	FORM	Energy-system optimization models (TIMES/MESSAGE/MARKAL/REMix/OSeMOSYS) formulation	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000223	FORM	DC power flow and PTDF	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000224	FORM	Locational marginal price (LMP) decomposition	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000225	FORM	Synchronous machine swing equation and RoCoF	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000226	FORM	Primary frequency response droop	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000227	FORM	Resource adequacy: LOLE, LOLP, EUE, ELCC	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000228	FORM	Security-constrained unit commitment (SCUC) MILP formulation	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000229	FORM	Economic dispatch and merit-order stacking	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000230	FORM	Ramp-rate, must-run, and reserve constraints in dispatch	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000231	FORM	Peukert's law (battery discharge-rate capacity)	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000232	FORM	Battery state of charge dynamics and efficiency definitions	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000233	FORM	Open-circuit voltage vs SOC (OCV–SOC) relations	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000234	FORM	Battery aging: Arrhenius calendar aging and throughput cycle aging	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000235	FORM	Thermal runaway onset and self-heating kinetics	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000236	FORM	First-law vs second-law (exergy) efficiency	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000237	FORM	Pinch analysis: composite curves, MER targeting, GCC	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000238	FORM	Heat exchanger network synthesis and minimum utility targeting	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive
+FORM-000239	FORM	Demand-response price elasticity and net-metering/self-consumption accounting	D004	06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md	archive

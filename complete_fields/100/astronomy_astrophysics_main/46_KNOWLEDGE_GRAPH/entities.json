@@ -1,0 +1,4333 @@
+{
+  "@context": {
+    "kg": "urn:astro:kg:",
+    "id": "@id",
+    "type": "@type",
+    "label": "rdfs:label",
+    "properties": "kg:properties",
+    "evidence_status": "kg:evidenceStatus",
+    "source": "kg:source",
+    "aliases": "skos:altLabel"
+  },
+  "@id": "urn:astro:kg:seed-graph-v0.1",
+  "title": "Astronomy & Astrophysics Master Corpus — Seed Knowledge Graph Entities",
+  "version": "0.1",
+  "status": "DRAFT",
+  "created": "2026-11-24",
+  "ontology": "ontology.md",
+  "entities": [
+    {
+      "id": "STAR-SUN",
+      "type": "stars",
+      "label": "Sun",
+      "aliases": [
+        "Sol",
+        "G2V star"
+      ],
+      "properties": {
+        "object_type": "main-sequence star",
+        "spectral_type": "G2V",
+        "mass_kg": 1.98847e+30,
+        "radius_m": 695700000.0,
+        "luminosity_w": 3.828e+26,
+        "age_gyr": 4.6,
+        "metallicity_fe_h": 0.0
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "IAU nominal solar values; Prsa et al. 2016 AJ 152, 41; IAU 2015 Resolution B3 nominal solar parameters"
+    },
+    {
+      "id": "PLT-EARTH",
+      "type": "planets",
+      "label": "Earth",
+      "aliases": [
+        "Terra",
+        "third planet"
+      ],
+      "properties": {
+        "object_type": "terrestrial planet",
+        "semi_major_axis_au": 1.0,
+        "mass_kg": 5.9722e+24,
+        "radius_m": 6371000.0,
+        "orbital_period_days": 365.256,
+        "moons_known": 1,
+        "atmosphere": "N2-O2"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; IAU 2015 nominal units"
+    },
+    {
+      "id": "PLT-JUPITER",
+      "type": "planets",
+      "label": "Jupiter",
+      "aliases": [
+        "fifth planet",
+        "gas giant"
+      ],
+      "properties": {
+        "object_type": "gas giant",
+        "semi_major_axis_au": 5.204,
+        "mass_mjup": 1.0,
+        "mass_kg": 1.898e+27,
+        "radius_km_eq": 69911.0,
+        "orbital_period_days": 4332.6,
+        "moons_known": 95,
+        "notable": "hosts Great Red Spot; strongest planetary magnetic field; most massive planet"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; JPL ephemerides"
+    },
+    {
+      "id": "PLT-SATURN",
+      "type": "planets",
+      "label": "Saturn",
+      "aliases": [
+        "sixth planet",
+        "ringed gas giant"
+      ],
+      "properties": {
+        "object_type": "gas giant",
+        "semi_major_axis_au": 9.537,
+        "mass_mearth": 95.16,
+        "radius_km_eq": 58232.0,
+        "orbital_period_days": 10759.2,
+        "moons_known": 146,
+        "notable": "prominent ring system; Titan is largest moon"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; JPL ephemerides"
+    },
+    {
+      "id": "STAR-THETA-ORI-C",
+      "type": "stars",
+      "label": "Theta1 Orionis C",
+      "aliases": [
+        "Trapezium star",
+        "theta1 Ori C"
+      ],
+      "properties": {
+        "object_type": "O-type main-sequence star in Trapezium cluster",
+        "spectral_type": "O6 V (approx.; binary)",
+        "role": "dominant ionizing source of NEB-ORION",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "brightest star of the Trapezium; powerful stellar wind shapes Orion Nebula"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Simón-Díaz et al. 2006 A&A 448, 351; O'Dell 2001 ARA&A 39, 99"
+    },
+    {
+      "id": "GAL-MILKY-WAY",
+      "type": "galaxies",
+      "label": "Milky Way",
+      "aliases": [
+        "Galaxy",
+        "MW"
+      ],
+      "properties": {
+        "galaxy_type": "barred spiral (SBbc)",
+        "stellar_mass_msun": "5e10 (approx.)",
+        "diameter_kpc": "approx. 30 kpc disk",
+        "distance_to_center_kpc": "8.15 +/- 0.15 (GRAVITY 2019)",
+        "satellites": [
+          "Large Magellanic Cloud",
+          "Small Magellanic Cloud",
+          "Sagittarius dwarf"
+        ],
+        "central_black_hole": "BH-SGR-A-STAR"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "GRAVITY Collaboration 2019 A&A 625, L10 (Galactic center distance); Bland-Hawthorn & Gerhard 2016 ARA&A 54, 529"
+    },
+    {
+      "id": "GAL-ANDROMEDA",
+      "type": "galaxies",
+      "label": "Andromeda Galaxy",
+      "aliases": [
+        "M31",
+        "NGC 224"
+      ],
+      "properties": {
+        "galaxy_type": "spiral (SA(s)b)",
+        "distance_mpc": "0.78 +/- 0.01",
+        "stellar_mass_msun": "approx. 1e11",
+        "notable": "nearest large spiral galaxy; predicted to merge with Milky Way in ~4-5 Gyr"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "McConnachie 2012 AJ 144, 4; Riess et al. 2022 ApJL 934, L7 (Cepheid distance)"
+    },
+    {
+      "id": "GAL-M87",
+      "type": "galaxies",
+      "label": "Messier 87",
+      "aliases": [
+        "M87",
+        "Virgo A",
+        "NGC 4486"
+      ],
+      "properties": {
+        "galaxy_type": "giant elliptical (E0)",
+        "distance_mpc": "approx. 16.8",
+        "central_black_hole": "BH-M87-STAR",
+        "notable": "host of first EHT black-hole shadow image (2019)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Event Horizon Telescope Collaboration 2019 ApJL 875, L1"
+    },
+    {
+      "id": "NEB-ORION",
+      "type": "nebulae",
+      "label": "Orion Nebula",
+      "aliases": [
+        "M42",
+        "NGC 1976",
+        "Great Orion Nebula"
+      ],
+      "properties": {
+        "nebula_type": "emission / H II region / star-forming region",
+        "distance_pc": "approx. 400",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "nearest massive star-forming region; visible to naked eye"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "O'Dell 2001 ARA&A 39, 99; SIMBAD/VizieR catalogue entry"
+    },
+    {
+      "id": "NEB-CRAB",
+      "type": "nebulae",
+      "label": "Crab Nebula",
+      "aliases": [
+        "M1",
+        "NGC 1952"
+      ],
+      "properties": {
+        "nebula_type": "supernova remnant / pulsar wind nebula",
+        "distance_kpc": "approx. 2.0",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "central_object": "STAR-CRAB-PULSAR",
+        "notable": "remnant of SN 1054 (recorded by Chinese astronomers); expanding synchrotron nebula"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Trimble 1973 PASP 85, 579; Green supernova remnant catalogue"
+    },
+    {
+      "id": "STAR-CRAB-PULSAR",
+      "type": "stars",
+      "label": "Crab Pulsar",
+      "aliases": [
+        "PSR B0531+21",
+        "NP 0532"
+      ],
+      "properties": {
+        "object_type": "pulsar / neutron star",
+        "spin_period_ms": 33.4,
+        "distance_kpc": "approx. 2.0",
+        "remnant": "NEB-CRAB",
+        "progenitor_event": "SN 1054",
+        "discovery_year": 1968
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "ATNF Pulsar Catalogue v2.x; Staelin & Reifenstein 1968 Science 162, 1481"
+    },
+    {
+      "id": "BH-SGR-A-STAR",
+      "type": "black_holes",
+      "label": "Sagittarius A*",
+      "aliases": [
+        "Sgr A*",
+        "Galactic Center black hole"
+      ],
+      "properties": {
+        "black_hole_type": "supermassive black hole",
+        "mass_msun": "4.297e6 +/- 0.013e6 (GRAVITY 2020)",
+        "distance_kpc": "8.277 +/- 0.033 (GRAVITY 2021)",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "imaged by EHT 2022; S-stars orbit it providing mass measurement"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "GRAVITY Collaboration 2020 A&A 636, L5; Event Horizon Telescope Collaboration 2022 ApJL 930, L12"
+    },
+    {
+      "id": "BH-M87-STAR",
+      "type": "black_holes",
+      "label": "M87*",
+      "aliases": [
+        "M87 black hole",
+        "Virgo A central black hole"
+      ],
+      "properties": {
+        "black_hole_type": "supermassive black hole",
+        "mass_msun": "6.5 +/- 0.7 e9 (EHT 2019)",
+        "host_galaxy": "GAL-M87",
+        "notable": "first black hole shadow imaged (EHT 2019); relativistic jet powered by accretion"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Event Horizon Telescope Collaboration 2019 ApJL 875, L1,L4,L5"
+    },
+    {
+      "id": "STAR-TRAPPIST-1",
+      "type": "stars",
+      "label": "TRAPPIST-1",
+      "aliases": [
+        "2MASS J23062928-0502285"
+      ],
+      "properties": {
+        "object_type": "ultra-cool dwarf star",
+        "spectral_type": "M8V",
+        "mass_msun": "approx. 0.089",
+        "radius_msun": "approx. 0.12",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "hosts seven known Earth-size transiting planets (TRAPPIST-1 system)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Gillon et al. 2017 Nature 542, 456; Agol et al. 2021 PSJ 2, 1"
+    },
+    {
+      "id": "PLT-51-PEG-B",
+      "type": "planets",
+      "label": "51 Pegasi b",
+      "aliases": [
+        "Dimidium",
+        "51 Peg b",
+        "first exoplanet around Sun-like star"
+      ],
+      "properties": {
+        "object_type": "hot Jupiter exoplanet",
+        "host_star": "51 Pegasi (STAR-51-PEG)",
+        "discovery_year": 1995,
+        "discovery_method": "radial velocity",
+        "orbit_period_days": 4.2308,
+        "minimum_mass_mjup": 0.46,
+        "host_distance_pc": "approx. 15.5"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Mayor & Queloz 1995 Nature 378, 355; NASA Exoplanet Archive"
+    },
+    {
+      "id": "STAR-51-PEG",
+      "type": "stars",
+      "label": "51 Pegasi",
+      "aliases": [
+        "Helvetios"
+      ],
+      "properties": {
+        "object_type": "main-sequence star",
+        "spectral_type": "G5V",
+        "mass_msun": "approx. 1.11",
+        "distance_pc": "approx. 15.5"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; Hipparcos/Gaia parallaxes"
+    },
+    {
+      "id": "STAR-BETELGEUSE",
+      "type": "stars",
+      "label": "Betelgeuse",
+      "aliases": [
+        "Alpha Orionis",
+        "alpha Ori"
+      ],
+      "properties": {
+        "object_type": "red supergiant",
+        "spectral_type": "M1-2 Ia-Iab (variable)",
+        "radius_rsun": "approx. 700-1000",
+        "distance_pc": "approx. 168 (+/- 15, Joyce et al. 2020)",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "candidate nearby core-collapse supernova progenitor; 'Great Dimming' 2019-2020"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Joyce et al. 2020 ApJ 891, 29; Harper et al. 2017 AJ 154, 11"
+    },
+    {
+      "id": "PHEN-GW170817",
+      "type": "physical_phenomena",
+      "label": "GW170817",
+      "aliases": [
+        "GW170817 / GRB 170817A / AT2017gfo",
+        "first binary neutron star merger detected in gravitational waves"
+      ],
+      "properties": {
+        "phenomenon_type": "binary neutron star merger; gravitational-wave + electromagnetic event",
+        "gw_detected_utc": "2017-08-17T12:41:04",
+        "distance_mpc": "approx. 40",
+        "host_galaxy": "NGC 4993",
+        "components": "two neutron stars",
+        "em_counterparts": [
+          "GRB 170817A",
+          "kilonova AT2017gfo"
+        ],
+        "significance": "confirmed origin of heavy r-process elements (strontium) via kilonova spectroscopy; enabled standard-siren cosmology"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "LIGO/Virgo Collaboration 2017 PRL 119, 161101; Abbott et al. 2017 ApJL 848, L12 (AT2017gfo)"
+    },
+    {
+      "id": "PHEN-DARK-MATTER",
+      "type": "physical_phenomena",
+      "label": "Dark Matter",
+      "aliases": [
+        "non-baryonic dark matter (inferred component)"
+      ],
+      "properties": {
+        "phenomenon_type": "inferred mass/energy component dominating galactic dynamics",
+        "evidence_summary": "flat galaxy rotation curves; gravitational lensing; Bullet Cluster; CMB anisotropies; large-scale structure",
+        "composition": "unknown (baryonic MACHOs largely excluded; particle candidates unconfirmed)",
+        "cosmic_fraction_omega_m": "approx. 0.315 total matter; dark matter approx. 0.265"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Bertone, Hooper & Silk 2005 Phys. Rep. 405, 279; Planck Collaboration 2020 A&A 641, A6"
+    },
+    {
+      "id": "PHEN-DARK-ENERGY",
+      "type": "physical_phenomena",
+      "label": "Dark Energy",
+      "aliases": [
+        "cosmological constant Lambda (leading interpretation)"
+      ],
+      "properties": {
+        "phenomenon_type": "inferred component driving late-time cosmic acceleration",
+        "discovery_context": "Type Ia supernovae dimmer than expected (Riess et al. 1998; Perlmutter et al. 1999)",
+        "cosmic_fraction_omega_lambda": "approx. 0.685 (Planck 2018)",
+        "nature": "unknown; Lambda-CDM assumes cosmological constant"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Riess et al. 1998 AJ 116, 1009; Perlmutter et al. 1999 ApJ 517, 565; Planck 2018 results VI"
+    },
+    {
+      "id": "PHEN-CMB",
+      "type": "physical_phenomena",
+      "label": "Cosmic Microwave Background",
+      "aliases": [
+        "CMB",
+        "relic radiation",
+        "CMBR"
+      ],
+      "properties": {
+        "phenomenon_type": "relic blackbody radiation from recombination epoch",
+        "temperature_k": "2.7255 +/- 0.0006",
+        "last_scattering_redshift": "z approx. 1089",
+        "age_at_recombination_myr": "approx. 380",
+        "notable": "anisotropies mapped by COBE (1992), WMAP, Planck; primary probe of cosmological parameters"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Fixsen 2009 ApJ 707, 916; Planck Collaboration 2020 A&A 641, A1"
+    },
+    {
+      "id": "MODEL-INFLATION",
+      "type": "theoretical_models",
+      "label": "Cosmic Inflation",
+      "aliases": [
+        "inflationary paradigm"
+      ],
+      "properties": {
+        "model_type": "theoretical model of exponential early-universe expansion",
+        "proposed": "Guth 1981; Linde, Albrecht & Steinhardt 1982",
+        "solves": [
+          "horizon problem",
+          "flatness problem",
+          "monopole problem"
+        ],
+        "status": "leading paradigm; specific inflaton potential unconstrained; B-mode primordial gravitational waves not yet detected"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Guth 1981 PRD 23, 347; Planck Collaboration 2020 A&A 641, A10 (inflation constraints)"
+    },
+    {
+      "id": "MODEL-LAMBDA-CDM",
+      "type": "theoretical_models",
+      "label": "Lambda-CDM Model",
+      "aliases": [
+        "standard cosmological model",
+        "concordance model"
+      ],
+      "properties": {
+        "model_type": "standard cosmological model (flat universe, cold dark matter, cosmological constant)",
+        "parameters": "CP-H0, CP-OMEGA-M, CP-OMEGA-LAMBDA",
+        "status": "best-fit to CMB+BAO+SNe; tensions remain (Hubble tension, S8)"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Planck Collaboration 2020 A&A 641, A6; Weinberg et al. 2013 (Physics Reports review)"
+    },
+    {
+      "id": "MODEL-CORE-COLLAPSE-SUPERNOVA",
+      "type": "theoretical_models",
+      "label": "Core-Collapse Supernova Model",
+      "aliases": [
+        "CCSN mechanism (neutrino-driven)"
+      ],
+      "properties": {
+        "model_type": "theoretical model of massive-star death",
+        "summary": "iron-core collapse -> bounce -> neutrino-heated shock revival -> explosion; leaves neutron star or black hole",
+        "status": "framework established; detailed explosion mechanism and progenitor mapping still under active simulation/research"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Janka 2012 ARNPS 62, 407; Burrows & Vartanyan 2021 Nature 589, 29"
+    },
+    {
+      "id": "EQ-FRIEDMANN",
+      "type": "equations",
+      "label": "Friedmann Equation",
+      "aliases": [
+        "Friedmann-Lemaitre equation"
+      ],
+      "properties": {
+        "equation": "H^2 = (8 pi G / 3) rho - k c^2 / a^2 + Lambda c^2 / 3",
+        "domain": "cosmological expansion",
+        "derivation": "GR applied to homogeneous isotropic universe (FLRW metric)",
+        "units_check": "H^2 [s^-2]; each term [s^-2]"
+      },
+      "evidence_status": "THEORETICALLY DERIVED",
+      "source": "Friedmann 1922 Z. Phys. 10, 377; standard GR cosmology texts (Ryden 'Introduction to Cosmology')"
+    },
+    {
+      "id": "LAW-NEWTON-GRAVITATION",
+      "type": "physical_laws",
+      "label": "Newton's Law of Universal Gravitation",
+      "aliases": [
+        "inverse-square law of gravity"
+      ],
+      "properties": {
+        "law": "F = G m1 m2 / r^2",
+        "domain": "weak-field, slow-motion gravity",
+        "superseded_by": "Einstein general relativity in strong fields / high precision",
+        "status": "exact within its domain; GR corrections negligible in most solar-system and galactic-orbit contexts"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Newton, Principia (1687); Cavendish experiment 1798"
+    },
+    {
+      "id": "LAW-HUBBLE-LAW",
+      "type": "physical_laws",
+      "label": "Hubble-Lemaitre Law",
+      "aliases": [
+        "redshift-distance relation",
+        "v = H0 d"
+      ],
+      "properties": {
+        "law": "v = H0 d (recession velocity proportional to distance; equivalently 1+z = a0/a(t))",
+        "domain": "cosmological expansion",
+        "note": "linear regime only (z << 1); general form is the scale-factor/redshift relation"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Hubble 1929 PNAS 15, 168; Lemaitre 1927 Ann. Soc. Sci. Bruxelles 47, 49"
+    },
+    {
+      "id": "CONST-C",
+      "type": "physical_constants",
+      "label": "Speed of Light in Vacuum",
+      "aliases": [
+        "c",
+        "299792458 m/s"
+      ],
+      "properties": {
+        "symbol": "c",
+        "value": 299792458.0,
+        "units": "m s^-1",
+        "exact": true,
+        "note": "exact by SI definition since 2019 redefinition"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "CODATA 2018 / SI 2019 (exact definition)"
+    },
+    {
+      "id": "CP-H0",
+      "type": "cosmological_parameters",
+      "label": "Hubble Constant",
+      "aliases": [
+        "H0"
+      ],
+      "properties": {
+        "symbol": "H0",
+        "planck2018_value": "67.4 +/- 0.5 km s^-1 Mpc^-1",
+        "local_distance_ladder_value": "approx. 73 (Riess et al. 2022, SH0ES)",
+        "tension": "approx. 5-sigma discrepancy between early- and late-universe determinations; unresolved"
+      },
+      "evidence_status": "CONTESTED",
+      "source": "Planck Collaboration 2020 A&A 641, A6; Riess et al. 2022 ApJL 934, L7"
+    },
+    {
+      "id": "ELEM-HYDROGEN",
+      "type": "elements",
+      "label": "Hydrogen",
+      "aliases": [
+        "H",
+        "Z=1"
+      ],
+      "properties": {
+        "atomic_number": 1,
+        "cosmic_abundance": "dominant baryonic element; approx. 75% of baryonic mass",
+        "roles": [
+          "stellar fuel (fusion)",
+          "H I 21-cm line tracer",
+          "H II regions",
+          "CMB recombination product"
+        ]
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Asplund et al. 2009 ARA&A 47, 481 (solar abundances); standard ISM references"
+    },
+    {
+      "id": "ISO-IRON-56",
+      "type": "isotopes",
+      "label": "Iron-56",
+      "aliases": [
+        "56Fe",
+        "most tightly bound nucleus"
+      ],
+      "properties": {
+        "mass_number": 56,
+        "element": "ELEM-IRON",
+        "significance": "highest binding energy per nucleon; endpoint of exothermic fusion; iron-core collapse triggers CCSNe"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "AME2020 atomic mass evaluation; standard nuclear astrophysics texts"
+    },
+    {
+      "id": "PART-NEUTRINO",
+      "type": "particles",
+      "label": "Neutrino",
+      "aliases": [
+        "electron/muon/tau neutrinos and antineutrinos"
+      ],
+      "properties": {
+        "particle_type": "lepton, neutral, extremely weakly interacting",
+        "astrophysical_roles": [
+          "solar fusion product",
+          "core-collapse SN cooling",
+          "BNS merger signal",
+          "cosmic neutrino background relic"
+        ],
+        "detected_from": [
+          "Sun (Homestake, SNO, Super-K)",
+          "SN 1987A",
+          "GW170817"
+        ]
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Particle Data Group review; SNO Collaboration 2002 PRL 89, 011301; Kamiokande SN1987A"
+    },
+    {
+      "id": "INST-HST",
+      "type": "instruments",
+      "label": "Hubble Space Telescope",
+      "aliases": [
+        "HST",
+        "Hubble"
+      ],
+      "properties": {
+        "instrument_type": "space-based optical/UV telescope",
+        "aperture_m": 2.4,
+        "launched": "1990-04-24 (STS-31)",
+        "serviced": "five Space Shuttle servicing missions (1993-2009)",
+        "achievements": [
+          "Hubble Deep Field",
+          "exoplanet atmosphere spectra",
+          "precise Cepheid distances"
+        ],
+        "expected_end_of_life": "late 2020s (decaying orbit)"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "STScI mission documentation; NASA Hubble mission pages"
+    },
+    {
+      "id": "INST-LIGO",
+      "type": "instruments",
+      "label": "LIGO",
+      "aliases": [
+        "Laser Interferometer Gravitational-Wave Observatory",
+        "Advanced LIGO"
+      ],
+      "properties": {
+        "instrument_type": "ground-based laser interferometric gravitational-wave detector",
+        "sites": [
+          "Hanford WA, USA",
+          "Livingston LA, USA"
+        ],
+        "arm_length_km": 4.0,
+        "first_detection": "GW150914, 2015-09-14",
+        "network": "operates with Virgo (Italy) and KAGRA (Japan)"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "LIGO Scientific Collaboration 2016 PRL 116, 061102; aLIGO design documents"
+    },
+    {
+      "id": "INST-EHT",
+      "type": "instruments",
+      "label": "Event Horizon Telescope",
+      "aliases": [
+        "EHT"
+      ],
+      "properties": {
+        "instrument_type": "very-long-baseline interferometry array at 1.3 mm",
+        "sites": "global network of radio observatories incl. ALMA, APEX, JCMT, SMA, IRAM, LMT, SPT, and others",
+        "achievements": [
+          "first black-hole shadow images: M87* (2019), Sgr A* (2022)"
+        ],
+        "angular_resolution": "approx. 20 microarcseconds"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Event Horizon Telescope Collaboration 2019/2022; EHT project documentation"
+    },
+    {
+      "id": "OBS-LIGO-HANFORD",
+      "type": "observatories",
+      "label": "LIGO Hanford Observatory",
+      "aliases": [
+        "LHO"
+      ],
+      "properties": {
+        "observatory_type": "GW detector site",
+        "location": "Hanford Site, Washington, USA",
+        "paired_site": "OBS-LIGO-LIVINGSTON"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "LIGO Laboratory (Caltech/MIT) documentation"
+    },
+    {
+      "id": "MIS-JWST",
+      "type": "missions",
+      "label": "James Webb Space Telescope",
+      "aliases": [
+        "JWST",
+        "Webb"
+      ],
+      "properties": {
+        "mission_type": "space infrared observatory",
+        "launch": "2021-12-25 (Ariane 5, Kourou)",
+        "orbit": "Sun-Earth L2 halo orbit",
+        "primary_mirror_m": 6.5,
+        "wavelength_range_um": "0.6-28.5",
+        "achievements": [
+          "deepest infrared images of early universe",
+          "exoplanet atmosphere transmission/emission spectra"
+        ],
+        "operator": "NASA/ESA/CSA"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA/ESA/CSA JWST documentation; Gardner et al. 2023 Space Sci. Rev. 219, 87"
+    },
+    {
+      "id": "MIS-GAIA",
+      "type": "missions",
+      "label": "Gaia",
+      "aliases": [
+        "Gaia mission"
+      ],
+      "properties": {
+        "mission_type": "astrometric survey spacecraft",
+        "launch": "2013-12-19 (Soyuz, Kourou)",
+        "orbit": "Sun-Earth L2",
+        "primary_product": "positions/parallaxes/proper motions for ~1.8 billion sources (DR3)",
+        "data_release": "DATA-GAIA-DR3"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Gaia Collaboration 2023 A&A 674, A1 (DR3)"
+    },
+    {
+      "id": "MIS-PARKER-SOLAR-PROBE",
+      "type": "missions",
+      "label": "Parker Solar Probe",
+      "aliases": [
+        "PSP"
+      ],
+      "properties": {
+        "mission_type": "heliophysics spacecraft",
+        "operator": "NASA",
+        "closest_approach_rs": "approx. 9.86 solar radii (final orbit, achieved 2024-12)",
+        "achievements": [
+          "direct sampling of solar corona",
+          "switchbacks discovery",
+          "coronal heating constraints"
+        ]
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Parker Solar Probe mission pages; Fox et al. 2016 Space Sci. Rev. 204, 7"
+    },
+    {
+      "id": "DISC-PULSARS-1967",
+      "type": "discoveries",
+      "label": "Discovery of Pulsars",
+      "aliases": [
+        "pulsar discovery",
+        "LGM-1"
+      ],
+      "properties": {
+        "year": 1967,
+        "discovered_by": [
+          "PPL-JOCELYN-BELL-BURNELL",
+          "PPL-ANTONY-HEWISH (supervisor)"
+        ],
+        "location": "Cambridge, UK (Interplanetary Scintillation Array)",
+        "initial_pulsar": "PSR B1919+21 (CP 1919)",
+        "initial_interpretation": "briefly 'Little Green Men' signal; identified as rotating neutron stars within months",
+        "publication": "Hewish et al. 1968 Nature 217, 709"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Hewish et al. 1968 Nature 217, 709; Bell Burnell 1977 Vulcan"
+    },
+    {
+      "id": "DISC-EXPANDING-UNIVERSE",
+      "type": "discoveries",
+      "label": "Discovery of the Expanding Universe",
+      "aliases": [
+        "Hubble's law discovery",
+        "galaxy recession"
+      ],
+      "properties": {
+        "year": 1929,
+        "key_papers": [
+          "PUB-HUBBLE-1929-PNAS",
+          "PUB-LEMAITRE-1927"
+        ],
+        "evidence": "systematic galaxy redshifts proportional to distance (Slipher spectra + Hubble distance ladder)",
+        "precedence": "Lemaitre (1927, theory+data) and Robertson/Humason preceded Hubble in aspects; Hubble's 1929 paper is canonical"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Hubble 1929 PNAS 15, 168; Nussbaumer & Bieri 2009 Ann. Sci. 66, 45 (historical analysis)"
+    },
+    {
+      "id": "DISC-EXOPLANET-51PEG-B",
+      "type": "discoveries",
+      "label": "Discovery of 51 Pegasi b",
+      "aliases": [
+        "first exoplanet around a Sun-like star (1995)"
+      ],
+      "properties": {
+        "year": 1995,
+        "object": "PLT-51-PEG-B",
+        "method": "radial velocity",
+        "team": "Mayor & Queloz, Observatoire de Haute-Provence",
+        "publication": "Mayor & Queloz 1995 Nature 378, 355",
+        "significance": "launched exoplanet science; Nobel Prize Physics 2019 (Mayor & Queloz)"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Mayor & Queloz 1995 Nature 378, 355"
+    },
+    {
+      "id": "PPL-EINSTEIN",
+      "type": "scientists",
+      "label": "Albert Einstein",
+      "aliases": [
+        "Einstein"
+      ],
+      "properties": {
+        "lifespan": "1879-1955",
+        "field": "theoretical physics",
+        "contributions": [
+          "special relativity 1905",
+          "general relativity 1915",
+          "photoelectric effect (Nobel 1921)",
+          "E=mc^2",
+          "cosmological constant 1917",
+          "gravitational lensing prediction 1911/1915"
+        ],
+        "astronomy_relevance": "GR underpins black holes, gravitational waves, cosmology; predicted GW (1916) and lensing"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "standard biographical references; Einstein collected papers"
+    },
+    {
+      "id": "PPL-HUBBLE",
+      "type": "scientists",
+      "label": "Edwin Hubble",
+      "aliases": [
+        "Hubble"
+      ],
+      "properties": {
+        "lifespan": "1889-1953",
+        "field": "observational astronomy",
+        "contributions": [
+          "galaxy classification (Hubble sequence)",
+          "Cepheid distance to Andromeda (1924)",
+          "redshift-distance relation (1929)",
+          "evidence for expanding universe"
+        ],
+        "namesake": "INST-HST"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Hubble 1929 PNAS 15, 168; Hubble 1924 ApJ 62, 409"
+    },
+    {
+      "id": "PPL-VERA-RUBIN",
+      "type": "scientists",
+      "label": "Vera Rubin",
+      "aliases": [
+        "Rubin"
+      ],
+      "properties": {
+        "lifespan": "1928-2016",
+        "field": "observational astronomy",
+        "contributions": [
+          "galaxy rotation curves demonstrating dark matter (1970s)",
+          "statistical evidence for dark matter via hundreds of spiral galaxies"
+        ],
+        "evidence_role": "key observational basis for PHEN-DARK-MATTER"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Rubin & Ford 1970 ApJ 159, 379; Rubin, Ford & Thonnard 1978 ApJ 225, L107"
+    },
+    {
+      "id": "PPL-JOCELYN-BELL-BURNELL",
+      "type": "scientists",
+      "label": "Jocelyn Bell Burnell",
+      "aliases": [
+        "Bell Burnell",
+        "Susan Jocelyn Bell Burnell"
+      ],
+      "properties": {
+        "lifespan": "born 1943",
+        "field": "radio astronomy",
+        "contributions": [
+          "co-discovery of pulsars 1967",
+          "first identified the 'scruff' signal as periodic",
+          "Special Breakthrough Prize 2018",
+          "Dame Commander OBE"
+        ],
+        "discovery_attribution": "Nobel 1974 went to Hewish only; Bell Burnell's role widely recognized post hoc"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Bell Burnell 1977 Vulcan; Hewish et al. 1968 Nature"
+    },
+    {
+      "id": "DATA-GAIA-DR3",
+      "type": "datasets",
+      "label": "Gaia Data Release 3",
+      "aliases": [
+        "Gaia DR3"
+      ],
+      "properties": {
+        "mission": "MIS-GAIA",
+        "release_date": "2022-06-13",
+        "contents": "positions, parallaxes, proper motions for ~1.8 billion sources; radial velocities for ~33 million; astrophysical parameters; solar-system objects; galaxies; variability",
+        "archive": "ESA Gaia Archive"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Gaia Collaboration 2023 A&A 674, A1"
+    },
+    {
+      "id": "PROB-HUBBLE-TENSION",
+      "type": "unsolved_problems",
+      "label": "Hubble Tension",
+      "aliases": [
+        "H0 tension"
+      ],
+      "properties": {
+        "description": "Persistent ~5-sigma discrepancy between early-universe (CMB/BAO, Planck ~67.4) and late-universe (distance ladder, SH0ES ~73) determinations of H0",
+        "possible_resolutions": [
+          "unrecognized systematics",
+          "new early-dark-energy component",
+          "modified early-universe physics",
+          "new particles"
+        ],
+        "status": "unresolved as of 2024"
+      },
+      "evidence_status": "CONTESTED",
+      "source": "Di Valentino et al. 2021 CQG 38, 153001 (review); Riess et al. 2022"
+    },
+    {
+      "id": "PROB-DARK-MATTER-NATURE",
+      "type": "unsolved_problems",
+      "label": "Nature of Dark Matter",
+      "aliases": [
+        "dark matter particle identity problem"
+      ],
+      "properties": {
+        "description": "Dark matter's gravitational effects are well established, but its particle identity/composition remains unknown",
+        "candidate_classes": [
+          "WIMPs",
+          "axions",
+          "sterile neutrinos",
+          "primordial black holes",
+          "self-interacting DM",
+          "modified gravity alternatives (MOND et al. — largely disfavored by cluster/merger data)"
+        ],
+        "status": "unresolved; direct-detection experiments continue null results"
+      },
+      "evidence_status": "UNKNOWN",
+      "source": "Bertone, Hooper & Silk 2005 Phys. Rep. 405, 279; review literature"
+    },
+    {
+      "id": "HYP-PRIMORDIAL-BLACK-HOLES",
+      "type": "research_hypotheses",
+      "label": "Primordial Black Hole Dark Matter Hypothesis",
+      "aliases": [
+        "PBH dark matter"
+      ],
+      "properties": {
+        "hypothesis": "a fraction (or all) of dark matter may consist of black holes formed in the early universe",
+        "constraints": "microlensing surveys (EROS, OGLE, Subaru HSC), LIGO merger rates, CMB accretion limits exclude most mass windows",
+        "status": "constrained but not fully excluded in narrow windows"
+      },
+      "evidence_status": "PRELIMINARY",
+      "source": "Carr & Kuhnel 2020 ARA&A 58, 227 (review)"
+    },
+    {
+      "id": "STAR-SIRIUS",
+      "type": "stars",
+      "label": "Sirius",
+      "aliases": [
+        "Alpha Canis Majoris",
+        "the Dog Star"
+      ],
+      "properties": {
+        "object_type": "main-sequence binary (A1V + DA white dwarf)",
+        "spectral_type": "A1V",
+        "distance_pc": "approx. 2.64",
+        "luminosity_lsun": "approx. 25.4",
+        "notable": "brightest star in night sky; Sirius B is nearest known white dwarf"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; ESA Gaia DR3; Bond et al. 2017 ApJ 840, 70 (Sirius B orbit)"
+    },
+    {
+      "id": "STAR-SIRIUS-B",
+      "type": "stars",
+      "label": "Sirius B",
+      "aliases": [
+        "Sirius B"
+      ],
+      "properties": {
+        "object_type": "white dwarf",
+        "spectral_type": "DA2",
+        "mass_msun": "approx. 1.018",
+        "companion": "STAR-SIRIUS",
+        "orbital_period_yr": "approx. 50",
+        "notable": "first white dwarf discovered (1862, Alvan Clark); tests of GR via orbit"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Bond et al. 2017 ApJ 840, 70; Barstow et al. 2005 MNRAS 362, 1134"
+    },
+    {
+      "id": "STAR-VEGA",
+      "type": "stars",
+      "label": "Vega",
+      "properties": {
+        "object_type": "main-sequence star",
+        "spectral_type": "A0V",
+        "distance_pc": "approx. 7.68",
+        "luminosity_lsun": "approx. 40",
+        "notable": "defines zero point of magnitude system; debris disk imaged by Spitzer/Herschel; pole star ~12,000 BCE"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Su et al. 2005 ApJ 628, 487 (debris disk); IAU magnitude standards"
+    },
+    {
+      "id": "STAR-ALPHA-CENTAURI-A",
+      "type": "stars",
+      "label": "Alpha Centauri A",
+      "aliases": [
+        "Rigil Kentaurus",
+        "alpha Cen A"
+      ],
+      "properties": {
+        "object_type": "main-sequence star",
+        "spectral_type": "G2V",
+        "mass_msun": "approx. 1.10",
+        "distance_pc": "1.339",
+        "notable": "brightest member of Alpha Centauri triple system; solar analog"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Gaia DR3 parallax; Pourbaix et al. 2016 MNRAS 456, 1633"
+    },
+    {
+      "id": "STAR-ALPHA-CENTAURI-B",
+      "type": "stars",
+      "label": "Alpha Centauri B",
+      "aliases": [
+        "Toliman",
+        "alpha Cen B"
+      ],
+      "properties": {
+        "object_type": "main-sequence star",
+        "spectral_type": "K1V",
+        "mass_msun": "approx. 0.91",
+        "companion": "STAR-ALPHA-CENTAURI-A",
+        "orbital_period_yr": "approx. 79.9",
+        "notable": "K-dwarf companion in wide binary with Alpha Cen A"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Pourbaix et al. 2016 MNRAS 456, 1633"
+    },
+    {
+      "id": "STAR-PROXIMA-CENTAURI",
+      "type": "stars",
+      "label": "Proxima Centauri",
+      "aliases": [
+        "Proxima Cen",
+        "alpha Cen C"
+      ],
+      "properties": {
+        "object_type": "flaring red dwarf (M5.5Ve)",
+        "spectral_type": "M5.5V",
+        "mass_msun": "approx. 0.122",
+        "distance_pc": "approx. 1.302",
+        "notable": "nearest star to the Sun; hosts confirmed exoplanet Proxima b; frequent flares"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Anglada-Escudé et al. 2016 Nature 536, 437; Gaia DR3; MacGregor et al. 2018 ApJL 855, L2"
+    },
+    {
+      "id": "STAR-ARCTURUS",
+      "type": "stars",
+      "label": "Arcturus",
+      "properties": {
+        "object_type": "red giant",
+        "spectral_type": "K1.5 III",
+        "distance_pc": "approx. 11.3",
+        "luminosity_lsun": "approx. 170",
+        "notable": "brightest star in northern celestial hemisphere; standard for absolute magnitude calibration"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; van Belle et al. 2012 ApJ 761, 53 (interferometric radius)"
+    },
+    {
+      "id": "STAR-ANTARES",
+      "type": "stars",
+      "label": "Antares",
+      "properties": {
+        "object_type": "red supergiant in binary",
+        "spectral_type": "M1.5 Iab",
+        "distance_pc": "approx. 169",
+        "radius_rsun": "approx. 680",
+        "notable": "brightest star in Scorpius; 'rival of Mars' (anti-Ares); hot B-type companion"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Pugh et al. 2015 AJ 149, 186"
+    },
+    {
+      "id": "STAR-RIGEL",
+      "type": "stars",
+      "label": "Rigel",
+      "properties": {
+        "object_type": "blue supergiant",
+        "spectral_type": "B8 Ia",
+        "distance_pc": "approx. 264",
+        "luminosity_lsun": "approx. 1.2e5",
+        "notable": "brightest star in Orion; triple system; candidate SN progenitor"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; STScI/Gaia distance estimates"
+    },
+    {
+      "id": "STAR-DENEB",
+      "type": "stars",
+      "label": "Deneb",
+      "properties": {
+        "object_type": "blue-white supergiant",
+        "spectral_type": "A2 Ia",
+        "distance_pc": "approx. 802",
+        "luminosity_lsun": "approx. 1.9e5",
+        "notable": "brightest star in Cygnus; one of most luminous stars known"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Schiller & Przybilla 2008 A&A 479, 849"
+    },
+    {
+      "id": "STAR-POLLUX",
+      "type": "stars",
+      "label": "Pollux",
+      "properties": {
+        "object_type": "orange giant hosting exoplanet",
+        "spectral_type": "K0 III",
+        "distance_pc": "approx. 10.3",
+        "notable": "brightest star in Gemini; hosts planet Pollux b (th. 2.3 Mjup)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Hatzes et al. 2006 A&A 457, 335 (Pollux b)"
+    },
+    {
+      "id": "STAR-ALDEBARAN",
+      "type": "stars",
+      "label": "Aldebaran",
+      "properties": {
+        "object_type": "red giant",
+        "spectral_type": "K5 III",
+        "distance_pc": "approx. 20.2",
+        "luminosity_lsun": "approx. 440",
+        "notable": "brightest star in Taurus; appears in Hyades but is foreground giant"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; interferometric studies"
+    },
+    {
+      "id": "STAR-CAPELLA",
+      "type": "stars",
+      "label": "Capella",
+      "properties": {
+        "object_type": "spectroscopic binary giant",
+        "spectral_type": "G8 III + G0 III",
+        "distance_pc": "approx. 12.9",
+        "notable": "brightest star in Auriga; two giants in ~104-day orbit"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Torres et al. 2009 ApJ 693, 621"
+    },
+    {
+      "id": "STAR-SPICA",
+      "type": "stars",
+      "label": "Spica",
+      "properties": {
+        "object_type": "ellipsoidal binary",
+        "spectral_type": "B1 III-IV",
+        "distance_pc": "approx. 76.5",
+        "notable": "brightest star in Virgo; rapidly rotating close binary"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Harvin et al. 2020 AJ 159, 252"
+    },
+    {
+      "id": "STAR-REGULUS",
+      "type": "stars",
+      "label": "Regulus",
+      "properties": {
+        "object_type": "multiple star system",
+        "spectral_type": "B7 V",
+        "distance_pc": "approx. 24.3",
+        "notable": "brightest star in Leo; primary has debris disk; quadruple system"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Kennedy et al. 2013 MNRAS 433, 2334"
+    },
+    {
+      "id": "STAR-FOMALHAUT",
+      "type": "stars",
+      "label": "Fomalhaut",
+      "properties": {
+        "object_type": "main-sequence star with debris disk",
+        "spectral_type": "A3 V",
+        "distance_pc": "approx. 7.7",
+        "luminosity_lsun": "approx. 17",
+        "notable": "hosts resolved debris ring and candidate planet Fomalhaut b (status debated)"
+      },
+      "evidence_status": "CONTESTED",
+      "source": "SIMBAD; Kalas et al. 2008 Science 322, 1345; Gaspar & Rieke 2020 PNAS 117, 9712 (b likely dust cloud)"
+    },
+    {
+      "id": "STAR-ALTAIR",
+      "type": "stars",
+      "label": "Altair",
+      "properties": {
+        "object_type": "rapidly rotating main-sequence star",
+        "spectral_type": "A7 V",
+        "distance_pc": "approx. 5.1",
+        "notable": "member of summer triangle; oblate due to ~9 h rotation"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Monnier et al. 2007 Science 317, 342"
+    },
+    {
+      "id": "STAR-POLARIS",
+      "type": "stars",
+      "label": "Polaris",
+      "properties": {
+        "object_type": "yellow supergiant; Cepheid variable",
+        "spectral_type": "F7 Ib",
+        "distance_pc": "approx. 137",
+        "notable": "current north pole star; Cepheid period ~3.97 d; companion system"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; van Leeuwen et al. 2007 A&A 474, 653"
+    },
+    {
+      "id": "STAR-BARNARDS-STAR",
+      "type": "stars",
+      "label": "Barnard's Star",
+      "properties": {
+        "object_type": "red dwarf",
+        "spectral_type": "M4 V",
+        "distance_pc": "approx. 1.83",
+        "proper_motion_arcsec_yr": "approx. 10.3",
+        "notable": "highest proper motion of any star; hosts confirmed exoplanets incl. planet b"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Ribas et al. 2018 Nature 563, 365"
+    },
+    {
+      "id": "STAR-TAU-CETI",
+      "type": "stars",
+      "label": "Tau Ceti",
+      "properties": {
+        "object_type": "G8 V main-sequence star",
+        "spectral_type": "G8 V",
+        "distance_pc": "approx. 3.65",
+        "notable": "nearest Sun-like star with debris disk; hosts candidate planets (status debated)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Greaves et al. 2004 MNRAS 351, L54"
+    },
+    {
+      "id": "STAR-EPSSILON-ERIDANI",
+      "type": "stars",
+      "label": "Epsilon Eridani",
+      "properties": {
+        "object_type": "K2 V main-sequence star",
+        "spectral_type": "K2 V",
+        "distance_pc": "approx. 3.22",
+        "notable": "nearest Sun-like star with confirmed exoplanet (Eps Eri b) and debris structure"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Mawet et al. 2019 AJ 157, 33"
+    },
+    {
+      "id": "STAR-MU-CEPHEI",
+      "type": "stars",
+      "label": "Mu Cephei",
+      "properties": {
+        "object_type": "red supergiant",
+        "spectral_type": "M2 Ia",
+        "distance_pc": "approx. 1.5 kpc",
+        "notable": "'Herschel's Garnet Star'; among largest known stars; candidate SN progenitor"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Levesque et al. 2005 ApJ 628, 973"
+    },
+    {
+      "id": "STAR-VY-CANIS-MAJORIS",
+      "type": "stars",
+      "label": "VY Canis Majoris",
+      "properties": {
+        "object_type": "red hypergiant",
+        "spectral_type": "M3-M5 Ia",
+        "distance_pc": "approx. 1.2 kpc",
+        "notable": "extreme mass-loss rate (~1e-4 Msun/yr); candidate nearby SN progenitor"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Massey et al. 2006 ApJ 651, L115; O'Gorman et al. 2020 A&A 638, A65"
+    },
+    {
+      "id": "STAR-ETA-CARINAE",
+      "type": "stars",
+      "label": "Eta Carinae",
+      "properties": {
+        "object_type": "luminous blue variable in massive binary",
+        "spectral_type": "variable",
+        "distance_pc": "approx. 2.3 kpc",
+        "notable": "extreme stellar eruption (Great Eruption 1837-1858); candidate future supernova; homunculus nebula"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Smith et al. 2003 AJ 125, 1458"
+    },
+    {
+      "id": "STAR-VELA-PULSAR",
+      "type": "stars",
+      "label": "Vela Pulsar",
+      "aliases": [
+        "PSR B0833-45"
+      ],
+      "properties": {
+        "object_type": "pulsar / neutron star",
+        "psr_name": "PSR B0833-45",
+        "spin_period_ms": "approx. 89.3",
+        "distance_pc": "approx. 287",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "progenitor_event": "supernova ~11,000 yr ago; Vela SNR",
+        "notable": "brightest persistent source in gamma-ray sky"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "ATNF Pulsar Catalogue; Fermi LAT catalogue 3FGL"
+    },
+    {
+      "id": "STAR-GEMINGA",
+      "type": "stars",
+      "label": "Geminga",
+      "properties": {
+        "object_type": "gamma-ray pulsar / neutron star",
+        "psr_name": "PSR J0633+1746",
+        "spin_period_ms": "approx. 237",
+        "distance_pc": "approx. 250",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "second-brightest persistent gamma-ray source; first 'radio-quiet' pulsar identified optically/X-ray"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "ATNF Pulsar Catalogue; Halpern & Holt 1992 Nature 357, 222; Caraveo et al. 1996 ApJ 461, L91"
+    },
+    {
+      "id": "STAR-DOUBLE-PULSAR",
+      "type": "stars",
+      "label": "Double Pulsar (PSR J0737-3039A/B)",
+      "properties": {
+        "object_type": "binary pulsar system (two neutron stars)",
+        "psr_name": "PSR J0737-3039A + PSR J0737-3039B",
+        "spin_periods_ms": [
+          87.4,
+          2773
+        ],
+        "distance_kpc": "approx. 1.15",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "strongest-field test of GR; first double pulsar; orbital decay matches GR prediction"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Kramer et al. 2006 Science 314, 97; Burgay et al. 2003 Nature 426, 531"
+    },
+    {
+      "id": "STAR-PSR-J0437-4715",
+      "type": "stars",
+      "label": "PSR J0437-4715",
+      "properties": {
+        "object_type": "millisecond pulsar",
+        "psr_name": "PSR J0437-4715",
+        "spin_period_ms": "approx. 5.76",
+        "distance_pc": "approx. 156.8",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "brightest and nearest millisecond pulsar; hosts planets detected by timing; precision-timing target"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "ATNF Pulsar Catalogue; Reardon et al. 2016 MNRAS 455, 1751"
+    },
+    {
+      "id": "STAR-MAGNETAR-SGR-1806-20",
+      "type": "stars",
+      "label": "SGR 1806-20",
+      "properties": {
+        "object_type": "magnetar (highly magnetized neutron star)",
+        "spin_period_s": "approx. 7.5",
+        "distance_kpc": "approx. 8.7",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "produced giant flare 2004-12-27; one of most magnetic objects known (B ~ 1e15 G)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "ATNF Pulsar Catalogue; Woods & Thompson 2006 in Compact Stellar X-ray Sources"
+    },
+    {
+      "id": "GAL-M33",
+      "type": "galaxies",
+      "label": "Triangulum Galaxy",
+      "aliases": [
+        "M33",
+        "NGC 598"
+      ],
+      "properties": {
+        "galaxy_type": "spiral (SA(s)cd)",
+        "distance_mpc": "approx. 0.87",
+        "stellar_mass_msun": "approx. 3-5e10",
+        "notable": "third-largest Local Group galaxy; site of SN 1986J; Cepheid distance anchor"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Scowcroft et al. 2009 AJ 138, 1663"
+    },
+    {
+      "id": "GAL-LMC",
+      "type": "galaxies",
+      "label": "Large Magellanic Cloud",
+      "aliases": [
+        "LMC"
+      ],
+      "properties": {
+        "galaxy_type": "irregular/dwarf irregular",
+        "distance_kpc": "approx. 49.6",
+        "stellar_mass_msun": "approx. 3e9",
+        "notable": "satellite of Milky Way; hosts SN 1987A; resolved stellar populations; distance anchor"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Pietrzynski et al. 2019 Nature 567, 200 (eclipsing-binary distance)"
+    },
+    {
+      "id": "GAL-SMC",
+      "type": "galaxies",
+      "label": "Small Magellanic Cloud",
+      "aliases": [
+        "SMC"
+      ],
+      "properties": {
+        "galaxy_type": "dwarf irregular (barred)",
+        "distance_kpc": "approx. 62",
+        "stellar_mass_msun": "approx. 7e8",
+        "notable": "satellite of Milky Way; low metallicity; low-metallicity companion of LMC; distance anchor via detached eclipsing binaries"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Graczyk et al. 2020 ApJ 904, 13"
+    },
+    {
+      "id": "GAL-SAGITTARIUS-DWARF",
+      "type": "galaxies",
+      "label": "Sagittarius Dwarf Spheroidal Galaxy",
+      "aliases": [
+        "Sagittarius dSph",
+        "Sgr dSph"
+      ],
+      "properties": {
+        "galaxy_type": "dwarf spheroidal",
+        "distance_kpc": "approx. 26",
+        "notable": "closest known dwarf galaxy satellite; being tidally disrupted; wraps around Milky Way"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Ibata, Gilmore & Irwin 1994 Nature 370, 194; Majewski et al. 2003 ApJ 599, 1082"
+    },
+    {
+      "id": "GAL-WHIRLPOOL-M51",
+      "type": "galaxies",
+      "label": "Whirlpool Galaxy",
+      "aliases": [
+        "M51",
+        "NGC 5194"
+      ],
+      "properties": {
+        "galaxy_type": "grand-design spiral (SA(s)bc)",
+        "distance_mpc": "approx. 8.6",
+        "notable": "classic interacting spiral with companion NGC 5195; first galaxy recognized as spiral (Lord Rosse 1845)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; The Astrophysical Journal literature; HST imaging"
+    },
+    {
+      "id": "GAL-ANTENNAE",
+      "type": "galaxies",
+      "label": "Antennae Galaxies",
+      "aliases": [
+        "NGC 4038",
+        "NGC 4039"
+      ],
+      "properties": {
+        "galaxy_type": "merging galaxy pair (NGC 4038/4039)",
+        "distance_mpc": "approx. 22",
+        "notable": "prototypical ongoing major merger; intense starburst; tidal tails give 'antennae' name"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Whitmore et al. 2010 AJ 140, 75"
+    },
+    {
+      "id": "GAL-SOMBRERO-M104",
+      "type": "galaxies",
+      "label": "Sombrero Galaxy",
+      "aliases": [
+        "M104",
+        "NGC 4594"
+      ],
+      "properties": {
+        "galaxy_type": "lenticular/spiral (SA(s)a)",
+        "distance_mpc": "approx. 9.55",
+        "notable": "edge-on galaxy with prominent dust lane; member of Virgo Cluster; massive central black hole"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Kormendy et al. 1996 ApJ 459, L57"
+    },
+    {
+      "id": "GAL-NGC5128",
+      "type": "galaxies",
+      "label": "Centaurus A",
+      "aliases": [
+        "Cen A",
+        "NGC 5128"
+      ],
+      "properties": {
+        "galaxy_type": "elliptical/lenticular with AGN jets",
+        "distance_mpc": "approx. 3.8",
+        "notable": "nearest active galactic nucleus; giant radio lobes; hosts supermassive black hole"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Israel 1998 A&ARv 8, 237"
+    },
+    {
+      "id": "GAL-PINWHEEL-M101",
+      "type": "galaxies",
+      "label": "Pinwheel Galaxy",
+      "aliases": [
+        "M101",
+        "NGC 5457"
+      ],
+      "properties": {
+        "galaxy_type": "face-on grand-design spiral (SAB(rs)cd)",
+        "distance_mpc": "approx. 6.4",
+        "notable": "large face-on spiral; hosts many SNe; H II regions resolved by HST"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Shappee & Stanek 2011 ApJ 733, 124"
+    },
+    {
+      "id": "PLT-MERCURY",
+      "type": "planets",
+      "label": "Mercury",
+      "properties": {
+        "object_type": "terrestrial planet",
+        "semi_major_axis_au": 0.387,
+        "mass_mearth": "approx. 0.055",
+        "radius_km": 2439.7,
+        "orbital_period_days": 87.97,
+        "moons_known": 0,
+        "notable": "smallest planet; extreme temperature range; MESSENGER orbited 2011-2015"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; MESSENGER results"
+    },
+    {
+      "id": "PLT-VENUS",
+      "type": "planets",
+      "label": "Venus",
+      "properties": {
+        "object_type": "terrestrial planet",
+        "semi_major_axis_au": 0.723,
+        "mass_mearth": "approx. 0.815",
+        "radius_km": 6051.8,
+        "orbital_period_days": 224.7,
+        "moons_known": 0,
+        "atmosphere": "CO2 ~96.5%, surface pressure ~92 bar",
+        "notable": "hottest planet (greenhouse); retrograde rotation; Magellan radar-mapped"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; Magellan mission results"
+    },
+    {
+      "id": "PLT-MARS",
+      "type": "planets",
+      "label": "Mars",
+      "properties": {
+        "object_type": "terrestrial planet",
+        "semi_major_axis_au": 1.524,
+        "mass_mearth": "approx. 0.107",
+        "radius_km": 3389.5,
+        "orbital_period_days": 686.98,
+        "moons_known": 2,
+        "notable": "hosts Olympus Mons & Valles Marineris; explored by rovers incl. Curiosity, Perseverance"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; MRO/rover results"
+    },
+    {
+      "id": "PLT-URANUS",
+      "type": "planets",
+      "label": "Uranus",
+      "properties": {
+        "object_type": "ice giant",
+        "semi_major_axis_au": 19.19,
+        "mass_mearth": "approx. 14.5",
+        "radius_km": 25362.0,
+        "orbital_period_days": 30687,
+        "moons_known": 28,
+        "notable": "rotates on ~98 deg side; discovered 1781 by William Herschel; methane blue color"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; Voyager 2 flyby 1986"
+    },
+    {
+      "id": "PLT-NEPTUNE",
+      "type": "planets",
+      "label": "Neptune",
+      "properties": {
+        "object_type": "ice giant",
+        "semi_major_axis_au": 30.07,
+        "mass_mearth": "approx. 17.1",
+        "radius_km": 24622.0,
+        "orbital_period_days": 60190,
+        "moons_known": 16,
+        "notable": "outermost planet; discovered 1846 by Galle/Adams via Le Verrier prediction; Voyager 2 flyby 1989"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; Voyager 2 results"
+    },
+    {
+      "id": "PLT-PLUTO",
+      "type": "planets",
+      "label": "Pluto",
+      "aliases": [
+        "134340 Pluto"
+      ],
+      "properties": {
+        "object_type": "dwarf planet / KBO",
+        "semi_major_axis_au": "approx. 39.5",
+        "radius_km": 1188.3,
+        "orbital_period_days": "approx. 90560",
+        "moons_known": 5,
+        "notable": "largest Kuiper Belt object; visited by New Horizons 2015; reclassified IAU 2006"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; New Horizons results 2015"
+    },
+    {
+      "id": "PLT-TRAPPIST-1-E",
+      "type": "planets",
+      "label": "TRAPPIST-1 e",
+      "properties": {
+        "object_type": "rocky exoplanet (habitable-zone candidate)",
+        "host_star": "STAR-TRAPPIST-1",
+        "orbit_period_days": "approx. 6.10",
+        "radius_rearth": "approx. 0.92",
+        "discovery_method": "transit",
+        "notable": "Earth-size planet in TRAPPIST-1 habitable zone; JWST atmospheric characterization target"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Gillon et al. 2017 Nature 542, 456; Agol et al. 2021 PSJ 2, 1; NASA Exoplanet Archive"
+    },
+    {
+      "id": "PLT-KEPLER-186F",
+      "type": "planets",
+      "label": "Kepler-186 f",
+      "properties": {
+        "object_type": "rocky exoplanet (first Earth-size in habitable zone)",
+        "host_star": "Kepler-186 (M dwarf)",
+        "orbit_period_days": "approx. 129.9",
+        "radius_rearth": "approx. 1.17",
+        "discovery_method": "transit",
+        "notable": "first validated Earth-size planet in a habitable zone (2014)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Quintana et al. 2014 Science 344, 277; NASA Exoplanet Archive"
+    },
+    {
+      "id": "PLT-PROXIMA-B",
+      "type": "planets",
+      "label": "Proxima Centauri b",
+      "properties": {
+        "object_type": "rocky exoplanet in habitable zone",
+        "host_star": "STAR-PROXIMA-CENTAURI",
+        "orbit_period_days": "approx. 11.19",
+        "minimum_mass_mearth": "approx. 1.27",
+        "discovery_method": "radial velocity",
+        "notable": "nearest known exoplanet to Earth; subject of Starshot concept"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Anglada-Escudé et al. 2016 Nature 536, 437; Damasso et al. 2020 Sci Adv 6, eaax7467"
+    },
+    {
+      "id": "PLT-PSRB1257-B",
+      "type": "planets",
+      "label": "PSR B1257+12 b",
+      "properties": {
+        "object_type": "pulsar planet (terrestrial-mass)",
+        "host_star": "PSR B1257+12 (pulsar, not in graph)",
+        "orbit_period_days": "approx. 25.3",
+        "mass_mearth": "approx. 0.02",
+        "discovery_method": "pulsar timing",
+        "notable": "first confirmed exoplanets (1992); first planets found around a pulsar"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Wolszczan & Frail 1992 Nature 355, 145; Konacki & Wolszczan 2003 ApJ 591, L147"
+    },
+    {
+      "id": "MOON-LUNA",
+      "type": "moons",
+      "label": "Moon",
+      "aliases": [
+        "Earth's Moon",
+        "Luna"
+      ],
+      "properties": {
+        "object_type": "natural satellite (dwarf planet Earth)",
+        "parent": "PLT-EARTH",
+        "semi_major_axis_km": 384400,
+        "orbital_period_days": 27.32,
+        "radius_km": 1737.4,
+        "notable": "only human-visited celestial body (Apollo 1969-1972)"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; Apollo samples"
+    },
+    {
+      "id": "MOON-IO",
+      "type": "moons",
+      "label": "Io",
+      "aliases": [
+        "Jupiter I"
+      ],
+      "properties": {
+        "object_type": "volcanic moon",
+        "parent": "PLT-JUPITER",
+        "orbit_period_days": 1.769,
+        "radius_km": 1821.6,
+        "notable": "most volcanically active body in solar system; discovered by Galileo 1610"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; Galileo/ Voyager/Juno results"
+    },
+    {
+      "id": "MOON-EUROPA",
+      "type": "moons",
+      "label": "Europa",
+      "aliases": [
+        "Jupiter II"
+      ],
+      "properties": {
+        "object_type": "icy moon with subsurface ocean",
+        "parent": "PLT-JUPITER",
+        "orbit_period_days": 3.551,
+        "radius_km": 1560.8,
+        "notable": "subsurface liquid-water ocean candidate; Galileo magnetometer evidence; Europa Clipper target"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "NASA Planetary Fact Sheet; Kivelson et al. 2000 Science 289, 1340; Pappalardo et al. 2013 Nat Geo 4, 5"
+    },
+    {
+      "id": "MOON-GANYMEDE",
+      "type": "moons",
+      "label": "Ganymede",
+      "aliases": [
+        "Jupiter III"
+      ],
+      "properties": {
+        "object_type": "largest moon in solar system; icy moon",
+        "parent": "PLT-JUPITER",
+        "radius_km": 2634.1,
+        "orbit_period_days": 7.155,
+        "notable": "has intrinsic magnetic field; subsurface ocean candidate; JUICE target"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "NASA Planetary Fact Sheet; Kivelson et al. 2002 Science 295, 777"
+    },
+    {
+      "id": "MOON-CALLISTO",
+      "type": "moons",
+      "label": "Callisto",
+      "aliases": [
+        "Jupiter IV"
+      ],
+      "properties": {
+        "object_type": "heavily cratered icy moon",
+        "parent": "PLT-JUPITER",
+        "radius_km": 2410.3,
+        "orbit_period_days": 16.69,
+        "notable": "most heavily cratered body; subsurface ocean candidate; JUICE target"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "NASA Planetary Fact Sheet; Zimmer et al. 2000 Icarus 147, 329"
+    },
+    {
+      "id": "MOON-TITAN",
+      "type": "moons",
+      "label": "Titan",
+      "aliases": [
+        "Saturn VI"
+      ],
+      "properties": {
+        "object_type": "largest moon of Saturn; hydrocarbon world",
+        "parent": "PLT-SATURN",
+        "radius_km": 2574.7,
+        "orbit_period_days": 15.95,
+        "atmosphere": "N2 + CH4 haze",
+        "notable": "only moon with thick atmosphere; liquid methane lakes; Huygens landed 2005"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; Huygens/ Cassini results"
+    },
+    {
+      "id": "MOON-ENCELADUS",
+      "type": "moons",
+      "label": "Enceladus",
+      "aliases": [
+        "Saturn II"
+      ],
+      "properties": {
+        "object_type": "icy moon with cryovolcanic plumes",
+        "parent": "PLT-SATURN",
+        "radius_km": 252.1,
+        "orbit_period_days": 1.37,
+        "notable": "subsurface ocean; Cassini found organic-rich plumes; astrobiology target"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "NASA Planetary Fact Sheet; Postberg et al. 2018 Nature 558, 564 (phosphate in plume)"
+    },
+    {
+      "id": "MOON-TRITON",
+      "type": "moons",
+      "label": "Triton",
+      "aliases": [
+        "Neptune I"
+      ],
+      "properties": {
+        "object_type": "retrograde icy moon",
+        "parent": "PLT-NEPTUNE",
+        "radius_km": 1353.4,
+        "orbit_period_days": "retrograde -5.877",
+        "notable": "captured Kuiper Belt object candidate; nitrogen geysers; Voyager 2 flyby 1989"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "NASA Planetary Fact Sheet; Triton results; McKinnon & Mueller 1988 Nature 336, 844"
+    },
+    {
+      "id": "MOON-PHOBOS",
+      "type": "moons",
+      "label": "Phobos",
+      "aliases": [
+        "Mars I"
+      ],
+      "properties": {
+        "object_type": "small irregular moon",
+        "parent": "PLT-MARS",
+        "radius_km": 11.3,
+        "semi_major_axis_km": 9376,
+        "orbit_period_days": 0.319,
+        "notable": "tidally locked; likely captured asteroid; inward-spiraling; Phobos sample-return planned"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; MRO imagery"
+    },
+    {
+      "id": "MOON-DEIMOS",
+      "type": "moons",
+      "label": "Deimos",
+      "aliases": [
+        "Mars II"
+      ],
+      "properties": {
+        "object_type": "small irregular moon",
+        "parent": "PLT-MARS",
+        "radius_km": 6.2,
+        "orbit_period_days": 1.263,
+        "notable": "outer Martian moon; captured-asteroid candidate"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet"
+    },
+    {
+      "id": "MOON-MIRANDA",
+      "type": "moons",
+      "label": "Miranda",
+      "aliases": [
+        "Uranus V"
+      ],
+      "properties": {
+        "object_type": "heavily resurfaced icy moon",
+        "parent": "PLT-URANUS",
+        "radius_km": 235.8,
+        "orbit_period_days": 1.413,
+        "notable": "chaotic terrain (coronae); Voyager 2 flyby 1986; possible past tidal heating"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "NASA Planetary Fact Sheet; Plescia & Breton 1983 JGR 88, 2601"
+    },
+    {
+      "id": "MOON-CHARON",
+      "type": "moons",
+      "label": "Charon",
+      "aliases": [
+        "Pluto I"
+      ],
+      "properties": {
+        "object_type": "large moon / binary dwarf-planet satellite",
+        "parent": "PLT-PLUTO",
+        "radius_km": 606.0,
+        "orbit_period_days": 6.387,
+        "notable": "largest moon relative to parent; Pluto-Charon barycenter outside Pluto; New Horizons 2015"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Planetary Fact Sheet; New Horizons results"
+    },
+    {
+      "id": "MOON-DIMORPHOS",
+      "type": "moons",
+      "label": "Dimorphos",
+      "properties": {
+        "object_type": "small moon of asteroid Didymos",
+        "parent": "AST-DIDYMOS",
+        "radius_km": "approx. 80",
+        "orbit_period_days": "approx. 11.92 (pre-impact)",
+        "notable": "DART impact target 2022-09-26; orbital period shortened ~33 min, first kinetic-impact deflection test"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "DART mission results; Cheng et al. 2023 Nature 616, 441; NASA DART pages"
+    },
+    {
+      "id": "AST-CERES",
+      "type": "asteroids",
+      "label": "Ceres",
+      "aliases": [
+        "1 Ceres",
+        "dwarf planet"
+      ],
+      "properties": {
+        "object_type": "dwarf planet / largest asteroid",
+        "semi_major_axis_au": "approx. 2.77",
+        "radius_km": 473.0,
+        "notable": "first asteroid discovered (1801, Piazzi); Dawn orbited 2015-2018; bright spots = sodium carbonate deposits"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; Russell et al. 2016 Science 353, 1001; Dawn results"
+    },
+    {
+      "id": "AST-VESTA",
+      "type": "asteroids",
+      "label": "Vesta",
+      "aliases": [
+        "4 Vesta"
+      ],
+      "properties": {
+        "object_type": "large differentiated asteroid",
+        "semi_major_axis_au": "approx. 2.36",
+        "radius_km": 262.7,
+        "notable": "second most massive asteroid; HED meteorite parent body; Dawn orbited 2011-2012"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; De Sanctis et al. 2012 Science 336, 697"
+    },
+    {
+      "id": "AST-PALLAS",
+      "type": "asteroids",
+      "label": "Pallas",
+      "aliases": [
+        "2 Pallas"
+      ],
+      "properties": {
+        "object_type": "large carbonaceous asteroid",
+        "semi_major_axis_au": "approx. 2.77",
+        "radius_km": 256.0,
+        "notable": "second asteroid discovered (1802, Olbers); high-inclination orbit; possible protoplanet"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; Carry et al. 2010 Icarus 205, 460"
+    },
+    {
+      "id": "AST-PSYCHE",
+      "type": "asteroids",
+      "label": "Psyche",
+      "aliases": [
+        "16 Psyche"
+      ],
+      "properties": {
+        "object_type": "M-type (metallic) asteroid",
+        "semi_major_axis_au": "approx. 2.92",
+        "radius_km": "approx. 113-226 (irregular)",
+        "notable": "possibly exposed metallic core of protoplanet; NASA Psyche mission launched 2023"
+      },
+      "evidence_status": "OBSERVATIONALLY INFERRED",
+      "source": "SIMBAD; Shepard et al. 2018 AJ 156, 87; NASA Psyche mission"
+    },
+    {
+      "id": "AST-EROS",
+      "type": "asteroids",
+      "label": "Eros",
+      "aliases": [
+        "433 Eros"
+      ],
+      "properties": {
+        "object_type": "near-Earth asteroid",
+        "semi_major_axis_au": "approx. 1.46",
+        "radius_km": 8.42,
+        "notable": "NEAR Shoemaker orbited and landed 2001; S-type asteroid"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; Veverka et al. 2000 Science 289, 2088; NEAR mission"
+    },
+    {
+      "id": "AST-ITOKAWA",
+      "type": "asteroids",
+      "label": "Itokawa",
+      "aliases": [
+        "25143 Itokawa"
+      ],
+      "properties": {
+        "object_type": "near-Earth asteroid (rubble pile)",
+        "semi_major_axis_au": "approx. 1.32",
+        "radius_km": "approx. 0.27 x 0.54",
+        "notable": "Hayabusa sample-return target 2005; first asteroid sample return"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; Fujiwara et al. 2006 Science 312, 1330; Hayabusa results"
+    },
+    {
+      "id": "AST-BENNU",
+      "type": "asteroids",
+      "label": "Bennu",
+      "aliases": [
+        "101955 Bennu"
+      ],
+      "properties": {
+        "object_type": "near-Earth asteroid (C-type)",
+        "semi_major_axis_au": "approx. 1.13",
+        "radius_km": "approx. 0.28",
+        "notable": "OSIRIS-REx sample-return target; small collision probability with Earth late 22nd century"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; Lauretta et al. 2019 Nat Astro 3, 1017; OSIRIS-REx results"
+    },
+    {
+      "id": "AST-DIDYMOS",
+      "type": "asteroids",
+      "label": "Didymos",
+      "aliases": [
+        "65803 Didymos"
+      ],
+      "properties": {
+        "object_type": "binary near-Earth asteroid",
+        "semi_major_axis_au": "approx. 1.64",
+        "radius_km": "approx. 0.39",
+        "notable": "parent of moon Dimorphos; DART target system 2022"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; DART mission results; Cheng et al. 2023 Nature 616, 441"
+    },
+    {
+      "id": "COM-HALLEY",
+      "type": "comets",
+      "label": "1P/Halley",
+      "properties": {
+        "object_type": "periodic comet",
+        "orbital_period_yr": "approx. 75.3",
+        "semi_major_axis_au": "approx. 17.8",
+        "notable": "most famous comet; recorded apparitions since 240 BCE; Giotto imaged nucleus 1986"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JPL Small-Body Database; Yeomans & Kiang 1981 MNRAS 197, 633"
+    },
+    {
+      "id": "COM-HAYAKUTAKE",
+      "type": "comets",
+      "label": "C/1996 B2 Hyakutake",
+      "properties": {
+        "object_type": "long-period comet",
+        "orbital_period_yr": "approx. 30000 (hyperbolic-ish; poorly constrained)",
+        "notable": "bright 1996 apparition; first comet with X-ray emission detected (ROSAT)"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JPL Small-Body Database; Lisse et al. 1996 Science 274, 205"
+    },
+    {
+      "id": "COM-NEOWISE",
+      "type": "comets",
+      "label": "C/2020 F3 NEOWISE",
+      "properties": {
+        "object_type": "long-period comet",
+        "orbital_period_yr": "approx. 6800",
+        "notable": "bright naked-eye comet July 2020; imaged by many missions"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JPL Small-Body Database; NEOWISE discovery 2020"
+    },
+    {
+      "id": "COM-ISON",
+      "type": "comets",
+      "label": "C/2012 S1 ISON",
+      "properties": {
+        "object_type": "sungrazing comet",
+        "orbital_period_yr": "unbound (parabolic)",
+        "notable": "disintegrated at perihelion 2013-11-28; observed by SOHO, SDO, STEREO, Hubble"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JPL Small-Body Database; Combi et al. 2014 Icarus 237, 177"
+    },
+    {
+      "id": "COM-WILD2",
+      "type": "comets",
+      "label": "81P/Wild 2",
+      "properties": {
+        "object_type": "Jupiter-family comet",
+        "orbital_period_yr": "approx. 6.4",
+        "notable": "Stardust collected dust samples 2004; returned 2006; first comet sample return"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JPL Small-Body Database; Brownlee et al. 2006 Science 314, 1711"
+    },
+    {
+      "id": "COM-67P",
+      "type": "comets",
+      "label": "67P/Churyumov-Gerasimenko",
+      "properties": {
+        "object_type": "Jupiter-family comet",
+        "orbital_period_yr": "approx. 6.45",
+        "notable": "Rosetta orbited and Philae landed 2014-2016; first comet soft-landing"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JPL Small-Body Database; ESA Rosetta mission results"
+    },
+    {
+      "id": "NEB-EAGLE-M16",
+      "type": "nebulae",
+      "label": "Eagle Nebula",
+      "aliases": [
+        "M16",
+        "NGC 6611"
+      ],
+      "properties": {
+        "nebula_type": "emission nebula / H II region",
+        "distance_pc": "approx. 1700-2000",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "hosts 'Pillars of Creation' imaged by HST 1995/2014"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Hester et al. 1996 AJ 111, 2349; HST imaging"
+    },
+    {
+      "id": "NEB-CARINA",
+      "type": "nebulae",
+      "label": "Carina Nebula",
+      "aliases": [
+        "NGC 3372"
+      ],
+      "properties": {
+        "nebula_type": "emission nebula / massive star-forming region",
+        "distance_pc": "approx. 2300",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "hosts Eta Carinae; one of largest H II regions; Keyhole Nebula within"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Smith & Brooks 2008 Handbook of Star Forming Regions"
+    },
+    {
+      "id": "NEB-HELIX",
+      "type": "nebulae",
+      "label": "Helix Nebula",
+      "aliases": [
+        "NGC 7293"
+      ],
+      "properties": {
+        "nebula_type": "planetary nebula",
+        "distance_pc": "approx. 200",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "nearest bright planetary nebula; 'Eye of God'; HST/Spitzer imaging"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; O'Dell et al. 2004 AJ 127, 1636"
+    },
+    {
+      "id": "NEB-RING-M57",
+      "type": "nebulae",
+      "label": "Ring Nebula",
+      "aliases": [
+        "M57",
+        "NGC 6720"
+      ],
+      "properties": {
+        "nebula_type": "planetary nebula",
+        "distance_pc": "approx. 2300",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "prototype planetary nebula (Lyra); imaged by HST and JWST"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "SIMBAD; O'Dell et al. 2003 AJ 125, 1487; JWST imaging"
+    },
+    {
+      "id": "NEB-LAGOON-M8",
+      "type": "nebulae",
+      "label": "Lagoon Nebula",
+      "aliases": [
+        "M8",
+        "NGC 6523"
+      ],
+      "properties": {
+        "nebula_type": "emission nebula / H II region",
+        "distance_pc": "approx. 1250-1500",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "bright star-forming region in Sagittarius; visible to naked eye"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Tothill et al. 2008 MNRAS 391, L1"
+    },
+    {
+      "id": "NEB-TRIFID-M20",
+      "type": "nebulae",
+      "label": "Trifid Nebula",
+      "aliases": [
+        "M20",
+        "NGC 6514"
+      ],
+      "properties": {
+        "nebula_type": "emission/reflection nebula",
+        "distance_pc": "approx. 1250",
+        "host_galaxy": "GAL-MILKY-WAY",
+        "notable": "combination emission+reflection nebula; young star cluster NGC 6514"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Rhoads 1995 PASP 107, 722"
+    },
+    {
+      "id": "BH-CYG-X-1",
+      "type": "black_holes",
+      "label": "Cygnus X-1",
+      "aliases": [
+        "Cyg X-1"
+      ],
+      "properties": {
+        "black_hole_type": "stellar-mass black hole in X-ray binary",
+        "mass_msun": "approx. 21 +/- 2",
+        "companion": "HDE 226868 (O-type supergiant)",
+        "distance_kpc": "approx. 2.2",
+        "notable": "first widely accepted stellar-mass black hole candidate (1964 discovery; 1972 mass argument by Bolton et al.)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Miller-Jones et al. 2021 Science 371, 1046 (parallax distance)"
+    },
+    {
+      "id": "BH-V404-CYGNI",
+      "type": "black_holes",
+      "label": "V404 Cygni",
+      "aliases": [
+        "V404 Cyg"
+      ],
+      "properties": {
+        "black_hole_type": "stellar-mass black hole in X-ray binary",
+        "mass_msun": "approx. 9",
+        "companion": "K0 III-IV star",
+        "distance_kpc": "approx. 2.39",
+        "notable": "2015 outburst studied intensively; microquasar jets; BH confirmation via mass function"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Khargharia et al. 2010 ApJ 716, 1105; Kimura et al. 2016 Nature 529, 54"
+    },
+    {
+      "id": "BH-GRO-J1655-40",
+      "type": "black_holes",
+      "label": "GRO J1655-40",
+      "aliases": [
+        "GRO J1655-40"
+      ],
+      "properties": {
+        "black_hole_type": "stellar-mass black hole in microquasar",
+        "mass_msun": "approx. 5.4-6.3",
+        "distance_kpc": "approx. 3.2",
+        "notable": "first Galactic superluminal jet source; jet speed ~92% c"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Hjellming & Rupen 1995 Nature 375, 464; Mirabel & Rodriguez 1994 Nature 371, 46"
+    },
+    {
+      "id": "BH-HLX-1",
+      "type": "black_holes",
+      "label": "ESO 243-49 HLX-1",
+      "aliases": [
+        "HLX-1",
+        "hyperluminous X-ray source 1"
+      ],
+      "properties": {
+        "black_hole_type": "hyperluminous X-ray source (intermediate-mass BH candidate)",
+        "mass_msun": "approx. 1e4-1e5 (model-dependent)",
+        "host_galaxy": "ESO 243-49 (S0 galaxy, ~95 Mpc)",
+        "notable": "strongest IMBH candidate; off-nuclear position suggests stripped dwarf-galaxy core"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Farrell et al. 2009 Nature 460, 73; Servillat et al. 2011 ApJ 743, 6; Kong et al. reviews"
+    },
+    {
+      "id": "CS-VIRGO-CLUSTER",
+      "type": "cosmic_structures",
+      "label": "Virgo Cluster",
+      "aliases": [
+        "Virgo Cluster of galaxies"
+      ],
+      "properties": {
+        "structure_type": "galaxy cluster",
+        "distance_mpc": "approx. 16.5",
+        "notable": "nearest rich cluster; dominant cluster of Virgo Supercluster; contains M87, Sombrero, M49"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Mei et al. 2007 ApJ 655, 144"
+    },
+    {
+      "id": "CS-COMA-CLUSTER",
+      "type": "cosmic_structures",
+      "label": "Coma Cluster",
+      "aliases": [
+        "Abell 1656",
+        "Coma"
+      ],
+      "properties": {
+        "structure_type": "galaxy cluster",
+        "distance_mpc": "approx. 100",
+        "notable": "massive nearby cluster; Zwicky used it for first dark-matter evidence (1933)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; Zwicky 1933 Helvetica Physica Acta 6, 110"
+    },
+    {
+      "id": "CS-LOCAL-GROUP",
+      "type": "cosmic_structures",
+      "label": "Local Group",
+      "properties": {
+        "structure_type": "galaxy group",
+        "members": [
+          "GAL-MILKY-WAY",
+          "GAL-ANDROMEDA",
+          "GAL-M33",
+          "GAL-LMC",
+          "GAL-SMC"
+        ],
+        "diameter_mpc": "approx. 3-5",
+        "notable": "our galaxy group; ~80 members; dominated by MW+M31; future merger"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "SIMBAD; van den Bergh 2000 PASP 112, 529; McConnachie 2012 AJ 144, 4"
+    },
+    {
+      "id": "CS-BULLET-CLUSTER",
+      "type": "cosmic_structures",
+      "label": "Bullet Cluster",
+      "aliases": [
+        "1E 0657-558"
+      ],
+      "properties": {
+        "structure_type": "colliding galaxy cluster",
+        "distance_mpc": "approx. 150",
+        "redshift": "z approx. 0.296",
+        "notable": "post-collision cluster; X-ray gas offset from lensing mass — flagship dark-matter evidence"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Markevitch et al. 2004 ApJ 606, 819; Clowe et al. 2006 ApJ 648, L109"
+    },
+    {
+      "id": "CS-GREAT-ATTRACTOR",
+      "type": "cosmic_structures",
+      "label": "Great Attractor",
+      "aliases": [
+        "GA"
+      ],
+      "properties": {
+        "structure_type": "large-scale mass concentration / overdensity",
+        "distance_mpc": "approx. 70-250 (zone of avoidance)",
+        "notable": "gravitational anomaly pulling Local Group; partly obscured by Milky Way dust"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Lynden-Bell et al. 1988 ApJ 326, 19; Dressler 1988 ApJ 329, 519"
+    },
+    {
+      "id": "CS-ERIDANUS-SUPERVOID",
+      "type": "cosmic_structures",
+      "label": "Eridanus Supervoid",
+      "aliases": [
+        "Eridanus void",
+        "possible CMB cold-spot association"
+      ],
+      "properties": {
+        "structure_type": "supervoid (large underdense region)",
+        "angular_size_deg": "approx. 25-30",
+        "distance_mpc": "approx. 200-300",
+        "notable": "largest known void; possible contribution to CMB cold spot (disputed)"
+      },
+      "evidence_status": "PRELIMINARY",
+      "source": "Szalay et al. 2015 MNRAS 451, 4291; Rudnick et al. 2007 ApJ 671, 40 (cold spot link contested)"
+    },
+    {
+      "id": "CS-LANIACKEA",
+      "type": "cosmic_structures",
+      "label": "Laniakea Supercluster",
+      "aliases": [
+        "Laniakea"
+      ],
+      "properties": {
+        "structure_type": "supercluster / galactic filament complex",
+        "diameter_mpc": "approx. 160",
+        "notable": "home supercluster containing Local Group; named by Tully et al. 2014"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Tully et al. 2014 Nature 513, 71"
+    },
+    {
+      "id": "PHEN-SN1054",
+      "type": "physical_phenomena",
+      "label": "Supernova of 1054",
+      "properties": {
+        "phenomenon_type": "core-collapse supernova (historical event)",
+        "year": 1054,
+        "host_galaxy": "GAL-MILKY-WAY",
+        "remnant": "NEB-CRAB",
+        "compact_remnant": "STAR-CRAB-PULSAR",
+        "record": "recorded by Chinese & Japanese astronomers as 'guest star' visible ~2 years",
+        "notable": "progenitor of Crab Nebula and Crab Pulsar"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Stephenson & Green 2002 (historical SNe catalogue); Trimble 1973 PASP 85, 579"
+    },
+    {
+      "id": "PHEN-SN1006",
+      "type": "physical_phenomena",
+      "label": "SN 1006",
+      "aliases": [
+        "G347.3-00.5",
+        "SN 1006 SNR"
+      ],
+      "properties": {
+        "phenomenon_type": "Type Ia supernova remnant (historical)",
+        "year": 1006,
+        "host_galaxy": "GAL-MILKY-WAY",
+        "distance_kpc": "approx. 2.2",
+        "notable": "brightest recorded stellar event; confirmed Type Ia via light echo spectroscopy 2012"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Winkler et al. 2003 ApJ 597, 883; Krause et al. 2008 Nature 456, 617 (light echo)"
+    },
+    {
+      "id": "PHEN-SN1572",
+      "type": "physical_phenomena",
+      "label": "SN 1572 (Tycho's Supernova)",
+      "properties": {
+        "phenomenon_type": "Type Ia supernova (historical)",
+        "year": 1572,
+        "host_galaxy": "GAL-MILKY-WAY",
+        "distance_kpc": "approx. 2.5-3.0",
+        "notable": "Tycho Brahe's 'new star' in Cassiopeia; challenged Aristotelian immutability of heavens"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Krause et al. 2008 Nature 456, 617; Ruiz-Lapuente et al. 2004 ApJ 612, 357"
+    },
+    {
+      "id": "PHEN-SN1604",
+      "type": "physical_phenomena",
+      "label": "SN 1604 (Kepler's Supernova)",
+      "properties": {
+        "phenomenon_type": "supernova remnant (historical)",
+        "year": 1604,
+        "host_galaxy": "GAL-MILKY-WAY",
+        "distance_kpc": "approx. 5-6",
+        "notable": "last Galactic supernova observed; Kepler's SN in Ophiuchus"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Reynolds et al. 2007 ApJ 668, L135; Bandiera 1983 A&A 126, 408"
+    },
+    {
+      "id": "PHEN-SN1885S",
+      "type": "physical_phenomena",
+      "label": "SN 1885 (S Andromedae)",
+      "aliases": [
+        "S Andromedae"
+      ],
+      "properties": {
+        "phenomenon_type": "supernova in Andromeda Galaxy",
+        "year": 1885,
+        "host_galaxy": "GAL-ANDROMEDA",
+        "distance_mpc": "approx. 0.78",
+        "notable": "first supernova recognized outside Milky Way; modern analysis suggests sub-luminous Type Ia or core-collapse"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "de Vaucouleurs & Corwin 1985 ApJ 295, 287; SN remnant G004.5+67.7 studies"
+    },
+    {
+      "id": "PHEN-SN1987A",
+      "type": "physical_phenomena",
+      "label": "SN 1987A",
+      "properties": {
+        "phenomenon_type": "core-collapse supernova (nearest in modern era)",
+        "year": 1987,
+        "host_galaxy": "GAL-LMC",
+        "distance_kpc": "approx. 51.4",
+        "notable": "first neutrino burst detected from SN (Kamiokande, IMB, Baksan ~19 events); progenitor Sk -69 202 identified; remnant imaged by ALMA/HST/JWST"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Hirata et al. 1987 Phys Rev Lett 58, 1490; McCray & Fransson 2016 ARA&A 54, 19"
+    },
+    {
+      "id": "PHEN-GRB",
+      "type": "physical_phenomena",
+      "label": "Gamma-Ray Burst (class)",
+      "properties": {
+        "phenomenon_type": "transient class of extremely energetic explosions",
+        "classes": [
+          "short GRB (compact-object mergers)",
+          "long GRB (massive-star collapse)"
+        ],
+        "energy_erg": "up to ~1e54 isotropic (beaming-corrected ~1e51)",
+        "notable": "beamed emission; afterglows across spectrum; GW170817 linked short GRB to BNS merger"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Kumar & Zhang 2015 Phys Rep 561, 1; Piran 2004 Rev Mod Phys 76, 1143"
+    },
+    {
+      "id": "PHEN-FRB",
+      "type": "physical_phenomena",
+      "label": "Fast Radio Burst (class)",
+      "aliases": [
+        "FRB"
+      ],
+      "properties": {
+        "phenomenon_type": "millisecond-duration extragalactic radio transients",
+        "first_detection": "Lorimer et al. 2007 Science 318, 777 (FRB 010724)",
+        "energy": "~1e38-1e40 erg per burst",
+        "notable": "hundreds detected; repeating and apparently non-repeating populations; origin unresolved"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Petroff et al. 2019 Phys Rep 825, 1; CHIME/FRB catalogues"
+    },
+    {
+      "id": "PHEN-SOLAR-FLARE",
+      "type": "physical_phenomena",
+      "label": "Solar Flare",
+      "properties": {
+        "phenomenon_type": "magnetic-reconnection energy release in solar atmosphere",
+        "energy_range": "1e25-1e32 erg",
+        "notable": "accelerates particles to relativistic energies; space-weather driver; studied by RHESSI, SDO, PSP"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Benz 2017 Living Rev Solar Phys 14, 2; SDO observations"
+    },
+    {
+      "id": "PHEN-CME",
+      "type": "physical_phenomena",
+      "label": "Coronal Mass Ejection",
+      "properties": {
+        "phenomenon_type": "eruption of magnetized plasma from solar corona",
+        "speed_km_s": "up to ~3000",
+        "notable": "drives geomagnetic storms; can damage satellites/grids; Parker Solar Probe sampled CME plasma in situ"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Webb & Howard 2012 Living Rev Solar Phys 9, 3; PSP results (Kasper et al. 2021 PRL 127, 255101)"
+    },
+    {
+      "id": "PHEN-GRAVITATIONAL-LENSING",
+      "type": "physical_phenomena",
+      "label": "Gravitational Lensing",
+      "properties": {
+        "phenomenon_type": "deflection of light by gravity per GR",
+        "types": [
+          "strong (arcs, Einstein rings)",
+          "weak (shear, cosmic shear)",
+          "microlensing"
+        ],
+        "notable": "predicted by Einstein 1936; used for dark-matter mapping and H0 measurement"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Einstein 1936 Science 84, 506; Treu & Koopmans 2004 ApJ 611, 739; Collett 2015 Rev Mod Phys? see SLACS"
+    },
+    {
+      "id": "PHEN-COSMIC-RAYS",
+      "type": "physical_phenomena",
+      "label": "Cosmic Rays",
+      "properties": {
+        "phenomenon_type": "high-energy particles from space (mostly protons)",
+        "energy_range": "1e9 eV to >1e20 eV",
+        "discovery": "Victor Hess 1912 balloon flights",
+        "notable": "galactic + extragalactic components; sources include SNRs, AGN, GRBs; UHECR origin unresolved"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Hess 1912 Phys Z 13, 1084; Particle Data Group cosmic-ray reviews; Pierre Auger results"
+    },
+    {
+      "id": "PART-PHOTON",
+      "type": "particles",
+      "label": "Photon",
+      "properties": {
+        "particle_type": "massless gauge boson; quantum of EM radiation",
+        "astrophysical_roles": [
+          "all electromagnetic astronomy",
+          "CMB photons",
+          "synchrotron/curvature emission"
+        ],
+        "energy_range": "radio to gamma rays"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Particle Data Group; standard QED"
+    },
+    {
+      "id": "PART-ELECTRON",
+      "type": "particles",
+      "label": "Electron",
+      "properties": {
+        "particle_type": "lepton, charge -e",
+        "astrophysical_roles": [
+          "atomic structure",
+          "synchrotron emission",
+          "pair production/annihilation",
+          "beta decay"
+        ],
+        "mass_gev": "0.000511"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Particle Data Group"
+    },
+    {
+      "id": "PART-PROTON",
+      "type": "particles",
+      "label": "Proton",
+      "properties": {
+        "particle_type": "baryon, charge +e",
+        "astrophysical_roles": [
+          "cosmic-ray component",
+          "stellar fusion product",
+          "cosmic-ray air showers"
+        ],
+        "mass_gev": "0.938"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Particle Data Group"
+    },
+    {
+      "id": "PART-ALPHA-PARTICLE",
+      "type": "particles",
+      "label": "Alpha Particle",
+      "properties": {
+        "particle_type": "helium-4 nucleus",
+        "astrophysical_roles": [
+          "stellar fusion product (pp-chain/CNO)",
+          "solar wind/energetic particle component",
+          "cosmic rays"
+        ],
+        "mass_gev": "3.728"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Particle Data Group; solar wind composition measurements"
+    },
+    {
+      "id": "ELEM-HELIUM",
+      "type": "elements",
+      "label": "Helium",
+      "properties": {
+        "atomic_number": 2,
+        "cosmic_abundance": "second-most abundant element; ~24-25% of baryonic mass",
+        "roles": [
+          "Big Bang nucleosynthesis product",
+          "stellar fusion product",
+          "H II region tracer (He II)",
+          "solar-wind component"
+        ],
+        "note": "produced in BBN and stellar pp-chain/CNO; primordial mass fraction Yp ~0.245"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Planck 2020 A&A 641 A6 (Yp); Asplund et al. 2009 ARA&A 47, 481"
+    },
+    {
+      "id": "ELEM-OXYGEN",
+      "type": "elements",
+      "label": "Oxygen",
+      "properties": {
+        "atomic_number": 8,
+        "cosmic_abundance": "third-most abundant; major metal produced in massive stars",
+        "roles": [
+          "stellar nucleosynthesis product",
+          "ISM/CO chemistry",
+          "supernova yields"
+        ]
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Asplund et al. 2009 ARA&A 47, 481"
+    },
+    {
+      "id": "ELEM-CARBON",
+      "type": "elements",
+      "label": "Carbon",
+      "properties": {
+        "atomic_number": 6,
+        "cosmic_abundance": "key metal; produced in AGB stars and massive-star He burning",
+        "roles": [
+          "organic chemistry basis",
+          "CNO cycle catalyst",
+          "dust/PAH component",
+          "CO tracer"
+        ]
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Asplund et al. 2009; Kobayashi et al. 2020 ApJ 900, 179"
+    },
+    {
+      "id": "ELEM-NITROGEN",
+      "type": "elements",
+      "label": "Nitrogen",
+      "properties": {
+        "atomic_number": 7,
+        "cosmic_abundance": "produced in CNO cycle of massive stars",
+        "roles": [
+          "CNO catalyst",
+          "H II region emission (N II lines)"
+        ]
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Asplund et al. 2009; Kobayashi et al. 2020"
+    },
+    {
+      "id": "ELEM-IRON",
+      "type": "elements",
+      "label": "Iron",
+      "properties": {
+        "atomic_number": 26,
+        "cosmic_abundance": "peak of binding energy curve; abundant supernova yield",
+        "roles": [
+          "supernova iron-peak production",
+          "ISM metallicity tracer ([Fe/H])",
+          "dust composition"
+        ],
+        "note": "referenced by ISO-IRON-56 (most tightly bound nucleus)"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Asplund et al. 2009; AME2020"
+    },
+    {
+      "id": "ELEM-SILICON",
+      "type": "elements",
+      "label": "Silicon",
+      "properties": {
+        "atomic_number": 14,
+        "cosmic_abundance": "major alpha element from massive-star burning",
+        "roles": [
+          "stellar nucleosynthesis",
+          "silicate dust",
+          "Si II/Si IV spectral features"
+        ]
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Asplund et al. 2009; Kobayashi et al. 2020"
+    },
+    {
+      "id": "ISO-HYDROGEN-1",
+      "type": "isotopes",
+      "label": "Protium (1H)",
+      "properties": {
+        "mass_number": 1,
+        "element": "ELEM-HYDROGEN",
+        "significance": "dominant hydrogen isotope; stellar fuel; H I 21-cm tracer"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "standard isotope references"
+    },
+    {
+      "id": "ISO-HYDROGEN-2",
+      "type": "isotopes",
+      "label": "Deuterium (2H / D)",
+      "properties": {
+        "mass_number": 2,
+        "element": "ELEM-HYDROGEN",
+        "significance": "Big Bang nucleosynthesis probe; primordial D/H constrains baryon density (Omega_b h^2)"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Cooke et al. 2018 ApJ 855, 102 (D/H); Planck 2020"
+    },
+    {
+      "id": "ISO-HELIUM-4",
+      "type": "isotopes",
+      "label": "Helium-4",
+      "properties": {
+        "mass_number": 4,
+        "element": "ELEM-HELIUM",
+        "significance": "dominant helium isotope; BBN + stellar product; alpha particle; solar-wind component"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Planck 2020 A&A 641 A6; solar wind measurements"
+    },
+    {
+      "id": "ISO-CARBON-12",
+      "type": "isotopes",
+      "label": "Carbon-12",
+      "properties": {
+        "mass_number": 12,
+        "element": "ELEM-CARBON",
+        "significance": "dominant carbon isotope; CNO catalyst; defined atomic mass standard"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "AME2020; standard references"
+    },
+    {
+      "id": "CONST-G",
+      "type": "physical_constants",
+      "label": "Newtonian Gravitational Constant",
+      "properties": {
+        "symbol": "G",
+        "value": "6.67430 +/- 0.00015 e-11",
+        "units": "m^3 kg^-1 s^-2",
+        "note": "CODATA 2018; largest fractional uncertainty of fundamental constants"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "CODATA 2018; Quinn et al. 2017 ROP 80, 096101"
+    },
+    {
+      "id": "CONST-H-PLANCK",
+      "type": "physical_constants",
+      "label": "Planck Constant",
+      "properties": {
+        "symbol": "h",
+        "value": 6.62607015e-34,
+        "units": "J s",
+        "exact": true,
+        "note": "exact by SI definition since 2019; governs quantum scales in astrophysics"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "CODATA 2018 / SI 2019"
+    },
+    {
+      "id": "CONST-AU",
+      "type": "physical_constants",
+      "label": "Astronomical Unit",
+      "properties": {
+        "symbol": "au",
+        "value": 149597870700.0,
+        "units": "m",
+        "exact": true,
+        "note": "exact by IAU 2012 Resolution B2; solar-system distance scale"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "IAU 2012 Resolution B2"
+    },
+    {
+      "id": "CONST-PARSEC",
+      "type": "physical_constants",
+      "label": "Parsec",
+      "properties": {
+        "symbol": "pc",
+        "value": "3.0856775814913673e16",
+        "units": "m",
+        "definition": "distance at which 1 AU subtends 1 arcsec; = 3.26156 ly",
+        "note": "derived from au and arcsec definition"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "IAU; standard definition"
+    },
+    {
+      "id": "EQ-EINSTEIN-FIELD",
+      "type": "equations",
+      "label": "Einstein Field Equations",
+      "properties": {
+        "equation": "G_mu nu + Lambda g_mu nu = (8 pi G / c^4) T_mu nu",
+        "domain": "general relativity / gravitation",
+        "significance": "core equation of GR; reduces to Newtonian gravity weak-field; describes black holes, cosmology, gravitational waves"
+      },
+      "evidence_status": "THEORETICALLY DERIVED",
+      "source": "Einstein 1915 Sitzungsber. Preuss. Akad. Wiss.; standard GR texts (Carroll 'Spacetime and Geometry')"
+    },
+    {
+      "id": "EQ-STEFAN-BOLTZMANN",
+      "type": "equations",
+      "label": "Stefan-Boltzmann Law",
+      "properties": {
+        "equation": "F = sigma T^4 (flux); L = 4 pi R^2 sigma T^4",
+        "domain": "blackbody radiation",
+        "constant": "sigma = 5.670374419e-8 W m^-2 K^-4",
+        "significance": "relates stellar luminosity, radius, temperature; used to derive stellar radii"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "CODATA; standard astrophysics texts"
+    },
+    {
+      "id": "EQ-CHANDRASEKHAR-LIMIT",
+      "type": "equations",
+      "label": "Chandrasekhar Limit",
+      "properties": {
+        "equation": "M_Ch ~ 1.44 Msun (for Y_e = 0.5)",
+        "domain": "white-dwarf stability",
+        "significance": "maximum mass of non-rotating white dwarf supported by electron degeneracy; exceeding it leads to collapse/SN Ia"
+      },
+      "evidence_status": "THEORETICALLY DERIVED",
+      "source": "Chandrasekhar 1931 ApJ 74, 81; 1935 MNRAS 95, 207"
+    },
+    {
+      "id": "EQ-GRAVITATIONAL-LENSING",
+      "type": "equations",
+      "label": "Gravitational Lens Equation",
+      "properties": {
+        "equation": "beta = theta - alpha(theta); alpha = (4GM/c^2) (D_ls / D_l D_s)",
+        "domain": "strong/weak lensing",
+        "significance": "maps image to source positions; Einstein radius theta_E = sqrt(4GM/c^2 * D_ls/(D_l D_s))"
+      },
+      "evidence_status": "THEORETICALLY DERIVED",
+      "source": "Einstein 1936 Science 84, 506; standard lensing texts (Schneider, Kochanek & Wambsganss)"
+    },
+    {
+      "id": "LAW-KEPLERS-LAWS",
+      "type": "physical_laws",
+      "label": "Kepler's Laws of Planetary Motion",
+      "properties": {
+        "law": "1) orbits are ellipses with Sun at focus; 2) equal areas in equal times; 3) T^2 proportional to a^3",
+        "domain": "solar-system dynamics (Newtonian limit)",
+        "historical": "derived empirically from Tycho Brahe's data by Kepler 1609-1619"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Kepler Astronomia Nova (1609) & Harmonices Mundi (1619)"
+    },
+    {
+      "id": "LAW-DOPPLER-EFFECT",
+      "type": "physical_laws",
+      "label": "Doppler Effect",
+      "properties": {
+        "law": "Delta lambda / lambda = v / c (non-relativistic); relativistic form for high v",
+        "domain": "spectroscopy, radial velocities, cosmological redshift",
+        "significance": "basis of RV exoplanet detection, stellar rotation, Hubble redshift"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "standard physics; Doppler 1842; relativistic form from SR"
+    },
+    {
+      "id": "LAW-ZEEMAN-EFFECT",
+      "type": "physical_laws",
+      "label": "Zeeman Effect",
+      "properties": {
+        "law": "spectral line splitting Delta lambda = (e lambda^2 / 4 pi m_e c^2) B",
+        "domain": "stellar magnetometry",
+        "significance": "primary diagnostic of stellar magnetic fields; measured via splitting in magnetically sensitive lines"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Zeeman 1896; standard stellar physics (Landstreet 1992 A&A Rev? see reviews)"
+    },
+    {
+      "id": "MODEL-BBN",
+      "type": "theoretical_models",
+      "label": "Big Bang Nucleosynthesis",
+      "properties": {
+        "model_type": "cosmological model of light-element production in first ~20 min",
+        "products": [
+          "ISO-HELIUM-4",
+          "ISO-HYDROGEN-2",
+          "trace lithium-7",
+          "trace helium-3"
+        ],
+        "predicted_abundances": "Yp ~0.245, D/H ~2.5e-5, Li/H ~5e-10",
+        "status": "well tested by CMB + metal-poor stars; lithium-7 discrepancy remains (PROB-LITHIUM-PROBLEM)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Gamow 1948; Wagoner, Fowler & Hoyle 1967 ApJ 148, 3; Cyburt et al. 2016 Rev Mod Phys 88, 015004"
+    },
+    {
+      "id": "MODEL-TYPE-IA-SUPERNOVA",
+      "type": "theoretical_models",
+      "label": "Type Ia Supernova Model",
+      "properties": {
+        "model_type": "thermonuclear explosion of carbon-oxygen white dwarf",
+        "channels": [
+          "single-degenerate (accretion)",
+          "double-degenerate (WD merger)"
+        ],
+        "products": [
+          "iron-peak elements",
+          "ISO-IRON-56",
+          "Ni-56 -> Co-56 -> Fe-56 decay powering light curve"
+        ],
+        "cosmological_use": "standardizable candles; discovered cosmic acceleration 1998"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Hoyle & Fowler 1960 ApJ 132, 565; Riess et al. 1998 AJ 116, 1009; Maoz, Mannucci & Nelemans 2014 ARA&A 52, 107"
+    },
+    {
+      "id": "MODEL-MOND",
+      "type": "theoretical_models",
+      "label": "Modified Newtonian Dynamics",
+      "properties": {
+        "model_type": "alternative gravity modifying low-acceleration dynamics",
+        "proposed": "Milgrom 1983 ApJ 270, 365",
+        "status": "explains some galaxy rotation curves but fails cluster/merger/CMB tests; largely disfavored"
+      },
+      "evidence_status": "CONTESTED",
+      "source": "Milgrom 1983; Famaey & McGaugh 2012 LRR 15, 10"
+    },
+    {
+      "id": "MODEL-ACCRETION-DISK",
+      "type": "theoretical_models",
+      "label": "Accretion Disk Model",
+      "properties": {
+        "model_type": "model of matter spiraling onto compact objects",
+        "variants": [
+          "thin disk (Shakura-Sunyaev)",
+          "advection-dominated (ADAF)",
+          "radiatively inefficient (RIAF)"
+        ],
+        "significance": "explains AGN/quasar luminosity, X-ray binaries, black-hole growth"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Shakura & Sunyaev 1973 A&A 24, 337; standard accretion texts"
+    },
+    {
+      "id": "MODEL-STELLAR-EVOLUTION",
+      "type": "theoretical_models",
+      "label": "Stellar Evolution Model",
+      "properties": {
+        "model_type": "framework for stellar lifecycles via nuclear burning",
+        "key_phases": [
+          "main sequence",
+          "red giant",
+          "horizontal branch/AGB",
+          "remnant (WD/NS/BH)"
+        ],
+        "inputs": "mass, metallicity, rotation, binarity",
+        "status": "quantitatively successful; uncertainties in convection, mass loss, binarity"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Iben 1967 ARA&A 5, 571; standard texts (Kippenhahn, Weigert & Weiss)"
+    },
+    {
+      "id": "CP-OMEGA-M",
+      "type": "cosmological_parameters",
+      "label": "Matter Density Parameter",
+      "properties": {
+        "symbol": "Omega_m",
+        "planck2018_value": "0.315 +/- 0.007",
+        "note": "total matter (baryonic + dark); Planck 2018 TTTEEE+lowE+lensing"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Planck Collaboration 2020 A&A 641 A6"
+    },
+    {
+      "id": "CP-OMEGA-LAMBDA",
+      "type": "cosmological_parameters",
+      "label": "Dark Energy Density Parameter",
+      "properties": {
+        "symbol": "Omega_Lambda",
+        "planck2018_value": "0.685 +/- 0.007",
+        "note": "cosmological constant in Lambda-CDM; drives late-time acceleration"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Planck Collaboration 2020 A&A 641 A6"
+    },
+    {
+      "id": "CP-OMEGA-B",
+      "type": "cosmological_parameters",
+      "label": "Baryon Density Parameter",
+      "properties": {
+        "symbol": "Omega_b h^2",
+        "planck2018_value": "0.0224 +/- 0.0001 (Omega_b h^2)",
+        "note": "baryonic matter density; constrained by BBN + CMB + Ly-alpha"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Planck Collaboration 2020 A&A 641 A6; Cooke et al. 2018"
+    },
+    {
+      "id": "CP-SIGMA8",
+      "type": "cosmological_parameters",
+      "label": "Matter Fluctuation Amplitude",
+      "properties": {
+        "symbol": "sigma_8",
+        "planck2018_value": "0.811 +/- 0.006",
+        "note": "rms density fluctuation on 8 Mpc/h scales; mild tension with weak-lensing/cluster counts (S8 tension)"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Planck Collaboration 2020 A&A 641 A6; Asgari et al. 2021 A&A 645 A104"
+    },
+    {
+      "id": "INST-NIRCAM",
+      "type": "instruments",
+      "label": "NIRCam",
+      "properties": {
+        "instrument_type": "near-infrared camera",
+        "host": "MIS-JWST",
+        "wavelength_um": "0.6-5.0",
+        "note": "JWST primary imager; coronagraphs; exoplanet imaging"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JWST documentation; Rieke et al. 2023 PASP 135, 028001"
+    },
+    {
+      "id": "INST-MIRI",
+      "type": "instruments",
+      "label": "MIRI",
+      "properties": {
+        "instrument_type": "mid-infrared instrument",
+        "host": "MIS-JWST",
+        "wavelength_um": "4.9-28.5",
+        "note": "JWST mid-IR camera/spectrograph; protoplanetary disk imaging"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JWST documentation; Wright et al. 2023 PASP 135, 048002"
+    },
+    {
+      "id": "INST-NIRSPEC",
+      "type": "instruments",
+      "label": "NIRSpec",
+      "properties": {
+        "instrument_type": "near-infrared spectrograph",
+        "host": "MIS-JWST",
+        "wavelength_um": "0.6-5.3",
+        "note": "JWST multi-object/IFU spectrograph; exoplanet atmosphere characterization"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "JWST documentation; Boker et al. 2023 PASP 135, 038001"
+    },
+    {
+      "id": "INST-EUCLID-VIS",
+      "type": "instruments",
+      "label": "Euclid VIS Camera",
+      "properties": {
+        "instrument_type": "visible imager",
+        "host": "MIS-EUCLID",
+        "note": "Euclid optical imager for weak lensing; ~600 Mpx CCD mosaic; 0.55-0.9 um"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Euclid documentation; Cropper et al. 2024 A&A (Euclid preparation)"
+    },
+    {
+      "id": "INST-LSST-CAMERA",
+      "type": "instruments",
+      "label": "LSST Camera",
+      "properties": {
+        "instrument_type": "3.2 Gpixel mosaic camera",
+        "host": "OBS-VERA-RUBIN",
+        "note": "largest digital camera; Rubin Observatory Legacy Survey of Space and Time"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Ivezic et al. 2019 ApJ 873, 111; LSST Camera documentation"
+    },
+    {
+      "id": "INST-SPIRE",
+      "type": "instruments",
+      "label": "SPIRE",
+      "properties": {
+        "instrument_type": "far-infrared photometer/spectrometer",
+        "host": "MIS-HERSCHEL",
+        "wavelength_um": "200-670",
+        "note": "Herschel far-IR instrument; mapped star-forming galaxies, debris disks"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Griffin et al. 2010 A&A 518, L3"
+    },
+    {
+      "id": "OBS-VLT",
+      "type": "observatories",
+      "label": "Very Large Telescope",
+      "properties": {
+        "observatory_type": "optical/NIR interferometric array",
+        "location": "ESO Paranal, Chile",
+        "telescopes": "4x 8.2 m Unit Telescopes + 4x 1.8 m Aux Telescopes",
+        "note": "world's most productive ground observatory; hosts SPHERE, ESPRESSO, MUSE"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "ESO documentation; Gilmozzi & Spyromilio 2007 Msngr 127, 11"
+    },
+    {
+      "id": "OBS-KECK",
+      "type": "observatories",
+      "label": "W. M. Keck Observatory",
+      "properties": {
+        "observatory_type": "optical/NIR telescopes",
+        "location": "Mauna Kea, Hawaii",
+        "telescopes": "2x 10 m Keck I/II",
+        "note": "largest fully steerable optical/IR telescopes; adaptive optics; interferometer"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Keck Observatory documentation"
+    },
+    {
+      "id": "OBS-ALMA",
+      "type": "observatories",
+      "label": "Atacama Large Millimeter/submillimeter Array",
+      "properties": {
+        "observatory_type": "millimeter/submillimeter interferometer",
+        "location": "Atacama Desert, Chile",
+        "antennas": "66 x 12 m + 12 x 7 m",
+        "note": "highest-resolution mm/submm imaging; EHT partner; protoplanetary disk studies"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "ALMA documentation; Brown et al. 2004 ApJ 616, L1"
+    },
+    {
+      "id": "OBS-ARESIBO",
+      "type": "observatories",
+      "label": "Arecibo Observatory",
+      "properties": {
+        "observatory_type": "radio telescope (305 m dish; collapsed 2020)",
+        "location": "Puerto Rico",
+        "note": "pulsar surveys, SETI, planetary radar; collapsed Dec 2020; decommissioned"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Arecibo documentation; splintered Nov/Dec 2020"
+    },
+    {
+      "id": "OBS-GBT",
+      "type": "observatories",
+      "label": "Green Bank Telescope",
+      "properties": {
+        "observatory_type": "100 m radio telescope",
+        "location": "Green Bank, West Virginia",
+        "note": "fully steerable; pulsar surveys, FRB searches, HI mapping; largest steerable radio dish"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "GBT documentation; NRAO"
+    },
+    {
+      "id": "OBS-SUBARU",
+      "type": "observatories",
+      "label": "Subaru Telescope",
+      "properties": {
+        "observatory_type": "8.2 m optical/NIR telescope",
+        "location": "Mauna Kea, Hawaii",
+        "note": "Japanese national telescope; Hyper Suprime-Cam wide-field survey; adaptive optics"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Subaru documentation; Miyazaki et al. 2018 PASJ 70, S1"
+    },
+    {
+      "id": "OBS-CHANDRA-XRAY",
+      "type": "observatories",
+      "label": "Chandra X-ray Observatory",
+      "properties": {
+        "observatory_type": "space X-ray observatory",
+        "orbit": "highly elliptical Earth orbit",
+        "launched": "1999-07-23",
+        "note": "flagship X-ray telescope; superb angular resolution; SNR/SN cluster studies"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Chandra documentation; Weisskopf et al. 2002 PASP 114, 1"
+    },
+    {
+      "id": "OBS-VLA",
+      "type": "observatories",
+      "label": "Very Large Array",
+      "properties": {
+        "observatory_type": "radio interferometer",
+        "location": "Socorro, New Mexico",
+        "antennas": "27 x 25 m",
+        "note": "cm-radio imaging; supernova remnants, jets, HI; upgraded EVLA"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "VLA documentation; NRAO"
+    },
+    {
+      "id": "OBS-VERA-RUBIN",
+      "type": "observatories",
+      "label": "Vera C. Rubin Observatory",
+      "properties": {
+        "observatory_type": "8.4 m survey telescope (under construction/commissioning)",
+        "location": "Cerro Pachon, Chile",
+        "instrument": "INST-LSST-CAMERA",
+        "note": "LSST will image ~20 billion galaxies over 10 yr; first light expected ~2025"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "LSST/Vera Rubin documentation; Ivezić et al. 2019 ApJ 873, 111"
+    },
+    {
+      "id": "MIS-VOYAGER-1",
+      "type": "missions",
+      "label": "Voyager 1",
+      "properties": {
+        "mission_type": "interplanetary probe; now interstellar",
+        "operator": "NASA/JPL",
+        "launch": "1977-09-05",
+        "notable": "first spacecraft to enter interstellar space (2012); carries Golden Record; closest approach to Jupiter/Saturn",
+        "current": "interstellar medium at >160 AU"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Voyager documentation; Stone et al. 2013 Science 341, 150"
+    },
+    {
+      "id": "MIS-VOYAGER-2",
+      "type": "missions",
+      "label": "Voyager 2",
+      "properties": {
+        "mission_type": "interplanetary probe; now interstellar",
+        "operator": "NASA/JPL",
+        "launch": "1977-08-20",
+        "notable": "only spacecraft to visit Uranus and Neptune; entered interstellar space 2018"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Voyager documentation; Stone et al. 2013"
+    },
+    {
+      "id": "MIS-CASSINI",
+      "type": "missions",
+      "label": "Cassini-Huygens (Cassini orbiter)",
+      "properties": {
+        "mission_type": "Saturn orbiter",
+        "operator": "NASA/ESA/ASI",
+        "launch": "1997-10-15",
+        "end": "2017-09-15 (grand finale)",
+        "notable": "13 yr at Saturn; discovered Enceladus plumes, Titan lakes; Huygens landed on Titan"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Cassini documentation; Porco et al. 2004 Science 305, 974"
+    },
+    {
+      "id": "MIS-NEW-HORIZONS",
+      "type": "missions",
+      "label": "New Horizons",
+      "properties": {
+        "mission_type": "Kuiper Belt flyby probe",
+        "operator": "NASA/JHUAPL/SwRI",
+        "launch": "2006-01-19",
+        "notable": "Pluto flyby July 2015; Arrokoth flyby 2019; first KBO encounter"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA New Horizons documentation; Stern et al. 2015 Science 350, aad1815"
+    },
+    {
+      "id": "MIS-OSIRIS-REX",
+      "type": "missions",
+      "label": "OSIRIS-REx",
+      "properties": {
+        "mission_type": "asteroid sample-return mission",
+        "operator": "NASA/Goddard/Lockheed",
+        "target": "AST-BENNU",
+        "notable": "collected ~250 g Bennu sample, returned 2023-09-24; first US asteroid sample return"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA OSIRIS-REx documentation; Lauretta et al. 2017 SSR 212, 686"
+    },
+    {
+      "id": "MIS-DART",
+      "type": "missions",
+      "label": "DART",
+      "properties": {
+        "mission_type": "kinetic-impact planetary defense demonstrator",
+        "operator": "NASA/JHUAPL",
+        "launch": "2021-11-24",
+        "impact": "2022-09-26 into MOON-DIMORPHOS",
+        "notable": "first successful asteroid-moon deflection test; shortened orbital period ~33 min"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA DART documentation; Cheng et al. 2023 Nature 616, 441"
+    },
+    {
+      "id": "MIS-JUNO",
+      "type": "missions",
+      "label": "Juno",
+      "properties": {
+        "mission_type": "Jupiter orbiter",
+        "operator": "NASA/JPL",
+        "launch": "2011-08-05",
+        "orbit": "polar elliptical",
+        "notable": "measures Jupiter's magnetic/gravity fields, polar aurorae; JUNOCam public imaging"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Juno documentation; Bolton et al. 2017 SSR 213, 5"
+    },
+    {
+      "id": "MIS-CURIOSITY",
+      "type": "missions",
+      "label": "Curiosity Rover",
+      "properties": {
+        "mission_type": "Mars rover (MSL)",
+        "operator": "NASA/JPL",
+        "landing": "2012-08-06 Gale crater",
+        "notable": "found evidence of ancient habitable lake environments; SAM instrument organic detections"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA MSL documentation; Grotzinger et al. 2014 Science 343, 1242777"
+    },
+    {
+      "id": "MIS-PERSEVERANCE",
+      "type": "missions",
+      "label": "Perseverance Rover",
+      "properties": {
+        "mission_type": "Mars rover",
+        "operator": "NASA/JPL",
+        "landing": "2021-02-18 Jezero crater",
+        "notable": "caches samples for Mars Sample Return; Ingenuity helicopter; MOXIE O2 demo"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Mars 2020 documentation; Farley et al. 2022 Science 377, 451"
+    },
+    {
+      "id": "MIS-KEPLER",
+      "type": "missions",
+      "label": "Kepler Space Telescope",
+      "properties": {
+        "mission_type": "exoplanet transit survey",
+        "operator": "NASA",
+        "launch": "2009-03-06",
+        "end": "2018-10 (fuel depleted)",
+        "notable": "discovered >2600 exoplanets; defined exoplanet demographics"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA Kepler documentation; Borucki et al. 2010 Science 327, 977"
+    },
+    {
+      "id": "MIS-TESS",
+      "type": "missions",
+      "label": "TESS",
+      "properties": {
+        "mission_type": "exoplanet transit survey (all-sky)",
+        "operator": "NASA",
+        "launch": "2018-04-18",
+        "notable": "all-sky survey; >5000 TOIs; bright-star follow-up targets for JWST"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "NASA TESS documentation; Ricker et al. 2015 JATIS 1, 014003"
+    },
+    {
+      "id": "MIS-HERSCHEL",
+      "type": "missions",
+      "label": "Herschel Space Observatory",
+      "properties": {
+        "mission_type": "far-infrared/submm space observatory",
+        "operator": "ESA (with NASA instruments)",
+        "launch": "2009-05-14",
+        "end": "2013-04-29",
+        "notable": "largest infrared telescope in space; cold-mission until He depleted; SPIRE/HIFI/PACS instruments"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "ESA Herschel documentation; Pilbratt et al. 2010 A&A 518, L1"
+    },
+    {
+      "id": "MIS-PLANCK",
+      "type": "missions",
+      "label": "Planck Satellite",
+      "properties": {
+        "mission_type": "CMB survey spacecraft",
+        "operator": "ESA",
+        "launch": "2009-05-14",
+        "end": "2013-10-23",
+        "notable": "all-sky CMB temperature/polarization maps; precision cosmology parameters"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "ESA Planck documentation; Planck Collaboration 2020 A&A 641"
+    },
+    {
+      "id": "MIS-EUCLID",
+      "type": "missions",
+      "label": "Euclid",
+      "properties": {
+        "mission_type": "dark-universe survey spacecraft",
+        "operator": "ESA (NASA contribution)",
+        "launch": "2023-07-01",
+        "orbit": "Sun-Earth L2",
+        "notable": "weak gravitational lensing + galaxy clustering; dark energy/structure evolution"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "ESA Euclid documentation; Laureijs et al. 2011 arXiv:1110.3193"
+    },
+    {
+      "id": "PPL-ANTONY-HEWISH",
+      "type": "scientists",
+      "label": "Antony Hewish",
+      "properties": {
+        "lifespan": "1924-2021",
+        "field": "radio astronomy",
+        "contributions": [
+          "pulsar discovery 1967 (with J. Bell Burnell)",
+          "Nobel Prize Physics 1974",
+          "interplanetary scintillation studies"
+        ],
+        "note": "Bell Burnell identified the periodic signal; Nobel awarded to Hewish only"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Hewish et al. 1968 Nature 217, 709; Nobel Prize records"
+    },
+    {
+      "id": "PPL-HENRIETTA-LEAVITT",
+      "type": "scientists",
+      "label": "Henrietta Swan Leavitt",
+      "properties": {
+        "lifespan": "1868-1921",
+        "field": "astronomical photography / variable stars",
+        "contributions": [
+          "discovered period-luminosity relation of Cepheid variables (1912)",
+          "enabled extragalactic distance measurements"
+        ],
+        "note": "Harvard College Observatory 'computer'; work enabled Hubble's distance to Andromeda"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Leavitt 1912 Harvard College Observatory Circular 173; Pickering 1912"
+    },
+    {
+      "id": "PPL-ANNIE-JUMP-CANNON",
+      "type": "scientists",
+      "label": "Annie Jump Cannon",
+      "properties": {
+        "lifespan": "1863-1941",
+        "field": "stellar spectroscopy",
+        "contributions": [
+          "developed Harvard spectral classification (OBAFGKM)",
+          "classified ~350,000 stars",
+          "first woman to receive honorary doctorate from Oxford"
+        ],
+        "note": "catalogued majority of bright stars by eye"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Cannon & Pickering 1918 Ann Harvard Coll Obs 91; standard references"
+    },
+    {
+      "id": "PPL-CECILIA-PAYNE-GAPOSCHKIN",
+      "type": "scientists",
+      "label": "Cecilia Payne-Gaposchkin",
+      "properties": {
+        "lifespan": "1900-1979",
+        "field": "stellar astrophysics / spectroscopy",
+        "contributions": [
+          "PhD thesis showed stars are mostly H/He (1925)",
+          "pioneered quantitative stellar atmospheres",
+          "Harvard professor"
+        ],
+        "note": "initially discouraged from H-dominated composition; vindicated later"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Payne 1925 PhD thesis (Harvard); Russell 1929 ApJ 70, 11"
+    },
+    {
+      "id": "PPL-EINAR-HERTZSPRUNG",
+      "type": "scientists",
+      "label": "Ejnar Hertzsprung",
+      "properties": {
+        "lifespan": "1873-1967",
+        "field": "stellar astronomy",
+        "contributions": [
+          "independently discovered giant vs dwarf star distinction",
+          "Hertzsprung-Russell diagram precursor",
+          "measured star distances via moving clusters"
+        ],
+        "note": "worked largely in Denmark/Germany"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Hertzsprung 1905/1907 papers; standard stellar-astronomy texts"
+    },
+    {
+      "id": "PPL-HANS-BETHE",
+      "type": "scientists",
+      "label": "Hans Bethe",
+      "properties": {
+        "lifespan": "1906-2005",
+        "field": "nuclear/astrophysics",
+        "contributions": [
+          "proposed pp-chain and CNO cycle for stellar energy (1939)",
+          "Nobel Prize Physics 1967",
+          "worked on supernovae, mass formula"
+        ],
+        "note": "CNO cycle now dominant in massive stars"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Bethe 1939 Phys Rev 55, 434, 861; Nobel Prize 1967"
+    },
+    {
+      "id": "PPL-SUBRAHMANYAN-CHANDRASEKHAR",
+      "type": "scientists",
+      "label": "Subrahmanyan Chandrasekhar",
+      "properties": {
+        "lifespan": "1910-1995",
+        "field": "theoretical astrophysics",
+        "contributions": [
+          "white-dwarf mass limit (1931)",
+          "radiative transfer theory",
+          "Nobel Prize Physics 1983",
+          "Chandra X-ray Observatory namesake"
+        ],
+        "note": "predicted neutron-star/WD outcomes of stellar collapse"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Chandrasekhar 1931 ApJ 74, 81; 1939 An Introduction to the Study of Stellar Structure"
+    },
+    {
+      "id": "PPL-FRITZ-ZWICKY",
+      "type": "scientists",
+      "label": "Fritz Zwicky",
+      "properties": {
+        "lifespan": "1898-1974",
+        "field": "observational + theoretical astronomy",
+        "contributions": [
+          "coined 'dark matter' (1933, Coma Cluster)",
+          "predicted neutron stars & gravitational lensing (1934/1937)",
+          "supernova classification with Baade"
+        ],
+        "note": "many correct predictions initially ignored"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Zwicky 1933 Helvetica Physica Acta 6, 110; 1934 PNAS 20, 254"
+    },
+    {
+      "id": "PPL-FRANK-DRAKE",
+      "type": "scientists",
+      "label": "Frank Drake",
+      "properties": {
+        "lifespan": "1930-2022",
+        "field": "radio astronomy / SETI",
+        "contributions": [
+          "first systematic SETI search (Project Ozma 1960)",
+          "Drake equation",
+          "Pioneer plaque / Voyager Golden Record involvement"
+        ],
+        "note": "pioneered radio search for extraterrestrial intelligence"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Drake 1961; OSS Report; Sagan et al. 1972 Science 175, 881"
+    },
+    {
+      "id": "PPL-CARL-SAGAN",
+      "type": "scientists",
+      "label": "Carl Sagan",
+      "properties": {
+        "lifespan": "1934-1996",
+        "field": "planetary science / astrobiology / science communication",
+        "contributions": [
+          "chaired Voyager Golden Record committee",
+          "Cosmos TV series",
+          "early Mars climate work",
+          "SETI advocacy"
+        ],
+        "note": "bridged science and public"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Sagan et al. 1972; Sagan 1980 Cosmos"
+    },
+    {
+      "id": "PPL-WILLIAM-HERSCHEL",
+      "type": "scientists",
+      "label": "William Herschel",
+      "properties": {
+        "lifespan": "1738-1822",
+        "field": "observational astronomy",
+        "contributions": [
+          "discovered Uranus 1781",
+          "first large reflecting telescopes",
+          "infrared discovery (1800)",
+          "star gauging / Milky Way structure"
+        ],
+        "note": "German-born British astronomer"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Herschel 1781 Philosophical Transactions; Herschel 1800 Phil Trans 90, 284"
+    },
+    {
+      "id": "PPL-GALILEO-GALILEI",
+      "type": "scientists",
+      "label": "Galileo Galilei",
+      "properties": {
+        "lifespan": "1564-1642",
+        "field": "physics / observational astronomy",
+        "contributions": [
+          "first telescopic astronomical observations 1609-1610",
+          "discovered Jupiter's four Galilean moons",
+          "phases of Venus",
+          "sunspots"
+        ],
+        "note": "foundational for telescopic astronomy"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Sidereus Nuncius 1610; standard histories"
+    },
+    {
+      "id": "PPL-JOHANNES-KEPLER",
+      "type": "scientists",
+      "label": "Johannes Kepler",
+      "properties": {
+        "lifespan": "1571-1630",
+        "field": "mathematical astronomy",
+        "contributions": [
+          "three laws of planetary motion (1609/1619)",
+          "first successful physical model of planetary orbits",
+          "supernova 1604 observations"
+        ],
+        "note": "used Tycho Brahe's data"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Astronomia Nova 1609; Harmonices Mundi 1619"
+    },
+    {
+      "id": "PPL-TYCHO-BRAHE",
+      "type": "scientists",
+      "label": "Tycho Brahe",
+      "properties": {
+        "lifespan": "1546-1601",
+        "field": "naked-eye positional astronomy",
+        "contributions": [
+          "most accurate pre-telescopic star/planet positions",
+          "observed SN 1572 and comet 1577",
+          "mentored Kepler"
+        ],
+        "note": "lost nose in duel; golden nose prosthesis"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Tycho 1573/1588/1602 works; standard histories"
+    },
+    {
+      "id": "PPL-ISAAC-NEWTON",
+      "type": "scientists",
+      "label": "Isaac Newton",
+      "properties": {
+        "lifespan": "1643-1727",
+        "field": "physics / mathematics",
+        "contributions": [
+          "law of universal gravitation",
+          "Principia 1687",
+          "co-invented calculus",
+          "reflecting telescope"
+        ],
+        "note": "explained Kepler's laws physically"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Newton 1687 Principia"
+    },
+    {
+      "id": "PPL-FRED-HOYLE",
+      "type": "scientists",
+      "label": "Fred Hoyle",
+      "properties": {
+        "lifespan": "1915-2001",
+        "field": "theoretical astrophysics / cosmology",
+        "contributions": [
+          "Big Bang nucleosynthesis theory (with Gamow/Wagoner/Fowler)",
+          "steady-state cosmology (with Bondi & Gold)",
+          "coined 'Big Bang' term (1950)"
+        ],
+        "note": "contributed to supernova theory and interstellar medium"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Hoyle, Burbidge & Fowler 1957 Rev Mod Phys 29, 547 (B2FH)"
+    },
+    {
+      "id": "PPL-ANDREA-GHEZ",
+      "type": "scientists",
+      "label": "Andrea Ghez",
+      "properties": {
+        "lifespan": "born 1965",
+        "field": "observational astronomy",
+        "contributions": [
+          "measured mass of Sgr A* via S-star orbits at Galactic Center",
+          "Nobel Prize Physics 2020 (with Genzel)"
+        ],
+        "note": "UCLA; Keck adaptive optics"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Ghez et al. 2008 ApJ 689, 1044; Nobel Prize 2020"
+    },
+    {
+      "id": "PPL-REINHARD-GENZEL",
+      "type": "scientists",
+      "label": "Reinhard Genzel",
+      "properties": {
+        "lifespan": "born 1952",
+        "field": "observational astronomy",
+        "contributions": [
+          "measured mass of Sgr A* via S2 star orbit",
+          "Nobel Prize Physics 2020 (with Ghez)"
+        ],
+        "note": "MPA Garching; GRAVITY/VLT"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Genzel et al. 2010 Rev Mod Phys 82, 3121; Nobel Prize 2020"
+    },
+    {
+      "id": "PPL-VICTOR-HESS",
+      "type": "scientists",
+      "label": "Victor Hess",
+      "properties": {
+        "lifespan": "1883-1964",
+        "field": "experimental physics",
+        "contributions": [
+          "discovered cosmic rays 1912 via balloon flights",
+          "Nobel Prize Physics 1936"
+        ],
+        "note": "showed radiation increases with altitude -> extraterrestrial origin"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Hess 1912 Phys Z 13, 1084; Nobel Prize 1936"
+    },
+    {
+      "id": "PPL-ADAM-RIESS",
+      "type": "scientists",
+      "label": "Adam Riess",
+      "properties": {
+        "lifespan": "born 1969",
+        "field": "observational cosmology",
+        "contributions": [
+          "co-discoverer of cosmic acceleration via SNe Ia (1998)",
+          "SH0ES distance-ladder leader; Hubble tension measurement",
+          "Nobel Prize Physics 2011"
+        ],
+        "note": "STScI/Johns Hopkins"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Riess et al. 1998 AJ 116, 1009; Riess et al. 2022 ApJL 934, L7; Nobel Prize 2011"
+    },
+    {
+      "id": "PUB-HUBBLE-1929-PNAS",
+      "type": "publications",
+      "label": "Hubble 1929 PNAS paper",
+      "properties": {
+        "title": "A Relation Between Distance and Radial Velocity Among Extra-Galactic Nebulae",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "volume": 15,
+        "pages": "168-173",
+        "year": 1929,
+        "authors": [
+          "Edwin Hubble"
+        ],
+        "note": "canonical statement of redshift-distance relation"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Hubble 1929 PNAS 15, 168"
+    },
+    {
+      "id": "PUB-HEWISH-1968-NATURE",
+      "type": "publications",
+      "label": "Hewish et al. 1968 Nature pulsar paper",
+      "properties": {
+        "title": "Observation of a Rapidly Pulsating Radio Source",
+        "journal": "Nature",
+        "volume": 217,
+        "pages": "709-713",
+        "year": 1968,
+        "authors": [
+          "A. Hewish",
+          "S. J. Bell",
+          "J. D. H. Pilkington",
+          "P. F. Scott",
+          "R. A. Collins"
+        ],
+        "note": "pulsar discovery paper; Bell was student researcher"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Hewish et al. 1968 Nature 217, 709"
+    },
+    {
+      "id": "PUB-MAYOR-QUELZ-1995-NATURE",
+      "type": "publications",
+      "label": "Mayor & Queloz 1995 Nature paper",
+      "properties": {
+        "title": "A Jupiter-mass companion to a solar-type star",
+        "journal": "Nature",
+        "volume": 378,
+        "pages": "355-359",
+        "year": 1995,
+        "authors": [
+          "M. Mayor",
+          "D. Queloz"
+        ],
+        "note": "first confirmed exoplanet around Sun-like star; Nobel Physics 2019"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Mayor & Queloz 1995 Nature 378, 355"
+    },
+    {
+      "id": "PUB-LIGO-2016-PRL",
+      "type": "publications",
+      "label": "LIGO 2016 GW150914 detection paper",
+      "properties": {
+        "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+        "journal": "Physical Review Letters",
+        "volume": 116,
+        "pages": "061102",
+        "year": 2016,
+        "authors": [
+          "LIGO Scientific Collaboration and Virgo Collaboration"
+        ],
+        "note": "first direct GW detection; Nobel Physics 2017"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Abbott et al. 2016 PRL 116, 061102"
+    },
+    {
+      "id": "PUB-EHT-2019-APJL",
+      "type": "publications",
+      "label": "EHT 2019 M87* shadow papers",
+      "properties": {
+        "title": "First M87 Event Horizon Telescope Results series",
+        "journal": "The Astrophysical Journal Letters",
+        "volume": 875,
+        "year": 2019,
+        "note": "first black-hole shadow image (M87*, April 2017 data)"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "EHT Collaboration 2019 ApJL 875, L1-L6"
+    },
+    {
+      "id": "PUB-PLANCK-2018-A6",
+      "type": "publications",
+      "label": "Planck 2018 cosmological parameters paper",
+      "properties": {
+        "title": "Planck 2018 results. VI. Cosmological parameters",
+        "journal": "Astronomy & Astrophysics",
+        "volume": 641,
+        "pages": "A6",
+        "year": 2020,
+        "note": "definitive CMB cosmological parameter constraints"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Planck Collaboration 2020 A&A 641, A6"
+    },
+    {
+      "id": "DATA-2MASS",
+      "type": "datasets",
+      "label": "2MASS",
+      "properties": {
+        "description": "Two Micron All Sky Survey",
+        "coverage": "full sky near-infrared (J,H,Ks)",
+        "telescopes": "two 1.3 m telescopes (CTIO, Mt. Hopkins)",
+        "release": "final release 2003",
+        "contents": "~470 million sources; point-source catalog"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Skrutskie et al. 2006 AJ 131, 1163"
+    },
+    {
+      "id": "DATA-SDSS",
+      "type": "datasets",
+      "label": "Sloan Digital Sky Survey",
+      "properties": {
+        "description": "optical/NIR photometric+spectroscopic survey",
+        "coverage": "~35% of sky; ugriz bands",
+        "contents": "hundreds of millions of sources; spectra for ~4 million galaxies/quasars",
+        "releases": "DR17 (final)"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "York et al. 2000 AJ 120, 1579; SDSS DR17 documentation"
+    },
+    {
+      "id": "DATA-PAN-STARRS",
+      "type": "datasets",
+      "label": "Pan-STARRS",
+      "properties": {
+        "description": "optical survey telescope system",
+        "coverage": "3/4 of sky; multiple epochs",
+        "contents": "billions of detections; solar system objects; transient alerts",
+        "note": "PS1/PS2 on Haleakala"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Kaiser et al. 2002 SPIE 4836, 154; Chambers et al. 2016 arXiv:1612.05560"
+    },
+    {
+      "id": "DATA-HIPPARCOS",
+      "type": "datasets",
+      "label": "Hipparcos Catalogue",
+      "properties": {
+        "mission": "ESA Hipparcos (1989-1993)",
+        "contents": "positions, parallaxes, proper motions for ~118,000 stars",
+        "legacy": "first space astrometry mission; precision ~1 mas"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "ESA 1997 Hipparcos Catalogue; Perryman et al. 1997 A&A 323, L49"
+    },
+    {
+      "id": "DATA-ATNF-PULSAR",
+      "type": "datasets",
+      "label": "ATNF Pulsar Catalogue",
+      "properties": {
+        "description": "Australia Telescope National Facility pulsar catalogue",
+        "contents": "parameters for ~3000+ pulsars: periods, DM, distances, binaries",
+        "access": "online database at CSIRO"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Manchester et al. 2005 AJ 129, 1993; ATNF Pulsar Catalogue v2.x"
+    },
+    {
+      "id": "DATA-OGLE",
+      "type": "datasets",
+      "label": "OGLE Survey",
+      "properties": {
+        "description": "Optical Gravitational Lensing Experiment",
+        "coverage": "Galactic bulge + Magellanic Clouds",
+        "contents": "microlensing events, variable stars, transiting exoplanets",
+        "note": "prolific microlensing + exoplanet survey (OGLE-III/IV)"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Udalski et al. 2015 Acta Astron 65, 1; OGLE collection"
+    },
+    {
+      "id": "DATA-VERA-C",
+      "type": "datasets",
+      "label": "VERA catalogue",
+      "properties": {
+        "description": "VLBI Exploration of Radio Astrometry",
+        "coverage": "Galactic maser sources",
+        "contents": "trigonometric parallaxes for star-forming regions; Milky Way rotation curve"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Honma et al. 2012 PASJ 64, 136; VERA project"
+    },
+    {
+      "id": "OBSV-EHT-M87-2017",
+      "type": "observations",
+      "label": "EHT M87* 2017 observation",
+      "properties": {
+        "description": "April 2017 EHT campaign targeting M87*",
+        "result": "first black-hole shadow image published 2019-04-10",
+        "array": "global 1.3 mm VLBI",
+        "note": "5 nights of simultaneous observing"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "EHT Collaboration 2019 ApJL 875, L1"
+    },
+    {
+      "id": "OBSV-EHT-SGR-A-2022",
+      "type": "observations",
+      "label": "EHT Sgr A* 2017-2018 observations",
+      "properties": {
+        "description": "EHT campaigns 2017+2018 targeting Sgr A*",
+        "result": "first Sgr A* shadow image published 2022-05-12",
+        "note": "more variable source than M87*; required special imaging methods"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "EHT Collaboration 2022 ApJL 930, L12,L13"
+    },
+    {
+      "id": "OBSV-GW170817-LIGO-VIRGO",
+      "type": "observations",
+      "label": "GW170817 detection (Aug 17 2017)",
+      "properties": {
+        "description": "first BNS merger detected in GW; followed by EM counterparts within hours",
+        "detectors": "LIGO Hanford, LIGO Livingston, Virgo",
+        "note": "enabled multi-messenger astronomy; kilonova AT2017gfo"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "LIGO/Virgo Collaboration 2017 PRL 119, 161101; 161104"
+    },
+    {
+      "id": "OBSV-SN1987A-NEUTRINOS",
+      "type": "observations",
+      "label": "SN 1987A neutrino burst detection",
+      "properties": {
+        "description": "neutrinos from SN 1987A detected hours before optical maximum",
+        "detectors": "Kamiokande-II (~11 events), IMB (~8), Baksan (~5)",
+        "total": "~19-24 neutrino events across detectors",
+        "significance": "confirmed core-collapse mechanism; neutrino astronomy birth"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Hirata et al. 1987 PRL 58, 1490; Bionta et al. 1987 PRL 58, 1494"
+    },
+    {
+      "id": "OBSV-HUBBLE-DEEP-FIELD",
+      "type": "observations",
+      "label": "Hubble Deep Field",
+      "properties": {
+        "description": "10-day HST exposure Dec 1995 in northern HDF region",
+        "result": "~3000 galaxies in tiny patch; revealed galaxy evolution at high z",
+        "note": "revolutionized deep-field astronomy; led to HUDF, GOODS, etc."
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Williams et al. 1996 AJ 112, 1335; STScI archive"
+    },
+    {
+      "id": "MEAS-CMB-TEMPERATURE",
+      "type": "measurements",
+      "label": "CMB blackbody temperature",
+      "properties": {
+        "quantity": "T_CMB = 2.7255 +/- 0.0006 K",
+        "measured_by": "COBE FIRAS (1990s); confirmed by WMAP, Planck",
+        "significance": "precision test of hot Big Bang; deviations < 50 ppm"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Fixsen et al. 1996 ApJ 473, 576; Fixsen 2009 ApJ 707, 916"
+    },
+    {
+      "id": "MEAS-H0-SH0ES-2022",
+      "type": "measurements",
+      "label": "Local Hubble constant measurement (SH0ES)",
+      "properties": {
+        "quantity": "H0 = 73.04 +/- 1.04 km/s/Mpc",
+        "measured_by": "SH0ES team (Riess et al.) using Cepheid-calibrated SNe Ia",
+        "note": "late-universe determination; ~5-sigma tension with Planck early-universe value"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Riess et al. 2022 ApJL 934, L7"
+    },
+    {
+      "id": "MEAS-AGE-OF-UNIVERSE",
+      "type": "measurements",
+      "label": "Age of the Universe",
+      "properties": {
+        "quantity": "t0 = 13.797 +/- 0.023 Gyr",
+        "measured_by": "Planck 2018 CMB + BAO + SNe combination",
+        "note": "consistent with oldest globular clusters within uncertainties"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Planck Collaboration 2020 A&A 641, A6; Planck 2018 results XIII"
+    },
+    {
+      "id": "HYP-MOND",
+      "type": "research_hypotheses",
+      "label": "MOND hypothesis (as hypothesis)",
+      "properties": {
+        "hypothesis": "galactic dynamics explained by modified gravity at low acceleration instead of dark matter",
+        "proposed": "Milgrom 1983",
+        "status": "explains some rotation curves; fails clusters, mergers, CMB; largely disfavored"
+      },
+      "evidence_status": "CONTESTED",
+      "source": "Milgrom 1983 ApJ 270, 365; Famaey & McGaugh 2012 LRR 15, 10"
+    },
+    {
+      "id": "HYP-AXION-DARK-MATTER",
+      "type": "research_hypotheses",
+      "label": "Axion dark-matter hypothesis",
+      "properties": {
+        "hypothesis": "dark matter consists of axions (or axion-like particles) produced non-thermally in early universe",
+        "motivation": "solves strong-CP problem; well-motivated by theory",
+        "status": "actively searched (ADMX, CAST, haloscopes); no confirmed detection"
+      },
+      "evidence_status": "PRELIMINARY",
+      "source": "Peccei & Quinn 1977 PRL 38, 1440; Sikivie 1983 PRL 51, 1415; ADMX results"
+    },
+    {
+      "id": "HYP-STERILE-NEUTRINO-DARK-MATTER",
+      "type": "research_hypotheses",
+      "label": "Sterile-neutrino dark-matter hypothesis",
+      "properties": {
+        "hypothesis": "dark matter is a keV-scale sterile neutrino (right-handed neutrino)",
+        "production": "non-resonant or resonant (Shi-Fuller) production in early universe",
+        "status": "constrained by X-ray non-detection (decay line) and structure formation; narrow windows remain"
+      },
+      "evidence_status": "PRELIMINARY",
+      "source": "Dodelson & Widrow 1994 PRL 72, 17; Shi & Fuller 1999 PRL 82, 2832"
+    },
+    {
+      "id": "HYP-BIG-RIP",
+      "type": "research_hypotheses",
+      "label": "Big Rip scenario",
+      "properties": {
+        "hypothesis": "if dark energy has equation-of-state parameter w < -1 (phantom energy), cosmic expansion eventually tears apart galaxies, stars, atoms",
+        "status": "purely hypothetical; current data consistent with w = -1 (cosmological constant); no evidence for phantom DE"
+      },
+      "evidence_status": "SPECULATIVE",
+      "source": "Caldwell, Kamionkowski & Weinberg 2003 PRL 91, 071301"
+    },
+    {
+      "id": "PROB-S8-TENSION",
+      "type": "unsolved_problems",
+      "label": "S8 / structure-growth tension",
+      "properties": {
+        "description": "mild (~2-3 sigma) discrepancy between CMB-inferred matter clustering amplitude (Planck sigma_8) and weak-lensing/cluster counts",
+        "possible_resolutions": [
+          "systematics in lensing surveys",
+          "baryonic feedback",
+          "new physics (e.g., massive neutrinos, early dark energy)"
+        ],
+        "status": "unresolved; may resolve with better systematics control"
+      },
+      "evidence_status": "CONTESTED",
+      "source": "Asgari et al. 2021 A&A 645 A104 (KiDS-1000); Planck 2020 A6"
+    },
+    {
+      "id": "PROB-FRB-ORIGIN",
+      "type": "unsolved_problems",
+      "label": "Fast Radio Burst origin problem",
+      "properties": {
+        "description": "physical mechanism and progenitor systems of FRBs remain unknown",
+        "candidates": [
+          "magnetars",
+          "neutron-star mergers",
+          "AGN",
+          "young pulsars in supernova remnants"
+        ],
+        "status": "repeating FRB 121102 localized to star-forming dwarf galaxy; magnetar association strengthened by FRB 200428 (SGR 1935+2154)"
+      },
+      "evidence_status": "PRELIMINARY",
+      "source": "Petroff et al. 2019 Phys Rep 825, 1; CHIME/FRB + STARE2 2020 Nature 587, 54-58"
+    },
+    {
+      "id": "PROB-CCSN-EXPLOSION-MECHANISM",
+      "type": "unsolved_problems",
+      "label": "Core-collapse supernova explosion mechanism",
+      "properties": {
+        "description": "how exactly the stalled shock is revived in most CCSNe remains uncertain",
+        "candidates": [
+          "neutrino heating",
+          "magnetorotational mechanism",
+          "acoustic/perturbation-aided"
+        ],
+        "status": "3D simulations progress but full ab-initio explosions for all progenitors not achieved"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Janka 2012 ARNPS 62, 407; Burrows & Vartanyan 2021 Nature 589, 29"
+    },
+    {
+      "id": "PROB-GALAXY-QUENCHING",
+      "type": "unsolved_problems",
+      "label": "Galaxy quenching problem",
+      "properties": {
+        "description": "why star formation shuts down in massive galaxies (quenching) and when/how it happens",
+        "mechanisms": [
+          "AGN feedback",
+          "environmental stripping (ram pressure, strangulation)",
+          "morphological quenching",
+          "gas exhaustion"
+        ],
+        "status": "multiple mechanisms likely; relative importance by mass/environment unresolved"
+      },
+      "evidence_status": "STRONGLY SUPPORTED INCOMPLETE",
+      "source": "Peng et al. 2010 ApJ 721, 193; Somerville & Davé 2015 ARA&A 53, 51"
+    },
+    {
+      "id": "PROB-LITHIUM-PROBLEM",
+      "type": "unsolved_problems",
+      "label": "Primordial lithium problem",
+      "properties": {
+        "description": "BBN + CMB predict lithium-7 abundance ~3x higher than observed in old metal-poor stars",
+        "possible_resolutions": [
+          "stellar depletion/mixing",
+          "BBN physics revision",
+          "systematic observational errors"
+        ],
+        "status": "unresolved; 'Spite plateau' well measured; discrepancy robust"
+      },
+      "evidence_status": "CONTESTED",
+      "source": "Cyburt et al. 2016 Rev Mod Phys 88, 015004; Fields 2011 Ann Rev Nucl Part Sci 61, 47"
+    },
+    {
+      "id": "DISC-CMB-1965",
+      "type": "discoveries",
+      "label": "Discovery of the Cosmic Microwave Background",
+      "properties": {
+        "year": 1965,
+        "discovered_by": [
+          "Arno Penzias",
+          "Robert Wilson"
+        ],
+        "instrument": "Holmdel Horn Antenna (Bell Labs)",
+        "result": "excess 3.5 K antenna temperature -> cosmic blackbody radiation",
+        "significance": "confirmed hot Big Bang; Nobel Physics 1978"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Penzias & Wilson 1965 ApJ 142, 419; Nobel Prize 1978"
+    },
+    {
+      "id": "DISC-GRAVITATIONAL-WAVES-2015",
+      "type": "discoveries",
+      "label": "First direct gravitational-wave detection (GW150914)",
+      "properties": {
+        "year": 2015,
+        "event": "binary black hole merger",
+        "detectors": "LIGO Hanford + Livingston",
+        "publication": "Abbott et al. 2016 PRL 116, 061102",
+        "significance": "confirmed GR prediction; opened GW astronomy; Nobel Physics 2017"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Abbott et al. 2016 PRL 116, 061102; Nobel Prize 2017"
+    },
+    {
+      "id": "DISC-PULSAR-PLANETS-1992",
+      "type": "discoveries",
+      "label": "Discovery of pulsar planets (1992)",
+      "properties": {
+        "year": 1992,
+        "object": "PSR B1257+12 planets",
+        "discovered_by": "Alex Wolszczan & Dale Frail",
+        "method": "pulsar timing variations",
+        "significance": "first confirmed exoplanets; first planets around pulsar"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Wolszczan & Frail 1992 Nature 355, 145"
+    },
+    {
+      "id": "DISC-ANDROMEDA-CEPHEID-1924",
+      "type": "discoveries",
+      "label": "Hubble's Cepheid distance to Andromeda (1924)",
+      "properties": {
+        "year": 1924,
+        "object": "M31 Cepheid variables",
+        "discovered_by": "Edwin Hubble (using Leavitt's period-luminosity relation)",
+        "result": "Andromeda at ~285 kpc -> outside Milky Way",
+        "significance": "proved existence of external galaxies; transformed cosmology"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Hubble 1924 ApJ 62, 409; Hubble 1929 PNAS 15, 168"
+    },
+    {
+      "id": "DISC-FRB-2007",
+      "type": "discoveries",
+      "label": "Discovery of the first Fast Radio Burst (2007)",
+      "properties": {
+        "year": 2007,
+        "event": "FRB 010724 (Lorimer Burst)",
+        "discovered_by": "Duncan Lorimer et al. (Parkes telescope archival data)",
+        "significance": "opened FRB field; hundreds followed"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Lorimer et al. 2007 Science 318, 777"
+    },
+    {
+      "id": "DISC-TRAPPIST-1-PLANETS-2017",
+      "type": "discoveries",
+      "label": "Discovery of seven TRAPPIST-1 planets (2017)",
+      "properties": {
+        "year": 2017,
+        "object": "TRAPPIST-1 system",
+        "method": "transit photometry",
+        "team": "TRAPPIST/UCL/Spitzer teams",
+        "publication": "Gillon et al. 2017 Nature 542, 456",
+        "significance": "seven Earth-size planets, three in habitable zone"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "Gillon et al. 2017 Nature 542, 456"
+    },
+    {
+      "id": "DISC-EHT-SHADOW-2019",
+      "type": "discoveries",
+      "label": "First black-hole shadow image (2019)",
+      "properties": {
+        "year": 2019,
+        "object": "M87* shadow",
+        "instrument": "Event Horizon Telescope",
+        "publication": "EHT Collaboration 2019 ApJL 875, L1-L6",
+        "significance": "first direct image of event horizon; tests GR in strong field"
+      },
+      "evidence_status": "DIRECTLY OBSERVED",
+      "source": "EHT Collaboration 2019 ApJL 875"
+    },
+    {
+      "id": "DISC-NEUTRINO-OSCILLATIONS-1998",
+      "type": "discoveries",
+      "label": "Discovery of neutrino oscillations (1998)",
+      "properties": {
+        "year": 1998,
+        "experiment": "Super-Kamiokande atmospheric neutrinos",
+        "result": "muon neutrino deficit -> flavor oscillation -> neutrinos have mass",
+        "significance": "first laboratory evidence beyond Standard Model; Nobel Physics 2015"
+      },
+      "evidence_status": "EXPERIMENTALLY ESTABLISHED",
+      "source": "Fukuda et al. 1998 Phys Rev Lett 81, 1562; Nobel Prize 2015"
+    },
+    {
+      "id": "CP-NS",
+      "type": "cosmological_parameters",
+      "label": "Sum of Neutrino Masses",
+      "aliases": [
+        "Neutrino mass sum"
+      ],
+      "properties": {
+        "symbol": "Sigma m_nu",
+        "planck2018_upper_limit": "< 0.12 eV (95% CL, Planck TTTEEE+lowE+lensing+BAO)",
+        "note": "normal vs inverted hierarchy unresolved; affects structure formation"
+      },
+      "evidence_status": "MULTI-OBSERVATION SUPPORTED",
+      "source": "Planck Collaboration 2020 A&A 641, A6; Lesgourgues & Pastor 2012 Adv High Energy Phys 2012, 608515"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+symbol,name,value,uncertainty,units,definition_type,reference,measurement_method,year_verified
+c,speed of light in vacuum,299792458,0,m/s,EXACT_DEFINED,"SI Brochure 2019 (BIPM); CODATA 2018","Defining constant of the metre (1983); fixed by definition",2026
+h,Planck constant,6.62607015e-34,0,J s,EXACT_DEFINED,"SI Brochure 2019 (BIPM); CODATA 2018","Fixed by SI redefinition; measured via Kibble balance + X-ray crystal density",2026
+hbar,reduced Planck constant,1.0545718176461565e-34,0,J s,EXACT_DEFINED,"CODATA 2018","h/(2*pi); exact once h is exact",2026
+k_B,Boltzmann constant,1.380649e-23,0,J/K,EXACT_DEFINED,"SI Brochure 2019 (BIPM); CODATA 2018","Fixed by SI redefinition; acoustic/dielectric-constant gas thermometry",2026
+e,elementary charge,1.602176634e-19,0,C,EXACT_DEFINED,"SI Brochure 2019 (BIPM); CODATA 2018","Fixed by SI redefinition; quantum Hall + single-electron tunnelling",2026
+N_A,Avogadro constant,6.02214076e23,0,1/mol,EXACT_DEFINED,"SI Brochure 2019 (BIPM); CODATA 2018","Fixed by SI redefinition; X-ray crystal density method",2026
+sigma_SB,Stefan-Boltzmann constant,5.670374419e-8,0,W m^-2 K^-4,EXACT_DEFINED,"CODATA 2018","2*pi^5*k_B^4/(15*h^3*c^2); exact since h,c,k_B are exact",2026
+R,molar gas constant,8.31446261815324,0,J/(mol K),EXACT_DEFINED,"CODATA 2018","k_B*N_A; exact",2026
+eV,electronvolt,1.602176634e-19,0,J,EXACT_DEFINED,"SI Brochure 2019 (BIPM); CODATA 2018","e joules per volt; exact",2026
+g0,standard gravity,9.80665,0,m/s^2,EXACT_DEFINED,"ISO 80000-3 / CODATA","Conventional reference value for standard gravity",2026
+b_Wien,Wien displacement constant,2.897771955e-3,0,m K,EXACT_DEFINED,"CODATA 2018","hc/(k_B*x_k), x_k=4.965114231744276; exact derived",2026
+G,Newtonian constant of gravitation,6.67430e-11,1.5e-15,m^3 kg^-1 s^-2,MEASURED,"CODATA 2018 (6.67430(15)e-11)","Torsion balance and atom interferometry; least-squares adjustment",2026
+epsilon0,vacuum permittivity,8.8541878128e-12,1.3e-21,F/m,MEASURED,"CODATA 2018","Derived from alpha, h, c, e",2026
+mu0,vacuum permeability,1.25663706212e-6,1.9e-16,N/A^2,MEASURED,"CODATA 2018","Measured via fine-structure constant; no longer exact",2026
+alpha,fine-structure constant,7.2973525693e-3,1.1e-12,1,MEASURED,"CODATA 2018; Parker et al. 2018 (Rb recoil)","Electron g-2 (Harvard) + Cs/Rb atom recoil measurements",2026
+alpha_s,strong coupling constant alpha_s(M_Z),0.1180,0.0009,1,MEASURED,"Particle Data Group 2024 review","Lattice QCD + e+e- event shapes + DIS fits at M_Z scale",2026
+m_e,electron mass,9.1093837015e-31,2.8e-40,kg,MEASURED,"CODATA 2018","Penning-trap mass spectrometry combined with g-2",2026
+m_p,proton mass,1.67262192369e-27,5.1e-37,kg,MEASURED,"CODATA 2018","Penning-trap mass spectrometry; AME2020 mass evaluation",2026
+m_n,neutron mass,1.67492749804e-27,9.5e-37,kg,MEASURED,"CODATA 2018","Penning-trap mass spectrometry; AME2020",2026
+u,atomic mass constant,1.66053906660e-27,5.0e-37,kg,MEASURED,"CODATA 2018","Penning traps / watt-balance chain via N_A and molar mass",2026
+m_e_c2,electron rest energy,510998.95000,1.5e-4,eV,MEASURED,"CODATA 2018","m_e*c^2/e in eV",2026
+m_p_c2,proton rest energy,938.27208816,2.9e-7,MeV,MEASURED,"CODATA 2018","m_p*c^2/e in MeV",2026
+m_n_c2,neutron rest energy,939.56542052,5.4e-7,MeV,MEASURED,"CODATA 2018","m_n*c^2/e in MeV",2026
+m_p_over_m_e,proton-to-electron mass ratio,1836.15267343,1.1e-7,1,MEASURED,"CODATA 2018","Penning-trap cyclotron frequency ratios",2026
+m_p_in_u,proton mass in atomic mass units,1.007276466621,5.3e-11,u,MEASURED,"CODATA 2018","Penning-trap + AME2020",2026
+m_n_in_u,neutron mass in atomic mass units,1.00866491588,4.9e-10,u,MEASURED,"CODATA 2018","Penning-trap + AME2020",2026
+m_e_in_u,electron mass in atomic mass units,5.48579909065e-4,1.6e-14,u,MEASURED,"CODATA 2018","Penning-trap + AME2020",2026
+Delta_m_np,neutron-proton mass difference,2.30557435e-30,1.1e-36,kg,MEASURED,"CODATA 2018 (m_n-m_p)","Difference of CODATA neutron and proton masses; sets beta-decay Q-value",2026
+delta_m_np_MeV,neutron-proton mass difference (energy),1.29333236,3.9e-7,MeV,MEASURED,"CODATA 2018","Delta_m_np*c^2/e; governs free-neutron beta decay endpoint",2026
+R_inf,Rydberg constant,10973731.568160,2.1e-5,m^-1,MEASURED,"CODATA 2018","Hydrogen/deuterium spectroscopy; alpha^2*m_e*c/(2*h)",2026
+E_h,Hartree energy,27.211386245988,5.3e-11,eV,MEASURED,"CODATA 2018","Derived from alpha, m_e, c, h",2026
+Ry,Rydberg energy,13.605693122994,2.6e-11,eV,MEASURED,"CODATA 2018","E_h/2",2026
+a0,Bohr radius,5.29177210903e-11,8.0e-21,m,MEASURED,"CODATA 2018","Derived from hbar, m_e, e, alpha",2026
+lambda_C_e,electron Compton wavelength,2.42631023867e-12,7.3e-23,m,MEASURED,"CODATA 2018","h/(m_e*c)",2026
+lambda_C_p,proton Compton wavelength,1.32140985539e-15,6.1e-26,m,MEASURED,"CODATA 2018","h/(m_p*c)",2026
+mu_B,Bohr magneton,9.2740100783e-24,2.8e-33,J/T,MEASURED,"CODATA 2018","e*hbar/(2*m_e)",2026
+mu_N,nuclear magneton,5.0507837461e-27,1.5e-36,J/T,MEASURED,"CODATA 2018","e*hbar/(2*m_p)",2026
+r_p,proton rms charge radius,8.4075e-16,6.4e-19,m,MEASURED,"CODATA 2022 (8.4075(64)e-16 m)","Hydrogen Lamb-shift spectroscopy + electron scattering (muonic hydrogen resolved the 'proton radius puzzle')",2026
+tau_n,neutron mean lifetime,879.4,0.6,s,MEASURED,"Particle Data Group 2024","Ultracold neutron bottle experiments + beam method; ~4 s discrepancy persists",2026
+AU,astronomical unit,149597870700,0,m,EXACT_DEFINED,"IAU 2012 Resolution B2","Defined as fixed value; was previously measured via radar/planetary ephemerides",2026
+parsec,parsec,3.085677581491367e16,0,m,EXACT_DEFINED,"IAU definition (648000/pi AU)","Defined via AU; measured historically by stellar parallax",2026
+light_year,light-year,9.4607304725808e15,0,m,EXACT_DEFINED,"Derived (c * Julian year)","c times Julian year 365.25 d; exact since c exact",2026
+yr,Julian year,31557600,0,s,EXACT_DEFINED,"IAU convention","365.25*86400 s; exact",2026
+GM_sun,solar gravitational parameter (nominal),1.3271244e20,0,m^3/s^2,EXACT_DEFINED,"IAU 2015 Resolution B3","Nominal value defined for ephemeris work; measured value agrees to ~1e-10",2026
+M_sun,solar mass,1.98847e30,4.4e25,kg,MEASURED,"IAU 2015 + CODATA G","GM_sun/G; inherits G's 2.2e-5 relative uncertainty",2026
+R_sun,solar radius (nominal),6.957e8,0,m,EXACT_DEFINED,"IAU 2015 Resolution B3","Nominal solar radius; photospheric values ~6.955-6.96e8 m",2026
+R_sun_phot,solar photospheric radius,6.957e8,2e5,m,MEASURED,"Allen's Astrophysical Quantities / IAU","Helioseismology + limb darkening + space-based irradiance",2026
+L_sun,solar luminosity (nominal),3.828e26,0,W,EXACT_DEFINED,"IAU 2015 Resolution B3","Nominal solar luminosity",2026
+L_sun_meas,solar luminosity,3.828e26,1.3e22,W,MEASURED,"Kopp & Lean 2011 / IAU","Total Solar Irradiance measurements (TIM/SORCE) x 4*pi*AU^2",2026
+T_eff_sun,solar effective temperature,5772,5,K,MEASURED,"Allen's Astrophysical Quantities (conventional reference)","L_sun/(4*pi*R_sun^2*sigma_SB) with nominal values gives 5772 K",2026
+M_V_sun,absolute visual magnitude of Sun,4.83,0.01,mag,MEASURED,"Allen's Astrophysical Quantities","Apparent magnitude +10.5 (m-M) distance modulus at 1 AU",2026
+GM_Mercury,gravitational parameter of Mercury,2.2032e13,2e4,m^3/s^2,MEASURED,"JPL DE440","Radio tracking of Mariner/MESSENGER + ephemeris fit",2026
+GM_Venus,gravitational parameter of Venus,3.2486e14,3e5,m^3/s^2,MEASURED,"JPL DE440","Pioneer/Venera/Magellan tracking + ephemeris fit",2026
+GM_Earth,gravitational parameter of Earth,3.986004418e14,4e5,m^3/s^2,MEASURED,"JPL DE440","Satellite laser ranging + LAGEOS + spacecraft tracking",2026
+GM_Moon,gravitational parameter of Moon,4.9028001e12,5e3,m^3/s^2,MEASURED,"JPL DE440","Lunar laser ranging (LLR) + GRAIL",2026
+GM_Mars,gravitational parameter of Mars,4.282837e13,4e4,m^3/s^2,MEASURED,"JPL DE440","Viking/MGS/MRO tracking + ephemeris fit",2026
+GM_Jupiter,gravitational parameter of Jupiter,1.26686534e17,1.3e8,m^3/s^2,MEASURED,"JPL DE440","Galileo/Cassini/Juno tracking + satellite orbits",2026
+GM_Saturn,gravitational parameter of Saturn,3.7931187e16,4e7,m^3/s^2,MEASURED,"JPL DE440","Cassini tracking + ring seismology",2026
+GM_Uranus,gravitational parameter of Uranus,5.793939e15,6e6,m^3/s^2,MEASURED,"JPL DE440","Voyager 2 + satellite ephemerides",2026
+GM_Neptune,gravitational parameter of Neptune,6.8351e15,7e6,m^3/s^2,MEASURED,"JPL DE440","Voyager 2 + Triton ephemerides",2026
+M_Mercury,mass of Mercury,3.3007e23,7.3e18,kg,MEASURED,"JPL DE440 + CODATA G","GM_Mercury/G; inherits G uncertainty",2026
+M_Venus,mass of Venus,4.8672e24,1.1e20,kg,MEASURED,"JPL DE440 + CODATA G","GM_Venus/G",2026
+M_Earth,mass of Earth,5.9724e24,1.3e20,kg,MEASURED,"JPL DE440 + CODATA G","GM_Earth/G",2026
+M_Moon,mass of Moon,7.3459e22,1.6e18,kg,MEASURED,"JPL DE440 + CODATA G","GM_Moon/G",2026
+M_Mars,mass of Mars,6.4165e23,1.4e19,kg,MEASURED,"JPL DE440 + CODATA G","GM_Mars/G",2026
+M_Jupiter,mass of Jupiter,1.8978e27,4.2e22,kg,MEASURED,"JPL DE440 + CODATA G","GM_Jupiter/G",2026
+M_Saturn,mass of Saturn,5.6833e26,1.3e22,kg,MEASURED,"JPL DE440 + CODATA G","GM_Saturn/G",2026
+M_Uranus,mass of Uranus,8.6812e25,1.9e21,kg,MEASURED,"JPL DE440 + CODATA G","GM_Uranus/G",2026
+M_Neptune,mass of Neptune,1.0241e26,2.3e21,kg,MEASURED,"JPL DE440 + CODATA G","GM_Neptune/G",2026
+R_Earth_eq,equatorial radius of Earth,6378137,0,m,EXACT_DEFINED,"WGS84 / IERS","Defined ellipsoid parameter; exact",2026
+R_Earth_mean,mean radius of Earth,6371008.8,0.1,m,EXACT_DEFINED,"IUGG mean radius convention","Volumetric mean radius; conventional exact value",2026
+R_Moon_mean,mean radius of Moon,1737400,5000,m,MEASURED,"IAU WGCCRE / Archinal et al. 2018","Lunar laser ranging + LOLA altimetry",2026
+R_Mars_mean,mean radius of Mars,3389500,5000,m,MEASURED,"IAU WGCCRE / Archinal et al. 2018","MGS MOLA + Mars Orbiter altimetry",2026
+R_Jupiter_mean,mean radius of Jupiter,69911000,100000,m,MEASURED,"IAU WGCCRE / Archinal et al. 2018","Galileo/Juno gravity + radio occultation",2026
+R_Saturn_mean,mean radius of Saturn,58232000,100000,m,MEASURED,"IAU WGCCRE / Archinal et al. 2018","Cassini radio occultation + gravity",2026
+H0_Planck,Hubble constant (Planck 2018 CMB),67.36,0.54,km/s/Mpc,MEASURED,"Planck Collaboration 2020 (A&A 641 A6)","CMB power spectra TT,TE,EE+lowE+lensing under flat LambdaCDM",2026
+H0_SH0ES,Hubble constant (local distance ladder),73.04,1.04,km/s/Mpc,MEASURED,"Riess et al. 2022 (ApJ 934 L7)","Cepheid-calibrated SN Ia distance ladder; ~5 sigma tension with Planck",2026
+Omega_m,matter density parameter (Planck 2018),0.3153,0.0073,1,MEASURED,"Planck Collaboration 2020","Derived from CMB acoustic peaks under LambdaCDM",2026
+Omega_Lambda,dark energy density parameter (Planck 2018),0.6847,0.0073,1,MEASURED,"Planck Collaboration 2020","Derived from flatness + Omega_m",2026
+Omega_b,baryon density parameter (Planck 2018),0.0493,0.0003,1,MEASURED,"Planck Collaboration 2020","From Omega_b h^2=0.02237 and h=0.6736",2026
+Omega_c,CDM density parameter (Planck 2018),0.2644,0.0054,1,MEASURED,"Planck Collaboration 2020","From Omega_c h^2=0.1200 and h=0.6736",2026
+sigma8,amplitude of matter fluctuations (Planck 2018),0.8111,0.0060,1,MEASURED,"Planck Collaboration 2020","CMB lensing + primary anisotropies",2026
+n_s,scalar spectral index (Planck 2018),0.9649,0.0042,1,MEASURED,"Planck Collaboration 2020","Tilt of primordial power spectrum",2026
+t0,age of Universe (Planck 2018),13.797,0.023,Gyr,MEASURED,"Planck Collaboration 2020","Derived parameter from flat LambdaCDM fit",2026
+T_CMB,CMB temperature,2.72548,0.00057,K,MEASURED,"Fixsen 2009 (ApJ 707 916); Planck 2018","FIRAS CMB spectrum blackbody fit; most precise blackbody spectrum ever measured",2026
+rho_c_0,critical density today,8.53e-27,1.4e-28,kg/m^3,MEASURED,"Derived: 3*H0^2/(8*pi*G)","Planck 2018 H0=67.36 km/s/Mpc and CODATA G",2026

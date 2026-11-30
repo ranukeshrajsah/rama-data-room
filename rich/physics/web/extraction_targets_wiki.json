@@ -1,0 +1,26 @@
+{
+  "record_id": "PHYS-WEB-EXTRACT-003",
+  "record_type": "web.extraction_target",
+  "source_url_fixture": "web/wiki_double_slit_raw.html",
+  "clean_version": "web/wiki_double_slit_clean.md",
+  "page_title": "Double-slit experiment",
+  "site_notice_expected": true,
+  "boilerplate_to_remove": [
+    "site notice banner",
+    "contents/TOC list",
+    "categories footer",
+    "footer links and powered-by icons",
+    "MediaWiki scripts and stylesheets"
+  ],
+  "expected_sections": ["What happens", "Why it matters", "History", "References"],
+  "expected_quantities": [
+    {"name": "fringe_spacing_formula", "value": "Dy = lambda*L/d"},
+    {"name": "young_year", "value": "1801"},
+    {"name": "davisson_germer_year", "value": "1927"},
+    {"name": "fullerene_year", "value": "2012"},
+    {"name": "fullerene_atoms", "value": "60 carbon atoms"}
+  ],
+  "references_expected": 3,
+  "entities_expected": ["Thomas Young", "Davisson", "Germer", "de Broglie", "Arndt", "fullerene C60"],
+  "related_records": ["PHYS-ART-OPTICS-001", "PHYS-ART-QM-001", "PHYS-DS-LINE-002"]
+}

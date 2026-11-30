@@ -1,0 +1,389 @@
+id	type	label	domain_ref	file_ref	status
+CMP-000001	CMP	sulfuric acid (H2SO4)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000002	CMP	nitric acid (HNO3)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000003	CMP	hydrochloric acid (HCl)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000004	CMP	hydrofluoric acid (HF)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000005	CMP	hydrobromic acid (HBr)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000006	CMP	hydroiodic acid (HI)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000007	CMP	perchloric acid (HClO4)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000008	CMP	nitrous acid (HNO2)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000009	CMP	sulfurous acid (H2SO3)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000010	CMP	carbonic acid (H2CO3)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000011	CMP	silicic acid (H2SiO3)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000012	CMP	boric acid (H3BO3)	D066	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000013	CMP	hydrocyanic acid (HCN)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000014	CMP	thiocyanic acid (HSCN)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000015	CMP	hydrogen sulfide (H2S)	D044	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000016	CMP	sulfur trioxide (SO3)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000017	CMP	sodium hydroxide (NaOH)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000018	CMP	potassium hydroxide (KOH)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000019	CMP	calcium hydroxide (Ca(OH)2)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000020	CMP	magnesium hydroxide (Mg(OH)2)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000021	CMP	aluminum hydroxide (Al(OH)3)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000022	CMP	ammonia (NH3)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000023	CMP	barium hydroxide (Ba(OH)2)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000024	CMP	zinc hydroxide (Zn(OH)2)	D011	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000025	CMP	water (H2O)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000026	CMP	hydrogen peroxide (H2O2)	D030	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000027	CMP	sodium chloride (NaCl)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000028	CMP	potassium chloride (KCl)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000029	CMP	lithium chloride (LiCl)	D073	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000030	CMP	sodium iodide (NaI)	D085	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000031	CMP	potassium iodide (KI)	D085	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000032	CMP	silver nitrate (AgNO3)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000033	CMP	silver chloride (AgCl)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000034	CMP	sodium carbonate (Na2CO3)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000035	CMP	sodium bicarbonate (NaHCO3)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000036	CMP	potassium carbonate (K2CO3)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000037	CMP	calcium carbonate (CaCO3)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000038	CMP	magnesium carbonate (MgCO3)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000039	CMP	sodium sulfate (Na2SO4)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000040	CMP	potassium sulfate (K2SO4)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000041	CMP	copper(II) sulfate pentahydrate (CuSO4·5H2O)	D014	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000042	CMP	iron(II) sulfate heptahydrate (FeSO4·7H2O)	D014	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000043	CMP	iron(III) chloride (FeCl3)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000044	CMP	zinc sulfate heptahydrate (ZnSO4·7H2O)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000045	CMP	nickel(II) sulfate hexahydrate (NiSO4·6H2O)	D014	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000046	CMP	cobalt(II) chloride hexahydrate (CoCl2·6H2O)	D014	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000047	CMP	aluminium sulfate (Al2(SO4)3)	D080	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000048	CMP	copper(II) chloride (CuCl2)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000049	CMP	trisodium phosphate (Na3PO4)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000050	CMP	disodium hydrogen phosphate & monosodium dihydrogen phosphate (Na2HPO4)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000051	CMP	sodium tetraborate decahydrate (Na2B4O7·10H2O)	D066	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000052	CMP	sodium nitrate (NaNO3)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000053	CMP	potassium nitrate (KNO3)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000054	CMP	sodium nitrite (NaNO2)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000055	CMP	ammonium chloride (NH4Cl)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000056	CMP	ammonium nitrate (NH4NO3)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000057	CMP	ammonium sulfate ((NH4)2SO4)	D076	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000058	CMP	potassium permanganate (KMnO4)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000059	CMP	potassium dichromate (K2Cr2O7)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000060	CMP	potassium chromate (K2CrO4)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000061	CMP	sodium hypochlorite (NaOCl)	D080	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000062	CMP	calcium hypochlorite (Ca(OCl)2)	D080	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000063	CMP	sodium chlorate (NaClO3)	D093	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000064	CMP	potassium chlorate (KClO3)	D093	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000065	CMP	sodium thiosulfate pentahydrate (Na2S2O3·5H2O)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000066	CMP	sodium sulfide (Na2S)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000067	CMP	barium sulfate (BaSO4)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000068	CMP	calcium sulfate dihydrate (CaSO4·2H2O)	D039	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000069	CMP	lead(II) nitrate (Pb(NO3)2)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000070	CMP	lead(II) chloride (PbCl2)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000071	CMP	sodium peroxide (Na2O2)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_a.md	archive
+CMP-000072	CMP	silicon dioxide (SiO2)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000073	CMP	aluminium oxide (Al2O3)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000074	CMP	titanium dioxide (TiO2)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000075	CMP	iron(III) oxide (Fe2O3)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000076	CMP	iron(II,III) oxide (Fe3O4)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000077	CMP	zinc oxide (ZnO)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000078	CMP	copper(II) oxide (CuO)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000079	CMP	lead(II) oxide (PbO)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000080	CMP	lead(IV) oxide (PbO2)	D028	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000081	CMP	tin(IV) oxide (SnO2)	D015	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000082	CMP	manganese(IV) oxide (MnO2)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000083	CMP	chromium(III) oxide (Cr2O3)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000084	CMP	vanadium(V) oxide (V2O5)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000085	CMP	cerium(IV) oxide (CeO2)	D068	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000086	CMP	zirconium dioxide (ZrO2)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000087	CMP	tungsten trioxide (WO3)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000088	CMP	molybdenum trioxide (MoO3)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000089	CMP	mercury(II) oxide (HgO)	D085	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000090	CMP	silver(I) oxide (Ag2O)	D040	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000091	CMP	osmium tetroxide (OsO4)	D020	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000092	CMP	calcium oxide (CaO)	D039	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000093	CMP	magnesium oxide (MgO)	D039	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000094	CMP	barium oxide (BaO)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000095	CMP	calcium fluoride (CaF2)	D066	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000096	CMP	sodium hexafluoroaluminate (Na3AlF6)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000097	CMP	potassium aluminium sulfate dodecahydrate (KAl(SO4)2·12H2O)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000098	CMP	calcium phosphate (Ca5(PO4)3OH)	D039	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000099	CMP	silicon carbide (SiC)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000100	CMP	boron nitride (BN)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000101	CMP	titanium nitride (TiN)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000102	CMP	aluminium nitride (AlN)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000103	CMP	tungsten carbide (WC)	D038	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000104	CMP	hydrogen (H2)	D073	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000105	CMP	oxygen (O2)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000106	CMP	nitrogen (N2)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000107	CMP	chlorine (Cl2)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000108	CMP	ozone (O3)	D043	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000109	CMP	carbon monoxide (CO)	D085	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000110	CMP	carbon dioxide (CO2)	D001	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000111	CMP	nitric oxide (NO)	D043	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000112	CMP	nitrogen dioxide (NO2)	D043	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000113	CMP	sulfur dioxide (SO2)	D043	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000114	CMP	sulfur (S8)	D066	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000115	CMP	white phosphorus (P4)	D093	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000116	CMP	iodine (I2)	D014	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000117	CMP	potassium hexacyanoferrate(II) trihydrate (K4[Fe(CN)6]·3H2O)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000118	CMP	potassium hexacyanoferrate(III) (K3[Fe(CN)6])	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000119	CMP	cis-diamminedichloroplatinum(II) (PtCl2N2H6)	D033	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000120	CMP	trans-diamminedichloroplatinum(II) (PtCl2N2H6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000121	CMP	hexaamminecobalt(III) chloride (CoCl3N6H18)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000122	CMP	chloropentaamminecobalt(III) chloride (CoCl3N5H15)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000123	CMP	tris(ethylenediamine)cobalt(III) chloride (CoCl3N6H24)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000124	CMP	tris(1,10-phenanthroline)iron(II) (FeC36H24N6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000125	CMP	tetraamminecopper(II) sulfate monohydrate (CuH12N4O5S)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000126	CMP	copper(II) sulfate pentahydrate (CuSO4·5H2O)	-	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000127	CMP	iron(II) sulfate heptahydrate (FeSO4·7H2O)	-	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000128	CMP	hexaaquachromium(III) chloride (CrCl3H12O6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000129	CMP	hexaamminechromium(III) chloride (CrCl3N6H18)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000130	CMP	tetrachlorocuprate(II) salts (CuCl42⁻)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000131	CMP	tetracyanonickelate(II) (NiC4N42⁻)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000132	CMP	hexacyanocobaltate(III) (CoC6N63⁻)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000133	CMP	potassium tetracyanonickelate(II) (K2NiC4N4)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000134	CMP	potassium tetrachloroplatinate(II) (K2PtCl4)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000135	CMP	potassium hexachloroplatinate(IV) (K2PtCl6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000136	CMP	ammonium tetrathiocyanatodiamminechromate(III) (CrC4H16N7S4)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000137	CMP	potassium tris(oxalato)ferrate(III) trihydrate (K3FeC6O15·3H2O)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000138	CMP	dicyanoaurate(I) (AuC2N2−)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000139	CMP	tetraiodomercurate(II) (HgI42⁻)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000140	CMP	tetraamminezinc(II) (ZnN4H122⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000141	CMP	disodium ethylenediaminetetraacetate dihydrate (C10H14N2Na2O8·2H2O)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000142	CMP	calcium disodium ethylenediaminetetraacetate dihydrate (CaC10H12N2Na2O8·2H2O)	D034	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000143	CMP	2,3-dimercaptopropanol (C3H8OS2)	D034	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000144	CMP	meso-2,3-dimercaptosuccinic acid (C4H6O4S2)	D034	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000145	CMP	tris(2,2'-bipyridyl)ruthenium(II) chloride (RuC30H24Cl2N6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000146	CMP	hexaaquacobalt(II) chloride (CoCl2H12O6)	-	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000147	CMP	tris(ethylenediamine)nickel(II) chloride (NiCl2C6H16N6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000148	CMP	tris(acetylacetonato)iron(III) (FeC15H21O6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000149	CMP	bis(acetylacetonato)copper(II) (CuC10H14O4)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000150	CMP	[Cu(EDTA)]2− complex (CuC10H12N2O82⁻)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000151	CMP	hexaaquairon(III) (FeH12O63⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000152	CMP	diamminesilver(I) (AgN2H6+)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000153	CMP	bis(glycinato)copper(II) monohydrate (CuC4H8N2O5)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000154	CMP	tetraammineplatinum(II) tetrachloroplatinate(II) (Pt2Cl4N4H12)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000155	CMP	sodium nitroprusside dihydrate (Na2FeC5N6O·2H2O)	D034	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000156	CMP	sodium hexanitritocobaltate(III) (Na3CoN12O12)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000157	CMP	hexammine nickel(II) chloride (NiCl2N6H18)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000158	CMP	potassium tetrachloropalladate(II) (K2PdCl4)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000159	CMP	palladium(II) chloride (PdCl2)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000160	CMP	tetrachloroaurate(III) (AuCl4−)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000161	CMP	cis-diamminebis(thiourea)platinum(II) chloride (PtCl2N4S2H12)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000162	CMP	potassium trioxalatochromate(III) trihydrate (K3CrC6O12·3H2O)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000163	CMP	tetraammineplatinum(II) chloride (PtCl2H12N4)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000164	CMP	tetrakis(pyridine)copper(II) salts (CuN4C20H202⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000165	CMP	potassium trioxalatoaluminate(III) trihydrate (K3AlC6O12·3H2O)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000166	CMP	ethylenediamineplatinum(II) chloride (PtCl2C4H16N4)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000167	CMP	hexaaquazinc(II) (ZnH12O62⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000168	CMP	tris(2,2'-bipyridine)iron(II) (FeC30H24N62⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000169	CMP	bis(ethylenediamine)copper(II) (CuC4H16N42⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000170	CMP	tetraaquadichlorochromium(III) chloride (CrCl3H8O4)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000171	CMP	potassium trioxalatocobaltate(III) trihydrate (K3CoC6O12·3H2O)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000172	CMP	ammonium hexanitratocerate(IV) (CeN12H8O24)	D021	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000173	CMP	ammonium tetrachloroplatinate(II) (PtCl4N2H8)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000174	CMP	tris(acetylacetonato)chromium(III) (CrC15H21O6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000175	CMP	tris(acetylacetonato)cobalt(III) (CoC15H21O6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000176	CMP	tris(2,2'-bipyridine)cobalt(III) salts (CoC30H24N63⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000177	CMP	tris(ethylenediamine)iron(II) chloride (FeCl2C6H16N6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000178	CMP	tris(2,2'-bipyridine)nickel(II) salts (NiC30H24N62⁺)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000179	CMP	tris(acetylacetonato)manganese(III) (MnC15H21O6)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000180	CMP	ammonium hexachloroplatinate(IV) (PtCl6N2H8)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000181	CMP	ferrocene (C10H10Fe)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000182	CMP	nickelocene (C10H10Ni)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000183	CMP	chromocene (C10H10Cr)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000184	CMP	cobaltocene (C10H10Co)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000185	CMP	methylmagnesium bromide (CH3MgBr)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000186	CMP	phenylmagnesium bromide (C6H5MgBr)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000187	CMP	vinylmagnesium bromide (C2H3MgBr)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000188	CMP	n-butyllithium (C4H9Li)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000189	CMP	tert-butyllithium (C4H9Li)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000190	CMP	methyllithium (CH3Li)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000191	CMP	lithium dimethylcuprate (C2H6CuLi)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000192	CMP	trimethylaluminium (C3H9Al)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000193	CMP	dimethylzinc (C2H6Zn)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000194	CMP	nickel tetracarbonyl (C4NiO4)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000195	CMP	iron pentacarbonyl (C5FeO5)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000196	CMP	chromium hexacarbonyl (C6CrO6)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000197	CMP	dicobalt octacarbonyl (C8Co2O8)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000198	CMP	dimanganese decacarbonyl (C10Mn2O10)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000199	CMP	molybdenum hexacarbonyl (C6MoO6)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000200	CMP	tungsten hexacarbonyl (C6O6W)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000201	CMP	chlorotris(triphenylphosphine)rhodium(I) (C54H45ClP3Rh)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000202	CMP	trans-chlorocarbonylbis(triphenylphosphine)iridium(I) (C37H30ClIrOP2)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000203	CMP	benzylidenechlorobis(tricyclohexylphosphine)ruthenium(II) (C43H65Cl2P2Ru)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000204	CMP	Ziegler–Natta catalyst (TiCl4·Al(C2H5)3 (heterogeneous mixture))	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000205	CMP	zirconocene dichloride (C10H10Cl2Zr)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000206	CMP	titanocene dichloride (C10H10Cl2Ti)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000207	CMP	cyclopentadienyl iron dicarbonyl iodide (C7H5FeIO2)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000208	CMP	tetramethyltin (C4H12Sn)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000209	CMP	tetrakis(triphenylphosphine)palladium(0) (C72H60P4Pd)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000210	CMP	palladium(II) acetate (C4H6O4Pd)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000211	CMP	chloroplatinic acid hexahydrate (H2PtCl6·6H2O)	D012	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000212	CMP	titanium tetrachloride (TiCl4)	D036	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-000213	CMP	methylaluminoxane ((CH3AlO)n)	D013	03_COMPOUND_ARCHIVE/compounds_inorganic_b.md	archive
+CMP-O001	CMP	Water (H2O)	D001	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O002	CMP	Ethanol (C2H6O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O003	CMP	Methanol (CH4O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O004	CMP	Isopropanol (C3H8O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O005	CMP	Acetone (C3H6O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O006	CMP	Acetonitrile (C2H3N)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O007	CMP	Dichloromethane (CH2Cl2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O008	CMP	Chloroform (CHCl3)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O009	CMP	Diethyl ether (C4H10O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O010	CMP	Tetrahydrofuran (C4H8O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O011	CMP	Ethyl acetate (C4H8O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O012	CMP	Toluene (C7H8)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O013	CMP	Benzene (C6H6)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O014	CMP	Xylenes (isomer mixture) (C8H10)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O015	CMP	Cyclohexane (C6H12)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O016	CMP	n-Hexane (C6H14)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O017	CMP	Dimethylformamide (C3H7NO)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O018	CMP	Dimethyl sulfoxide (C2H6OS)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O019	CMP	N,N-Dimethylacetamide (C4H9NO)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O020	CMP	Pyridine (C5H5N)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O021	CMP	4-Dimethylaminopyridine (C7H10N2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O022	CMP	1,4-Dioxane (C4H8O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O023	CMP	1-Butanol (C4H10O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O024	CMP	tert-Butanol (C4H10O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O025	CMP	Glycerol (C3H8O3)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O026	CMP	Formic acid (CH2O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O027	CMP	Acetic acid (C2H4O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O028	CMP	Carbon tetrachloride (CCl4)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O029	CMP	Trichloroethylene (C2HCl3)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O030	CMP	Nitromethane (CH3NO2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O031	CMP	Ethylene glycol (C2H6O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O032	CMP	Propylene glycol (C3H8O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O033	CMP	N-Methyl-2-pyrrolidone (C5H9NO)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O034	CMP	Dimethyl carbonate (C3H6O3)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O035	CMP	Ethylene (C2H4)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O036	CMP	Propylene (C3H6)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O037	CMP	1,3-Butadiene (C4H6)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O038	CMP	Styrene (C8H8)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O039	CMP	Isoprene (C5H8)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O040	CMP	Vinyl chloride (C2H3Cl)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O041	CMP	Vinyl acetate (C4H6O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O042	CMP	Acrylonitrile (C3H3N)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O043	CMP	Methyl methacrylate (C5H8O2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O044	CMP	ε-Caprolactam (C6H11NO)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O045	CMP	Terephthalic acid (C8H6O4)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O046	CMP	Dimethyl terephthalate (C10H10O4)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O047	CMP	Adipic acid (C6H10O4)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O048	CMP	Hexamethylenediamine (C6H16N2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O049	CMP	Ethylene oxide (C2H4O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O050	CMP	Propylene oxide (C3H6O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O051	CMP	Phenol (C6H6O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O052	CMP	Aniline (C6H7N)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O053	CMP	Acetaldehyde (C2H4O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O054	CMP	Acetic anhydride (C4H6O3)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O055	CMP	Ammonia (H3N)	D001	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O056	CMP	Urea (CH4N2O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O057	CMP	Formaldehyde (CH2O)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O058	CMP	Adiponitrile (C6H8N2)	D016	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O059	CMP	Nylon-6 ((C6H11NO)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O060	CMP	Polyethylene ((C2H4)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O061	CMP	Polypropylene ((C3H6)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O062	CMP	Poly(ethylene terephthalate) ((C10H8O4)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O063	CMP	Polystyrene ((C8H8)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O064	CMP	Poly(vinyl chloride) ((C2H3Cl)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O065	CMP	Poly(methyl methacrylate) ((C5H8O2)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O066	CMP	Polytetrafluoroethylene ((C2F4)ₙ)	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O067	CMP	Polyurethane (Variable (–[NH–CO–O–R–O–CO–NH–R']ₙ–))	D037	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O068	CMP	Aspirin (C9H8O4)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O069	CMP	Paracetamol (C8H9NO2)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O070	CMP	Ibuprofen (C13H18O2)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O071	CMP	Caffeine (C8H10N4O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O072	CMP	Nicotine (C10H14N2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O073	CMP	Codeine (C18H21NO3)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O074	CMP	Morphine (C17H19NO3)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O075	CMP	Atropine (C17H23NO3)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O076	CMP	Epinephrine (C9H13NO3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O077	CMP	Norepinephrine (C8H11NO3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O078	CMP	Dopamine (C8H11NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O079	CMP	Serotonin (C10H12N2O)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O080	CMP	Histamine (C5H9N3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O081	CMP	Diazepam (C16H13ClN2O)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O082	CMP	Lorazepam (C15H10Cl2N2O2)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O083	CMP	Lidocaine (C14H22N2O)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O084	CMP	Penicillin G (C16H18N2O5S)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O085	CMP	Amoxicillin (C16H19N3O5S)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O086	CMP	Tetracycline (C22H24N2O8)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O087	CMP	Erythromycin (C37H67NO13)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O088	CMP	Ciprofloxacin (C17H18FN3O3)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O089	CMP	Metformin (C4H11N5)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O090	CMP	Warfarin (C19H16O4)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O091	CMP	Digoxin (C41H64O14)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O092	CMP	Furosemide (C12H11ClN2O5S)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O093	CMP	Prednisone (C21H26O5)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O094	CMP	Levothyroxine (C15H11I4NO4)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O095	CMP	Atenolol (C14H22N2O3)	D028	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O096	CMP	Propranolol (C16H21NO2)	D028	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O097	CMP	Omeprazole (C17H19N3O3S)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O098	CMP	Allopurinol (C5H4N4O)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O099	CMP	Cetirizine (C21H25ClN2O3)	D033	03_COMPOUND_ARCHIVE/compounds_organic_bio_a.md	archive
+CMP-O100	CMP	D-Glucose (C6H12O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O101	CMP	D-Fructose (C6H12O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O102	CMP	Sucrose (C12H22O11)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O103	CMP	Lactose (C12H22O11)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O104	CMP	Maltose (C12H22O11)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O105	CMP	D-Ribose (C5H10O5)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O106	CMP	D-2-Deoxyribose (C5H10O4)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O107	CMP	D-Galactose (C6H12O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O108	CMP	D-Mannose (C6H12O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O109	CMP	D-Xylose (C5H10O5)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O110	CMP	Starch ((C6H10O5)ₙ)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O111	CMP	Cellulose ((C6H10O5)ₙ)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O112	CMP	Chitin ((C8H13NO5)ₙ)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O113	CMP	Cholesterol (C27H46O)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O114	CMP	Oleic acid (C18H34O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O115	CMP	Palmitic acid (C16H32O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O116	CMP	Stearic acid (C18H36O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O117	CMP	Linoleic acid (C18H32O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O118	CMP	Triolein (C57H104O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O119	CMP	Phosphatidylcholine (Variable)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O120	CMP	Adenine (C5H5N5)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O121	CMP	Guanine (C5H5N5O)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O122	CMP	Cytosine (C4H5N3O)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O123	CMP	Thymine (C5H6N2O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O124	CMP	Uracil (C4H4N2O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O125	CMP	Adenosine (C10H13N5O4)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O126	CMP	Guanosine (C10H13N5O5)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O127	CMP	Cytidine (C9H13N3O5)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O128	CMP	Uridine (C9H12N2O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O129	CMP	Thymidine (C10H14N2O5)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O130	CMP	Adenosine monophosphate (C10H14N5O7P)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O131	CMP	Adenosine diphosphate (C10H15N5O10P2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O132	CMP	Adenosine triphosphate (C10H16N5O13P3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O133	CMP	Guanosine triphosphate (C10H16N5O14P3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O134	CMP	Uridine triphosphate (C9H15N2O15P3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O135	CMP	Cytidine triphosphate (C9H16N3O14P3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O136	CMP	Glycine (C2H5NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O137	CMP	L-Alanine (C3H7NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O138	CMP	L-Valine (C5H11NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O139	CMP	L-Leucine (C6H13NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O140	CMP	L-Isoleucine (C6H13NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O141	CMP	L-Serine (C3H7NO3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O142	CMP	L-Threonine (C4H9NO3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O143	CMP	L-Cysteine (C3H7NO2S)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O144	CMP	L-Methionine (C5H11NO2S)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O145	CMP	L-Proline (C5H9NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O146	CMP	L-Phenylalanine (C9H11NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O147	CMP	L-Tyrosine (C9H11NO3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O148	CMP	L-Tryptophan (C11H12N2O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O149	CMP	L-Histidine (C6H9N3O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O150	CMP	L-Lysine (C6H14N2O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O151	CMP	L-Arginine (C6H14N4O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O152	CMP	L-Aspartic acid (C4H7NO4)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O153	CMP	L-Glutamic acid (C5H9NO4)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O154	CMP	L-Asparagine (C4H8N2O3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O155	CMP	L-Glutamine (C5H10N2O3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O156	CMP	Ascorbic acid (C6H8O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O157	CMP	Retinol (C20H30O)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O158	CMP	α-Tocopherol (C29H50O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O159	CMP	Thiamine (C12H17ClN4OS (thiamine HCl))	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O160	CMP	Riboflavin (C17H20N4O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O161	CMP	Nicotinamide (C6H6N2O)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O162	CMP	Pyridoxine (C8H11NO3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O163	CMP	Folic acid (C19H19N7O6)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O164	CMP	Cobalamin (C63H88CoN14O14P (cyanocobalamin))	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O165	CMP	NAD⁺ (C21H27N7O14P2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O166	CMP	NADH (C21H29N7O14P2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O167	CMP	Lactic acid (C3H6O3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O168	CMP	Citric acid (C6H8O7)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O169	CMP	Pyruvic acid (C3H4O3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O170	CMP	L-DOPA (C9H11NO4)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O171	CMP	GABA (C4H9NO2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O172	CMP	Glutathione (C10H17N3O6S)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O173	CMP	Creatine (C4H9N3O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O174	CMP	Melatonin (C13H16N2O2)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive
+CMP-O175	CMP	Uric acid (C5H4N4O3)	D031	03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md	archive

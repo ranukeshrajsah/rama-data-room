@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340">
+  <rect width="640" height="340" fill="white"/>
+  <text x="20" y="28" font-family="Helvetica" font-size="16" fill="#222">Dielectric slab waveguide modes (schematic)</text>
+  <g font-family="Helvetica" font-size="12" fill="#222">
+    <!-- slab -->
+    <rect x="120" y="120" width="400" height="100" fill="#eaf2ff" stroke="#3355aa" stroke-width="2"/>
+    <text x="500" y="175" font-size="12" fill="#3355aa">core n1</text>
+    <text x="20" y="60" font-size="12" fill="#555">cladding n2 &lt; n1</text>
+    <!-- TE0 mode -->
+    <path d="M130,170 C200,150 280,150 350,170 C420,190 480,190 530,170" fill="none" stroke="#c33" stroke-width="2"/>
+    <text x="540" y="140" fill="#c33">TE0</text>
+    <!-- TE1 mode -->
+    <path d="M130,170 C180,120 240,120 290,170 C340,220 400,220 450,170 C480,140 510,140 530,170" fill="none" stroke="#2d7a2d" stroke-width="2"/>
+    <text x="540" y="120" fill="#2d7a2d">TE1</text>
+    <!-- evanescent tails -->
+    <path d="M130,170 C130,90 200,90 290,170" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+    <path d="M530,170 C530,250 460,250 370,170" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="140" y="100" fill="#777">evanescent decay in cladding</text>
+  </g>
+</svg>

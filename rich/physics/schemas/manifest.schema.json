@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "manifest.schema.json",
+  "title": "Corpus manifest (manifest.json)",
+  "type": "object",
+  "required": ["corpus", "version", "generated", "files"],
+  "properties": {
+    "corpus": {"type": "string"},
+    "version": {"type": "string"},
+    "generated": {"type": "string", "format": "date"},
+    "marker_conventions": {"type": "object"},
+    "citation_anchor_syntax": {"type": "string"},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "record_id", "kind"],
+        "properties": {
+          "path": {"type": "string"},
+          "record_id": {"type": "string"},
+          "kind": {"type": "string"},
+          "title": {"type": "string"},
+          "features_tested": {"type": "array", "items": {"type": "string"}},
+          "record_refs": {"type": "array", "items": {"type": "string"}},
+          "schema": {"type": "string"}
+        }
+      }
+    }
+  }
+}

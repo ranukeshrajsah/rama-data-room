@@ -1,0 +1,26 @@
+epoch_name,cosmic_age_years,redshift_z,temperature_K,dominant_component,key_process,evidence_status,confidence
+Earliest modeled epochs,<1e-43,unknown,>1e32,unknown,quantum gravity era,SPECULATIVE,low
+Planck-era boundary,~1e-43,unknown,~1e32,unknown,breakdown of classical GR,THEORETICALLY DERIVED,low
+Cosmic inflation,~1e-36 to 1e-32,~1e28 (model),~1e27 to 1e22,inflaton vacuum energy,exponential expansion and quantum fluctuation amplification,STRONGLY SUPPORTED INCOMPLETE,medium-high
+Reheating,~1e-32 to 1e-25,~1e25,~1e15 (model),decaying inflaton,particle production and thermalization,THEORETICALLY DERIVED,low
+Particle production,~1e-6 to 1,~1e12 to 1e10,>1e12,relativistic Standard Model plasma,sequential freeze-outs; QCD confinement; neutrino decoupling,MULTI-OBSERVATION SUPPORTED,high
+Baryogenesis,~1e-6 to 1,~1e12,~1e12 to 1e10,relativistic plasma,asymmetry generation (Sakharov conditions),SPECULATIVE (asymmetry observed; mechanism unknown),low
+Primordial nucleosynthesis,1 to 180,~1e10 to 1e9,1e10 to 1e9,radiation plus trace baryons,n/p freeze-out and light-element synthesis,MULTI-OBSERVATION SUPPORTED (Li-7 problem CONTESTED),high
+Formation of light elements,180 to 1200,~1e9,7e8 to 3e8,radiation; fixed H/He composition,completion of BBN; e+e- annihilation,MULTI-OBSERVATION SUPPORTED,high
+Recombination,~3.8e5,~1100,~3000,neutral atoms forming; matter dominated,proton-electron recombination via two-photon channel,MULTI-OBSERVATION SUPPORTED,high
+CMB formation,~3.8e5,~1089,~3000 (emission); 2.7255 today,photons decoupled; blackbody radiation,last Thomson scattering; anisotropy imprint,MULTI-OBSERVATION SUPPORTED,high
+Dark ages,~4e5 to 4e8,~1100 to 20,3000 to ~60,cold dark matter halos; no luminous sources,first halo collapse; H2 cooling,STRONGLY SUPPORTED INCOMPLETE,medium
+First stars Population III,~1e8 to 4e8,~30 to 15,~60 to 40 (CMB); gas ~1e2-1e4,metal-free gas in ~1e5-1e6 Msun halos,H2-cooled collapse; massive metal-free stars,PRELIMINARY (no direct detection),low-medium
+First galaxies,~1.5e8 to 5e8,~25 to 10,~55 to 30,assembling dark matter halos; enriched gas,halo mergers; first Pop II star formation,PRELIMINARY (JWST z>10 candidates),medium
+Cosmic reionization,~4e8 to 1e9,~15 to 6,~45 to 20,ionized IGM; galaxy/AGN sources,hydrogen then helium reionization,MULTI-OBSERVATION SUPPORTED,medium-high
+Galaxy assembly,~4e8 to 4e9,~10 to 1,~30 to 5,star-forming disks in growing halos,hierarchical merging; disk formation; cosmic noon star formation,DIRECTLY OBSERVED,high
+Large-scale structure growth,~4e8 to 1.38e10,~20 to 0,varies,gravitationally amplified perturbations; cosmic web,structure growth; BAO standard ruler,DIRECTLY OBSERVED,high
+Galaxy clusters,~1e9 to 1.38e10,~5 to 0,varies,10^14-10^15 Msun halos; hot ICM,cluster collapse; virialization; X-ray/SZ emission,DIRECTLY OBSERVED,high
+Chemical enrichment,~4e8 to 1.38e10,~10 to 0,varies,enriched ISM and IGM,stellar yields; supernova and AGB enrichment,DIRECTLY OBSERVED,high
+Cosmic web evolution,~4e8 to 1.38e10,~20 to 0,varies,matter flowing along filaments to nodes,web formation; void expansion; topology,DIRECTLY OBSERVED,high
+Milky Way formation,~1e10 to 1.38e10,~high to 0,varies,MW halo and disk; satellite accretion,hierarchical assembly; disk growth; mergers,DIRECTLY OBSERVED,high
+Solar System formation,~9.2e9 ago (t=9.2e9),~0.43,~10-100 (nebula),protosolar nebula; dust and gas,planetesimal formation; giant planet accretion,DIRECTLY OBSERVED (meteorites; ALMA disks),high
+Earth emergence,~9.8e9 to 1e10 ago (t=9.8e9-1e10),~0.4 to 0.3,varies,terrestrial planet; magma ocean then crust,giant impact Moon formation; crustal solidification,DIRECTLY OBSERVED,high
+Planetary environment evolution,~1e10 to 1.38e10 ago-present,~0.3 to 0,~4 (CMB) to present,atmosphere-ocean-biosphere system,outgassing; carbonate-silicate thermostat; oxygenation,DIRECTLY OBSERVED (Earth); PRELIMINARY (exoplanets),high
+Present cosmic expansion,~1.38e10,0,2.7255,matter + dark energy; Lambda-dominated,accelerated expansion; Hubble tension CONTESTED,DIRECTLY OBSERVED,high
+Possible future histories,>1.38e10,<0 (future),varies,depends on dark energy physics,eternal expansion; phantom rip; crunch; vacuum decay; heat death,SPECULATIVE/THEORETICALLY DERIVED,low

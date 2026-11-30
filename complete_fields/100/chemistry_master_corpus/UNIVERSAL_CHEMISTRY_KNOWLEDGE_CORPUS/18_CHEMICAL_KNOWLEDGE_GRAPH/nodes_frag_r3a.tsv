@@ -1,0 +1,284 @@
+id	type	label	domain_ref	file_ref	status
+CMP-000351	CMP	Diethylene glycol (DEG)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000352	CMP	Triethylene glycol (TEG)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000353	CMP	Dipropylene glycol (DPG)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000354	CMP	1,3-Butanediol	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000355	CMP	Neopentyl glycol (NPG)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000356	CMP	Trimethylolpropane (TMP)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000357	CMP	Pentaerythritol (PET)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000358	CMP	Sorbitol (D-glucitol)	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000359	CMP	Mannitol	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000360	CMP	Xylitol	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000361	CMP	Erythritol	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000362	CMP	Maltitol	D077	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000363	CMP	Isomalt	D077	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000364	CMP	Polydextrose	D077	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000365	CMP	Butyl acetate	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000366	CMP	Isobutyl acetate	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000367	CMP	Ethyl lactate	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000368	CMP	Methyl ethyl ketone (MEK)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000369	CMP	Methyl isobutyl ketone (MIBK)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000370	CMP	Cyclohexanone	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000371	CMP	Diacetone alcohol	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000372	CMP	1-Propanol (n-propanol)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000373	CMP	sec-Butanol (2-butanol)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000374	CMP	Isoamyl alcohol (3-methyl-1-butanol)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000375	CMP	Benzyl alcohol	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000376	CMP	2-Butoxyethanol (ethylene glycol monobutyl ether)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000377	CMP	Di-n-butyl phthalate (DBP)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000378	CMP	Diisobutyl phthalate (DIBP)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000379	CMP	Benzyl butyl phthalate (BBP)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000380	CMP	Diisononyl phthalate (DINP)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000381	CMP	Diisodecyl phthalate (DIDP)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000382	CMP	Bis(2-ethylhexyl) terephthalate (DOTP/DOTP)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000383	CMP	Tris(2-ethylhexyl) trimellitate (TOTM)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000384	CMP	Tricresyl phosphate (TCP)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000385	CMP	Tris(1,3-dichloro-2-propyl) phosphate (TDCPP)	D085	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000386	CMP	Tris(2,3-dibromopropyl) phosphate (TDBPP)	D085	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000387	CMP	Bis(2-ethylhexyl) adipate (DEHA)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000388	CMP	Tri-n-butyl phosphate (TBP)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000389	CMP	Tri-n-octyl phosphate (TOP)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000390	CMP	Decabromodiphenyl ethane (DBDPE)	D085	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000391	CMP	Sodium tripolyphosphate (STPP)	D044	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000392	CMP	Sodium pyrophosphate (TSPP)	D044	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000393	CMP	Sodium polyacrylate (superabsorbent polymer)	D037	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000394	CMP	Zeolite A (4A)	D015	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000395	CMP	Calcium stearate	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000396	CMP	Magnesium stearate	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000397	CMP	Zinc stearate	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000398	CMP	Glycerol monostearate (GMS)	D077	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000399	CMP	Guar gum	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000400	CMP	Xanthan gum	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000401	CMP	Locust bean gum (carob gum)	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000402	CMP	Sodium carboxymethylcellulose (Na-CMC)	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000403	CMP	Hydroxyethylcellulose (HEC)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000404	CMP	Hydroxypropyl methylcellulose (HPMC)	D034	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000405	CMP	Methylcellulose (MC)	D077	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000406	CMP	Acacia gum (gum arabic)	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000407	CMP	β-Cyclodextrin	D031	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000408	CMP	Polysorbate 80 (Tween 80)	D034	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000409	CMP	Acrylamide	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000410	CMP	2-Chloro-1,3-butadiene (chloroprene)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000411	CMP	Bisphenol A (BPA)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000412	CMP	Hexamethylene diisocyanate (HDI)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000413	CMP	Toluene diisocyanate (TDI)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000414	CMP	Methylene diphenyl diisocyanate (MDI)	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000415	CMP	R-454B (refrigerant blend)	D040	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000416	CMP	R-513A (refrigerant blend)	D040	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000417	CMP	R-1233zd(E) (HFO-1233zd)	D040	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000418	CMP	R-1336mzz(Z) (HFO-1336mzz)	D040	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000419	CMP	n-Pentane	D016	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000420	CMP	R-23 (trifluoromethane)	D040	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000421	CMP	R-115 (chloropentafluoroethane)	D040	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000422	CMP	Bentonite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000423	CMP	Attapulgite (palygorskite)	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000424	CMP	Sepiolite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000425	CMP	Vermiculite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000426	CMP	Topaz	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000427	CMP	Beryl	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000428	CMP	Spodumene	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000429	CMP	Rutile	D015	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-000430	CMP	Cassiterite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_2.md	archive
+CMP-O334	CMP	Carvedilol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O335	CMP	Bisoprolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O336	CMP	Nebivolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O337	CMP	Sotalol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O338	CMP	Timolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O339	CMP	Nadolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O340	CMP	Acebutolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O341	CMP	Betaxolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O342	CMP	Esmolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O343	CMP	Labetalol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O344	CMP	Valsartan	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O345	CMP	Irbesartan	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O346	CMP	Olmesartan	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O347	CMP	Candesartan	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O348	CMP	Telmisartan	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O349	CMP	Benazepril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O350	CMP	Ramipril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O351	CMP	Perindopril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O352	CMP	Captopril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O353	CMP	Enalapril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O354	CMP	Trandolapril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O355	CMP	Bumetanide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O356	CMP	Torsemide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O357	CMP	Ethacrynic acid	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O358	CMP	Eplerenone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O359	CMP	Amiloride	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O360	CMP	Triamterene	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O361	CMP	Chlorthalidone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O362	CMP	Isosorbide mononitrate	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O363	CMP	Isosorbide dinitrate	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O364	CMP	Prasugrel	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O365	CMP	Ticagrelor	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O366	CMP	Dabigatran etexilate	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O367	CMP	Rivaroxaban	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O368	CMP	Apixaban	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O369	CMP	Edoxaban	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O370	CMP	Enoxaparin sodium (descriptive class record)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O371	CMP	Fondaparinux sodium (descriptive class record)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O372	CMP	Bivalirudin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O373	CMP	Eptifibatide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O374	CMP	Alteplase (descriptive biologic record)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O375	CMP	Streptokinase (descriptive biologic record)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O376	CMP	Amiodarone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O377	CMP	Dofetilide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O378	CMP	Dronedarone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O379	CMP	Flecainide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O380	CMP	Mexiletine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O381	CMP	Procainamide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O382	CMP	Quinidine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O383	CMP	Ibutilide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O384	CMP	Ranolazine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O385	CMP	Ivabradine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O386	CMP	Milrinone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O387	CMP	Levosimendan	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O388	CMP	Digoxin immune fab (descriptive biologic record)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O389	CMP	Sacubitril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O390	CMP	Omecamtiv mecarbil	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O391	CMP	Dobutamine	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O392	CMP	Phenylephrine	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O393	CMP	Fludrocortisone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O394	CMP	Methylprednisolone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O395	CMP	Prednisolone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O396	CMP	Dexamethasone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O397	CMP	Budesonide	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O398	CMP	Fluticasone propionate	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O399	CMP	Phenobarbital	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O400	CMP	Primidone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O401	CMP	Zonisamide	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O402	CMP	Lacosamide	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O403	CMP	Alprazolam	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O404	CMP	Zolpidem	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O405	CMP	Bupropion	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O406	CMP	Escitalopram	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O407	CMP	Trazodone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O408	CMP	Desvenlafaxine	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O409	CMP	Atomoxetine	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O410	CMP	Guanfacine	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O411	CMP	Diltiazem	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O412	CMP	Verapamil	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+CMP-O413	CMP	Nifedipine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md	archive
+RXN-000254	RXN	Mitsunobu reaction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000255	RXN	Tsuji–Trost allylic substitution	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000256	RXN	Stork enamine alkylation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000257	RXN	Strecker amino-acid synthesis	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000258	RXN	Wolff–Kishner reduction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000259	RXN	Clemmensen reduction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000260	RXN	Nef reaction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000261	RXN	Conia–ene reaction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000262	RXN	Umpolung: thiazolium-catalyzed benzoin condensation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000263	RXN	Pummerer rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000264	RXN	Benzilic acid rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000265	RXN	Benzidine rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000266	RXN	Fries rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000267	RXN	Aromatic Claisen rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000268	RXN	Stevens rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000269	RXN	Sommelet–Hauser rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000270	RXN	[2,3]-Wittig rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000271	RXN	Bamford–Stevens reaction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000272	RXN	Shapiro reaction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000273	RXN	Chugaev elimination	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000274	RXN	Barton–McCombie deoxygenation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000275	RXN	Barton decarboxylation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000276	RXN	McMurry coupling	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000277	RXN	Lombardo methylenation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000278	RXN	Tebbe methylenation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000279	RXN	Petasis olefination	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000280	RXN	Corey–Fuchs homologation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000281	RXN	Seyferth–Gilbert homologation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000282	RXN	Ohira–Bestmann homologation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000283	RXN	Julia–Lythgoe olefination (original)	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000284	RXN	Hetero-Cope rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000285	RXN	Amino-Claisen rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000286	RXN	Intramolecular Diels–Alder (IMDA)	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000287	RXN	Transannular Diels–Alder	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000288	RXN	Overman rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000289	RXN	Hosomi–Sakurai allylation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000290	RXN	Nozaki–Hiyama–Kishi coupling	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000291	RXN	Kharasch–Sosnovsky allylic oxidation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000292	RXN	Vilsmeier–Haack formylation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000293	RXN	Reimer–Tiemann reaction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000294	RXN	Wacker oxidation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000295	RXN	Ullmann biaryl coupling	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000296	RXN	Meerwein–Ponndorf–Verley reduction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000297	RXN	Oppenauer oxidation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000298	RXN	Dakin oxidation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000299	RXN	Ethenolysis (ethene cross-metathesis)	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000300	RXN	Self-metathesis	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000301	RXN	Degenerate metathesis	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000302	RXN	Z-selective olefin metathesis	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000303	RXN	Ring-closing enyne metathesis (RCEYM)	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000304	RXN	Tiffeneau–Demjanov ring expansion	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000305	RXN	Semipinacol skeletal rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000306	RXN	Wagner–Meerwein hydride shift	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000307	RXN	Wagner–Meerwein alkyl/aryl shift (skeletal rearrangement)	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000308	RXN	Nametkin rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000309	RXN	Eschenmoser–Tanabe fragmentation	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000310	RXN	Wharton reaction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000311	RXN	Corey–Winter olefin synthesis	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000312	RXN	Rosenmund reduction	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+RXN-000313	RXN	Mislow–Evans rearrangement	D016	04_REACTION_ARCHIVE/reactions_round3.md	archive
+MECH-000120	MECH	Michael addition (conjugate addition) mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000121	MECH	Mannich reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000122	MECH	Henry reaction (nitroaldol) mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000123	MECH	Knoevenagel condensation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000124	MECH	Perkin reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000125	MECH	Stobbe condensation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000126	MECH	Darzens glycidic ester condensation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000127	MECH	Reformatsky reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000128	MECH	Passerini reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000129	MECH	Ugi reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000130	MECH	Biginelli reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000131	MECH	Hantzsch pyridine synthesis mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000132	MECH	Fischer indole synthesis mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000133	MECH	Pictet–Spengler reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000134	MECH	Bischler–Napieralski reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000135	MECH	Robinson annulation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000136	MECH	Feist–Benary reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000137	MECH	Staudinger ligation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000138	MECH	CuAAC / Huisgen cycloaddition mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000139	MECH	Hetero-Diels–Alder mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000140	MECH	Ene reaction variants mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000141	MECH	Ireland–Claisen rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000142	MECH	Eschenmoser–Claisen rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000143	MECH	Johnson–Claisen rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000144	MECH	Carroll rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000145	MECH	Nazarov cyclization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000146	MECH	Ramberg–Backlund reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000147	MECH	Barton decarboxylation variants mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000148	MECH	Hunsdiecker reaction variants mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000149	MECH	Wacker oxidation mechanism detail	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000150	MECH	Hydrocyanation mechanism detail	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000151	MECH	Hydroformylation mechanism detail	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000152	MECH	Monsanto carbonylation mechanism detail	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000153	MECH	Reppe chemistry / vinylation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000154	MECH	Alkene isomerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000155	MECH	Ring-opening metathesis polymerization (ROMP) detail	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000156	MECH	Nitroxide-mediated polymerization (NMP) mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000157	MECH	Atom transfer radical addition (ATRA/ATRC) mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000158	MECH	Chain-growth condensation polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000159	MECH	Thiol–ene / thiol–yne click mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000160	MECH	Photoredox catalysis variants mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000161	MECH	Energy transfer mechanism variants	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000162	MECH	Photosensitized reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000163	MECH	Norrish reaction variants mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000164	MECH	Paternò–Büchi reaction variants mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000165	MECH	Di-π-methane rearrangement variants mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named.md	archive
+MECH-000166	MECH	Horner–Wadsworth–Emmons (HWE) olefination mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000167	MECH	Peterson olefination mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000168	MECH	Takai–Utimoto olefination mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000169	MECH	Julia–Kocienski olefination mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000170	MECH	Sandmeyer reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000171	MECH	Baeyer–Villiger oxidation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000172	MECH	Cannizzaro reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000173	MECH	Haloform reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000174	MECH	Alcohol oxidation family mechanism (chromium, Swern, Dess–Martin, TEMPO/TPAP)	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000175	MECH	Hydride reduction family mechanism (NaBH4, LiAlH4, NaBH3CN, DIBAL, boranes)	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000176	MECH	Catalytic hydrogenation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000177	MECH	Asymmetric hydrogenation mechanism (Knowles–Noyori; Rh/DIPAMP, Ru/BINAP, Noyori transfer)	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000178	MECH	Sharpless asymmetric dihydroxylation (AD) mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000179	MECH	Free-radical polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000180	MECH	Cationic polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000181	MECH	Step-growth condensation polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive
+MECH-000182	MECH	Borane reagent family mechanism (BH3·THF hydroboration, carbonyl reduction, oxidation workups)	D027	05_MECHANISM_ARCHIVE/mechanisms_named_2.md	archive

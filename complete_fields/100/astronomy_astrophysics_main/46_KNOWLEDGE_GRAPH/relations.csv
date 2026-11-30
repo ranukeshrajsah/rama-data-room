@@ -1,0 +1,350 @@
+subject_id,predicate,object_id,confidence,evidence_status,source,notes
+STAR-SUN,emits,PART-NEUTRINO,0.99,EXPERIMENTALLY ESTABLISHED,SNO Collaboration 2002 PRL 89,011301; Super-Kamiokande; solar pp-chain and CNO neutrino fluxes measured
+STAR-SUN,composed_of,ELEM-HYDROGEN,0.98,MULTI-OBSERVATION SUPPORTED,Asplund et al. 2009 ARA&A 47,481; dominant element by mass approx. 75%
+STAR-SUN,orbits,GAL-MILKY-WAY,0.95,MULTI-OBSERVATION SUPPORTED,Bland-Hawthorn & Gerhard 2016 ARA&A 54,529; approx. 8.15 kpc from Galactic center; orbital period ~230 Myr
+PLT-EARTH,orbits,STAR-SUN,1.0,DIRECTLY OBSERVED,Kepler's laws / Gaia astrometry,semi-major axis 1 AU
+GAL-MILKY-WAY,contains,BH-SGR-A-STAR,0.95,OBSERVATIONALLY INFERRED,GRAVITY 2020 A&A 636,L5; EHT 2022 ApJL 930; L12; Sgr A* at Galactic center
+GAL-MILKY-WAY,contains,NEB-ORION,0.95,DIRECTLY OBSERVED,SIMBAD; O'Dell 2001 ARA&A 39,99; Orion arm star-forming region
+GAL-MILKY-WAY,contains,NEB-CRAB,0.95,DIRECTLY OBSERVED,Green SNR catalogue; Trimble 1973,Crab SNR in Perseus arm direction
+GAL-MILKY-WAY,contains,STAR-TRAPPIST-1,0.95,MULTI-OBSERVATION SUPPORTED,Gaia DR3 parallax,approx. 12 pc distance
+GAL-ANDROMEDA,merges_with,GAL-MILKY-WAY,0.7,PRELIMINARY,Cox & Loeb 2008 MNRAS 386,461; predicted merger in ~4-5 Gyr based on proper motions; timing model-dependent
+GAL-M87,contains,BH-M87-STAR,0.9,OBSERVATIONALLY INFERRED,EHT Collaboration 2019 ApJL 875,L1; central SMBH inferred from shadow+stellar dynamics
+NEB-CRAB,contains,STAR-CRAB-PULSAR,0.99,MULTI-OBSERVATION SUPPORTED,ATNF Pulsar Catalogue; Green SNR cat.,pulsar wind nebula powered by Crab Pulsar
+STAR-CRAB-PULSAR,formed_from,MODEL-CORE-COLLAPSE-SUPERNOVA,0.9,THEORETICALLY DERIVED,Burrows & Vartanyan 2021 Nature 589,29; progenitor of SN 1054
+STAR-CRAB-PULSAR,discovered_by,PPL-JOCELYN-BELL-BURNELL,0.9,MULTI-OBSERVATION SUPPORTED,Hewish et al. 1968 Nature 217,709; Bell Burnell 1977 Vulcan; pulsar discovered 1967; LGM-1 signal identified by Bell Burnell
+BH-SGR-A-STAR,orbits,GAL-MILKY-WAY,0.8,OBSERVATIONALLY INFERRED,Reid & Brunthaler 2004 ApJ 616,872; stationary at Galactic center; stellar orbits measured by GRAVITY
+BH-M87-STAR,observed_by,INST-EHT,0.95,DIRECTLY OBSERVED,EHT Collaboration 2019 ApJL 875,L1; first shadow image from April 2017 data
+PHEN-GW170817,observed_by,INST-LIGO,0.99,DIRECTLY OBSERVED,LIGO/Virgo Collaboration 2017 PRL 119,161101; also detected by Virgo
+PHEN-GW170817,predicted_by,PPL-EINSTEIN,0.85,THEORETICALLY DERIVED,Einstein 1916 Sitzungsber. Preuss. Akad. Wiss. 688,gravitational waves predicted 1916; first direct detection 2015/2017
+PHEN-GW170817,produces,ISO-IRON-56,0.5,PRELIMINARY,Tanvir et al. 2017 ApJL 848,L27; Smartt et al. 2017 Nature 551; 75; kilonova r-process yields include heavy elements near iron peak; Sr directly detected; full yields model-dependent
+PHEN-DARK-MATTER,explained_by,MODEL-LAMBDA-CDM,0.9,STRONGLY SUPPORTED INCOMPLETE,Planck 2020 A&A 641,A6; Omega_cdm approx. 0.266 required by CMB+BAO+SNe
+PHEN-DARK-ENERGY,explained_by,MODEL-LAMBDA-CDM,0.9,STRONGLY SUPPORTED INCOMPLETE,Perlmutter et al. 1999 ApJ 517,565; accelerating expansion requires Omega_Lambda approx. 0.7
+PHEN-DARK-ENERGY,challenges,PROB-HUBBLE-TENSION,0.6,CONTESTED,Di Valentino et al. 2021 CQG 38,153001; tension may indicate early dark energy or systematics; unresolved
+MODEL-LAMBDA-CDM,contains,CP-H0,0.95,STRONGLY SUPPORTED INCOMPLETE,Planck Collaboration 2020 A&A 641,A6; H0 is a derived/fit parameter of the model
+CP-H0,challenges,PROB-HUBBLE-TENSION,0.9,CONTESTED,Riess et al. 2022 ApJL 934,L7; early-vs-late universe H0 discrepancy
+PHEN-DARK-MATTER,supports,PROB-DARK-MATTER-NATURE,0.95,STRONGLY SUPPORTED INCOMPLETE,Rubin & Ford 1970 ApJ 159,379; gravitational evidence motivates particle candidates
+HYP-PRIMORDIAL-BLACK-HOLES,challenges,PROB-DARK-MATTER-NATURE,0.4,PRELIMINARY,Carr & Kuhnel 2020 ARA&A 58,227; PBH dark matter largely constrained; partial windows remain
+EQ-FRIEDMANN,explained_by,MODEL-LAMBDA-CDM,0.9,THEORETICALLY DERIVED,standard FLRW cosmology,governing equation of expansion in the concordance model
+LAW-HUBBLE-LAW,derived_from,DISC-EXPANDING-UNIVERSE,0.9,MULTI-OBSERVATION SUPPORTED,Hubble 1929 PNAS 15,168; empirical law codified from recession observations
+DISC-EXPANDING-UNIVERSE,observed_by,PPL-HUBBLE,0.7,MULTI-OBSERVATION SUPPORTED,Hubble 1929 PNAS 15,168; building on Slipher redshifts; see Nussbaumer & Bieri 2009 for precedence debate
+DISC-PULSARS-1967,discovered_by,PPL-JOCELYN-BELL-BURNELL,0.95,DIRECTLY OBSERVED,Hewish et al. 1968 Nature 217,709; Bell Burnell identified periodic 'scruff' signal 1967
+DISC-PULSARS-1967,predicted_by,MODEL-CORE-COLLAPSE-SUPERNOVA,0.7,THEORETICALLY DERIVED,Baade & Zwicky 1934 PNAS 20,254; neutron stars predicted 1934; pulsars discovered 1967
+PLT-51-PEG-B,orbits,STAR-51-PEG,0.95,DIRECTLY OBSERVED,Mayor & Queloz 1995 Nature 378,355; P=4.23 d hot Jupiter; RV detection
+PLT-51-PEG-B,discovered_by,DISC-EXOPLANET-51PEG-B,0.95,DIRECTLY OBSERVED,Mayor & Queloz 1995,
+STAR-BETELGEUSE,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,Gaia DR3,Orion association member
+NEB-ORION,contains,STAR-THETA-ORI-C,0.9,DIRECTLY OBSERVED,O'Dell 2001 ARA&A 39,99; Trapezium cluster ionizes the nebula
+INST-LIGO,located_within,OBS-LIGO-HANFORD,0.95,DIRECTLY OBSERVED,LIGO Laboratory,Hanford detector is one of two LIGO sites
+MIS-GAIA,produces,DATA-GAIA-DR3,0.99,DIRECTLY OBSERVED,Gaia Collaboration 2023 A&A 674,A1; DR3 published 2022-06-13
+DATA-GAIA-DR3,measured_by,MIS-GAIA,0.99,DIRECTLY OBSERVED,Gaia Collaboration 2023 A&A 674,A1
+DATA-GAIA-DR3,derived_from,MIS-GAIA,0.99,DIRECTLY OBSERVED,Gaia Collaboration 2023,
+MIS-PARKER-SOLAR-PROBE,orbits,STAR-SUN,0.98,DIRECTLY OBSERVED,NASA PSP documentation,heliocentric elliptical orbit; closest approach ~9.86 Rsun
+MIS-PARKER-SOLAR-PROBE,interacts_with,STAR-SUN,0.95,MULTI-OBSERVATION SUPPORTED,Fox et al. 2016 SSR 204,7; in-situ sampling of solar wind and corona
+PHEN-CMB,formed_from,MODEL-INFLATION,0.6,STRONGLY SUPPORTED INCOMPLETE,Planck 2020 A&A 641,A1; Guth 1981; inflation provides initial conditions; quantum fluctuations seed anisotropies
+PHEN-CMB,supports,MODEL-INFLATION,0.75,STRONGLY SUPPORTED INCOMPLETE,Planck 2020 A&A 641,A10; nearly scale-invariant spectrum consistent with slow-roll inflation
+ELEM-HYDROGEN,produces,PHEN-CMB,0.9,MULTI-OBSERVATION SUPPORTED,cosmological recombination theory,recombination at z~1089 released CMB photons
+PPL-VERA-RUBIN,supports,PHEN-DARK-MATTER,0.9,DIRECTLY OBSERVED,Rubin & Ford 1970 ApJ 159,379; flat rotation curves evidence
+PHEN-GW170817,associated_with,PHEN-DARK-ENERGY,0.1,SPECULATIVE,Abbott et al. 2017 ApJL 848,L12; GW170817 enabled one standard-siren H0 measurement; single event constrains dark energy only weakly
+PLT-JUPITER,orbits,STAR-SUN,0.98,OBSERVATIONALLY INFERRED,JPL ephemerides,P=11.86 yr
+PLT-SATURN,orbits,STAR-SUN,0.98,OBSERVATIONALLY INFERRED,JPL ephemerides,P=29.4 yr
+INST-HST,orbits,PLT-EARTH,1.0,DIRECTLY OBSERVED,STScI documentation,low Earth orbit ~540 km altitude
+PLT-MERCURY,orbits,STAR-SUN,0.98,DIRECTLY OBSERVED,JPL ephemerides,P=88 d
+PLT-VENUS,orbits,STAR-SUN,0.98,DIRECTLY OBSERVED,JPL ephemerides,P=225 d
+PLT-MARS,orbits,STAR-SUN,0.98,DIRECTLY OBSERVED,JPL ephemerides,P=1.88 yr
+PLT-URANUS,orbits,STAR-SUN,0.98,DIRECTLY OBSERVED,JPL ephemerides,P=84 yr
+PLT-NEPTUNE,orbits,STAR-SUN,0.98,DIRECTLY OBSERVED,JPL ephemerides,P=165 yr
+PLT-PLUTO,orbits,STAR-SUN,0.95,DIRECTLY OBSERVED,JPL ephemerides,P=248 yr; eccentric inclined orbit
+MOON-LUNA,orbits,PLT-EARTH,1.0,DIRECTLY OBSERVED,lunar laser ranging; Apollo,P=27.3 d; receding 3.8 cm/yr
+MOON-IO,orbits,PLT-JUPITER,1.0,DIRECTLY OBSERVED,Galileo/Juno astrometry,P=1.77 d
+MOON-EUROPA,orbits,PLT-JUPITER,1.0,DIRECTLY OBSERVED,Galileo/Juno astrometry,P=3.55 d; Laplace resonance with Io/Ganymede
+MOON-GANYMEDE,orbits,PLT-JUPITER,1.0,DIRECTLY OBSERVED,Galileo/Juno astrometry,P=7.15 d
+MOON-CALLISTO,orbits,PLT-JUPITER,1.0,DIRECTLY OBSERVED,Galileo/Juno astrometry,P=16.7 d
+MOON-TITAN,orbits,PLT-SATURN,1.0,DIRECTLY OBSERVED,Cassini astrometry,P=15.9 d
+MOON-ENCELADUS,orbits,PLT-SATURN,1.0,DIRECTLY OBSERVED,Cassini astrometry,P=1.37 d
+MOON-TRITON,orbits,PLT-NEPTUNE,0.98,DIRECTLY OBSERVED,Voyager 2; ground astrometry,retrograde orbit; likely captured KBO
+MOON-PHOBOS,orbits,PLT-MARS,1.0,DIRECTLY OBSERVED,Mars orbiter imaging,P=7.65 h
+MOON-DEIMOS,orbits,PLT-MARS,1.0,DIRECTLY OBSERVED,Mars orbiter imaging,P=30.3 h
+MOON-MIRANDA,orbits,PLT-URANUS,0.98,DIRECTLY OBSERVED,Voyager 2; ground astrometry,P=1.41 d
+MOON-CHARON,orbits,PLT-PLUTO,0.98,DIRECTLY OBSERVED,New Horizons; mutual events,P=6.39 d; barycenter outside Pluto
+MOON-DIMORPHOS,orbits,AST-DIDYMOS,0.95,DIRECTLY OBSERVED,DART/DART-derived orbit; pre-impact P=11.92 h,post-impact P ~11.4 h
+PLT-TRAPPIST-1-E,orbits,STAR-TRAPPIST-1,0.9,MULTI-OBSERVATION SUPPORTED,"Gillon et al. 2017 Nature 542, 456; Agol et al. 2021 PSJ 2, 1",P=6.10 d transit
+PLT-KEPLER-186F,observed_by,MIS-KEPLER,0.95,DIRECTLY OBSERVED,"Quintana et al. 2014 Science 344, 277",transit detection; host Kepler-186 M dwarf not in graph
+PLT-PROXIMA-B,orbits,STAR-PROXIMA-CENTAURI,0.9,MULTI-OBSERVATION SUPPORTED,"Anglada-Escudé et al. 2016 Nature 536, 437",P=11.2 d; RV+activity confirmation debated
+PLT-PSRB1257-B,discovered_by,DISC-PULSAR-PLANETS-1992,0.95,DIRECTLY OBSERVED,"Wolszczan & Frail 1992 Nature 355, 145",first exoplanets; host pulsar PSR B1257+12 not in graph
+PLT-TRAPPIST-1-E,discovered_by,DISC-TRAPPIST-1-PLANETS-2017,0.9,DIRECTLY OBSERVED,"Gillon et al. 2017 Nature 542, 456",one of seven transiting planets
+STAR-ALPHA-CENTAURI-A,orbits,STAR-ALPHA-CENTAURI-B,0.9,MULTI-OBSERVATION SUPPORTED,"Pourbaix et al. 2016 MNRAS 456, 1633",binary pair; ~80 yr period; both orbit barycenter
+STAR-PROXIMA-CENTAURI,orbits,STAR-ALPHA-CENTAURI-A,0.7,STRONGLY SUPPORTED INCOMPLETE,"Kervella et al. 2017 A&A 600, A127",hierarchical triple; bound to AB barycenter; period ~550 kyr
+STAR-SIRIUS,orbits,STAR-SIRIUS-B,0.95,MULTI-OBSERVATION SUPPORTED,"Bond et al. 2017 ApJ 840, 70",binary; ~50 yr period; both orbit barycenter
+STAR-SIRIUS,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,2.6 pc; Local Bubble
+STAR-VEGA,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,7.7 pc
+STAR-ALPHA-CENTAURI-A,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,1.34 pc
+STAR-PROXIMA-CENTAURI,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,1.30 pc
+STAR-ARCTURUS,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,11.3 pc; thick-disk/halo kinematics
+STAR-ANTARES,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Scorpius OB association
+STAR-RIGEL,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Orion association
+STAR-DENEB,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Cyg OB7
+STAR-POLLUX,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Gemini
+STAR-ALDEBARAN,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Taurus
+STAR-CAPELLA,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Auriga
+STAR-SPICA,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Virgo
+STAR-REGULUS,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Leo
+STAR-FOMALHAUT,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Piscis Austrinus
+STAR-ALTAIR,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Aquila
+STAR-POLARIS,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Ursa Minor
+STAR-BARNARDS-STAR,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Ophiuchus
+STAR-TAU-CETI,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Cetus
+STAR-EPSSILON-ERIDANI,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Eridanus
+STAR-MU-CEPHEI,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Cepheus
+STAR-VY-CANIS-MAJORIS,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,CMa
+STAR-ETA-CARINAE,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,Carina; Trumpler 16
+STAR-SIRIUS-B,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,SIMBAD,companion of Sirius
+STAR-VELA-PULSAR,located_within,GAL-MILKY-WAY,0.95,MULTI-OBSERVATION SUPPORTED,ATNF; Fermi 3FGL,approx. 287 pc
+STAR-GEMINGA,located_within,GAL-MILKY-WAY,0.95,MULTI-OBSERVATION SUPPORTED,ATNF; Caraveo et al. 1996,approx. 250 pc
+STAR-DOUBLE-PULSAR,located_within,GAL-MILKY-WAY,0.95,MULTI-OBSERVATION SUPPORTED,"Kramer et al. 2006 Science 314, 97",approx. 1.15 kpc
+STAR-PSR-J0437-4715,located_within,GAL-MILKY-WAY,0.95,MULTI-OBSERVATION SUPPORTED,ATNF,approx. 157 pc
+STAR-MAGNETAR-SGR-1806-20,located_within,GAL-MILKY-WAY,0.9,OBSERVATIONALLY INFERRED,ATNF; distance estimates vary,approx. 8-9 kpc
+STAR-VELA-PULSAR,formed_from,MODEL-CORE-COLLAPSE-SUPERNOVA,0.9,THEORETICALLY DERIVED,standard pulsar formation,remnant of Vela supernova ~11 kyr ago
+STAR-GEMINGA,formed_from,MODEL-CORE-COLLAPSE-SUPERNOVA,0.85,THEORETICALLY DERIVED,standard pulsar formation,middle-aged pulsar; possible association with Geminga SNR
+STAR-DOUBLE-PULSAR,formed_from,MODEL-CORE-COLLAPSE-SUPERNOVA,0.9,THEORETICALLY DERIVED,Burgay et al. 2003,two neutron stars from massive binary
+STAR-MAGNETAR-SGR-1806-20,formed_from,MODEL-CORE-COLLAPSE-SUPERNOVA,0.85,THEORETICALLY DERIVED,magnetar formation models,"very massive progenitor, rapid rotation"
+STAR-VY-CANIS-MAJORIS,associated_with,MODEL-CORE-COLLAPSE-SUPERNOVA,0.5,PRELIMINARY,"O'Gorman et al. 2020 A&A 638, A65",candidate future SN progenitor
+STAR-MU-CEPHEI,associated_with,MODEL-CORE-COLLAPSE-SUPERNOVA,0.5,PRELIMINARY,Levesque et al. 2005,candidate future SN progenitor
+STAR-RIGEL,associated_with,MODEL-CORE-COLLAPSE-SUPERNOVA,0.4,PRELIMINARY,standard massive-star evolution,blue supergiant; possible SN progenitor
+STAR-ETA-CARINAE,associated_with,MODEL-CORE-COLLAPSE-SUPERNOVA,0.6,STRONGLY SUPPORTED INCOMPLETE,"Smith 2006 ARA&A 44, 57",very massive binary; candidate future SN/GRB progenitor
+CS-LOCAL-GROUP,contains,GAL-MILKY-WAY,0.99,MULTI-OBSERVATION SUPPORTED,"McConnachie 2012 AJ 144, 4",
+CS-LOCAL-GROUP,contains,GAL-ANDROMEDA,0.99,MULTI-OBSERVATION SUPPORTED,McConnachie 2012,
+CS-LOCAL-GROUP,contains,GAL-M33,0.99,MULTI-OBSERVATION SUPPORTED,McConnachie 2012,
+CS-LOCAL-GROUP,contains,GAL-LMC,0.99,MULTI-OBSERVATION SUPPORTED,McConnachie 2012,
+CS-LOCAL-GROUP,contains,GAL-SMC,0.99,MULTI-OBSERVATION SUPPORTED,McConnachie 2012,
+CS-LANIACKEA,contains,CS-LOCAL-GROUP,0.85,MULTI-OBSERVATION SUPPORTED,"Tully et al. 2014 Nature 513, 71",Local Group inside Laniakea filament complex
+GAL-SAGITTARIUS-DWARF,orbits,GAL-MILKY-WAY,0.9,MULTI-OBSERVATION SUPPORTED,Ibata et al. 1994; Majewski et al. 2003,tidally disrupting dwarf spheroidal
+CS-VIRGO-CLUSTER,contains,GAL-M87,0.95,MULTI-OBSERVATION SUPPORTED,Virgo Cluster catalogues,M87 dominant galaxy
+CS-VIRGO-CLUSTER,contains,GAL-SOMBRERO-M104,0.9,MULTI-OBSERVATION SUPPORTED,Virgo Cluster membership,member near cluster southern extension
+GAL-SOMBRERO-M104,located_within,CS-VIRGO-CLUSTER,0.85,MULTI-OBSERVATION SUPPORTED,Virgo Cluster catalogue,"same membership relation, spatial form"
+CS-BULLET-CLUSTER,supports,PHEN-DARK-MATTER,0.85,MULTI-OBSERVATION SUPPORTED,"Clowe et al. 2006 ApJ 648, L109",mass centroid (lensing) offset from X-ray gas -> DM evidence
+CS-GREAT-ATTRACTOR,gravitationally_influences,CS-LOCAL-GROUP,0.7,STRONGLY SUPPORTED INCOMPLETE,Lynden-Bell et al. 1988,bulk flow toward GA; partly behind MW dust
+NEB-CARINA,contains,STAR-ETA-CARINAE,0.9,DIRECTLY OBSERVED,Smith & Brooks 2008; SIMBAD,Eta Car powers the nebula
+NEB-CRAB,formed_from,PHEN-SN1054,0.95,MULTI-OBSERVATION SUPPORTED,Trimble 1973; Green SNR catalogue,SNR of 1054 event
+NEB-CRAB,observed_by,OBS-CHANDRA-XRAY,0.9,DIRECTLY OBSERVED,"Chandra archive; Weisskopf et al. 2000 ApJ 536, L81",Crab extensively studied in X-rays
+PHEN-SN1006,observed_by,OBS-CHANDRA-XRAY,0.9,DIRECTLY OBSERVED,Chandra observations of SN1006,thermal+nonthermal X-ray rims
+PHEN-SN1054,located_within,GAL-MILKY-WAY,0.95,MULTI-OBSERVATION SUPPORTED,Chinese/Japanese records; SNR association,historical guest star
+PHEN-SN1054,produces,STAR-CRAB-PULSAR,0.9,MULTI-OBSERVATION SUPPORTED,Trimble 1973; ATNF,SN left neutron star/pulsar
+PHEN-SN1006,located_within,GAL-MILKY-WAY,0.95,DIRECTLY OBSERVED,SNR distance ~2.2 kpc,G347.3-00.5
+PHEN-SN1572,located_within,GAL-MILKY-WAY,0.95,DIRECTLY OBSERVED,Tycho SNR studies,Cassiopeia
+PHEN-SN1572,associated_with,PPL-TYCHO-BRAHE,0.9,DIRECTLY OBSERVED,Tycho 1573 De nova stella,he observed and published the 'new star'
+PHEN-SN1604,located_within,GAL-MILKY-WAY,0.9,OBSERVATIONALLY INFERRED,Kepler SN remnant studies,Ophiuchus; distance uncertain
+PHEN-SN1885S,located_within,GAL-ANDROMEDA,0.95,DIRECTLY OBSERVED,de Vaucouleurs & Corwin 1985,S Andromedae; remnant G004.5+67.7
+PHEN-SN1987A,located_within,GAL-LMC,0.99,DIRECTLY OBSERVED,SN 1987A in LMC,51.4 kpc
+PHEN-SN1987A,produces,PART-NEUTRINO,0.95,EXPERIMENTALLY ESTABLISHED,"Hirata et al. 1987 PRL 58, 1490; Bionta et al. 1987",~19 neutrinos detected before optical peak
+PHEN-FRB,associated_with,DISC-FRB-2007,0.9,MULTI-OBSERVATION SUPPORTED,"Lorimer et al. 2007 Science 318, 777",first detected event FRB 010724
+PHEN-SOLAR-FLARE,produces,PART-ELECTRON,0.5,PRELIMINARY,flare particle acceleration studies,accelerates electrons to relativistic energies
+PHEN-COSMIC-RAYS,discovered_by,PPL-VICTOR-HESS,0.9,EXPERIMENTALLY ESTABLISHED,"Hess 1912 Phys Z 13, 1084",balloon flights showed altitude-dependent radiation
+PHEN-GRAVITATIONAL-LENSING,predicted_by,PPL-EINSTEIN,0.85,THEORETICALLY DERIVED,"Einstein 1936 Science 84, 506",first published lensing paper (though Zwicky 1937 applied to galaxies)
+PHEN-GRAVITATIONAL-LENSING,predicted_by,PPL-FRITZ-ZWICKY,0.8,THEORETICALLY DERIVED,"Zwicky 1937 Phys Rev 51, 290",proposed lensing by galaxies as dark-matter probe
+PHEN-DARK-MATTER,associated_with,PPL-FRITZ-ZWICKY,0.85,MULTI-OBSERVATION SUPPORTED,"Zwicky 1933 Helvetica Phys Acta 6, 110",coined term 'dark matter' from Coma Cluster velocities
+PHEN-DARK-ENERGY,associated_with,MODEL-TYPE-IA-SUPERNOVA,0.7,MULTI-OBSERVATION SUPPORTED,Riess et al. 1998; Perlmutter et al. 1999,SNe Ia dimming evidence for acceleration
+PHEN-DARK-ENERGY,associated_with,PPL-ADAM-RIESS,0.8,MULTI-OBSERVATION SUPPORTED,"Riess et al. 1998 AJ 116, 1009; Nobel 2011",co-discoverer of acceleration
+STAR-SUN,produces,PHEN-SOLAR-FLARE,0.9,MULTI-OBSERVATION SUPPORTED,"Benz 2017 Living Rev Solar Phys 14, 2",magnetic reconnection events
+STAR-SUN,produces,PHEN-CME,0.9,MULTI-OBSERVATION SUPPORTED,Webb & Howard 2012,coronal mass ejections
+STAR-SUN,produces,ELEM-HELIUM,0.95,EXPERIMENTALLY ESTABLISHED,pp-chain/CNO theory; helioseismology,hydrogen fusion produces helium
+PHEN-CME,interacts_with,STAR-SUN,0.95,MULTI-OBSERVATION SUPPORTED,SOHO/PSP observations,plasma eruption driven by solar magnetic field
+BH-SGR-A-STAR,located_within,GAL-MILKY-WAY,0.99,DIRECTLY OBSERVED,GRAVITY; EHT,Galactic center
+BH-CYG-X-1,located_within,GAL-MILKY-WAY,0.95,DIRECTLY OBSERVED,Cygnus X-1; Miller-Jones et al. 2021,2.2 kpc
+BH-V404-CYGNI,located_within,GAL-MILKY-WAY,0.95,DIRECTLY OBSERVED,Khargharia et al. 2010,2.4 kpc
+BH-GRO-J1655-40,located_within,GAL-MILKY-WAY,0.9,OBSERVATIONALLY INFERRED,distance estimates,approx. 3.2 kpc
+CS-COMA-CLUSTER,associated_with,PPL-FRITZ-ZWICKY,0.8,MULTI-OBSERVATION SUPPORTED,Zwicky 1933,first dark-matter evidence from Coma velocity dispersion
+MODEL-LAMBDA-CDM,contains,CP-OMEGA-M,0.95,MULTI-OBSERVATION SUPPORTED,Planck 2020 A&A 641 A6,Omega_m ~0.315
+MODEL-LAMBDA-CDM,contains,CP-OMEGA-LAMBDA,0.95,MULTI-OBSERVATION SUPPORTED,Planck 2020 A&A 641 A6,Omega_Lambda ~0.685
+MODEL-LAMBDA-CDM,contains,CP-OMEGA-B,0.95,MULTI-OBSERVATION SUPPORTED,Planck 2020 A&A 641 A6,Omega_b h^2 ~0.0224
+CP-SIGMA8,challenges,PROB-S8-TENSION,0.7,CONTESTED,Asgari et al. 2021; Planck 2020,parameter at heart of S8 discrepancy
+CP-NS,associated_with,PART-NEUTRINO,0.7,MULTI-OBSERVATION SUPPORTED,oscillation experiments; cosmology,sum of neutrino masses constrained by CMB+BAO
+HYP-MOND,challenges,PHEN-DARK-MATTER,0.5,CONTESTED,Milgrom 1983; Famaey & McGaugh 2012,alternative to DM explanation of rotation curves
+HYP-AXION-DARK-MATTER,associated_with,PROB-DARK-MATTER-NATURE,0.9,PRELIMINARY,axion reviews; ADMX,leading particle candidate
+HYP-STERILE-NEUTRINO-DARK-MATTER,associated_with,PROB-DARK-MATTER-NATURE,0.9,PRELIMINARY,Dodelson & Widrow 1994,warm DM candidate
+HYP-BIG-RIP,associated_with,PHEN-DARK-ENERGY,0.6,SPECULATIVE,Caldwell et al. 2003,requires phantom w<-1; no evidence
+PROB-FRB-ORIGIN,associated_with,PHEN-FRB,0.95,PRELIMINARY,Petroff et al. 2019,the problem concerns this phenomenon class
+PROB-CCSN-EXPLOSION-MECHANISM,associated_with,MODEL-CORE-COLLAPSE-SUPERNOVA,0.9,STRONGLY SUPPORTED INCOMPLETE,Janka 2012; Burrows & Vartanyan 2021,open question within the model framework
+PROB-GALAXY-QUENCHING,associated_with,CS-VIRGO-CLUSTER,0.7,MULTI-OBSERVATION SUPPORTED,Peng et al. 2010; cluster studies,clusters are key quenching laboratories
+PROB-LITHIUM-PROBLEM,associated_with,MODEL-BBN,0.85,CONTESTED,Cyburt et al. 2016,BBN overpredicts Li-7 vs Spite plateau
+PROB-S8-TENSION,associated_with,PHEN-DARK-MATTER,0.7,CONTESTED,Asgari et al. 2021,structure-growth discrepancy may relate to DM/baryonic physics
+EQ-CHANDRASEKHAR-LIMIT,associated_with,PPL-SUBRAHMANYAN-CHANDRASEKHAR,0.95,THEORETICALLY DERIVED,"Chandrasekhar 1931 ApJ 74, 81",derived by him at age 19
+EQ-CHANDRASEKHAR-LIMIT,associated_with,STAR-SIRIUS-B,0.6,THEORETICALLY DERIVED,Bond et al. 2017,WD mass below limit; tests of theory
+EQ-GRAVITATIONAL-LENSING,associated_with,PPL-EINSTEIN,0.8,THEORETICALLY DERIVED,"Einstein 1936 Science 84, 506",
+LAW-KEPLERS-LAWS,associated_with,PPL-JOHANNES-KEPLER,0.95,MULTI-OBSERVATION SUPPORTED,Kepler 1609/1619,empirical laws from Tycho's data
+LAW-KEPLERS-LAWS,explained_by,LAW-NEWTON-GRAVITATION,0.9,THEORETICALLY DERIVED,Newton 1687 Principia,Kepler's laws follow from inverse-square gravity
+LAW-DOPPLER-EFFECT,associated_with,LAW-HUBBLE-LAW,0.8,MULTI-OBSERVATION SUPPORTED,standard spectroscopy,redshift interpreted via Doppler-like recession
+LAW-ZEEMAN-EFFECT,associated_with,STAR-SUN,0.7,MULTI-OBSERVATION SUPPORTED,solar magnetometry,primary tool for solar magnetic field measurement
+MODEL-BBN,produces,ISO-HELIUM-4,0.9,MULTI-OBSERVATION SUPPORTED,Cyburt et al. 2016,primordial helium-4 mass fraction Yp~0.245
+MODEL-BBN,associated_with,PROB-LITHIUM-PROBLEM,0.8,CONTESTED,Cyburt et al. 2016,predicts too much Li-7
+MODEL-TYPE-IA-SUPERNOVA,produces,ISO-IRON-56,0.7,STRONGLY SUPPORTED INCOMPLETE,"Nomoto et al. 1984 ApJ 286, 644",Ni-56 decay chain yields iron-peak elements
+MODEL-MOND,challenges,PHEN-DARK-MATTER,0.5,CONTESTED,Milgrom 1983,alternative gravity hypothesis
+MODEL-ACCRETION-DISK,associated_with,BH-SGR-A-STAR,0.8,STRONGLY SUPPORTED INCOMPLETE,accretion models; EHT,feeds Sgr A*; low-luminosity RIAF
+MODEL-ACCRETION-DISK,associated_with,GAL-NGC5128,0.7,MULTI-OBSERVATION SUPPORTED,AGN jet/accretion studies,powers Cen A radio lobes
+MODEL-STELLAR-EVOLUTION,associated_with,PPL-CECILIA-PAYNE-GAPOSCHKIN,0.8,MULTI-OBSERVATION SUPPORTED,Payne 1925 thesis,showed H/He dominance underpinning models
+MODEL-STELLAR-EVOLUTION,associated_with,PPL-EINAR-HERTZSPRUNG,0.8,MULTI-OBSERVATION SUPPORTED,Hertzsprung 1905/1907,H-R diagram foundation
+MODEL-STELLAR-EVOLUTION,associated_with,PPL-ANNIE-JUMP-CANNON,0.8,MULTI-OBSERVATION SUPPORTED,Cannon & Pickering 1918,spectral classification basis
+MODEL-BBN,associated_with,PPL-FRED-HOYLE,0.85,MULTI-OBSERVATION SUPPORTED,"Hoyle, Burbidge & Fowler 1957; Wagoner et al. 1967",Hoyle co-developed BBN theory
+DISC-PULSARS-1967,discovered_by,PPL-ANTONY-HEWISH,0.9,DIRECTLY OBSERVED,"Hewish et al. 1968 Nature 217, 709",PI of project; Nobel 1974
+DISC-EXPANDING-UNIVERSE,associated_with,PPL-HENRIETTA-LEAVITT,0.85,MULTI-OBSERVATION SUPPORTED,Leavitt 1912,Cepheid P-L relation enabled distances
+LAW-HUBBLE-LAW,associated_with,PPL-HENRIETTA-LEAVITT,0.8,MULTI-OBSERVATION SUPPORTED,Leavitt 1912 Harvard Circ 173,distance indicator foundation
+CP-H0,associated_with,PPL-HENRIETTA-LEAVITT,0.7,MULTI-OBSERVATION SUPPORTED,Leavitt 1912,distance-ladder foundation
+DISC-ANDROMEDA-CEPHEID-1924,associated_with,PPL-HUBBLE,0.95,MULTI-OBSERVATION SUPPORTED,"Hubble 1924 ApJ 62, 409",
+DISC-ANDROMEDA-CEPHEID-1924,associated_with,PPL-HENRIETTA-LEAVITT,0.85,MULTI-OBSERVATION SUPPORTED,Leavitt P-L relation,method depended on her calibration
+PLT-URANUS,discovered_by,PPL-WILLIAM-HERSCHEL,0.95,DIRECTLY OBSERVED,Herschel 1781 Phil Trans,first planet discovered by telescope
+MOON-IO,discovered_by,PPL-GALILEO-GALILEI,0.98,DIRECTLY OBSERVED,Galileo 1610 Sidereus Nuncius,Jupiter I
+MOON-EUROPA,discovered_by,PPL-GALILEO-GALILEI,0.98,DIRECTLY OBSERVED,Galileo 1610,Jupiter II
+MOON-GANYMEDE,discovered_by,PPL-GALILEO-GALILEI,0.98,DIRECTLY OBSERVED,Galileo 1610,Jupiter III
+MOON-CALLISTO,discovered_by,PPL-GALILEO-GALILEI,0.98,DIRECTLY OBSERVED,Galileo 1610,Jupiter IV
+LAW-NEWTON-GRAVITATION,associated_with,PPL-ISAAC-NEWTON,0.98,EXPERIMENTALLY ESTABLISHED,Newton 1687 Principia,
+PHEN-SN1987A,associated_with,OBSV-SN1987A-NEUTRINOS,0.95,EXPERIMENTALLY ESTABLISHED,Kamiokande/IMB detections,neutrino burst preceded light
+OBSV-EHT-M87-2017,observed_by,INST-EHT,0.95,DIRECTLY OBSERVED,EHT Collaboration 2019,April 2017 campaign
+OBSV-EHT-SGR-A-2022,observed_by,INST-EHT,0.95,DIRECTLY OBSERVED,EHT Collaboration 2022,2017+2018 campaigns
+OBSV-GW170817-LIGO-VIRGO,observed_by,INST-LIGO,0.95,EXPERIMENTALLY ESTABLISHED,"LIGO/Virgo 2017 PRL 119, 161101",
+OBSV-HUBBLE-DEEP-FIELD,observed_by,INST-HST,0.95,DIRECTLY OBSERVED,"Williams et al. 1996 AJ 112, 1335",
+OBSV-SN1987A-NEUTRINOS,derived_from,PHEN-SN1987A,0.95,EXPERIMENTALLY ESTABLISHED,Hirata et al. 1987,neutrino burst from the SN
+PHEN-GW170817,associated_with,OBSV-GW170817-LIGO-VIRGO,0.95,EXPERIMENTALLY ESTABLISHED,LIGO/Virgo 2017,same event
+BH-M87-STAR,associated_with,OBSV-EHT-M87-2017,0.95,DIRECTLY OBSERVED,EHT 2019,shadow image target
+BH-SGR-A-STAR,associated_with,OBSV-EHT-SGR-A-2022,0.95,DIRECTLY OBSERVED,EHT 2022,shadow image target
+BH-SGR-A-STAR,associated_with,PPL-ANDREA-GHEZ,0.85,MULTI-OBSERVATION SUPPORTED,"Ghez et al. 2008 ApJ 689, 1044; Nobel 2020",measured mass via S-star orbits
+BH-SGR-A-STAR,associated_with,PPL-REINHARD-GENZEL,0.85,MULTI-OBSERVATION SUPPORTED,"Genzel et al. 2010 Rev Mod Phys 82, 3121",GRAVITY S2 orbit mass
+BH-CYG-X-1,associated_with,PPL-FRITZ-ZWICKY,0.3,PRELIMINARY,historical,Zwicky studied X-ray binaries; not discoverer
+PPL-FRANK-DRAKE,associated_with,PPL-CARL-SAGAN,0.8,MULTI-OBSERVATION SUPPORTED,"Sagan et al. 1972 Science 175, 881",collaborated on interstellar messages/plaque
+PPL-CARL-SAGAN,associated_with,MIS-VOYAGER-1,0.8,MULTI-OBSERVATION SUPPORTED,Sagan chaired Voyager Golden Record committee,record aboard Voyager 1 & 2
+PPL-ADAM-RIESS,associated_with,PROB-HUBBLE-TENSION,0.9,CONTESTED,"Riess et al. 2022 ApJL 934, L7",SH0ES leader; tension central to his work
+PPL-ADAM-RIESS,associated_with,MEAS-H0-SH0ES-2022,0.9,DIRECTLY OBSERVED,Riess et al. 2022,lead author
+MEAS-H0-SH0ES-2022,supports,PROB-HUBBLE-TENSION,0.85,CONTESTED,Riess et al. 2022,late-universe H0 measurement
+MEAS-CMB-TEMPERATURE,associated_with,PHEN-CMB,0.95,DIRECTLY OBSERVED,Fixsen 2009,T=2.7255 K blackbody
+MEAS-AGE-OF-UNIVERSE,associated_with,MODEL-LAMBDA-CDM,0.9,MULTI-OBSERVATION SUPPORTED,Planck 2018,t0=13.8 Gyr concordance
+INST-NIRCAM,is_component_of,MIS-JWST,0.98,DIRECTLY OBSERVED,JWST documentation,near-IR imager
+INST-MIRI,is_component_of,MIS-JWST,0.98,DIRECTLY OBSERVED,JWST documentation,mid-IR instrument
+INST-NIRSPEC,is_component_of,MIS-JWST,0.98,DIRECTLY OBSERVED,JWST documentation,near-IR spectrograph
+INST-EUCLID-VIS,is_component_of,MIS-EUCLID,0.95,DIRECTLY OBSERVED,Euclid documentation,visible imager
+INST-SPIRE,is_component_of,MIS-HERSCHEL,0.95,DIRECTLY OBSERVED,Griffin et al. 2010,far-IR instrument
+INST-LSST-CAMERA,is_component_of,OBS-VERA-RUBIN,0.95,DIRECTLY OBSERVED,Ivezić et al. 2019,survey camera
+OBS-ALMA,associated_with,INST-EHT,0.9,DIRECTLY OBSERVED,EHT documentation,ALMA is EHT station
+INST-EHT,associated_with,OBS-ALMA,0.9,DIRECTLY OBSERVED,EHT documentation,ALMA participates in EHT
+MIS-VOYAGER-1,interacts_with,PLT-JUPITER,0.95,DIRECTLY OBSERVED,Voyager flyby March 1979,"closest approach ~350,000 km"
+MIS-VOYAGER-1,interacts_with,PLT-SATURN,0.95,DIRECTLY OBSERVED,Voyager flyby Nov 1980,revealed ring structure
+MIS-VOYAGER-2,interacts_with,PLT-URANUS,0.95,DIRECTLY OBSERVED,Voyager 2 flyby Jan 1986,only Uranus encounter
+MIS-VOYAGER-2,interacts_with,PLT-NEPTUNE,0.95,DIRECTLY OBSERVED,Voyager 2 flyby Aug 1989,only Neptune encounter; discovered Triton geysers
+MIS-VOYAGER-2,interacts_with,MOON-TRITON,0.9,DIRECTLY OBSERVED,Voyager 2 Triton flyby,"closest approach ~40,000 km"
+MIS-NEW-HORIZONS,interacts_with,PLT-PLUTO,0.98,DIRECTLY OBSERVED,New Horizons flyby July 2015,"closest approach ~12,500 km"
+MIS-NEW-HORIZONS,interacts_with,MOON-CHARON,0.95,DIRECTLY OBSERVED,New Horizons,"Charon flyby ~27,000 km"
+MIS-CASSINI,interacts_with,PLT-SATURN,0.98,DIRECTLY OBSERVED,Cassini 2004-2017,13-year orbital mission
+MIS-CASSINI,interacts_with,MOON-TITAN,0.95,DIRECTLY OBSERVED,Cassini Titan flybys + Huygens,hundreds of flybys; lakes discovered
+MIS-CASSINI,interacts_with,MOON-ENCELADUS,0.95,DIRECTLY OBSERVED,Cassini Enceladus flybys,plume sampling; ocean evidence
+MIS-JUNO,interacts_with,PLT-JUPITER,0.98,DIRECTLY OBSERVED,Juno polar orbit 2016-present,gravity/magnetic field mapping
+MIS-CURIOSITY,interacts_with,PLT-MARS,0.98,DIRECTLY OBSERVED,MSL Gale crater,roving since 2012
+MIS-PERSEVERANCE,interacts_with,PLT-MARS,0.98,DIRECTLY OBSERVED,Mars 2020 Jezero crater,sample caching
+MIS-OSIRIS-REX,interacts_with,AST-BENNU,0.95,DIRECTLY OBSERVED,OSIRIS-REx sample collection Oct 2020,Touch-And-Go sample
+MIS-DART,collides_with,MOON-DIMORPHOS,0.98,DIRECTLY OBSERVED,DART impact Sept 26 2022,kinetic impactor; orbital period change measured
+MIS-DART,interacts_with,AST-DIDYMOS,0.9,DIRECTLY OBSERVED,DART mission,target system
+MIS-KEPLER,associated_with,PLT-KEPLER-186F,0.9,DIRECTLY OBSERVED,Quintana et al. 2014,planet named for mission
+MIS-PLANCK,measured_by,PHEN-CMB,0.9,DIRECTLY OBSERVED,Planck 2020,CMB temperature/polarization maps
+PHEN-CMB,measured_by,MIS-PLANCK,0.9,DIRECTLY OBSERVED,Planck 2020 A&A 641,all-sky CMB maps
+DATA-ATNF-PULSAR,contains,STAR-VELA-PULSAR,0.95,DIRECTLY OBSERVED,ATNF catalogue,pulsar parameters
+DATA-ATNF-PULSAR,contains,STAR-CRAB-PULSAR,0.95,DIRECTLY OBSERVED,ATNF catalogue,pulsar parameters
+DATA-ATNF-PULSAR,contains,STAR-GEMINGA,0.95,DIRECTLY OBSERVED,ATNF catalogue,pulsar parameters
+DATA-ATNF-PULSAR,contains,STAR-DOUBLE-PULSAR,0.95,DIRECTLY OBSERVED,ATNF catalogue,binary pulsar parameters
+DATA-ATNF-PULSAR,contains,STAR-PSR-J0437-4715,0.95,DIRECTLY OBSERVED,ATNF catalogue,pulsar parameters
+DATA-ATNF-PULSAR,contains,STAR-MAGNETAR-SGR-1806-20,0.9,DIRECTLY OBSERVED,ATNF catalogue,magnetar entry
+DATA-HIPPARCOS,associated_with,MIS-GAIA,0.8,MULTI-OBSERVATION SUPPORTED,ESA missions,predecessor astrometry mission; Gaia supersedes
+DATA-OGLE,associated_with,GAL-LMC,0.7,MULTI-OBSERVATION SUPPORTED,OGLE-III/IV,surveys Magellanic Clouds for microlensing
+DATA-VERA-C,associated_with,GAL-MILKY-WAY,0.9,MULTI-OBSERVATION SUPPORTED,VERA project,trigonometric parallaxes map MW rotation
+DATA-2MASS,associated_with,GAL-MILKY-WAY,0.9,DIRECTLY OBSERVED,2MASS,all-sky NIR survey
+DATA-SDSS,associated_with,GAL-MILKY-WAY,0.9,DIRECTLY OBSERVED,SDSS,extragalactic survey
+DATA-PAN-STARRS,associated_with,GAL-MILKY-WAY,0.9,DIRECTLY OBSERVED,Pan-STARRS,time-domain survey
+STAR-BARNARDS-STAR,associated_with,DATA-HIPPARCOS,0.7,MULTI-OBSERVATION SUPPORTED,Hipparcos,high-precision parallax/proper motion
+STAR-TAU-CETI,associated_with,DATA-HIPPARCOS,0.7,MULTI-OBSERVATION SUPPORTED,Hipparcos,parallax
+STAR-EPSSILON-ERIDANI,associated_with,DATA-HIPPARCOS,0.7,MULTI-OBSERVATION SUPPORTED,Hipparcos,parallax
+STAR-PROXIMA-CENTAURI,associated_with,DATA-GAIA-DR3,0.9,MULTI-OBSERVATION SUPPORTED,Gaia DR3,precise parallax 1.30 pc
+STAR-ALPHA-CENTAURI-A,associated_with,DATA-GAIA-DR3,0.9,MULTI-OBSERVATION SUPPORTED,Gaia DR3,parallax
+STAR-SIRIUS,associated_with,DATA-GAIA-DR3,0.9,MULTI-OBSERVATION SUPPORTED,Gaia DR3,parallax
+PUB-HUBBLE-1929-PNAS,associated_with,DISC-EXPANDING-UNIVERSE,0.95,MULTI-OBSERVATION SUPPORTED,Hubble 1929,canonical paper
+PUB-HEWISH-1968-NATURE,associated_with,DISC-PULSARS-1967,0.95,DIRECTLY OBSERVED,Hewish et al. 1968,discovery paper
+PUB-MAYOR-QUELZ-1995-NATURE,associated_with,DISC-EXOPLANET-51PEG-B,0.95,DIRECTLY OBSERVED,Mayor & Queloz 1995,discovery paper
+PUB-LIGO-2016-PRL,associated_with,DISC-GRAVITATIONAL-WAVES-2015,0.95,EXPERIMENTALLY ESTABLISHED,Abbott et al. 2016,first detection paper
+PUB-EHT-2019-APJL,associated_with,DISC-EHT-SHADOW-2019,0.95,DIRECTLY OBSERVED,EHT Collaboration 2019,shadow image papers
+PUB-PLANCK-2018-A6,associated_with,MODEL-LAMBDA-CDM,0.9,MULTI-OBSERVATION SUPPORTED,Planck Collaboration 2020,parameter constraints
+DISC-CMB-1965,associated_with,PHEN-CMB,0.95,DIRECTLY OBSERVED,Penzias & Wilson 1965,discovery of CMB
+DISC-GRAVITATIONAL-WAVES-2015,associated_with,INST-LIGO,0.95,EXPERIMENTALLY ESTABLISHED,Abbott et al. 2016,detection by LIGO
+DISC-PULSAR-PLANETS-1992,associated_with,STAR-PSR-J0437-4715,0.5,PRELIMINARY,Wolszczan & Frail 1992,pulsar-planet systems; J0437 has planets too
+DISC-TRAPPIST-1-PLANETS-2017,associated_with,STAR-TRAPPIST-1,0.95,DIRECTLY OBSERVED,Gillon et al. 2017,host star
+DISC-TRAPPIST-1-PLANETS-2017,associated_with,PLT-TRAPPIST-1-E,0.9,DIRECTLY OBSERVED,Gillon et al. 2017,one of seven planets
+DISC-EHT-SHADOW-2019,associated_with,INST-EHT,0.95,DIRECTLY OBSERVED,EHT 2019,instrument
+DISC-EHT-SHADOW-2019,associated_with,BH-M87-STAR,0.95,DIRECTLY OBSERVED,EHT 2019,target
+DISC-NEUTRINO-OSCILLATIONS-1998,associated_with,PART-NEUTRINO,0.95,EXPERIMENTALLY ESTABLISHED,Fukuda et al. 1998,Super-K result
+DISC-CMB-1965,associated_with,MEAS-CMB-TEMPERATURE,0.9,MULTI-OBSERVATION SUPPORTED,Penzias & Wilson; FIRAS,temperature measurement followed
+CONST-C,associated_with,LAW-DOPPLER-EFFECT,0.9,EXPERIMENTALLY ESTABLISHED,relativistic Doppler,c enters Doppler formula
+CONST-AU,associated_with,CONST-PARSEC,0.95,EXPERIMENTALLY ESTABLISHED,IAU definitions,parsec defined via AU
+CONST-G,associated_with,LAW-NEWTON-GRAVITATION,0.95,EXPERIMENTALLY ESTABLISHED,Newton's law,G is the constant in F=Gm1m2/r^2
+CONST-H-PLANCK,associated_with,PART-PHOTON,0.9,EXPERIMENTALLY ESTABLISHED,E=hf,photon energy quantum
+EQ-STEFAN-BOLTZMANN,associated_with,STAR-SUN,0.8,MULTI-OBSERVATION SUPPORTED,solar luminosity,L=4piR^2 sigma T^4 applied
+EQ-STEFAN-BOLTZMANN,associated_with,STAR-VY-CANIS-MAJORIS,0.7,MULTI-OBSERVATION SUPPORTED,hypergiant luminosity,extreme L from T/R
+EQ-EINSTEIN-FIELD,associated_with,PPL-EINSTEIN,0.95,THEORETICALLY DERIVED,Einstein 1915,field equations
+EQ-EINSTEIN-FIELD,associated_with,BH-SGR-A-STAR,0.9,THEORETICALLY DERIVED,GR description of SMBH,strong-field GR
+EQ-EINSTEIN-FIELD,associated_with,PHEN-GRAVITATIONAL-LENSING,0.85,THEORETICALLY DERIVED,Einstein 1936,lensing from field equations
+EQ-EINSTEIN-FIELD,associated_with,PHEN-GW170817,0.9,THEORETICALLY DERIVED,Einstein 1916 GW prediction,GWs are GR prediction
+PHEN-SN1987A,produces,PART-NEUTRINO,0.95,EXPERIMENTALLY ESTABLISHED,Kamiokande/IMB/Baksan,already added? dedupe check later
+STAR-SUN,emits,PART-PHOTON,0.99,EXPERIMENTALLY ESTABLISHED,solar constant measurements,all sunlight is photons
+STAR-VEGA,emits,PART-PHOTON,0.99,EXPERIMENTALLY ESTABLISHED,photometry,blackbody-ish spectrum
+NEB-ORION,emits,PART-PHOTON,0.95,DIRECTLY OBSERVED,optical imaging,emission nebula
+NEB-CRAB,emits,PART-PHOTON,0.95,MULTI-OBSERVATION SUPPORTED,synchrotron nebula,broadband emission
+PHEN-CMB,emits,PART-PHOTON,0.95,DIRECTLY OBSERVED,COBE/Planck,CMB is photon background
+PART-PHOTON,absorbs,ELEM-HYDROGEN,0.8,MULTI-OBSERVATION SUPPORTED,H I 21-cm,photons absorbed/emitted in 21-cm line
+GAL-ANDROMEDA,contains,PHEN-SN1885S,0.8,OBSERVATIONALLY INFERRED,SN 1885 location,historical SN in M31
+GAL-LMC,contains,PHEN-SN1987A,0.99,DIRECTLY OBSERVED,SN 1987A position,in LMC
+GAL-MILKY-WAY,contains,PHEN-SN1054,0.95,MULTI-OBSERVATION SUPPORTED,Crab association,in Galaxy
+GAL-MILKY-WAY,contains,PHEN-SN1006,0.95,DIRECTLY OBSERVED,SNR in Galaxy,G347.3
+GAL-MILKY-WAY,contains,PHEN-SN1572,0.95,DIRECTLY OBSERVED,Tycho SNR,in Galaxy
+GAL-MILKY-WAY,contains,PHEN-SN1604,0.9,OBSERVATIONALLY INFERRED,Kepler SNR,in Galaxy
+GAL-MILKY-WAY,contains,NEB-EAGLE-M16,0.95,DIRECTLY OBSERVED,SIMBAD,Serpens
+GAL-MILKY-WAY,contains,NEB-CARINA,0.95,DIRECTLY OBSERVED,SIMBAD,Carina
+GAL-MILKY-WAY,contains,NEB-HELIX,0.95,DIRECTLY OBSERVED,SIMBAD,Aquarius
+GAL-MILKY-WAY,contains,NEB-RING-M57,0.95,DIRECTLY OBSERVED,SIMBAD,Lyra
+GAL-MILKY-WAY,contains,NEB-LAGOON-M8,0.95,DIRECTLY OBSERVED,SIMBAD,Sagittarius
+GAL-MILKY-WAY,contains,NEB-TRIFID-M20,0.95,DIRECTLY OBSERVED,SIMBAD,Sagittarius
+PLT-JUPITER,contains,MOON-IO,0.98,DIRECTLY OBSERVED,Galileo/Juno,moon of Jupiter
+PLT-JUPITER,contains,MOON-EUROPA,0.98,DIRECTLY OBSERVED,Galileo/Juno,moon of Jupiter
+PLT-JUPITER,contains,MOON-GANYMEDE,0.98,DIRECTLY OBSERVED,Galileo/Juno,moon of Jupiter
+PLT-JUPITER,contains,MOON-CALLISTO,0.98,DIRECTLY OBSERVED,Galileo/Juno,moon of Jupiter
+PLT-SATURN,contains,MOON-TITAN,0.98,DIRECTLY OBSERVED,Cassini,moon of Saturn
+PLT-SATURN,contains,MOON-ENCELADUS,0.98,DIRECTLY OBSERVED,Cassini,moon of Saturn
+PLT-NEPTUNE,contains,MOON-TRITON,0.95,DIRECTLY OBSERVED,Voyager 2,moon of Neptune
+PLT-MARS,contains,MOON-PHOBOS,0.98,DIRECTLY OBSERVED,Mars orbiters,moon of Mars
+PLT-MARS,contains,MOON-DEIMOS,0.98,DIRECTLY OBSERVED,Mars orbiters,moon of Mars
+PLT-URANUS,contains,MOON-MIRANDA,0.95,DIRECTLY OBSERVED,Voyager 2,moon of Uranus
+PLT-PLUTO,contains,MOON-CHARON,0.95,DIRECTLY OBSERVED,New Horizons,moon of Pluto
+AST-DIDYMOS,contains,MOON-DIMORPHOS,0.95,DIRECTLY OBSERVED,DART,moon of Didymos
+STAR-ALPHA-CENTAURI-A,associated_with,STAR-PROXIMA-CENTAURI,0.9,MULTI-OBSERVATION SUPPORTED,triple system,Proxima bound to AB pair
+STAR-SIRIUS,contains,STAR-SIRIUS-B,0.9,MULTI-OBSERVATION SUPPORTED,binary system,WD companion
+NEB-EAGLE-M16,observed_by,INST-HST,0.9,DIRECTLY OBSERVED,HST imaging 1995/2014,Pillars of Creation
+NEB-RING-M57,observed_by,MIS-JWST,0.85,DIRECTLY OBSERVED,JWST imaging 2022/2023,mid-IR views
+NEB-CARINA,observed_by,OBS-VLT,0.8,MULTI-OBSERVATION SUPPORTED,VLT/MUSE Carina observations,MUSE integral-field maps
+GAL-ANDROMEDA,observed_by,INST-HST,0.9,DIRECTLY OBSERVED,HST Cepheid/TRGB studies,distance indicators
+GAL-WHIRLPOOL-M51,associated_with,GAL-PINWHEEL-M101,0.5,PRELIMINARY,both grand-design spirals,analogous morphology
+GAL-SAGITTARIUS-DWARF,interacts_with,GAL-MILKY-WAY,0.9,MULTI-OBSERVATION SUPPORTED,tidal streams,dwarf being stripped by MW
+GAL-LMC,interacts_with,GAL-MILKY-WAY,0.9,MULTI-OBSERVATION SUPPORTED,Murai & Fujimoto 1980; N-body models,Magellanic interaction
+GAL-SMC,interacts_with,GAL-LMC,0.9,MULTI-OBSERVATION SUPPORTED,SMC-LMC interaction,SMC disturbed by LMC
+ELEM-IRON,produces,ISO-IRON-56,0.8,THEORETICALLY DERIVED,nucleosynthesis,iron peak; 56Fe most bound
+MODEL-CORE-COLLAPSE-SUPERNOVA,produces,ISO-IRON-56,0.8,STRONGLY SUPPORTED INCOMPLETE,Woosley & Heger 2007,CCSN produce iron-peak elements
+MODEL-TYPE-IA-SUPERNOVA,produces,ELEM-IRON,0.8,STRONGLY SUPPORTED INCOMPLETE,Nomoto et al. 1984,SN Ia iron enrichment
+STAR-ETA-CARINAE,produces,ELEM-HELIUM,0.6,THEORETICALLY DERIVED,massive-star nucleosynthesis,LBV; produces He/N
+STAR-VY-CANIS-MAJORIS,produces,ELEM-OXYGEN,0.5,PRELIMINARY,RSG nucleosynthesis yields,expected SN yields
+GAL-MILKY-WAY,composed_of,ELEM-HYDROGEN,0.95,MULTI-OBSERVATION SUPPORTED,ISM surveys,dominant baryonic component
+GAL-MILKY-WAY,composed_of,PHEN-DARK-MATTER,0.85,STRONGLY SUPPORTED INCOMPLETE,rotation curves; lensing,DM dominates mass
+GAL-ANDROMEDA,composed_of,PHEN-DARK-MATTER,0.85,STRONGLY SUPPORTED INCOMPLETE,rotation curves,DM halo
+NEB-EAGLE-M16,observed_by,OBS-KECK,0.7,DIRECTLY OBSERVED,Keck imaging/spectroscopy,pillars spectroscopy
+GAL-M33,observed_by,OBS-ALMA,0.7,DIRECTLY OBSERVED,ALMA M33 studies,molecular gas
+GAL-M33,observed_by,INST-HST,0.85,DIRECTLY OBSERVED,HST M33 programs,resolved stars
+GAL-SMC,observed_by,OBS-ALMA,0.7,DIRECTLY OBSERVED,ALMA SMC studies,ISM
+GAL-LMC,observed_by,OBS-ALMA,0.7,DIRECTLY OBSERVED,ALMA LMC studies,incl. SN 1987A remnant
+PHEN-SN1987A,observed_by,OBS-ALMA,0.9,DIRECTLY OBSERVED,ALMA SN 1987A remnant images,2019+ morphology
+PHEN-SN1987A,observed_by,INST-HST,0.9,DIRECTLY OBSERVED,HST SN 1987A monitoring,ring/ejecta
+PHEN-SN1987A,observed_by,MIS-JWST,0.85,DIRECTLY OBSERVED,JWST SN 1987A images 2022,mid-IR dust
+PHEN-SN1987A,observed_by,OBS-CHANDRA-XRAY,0.9,DIRECTLY OBSERVED,Chandra SN 1987A,X-ray remnant
+NEB-CRAB,observed_by,OBS-VLA,0.85,DIRECTLY OBSERVED,VLA Crab imaging,radio nebula
+NEB-CRAB,observed_by,OBS-ALMA,0.8,DIRECTLY OBSERVED,ALMA Crab observations,mm synchrotron
+GAL-MILKY-WAY,observed_by,OBS-GBT,0.8,MULTI-OBSERVATION SUPPORTED,GBT HI surveys,21-cm mapping
+GAL-MILKY-WAY,observed_by,OBS-ARESIBO,0.8,MULTI-OBSERVATION SUPPORTED,Arecibo surveys,pulsar/HI/radar
+GAL-MILKY-WAY,observed_by,OBS-SUBARU,0.8,MULTI-OBSERVATION SUPPORTED,Subaru surveys,HSC imaging
+GAL-ANDROMEDA,observed_by,OBS-KECK,0.85,DIRECTLY OBSERVED,Keck spectroscopy, stellar populations

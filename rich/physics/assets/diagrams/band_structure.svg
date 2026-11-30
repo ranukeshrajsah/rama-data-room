@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380">
+  <rect width="640" height="380" fill="white"/>
+  <text x="20" y="28" font-family="Helvetica" font-size="16" fill="#222">Silicon band structure (schematic fixture)</text>
+  <g font-family="Helvetica" font-size="12" fill="#222">
+    <!-- axes -->
+    <line x1="60" y1="320" x2="600" y2="320" stroke="#333" stroke-width="1.5"/>
+    <line x1="60" y1="320" x2="60" y2="60" stroke="#333" stroke-width="1.5"/>
+    <text x="580" y="345" font-size="12">k</text>
+    <text x="20" y="70" font-size="12">E</text>
+    <!-- conduction band -->
+    <path d="M60,140 C160,140 200,110 320,110 C440,110 480,140 600,140" fill="none" stroke="#1a7f37" stroke-width="2.5"/>
+    <text x="470" y="100" fill="#1a7f37">conduction band</text>
+    <!-- valence band -->
+    <path d="M60,250 C160,250 200,280 320,280 C440,280 480,250 600,250" fill="none" stroke="#1f4e79" stroke-width="2.5"/>
+    <text x="470" y="300" fill="#1f4e79">valence band</text>
+    <!-- gap -->
+    <line x1="300" y1="130" x2="300" y2="260" stroke="#c33" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="312" y="200" fill="#c33">Eg ~ 1.12 eV</text>
+    <!-- electron/hole -->
+    <circle cx="330" cy="112" r="6" fill="#1a7f37"/>
+    <circle cx="310" cy="278" r="6" fill="#fff" stroke="#1f4e79" stroke-width="2"/>
+    <text x="340" y="116" fill="#1a7f37">e-</text>
+    <text x="322" y="300" fill="#1f4e79">h+</text>
+  </g>
+</svg>

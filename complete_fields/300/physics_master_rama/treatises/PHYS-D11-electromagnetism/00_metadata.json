@@ -1,0 +1,239 @@
+{
+  "document_id": "PHYS-D11",
+  "department": "III \u2014 Electromagnetism and Optics",
+  "domain": "Electromagnetism",
+  "domain_number": 11,
+  "version": "2.2",
+  "status": "complete_audited",
+  "target_words": 80000,
+  "actual_words": 68559,
+  "installments": [
+    {
+      "file": "PHYS-D11-Inst-01.md",
+      "version": "1.0",
+      "words": 4349,
+      "scope": "Part 1 + Part 2 \u00a72.1\u20132.5"
+    },
+    {
+      "file": "PHYS-D11-Inst-02.md",
+      "version": "1.1",
+      "words": 5466,
+      "scope": "Part 2 \u00a72.6\u20132.12 + Part 3 \u00a73.1\u20133.6 (compressed)"
+    },
+    {
+      "file": "PHYS-D11-Inst-03.md",
+      "version": "1.2",
+      "words": 6002,
+      "scope": "Part 3 \u00a73.7\u20133.17 depth pass + Part 4 \u00a74.1\u20134.6"
+    },
+    {
+      "file": "PHYS-D11-Inst-04.md",
+      "version": "1.3",
+      "words": 7052,
+      "scope": "Part 4 \u00a74.7\u20134.12 + Part 5 \u00a75.1\u20135.6"
+    },
+    {
+      "file": "PHYS-D11-Inst-05.md",
+      "version": "1.4",
+      "words": 7324,
+      "scope": "Part 5 \u00a75.7\u20135.15 (complete) + Part 6 \u00a76.1\u20136.6 (begun)"
+    },
+    {
+      "file": "PHYS-D11-Inst-06.md",
+      "version": "1.5",
+      "words": 7211,
+      "scope": "Part 6 \u00a76.7\u20136.10 (complete) + Part 7 \u00a77.1\u20137.5 (begun)"
+    },
+    {
+      "file": "PHYS-D11-Inst-07.md",
+      "version": "1.6",
+      "words": 7692,
+      "scope": "Part 7 \u00a77.6\u20137.12 (complete) + Part 8 \u00a78.1\u20138.5 (begun)"
+    },
+    {
+      "file": "PHYS-D11-Inst-08.md",
+      "version": "1.7",
+      "words": 6311,
+      "scope": "Part 8 \u00a78.6\u20138.10 (complete) + Part 9 \u00a79.1\u20139.5 (begun)"
+    },
+    {
+      "file": "PHYS-D11-Inst-09.md",
+      "version": "1.8",
+      "words": 4999,
+      "scope": "Part 9 \u00a79.6\u20139.14 (complete) + Part 10 \u00a710.1\u201310.4 (begun)"
+    },
+    {
+      "file": "PHYS-D11-Inst-10.md",
+      "version": "1.9",
+      "words": 3776,
+      "scope": "Part 10 \u00a710.5\u201310.13 (complete)"
+    },
+    {
+      "file": "PHYS-D11-Inst-11.md",
+      "version": "2.0",
+      "words": 2899,
+      "scope": "Part 11 \u00a711.1\u201311.9 (complete) + Part 12 \u00a712.1\u201312.8 (complete)"
+    },
+    {
+      "file": "PHYS-D11-Inst-12.md",
+      "version": "2.1",
+      "words": 4378,
+      "scope": "Part 13 \u00a713.1\u201313.12 + Part 14 \u00a714.1\u201314.8 + Part 15 \u00a715.1\u201315.5 + completion record (FINAL)"
+    },
+    {
+      "file": "PHYS-D11-ERRATA-01.md",
+      "version": "2.1-ERRATA-01",
+      "words": 1100,
+      "scope": "Audit corrections F1-F6 (dated 2026-11-24)"
+    }
+  ],
+  "sections_completed": [
+    "1.1\u20131.6",
+    "2.1\u20132.12",
+    "3.1\u20133.17",
+    "4.1\u20134.12",
+    "5.1\u20135.15",
+    "6.1\u20136.10",
+    "7.1\u20137.12",
+    "8.1\u20138.10",
+    "9.1\u20139.14",
+    "10.1\u201310.4",
+    "10.5\u201310.13",
+    "11.1\u201311.9",
+    "12.1\u201312.8",
+    "13.1\u201313.12",
+    "14.1\u201314.8",
+    "15.1\u201315.5"
+  ],
+  "equations": [],
+  "concepts": [
+    "charge and charge density",
+    "electric field and scalar potential",
+    "Gauss's law and Poisson's equation",
+    "multipole expansion",
+    "conductors and dielectric polarization",
+    "Biot-Savart law and vector potential",
+    "Ampere's circuital law",
+    "magnetization and magnetic susceptibility",
+    "electromagnetic induction and Lenz's law",
+    "Maxwell displacement current",
+    "Maxwell equations in vacuum and matter",
+    "continuity equation and charge conservation",
+    "Lorentz force law",
+    "boundary conditions at media interfaces",
+    "Poynting theorem and field energy conservation",
+    "Maxwell stress tensor",
+    "vacuum wave equation and speed of light",
+    "constitutive relations vs fundamental laws",
+    "action-at-a-distance vs field framework",
+    "electroquasistatic and magnetoquasistatic frameworks",
+    "quasistatics and lumped circuits",
+    "transmission-line TEM/TE/TM modes and wave impedance",
+    "Lorentz covariance of Maxwell equations",
+    "radiation pressure and field momentum",
+    "model hierarchy and failure modes",
+    "electrostatic breakdown and field enhancement",
+    "Faraday cage shielding",
+    "dielectric, ferroelectric, piezoelectric, and electret response",
+    "diamagnetism, paramagnetism, ferromagnetism, ferrimagnetism, antiferromagnetism",
+    "gauge freedom",
+    "electromagnetic duality",
+    "skin effect and eddy currents"
+  ],
+  "scientists": [
+    "William Gilbert",
+    "Charles Augustin de Coulomb",
+    "Hans Christian Orsted",
+    "Andre-Marie Ampere",
+    "Michael Faraday",
+    "James Clerk Maxwell",
+    "Heinrich Hertz",
+    "Hendrik Lorentz",
+    "Joseph Larmor",
+    "Oliver Heaviside",
+    "Pierre Curie",
+    "J. J. Thomson"
+  ],
+  "experiments": [
+    "Coulomb torsion balance (1785)",
+    "Orsted needle deflection (1820)",
+    "Ampere force measurements (1820s)",
+    "Faraday induction ring experiment (1831)",
+    "Maxwell displacement current theory (1861-62)",
+    "Hertz spark-gap wave experiments (1886-88)",
+    "Michelson-Morley experiment (1887)",
+    "Williams-Faller-Hill Coulomb test (1971)",
+    "Schumann resonance observations",
+    "precision photon-mass bounds"
+  ],
+  "references": [],
+  "related_domains": [
+    "PHYS-D01",
+    "PHYS-D03",
+    "PHYS-D04",
+    "PHYS-D05",
+    "PHYS-D12",
+    "PHYS-D13",
+    "PHYS-D14",
+    "PHYS-D15",
+    "PHYS-D16",
+    "PHYS-D20",
+    "PHYS-D21",
+    "PHYS-D26",
+    "PHYS-D27",
+    "PHYS-D29",
+    "PHYS-D36",
+    "PHYS-D37",
+    "PHYS-D40",
+    "PHYS-D41",
+    "PHYS-D45",
+    "PHYS-D49"
+  ],
+  "open_problems": [
+    "photon mass experimental bounds and implications",
+    "magnetic monopoles and Dirac quantization",
+    "precision tests of Coulomb's law and inverse-square violations",
+    "fine-structure constant measurement tensions",
+    "Abraham-Minkowski electromagnetic momentum controversy",
+    "strong-field QED and Schwinger limit",
+    "classical inverse problems in electromagnetism",
+    "causal bounds on metamaterial response"
+  ],
+  "last_revised": "2026-11-24",
+  "research_cutoff": "2026-11-24",
+  "parts_completed": [
+    "Part 1",
+    "Part 2",
+    "Part 3",
+    "Part 4",
+    "Part 5",
+    "Part 6",
+    "Part 7",
+    "Part 8",
+    "Part 9",
+    "Part 10",
+    "Part 11",
+    "Part 12",
+    "Part 13",
+    "Part 14",
+    "Part 15"
+  ],
+  "parts_in_progress": [],
+  "audit_history": [
+    {
+      "date": "2026-11-24",
+      "file": "audit/PHYS-D11_AUDIT.md",
+      "result": "2 MAJOR, 2 MODERATE, 2 MINOR findings; no CRITICAL"
+    },
+    {
+      "date": "2026-11-24",
+      "file": "installments/PHYS-D11-ERRATA-01.md",
+      "result": "all findings dispositioned"
+    },
+    {
+      "date": "2026-11-24",
+      "file": "audit/PHYS-D11_REAUDIT.md",
+      "result": "all dispositions verified; status complete_audited"
+    }
+  ]
+}

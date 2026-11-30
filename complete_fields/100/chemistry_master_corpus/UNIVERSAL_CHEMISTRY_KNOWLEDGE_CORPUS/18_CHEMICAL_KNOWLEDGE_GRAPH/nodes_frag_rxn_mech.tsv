@@ -1,0 +1,325 @@
+id	type	label	domain_ref	file_ref	status
+RXN-000001	RXN	Synthesis of water from the elements	D001	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000002	RXN	Electrolytic decomposition of water	D028	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000003	RXN	Ammonia synthesis (Haber process)	D029	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000004	RXN	Ammonia oxidation to nitric oxide (Ostwald process, step 1)	D029	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000005	RXN	Oxidation of nitric oxide to nitrogen dioxide	D026	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000006	RXN	Nitric acid manufacture by NO2 absorption (Ostwald process, step 2)	D036	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000007	RXN	Sulfuric acid manufacture — SO2 catalytic oxidation (Contact process)	D029	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000008	RXN	Sulfuric acid formation from SO3 (contact-process absorption)	D036	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000009	RXN	Electrolysis of sodium chloride solution (chlor-alkali process)	D028	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000010	RXN	Cold alkaline disproportionation of chlorine (sodium hypochlorite formation)	D011	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000011	RXN	Thermal disproportionation of hypochlorite to chlorate	D016	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000012	RXN	"Formation of calcium hypochlorite/chloride (bleaching powder, ""chlorinated lime"")"	D091	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000013	RXN	Calcination of calcium carbonate to quicklime	D039	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000014	RXN	Formation of calcium silicate (metallurgical slag / cement chemistry)	D039	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000015	RXN	Oxidative roasting of sphalerite (ZnS) to ZnO	D067	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000016	RXN	Zinc oxide reduction by coke (imperial smelting / retort)	D067	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000017	RXN	Boudouard equilibrium: C + CO2 ⇌ 2 CO	D067	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000018	RXN	Reduction of iron(III) oxide by carbon monoxide (blast furnace)	D036	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000019	RXN	Solvay (ammonia-soda) process — NaHCO3 precipitation step	D036	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000020	RXN	Thermal decomposition of sodium bicarbonate (Solvay product workup)	D036	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000021	RXN	Reaction of sodium/potassium with water (alkali metal hydrolysis)	D011	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000022	RXN	Halogen displacement reaction (Cl2 + 2 KBr → 2 KCl + Br2)	D011	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000023	RXN	Laboratory preparation of chlorine from MnO2 + HCl	D016	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000024	RXN	Zinc dissolution in dilute sulfuric acid (H2 evolution)	D011	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000025	RXN	Gold dissolution in aqua regia (HNO3 + HCl mixture)	D011	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000026	RXN	Decomposition of KClO3 to KCl + O2 (catalyzed)	D016	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000027	RXN	Decomposition of H2O2 to water + oxygen	D030	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000028	RXN	Aluminothermic reduction of iron(III) oxide	D038	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000029	RXN	Carbothermic-class reduction of SiO2 by Mg (ferrosilicon/metal-silicon chemistry; Pidgeon analog)	D067	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000030	RXN	Discharge reaction of the lead-acid cell	D028	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000031	RXN	Charging reaction of the lead-acid cell	D028	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000032	RXN	Galvanic displacement: Zn + CuSO4 → ZnSO4 + Cu	D028	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000033	RXN	Precipitation of AgCl from Ag+ + Cl−	D021	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000034	RXN	Complexation of silver chloride by ammonia	D012	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000035	RXN	Removal of temporary hardness by lime addition	D080	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000036	RXN	Fenton oxidation: Fe2+ catalyzed H2O2 decomposition to hydroxyl radical	D041	04_REACTION_ARCHIVE/reactions_inorganic.md	archive
+RXN-000037	RXN	Bimolecular nucleophilic substitution (SN2), example: CH3Br + OH− → CH3OH + Br−	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000038	RXN	Unimolecular nucleophilic substitution (SN1), example: tert-butyl chloride solvolysis	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000039	RXN	Bimolecular elimination (E2), example: bromoethane + hydroxide → ethene	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000040	RXN	Unimolecular elimination (E1), example: tert-butanol dehydration	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000041	RXN	Fischer esterification: acetic acid + ethanol ⇌ ethyl acetate + water	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000042	RXN	Alkaline ester hydrolysis: ethyl acetate + NaOH → sodium acetate + ethanol	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000043	RXN	Transesterification: ethyl acetate + methanol ⇌ methyl acetate + ethanol	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000044	RXN	Williamson ether synthesis: sodium methoxide + bromoethane → ethyl methyl ether	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000045	RXN	Nucleophilic acyl substitution: acetyl chloride + ammonia → acetamide + ammonium chloride	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000046	RXN	Hydrolysis of acetonitrile to acetic acid (+ NH3)	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000047	RXN	Acid-catalyzed alkene hydration: ethene + water → ethanol	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000048	RXN	Electrophilic addition of HBr to propene (Markovnikov): → 2-bromopropane	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000049	RXN	Radical addition of HBr to propene (peroxide effect): → 1-bromopropane	D063	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000050	RXN	Electrophilic addition of Br2 to ethene: → 1,2-dibromoethane	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000051	RXN	Halohydrin formation: ethene + Cl2/H2O → 2-chloroethanol + HCl	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000052	RXN	Hydroboration–oxidation: propene → 1-propanol (anti-Markovnikov hydration)	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000053	RXN	Heterogeneous catalytic hydrogenation: ethene + H2 → ethane	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000054	RXN	Lindlar catalytic reduction: acetylene → ethene (cis selective)	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000055	RXN	Peracid epoxidation: ethene + peroxyacid → ethylene oxide + carboxylic acid	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000056	RXN	Ozonolysis of cis/trans-2-butene → 2 acetaldehyde (reductive workup)	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000057	RXN	Diels–Alder cycloaddition: 1,3-butadiene + ethene → cyclohexene	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000058	RXN	Diels–Alder with activated dienophile: butadiene + maleic anhydride → 1,2,3,6-tetrahydrophthalic anhydride	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000059	RXN	Aldol addition: 2 acetaldehyde → 3-hydroxybutanal	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000060	RXN	Aldol condensation: 2 acetaldehyde → crotonaldehyde + water	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000061	RXN	Claisen condensation: 2 ethyl acetate → ethyl acetoacetate + ethanol	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000062	RXN	Grignard reagent preparation: methyl iodide + Mg → methylmagnesium iodide	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000063	RXN	Grignard reaction: methylmagnesium bromide + formaldehyde → ethanol (after workup)	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000064	RXN	Grignard reaction with CO2: methylmagnesium bromide → acetic acid (after workup)	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000065	RXN	Wittig reaction: methylenetriphenylphosphorane + acetaldehyde → propene + triphenylphosphine oxide	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000066	RXN	Friedel–Crafts alkylation: benzene + methyl chloride → toluene + HCl	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000067	RXN	Friedel–Crafts acylation: benzene + acetyl chloride → acetophenone + HCl	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000068	RXN	Electrophilic aromatic nitration: benzene + HNO3 → nitrobenzene + water	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000069	RXN	Electrophilic aromatic sulfonation: benzene + H2SO4 → benzenesulfonic acid + water	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000070	RXN	Electrophilic aromatic bromination: benzene + Br2 → bromobenzene + HBr	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000071	RXN	Free-radical chlorination: methane + Cl2 → chloromethane + HCl	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000072	RXN	Selective radical bromination: isobutane + Br2 → tert-butyl bromide + HBr	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000073	RXN	Cannizzaro reaction: 2 formaldehyde + NaOH → methanol + sodium formate	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000074	RXN	Baeyer–Villiger oxidation: cyclohexanone → ε-caprolactone (ring expansion)	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000075	RXN	Alcohol oxidation to aldehyde: ethanol + PCC → acetaldehyde	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000076	RXN	Alcohol oxidation to acid: ethanol + KMnO4 (or Jones) → acetic acid	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000077	RXN	Aldehyde reduction: acetaldehyde + NaBH4 → ethanol	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000078	RXN	Haloform reaction: acetone + iodine + NaOH → iodoform + sodium acetate	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000079	RXN	Sandmeyer reaction: benzenediazonium chloride + CuCl → chlorobenzene + N2	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000080	RXN	Controlled nitrile hydration: acetonitrile + water → acetamide	D016	04_REACTION_ARCHIVE/reactions_organic.md	archive
+RXN-000081	RXN	Oxygenic photosynthesis — net carbon fixation equation	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000082	RXN	Hexokinase reaction — glucose → glucose-6-phosphate	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000083	RXN	Phosphofructokinase-1 (PFK-1): fructose-6-phosphate → fructose-1,6-bisphosphate	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000084	RXN	GAPDH: glyceraldehyde-3-phosphate → 1,3-bisphosphoglycerate (NAD+ reduction)	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000085	RXN	LDH: pyruvate + NADH + H+ → lactate + NAD+ (anaerobic NAD+ regeneration)	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000086	RXN	ADH: ethanol + NAD+ → acetaldehyde + NADH + H+	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000087	RXN	Citrate synthase: acetyl-CoA + oxaloacetate + H2O → citrate + CoA-SH	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000088	RXN	ATP synthase: ADP + Pi + H+ → ATP + H2O (simplified single-proton form)	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000089	RXN	Carbonic anhydrase: CO2 + H2O ⇌ HCO3− + H+	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000090	RXN	Nitrogenase: N2 reduction to ammonia (biological nitrogen fixation)	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000091	RXN	α-Amylase hydrolysis of starch → maltose/glucose	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000092	RXN	Serine protease catalysis: peptide bond + H2O → cleaved peptides	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000093	RXN	Transamination: alanine + α-ketoglutarate ⇌ pyruvate + glutamate	D031	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000094	RXN	Proton-exchange membrane fuel cell overall reaction: H2 + ½O2 → H2O + electricity	D040	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000095	RXN	Steam methane reforming: CH4 + H2O → CO + 3 H2	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000096	RXN	Water–gas shift: CO + H2O → CO2 + H2	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000097	RXN	Fischer–Tropsch: syngas → hydrocarbons + water	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000098	RXN	Ethylene epoxidation: ethene + O2 → ethylene oxide (Ag catalyst)	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000099	RXN	Steam cracking: ethane → ethene + hydrogen	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000100	RXN	o-Xylene oxidation: o-xylene + O2 → phthalic anhydride + water	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000101	RXN	Cumene hydroperoxide cleavage: → phenol + acetone	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000102	RXN	Electrolytic reduction of alumina: Al2O3 → Al + O2 (cryolite bath)	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000103	RXN	Carbothermal reduction of lime: CaO + 3 C → CaC2 + CO	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000104	RXN	Raschig hydrazine synthesis: ammonia + sodium hypochlorite → hydrazine	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000105	RXN	Ammonium sulfate formation: ammonia neutralization of sulfuric acid	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000106	RXN	Mond process: nickel + CO → nickel tetracarbonyl → Ni (decomposition)	D067	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000107	RXN	Gold dissolution by cyanide: Elsner equation	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000108	RXN	Urea manufacture: ammonia + carbon dioxide → urea + water	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000109	RXN	Catalytic converter NOx reduction + CO oxidation: 2 CO + 2 NO → 2 CO2 + N2	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+RXN-000110	RXN	SCR: NOx reduction by ammonia over vanadia/titania: 4 NO + 4 NH3 + O2 → 4 N2 + 6 H2O	D036	04_REACTION_ARCHIVE/reactions_biochem_industrial.md	archive
+MECH-000001	MECH	SN2 mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000002	MECH	SN1 mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000003	MECH	E1 mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000004	MECH	E2 mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000005	MECH	E1cb mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000006	MECH	Free-radical halogenation of alkanes	D063	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000007	MECH	Peroxide-effect radical addition of HBr	D063	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000008	MECH	EAS mechanism (arenium ion / σ-complex pathway)	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000009	MECH	Aromatic nitration mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000010	MECH	Friedel–Crafts alkylation mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000011	MECH	Friedel–Crafts acylation mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000012	MECH	Aromatic halogenation mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000013	MECH	Aldol addition mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000014	MECH	Aldol condensation dehydration step	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000015	MECH	Claisen condensation mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000016	MECH	Dieckmann cyclization (intramolecular Claisen)	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000017	MECH	Grignard reagent formation (Mg insertion)	D063	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000018	MECH	Grignard addition to C=O (aldehyde/ketone/ester/CO2)	D013	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000019	MECH	Wittig olefination mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000020	MECH	Diels–Alder [4+2] cycloaddition	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000021	MECH	Fischer esterification mechanism (acid-catalyzed acyl–oxygen cleavage)	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000022	MECH	Alkaline ester hydrolysis mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000023	MECH	Transesterification mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000024	MECH	Nucleophilic acyl substitution (addition–elimination)	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000025	MECH	Nitrile hydrolysis mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000026	MECH	Acid-catalyzed hydration of alkenes	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000027	MECH	Electrophilic addition of hydrogen halides	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000028	MECH	Bromonium ion mechanism (halogen addition)	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000029	MECH	Hydroboration–oxidation mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000030	MECH	Ozonolysis mechanism	D016	05_MECHANISM_ARCHIVE/mechanisms_organic.md	archive
+MECH-000031	MECH	Nucleophilic substitution at silicon (SN2@Si)	D016	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000032	MECH	Octahedral ligand substitution mechanism	D012	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000033	MECH	Trans effect in square planar substitution	D012	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000034	MECH	Ammonia synthesis mechanism on iron	D036	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000035	MECH	SO2 oxidation on V2O5 catalyst	D036	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000036	MECH	NH3 oxidation on Pt–Rh gauze	D036	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000037	MECH	Ion-exchange membrane electrolysis of brine	D036	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000038	MECH	HER mechanism (Volmer–Heyrovsky–Tafel)	D028	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000039	MECH	OER mechanism (adsorbate evolution vs lattice oxygen)	D028	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000040	MECH	Fenton chemistry mechanism	D041	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000041	MECH	Haber–Weiss mechanism (superoxide-driven •OH formation)	D063	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000042	MECH	Lead-acid cell electrode mechanism	D028	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000043	MECH	Oxygen reduction reaction mechanism (4e− pathway)	D028	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000044	MECH	Carbonic anhydrase catalytic mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000045	MECH	Serine protease catalytic mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000046	MECH	Cysteine protease catalytic mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000047	MECH	Retaining glycosidase mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000048	MECH	Glyceraldehyde-3-phosphate dehydrogenase mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000049	MECH	NAD+-dependent dehydrogenase mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000050	MECH	Nitrogenase catalytic mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000051	MECH	RuBisCO catalytic mechanism	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000052	MECH	Photorespiration (C2 oxidative photosynthetic carbon cycle)	D082	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000053	MECH	Water oxidation at Photosystem II (OEC S-states)	D081	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000054	MECH	Z-scheme electron transport overview	D030	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000055	MECH	Oxidative addition and reductive elimination (general Pd(0)/Pd(II) cycle)	D013	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000056	MECH	Suzuki–Miyaura coupling mechanism (Pd-catalyzed C–C bond formation)	D013	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000057	MECH	Heck reaction mechanism (Pd-catalyzed C–C coupling with alkene)	D013	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000058	MECH	Hydroformylation mechanism (Rh-catalyzed oxo process)	D036	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000059	MECH	Olefin metathesis mechanism (Ru–carbene cycle)	D013	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+MECH-000060	MECH	Ziegler–Natta coordination polymerization mechanism	D013	05_MECHANISM_ARCHIVE/mechanisms_inorganic_biochem.md	archive
+CMP-000900	CMP	NaOCl(aq)	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000901	CMP	NaClO3(aq)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000902	CMP	CaOCl2(s)	D091	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000903	CMP	CaO(s)	D039	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000904	CMP	CaSiO3(s)	D039	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000905	CMP	ZnS(s)	D067	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000906	CMP	ZnO(s)	D067	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000907	CMP	Fe2O3(s)	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000908	CMP	NaHCO3(s)	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000909	CMP	NH4Cl(aq)	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000910	CMP	Na2CO3(s)	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000911	CMP	KBr(aq)	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000912	CMP	KCl(aq)	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000913	CMP	Br2	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000914	CMP	MnO2(s)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000915	CMP	MnCl2(aq)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000916	CMP	H+	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000917	CMP	ZnSO4(aq)	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000918	CMP	Zn2+	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000919	CMP	HAuCl4(aq)	D011	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000920	CMP	KClO3(s)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000921	CMP	H2O2	D030	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000922	CMP	MgO(s)	D067	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000923	CMP	PbO2(s)	D028	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000924	CMP	PbSO4(s)	D028	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000925	CMP	CuSO4(aq)	D028	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000926	CMP	Cu2+	D028	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000927	CMP	AgNO3(aq)	D021	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000928	CMP	Ag+	D021	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000929	CMP	Cl−	D021	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000930	CMP	AgCl(s)	D021	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000931	CMP	NaNO3(aq)	D021	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000932	CMP	[Ag(NH3)2]Cl(aq)	D012	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000933	CMP	Ca(HCO3)2(aq)	D080	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000934	CMP	Fe2+(aq)	D041	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000935	CMP	Fe3+(aq)	D041	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000936	CMP	OH−(aq)	D041	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000937	CMP	OH(aq)	D041	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000938	CMP	CH3Br	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000939	CMP	Br−(aq)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000940	CMP	(CH3)3C–Cl	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000941	CMP	(CH3)3C–OH	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000942	CMP	CH3CH2Br	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000943	CMP	(CH3)2C=CH2	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000944	CMP	CH3COOCH3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000945	CMP	CH3ONa	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000946	CMP	CH3OCH2CH3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000947	CMP	NaBr	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000948	CMP	CH3COCl	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000949	CMP	CH3CONH2	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000950	CMP	CH3CN	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000951	CMP	CH2=CHCH3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000952	CMP	CH3CHBrCH3   (2-bromopropane)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000953	CMP	CH3CH2CH2Br   (1-bromopropane)	D063	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000954	CMP	BrCH2CH2Br	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000955	CMP	ClCH2CH2OH	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000956	CMP	BH3·THF	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000957	CMP	C3H6	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000958	CMP	CH3CH2CH2OH	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000959	CMP	boric acid	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000960	CMP	C3H8O	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000961	CMP	RCO3H	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000962	CMP	C6H5CO3H	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000963	CMP	C2H4O (oxirane)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000964	CMP	RCO2H	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000965	CMP	C2H4O	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000966	CMP	C6H5CO2H	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000967	CMP	CH3CH=CHCH3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000968	CMP	(CH3)2S	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000969	CMP	C4H8	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000970	CMP	C4H8O3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000971	CMP	CH3CHO	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000972	CMP	(CH3)2SO	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000973	CMP	CH2=CH–CH=CH2	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000974	CMP	cyclohexene (C6H10)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000975	CMP	C4H2O3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000976	CMP	C8H8O3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000977	CMP	CH3CH(OH)CH2CHO	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000978	CMP	CH3CH=CHCHO	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000979	CMP	CH3COCH2COOC2H5	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000980	CMP	CH3I	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000981	CMP	CH3MgI	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000982	CMP	CH3MgBr	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000983	CMP	CH2O	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000984	CMP	CH3CH2OMgBr	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000985	CMP	MgBr(OH)	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000986	CMP	CH3C(=O)OMgBr	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000987	CMP	Ph3P=CH2	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000988	CMP	Ph3P=O	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000989	CMP	C6H5CH3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000990	CMP	C6H5COCH3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000991	CMP	C6H5SO3H	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000992	CMP	C6H5Br	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000993	CMP	(CH3)3CH	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000994	CMP	(CH3)3CBr	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000995	CMP	HCOONa	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000996	CMP	C6H10O	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000997	CMP	C6H10O2	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000998	CMP	NaBH4	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-000999	CMP	NaB(OH)4	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001000	CMP	I2	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001001	CMP	CHI3	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001002	CMP	NaI	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001003	CMP	C6H5N2+	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001004	CMP	CuCl	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001005	CMP	C6H5Cl	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001006	CMP	Cu+	D016	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001007	CMP	ATP4− (C10H12N5O13P3^4−)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001008	CMP	glucose-6-phosphate^2− (C6H11O9P^2−)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001009	CMP	ADP3− (C10H12N5O10P2^3−)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001010	CMP	fructose-6-phosphate^2−	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001011	CMP	ATP4−	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001012	CMP	fructose-1,6-bisphosphate^4−	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001013	CMP	ADP3−	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001014	CMP	glyceraldehyde-3-phosphate	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001015	CMP	NAD+	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001016	CMP	HPO4^2−	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001017	CMP	1,3-bisphosphoglycerate	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001018	CMP	NADH	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001019	CMP	pyruvate (C3H3O3−)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001020	CMP	lactate (C3H5O3−)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001021	CMP	acetaldehyde (C2H4O)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001022	CMP	acetyl-CoA	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001023	CMP	oxaloacetate	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001024	CMP	citrate	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001025	CMP	CoA-SH	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001026	CMP	HCO3−	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001027	CMP	e−	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001028	CMP	ATP	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001029	CMP	ADP	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001030	CMP	Pi	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001031	CMP	(C6H10O5)n	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001032	CMP	R–CO–NH–CHR′–CO–NR″	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001033	CMP	R–COOH	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001034	CMP	H2N–CHR′–CO–NR″	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001035	CMP	alanine (C3H7NO2)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001036	CMP	α-ketoglutarate (C5H6O5)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001037	CMP	pyruvate (C3H4O3)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001038	CMP	glutamate (C5H9NO4)	D031	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001039	CMP	CnH2n+2	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001040	CMP	CnH2n	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001041	CMP	C8H10	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001042	CMP	C8H4O3	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001043	CMP	C6H5C(CH3)2OOH	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001044	CMP	C6H5OH (phenol)	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001045	CMP	Al3+	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001046	CMP	O2−	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001047	CMP	CaC2(s)	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001048	CMP	N2H4	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001049	CMP	(NH4)2SO4	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001050	CMP	Ni(CO)4(g)	D067	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001051	CMP	CN−	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001052	CMP	[Au(CN)2]−	D036	03_COMPOUND_ARCHIVE/ (planned)	draft
+CMP-001053	CMP	CO(NH2)2	D036	03_COMPOUND_ARCHIVE/ (planned)	draft

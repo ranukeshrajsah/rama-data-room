@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340">
+  <rect width="640" height="340" fill="white"/>
+  <text x="20" y="28" font-family="Helvetica" font-size="16" fill="#222">Thin convex lens ray diagram (fixture)</text>
+  <!-- principal axis -->
+  <line x1="40" y1="180" x2="600" y2="180" stroke="#888" stroke-width="1"/>
+  <!-- lens -->
+  <path d="M320,80 C360,140 360,220 320,280 C280,220 280,140 320,80 Z" fill="#dbeafe" stroke="#3355aa" stroke-width="2"/>
+  <text x="330" y="310" font-family="Helvetica" font-size="12" fill="#3355aa">f = 20 cm</text>
+  <!-- object arrow -->
+  <line x1="120" y1="180" x2="120" y2="90" stroke="#222" stroke-width="3" marker-end="url(#arr3)"/>
+  <text x="105" y="200" font-family="Helvetica" font-size="12" fill="#222">object</text>
+  <!-- ray 1: parallel then through focal -->
+  <line x1="120" y1="90" x2="320" y2="90" stroke="#c33" stroke-width="1.5"/>
+  <line x1="320" y1="90" x2="560" y2="270" stroke="#c33" stroke-width="1.5"/>
+  <!-- ray 2: through center -->
+  <line x1="120" y1="90" x2="480" y2="270" stroke="#2d7a2d" stroke-width="1.5"/>
+  <!-- image arrow -->
+  <line x1="480" y1="270" x2="480" y2="180" stroke="#222" stroke-width="3" marker-end="url(#arr3)"/>
+  <text x="470" y="290" font-family="Helvetica" font-size="12" fill="#222">image (inverted)</text>
+  <defs><marker id="arr3" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#222"/></marker></defs>
+</svg>

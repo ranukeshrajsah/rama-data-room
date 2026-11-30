@@ -1,0 +1,177 @@
+name,birth_year,death_year,nationality,field,major_discovery,key_publication,era
+Aristarchus of Samos,-310,-230,Greek,Hellenistic astronomy,Heliocentric hypothesis; lunar phase-angle estimate,Armenian astronomical tradition (lost; via Archimedes/Plutarch),Ancient
+Hipparchus of Nicaea,-190,-120,Greek,Positional astronomy,Precession of the equinoxes; lunar theory; star catalog,On the Displacement of the Solstices and Equinoxes (lost); preserved via Almagest,Ancient
+Claudius Ptolemy,100,175,Greco-Roman,Positional astronomy / geocentric model,Almagest geocentric system; Handy Tables,Almagest (Syntaxis Mathematica); Tetrabiblos; Geography,Ancient
+Aryabhata I,476,550,Indian,Mathematical astronomy,Earth's rotation; accurate solar year and lunar month,Aryabhatiya (499 CE),Ancient
+Abd al-Rahman al-Sufi,903,986,Persian,Descriptive astronomy,Book of Fixed Stars star atlas; Arabic star nomenclature,Kitab al-Kawakib al-Thabitah (c. 964),Medieval
+al-Battani,858,929,Arab/Syrian,Positional astronomy,Accurate solar year; refined solar/lunar parameters,Zij al-Sabi,Medieval
+Ibn al-Haytham,965,1040,Arab/Egyptian,Optics,Book of Optics; camera obscura experiments,Kitab al-Manazir (Book of Optics),Medieval
+Nasir al-Din al-Tusi,1201,1274,Persian,Mathematical astronomy,Tusi couple; critique of Ptolemaic equant,Tahrir al-Majisti; Treatise on the Quadrilateral,Medieval
+Ulugh Beg,1394,1449,Timurid,Positional astronomy,Zij-i Sultani star catalogue (~1018 stars),Zij-i Sultani (1437),Medieval
+Nicolaus Copernicus,1473,1543,Polish,Heliocentric astronomy,De revolutionibus heliocentric model,De revolutionibus orbium coelestium (1543),Early Modern
+Tycho Brahe,1546,1601,Danish,Positional astronomy,SN 1572 and comet of 1577 celestial; Uraniborg precision data,De nova stella (1573); Astronomiae instauratae progymnasmata,Early Modern
+Johannes Kepler,1571,1630,German,Celestial mechanics,Three laws of planetary motion; Rudolphine Tables,Astronomia Nova (1609); Harmonices Mundi (1619); Rudolphine Tables (1627),Early Modern
+Galileo Galilei,1564,1642,Italian,Telescopic astronomy / dynamics,Jovian moons; Venus phases; lunar mountains,Sidereus Nuncius (1610); Dialogo (1632); Discorsi (1638),Early Modern
+Isaac Newton,1643,1727,English,Celestial mechanics / gravitation,Universal gravitation; Principia,Philosophiae Naturalis Principia Mathematica (1687); Opticks (1704),Early Modern
+Edmond Halley,1656,1742,English,Positional astronomy,Periodicity of Halley's comet; southern star catalog,Catalogus Stellarum Australium (1679); comet prediction (1705),Early Modern
+Christiaan Huygens,1629,1695,Dutch,Celestial mechanics / astronomy,Saturn's rings; Titan; pendulum clock,Systema Saturnium (1659); Horologium Oscillatorium (1673),Early Modern
+Giovanni Domenico Cassini,1625,1712,Italian-French,Positional astronomy,Four Saturnian moons; Cassini division; Paris Observatory,Tables of Jupiter's satellites; astronomical tables,Early Modern
+Ole Rømer,1644,1710,Danish,Positional astronomy,Finite speed of light from Io eclipse timings,An account of the speed of light (1676 memoir),Early Modern
+Leonhard Euler,1707,1783,Swiss,Mathematical astronomy,Lunar theory; perturbation series; three-body problem,Theoria motuum lunae (1753); analytic mechanics works,Early Modern
+Joseph-Louis Lagrange,1736,1813,Italian-French,Celestial mechanics,Lagrange points; analytic mechanics,Mecanique analytique (1788),Early Modern
+Pierre-Simon Laplace,1749,1827,French,Celestial mechanics / cosmology,Nebular hypothesis; solar-system stability,Mecanique celeste (1799-1825); Exposition du systeme du monde (1796),Early Modern
+William Herschel,1738,1822,German-British,Positional astronomy,Uranus discovery (1781); infrared radiation; systematic sweeps,Catalogues of nebulae; paper on the sun's infrared rays (1800),Positional Astronomy
+Caroline Herschel,1750,1848,German-British,Comet hunting / cataloguing,Eight comet discoveries; first paid woman astronomer,Comet catalogs; Index to Flamsteed's Observations (1798),Positional Astronomy
+John Herschel,1792,1871,British,Positional astronomy / photography,First systematic southern survey; General Catalogue,General Catalogue of Nebulae and Clusters of Stars (1864); Outlines of Astronomy (1849),Positional Astronomy
+John Goodricke,1764,1786,English,Variable-star astronomy,Algol eclipsing-binary model; beta Lyrae variability,Observations on variable stars (1783-86),Positional Astronomy
+Heinrich Schwabe,1789,1875,German,Solar astronomy,Discovery of the ~11-year sunspot cycle,Sunspot observations 1825-1867 (published in Astronomische Nachrichten),Positional Astronomy
+Friedrich Wilhelm Bessel,1784,1846,German,Stellar astrometry,"First stellar parallax (61 Cygni, 1838); Sirius/Procyon companions",Fundamenta Astronomiae (1818); parallax paper (1838),Positional Astronomy
+Friedrich Georg Wilhelm von Struve,1793,1864,Russian-German,Stellar astrometry,Dorpat/Pulkovo double-star and parallax program,Stellarum duplicium (catalogue),Positional Astronomy
+Friedrich Wilhelm Argelander,1799,1875,German,Stellar astrometry,Bonner Durchmusterung atlas; variable-star nomenclature,Bonner Durchmusterung (1859-62),Positional Astronomy
+Urbain Le Verrier,1811,1877,French,Celestial mechanics,Neptune prediction (1846); Mercury perihelion anomaly,Prediction of Neptune's position (1846),Positional Astronomy
+John Couch Adams,1819,1892,English,Celestial mechanics,Independent Neptune prediction (1845),Calculations communicated to Airy (1845-46),Positional Astronomy
+Simon Newcomb,1835,1909,Canadian-American,Positional astronomy / ephemerides,Newcomb Canon of solar eclipses; Mercury anomaly precision,Astronomical Papers; Astronomy for Everyone (1902),Positional Astronomy
+Maria Mitchell,1818,1889,American,Comet hunting,First woman professional astronomer; comet discoveries,The Planet Herschel (1858); comet reports,Positional Astronomy
+Joseph von Fraunhofer,1787,1826,Bavarian,Optical spectroscopy / instruments,Fraunhofer lines in solar spectrum,Maps of dark lines (1814-15),Spectroscopy & Early Astrophysics
+Christian Doppler,1803,1853,Austrian,Theoretical physics,Doppler effect,On the Coloured Light of Double Stars (1842),Spectroscopy & Early Astrophysics
+Hippolyte Fizeau,1819,1896,French,Experimental physics,Speed of light measurement; stellar Doppler shift,Speed-of-light measurement (1849); Fizeau interferometer (1851),Spectroscopy & Early Astrophysics
+Gustav Kirchhoff,1824,1887,German,Spectroscopy / radiative physics,Spectral analysis laws; Kirchhoff radiation law,Spectral analysis papers with Bunsen (1859-60),Spectroscopy & Early Astrophysics
+Robert Bunsen,1811,1899,German,Analytical chemistry,Bunsen burner; caesium and rubidium discovery,Spectral analysis with Kirchhoff (1859-61),Spectroscopy & Early Astrophysics
+Anders Ångström,1814,1874,Swedish,Spectroscopy,First accurate wavelength map of solar spectrum,Recherches sur le spectre solaire (1862),Spectroscopy & Early Astrophysics
+Pierre Janssen,1824,1907,French,Solar physics / spectroscopy,Helium discovery (1868); solar rotation spectroscopy,Eclipse observations (1868); spectroscopic solar studies,Spectroscopy & Early Astrophysics
+Norman Lockyer,1836,1920,English,Solar physics / spectroscopy,Helium naming; Nature journal founding,Nature (founded 1869); solar spectroscopy works,Spectroscopy & Early Astrophysics
+Angelo Secchi,1818,1878,Italian,Stellar spectroscopy,Secchi spectral classes,Le Soleil (1870); spectral classification papers,Spectroscopy & Early Astrophysics
+William Huggins,1824,1910,English,Stellar spectroscopy,Stellar composition identical to Earth; first stellar Doppler RVs,The Spectrum Analysis (1864),Spectroscopy & Early Astrophysics
+Henry Draper,1837,1882,American,Photographic astronomy,First stellar spectra photographs; Henry Draper Catalogue,Spectroscopic photographs of Vega etc. (1872-82),Spectroscopy & Early Astrophysics
+Edward Charles Pickering,1846,1919,American,Harvard College Observatory,Harvard spectral classification program (O-B-A-F-G-K-M),Annals of Harvard College Observatory; Henry Draper Catalogue (1890-1924),Spectroscopy & Early Astrophysics
+Williamina Fleming,1857,1911,Scottish-American,Spectral classification,"Discovery of white dwarfs (e.g., 40 Eri B); HD catalogue work",Henry Draper Catalogue contributions,Spectroscopy & Early Astrophysics
+Antonia Caetana de Paiva Pereira Maury,1866,1952,American,Spectroscopy,c- and a-type spectral subclasses; spectroscopic binaries,Spectra of Bright Stars (1897),Spectroscopy & Early Astrophysics
+Annie Jump Cannon,1863,1943,American,Spectral classification,Harvard spectral classification OBAFGKM,Henry Draper Catalogue (1918-24); classification atlas,Spectroscopy & Early Astrophysics
+Henrietta Swan Leavitt,1868,1921,American,Variable-star astronomy,Period-luminosity relation of Cepheids,Periods of 25 Variable Stars in the Small Magellanic Cloud (1912),Spectroscopy & Early Astrophysics
+Ejnar Hertzsprung,1873,1967,Danish,Stellar statistics,Hertzsprung-Russell diagram precursor; Cepheid calibration,Studies in stellar evolution (1905-07 papers),Spectroscopy & Early Astrophysics
+Henry Norris Russell,1877,1957,American,Stellar astrophysics,Independent HR-diagram construction; stellar evolution theory,The relations between the spectra of the stars (1914),Spectroscopy & Early Astrophysics
+Jacobus Kapteyn,1851,1922,Dutch,Galactic structure,Kapteyn universe model; proper-motion streams,Studies of the distribution of stars (1901+),Positional Astronomy
+Robert Grant Aitken,1864,1951,Canadian-American,Double-star astronomy,Lick double-star catalogues; micrometric binaries,The Binary Stars (1918),Positional Astronomy
+George Ellery Hale,1868,1938,American,Observatory building / solar physics,"Yerkes, Mt Wilson, Palomar telescopes; solar physics institute",Founding papers on the big telescopes,Positional Astronomy
+George Willis Ritchey,1864,1945,American,Telescope optics,Ritchey-Chretien optical design,Optical design papers (1900s),Positional Astronomy
+Vesto Slipher,1870,1969,American,Spectroscopy / galaxies,First spiral-galaxy redshifts (1912-17),Radial velocity measurements of nebulae,Spectroscopy & Early Astrophysics
+Heber Doust Curtis,1872,1943,American,Galactic astronomy,Lick Observatory spiral nebulae photography,Lick Observatory publications; Great Debate role,Spectroscopy & Early Astrophysics
+Edwin Powell Hubble,1889,1953,American,Extragalactic astronomy,Andromeda distance; galaxy classification; expansion law,The Realm of the Nebulae (1936); Cepheid distance paper (1924),Galaxy & Extragalactic Astronomy
+Milton L. Humason,1891,1972,American,Extragalactic spectroscopy,High-redshift galaxy spectra for Hubble's law,Mt Wilson spectroscopic observations (1920s-50s),Galaxy & Extragalactic Astronomy
+Walter Baade,1893,1960,German-American,Galactic & extragalactic astronomy,Resolution of Andromeda; Population I/II stars; supernovae types,Resolution of M31 populations; stellar populations papers,Galaxy & Extragalactic Astronomy
+Fritz Zwicky,1898,1974,Swiss-American,Extragalactic astronomy / cosmology,Dark matter in Coma cluster; supernovae; neutron stars,Die Rotverschiebung von extragalaktischen Nebeln (1937); dark matter paper,Galaxy & Extragalactic Astronomy
+Clyde Tombaugh,1906,1997,American,Planetary astronomy,Discovery of Pluto (1930),"Discovery announcement (Lowell Observatory, 1930)",Positional Astronomy
+Jesse L. Greenstein,1909,2002,American,Stellar spectroscopy / quasars,Early quasar identification and redshifts,Quasar spectroscopy papers (1950s-60s),Galaxy & Extragalactic Astronomy
+Allan Sandage,1921,2010,American,Extragalactic astronomy,Hubble constant measurements; stellar evolution calibration; HDF science,The Hubble constant and related papers; HST deep-field work,Galaxy & Extragalactic Astronomy
+Halton Arp,1927,2013,German-American,Extragalactic astronomy,Atlas of Peculiar Galaxies (1966),Atlas of Peculiar Galaxies (1966),Galaxy & Extragalactic Astronomy
+Jan Hendrik Oort,1900,1992,Dutch,Galactic dynamics,Oort cloud; galactic rotation; dark matter halo inference,Bulletin of the Astronomical Institutes of the Netherlands papers,Galaxy & Extragalactic Astronomy
+Donald Lynden-Bell,1938,2022,British,Galactic dynamics,Black-hole accretion energy release; Galactic Center mass,Black-hole accretion papers (1969+); galactic dynamics,Galaxy & Extragalactic Astronomy
+Arthur Stanley Eddington,1882,1944,British,Stellar structure / relativity,Stellar structure theory; eclipse confirmation of GR,The Internal Constitution of the Stars (1926); relativity papers,Theoretical Astrophysics
+Cecilia Payne-Gaposchkin,1900,1979,British-American,Stellar spectroscopy,Stars are mostly hydrogen and helium,Stellar Atmospheres (1925 thesis),Spectroscopy & Early Astrophysics
+Hans Bethe,1906,2005,German-American,Nuclear astrophysics,CNO cycle; pp-chain stellar energy,"Energy production in stars (1939, Reviews of Modern Physics)",Nuclear Astrophysics
+Fred Hoyle,1915,2001,British,Nuclear astrophysics / cosmology,Stellar nucleosynthesis; steady-state cosmology; B2FH,"The synthesis of the elements from hydrogen (with Burbidge et al., 1957)",Nuclear Astrophysics
+William Alfred Fowler,1911,2005,British-American,Nuclear astrophysics,Laboratory nuclear astrophysics; Nobel 1983,Nuclear reactions in astrophysics (with Hoyle/Burbidge lineage),Nuclear Astrophysics
+Geoffrey Burbidge,1917,2010,British-American,Nuclear astrophysics,B2FH nucleosynthesis paper,"Synthesis of the elements in stars (1957, Rev. Mod. Phys.)",Nuclear Astrophysics
+Margaret Burbidge,1919,2020,British-American,Nuclear astrophysics / spectroscopy,B2FH paper; stellar abundances; women-in-science leadership,Synthesis of the elements in stars (1957),Nuclear Astrophysics
+Edwin Ernest Salpeter,1924,2008,Austrian-British-American,Nuclear astrophysics,Salpeter initial mass function; triple-alpha rates,The luminosity function and stellar evolution (1955),Nuclear Astrophysics
+George Gamow,1904,1968,Russian-American,Cosmology / nuclear physics,Big Bang nucleosynthesis; alpha decay theory,The creation of the universe (1952); BBN papers,Nuclear Astrophysics
+Paul Dirac,1902,1984,British,Quantum field theory / GR,Dirac equation; large-number hypothesis,The quantum theory of the electron (1928),Theoretical Physics
+Enrico Fermi,1901,1954,Italian-American,Nuclear astrophysics / particle physics,Fermi-Dirac statistics; Chicago pile; cosmic-ray theory,Sulla quantizzazione del gas perfetto monoatomico (1926),Nuclear Astrophysics
+Lyman Spitzer Jr.,1914,1997,American,Interstellar medium / plasma physics,Spitzer conductivity; hot ISM; space telescopes,Physics of Fully Ionized Gases (1962),Interstellar & Plasma Astrophysics
+Martin Schwarzschild,1912,1997,German-American,Stellar structure,Stellar structure and evolution theory; globular clusters,Structure and Evolution of the Stars (1958),Stellar Astrophysics
+Stanley Woosley,1944,,American,Stellar evolution / supernovae,Stellar evolution and supernova models; gamma-ray bursts,Supernova and stellar evolution papers (1980s-2000s),Nuclear Astrophysics
+Albert Einstein,1879,1955,German-Swiss-American,General relativity / cosmology,General relativity (1915); cosmological constant; GR lensing,Die Feldgleichungen der Gravitation (1915); cosmological papers,Theoretical Physics
+Alexander Friedmann,1888,1925,Russian,Cosmology,Expanding-universe solutions of GR,Uber die Krummung des Raumes (1922),Cosmology
+Willem de Sitter,1872,1934,Dutch,Cosmology,de Sitter space; expanding empty universe,Einstein's universe and the cosmological problem (1933),Cosmology
+Georges Lemaître,1894,1966,Belgian,Cosmology,Primeval-atom (Big Bang) hypothesis; expanding solutions,Un univers homogène de masse constante (1927); primeval atom (1931),Cosmology
+Hermann Bondi,1919,2005,British-Austrian,Cosmology / relativity,Steady-state cosmology; Bondi-Hoyle accretion,The cosmological theories of Eddington and Milne (1949); steady-state papers,Cosmology
+Thomas Gold,1920,2004,British-Austrian,Cosmology / geophysics,Steady-state theory; pulsar explanation,with Bondi/Hoyle steady-state papers (1948); pulsar papers,Cosmology
+Dennis Sciama,1926,1999,British,Relativity / cosmology,Mach's principle work; black-hole thermodynamics precursor,The Physical Foundations of General Relativity (1961),Cosmology
+John Archibald Wheeler,1911,2008,American,General relativity,Black holes; geometrodynamics; quantum foam,"Gravitation (1973, with Misner & Thorne); relativity papers",Theoretical Physics
+Charles W. Misner,1932,2022,American,General relativity,Gravitation textbook; quantum cosmology,"Gravitation (1973, MTW)",Theoretical Physics
+James W. York Jr.,1932,,American,Numerical relativity,Black-hole numerical relativity; York time,Numerical relativity papers (1970s-2000s),Theoretical Physics
+Stephen Hawking,1942,2018,British,Theoretical physics / cosmology,Hawking radiation; black-hole thermodynamics; singularity theorems,A Brief History of Time (1988); black-hole radiation papers (1974-75),Theoretical Physics
+Roger Penrose,1931,,British,General relativity,Singularity theorems; twistor theory; cosmic censorship,Singularity theorems (1965+); Nobel 2020,Theoretical Physics
+James Peebles,1935,,American,Cosmology,Structure formation theory; CMB interpretation; ΛCDM,Physical Cosmology (1971); Nobel 2019,Cosmology
+Steven Weinberg,1933,2021,American,Quantum field theory / cosmology,Electroweak unification; first-three-minutes cosmology,A Model of Leptons (1967); The First Three Minutes (1977),Theoretical Physics
+Alan Guth,1947,,American,Cosmology,Cosmic inflation (1981),Inflationary universe (1981),Cosmology
+Andrei Linde,1948,,Russian-American,Cosmology,Chaotic/eternal inflation; inflation model variants,New inflationary universe scenario (1982); chaotic inflation (1983),Cosmology
+Martin Rees,1942,,British,Cosmology / astrophysics,Quasar energetics; reionization; black-hole-galaxy coevolution,Quasar energetics reviews; cosmology textbooks,Cosmology
+Karl Schwarzschild,1873,1916,German,General relativity,Schwarzschild solution (1916),Uber das Gravitationsfeld eines Massenpunktes (1916),Theoretical Physics
+Subrahmanyan Chandrasekhar,1910,1995,Indian-American,Stellar astrophysics,Chandrasekhar limit (1930); radiative transfer,An Introduction to the Study of Stellar Structure (1939); Nobel 1983,Stellar Astrophysics
+J. Robert Oppenheimer,1904,1967,American,Nuclear astrophysics / GR,Oppenheimer-Snyder collapse; neutron-star limit,On continued gravitational contraction (1939),Nuclear Astrophysics
+Harlow Shapley,1885,1972,American,Galactic astronomy,Milky Way size and Sun's offset from center,Star clusters and the structure of the Milky Way (1918-19),Galaxy & Extragalactic Astronomy
+Maarten Schmidt,1929,,Dutch-American,Extragalactic astronomy,"Quasar discovery (3C 273, 1963)",3C 273 redshift paper (1963),Galaxy & Extragalactic Astronomy
+Robert Kirshner,1949,,American,Supernova cosmology,High-z supernova team cosmic acceleration (1998),High-z SN papers (1998); Nobel-adjacent,Cosmology
+Saul Perlmutter,1959,,American,Supernova cosmology,Supernova Cosmology Project cosmic acceleration; Nobel 2011,"Nature 391, 51 (1998); Nobel 2011",Cosmology
+Adam Riess,1969,,American,Supernova cosmology,High-z team cosmic acceleration; SH0ES H0; Nobel 2011,"Astronomical Journal 116, 1009 (1998); Nobel 2011",Cosmology
+James E. Gunn,1938,,American,Observational cosmology / theory,Gunn-Peterson trough; wide-field CCD surveys,The Physics and Chemistry of the Interstellar Medium (with Ostriker),Cosmology
+J. Anthony Tyson,1940,,American,Instrumental cosmology / weak lensing,Drift-scan CCD surveys; weak-lensing mass maps,Wide-field imaging instrument papers (1980s-2000s),Cosmology
+Alan Dressler,1947,,American,Galaxy evolution,Morphology-density relation; Butcher-Oemler effect,Morphology of galaxies in clusters (1980),Galaxy & Extragalactic Astronomy
+Vera Rubin,1928,2016,American,Dark matter / galaxy dynamics,Flat galaxy rotation curves; dark-matter halos,Rotation of spiral galaxies (1970s-80s papers),Galaxy & Extragalactic Astronomy
+Horace W. Babcock,1912,2003,American,Solar magnetism,First maps of solar magnetic field; Hale cycle,Magnetograph papers (1948-51),Solar Physics
+Arno A. Penzias,1933,,German-American,Radio astronomy / cosmology,CMB discovery (1965); Nobel 1978,A measurement of excess antenna temperature (1965),Cosmology
+Robert W. Wilson,1936,,American,Radio astronomy,CMB co-discovery (1965); Nobel 1978,CMB discovery paper (1965),Cosmology
+George F. Smoot,1942,,American,CMB cosmology,First CMB anisotropies (COBE DMR); Nobel 2006,COBE DMR anisotropy papers (1992); Nobel 2006,Cosmology
+John C. Mather,1946,,American,CMB cosmology,COBE FIRAS blackbody spectrum; Nobel 2006,FIRAS spectrum papers (1990); Nobel 2006,Cosmology
+Beatrice Tinsley,1941,1981,British-American,Galaxy evolution,Galaxy evolution corrections for cosmology,Evolution of the galaxies and its significance for cosmology (1972),Galaxy & Extragalactic Astronomy
+Jeremiah P. Ostriker,1937,,American,Cosmology / structure formation,Ostriker-Peebles disk stability; dark halos,ApJ papers on disk stability and cosmology,Cosmology
+Marc Davis,1945,,American,Cosmology / simulation,First large cosmological N-body simulations; CfA redshift survey,DEFW simulations (1985); CfA survey papers,Cosmology
+Simon D. M. White,1951,,British,Cosmology / simulation,Millennium Simulation; semi-analytic galaxy formation,Millennium Simulation papers (2005),Cosmology
+Leonard Susskind,1940,,American,Quantum gravity / string theory,Holographic principle; black-hole complementarity,The world as a hologram (1995); The Black Hole War (2008),Theoretical Physics
+Kip S. Thorne,1940,,American,Gravitational-wave theory,GW theory of inspiraling binaries; LIGO; Nobel 2017,Gravitation (1973); black-hole perturbation theory,Theoretical Physics
+Juan Maldacena,1968,,Argentine-American,String theory / quantum gravity,AdS/CFT correspondence (1997),The large-N limit of superconformal field theories (1997),Theoretical Physics
+Edward Witten,1951,,American,String theory / mathematical physics,M-theory; Fields Medal 1990; black-hole entropy,M-theory papers (1995); Fields Medal,Theoretical Physics
+Karl Guthe Jansky,1905,1950,American,Radio astronomy,First detection of cosmic radio emission (1933),Radio waves from outside the solar system (1933),Radio Astronomy
+Grote Reber,1911,2002,American,Radio astronomy,First parabolic radio telescope; radio sky maps,Radio-frequency investigations of H I and cosmic noise (1940s),Radio Astronomy
+Martin Ryle,1918,1984,British,Radio astronomy / interferometry,Aperture synthesis; 3C catalogues; Nobel 1974,Surveys of radio sources; aperture synthesis papers,Radio Astronomy
+Antony Hewish,1924,2021,British,Radio astronomy,Pulsar discovery (1967); Nobel 1974,Observations of rapidly pulsating radio sources (1968),Radio Astronomy
+Dame Jocelyn Bell Burnell,1943,,British,Radio astronomy,Discovery of the first pulsar (1967),Observation of a rapidly pulsating radio source (1968),Radio Astronomy
+Duncan Lorimer,1966,,British-American,Radio astronomy / FRBs,"First fast radio burst (FRB 010724, 2006)",A bright millisecond radio burst of extragalactic origin (2007),Radio Astronomy
+Laura Spitler,1982,,American,Radio astronomy / FRBs,"First repeating FRB (FRB 121102, 2014)",A repeating fast radio burst (2016),Radio Astronomy
+Raymond Davis Jr.,1914,2006,American,Neutrino astronomy,First solar-neutrino detector; solar neutrino problem,Radioactive argon detection of reactor neutrinos-era; Homestake results,Neutrino Astronomy
+Frederick Reines,1914,1998,American,Neutrino physics,First neutrino detection (1956); Nobel 1995,Detection of the free neutrino (1956),Neutrino Astronomy
+Masatoshi Koshiba,1926,2020,Japanese,Neutrino astronomy,Kamiokande/Super-Kamiokande; supernova 1987A neutrinos; Nobel 2002,Super-Kamiokande atmospheric neutrino papers; Nobel 2002,Neutrino Astronomy
+Michel Mayor,1942,,Swiss,Exoplanet science,"First exoplanet around a Sun-like star (51 Peg b, 1995); Nobel 2019",A Jupiter-mass companion to a solar-type star (1995),Exoplanet Science
+Didier Queloz,1966,,Swiss,Exoplanet science,Co-discovery of 51 Peg b; HARPS/ESPRESSO; Nobel 2019,A Jupiter-mass companion to a solar-type star (1995),Exoplanet Science
+Geoffrey Marcy,1954,,American,Exoplanet science,Precision radial-velocity exoplanet surveys,Planetary companions to nearby stars papers (1990s-2010s),Exoplanet Science
+Paul Butler,1961,,American,Exoplanet science,Iodine-cell RV method; early exoplanet discoveries,Precise radial velocities of nearby stars (1990s),Exoplanet Science
+David W. Latham,1954,,American,Exoplanet science / instrumentation,Digital correlation spectrometry for RVs,"Precise radial velocities of nearby stars (papers, 1980s-2000s)",Exoplanet Science
+David Charbonneau,1972,,Canadian-American,Exoplanet science,First exoplanet transit detections; MEarth survey,Detection of planetary transits (2000s),Exoplanet Science
+Sara Seager,1971,,Canadian-American,Exoplanet science,Theory of exoplanet atmospheres and transmission spectroscopy,Exoplanets (2010 textbook),Exoplanet Science
+"Stanisław ""Staszek"" Paczyński",1940,2007,Polish-American,Theoretical astrophysics,Gravitational microlensing as observational tool,Microlensing of stars (1986); OGLE-related theory,Theoretical Astrophysics
+Matthew Bailes,1963,,Australian,Radio astronomy / pulsars,Co-discovery of first millisecond pulsar (1982),A pulsar with a 1.6 ms period (1982),Radio Astronomy
+Ralph Norris,1957,,British-Australian,Radio astronomy / pulsars,Co-discovery of double pulsar PSR J0737-3039 (2003),"A pulsar in a relativistic binary system (with Burgay et al., 2003)",Radio Astronomy
+Thomas Harriot,1560,1621,English,Early telescopic astronomy,Early telescopic lunar observations (1609),Manuscript lunar drawings (unpublished until 20th c.),Early Modern
+Johannes Hevelius,1611,1687,Polish-German,Lunar & stellar cartography,Selenographia lunar atlas; Uranographia,Selenographia (1647); Firmamentum Sobiescianum (1690),Early Modern
+Pierre Méchain,1744,1804,French,Positional astronomy,Co-discovery of Halley's comet return (1759); independent Uranus recovery,Comet orbital work; Connaissance des Temps contributions,Positional Astronomy
+Charles Messier,1730,1817,French,Comet hunting / catalogue,Messier catalogue of nebulae and clusters,Catalogue des nebuleuses et des amas d'etoiles (1771-81),Positional Astronomy
+Giuseppe Piazzi,1746,1826,Italian,Planetary astronomy,"Discovery of Ceres (1801), first asteroid",Discovery observation of Ceres (1801),Positional Astronomy
+Johann Elert Bode,1747,1826,German,Positional astronomy,Titius-Bode law popularization; Uranus naming,Astronomisches Jahrbuch (ed.); Uranographia,Positional Astronomy
+Heinrich Wilhelm Olbers,1758,1840,German,Orbital mechanics / cosmology,Olbers' paradox; comet orbit computation,Olbers' paradox paper (1823); comet orbit works,Positional Astronomy
+James Bradley,1693,1762,English,Astrometry,Discovery of stellar aberration (1728) and nutation (1737),Astronomical Observations (1750),Early Modern
+Mary Fairfax Somerville,1780,1872,Scottish,Mathematical astronomy / popularization,Mechanism of the Heavens; first woman RAS member,The Mechanism of the Heavens (1831); On the Connexion of the Physical Sciences (1834),Positional Astronomy
+Nevil Maskelyne,1732,1811,English,Positional astronomy / navigation,Founded Nautical Almanac; transit-of-Venus campaigns; lunar secular acceleration,Nautical Almanac (from 1767),Positional Astronomy
+Andrea Ghez,1965,,American,Galactic-center black holes,Sgr A* mass measurement; stellar orbits; Nobel 2020,Sgr A* orbit papers (1998-2020); Nobel 2020,Galaxy & Extragalactic Astronomy
+Reinhard Genzel,1952,,German,Galactic-center black holes,Independent Sgr A* mass measurement; M-sigma relation; Nobel 2020,Sgr A* orbit papers (1990s-2020s); Nobel 2020,Galaxy & Extragalactic Astronomy
+Russell Alan Hulse,1950,,American,Radio astronomy / relativistic binaries,Discovery of binary pulsar PSR B1913+16; Nobel 1993,Discovery paper (1975),Radio Astronomy
+Joseph H. Taylor Jr.,1941,2020,American,Radio astronomy / relativistic binaries,Discovery of binary pulsar PSR B1913+16; Nobel 1993,Discovery paper (1975),Radio Astronomy
+John N. Bahcall,1934,2005,American,Solar astrophysics theory,Standard solar model neutrino predictions,Neutrino Astrophysics (1989),Solar & Stellar Physics
+Eugene N. Parker,1927,2022,American,Solar & heliospheric physics,Prediction of the solar wind (1958); Parker spiral; dynamo theory,The solar wind paper (1958); solar-magnetic-field theory,Solar Physics
+Margaret Geller,1947,,American,Large-scale structure,CfA redshift survey; Great Wall and Great Attractor,CfA redshift survey papers (1989),Cosmology
+Sandra Faber,1944,,American,Extragalactic astronomy,K-band galaxy surveys; galaxy evolution; early DEEP survey,Spectroscopy and photometry of field galaxies papers,Galaxy & Extragalactic Astronomy
+Carl Sagan,1934,1996,American,Planetary science / science communication,Venus greenhouse model; Voyager Golden Record; Cosmos,Cosmos (1980); Contact (1985); planetary atmosphere papers,Planetary Science & Communication
+Alexei Starobinsky,1948,,Russian,Cosmology,Inflation theory with scale-invariant perturbations (1979-80),A new type of isotropic cosmological models (1979),Cosmology
+"Abraham ""Avi"" Loeb",1962,,Israeli-American,Theoretical astrophysics / cosmology,First-star formation; direct-collapse black holes; (contested) 'Oumuamua claims,How Did the First Stars and Black Holes Form?; Extraterrestrial (2021),Cosmology
+Roger D. Blandford,1949,,British,Theoretical astrophysics,"Relativistic jet theory (Blandford-Znajek, Blandford-Payne); blazars",Relativistic jets papers (1977+),Theoretical Astrophysics
+Ramesh Narayan,1956,,Indian-American,Theoretical astrophysics / accretion,ADAF model; two-temperature accretion disks; super-Eddington accretion,Advection-dominated accretion papers (1994+),Theoretical Astrophysics
+Daniel J. Eisenstein,1963,,American,Observational cosmology,BAO standard-ruler cosmology; BOSS/eBOSS analyses,Detection of the BAO peak (2005); SDSS-III papers,Cosmology
+David N. Spergel,1961,,American,Cosmology / CMB,WMAP parameter analysis; Lambda-CDM concordance,WMAP first-year cosmological parameters (2003),Cosmology
+Uroš Seljak,1965,,Slovenian-American,Cosmology / large-scale structure,CMBFAST perturbation code; cosmic-shear cosmology,CMBFAST (1996); CFHTLenS papers,Cosmology
+Charles L. Bennett,1956,,Canadian,CMB cosmology,WMAP PI; first precision full-sky CMB map,WMAP first-year results (2003),Cosmology
+Lyman A. Page Jr.,1960,,American,CMB cosmology,ACT CMB survey; Sunyaev-Zel'dovich cluster measurements,ACT first-season results (2010),Cosmology
+Paul J. Steinhardt,1952,,American,Cosmology,New inflation model (1982); ekpyrotic alternative,A new inflationary universe scenario (1982); ekpyrotic papers,Cosmology
+Adam S. Burrows,1954,,American,Supernova theory,Neutrino-driven core-collapse supernova mechanism,Supernova Explosions (2013 review),Nuclear Astrophysics
+Jean-Pierre Luminet,1951,,French,General relativity / black holes,First black-hole image simulation (1979),Image of a spherical black hole with thin accretion disk (1979),Theoretical Physics
+Rachel Wechsler,1982,,American,Galaxy formation theory,Empirical galaxy-halo models; UniverseMachine; DESI clustering,Galaxy-halo connection papers (2000s-2020s),Cosmology
+Andrew W. Do,1979,,Australian,Radio astronomy / FRBs,ASKAP/FAST survey programs; FRB and HI surveys,DINGO HI survey; FRB science papers,Radio Astronomy

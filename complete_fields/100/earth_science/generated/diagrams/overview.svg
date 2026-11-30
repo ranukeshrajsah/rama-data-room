@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<rect width="800" height="420" fill="#0d1117"/>
+<text x="400.0" y="24" font-family="Helvetica" font-size="18" fill="#e6e9f0" text-anchor="middle">Atmospheric CO₂ concentration (Mauna Loa-style)</text>
+<rect x="78" y="58" width="692" height="300" fill="none" stroke="#5a6478" stroke-width="1.5"/>
+<line x1="78" y1="358" x2="770" y2="358" stroke="#5a6478" stroke-width="1.5"/>
+<line x1="78" y1="58" x2="78" y2="358" stroke="#5a6478" stroke-width="1.5"/>
+<text x="400.0" y="398" font-family="Helvetica" font-size="13" fill="#8a93a8" text-anchor="middle">year</text>
+<text x="18" y="208.0" font-family="Helvetica" font-size="13" fill="#8a93a8" text-anchor="middle" transform="rotate(-90 18 208.0)">CO₂ (ppm)</text>
+<polyline points="78.0,323.4 88.8,319.6 99.6,315.9 110.4,312.2 121.2,308.5 132.1,304.9 142.9,301.3 153.7,297.9 164.5,294.5 175.3,291.2 186.1,288.1 196.9,285.0 207.8,282.1 218.6,279.3 229.4,276.7 240.2,274.2 251.0,271.8 261.8,269.6 272.6,267.6 283.4,265.7 294.2,263.9 305.1,262.4 315.9,260.9 326.7,259.6 337.5,258.4 348.3,257.4 359.1,256.4 369.9,255.6 380.8,254.9 391.6,254.2 402.4,253.6 413.2,253.1 424.0,252.7 434.8,252.2 445.6,251.8 456.4,251.4 467.2,251.0 478.1,250.6 488.9,250.1 499.7,249.6 510.5,249.1 521.3,248.4 532.1,247.7 542.9,246.9 553.8,246.0 564.6,244.9 575.4,243.8 586.2,242.5 597.0,241.0 607.8,239.5 618.6,237.7 629.4,235.9 640.2,233.8 651.1,231.7 661.9,229.3 672.7,226.9 683.5,224.2 694.3,221.5 705.1,218.6 715.9,215.5 726.8,212.4 737.6,209.1 748.4,205.7 759.2,202.3 770.0,198.7" fill="none" stroke="#4a9eff" stroke-width="2"/>
+<text x="640" y="60" font-family="Helvetica" font-size="11" fill="#4a9eff">CO₂</text>
+</svg>

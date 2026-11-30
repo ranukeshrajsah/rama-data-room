@@ -1,0 +1,134 @@
+{
+ "record_id": "PHYS-CS-MAIN-BFS_GRID",
+ "record_type": "chart.series",
+ "series_name": "BFS shortest-path distances on random 40×40 grid",
+ "x_label": "x",
+ "y_label": "y",
+ "series": [
+  {
+   "series": "reachable",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0
+    ],
+    [
+     2.0,
+     0.0
+    ],
+    [
+     3.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0
+    ],
+    [
+     6.0,
+     0.0
+    ],
+    [
+     7.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     2.0,
+     1.0
+    ],
+    [
+     4.0,
+     1.0
+    ],
+    [
+     5.0,
+     1.0
+    ],
+    [
+     6.0,
+     1.0
+    ],
+    [
+     7.0,
+     1.0
+    ],
+    [
+     8.0,
+     1.0
+    ],
+    [
+     0.0,
+     2.0
+    ],
+    [
+     1.0,
+     2.0
+    ],
+    [
+     2.0,
+     2.0
+    ],
+    [
+     3.0,
+     2.0
+    ],
+    [
+     4.0,
+     2.0
+    ],
+    [
+     5.0,
+     2.0
+    ],
+    [
+     7.0,
+     2.0
+    ],
+    [
+     0.0,
+     3.0
+    ],
+    [
+     1.0,
+     3.0
+    ],
+    [
+     2.0,
+     3.0
+    ],
+    [
+     2.0,
+     4.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ]
+  }
+ ],
+ "topic": "cs_main",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "obstacles ~30%"
+}
