@@ -1,0 +1,512 @@
+{
+  "document_id": "PHYS-D35",
+  "department": "VII — Astrophysics and Cosmology",
+  "domain": "Gravitational Physics and Gravitational Waves",
+  "domain_number": 35,
+  "slug": "gravitational-physics",
+  "version": "1.0",
+  "status": "complete_audited",
+  "target_words": 100000,
+  "actual_words": 102576,
+  "installments": [
+    {
+      "file": "PHYS-D35-Inst-01.md",
+      "words": 2862,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-02.md",
+      "words": 3866,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-03.md",
+      "words": 4018,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-04.md",
+      "words": 4181,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-05.md",
+      "words": 3938,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-06.md",
+      "words": 3194,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-07.md",
+      "words": 3640,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-08.md",
+      "words": 7110,
+      "scope": ""
+    },
+    {
+      "file": "PHYS-D35-Inst-09.md",
+      "words": 7276,
+      "scope": "** §4.1 STF tensors (§4.1.1 definition/algebra/multipole applications; §4.1.2 index conventions) · §4.2 linearized GR wave equation (§4.2.1 sourced wave equation in harmonic gauge; §4.2.2 retarded Gre"
+    },
+    {
+      "file": "PHYS-D35-Inst-10.md",
+      "words": 5508,
+      "scope": "** §4.6 two-body problem in GR (§4.6.1 ADM/PN bookkeeping and relative-coordinate reduction; §4.6.2 PN expansion orders and radiation-reaction half-orders; §4.6.3 osculating vs secular elements and 1P"
+    },
+    {
+      "file": "PHYS-D35-Inst-11.md",
+      "words": 3753,
+      "scope": "** §4.10 detector response (§4.10.1 antenna patterns and arm geometry; §4.10.2 strain-referred PSD and noise sources) · §4.10.3 matched filtering, template banks, detection statistic · §4.11 inference"
+    },
+    {
+      "file": "PHYS-D35-Inst-12.md",
+      "words": 3370,
+      "scope": "** §5.1 Newton's law (§5.1.1 the law, $G$, active/passive mass) · §5.2 Poisson equation (§5.2.1 potential, boundary conditions, multipole expansion; §5.2.2 shell theorems I–III, tidal tensor) · §5.3 N"
+    },
+    {
+      "file": "PHYS-D35-Inst-13.md",
+      "words": 2778,
+      "scope": "** §5.5 PN equations of motion (§5.5.1 1PN periastron advance; §5.5.2 2PN/3PN conservative corrections; §5.5.3 radiation-reaction terms and Burke–Thorne potential) · §5.6 quadrupole radiation (§5.6.1 "
+    },
+    {
+      "file": "PHYS-D35-Inst-14.md",
+      "words": 2323,
+      "scope": "** §5.9 detector response (§5.9.1 response functions and geometries; §5.9.2 SNR integral and detection thresholds) · §5.10 event parameters (§5.10.1 chirp mass from f-dot, D_L from amplitude, sky loca"
+    },
+    {
+      "file": "PHYS-D35-Inst-15.md",
+      "words": 2802,
+      "scope": "** §6.1 Newtonian framework (§6.1.1 complete domain of validity) · §6.2 weak-field frameworks (§6.2.1 linearized GR; §6.2.2 gravitoelectromagnetism flagged) · §6.3 perturbative frameworks (§6.3.1 post"
+    },
+    {
+      "file": "PHYS-D35-Inst-16.md",
+      "words": 2927,
+      "scope": "** §6.5 phenomenological models (§6.5.1 IMRPhenom/SEOBNR/NRSurrogate families) · §6.6 PPN and beyond-PN frameworks (§6.6.1 PPN program and bounds; §6.6.2 ppE and modified dispersion) · §6.7 alternativ"
+    },
+    {
+      "file": "PHYS-D35-Inst-17.md",
+      "words": 2612,
+      "scope": "** §7.1 tides (§7.1.1 tidal forces, Roche limits, tidal heating; §7.1.2 tidal disruption events, Earth tides, solid Earth tides) · §7.2 orbital precession (§7.2.1 perihelion/periastron advance, secula"
+    },
+    {
+      "file": "PHYS-D35-Inst-18.md",
+      "words": 2311,
+      "scope": "** §7.5 GW propagation (§7.5.1 TT polarizations and spin-2 helicity; §7.5.2 extra polarizations; §7.5.3 GW memory) · §7.6 IMR phases (§7.6.1 inspiral-merger-ringdown; §7.6.2 ringdown spectroscopy) · §"
+    },
+    {
+      "file": "PHYS-D35-Inst-19.md",
+      "words": 2054,
+      "scope": "** §7.9 stochastic backgrounds (§7.9.1 cosmological vs astrophysical; §7.9.2 characteristic strain, $\\Omega_{gw}$, power-law models) · §7.10 burst sources (§7.10.1 SNe, magnetars, cosmic strings; §7.1"
+    },
+    {
+      "file": "PHYS-D35-Inst-20.md",
+      "words": 2129,
+      "scope": "** §7.12 PTAs (§7.12.1 timing residuals and common spectrum; §7.12.2 Hellings–Downs correlation and 2023 evidence; §7.12.3 SMBHB interpretation) · §7.13 GW cosmology (§7.13.1 standard sirens and $H_0$"
+    },
+    {
+      "file": "PHYS-D35-Inst-21.md",
+      "words": 2368,
+      "scope": "** §8.1 G measurements (§8.1.1 Cavendish and modern G; §8.1.2 torsion balances Eötvös→Eöt–Wash→MICROSCOPE) · §8.2 equivalence tests (§8.2.1 WEP bounds; §8.2.2 SEP/Nordtvedt via LLR) · §8.3 light tests"
+    },
+    {
+      "file": "PHYS-D35-Inst-22.md",
+      "words": 1706,
+      "scope": "** §8.6 binary pulsars (§8.6.1 B1913+16, B1534+12, J0737−3039; §8.6.2 J1738+0333, J1909−3744) · §8.7 PTAs (§8.7.1 programs and data releases; §8.7.2 noise analysis) · §8.8 resonant bars (§8.8.1 Weber "
+    },
+    {
+      "file": "PHYS-D35-Inst-23.md",
+      "words": 1730,
+      "scope": "** §8.9 ground interferometers (§8.9.1 aLIGO/Virgo/KAGRA design; §8.9.2 noise budget) · §8.10 GW150914 (§8.10.1 detection narrative and parameters) · §8.11 GW170817 (§8.11.1 multi-messenger event)."
+    },
+    {
+      "file": "PHYS-D35-Inst-24.md",
+      "words": 1649,
+      "scope": "** §8.12 GWTC catalogs (§8.12.1 GWTC-1/2/3/4.0, selection functions, rates) · §8.13 tests of GR (§8.13.1 catalog analyses: dispersion, ppE, polarization, ringdown) · §8.14 future detectors (§8.14.1 LI"
+    },
+    {
+      "file": "PHYS-D35-Inst-25.md",
+      "words": 2187,
+      "scope": "** §9.1 GW astronomy window (§9.1.1 new observational window; §9.1.2 multi-messenger) · §9.2 cosmology (§9.2.1 standard sirens/H0; §9.2.2 GW cosmology) · §9.3 populations and nuclear physics (§9.3.1 f"
+    },
+    {
+      "file": "PHYS-D35-Inst-26.md",
+      "words": 1861,
+      "scope": "** §9.6 G measurement (§9.6.1 the G problem; CODATA status) · §9.7 spin-offs (§9.7.1 technology; §9.7.2 data science) · §9.8 future applications (§9.8.1 IMBH/EMRI/stochastic; §9.8.2 open data) · §9.9–"
+    },
+    {
+      "file": "PHYS-D35-Inst-27.md",
+      "words": 2084,
+      "scope": "** §10.2 PM (§10.2.1 expansion and methods; §10.2.2 multipole moments and soft theorems) · §10.3 self-force (§10.3.1 problem and Detweiler–Whiting; §10.3.2 EMRI modeling) · §10.4 EOB (§10.4.1 formalis"
+    },
+    {
+      "file": "PHYS-D35-Inst-28.md",
+      "words": 1913,
+      "scope": "** §10.6 systematics (§10.6.1 waveform systematics; §10.6.2 surrogates) · §10.7 inference (§10.7.1 Fisher vs Bayesian; §10.7.2 glitches) · §10.8 memory (§10.8.1 linear/nonlinear memory; §10.8.2 soft t"
+    },
+    {
+      "file": "PHYS-D35-Inst-29.md",
+      "words": 1553,
+      "scope": "** §10.10 quantum signatures (§10.10.1 echoes/ringdown/discreteness; §10.10.2 QG phenomenology bridges) · §10.11 alternative cosmologies (§10.11.1 GW in modified-gravity cosmology) · §10.12 data pipel"
+    },
+    {
+      "file": "PHYS-D35-Inst-30.md",
+      "words": 1677,
+      "scope": "** §10.14 EMRI science (§10.14.1 precision Kerr tests, spacetime mapping) · §10.15 cosmological backgrounds (§10.15.1 phase transitions, cosmic strings, inflation) · §10.16 detector physics (§10.16.1 "
+    },
+    {
+      "file": "PHYS-D35-Inst-31.md",
+      "words": 1594,
+      "scope": "** Part 11 — Comparative Analysis (§11.1.1–11.1.9)."
+    },
+    {
+      "file": "PHYS-D35-Inst-32.md",
+      "words": 1238,
+      "scope": "** Part 12 — Open Problems & Research Frontiers (§12.1.1–12.1.10)."
+    },
+    {
+      "file": "PHYS-D35-Inst-33.md",
+      "words": 2045,
+      "scope": "** Part 13 §13.1–13.6 (glossary, equation index, symbol index, constants, conversions, detector table)."
+    },
+    {
+      "file": "PHYS-D35-Inst-34.md",
+      "words": 1531,
+      "scope": "** Part 13 §13.7–13.12 (GW event catalog, binary-pulsar table, historical timeline, key scientists, datasets, classification systems)."
+    },
+    {
+      "file": "PHYS-D35-Inst-35.md",
+      "words": 1105,
+      "scope": "** Part 14 — Critical Scientific Synthesis (§14.1.1–14.1.6)."
+    },
+    {
+      "file": "PHYS-D35-Inst-36.md",
+      "words": 840,
+      "scope": "** Part 15 — Formal Bibliography (§15.1.1–15.1.3)."
+    },
+    {
+      "file": "PHYS-D35-Inst-37.md",
+      "words": 843,
+      "scope": "** Supplement A — PN order bookkeeping & waveform-order dictionary."
+    },
+    {
+      "file": "PHYS-D35-Inst-38.md",
+      "words": 678,
+      "scope": "** Supplement B — GW event catalog table (verified parameters)."
+    },
+    {
+      "file": "PHYS-D35-Inst-39.md",
+      "words": 778,
+      "scope": "** Supplement C — Alternative-theory constraint tables (PPN bounds, scalar-tensor, f(R), massive gravity, Lorentz-violating, MOND status)."
+    },
+    {
+      "file": "PHYS-D35-Inst-40.md",
+      "words": 544,
+      "scope": "** Supplement D — notation/index cross-check + frontier handoff notes → D34/D44/D46–D49."
+    }
+  ],
+  "installments_pending": [],
+  "parts_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "parts_in_progress": [],
+  "parts_pending": [],
+  "sections_completed": "All TOC sections complete — Parts 1–15 + Supplements A–D (40 installments, 102576 words)",
+  "equations": [
+    "Newton law + Poisson equation + shell theorems (planned)",
+    "quadrupole luminosity formula + Peters formulas (planned)",
+    "PN EOM 1PN/2PN/3PN + 1.5PN/2.5PN radiation reaction (planned)",
+    "3.5PN phase TaylorF2 + amplitude 2PN (planned)",
+    "PPN metric + parameter catalog gamma/beta/xi/alpha/zeta (planned)",
+    "detector response F+/Fx + SNR integral (planned)",
+    "chirp mass + frequency derivative + event parameters (planned)",
+    "worked: lunar-test centripetal balance a_k = GM_E/r_m^2 (Inst-02)",
+    "G = 3g/(4πRρ) density→constant conversion (Inst-03)",
+    "perihelion advance 6πGM/[a(1−e²)c²] per orbit (Inst-03)",
+    "Pound–Rebka Δν/ν = gH/c² = 2.455×10⁻¹⁵ (Inst-04)",
+    "Peters orbital decay Ṗ_b for PSR 1913+16 ~76 μs/yr (Inst-04)",
+    "quadrupole strain h ~ 4(Gℳ)^{5/3}(πf)^{2/3}/(c⁴D_L) ≈ 2×10⁻²¹ for GW150914 (Inst-05)",
+    "Newtonian surface gravity g = GM/R² = 9.82 m/s² from Poisson (Inst-05)",
+    "multipole expansion 1/|r−r'| = Σ r'^ℓ P_ℓ(cosγ)/r^{ℓ+1}; Φ_J2 = −(GM/r)J2(R/r)²P2(cosθ) ≈ +3.4×10⁴ m²/s² at equator (Inst-06)",
+    "tidal tensor T_ij = ∂²Φ/∂xⁱ∂xʲ; point-mass eigenvalues +2GM/d³, −GM/d³; lunar Δa ≈ 1.1×10⁻⁶ m/s² across Earth (Inst-06)",
+    "PN parameter ε = GM/(c²r) ~ v²/c²; Mercury ε ≈ 1.5×10⁻⁸; BNS ε ≈ 0.078 at f_GW=500 Hz (Inst-06, Inst-07)",
+    "PN bookkeeping orders ε⁰/ε¹/ε³ᐟ²/ε²/ε⁵ᐟ²/ε³/ε⁷ᐟ²; half-orders = radiation reaction (Inst-07)",
+    "linearized wave equation □h̄_μν = 0; trace-reversed h̄_μν = h_μν − ½η_μνh; harmonic gauge ∂^νh̄_μν = 0; TT gauge (Inst-07)",
+    "strains h_+, h_×; antenna response h = F_+h_+ + F_×h_×; beyond-GR polarizations (Inst-07)",
+    "GW strain h = ΔL/L; GW150914 ΔL ≈ 4×10⁻¹⁸ m on 4 km arms ≈ 1/200 proton radius (Inst-07)",
+    "chirp rate df_GW/dt = (96/5)π^(8/3)(GM_c/c³)^(5/3) f^(11/3); characteristic strain h_c = f|h̃|; IMR paradigm; linear/nonlinear (Christodoulou) memory (Inst-07)",
+    "PPN light deflection α = (1+γ)/2 · 4GM/(c²R); GR γ=1 → 1.75″ at solar limb (Inst-08)",
+    "standard-siren strain h(f) ≈ 4(GM_c)^{5/3}(πf)^{2/3}/(c⁴D_L) ≈ 8.6×10⁻²² for GW170817 at 100 Hz (Inst-08)",
+    "Hubble diagram D_L(z) = (c/H₀)∫dz/E(z); GW170817 z=0.0098, D_L≈40 Mpc → H₀≈70–73 km/s/Mpc (Inst-08)",
+    "PTA redshift perturbation δz = ½ n̂ⁱn̂ʲΔh_ij; Hellings–Downs angular correlation (Inst-08)",
+    "atom-interferometer phase Δφ = k_eff·Δx (Inst-08)",
+    "STF projection + 2ℓ+1 components + STF algebra identities (Inst-09)",
+    "linearized wave equation □h̄_μν = −16πGT_μν/c⁴ in harmonic gauge (Inst-09)",
+    "retarded Green's function G_ret = δ(t−t'−R/c)/4πR; retarded integral h̄ = (4G/c⁴)∫T(t_r)/R d³x' (Inst-09)",
+    "residual gauge □ξ_μ = 0; TT gauge DOF counting 10→6→2; geodesic-deviation strain (Inst-09)",
+    "mass/current STF multipoles M_L/J_L (U_L/V_L); Q_ij = ∫ρ(x_ix_j − r²δ_ij/3); h^TT = (2G/c⁴r)Q̈_ij^TT; L = (G/5c⁵)⟨Q‴_ij Q‴^ij⟩ (Inst-09)",
+    "worked: equal-mass BNS Q_ij → h_+ ≈ 3.6×10⁻²³ at f_GW=100 Hz, D=100 Mpc, dual-route verified (Inst-09)",
+    "worked: GW170817 retarded propagation |v_GW−c|/c ≲ 4×10⁻¹⁶, D_L/c ≈ 1.3×10⁸ yr (Inst-09)",
+    "GEM Lorentz-like force flagged as analogy; Lense–Thirring ~39 mas/yr GP-B (Inst-09)"
+  ],
+  "concepts": [
+    "equivalence principles WEP/EEP/SEP",
+    "tidal tensor",
+    "STF multipoles",
+    "TT gauge + polarizations + x",
+    "PN bookkeeping",
+    "EOB/IMRPhenom/SEOBNR",
+    "matched filtering + Bayesian PE",
+    "standard sirens + dark sirens",
+    "Hellings-Downs curve",
+    "scalar-tensor/f(R)/massive/aether/MOND status",
+    "gravity's uniqueness among interactions",
+    "subdiscipline map",
+    "Newtonian lunar test",
+    "18th-c. celestial mechanics",
+    "Cavendish torsion balance + G metrology",
+    "Mercury perihelion anomaly",
+    "Neptune/Uranus perturbation discovery",
+    "Vulcan hypothesis",
+    "Eötvös equivalence tests (η~10⁻⁹)",
+    "Mach's principle",
+    "Nordström scalar gravity",
+    "Einstein Nov-1915 field equations",
+    "Hilbert priority dispute",
+    "first GW quadrupole calculation",
+    "Einstein–Rosen 1937/38 wave debate",
+    "1919 eclipse light deflection + VLBI",
+    "Pound–Rebka redshift",
+    "Shapiro time delay",
+    "GP-B geodetic/frame-dragging",
+    "Cassini γ test",
+    "Dicke equivalence program",
+    "Brans–Dicke scalar–tensor ω_BD",
+    "Nordtvedt effect + LLR SEP test",
+    "Will–Nordtvedt PPN formalism",
+    "PSR 1913+16 orbital decay",
+    "double pulsar J0737−3039",
+    "PSR J1738+0333 dipole bound",
+    "Weber bars + resonant-mass legacy",
+    "laser-interferometer GW detection era",
+    "active/passive/inertial mass",
+    "WEP/EEP/SEP hierarchy",
+    "Hellings–Downs angular correlation",
+    "standard sirens",
+    "GW population inference",
+    "three-mass distinction",
+    "STF mass/current multipole moments M_L/J_L",
+    "Earth J2 quadrupole",
+    "shell theorems I–III",
+    "no gravitational shielding",
+    "tidal tensor + geodesic deviation + Roche limit",
+    "geoid + free-air/Bouguer anomalies + mGal units",
+    "GRACE/GOCE satellite gravimetry (Level C)",
+    "PN parameter ε",
+    "PN bookkeeping orders + half-integer radiation-reaction orders",
+    "trace-reversed metric perturbation + harmonic/TT gauges",
+    "plus/cross polarizations + detector antenna response",
+    "beyond-GR polarization modes (scalar, vector, longitudinal)",
+    "GW frequency bands nHz–kHz + detector-band mapping",
+    "IMR phases (inspiral/merger/ringdown)",
+    "chirp mass + chirp rate",
+    "characteristic strain",
+    "linear vs nonlinear (Christodoulou) memory",
+    "PN approximation as concept (regime label, two sectors, domain of validity)",
+    "post-Minkowskian expansion (G-expansion at fixed v)",
+    "PPN formalism as concept — γ/β preview, parameter-to-observable map",
+    "detector-type taxonomy: laser interferometry / resonant mass / PTA / atom interferometry",
+    "Fabry–Pérot cavity effective arm length; seismic/thermal/quantum noise budget",
+    "Hellings–Downs correlation as GW-background signature",
+    "standard siren / dark siren / bright siren; D_L–inclination degeneracy",
+    "source-frame vs detector-frame (redshifted) masses",
+    "terminology distinctions: strain/amplitude/displacement; chirp vs total mass; z vs D_L; WEP vs SEP; quadrupole vs dipole",
+    "h_+, h_× as two helicity states of one spin-2 field",
+    "common-misconceptions catalog (25 items, Inst-08)",
+    "STF tensor algebra + spherical-harmonic correspondence",
+    "retarded Green's function + causal propagation + near/far zones",
+    "residual gauge + TT gauge physical interpretation",
+    "mass-type vs current-type radiative multipoles (U_L/V_L parity)",
+    "quadrupole tensor + quadrupole luminosity formula",
+    "higher-multipole hierarchy + mass-asymmetry selection rule",
+    "gravitoelectromagnetism (flagged analogy) + Lense–Thirring scale",
+    "Liénard–Wiechert-type retarded solutions (intro)"
+  ],
+  "scientists": [
+    "Newton, I.",
+    "Kepler, J.",
+    "Galileo, G.",
+    "Hooke, R.",
+    "Halley, E.",
+    "Clairaut, A.-C.",
+    "Euler, L.",
+    "d'Alembert, J. le R.",
+    "Lagrange, J.-L.",
+    "Laplace, P.-S.",
+    "Cavendish, H.",
+    "Adams, J. C.",
+    "Le Verrier, U.-J.",
+    "Galle, J. G.",
+    "Eötvös, R.",
+    "Pekár, D.",
+    "Fekete, E.",
+    "Einstein, A.",
+    "Nordström, G.",
+    "Hilbert, D.",
+    "Hoffmann, B.",
+    "Rosen, N.",
+    "Infeld, L.",
+    "Mach, E.",
+    "Newcomb, S.",
+    "Eddington, A. S.",
+    "Dyson, F. W.",
+    "Pound, R. V.",
+    "Rebka, G. A.",
+    "Shapiro, I. I.",
+    "Everitt, C. W. F.",
+    "Bertotti, B.",
+    "Ciufolini, I.",
+    "Brans, C.",
+    "Dicke, R. H.",
+    "Nordtvedt, K.",
+    "Will, C. M.",
+    "Hulse, R. A.",
+    "Taylor, J. H.",
+    "Peters, P. C.",
+    "Lyne, A. G.",
+    "Kramer, M.",
+    "Freire, P. C. C.",
+    "Weber, J.",
+    "Weiss, R.",
+    "Forward, R. L.",
+    "Braginsky, V. B.",
+    "Thorne, K. S.",
+    "Hellings, R. W.",
+    "Downs, G. S.",
+    "Hogan, J. M.",
+    "Kasevich, M. A.",
+    "Dimopoulos, S.",
+    "Kawamura, S.",
+    "Punturo, M.",
+    "Reitze, D.",
+    "Tapley, B. D.",
+    "Rummel, R.",
+    "Hofmann-Wellenhof, B.",
+    "Mei, J."
+  ],
+  "experiments": [
+    "Newton lunar test (worked, Inst-02)",
+    "Maupertuis/Paris Academy meridian-arc expeditions (1735–1744, §2.2)",
+    "Clairaut lunar variation calculation (1749, §2.2)",
+    "Cavendish torsion balance / Earth-density measurement (1798, worked Inst-03)",
+    "Le Verrier/Adams prediction + Galle observation of Neptune (1846, §2.3.2)",
+    "Mercury perihelion anomaly analyses 1859–1890s (worked Inst-03)",
+    "Eötvös torsion-balance equivalence series 1885–1922 (§2.4.1)",
+    "Einstein 1911 light-bending prediction / Nordström rival (1913–15)",
+    "Dyson–Eddington–Davidson 1919 eclipse expeditions (1920 analysis)",
+    "Pound–Rebka Harvard-tower redshift (1960)",
+    "Shapiro radar-delay tests Mercury/Venus (1968)",
+    "Gravity Probe B polar-orbit gyroscopes (2004–2011)",
+    "Cassini solar-conjunction radio tracking (2002–2003)",
+    "Brans–Dicke scalar–tensor framework (1961)",
+    "Apollo lunar retroreflectors / LLR Nordtvedt tests (1969–)",
+    "Arecibo binary-pulsar discovery PSR 1913+16 (1974/75)",
+    "Parkes double-pulsar discovery J0737−3039 (2003)",
+    "Weber resonant-mass bars Maryland (1960s–70s)",
+    "LIGO construction Hanford/Livingston (1990–2002)",
+    "Advanced LIGO O1–O4 + Virgo + KAGRA network (2015–)",
+    "GW150914 binary-black-hole merger (2015-09-14)",
+    "GW170817 + GRB 170817A kilonova (2017-08-17)",
+    "GWTC-1/2/3 compact-binary catalogs (2019–2023)",
+    "NANOGrav 12.5-yr/15-yr + EPTA DR2 + InPTA DR1 Hellings–Downs evidence (2020–2023)",
+    "LISA adoption 2025 + LISA Pathfinder (2016)",
+    "MICROSCOPE space equivalence-principle test (2017–)",
+    "GRACE formation-flying gravity mapping (2002–2017, §3.4.2)",
+    "GOCE gradiometer static gravity field (2009–2013, §3.4.2)",
+    "solid-Earth/lunar/solar tide measurements (§3.4.1, §7.1 pending)",
+    "NANOGrav 15-yr + EPTA DR2 + InPTA DR1 + PPTA DR2 + IPTA DR2 Hellings–Downs evidence (2020–2023)",
+    "GW170817 bright-siren H₀ measurement + dark-siren population analyses",
+    "LISA adoption 2025 (ESA)",
+    "Taiji + TianQin mission programs (China)",
+    "LIGO–India observatory (approved)",
+    "atom-interferometer GW detector concepts (MAGIS/ZAIGA/ELGAR — no detection as of cutoff)",
+    "EGM2008 spherical-harmonic gravity model"
+  ],
+  "references": "plan/BIBLIOGRAPHY.md (107 entries after gap-fill additions B100–B107, all verified 2026-11-24); cited so far: B01–B10, B14, B15, B16–B31, B35–B54, B56, B58–B69, B72, B76, B80–B93, B95–B99, B102, B103, B104, B107 (Inst-09 first cited B16, B31, B42; verified-but-uncited: B55, B77, B78, B89, B94 — B89 retains a Stage-2 page/DOI flag; B100, B101, B105, B106 reserved for geodesy sections)",
+  "related_domains": [
+    1,
+    16,
+    17,
+    31,
+    32,
+    33,
+    34,
+    42,
+    44,
+    46,
+    47,
+    48,
+    49
+  ],
+  "open_problems": [
+    "IMBH population",
+    "PTA background interpretation (SMBHB vs new physics)",
+    "EMRI/IMRI waveform accuracy for LISA",
+    "higher-PN completeness",
+    "H0 tension via GW sirens",
+    "quantum-gravity signatures",
+    "alternative-theory surviving parameter space",
+    "memory detection",
+    "NS EOS from GWs",
+    "long-term space/lunar detectors"
+  ],
+  "known_limitations": [
+    "Audit pending — status installments_complete_audit_pending",
+    "Inst-08 Worked Example 8.1 has a known factor-of-ten exponent slip in the reported h(100 Hz) for GW170817 (≈8.6e-22 reported; recomputation gives ≈8.6e-23) — flagged for errata/audit, not silently corrected",
+    "Multipole normalization conventions differ across B56/B59/B64 — flagged in Inst-09 continuity record",
+    "B89 (Cosmic Explorer) retained a residual bibliography flag and was avoided in citations",
+    "Higher-multipole PN placement deferred to Inst-10 and covered in Part 10 deep dive",
+    "Newtonian lunar-test precision flagged Level C",
+    "GW150914 strain example uses leading-order quadrupole coefficient — flagged Level B",
+    "Quantum-gravity signatures (echoes, discreteness) are Level D/E — no confirmed evidence",
+    "GW memory detectability is Level C/D — theoretically motivated, observationally unconfirmed"
+  ],
+  "last_revised": "2026-11-24",
+  "research_cutoff": "2026-11-24",
+  "audit_history": [
+    {
+      "date": "2026-11-24",
+      "file": "audit/PHYS-D35_AUDIT.md",
+      "result": "3 numerical findings (2 MAJOR, 1 MODERATE) + 2 MINOR; no CRITICAL"
+    },
+    {
+      "date": "2026-11-24",
+      "file": "installments/PHYS-D35-ERRATA-01.md",
+      "result": "E-01..E-04 corrections recorded per S4"
+    },
+    {
+      "date": "2026-11-24",
+      "file": "audit/PHYS-D35_REAUDIT.md",
+      "result": "all findings dispositioned; recommended complete_audited"
+    }
+  ]
+}

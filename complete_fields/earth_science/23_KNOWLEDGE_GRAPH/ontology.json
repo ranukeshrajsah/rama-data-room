@@ -1,0 +1,93 @@
+{
+  "ontology_name": "Earth Sciences Knowledge Graph",
+  "version": "1.1.0",
+  "authoring_agent": "AG-TP8",
+  "date": "2026-11-25",
+  "entity_types": {
+    "discipline": "A branch of Earth science (e.g., geology, oceanography).",
+    "concept": "A named idea, feature, unit, or phenomenon in Earth science.",
+    "mineral": "A naturally occurring inorganic crystalline solid with a defined composition.",
+    "rock": "A consolidated or lithified aggregate of minerals or organic matter.",
+    "element": "A chemical element relevant to Earth science (symbol + atomic number).",
+    "isotope": "An isotope of an element, stable or radioactive, used in dating or tracers.",
+    "process": "A geological, geochemical, hydrological, or biogeochemical process.",
+    "location": "A geographic place, region, body of water, or named geologic feature.",
+    "hazard": "A natural hazard or hazardous event/process.",
+    "instrument": "A device or platform used to measure Earth system properties.",
+    "equation": "A mathematical equation fundamental to an Earth science domain.",
+    "model": "A conceptual or computational model of an Earth system.",
+    "theory": "A scientific theory or hypothesis in Earth science.",
+    "formation": "A formally named lithostratigraphic unit (formation, group, member) in the geological record.",
+    "period": "A unit of geological time (eon, era, period, epoch, or stage) on the chronostratigraphic scale.",
+    "scientist": "A researcher who contributed to Earth sciences.",
+    "method": "A field, laboratory, remote-sensing, or computational method used in Earth science.",
+    "soil_order": "A taxonomic soil classification unit (USDA Soil Taxonomy order or WRB Reference Soil Group).",
+    "aquifer": "A body of permeable rock or sediment that stores and transmits groundwater.",
+    "climate_index": "A diagnostic index used to characterize climate variability and oscillations.",
+    "dataset": "A curated Earth observation, remote-sensing, or reference dataset.",
+    "glacier": "A persistent body of ice formed from accumulated snow (glacier, ice sheet, ice shelf, glacier system).",
+    "ocean_current": "A large-scale, coherent movement of seawater driven by winds, density, and Earth rotation.",
+    "plate": "A major lithospheric plate of the Earth, bounded by divergent, convergent, or transform margins.",
+    "volcano": "A vent or fissure in the crust through which magma, ash, and gases erupt."
+  },
+  "predicates": {
+    "IS_A": "Subject is a subtype/instance of object.",
+    "PART_OF": "Subject is a component or subdivision of object.",
+    "COMPOSED_OF": "Subject is made up of object (material, mineral, element).",
+    "FORMED_BY": "Subject is produced or created by object (process).",
+    "CAUSED_BY": "Subject is caused or triggered by object.",
+    "INFLUENCES": "Subject affects or drives object.",
+    "INTERACTS_WITH": "Subject and object interact (symmetric, weak).",
+    "MEASURED_BY": "Subject is measured or observed using object (instrument/concept).",
+    "MODELED_BY": "Subject is represented or simulated by object (model/concept).",
+    "OCCURS_IN": "Subject is found or takes place within object.",
+    "ASSOCIATED_WITH": "General association between subject and object.",
+    "PRECEDES": "Subject occurs before object in time or sequence.",
+    "FOLLOWS": "Subject occurs after object in time or sequence.",
+    "DERIVED_FROM": "Subject originates or descends from object.",
+    "EVIDENCED_BY": "Subject is supported or recorded by object.",
+    "EXPLAINS": "Subject accounts for or explains object.",
+    "REQUIRES": "Subject depends on or needs object.",
+    "APPLIED_IN": "Subject is used in the domain or context of object.",
+    "AFFECTS": "Subject changes or impacts object.",
+    "TRANSFORMS_INTO": "Subject converts or decays into object."
+  },
+  "entity_schema": {
+    "required_fields": [
+      "id",
+      "type",
+      "name",
+      "attributes",
+      "provenance",
+      "confidence",
+      "verification_status"
+    ],
+    "id": "stable snake_case identifier, unique within the graph",
+    "type": "one of the entity_types keys",
+    "name": "human-readable canonical name",
+    "attributes": "object of type-specific properties (may be empty)",
+    "provenance": "authoring agent identifier (AG-22 for this corpus)",
+    "confidence": "high | medium | low",
+    "verification_status": "established | accepted | debated | hypothesis | unverified"
+  },
+  "relationship_schema": {
+    "required_fields": [
+      "subject",
+      "predicate",
+      "object",
+      "provenance",
+      "confidence"
+    ],
+    "subject": "entity id",
+    "predicate": "one of the predicates keys",
+    "object": "entity id",
+    "provenance": "authoring agent identifier (AG-22)",
+    "confidence": "high | medium | low"
+  },
+  "conventions": {
+    "id_format": "lowercase snake_case ASCII",
+    "process_vs_concept": "Dynamic verbs and named processes use type 'process'; static features, units, and phenomena use 'concept'.",
+    "hazard_typing": "Events and phenomena that directly threaten life or property use type 'hazard'.",
+    "no_dangling_refs": "Every subject and object must resolve to an entity id in entities.jsonl."
+  }
+}

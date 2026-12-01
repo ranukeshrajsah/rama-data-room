@@ -1,0 +1,62 @@
+{
+  "record_id": "PHYS-DS-SERIES-QHO-001",
+  "record_type": "physics.chart_series",
+  "series_name": "quantum_harmonic_oscillator_levels",
+  "x_label": "quantum number n",
+  "y_label": "energy E_n",
+  "unit": "eV",
+  "point_count": 11,
+  "points": [
+    {
+      "x": 0,
+      "y": 0.09873
+    },
+    {
+      "x": 1,
+      "y": 0.2962
+    },
+    {
+      "x": 2,
+      "y": 0.49366
+    },
+    {
+      "x": 3,
+      "y": 0.69112
+    },
+    {
+      "x": 4,
+      "y": 0.88859
+    },
+    {
+      "x": 5,
+      "y": 1.08605
+    },
+    {
+      "x": 6,
+      "y": 1.28351
+    },
+    {
+      "x": 7,
+      "y": 1.48098
+    },
+    {
+      "x": 8,
+      "y": 1.67844
+    },
+    {
+      "x": 9,
+      "y": 1.8759
+    },
+    {
+      "x": 10,
+      "y": 2.07337
+    }
+  ],
+  "metadata": {
+    "model": "E_n = hbar omega (n + 1/2)",
+    "params": {
+      "omega_rad_s": 300000000000000.0
+    },
+    "notes": "Discrete spectrum; tests categorical x-axis / bar rendering."
+  }
+}

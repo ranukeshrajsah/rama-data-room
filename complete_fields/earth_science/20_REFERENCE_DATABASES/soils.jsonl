@@ -1,0 +1,40 @@
+{"id":"soil_usda_oxisol","name":"Oxisol","category":"USDA soil order","texture":"deeply weathered, kaolinitic","formation":"tropical humid climates","diagnostic_features":"oxic horizon, low CEC, red/yellow","verification_status":"verified"}
+{"id":"soil_usda_ultisol","name":"Ultisol","category":"USDA soil order","texture":"clayey, acidic","formation":"warm humid climates","diagnostic_features":"argillic horizon, low base saturation","verification_status":"verified"}
+{"id":"soil_usda_mollisol","name":"Mollisol","category":"USDA soil order","texture":"dark, high base","formation":"grassland climates","diagnostic_features":"mollic epipedon, high fertility","verification_status":"verified"}
+{"id":"soil_usda_alfisol","name":"Alfisol","category":"USDA soil order","texture":"clayey","formation":"humid temperate","diagnostic_features":"argillic horizon, moderate-high base","verification_status":"verified"}
+{"id":"soil_usda_entisol","name":"Entisol","category":"USDA soil order","texture":"young, weak horizons","formation":"recently deposited","diagnostic_features":"minimal horizon development","verification_status":"verified"}
+{"id":"soil_usda_inceptisol","name":"Inceptisol","category":"USDA soil order","texture":"weakly developed","formation":"young soils","diagnostic_features":"cambic horizon","verification_status":"verified"}
+{"id":"soil_usda_aridisol","name":"Aridisol","category":"USDA soil order","texture":"arid-zone","formation":"dry climates","diagnostic_features":"calcic/gypsic horizons","verification_status":"verified"}
+{"id":"soil_usda_vertisol","name":"Vertisol","category":"USDA soil order","texture":"clayey, high shrink-swell","formation":"seasonal wet-dry","diagnostic_features":"slickensides, cracks","verification_status":"verified"}
+{"id":"soil_usda_spodosol","name":"Spodosol","category":"USDA soil order","texture":"sandy","formation":"cool humid forest","diagnostic_features":"spodic horizon (Bh)","verification_status":"verified"}
+{"id":"soil_usda_andisol","name":"Andisol","category":"USDA soil order","texture":"volcanic ash","formation":"volcanic regions","diagnostic_features":"allophane/imogolite, high P retention","verification_status":"verified"}
+{"id":"soil_usda_gelisol","name":"Gelisol","category":"USDA soil order","texture":"permafrost-affected","formation":"permafrost regions","diagnostic_features":"cryoturbation, permafrost","verification_status":"verified"}
+{"id":"soil_usda_histosol","name":"Histosol","category":"USDA soil order","texture":"organic","formation":"wetlands","diagnostic_features":"high organic matter","verification_status":"verified"}
+{"id":"soil_wrb_fluvisol","name":"Fluvisol","category":"WRB","texture":"young alluvial","formation":"floodplains","diagnostic_features":"fluvic material","verification_status":"verified"}
+{"id":"soil_wrb_luvisol","name":"Luvisol","category":"WRB","texture":"clayey","formation":"temperate forest","diagnostic_features":"argic horizon, high base","verification_status":"verified"}
+{"id":"soil_wrb_nitisol","name":"Nitisol","category":"WRB","texture":"red, clayey","formation":"tropical","diagnostic_features":"nitic horizon","verification_status":"verified"}
+{"id":"soil_wrb_plinthosol","name":"Plinthosol","category":"WRB","texture":"plinthite","formation":"seasonal wet tropics","diagnostic_features":"iron-rich hardpan","verification_status":"verified"}
+{"id":"soil_wrb_cambisol","name":"Cambisol","category":"WRB","texture":"young","formation":"recently weathered","diagnostic_features":"cambic horizon","verification_status":"verified"}
+{"id":"soil_wrb_lixisol","name":"Lixisol","category":"WRB","texture":"clayey, acidic","formation":"tropical","diagnostic_features":"argic horizon, low base","verification_status":"verified"}
+{"id":"soil_wrb_albeluvisol","name":"Albeluvisol","category":"WRB","texture":"clayey","formation":"cool humid","diagnostic_features":"albic horizon over argic","verification_status":"verified"}
+{"id":"soil_wrb_gypsisol","name":"Gypsisol","category":"WRB","texture":"gypsiferous","formation":"arid","diagnostic_features":"gypsum accumulation","verification_status":"verified"}
+{"id":"soil_wrb_solonchak","name":"Solonchak","category":"WRB","texture":"saline","formation":"arid","diagnostic_features":"high salt content","verification_status":"verified"}
+{"id":"soil_wrb_solonetz","name":"Solonetz","category":"WRB","texture":"sodic","formation":"semi-arid","diagnostic_features":"natric horizon","verification_status":"verified"}
+{"id":"soil_wrb_arnisol","name":"Arenosol","category":"WRB","texture":"sandy","formation":"various","diagnostic_features":"coarse texture","verification_status":"verified"}
+{"id":"soil_wrb_leptosol","name":"Leptosol","category":"WRB","texture":"shallow","formation":"steep terrain","diagnostic_features":"continuous rock","verification_status":"verified"}
+{"id":"soil_wrb_umbrisol","name":"Umbrisol","category":"WRB","texture":"acidic organic surface","formation":"cool humid","diagnostic_features":"umbric horizon","verification_status":"verified"}
+{"id":"soil_wrb_mollisol_wrb","name":"Chernozem (WRB)","category":"WRB","texture":"dark, high base","formation":"grassland","diagnostic_features":"chernic horizon","verification_status":"verified"}
+{"id":"soil_wrb_phaeozem","name":"Phaeozem","category":"WRB","texture":"dark","formation":"grassland/forest","diagnostic_features":"mollic-like horizon","verification_status":"verified"}
+{"id":"soil_wrb_luvic","name":"Planosol","category":"WRB","texture":"clayey","formation":"seasonal wet","diagnostic_features":"abrupt textural change","verification_status":"verified"}
+{"id":"soil_wrb_glacial","name":"Stagnic properties","category":"WRB","texture":"varied","formation":"seasonal waterlogging","diagnostic_features":"stagnic color patterns","verification_status":"verified"}
+{"id":"soil_wrb_podzol","name":"Podzol","category":"WRB","texture":"sandy","formation":"cool humid forest","diagnostic_features":"spodic horizon","verification_status":"verified"}
+{"id":"soil_wrb_anthrosol","name":"Anthrosol","category":"WRB","texture":"varied","formation":"human-modified","diagnostic_features":"anthropic horizon","verification_status":"verified"}
+{"id":"soil_wrb_technosol","name":"Technosol","category":"WRB","texture":"varied","formation":"human-made","diagnostic_features":"technical material","verification_status":"verified"}
+{"id":"soil_wrb_cryosol","name":"Cryosol","category":"WRB","texture":"permafrost","formation":"polar/high altitude","diagnostic_features":"cryogenic features","verification_status":"verified"}
+{"id":"soil_wrb_organosol","name":"Organosol","category":"WRB","texture":"organic","formation":"wetlands","diagnostic_features":"high organic matter","verification_status":"verified"}
+{"id":"soil_wrb_plinthosol2","name":"Petrosol","category":"WRB","texture":"hard rock","formation":"exposed bedrock","diagnostic_features":"continuous rock <10cm","verification_status":"verified"}
+{"id":"soil_wrb_regosol","name":"Regosol","category":"WRB","texture":"weakly developed","formation":"young","diagnostic_features":"minimal horizons","verification_status":"verified"}
+{"id":"soil_wrb_calcisol","name":"Calcisol","category":"WRB","texture":"calcareous","formation":"arid/semi-arid","diagnostic_features":"calcic horizon","verification_status":"verified"}
+{"id":"soil_wrb_durisol","name":"Durisol","category":"WRB","texture":"siliceous cement","formation":"seasonal wet-dry","diagnostic_features":"duric horizon","verification_status":"verified"}
+{"id":"soil_wrb_alisol","name":"Alisol","category":"WRB","texture":"clayey, acidic","formation":"tropical humid","diagnostic_features":"argic horizon, low base","verification_status":"verified"}
+{"id":"soil_wrb_ferralsol","name":"Ferralsol","category":"WRB","texture":"ferruginous","formation":"tropical","diagnostic_features":"ferrallic properties","verification_status":"verified"}

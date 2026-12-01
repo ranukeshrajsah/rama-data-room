@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dataset.schema.json",
+  "title": "Physics dataset record (jsonl/tsv row or series file)",
+  "allOf": [{"$ref": "record.schema.json"}],
+  "properties": {
+    "record_type": {"enum": ["physics.physical_constant", "physics.material_property", "physics.kinematics_benchmark", "physics.oscillator_params", "physics.circuit_measurement", "physics.state_transition_graph", "physics.force_graph", "physics.chart_series"]},
+    "quantity": {"type": "string"},
+    "symbol": {"type": "string"},
+    "value": {"type": "number"},
+    "unit": {"type": "string"},
+    "certainty_class": {"enum": ["exact", "measured", "derived", "approximate"]},
+    "relative_uncertainty": {"type": "number", "minimum": 0},
+    "points": {"type": "array", "items": {"type": "object"}},
+    "nodes": {"type": "array"},
+    "edges": {"type": "array"}
+  }
+}

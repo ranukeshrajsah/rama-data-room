@@ -1,0 +1,827 @@
+id	type	label	domain_ref	file_ref	status
+CMP-000214	CMP	Argon	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000215	CMP	Helium	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000216	CMP	Neon	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000217	CMP	Krypton	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000218	CMP	Xenon	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000219	CMP	Nitrous oxide	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000220	CMP	Gibbsite (aluminium hydroxide, α-form)	D011	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000221	CMP	Boehmite (aluminium oxyhydroxide, γ-AlOOH)	D011	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000222	CMP	Diaspore (aluminium oxyhydroxide, α-AlOOH)	D011	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000223	CMP	Tricalcium phosphate	D031	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000224	CMP	Dicalcium phosphate	D076	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000225	CMP	Monocalcium phosphate	D076	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000226	CMP	Diammonium phosphate	D076	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000227	CMP	Ammonium dihydrogen phosphate	D076	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000228	CMP	Carnallite	D076	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000229	CMP	Pyrite (iron disulfide)	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000230	CMP	Chalcopyrite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000231	CMP	Chalcocite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000232	CMP	Sphalerite (zinc sulfide)	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000233	CMP	Smithsonite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000234	CMP	Siderite (iron carbonate)	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000235	CMP	Goethite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000236	CMP	Lepidocrocite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000237	CMP	Ilmenite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000238	CMP	Chromite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000239	CMP	Pentlandite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000240	CMP	Molybdenite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000241	CMP	Scheelite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000242	CMP	Galena	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000243	CMP	Cerussite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000244	CMP	Anglesite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000245	CMP	Cinnabar (mercury sulfide)	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000246	CMP	Malachite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000247	CMP	Azurite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000248	CMP	Dolomite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000249	CMP	Celestite (strontium sulfate)	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000250	CMP	Anhydrite (calcium sulfate)	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000251	CMP	Graphite	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000252	CMP	Diamond	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000253	CMP	Zircon	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000254	CMP	Kaolinite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000255	CMP	Talc	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000256	CMP	Muscovite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000257	CMP	Montmorillonite (smectite group representative)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000258	CMP	Wollastonite	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000259	CMP	Nepheline	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000260	CMP	Orthoclase	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000261	CMP	Albite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000262	CMP	Anorthite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000263	CMP	Forsterite (olivine group)	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000264	CMP	Monazite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000265	CMP	Bastnäsite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000266	CMP	Rhodochrosite	D042	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000267	CMP	Alite (tricalcium silicate)	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000268	CMP	Belite (dicalcium silicate)	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000269	CMP	Tricalcium aluminate (C3A)	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000270	CMP	Tetracalcium aluminoferrite (C4AF)	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000271	CMP	Ettringite	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000272	CMP	Tobermorite	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000273	CMP	Ordinary Portland cement (OPC, product class)	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000274	CMP	Silica fume (amorphous SiO2)	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000275	CMP	Sodium aluminate	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000276	CMP	Ferric sulfate	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000277	CMP	Ferrous sulfate (anhydrous)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000278	CMP	Polyaluminium chloride (PAC, product class)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000279	CMP	Monochloramine (chloramine)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000280	CMP	Sodium chlorite	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000281	CMP	Sodium fluoride	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000282	CMP	Sodium hexametaphosphate (SHMP)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000283	CMP	Sodium dichloroisocyanurate (SDIC)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000284	CMP	Polyacrylamide (PAM, water-treatment grade)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000285	CMP	Silicon (crystalline)	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000286	CMP	Germanium	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000287	CMP	Gallium	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000288	CMP	Gallium arsenide (GaAs)	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000289	CMP	Gallium nitride (GaN)	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000290	CMP	Indium phosphide (InP)	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000291	CMP	Cadmium telluride (CdTe)	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000292	CMP	Silicon nitride (Si3N4)	D039	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000293	CMP	Gallium(III) oxide (Ga2O3)	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000294	CMP	Sapphire (single-crystal α-Al2O3)	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000295	CMP	Quartz crystal (piezoelectric grade)	D050	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000296	CMP	ANFO (ammonium nitrate–fuel oil emulsion)	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000297	CMP	Nitroglycerin (hazard-class record)	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000298	CMP	2,4,6-Trinitrotoluene (TNT, hazard-class record)	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000299	CMP	Ultramarine (lazurite pigment)	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000300	CMP	Prussian blue (ferric ferrocyanide)	D012	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000301	CMP	Chrome yellow (lead chromate)	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000302	CMP	Cadmium sulfide (pigment yellow / semiconductor)	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000303	CMP	Carbon black	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000304	CMP	Cobalt blue (cobalt aluminate)	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000305	CMP	Copper phthalocyanine blue	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000306	CMP	R-134a (HFC-134a)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000307	CMP	R-32 (difluoromethane)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000308	CMP	R-125 (pentafluoroethane)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000309	CMP	R-410A (refrigerant blend)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000310	CMP	R-22 (chlorodifluoromethane)	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000311	CMP	R-12 (dichlorodifluoromethane)	D043	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000312	CMP	R-1234yf (2,3,3,3-tetrafluoroprop-1-ene)	D049	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000313	CMP	R-1234ze (trans-1,3,3,3-tetrafluoroprop-1-ene)	D049	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000314	CMP	Propane (R-290, refrigerant/natural gas)	D049	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000315	CMP	Isobutane (R-600a)	D049	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000316	CMP	Dinitrogen tetroxide (N2O4)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000317	CMP	Hydrazine	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000318	CMP	Unsymmetrical dimethylhydrazine (UDMH)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000319	CMP	Monomethylhydrazine (MMH)	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000320	CMP	Ammonium perchlorate	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000321	CMP	Potassium perchlorate	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000322	CMP	Sodium perchlorate	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000323	CMP	Antimony(III) oxide	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000324	CMP	Tris(2-chloroethyl) phosphate (TCEP)	D037	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000325	CMP	Decabromodiphenyl ether (decaBDE, class record)	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000326	CMP	Melamine	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000327	CMP	Ammonium polyphosphate (APP)	D037	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000328	CMP	Nitrilotriacetic acid (NTA)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000329	CMP	Diethylenetriaminepentaacetic acid (DTPA)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000330	CMP	1-Hydroxyethylidene-1,1-diphosphonic acid (HEDP)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000331	CMP	Aminotrimethylene phosphonic acid (ATMP)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000332	CMP	Ethylene glycol-bis(2-aminoethyl ether)-N,N,N',N'-tetraacetic acid (EGTA)	D080	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000333	CMP	Sodium dodecyl sulfate (SDS)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000334	CMP	Linear alkylbenzene sulfonate (LAS)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000335	CMP	Cetyltrimethylammonium bromide (CTAB)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000336	CMP	Alcohol ethoxylates (nonionic surfactants, class record)	D057	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000337	CMP	Monosodium glutamate (MSG)	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000338	CMP	Sodium benzoate	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000339	CMP	Potassium sorbate	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000340	CMP	Calcium propionate	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000341	CMP	Sodium citrate	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000342	CMP	Phosphoric acid	D076	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000343	CMP	Sodium silicate (water glass)	D038	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000344	CMP	Sodium cyanide	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000345	CMP	Calcium carbide	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000346	CMP	Sodium dithionite	D036	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000347	CMP	Sodium metabisulfite	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000348	CMP	Sodium bisulfite	D077	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000349	CMP	Calcium nitrate tetrahydrate	D076	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-000350	CMP	Red phosphorus	D093	03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md	archive
+CMP-O176	CMP	Atorvastatin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O177	CMP	Simvastatin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O178	CMP	Rosuvastatin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O179	CMP	Sertraline	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O180	CMP	Fluoxetine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O181	CMP	Duloxetine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O182	CMP	Venlafaxine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O183	CMP	Quetiapine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O184	CMP	Olanzapine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O185	CMP	Risperidone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O186	CMP	Haloperidol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O187	CMP	Clozapine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O188	CMP	Aripiprazole	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O189	CMP	Methylphenidate	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O190	CMP	Amphetamine (descriptive)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O191	CMP	Lamotrigine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O192	CMP	Levetiracetam	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O193	CMP	Valproic acid	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O194	CMP	Gabapentin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O195	CMP	Pregabalin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O196	CMP	Topiramate	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O197	CMP	Azithromycin	D081	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O198	CMP	Clarithromycin	D081	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O199	CMP	Clindamycin	D081	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O200	CMP	Doxycycline	D081	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O201	CMP	Levofloxacin	D081	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O202	CMP	Metoprolol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O203	CMP	Amlodipine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O204	CMP	Lisinopril	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O205	CMP	Losartan	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O206	CMP	Hydrochlorothiazide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O207	CMP	Spironolactone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O208	CMP	Glipizide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O209	CMP	Glyburide (glibenclamide)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O210	CMP	Albuterol (salbutamol)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O211	CMP	Montelukast	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O212	CMP	Loratadine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O213	CMP	Fexofenadine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O214	CMP	Famotidine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O215	CMP	Ranitidine (withdrawn — historical)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O216	CMP	Ondansetron	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O217	CMP	Loperamide	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O218	CMP	Clopidogrel	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O219	CMP	Pantoprazole	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O220	CMP	Esomeprazole	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O221	CMP	Finasteride	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O222	CMP	Tamsulosin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O223	CMP	Sildenafil	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O224	CMP	Tadalafil	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O225	CMP	Isotretinoin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O226	CMP	Methotrexate	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O227	CMP	Cisplatin	D012	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O228	CMP	Carboplatin	D012	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O229	CMP	Imatinib	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O230	CMP	Tamoxifen	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O231	CMP	Letrozole	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O232	CMP	Propofol	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O233	CMP	Midazolam	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O234	CMP	Ketamine (descriptive — medical context only)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O235	CMP	Buprenorphine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O236	CMP	Methadone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O237	CMP	Fentanyl (descriptive — controlled substance, medical context only)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O238	CMP	Heroin (descriptive only — controlled substance)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O239	CMP	Cocaine (descriptive only — controlled substance)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O240	CMP	MDMA (descriptive only — controlled substance)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O241	CMP	LSD (descriptive only — controlled substance)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O242	CMP	THC (Δ9-tetrahydrocannabinol, descriptive — controlled substance)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O243	CMP	CBD (cannabidiol, descriptive — regulatory context)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O244	CMP	Psilocybin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O245	CMP	GHB (gamma-hydroxybutyric acid, descriptive — controlled substance)	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O246	CMP	Guaifenesin	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O247	CMP	Ephedrine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O248	CMP	Pseudoephedrine	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O249	CMP	Naloxone	D033	03_COMPOUND_ARCHIVE/compounds_drugs_natural_a.md	archive
+CMP-O250	CMP	Quinine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O251	CMP	Artemisinin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O252	CMP	Paclitaxel	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O253	CMP	Vinblastine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O254	CMP	Vincristine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O255	CMP	Reserpine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O256	CMP	Capsaicin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O257	CMP	Menthol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O258	CMP	d-Limonene	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O259	CMP	α-Pinene	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O260	CMP	β-Pinene	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O261	CMP	Vanillin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O262	CMP	Eugenol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O263	CMP	Curcumin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O264	CMP	Resveratrol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O265	CMP	Quercetin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O266	CMP	Rutin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O267	CMP	Lycopene	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O268	CMP	β-Carotene	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O269	CMP	Lutein	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O270	CMP	Zeaxanthin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O271	CMP	Chlorophyll-a	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O272	CMP	Heme (b-type, ferriprotoporphyrin IX)	D014	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O273	CMP	Bilirubin	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O274	CMP	Melanin (eumelanin class, descriptive)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O275	CMP	Collagen (descriptive class)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O276	CMP	Keratin (descriptive class)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O277	CMP	Glycogen	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O278	CMP	Pectin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O279	CMP	Agar	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O280	CMP	Sodium alginate	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O281	CMP	Carrageenan	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O282	CMP	Theobromine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O283	CMP	Theophylline	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O284	CMP	Estradiol	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O285	CMP	Testosterone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O286	CMP	Progesterone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O287	CMP	Triiodothyronine (T3)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O288	CMP	Aldosterone	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O289	CMP	Glucagon	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O290	CMP	Oxytocin	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O291	CMP	Vasopressin (arginine vasopressin, AVP)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O292	CMP	Prostaglandin E2 (PGE2)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O293	CMP	Thromboxane A2 (TXA2)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O294	CMP	Sodium lauryl sulfate (SLS)	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O295	CMP	Methylparaben	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O296	CMP	Propylparaben	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O297	CMP	Diethyl phthalate (DEP)	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O298	CMP	Bis(2-ethylhexyl) phthalate (DEHP)	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O299	CMP	Triclosan	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O300	CMP	Oxybenzone	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O301	CMP	Benzalkonium chloride (BAK)	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O302	CMP	Triethanolamine	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O303	CMP	Tetrasodium EDTA	D038	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O304	CMP	Salicylic acid	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O305	CMP	Hyaluronic acid	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O306	CMP	Squalene	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O307	CMP	Sulforaphane	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O308	CMP	Allicin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O309	CMP	Shikimic acid	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O310	CMP	Doxorubicin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O311	CMP	Strychnine (descriptive — toxic alkaloid, no operational detail)	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O312	CMP	Aconitine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O313	CMP	Camphor	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O314	CMP	Carvone	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O315	CMP	Citral	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O316	CMP	Geraniol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O317	CMP	Farnesol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O318	CMP	Phytol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O319	CMP	β-Sitosterol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O320	CMP	Ergosterol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O321	CMP	Glycyrrhizin	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O322	CMP	Berberine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O323	CMP	Piperine	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O324	CMP	6-Gingerol	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O325	CMP	Cinnamaldehyde	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O326	CMP	Anethole	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O327	CMP	Menthone	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O328	CMP	Pulegone	D020	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O329	CMP	Insulin (descriptive class record)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O330	CMP	Cortisol	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O331	CMP	Calcitonin (descriptive class record)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O332	CMP	Human growth hormone (descriptive class record)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+CMP-O333	CMP	Erythropoietin (descriptive class record)	D031	03_COMPOUND_ARCHIVE/compounds_drugs_natural_b.md	archive
+RXN-000111	RXN	Solvay process: lime regeneration of ammonium chloride	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000112	RXN	Leblanc process: sulfuric acid attack on salt	D016	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000113	RXN	Leblanc process: carbothermal reduction of sodium sulfate	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000114	RXN	Black-ash conversion: sodium sulfide to sodium carbonate	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000115	RXN	Lead chamber process: SO2 oxidation with NO catalyst	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000116	RXN	Nitric acid from Chile saltpeter and sulfuric acid	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000117	RXN	Electric arc process: direct N2 + O2 oxidation to NO	D016	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000118	RXN	N2O5 preparation by NO2 oxidation	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000119	RXN	Anthraquinone process: hydrogen peroxide synthesis (net)	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000120	RXN	Chlor-alkali: diaphragm cell electrolysis of brine	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000121	RXN	Chlor-alkali: membrane cell electrolysis of brine	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000122	RXN	Mercury-cell chlor-alkali: sodium amalgam decomposition	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000123	RXN	Dow process: calcium carbide nitridation	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000124	RXN	Calcium cyanamide hydrolysis to ammonia (Frank–Caro/Dow)	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000125	RXN	Castner–Kellner molten-salt electrolysis (sodium production)	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000126	RXN	Hargreaves process: salt cake from SO2 oxidation	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000127	RXN	Salt-cake furnace: NaCl + NaHSO4 → Na2SO4 + HCl	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000128	RXN	Hydrofluoric acid production: fluorspar + sulfuric acid	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000129	RXN	Wet-process phosphoric acid: rock acidulation	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000130	RXN	Thermal phosphoric acid: elemental phosphorus route	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000131	RXN	Gypsum calcination to plaster of Paris	D039	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000132	RXN	Superphosphate manufacture: acidulation of phosphate rock	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000133	RXN	Slaking of quicklime	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000134	RXN	Carbonation of lime (mortar hardening / Ca-cycle closure)	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000135	RXN	Methane partial oxidation (POX) to syngas	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000136	RXN	Coal/char steam gasification	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000137	RXN	Biomass/steam gasification (cellulose model)	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000138	RXN	Sulfur–iodine thermochemical water-splitting cycle (net)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000139	RXN	Photoelectrochemical water splitting	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000140	RXN	Photocatalytic water splitting (TiO2-class)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000141	RXN	Dry reforming of methane	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000142	RXN	Catalytic methanation (CO + H2 → CH4)	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000143	RXN	Methanol synthesis from syngas	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000144	RXN	Higher alcohol synthesis from syngas	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000145	RXN	Oxo synthesis (hydroformylation): propene → butanal	D029	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000146	RXN	Reverse water–gas shift	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000147	RXN	Basic oxygen steelmaking: decarburization of molten iron	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000148	RXN	Bayer process: bauxite digestion in caustic	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000149	RXN	Bayer process: seeded aluminate precipitation	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000150	RXN	Carbothermic aluminum reduction	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000151	RXN	Copper matte smelting	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000152	RXN	Copper electrowinning from sulfate electrolyte	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000153	RXN	Copper solvent extraction (SX): Cu2+ + extractant → organic complex	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000154	RXN	Zinc oxide acid leaching	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000155	RXN	Zinc electrowinning	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000156	RXN	Lead concentrate roasting	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000157	RXN	Nickel laterite high-pressure acid leaching (HPAL)	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000158	RXN	Aluminothermic chromium reduction	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000159	RXN	Kroll process: titanium tetrachloride reduction	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000160	RXN	Kroll process for zirconium	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000161	RXN	Uranium ore acid leaching	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000162	RXN	PUREX uranium/plutonium solvent extraction (schematic)	D093	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000163	RXN	Lithium carbonate precipitation	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000164	RXN	Downs process: molten NaCl electrolysis	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000165	RXN	Pidgeon process: ferrosilicon reduction of MgO	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000166	RXN	Electrolytic calcium production	D028	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000167	RXN	Fluorine production: electrolytic HF decomposition	D036	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000168	RXN	Technetium-99m production (molybdenum neutron activation)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000169	RXN	Astatine-211 production (bismuth alpha bombardment)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000170	RXN	Francium-223 production (actinium decay)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000171	RXN	Radium-226 production (uranium ore decay)	D016	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000172	RXN	Polonium-210 production (bismuth neutron activation)	D093	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000173	RXN	Actinium-227 production (radium neutron activation)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000174	RXN	Protactinium-231 production (thorium neutron activation)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000175	RXN	Neptunium-237 production (uranium neutron activation)	D100	04_REACTION_ARCHIVE/reactions_inorganic_advanced.md	archive
+RXN-000176	RXN	Suzuki–Miyaura cross-coupling	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000177	RXN	Heck reaction	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000178	RXN	Negishi cross-coupling	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000179	RXN	Stille cross-coupling	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000180	RXN	Sonogashira coupling	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000181	RXN	Buchwald–Hartwig amination	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000182	RXN	Kumada cross-coupling	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000183	RXN	Ring-closing metathesis (RCM)	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000184	RXN	Acyclic diene metathesis (ADMET)	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000185	RXN	Cross-metathesis (CM)	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000186	RXN	Ring-opening metathesis polymerization (ROMP)	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000187	RXN	Olefin epoxidation with mCPBA (general peracid)	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000188	RXN	Sharpless asymmetric epoxidation	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000189	RXN	Sharpless asymmetric dihydroxylation	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000190	RXN	Hydroamination of alkenes	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000191	RXN	Hydroformylation	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000192	RXN	Monsanto acetic acid process	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000193	RXN	Pauson–Khand reaction	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000194	RXN	Reppe vinylation (acetylene + alcohol)	D036	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000195	RXN	Hydrocyanation of alkenes	D013	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000196	RXN	Fischer indole synthesis	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000197	RXN	Pictet–Spengler reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000198	RXN	Bischler–Napieralski synthesis	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000199	RXN	Robinson annulation	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000200	RXN	Michael addition	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000201	RXN	Mannich reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000202	RXN	Henry reaction (nitroaldol)	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000203	RXN	Knoevenagel condensation	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000204	RXN	Perkin reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000205	RXN	Stobbe condensation	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000206	RXN	Darzens glycidic ester condensation	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000207	RXN	Reformatsky reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000208	RXN	Arndt–Eistert homologation	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000209	RXN	Wolf rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000210	RXN	Hofmann rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000211	RXN	Lossen rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000212	RXN	Curtius rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000213	RXN	Schmidt reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000214	RXN	Beckmann rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000215	RXN	Pinacol rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000216	RXN	Semipinacol rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000217	RXN	Favorskii rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000218	RXN	Ramberg–Backlund reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000219	RXN	Julia–Kocienski olefination	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000220	RXN	Peterson olefination	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000221	RXN	Takai–Utimoto olefination	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000222	RXN	Still–Gennari olefination	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000223	RXN	Horner–Wadsworth–Emmons (HWE) reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000224	RXN	Ireland–Claisen rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000225	RXN	Eschenmoser–Claisen rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000226	RXN	Johnson–Claisen rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000227	RXN	Carroll rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000228	RXN	oxy-Cope rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000229	RXN	Claisen rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000230	RXN	Cope rearrangement	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000231	RXN	Nazarov cyclization	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000232	RXN	Feist–Benary reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000233	RXN	Hantzsch pyridine synthesis	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000234	RXN	Biginelli reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000235	RXN	Passerini reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000236	RXN	Ugi four-component reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000237	RXN	CuAAC click chemistry (thermal, non-catalyzed)	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000238	RXN	Staudinger ligation	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000239	RXN	[2+2] cycloaddition (ketene + alkene)	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000240	RXN	Ene reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000241	RXN	Hetero-Diels–Alder reaction	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000242	RXN	1,3-dipolar cycloaddition (nitrile oxide + alkene)	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000243	RXN	Alkene isomerization (acid/metal-catalyzed)	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000244	RXN	Free-radical polymerization (initiation/propagation/termination)	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000245	RXN	Anionic polymerization (living)	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000246	RXN	Cationic polymerization	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000247	RXN	Coordination polymerization (Ziegler–Natta)	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000248	RXN	Condensation polymerization: nylon-6,6	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000249	RXN	Condensation polymerization: PET	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000250	RXN	ATRP (atom transfer radical polymerization)	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000251	RXN	RAFT polymerization	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000252	RXN	NMP (nitroxide-mediated polymerization)	D037	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+RXN-000253	RXN	ATRA/ATRC (atom transfer radical addition/cyclization)	D016	04_REACTION_ARCHIVE/reactions_advanced.md	archive
+MECH-000061	MECH	Negishi cross-coupling mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000062	MECH	Stille cross-coupling mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000063	MECH	Sonogashira coupling mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000064	MECH	Buchwald–Hartwig amination mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000065	MECH	Kumada coupling mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000066	MECH	Ring-closing metathesis (Chauvin mechanism, RCM variant)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000067	MECH	Epoxidation by peracids (mCPBA/Prilezhaev mechanism)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000068	MECH	Sharpless asymmetric epoxidation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000069	MECH	Hydroamination mechanism (metal-catalyzed N–H addition to alkene)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000070	MECH	Pauson–Khand reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000071	MECH	[2+2] cycloaddition mechanism (thermal ketene cycloaddition)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000072	MECH	Ene reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000073	MECH	Singlet oxygen ene reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000074	MECH	1,3-Dipolar cycloaddition mechanism (nitrile oxide / azide)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000075	MECH	Claisen rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000076	MECH	Cope and oxy-Cope rearrangement mechanisms	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000077	MECH	Beckmann rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000078	MECH	Semipinacol rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000079	MECH	Favorskii rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000080	MECH	Pinacol rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000081	MECH	Hofmann / Curtius / Lossen rearrangement mechanisms (nitrogen extrusion family)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000082	MECH	Schmidt rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000083	MECH	Wolff rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000084	MECH	Arndt–Eistert homologation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000085	MECH	Barton decarboxylation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000086	MECH	Hunsdiecker / Borodine–Hunsdiecker decarboxylative halogenation	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000087	MECH	Criegee oxidation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000088	MECH	Oppenauer–Meerwein–Ponndorf–Verley (MPV) reduction / Oppenauer oxidation	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000089	MECH	Transfer hydrogenation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000090	MECH	Hydrocyanation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000091	MECH	Wacker oxidation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000092	MECH	Divinylcyclopropane rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000093	MECH	Vinylcyclopropane rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000094	MECH	Dyotropic rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000095	MECH	Cheletropic extrusion mechanism (SO2 / CO)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000096	MECH	Group transfer polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000097	MECH	Atom transfer radical polymerization (ATRP) mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000098	MECH	RAFT polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000099	MECH	Living anionic polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000100	MECH	Metallocene insertion polymerization mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000101	MECH	Hydrosilylation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000102	MECH	Migratory insertion mechanism (alkene/CO into M–C/M–H)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000103	MECH	1,2- vs 2,1-insertion regioselectivity mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000104	MECH	Chain walking mechanism (β-H elimination/reinsertion isomerization)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000105	MECH	Chain transfer mechanism in coordination polymerization	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000106	MECH	Carbene complexes mechanism (Fischer vs Schrock classification)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000107	MECH	α-Hydride abstraction mechanism (carbene synthesis)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000108	MECH	N-Heterocyclic carbene (NHC) mechanism in catalysis	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000109	MECH	Photoredox catalytic cycle mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000110	MECH	Energy transfer mechanism (FRET / triplet–triplet annihilation)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000111	MECH	Norrish Type I and Type II mechanisms	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000112	MECH	Paternò–Büchi reaction mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000113	MECH	Di-π-methane rearrangement mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000114	MECH	Carbometalation mechanism	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000115	MECH	β-Hydride elimination mechanism (organometallic)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000116	MECH	Oxidative addition mechanism (detailed)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000117	MECH	σ-Bond metathesis mechanism (early-metal)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000118	MECH	Coordination-insertion mechanism (general framework)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+MECH-000119	MECH	Fischer carbene mechanism detail (electrophilic carbene transfer)	D027	05_MECHANISM_ARCHIVE/mechanisms_advanced.md	archive
+PROP-000230	PROP	Ethane C2H6 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000231	PROP	n-Butane C4H10 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000232	PROP	Isobutane (2-methylpropane) C4H10 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000233	PROP	n-Pentane C5H12 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000234	PROP	n-Hexane C6H14 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000235	PROP	n-Heptane C7H16 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000236	PROP	n-Nonane C9H20 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000237	PROP	n-Decane C10H22 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000238	PROP	Cyclopentane C5H10 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000239	PROP	Cyclohexane C6H12 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000240	PROP	Propene (propylene) C3H6 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000241	PROP	1-Butene C4H8 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000242	PROP	cis-2-Butene C4H8 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000243	PROP	trans-2-Butene C4H8 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000244	PROP	Isobutylene (2-methylpropene) C4H8 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000245	PROP	1-Pentene C5H10 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000246	PROP	Propyne (methylacetylene) C3H4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000247	PROP	1-Butyne C4H6 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000248	PROP	2-Butyne (dimethylacetylene) C4H6 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000249	PROP	Toluene C6H5CH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000250	PROP	Toluene C6H5CH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000251	PROP	o-Xylene C6H4(CH3)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000252	PROP	m-Xylene C6H4(CH3)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000253	PROP	p-Xylene C6H4(CH3)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000254	PROP	Ethylbenzene C6H5C2H5 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000255	PROP	Cumene (isopropylbenzene) C6H5CH(CH3)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000256	PROP	Styrene C6H5CH=CH2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000257	PROP	1-Propanol C3H7OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000258	PROP	2-Propanol (isopropanol) C3H7OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000259	PROP	1-Butanol C4H9OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000260	PROP	2-Butanol C4H9OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000261	PROP	Isobutanol (2-methyl-1-propanol) C4H9OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000262	PROP	1-Pentanol C5H11OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000263	PROP	1-Hexanol C6H13OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000264	PROP	Glycerol (glycerin) C3H8O3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000265	PROP	Ethylene glycol HOCH2CH2OH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000266	PROP	Propylene glycol HOCH2CH(OH)CH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000267	PROP	Sorbitol (D-glucitol) C6H14O6 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000268	PROP	Acetaldehyde CH3CHO — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000269	PROP	Acetone (propanone) C3H6O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000270	PROP	Acetone C3H6O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000271	PROP	2-Butanone (MEK) C4H8O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000272	PROP	Cyclohexanone C6H10O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000273	PROP	Benzaldehyde C6H5CHO — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000274	PROP	Acetophenone C6H5COCH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000275	PROP	Formic acid HCOOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000276	PROP	Propionic acid C2H5COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000277	PROP	Butyric acid C3H7COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000278	PROP	Valeric acid (pentanoic) C4H9COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000279	PROP	Caproic acid (hexanoic) C5H11COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000280	PROP	Lactic acid CH3CH(OH)COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000281	PROP	Citric acid C6H8O7 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000282	PROP	Tartaric acid C4H6O6 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000283	PROP	Oxalic acid H2C2O4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000284	PROP	Malonic acid CH2(COOH)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000285	PROP	Succinic acid HOOCCH2CH2COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000286	PROP	Adipic acid HOOC(CH2)4COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000287	PROP	Benzoic acid C6H5COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000288	PROP	Salicylic acid (2-hydroxybenzoic) C7H6O3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000289	PROP	Acrylic acid CH2=CHCOOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000290	PROP	Methacrylic acid CH2=C(CH3)COOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000291	PROP	Terephthalic acid C6H4(COOH)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000292	PROP	Methyl acetate CH3COOCH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000293	PROP	Ethyl acetate CH3COOC2H5 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000294	PROP	Methyl methacrylate CH2=C(CH3)COOCH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000295	PROP	Ethyl acrylate CH2=CHCOOC2H5 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000296	PROP	Dimethyl phthalate C6H4(COOCH3)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000297	PROP	Dioctyl phthalate (DEHP) C6H4(COOC8H17)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000298	PROP	Dimethyl ether CH3OCH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000299	PROP	Diethyl ether C2H5OC2H5 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000300	PROP	Tetrahydrofuran (THF) C4H8O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000301	PROP	1,4-Dioxane C4H8O2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000302	PROP	MTBE (methyl tert-butyl ether) C5H12O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000303	PROP	Methylamine CH3NH2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000304	PROP	Dimethylamine (CH3)2NH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000305	PROP	Trimethylamine N(CH3)3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000306	PROP	Ethylamine C2H5NH2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000307	PROP	Ethanolamine HOCH2CH2NH2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000308	PROP	Aniline C6H5NH2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000309	PROP	Pyridine C5H5N — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000310	PROP	Piperidine C5H11N — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000311	PROP	Morpholine C4H9NO — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000312	PROP	Triethanolamine N(CH2CH2OH)3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000313	PROP	Acetonitrile (methyl cyanide) CH3CN — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000314	PROP	Propionitrile C2H5CN — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000315	PROP	Benzonitrile C6H5CN — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000316	PROP	Acrylonitrile CH2=CHCN — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000317	PROP	Chloroform CHCl3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000318	PROP	Chloroform CHCl3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000319	PROP	Dichloromethane CH2Cl2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000320	PROP	Dichloromethane CH2Cl2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000321	PROP	Carbon tetrachloride CCl4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000322	PROP	Carbon tetrachloride CCl4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000323	PROP	Trichloroethylene C2HCl3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000324	PROP	Perchloroethylene C2Cl4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000325	PROP	Vinyl chloride CH2=CHCl — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000326	PROP	Epichlorohydrin C3H5ClO — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000327	PROP	Chlorobenzene C6H5Cl — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000328	PROP	Fluorobenzene C6H5F — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000329	PROP	Iodobenzene C6H5I — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000330	PROP	1,2-Dichloroethane (ethylene dichloride) C2H4Cl2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000331	PROP	Dimethyl sulfoxide (DMSO) C2H6OS — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000332	PROP	Dimethyl sulfide C2H6S — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000333	PROP	Thiophene C4H4S — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000334	PROP	Thioacetamide CH3CSNH2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000335	PROP	L-Methionine C5H11NO2S — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000336	PROP	L-Cysteine C3H7NO2S — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000337	PROP	Phosphoric acid H3PO4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000338	PROP	Phosphorous acid H3PO3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000339	PROP	Hypophosphorous acid H3PO2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000340	PROP	Trimethyl phosphate (CH3O)3PO — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000341	PROP	Triphenyl phosphate (C6H5O)3PO — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000342	PROP	Phosphine PH3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000343	PROP	Monosodium phosphate NaH2PO4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000344	PROP	Silane SiH4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000345	PROP	Tetraethoxysilane (TEOS) Si(OC2H5)4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000346	PROP	Methyltrimethoxysilane CH3Si(OCH3)3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000347	PROP	Sodium silicate Na2SiO3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000348	PROP	Polydimethylsiloxane (PDMS) repeat unit (C2H6OSi)ₙ — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000349	PROP	Boric acid H3BO3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000350	PROP	Borax Na2B4O7·10H2O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000351	PROP	Boron trifluoride BF3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000352	PROP	Sodium borohydride NaBH4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000353	PROP	Pinacolborane C6H13BO2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000354	PROP	Nitrogen dioxide NO2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000355	PROP	Nitrous oxide N2O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000356	PROP	Dinitrogen trioxide N2O3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000357	PROP	Dinitrogen tetroxide N2O4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000358	PROP	Dinitrogen pentoxide N2O5 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000359	PROP	Nitric acid HNO3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000360	PROP	Nitrous acid HNO2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000361	PROP	Sulfur trioxide SO3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000362	PROP	Sulfurous acid H2SO3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000363	PROP	Disulfuric acid (oleum) H2S2O7 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000364	PROP	Hypochlorous acid HOCl — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000365	PROP	Chlorous acid HClO2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000366	PROP	Chloric acid HClO3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000367	PROP	Perchloric acid HClO4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000368	PROP	Hypobromous acid HOBr — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000369	PROP	Hypoiodous acid HOI — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000370	PROP	Chlorine monofluoride ClF — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000371	PROP	Bromine monofluoride BrF — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000372	PROP	Iodine monofluoride IF — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000373	PROP	Bromine monochloride BrCl — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000374	PROP	Iodine monochloride ICl — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000375	PROP	Iodine monobromide IBr — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000376	PROP	Cyanogen (NC–CN) C2N2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000377	PROP	Cyanogen chloride ClCN — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000378	PROP	Thiocyanogen (SCN)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000379	PROP	Potassium hydroxide KOH — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000380	PROP	Potassium nitrate KNO3 (saltpeter) — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000381	PROP	Potassium chromate K2CrO4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000382	PROP	Potassium dichromate K2Cr2O7 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000383	PROP	Potassium permanganate KMnO4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000384	PROP	Calcium chloride CaCl2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000385	PROP	Calcium nitrate Ca(NO3)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000386	PROP	Copper(II) oxide CuO (tenorite) — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000387	PROP	Copper(II) sulfate pentahydrate CuSO4·5H2O (chalcanthite) — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000388	PROP	Aluminium hydroxide Al(OH)3 (gibbsite) — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000389	PROP	Sodium carbonate decahydrate Na2CO3·10H2O (washing soda) — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000390	PROP	Trisodium phosphate Na3PO4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000391	PROP	Sodium aluminate NaAlO2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000392	PROP	Ferrocene Fe(C5H5)2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000393	PROP	Nickel tetracarbonyl Ni(CO)4 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000394	PROP	Diborane B2H6 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000395	PROP	Tetramethylsilane (CH3)4Si — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000396	PROP	n-Butyllithium C4H9Li — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000397	PROP	Tributyltin chloride (C4H9)3SnCl — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000398	PROP	Cisplatin cis-Pt(NH3)2Cl2 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000399	PROP	Potassium ferrocyanide K4[Fe(CN)6]·3H2O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000400	PROP	Potassium ferricyanide K3[Fe(CN)6] — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000401	PROP	Disodium EDTA Na2H2C10H12N2O8·2H2O — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000402	PROP	Hexaamminecobalt(III) chloride [Co(NH3)6]Cl3 — standard thermodynamic data (ΔfH°, ΔfG°, S°)	D004	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000403	PROP	Adenosine triphosphate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000404	PROP	Adenosine diphosphate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000405	PROP	Adenosine monophosphate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000406	PROP	Guanosine triphosphate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000407	PROP	D-Glucose 6-phosphate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000408	PROP	Fructose 1,6-bisphosphate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000409	PROP	Phosphoenolpyruvate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000410	PROP	NAD+ — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000411	PROP	FAD (oxidized) — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000412	PROP	Acetyl-CoA — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000413	PROP	Succinyl-CoA — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000414	PROP	Cholesterol — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000415	PROP	L-Ascorbic acid (vitamin C) — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000416	PROP	Mevalonate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000417	PROP	UDP-glucose — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000418	PROP	Glycine — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000419	PROP	L-Alanine — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000420	PROP	L-Serine — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000421	PROP	L-Glutamate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000422	PROP	L-Glutamine — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000423	PROP	L-Aspartate — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000424	PROP	L-Lysine — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000425	PROP	L-Phenylalanine — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000426	PROP	L-Tryptophan — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+PROP-000427	PROP	L-Histidine — transformed ΔfG'° (pH 7)	D082	08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md	archive
+METHOD-000074	METHOD	Solid-Phase Extraction (SPE)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000075	METHOD	QuEChERS	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000076	METHOD	Dispersive Liquid–Liquid Microextraction (DLLME)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000077	METHOD	Microwave-Assisted Extraction (MAE)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000078	METHOD	Supercritical Fluid Extraction (SFE)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000079	METHOD	Accelerated Solvent Extraction / Pressurised Liquid	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000080	METHOD	Solid-Phase Microextraction (SPME)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000081	METHOD	Stir-Bar Sorptive Extraction (SBSE)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000082	METHOD	Headspace Analysis (Static and Dynamic)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000083	METHOD	Purge-and-Trap	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000084	METHOD	Thermal Desorption	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000085	METHOD	Large-Volume Injection (LVI)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000086	METHOD	On-Column and Cold On-Column Injection	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000087	METHOD	Programmed Temperature Vaporization (PTV) Injection	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000088	METHOD	Comprehensive Two-Dimensional Gas Chromatography	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000089	METHOD	Two-Dimensional Liquid Chromatography (LC×LC) and	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000090	METHOD	Supercritical Fluid Chromatography (SFC)	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000091	METHOD	Derivatisation for Gas Chromatography	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000092	METHOD	Oxime Derivatisation of Carbonyl Compounds	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000093	METHOD	Derivatisation for LC–MS Detection	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000094	METHOD	Isotope Labeling and Isotope Dilution	D021	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000095	METHOD	Post-Column Derivatisation	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000096	METHOD	In-Situ, Photochemical, and Enzymatic Derivatisation	D024	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000097	METHOD	Enzyme-Linked Immunosorbent Assay (ELISA)	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000098	METHOD	Chemiluminescent and Other Labelled Immunoassays	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000099	METHOD	Lateral Flow Immunoassay (LFA)	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000100	METHOD	Microfluidic Assays and Lab-on-a-Chip	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000101	METHOD	Point-of-Care Testing and Wearable / Continuous	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000102	METHOD	Blood Gas Analysis and Coagulation Testing	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000103	METHOD	Flow Cytometry	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000104	METHOD	Cell Sorting (Fluorescence-Activated Cell Sorting,	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000105	METHOD	Confocal Laser Scanning Microscopy	D090	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000106	METHOD	Super-Resolution and Expansion Microscopy	D090	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000107	METHOD	Light-Sheet / Selective Plane Illumination	D090	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000108	METHOD	Fluorescence Lifetime Imaging (FLIM), FRET, and FRAP	D090	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000109	METHOD	Mass Spectrometry Imaging (DESI, MALDI Imaging, SIMS)	D090	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000110	METHOD	Histochemistry and In-Situ Molecular Methods	D083	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000111	METHOD	Spatial Transcriptomics	D084	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000112	METHOD	Single-Cell Multiomics	D084	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+METHOD-000113	METHOD	Digital Pathology and AI-Assisted Diagnosis	D035	09_EXPERIMENTAL_METHODS/methods_advanced.md	archive
+INST-000047	INST	Solid-Phase Extraction Workstation	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000048	INST	Microwave Extraction/Digestion System	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000049	INST	Supercritical Fluid Extraction System	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000050	INST	Accelerated Solvent Extraction (ASE/PFE) System	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000051	INST	Purge-and-Trap Concentrator	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000052	INST	Thermal Desorption Unit	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000053	INST	Large-Volume Injection / PTV Autosampler	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000054	INST	Comprehensive Two-Dimensional Gas Chromatograph	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000055	INST	Two-Dimensional Liquid Chromatograph (2D-LC)	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000056	INST	Supercritical Fluid Chromatograph (SFC)	D024	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000057	INST	ELISA Plate Reader	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000058	INST	Chemiluminescent Immunoassay Analyzer	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000059	INST	Lateral Flow Reader / Fluorescence LFA Reader	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000060	INST	Microfluidic Assay Platform / Lab-on-a-Chip System	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000061	INST	Point-of-Care Clinical Analyzer	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000062	INST	Blood Gas Analyzer	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000063	INST	Coagulation Analyzer	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000064	INST	Flow Cytometer	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000065	INST	Cell Sorter (FACS)	D035	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000066	INST	Confocal Laser Scanning Microscope	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000067	INST	Super-Resolution Microscope	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000068	INST	Light-Sheet / SPIM Microscope	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000069	INST	FLIM / FRET / FRAP Microscope Module	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000070	INST	MALDI Mass Spectrometry Imaging System	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000071	INST	DESI-MS Imaging System	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000072	INST	SIMS / NanoSIMS Imaging System	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000073	INST	LA-ICP-MS Imaging System	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000074	INST	X-Ray Photoelectron Spectrometer (XPS)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000075	INST	Ultraviolet Photoelectron Spectrometer (UPS)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000076	INST	Auger Electron Spectrometer (AES)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000077	INST	Electron Energy-Loss Spectrometer (EELS)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000078	INST	Energy-Dispersive X-Ray Spectrometer (EDS/EDX)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000079	INST	Wavelength-Dispersive X-Ray Spectrometer (WDS)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000080	INST	Electron Probe Microanalyzer (EPMA)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000081	INST	Time-of-Flight Secondary Ion Mass Spectrometer	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000082	INST	Atom Probe Tomography (APT)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000083	INST	Focused Ion Beam / Dual-Beam FIB-SEM	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000084	INST	Helium Ion Microscope (HIM)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000085	INST	Cryo-Transmission Electron Microscope (cryo-TEM)	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+INST-000086	INST	Serial Block-Face Scanning Electron Microscope	D090	10_INSTRUMENTATION/instruments_advanced.md	archive
+PATH-000027	PATH	Purine nucleoside salvage and deoxynucleotide formation	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000028	PATH	Pyrimidine nucleoside salvage	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000029	PATH	NAD+ biosynthesis and salvage	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000030	PATH	NADPH metabolism — production and consumption balance	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000031	PATH	Non-oxidative PPP in detail — transketolase/transaldolase routing	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000032	PATH	Folate cycle detail — THF one-carbon interconversions	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000033	PATH	Methionine cycle and SAM-dependent methylation	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000034	PATH	Transsulfuration — homocysteine to cysteine	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000035	PATH	Glutathione synthesis and redox cycle	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000036	PATH	Creatine and phosphocreatine metabolism	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000037	PATH	Carnitine shuttle detail	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000038	PATH	Fatty acid elongation and polyunsaturated FA synthesis	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000039	PATH	Fatty acid desaturation detail — SCD and FADS systems	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000040	PATH	Sphingolipid metabolism	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000041	PATH	Glycerophospholipid metabolism — Kennedy pathway and remodeling	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000042	PATH	Eicosanoid/prostaglandin synthesis — COX and synthase branch	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000043	PATH	Leukotriene synthesis — 5-lipoxygenase pathway	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000044	PATH	Catecholamine metabolism	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000045	PATH	Serotonin (5-hydroxytryptamine) metabolism	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000046	PATH	Glutamate/glutamine and GABA metabolism	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000047	PATH	Nitrogen transport and ammonia handling detail	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000048	PATH	Nitric oxide synthesis and the citrulline–NO cycle	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000049	PATH	Polyamine metabolism — putrescine/spermidine/spermine	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000050	PATH	Nucleotide degradation and turnover detail	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000051	PATH	Purine/pyrimidine interconversion — branch-point control of nucleotide pools	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+PATH-000052	PATH	Cellular energy charge and cofactor redox equilibria	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways_2.md	archive
+ENZ-000026	ENZ	Pyruvate dehydrogenase E1 component	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000027	ENZ	Pyruvate carboxylase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000028	ENZ	Malate dehydrogenase (MDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000029	ENZ	Fumarase (fumarate hydratase)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000030	ENZ	Aconitase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000031	ENZ	Glucose-6-phosphate dehydrogenase (G6PDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000032	ENZ	6-Phosphogluconate dehydrogenase (6PGDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000033	ENZ	Transketolase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000034	ENZ	Transaldolase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000035	ENZ	Phosphoribosyl pyrophosphate synthetase (PRPP synthetase)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000036	ENZ	Hypoxanthine-guanine phosphoribosyltransferase (HGPRT)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000037	ENZ	Adenine phosphoribosyltransferase (APRT)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000038	ENZ	Adenosine deaminase (ADA)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000039	ENZ	Purine nucleoside phosphorylase (PNP)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000040	ENZ	Thymidylate synthase (TS)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000041	ENZ	Dihydrofolate reductase (DHFR)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000042	ENZ	Nucleoside diphosphate kinase (NDPK)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000043	ENZ	Creatine kinase (CK)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000044	ENZ	Arginase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000045	ENZ	Ornithine transcarbamoylase (OTC)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000046	ENZ	Carbamoyl phosphate synthetase I (CPS I)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000047	ENZ	Glutamate dehydrogenase (GDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000048	ENZ	Branched-chain ketoacid dehydrogenase (BCKDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000049	ENZ	HMG-CoA reductase (HMGR)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive
+ENZ-000050	ENZ	Squalene synthase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md	archive

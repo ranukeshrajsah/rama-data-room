@@ -1,0 +1,1197 @@
+{
+ "metadata": {
+  "id": "protocols-db-001",
+  "title": "Protocol Database",
+  "domain": "protocol_database",
+  "subdomain": "network_protocols",
+  "abstract": "Structured reference of major network and web protocols with RFC/standards citations, message formats, reliability guarantees, security properties, and operational details. Expanded to cover messaging, IoT/LPWAN, real-time media, authentication/federation, VPN, and cellular core protocols.",
+  "agent": "agent_networks_web",
+  "created": "2026-11-24",
+  "version": "0.2",
+  "evidence_class": "officially_specified",
+  "status": "DRAFT COMPLETE",
+  "verification_date": "2026-11-24"
+ },
+ "protocols": [
+  {
+   "id": "tcp",
+   "name": "Transmission Control Protocol (TCP)",
+   "layer": "Transport (L4)",
+   "rfc_refs": [
+    "RFC 9293 (obsoletes RFC 793, 1122, 2018, 5681, 6582)"
+   ],
+   "purpose": "Reliable, ordered, byte-stream delivery between processes over IP",
+   "message_format": "Header (20-60 bytes): source/dest port (16b each), sequence number (32b), acknowledgment number (32b), data offset (4b), flags (9b: CWR/ECE/URG/ACK/PSH/RST/SYN/FIN/NS), window (16b), checksum (16b), urgent pointer (16b), options (MSS, window scale, SACK, timestamps). Payload: byte stream data.",
+   "reliability_ordering": "Reliable: retransmission on timeout/duplicate ACKs, cumulative ACKs, selective ACKs (SACK). Ordered: sequence numbers ensure in-order delivery. Connection-oriented: three-way handshake, four-way teardown.",
+   "security_properties": "No built-in security; checksum weak (16-bit); vulnerable to spoofing, RST injection, SYN floods (mitigated by SYN cookies). TLS provides security above TCP.",
+   "ports": "Well-known ports assigned by IANA (e.g., 80 HTTP, 443 HTTPS, 22 SSH, 25 SMTP). Port 0 reserved.",
+   "related_protocols": [
+    "UDP",
+    "IP",
+    "TLS",
+    "HTTP",
+    "QUIC",
+    "SCTP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "udp",
+   "name": "User Datagram Protocol (UDP)",
+   "layer": "Transport (L4)",
+   "rfc_refs": [
+    "RFC 768"
+   ],
+   "purpose": "Minimal datagram service: port demultiplexing + optional checksum over IP",
+   "message_format": "Header (8 bytes): source port (16b), dest port (16b), length (16b), checksum (16b). Payload: datagram data (max 65507 bytes over IPv4).",
+   "reliability_ordering": "None: no connection, no ordering, no retransmission, no flow control. Best-effort delivery.",
+   "security_properties": "Trivially spoofable (no handshake); amplification attack vector; QUIC uses UDP with cryptographic handshake for address validation.",
+   "ports": "Same IANA port space as TCP; many services use UDP (53 DNS, 123 NTP, 443 QUIC).",
+   "related_protocols": [
+    "TCP",
+    "IP",
+    "QUIC",
+    "DNS",
+    "RTP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "quic",
+   "name": "QUIC (Quick UDP Internet Connections)",
+   "layer": "Transport (L4, over UDP)",
+   "rfc_refs": [
+    "RFC 9000, RFC 9001, RFC 9002, RFC 9221 (Datagram ext.)"
+   ],
+   "purpose": "Multiplexed, secure transport with streams, connection migration, TLS 1.3 integration",
+   "message_format": "Long-header packets (handshake): version, DCID/SCID, token, packet number, length, payload (CRYPTO/STREAM/ACK frames). Short-header packets (steady state): DCID, packet number (encrypted), payload frames. Frames: STREAM, ACK, CRYPTO, CONNECTION_CLOSE, NEW_CONNECTION_ID, PATH_CHALLENGE/RESPONSE.",
+   "reliability_ordering": "Reliable per-stream (not per-connection): independent ordered streams, per-stream retransmission, connection-level congestion control. Connection migration via connection IDs.",
+   "security_properties": "TLS 1.3 integrated (mandatory): encryption + authentication, perfect forward secrecy, header protection, 0-RTT resumption (replay risk). Anti-amplification via address validation.",
+   "ports": "UDP 443 (HTTP/3); other UDP ports possible.",
+   "related_protocols": [
+    "UDP",
+    "TLS 1.3",
+    "HTTP/3",
+    "TCP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "http1_1",
+   "name": "HTTP/1.1",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 9112 (HTTP/1.1), RFC 9110 (Semantics), RFC 9111 (Caching)"
+   ],
+   "purpose": "Hypertext transfer protocol - request/response messaging over TCP/TLS",
+   "message_format": "Request: METHOD SP request-target SP HTTP-version CRLF, headers (field: value CRLF), CRLF, optional body. Response: HTTP-version SP status-code SP reason CRLF, headers, CRLF, optional body. Chunked transfer encoding for streaming.",
+   "reliability_ordering": "Relies on TCP for reliability/ordering. HTTP/1.1 adds persistent connections (keep-alive) but pipelining is broken in practice.",
+   "security_properties": "None built-in; HTTPS (TLS) provides security. Vulnerable to request smuggling if intermediaries disagree on message boundaries.",
+   "ports": "TCP 80 (HTTP), 8080 (alt), 443 (HTTPS).",
+   "related_protocols": [
+    "TCP",
+    "TLS",
+    "HTTP/2",
+    "HTTP/3",
+    "WebSocket"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "http2",
+   "name": "HTTP/2",
+   "layer": "Application (L7), binary framing over TCP",
+   "rfc_refs": [
+    "RFC 9113, RFC 7541 (HPACK), RFC 9218 (priorities)"
+   ],
+   "purpose": "Binary multiplexed HTTP with header compression over single TCP connection",
+   "message_format": "Binary frames: 9-byte header (length 24b, type 8b, flags 8b, stream ID 31b) + payload. Frame types: DATA, HEADERS, PRIORITY, RST_STREAM, SETTINGS, PUSH_PROMISE, PING, GOAWAY, WINDOW_UPDATE, CONTINUATION. HPACK compresses headers.",
+   "reliability_ordering": "Multiplexed streams over single TCP connection; per-stream ordering, TCP-level reliability (head-of-line blocking remains at TCP layer).",
+   "security_properties": "Requires TLS in practice (browsers mandate h2 over TLS); HPACK compression mitigates CRIME-like attacks on headers.",
+   "ports": "TCP 443 (HTTPS, via ALPN negotiation).",
+   "related_protocols": [
+    "HTTP/1.1",
+    "TCP",
+    "TLS",
+    "HTTP/3",
+    "gRPC"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "http3",
+   "name": "HTTP/3",
+   "layer": "Application (L7) over QUIC",
+   "rfc_refs": [
+    "RFC 9114, RFC 9204 (QPACK), RFC 9221 (QUIC datagrams)"
+   ],
+   "purpose": "HTTP semantics over QUIC transport - eliminates TCP head-of-line blocking",
+   "message_format": "QUIC streams carry HTTP/3 frames: control stream, QPACK encoder/decoder streams, request streams (HEADERS, DATA frames). Unidirectional streams for control/push. Datagram extension for unreliable delivery.",
+   "reliability_ordering": "Per-stream ordering via QUIC; no head-of-line blocking across streams (packet loss only stalls its own stream).",
+   "security_properties": "Inherits QUIC/TLS 1.3 security; mandatory encryption; header protection via QUIC.",
+   "ports": "UDP 443.",
+   "related_protocols": [
+    "QUIC",
+    "TLS 1.3",
+    "HTTP/2",
+    "HTTP/1.1"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "tls13",
+   "name": "TLS 1.3",
+   "layer": "Transport security (between L4 and L7)",
+   "rfc_refs": [
+    "RFC 8446, RFC 8449 (DTLS 1.3), RFC 6066 (SNI), RFC 7301 (ALPN)"
+   ],
+   "purpose": "Transport Layer Security - encryption, authentication, integrity for TCP/QUIC",
+   "message_format": "Handshake: ClientHello (versions, cipher suites, key shares, ALPN, SNI), ServerHello (chosen params, key share), encrypted extensions, certificate, certificate verify, finished. Records: content type (1b), version (16b), length (16b), encrypted payload (AEAD).",
+   "reliability_ordering": "Runs over reliable transport (TCP) or QUIC; provides ordered encrypted records.",
+   "security_properties": "Mutual authentication via certificates, perfect forward secrecy (ephemeral DH mandatory), AEAD ciphers only, 1-RTT handshake (0-RTT resumption), encrypted handshake after ServerHello. Removes RSA key transport, static DH, compression, renegotiation.",
+   "ports": "TCP 443 (HTTPS), 465 (SMTPS), 993 (IMAPS), 995 (POP3S), 853 (DoT); UDP for DTLS.",
+   "related_protocols": [
+    "TCP",
+    "QUIC",
+    "HTTP/HTTPS",
+    "SMTP",
+    "IMAP",
+    "DNS over TLS"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "dns",
+   "name": "Domain Name System (DNS)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 1034, RFC 1035, RFC 2181, RFC 2308 (negative caching), RFC 6891 (EDNS), RFC 4033-4035 (DNSSEC), RFC 8484 (DoH), RFC 7858 (DoT)"
+   ],
+   "purpose": "Hierarchical distributed name resolution - maps domain names to IP addresses and other data",
+   "message_format": "Header (12 bytes): ID (16b), flags (QR, opcode, AA, TC, RD, RA, Z, RCODE - 16b), QDCOUNT/ANCOUNT/NSCOUNT/ARCOUNT (16b each). Question section: QNAME (labels), QTYPE, QCLASS. Answer/authority/additional sections: NAME, TYPE, CLASS, TTL, RDLENGTH, RDATA.",
+   "reliability_ordering": "UDP for queries (TCP for large responses/truncation); retries with timeout; caching per TTL. No ordering guarantees.",
+   "security_properties": "Plaintext by default (vulnerable to eavesdropping, cache poisoning - mitigated by 0x20 randomization, source port randomization, DNSSEC). DNSSEC adds authentication/integrity (not encryption). DoH/DoT encrypt transport.",
+   "ports": "UDP/TCP 53.",
+   "related_protocols": [
+    "UDP",
+    "TCP",
+    "TLS",
+    "HTTP",
+    "mDNS",
+    "LLMNR"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "dhcp",
+   "name": "Dynamic Host Configuration Protocol (DHCP)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 2131, RFC 2132 (options), RFC 3396 (option concatenation), RFC 4388 (rapid commit)"
+   ],
+   "purpose": "Automatic IP address assignment and network configuration",
+   "message_format": "UDP 68->67. Message: op, htype, hlen, hops, xid, secs, flags, ciaddr, yiaddr, siaddr, giaddr, chaddr (16b), sname (64b), file (128b), magic cookie (4b), options (TLV format). DORA: Discover, Offer, Request, Acknowledge.",
+   "reliability_ordering": "UDP-based with retries; lease-based renewal (T1=50%, T2=87.5% of lease). No ordering guarantees.",
+   "security_properties": "No authentication in base protocol - vulnerable to rogue servers, starvation attacks. Mitigated by DHCP snooping (802.1X). DHCPv6 adds authentication option.",
+   "ports": "UDP 67 (server), UDP 68 (client).",
+   "related_protocols": [
+    "UDP",
+    "IP",
+    "ARP",
+    "BOOTP",
+    "DHCPv6",
+    "PXE"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "bgp",
+   "name": "Border Gateway Protocol (BGP)",
+   "layer": "Application/routing (L7, path-vector)",
+   "rfc_refs": [
+    "RFC 4271, RFC 4456 (communities), RFC 6811 (BMP), RFC 8205 (RPKI)"
+   ],
+   "purpose": "Inter-autonomous-system routing - exchanges reachability information between ASes",
+   "message_format": "TCP-based. Messages: OPEN (version, ASN, hold time, BGP ID), UPDATE (withdrawn routes, path attributes, NLRI), KEEPALIVE, NOTIFICATION (error), ROUTE-REFRESH. Path attributes: ORIGIN, AS_PATH, NEXT_HOP, LOCAL_PREF, MED, COMMUNITIES.",
+   "reliability_ordering": "TCP provides reliability; BGP is connection-oriented (TCP session per peer). Loop prevention via AS_PATH. No ordering guarantees for convergence.",
+   "security_properties": "No built-in authentication (MD5 optional, deprecated); vulnerable to prefix hijacks, route leaks. Mitigated by RPKI (cryptographic validation), MANRS, BGPsec (not widely deployed).",
+   "ports": "TCP 179.",
+   "related_protocols": [
+    "TCP",
+    "IP",
+    "OSPF",
+    "IS-IS",
+    "MPLS"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ospf",
+   "name": "Open Shortest Path First (OSPF)",
+   "layer": "Routing (L3, link-state IGP)",
+   "rfc_refs": [
+    "RFC 2328 (OSPFv2), RFC 5340 (OSPFv3), RFC 6987 (stub router)"
+   ],
+   "purpose": "Interior gateway protocol - link-state routing within autonomous systems",
+   "message_format": "IP protocol 89. Messages: HELLO (neighbor discovery), DD (database description), LSR (link-state request), LSU (link-state update - LSAs), LSAck. LSA types: Router, Network, Summary, ASBR, NSSA. Areas for hierarchy.",
+   "reliability_ordering": "Reliable flooding via LSU/LSAck; sequence numbers prevent stale LSAs; SPF computation deterministic.",
+   "security_properties": "Optional authentication (plaintext, MD5, SHA - RFC 5709/7474); vulnerable to spoofed LSAs if unauthenticated. OSPFv3 uses IPsec.",
+   "ports": "IP protocol 89 (not TCP/UDP port).",
+   "related_protocols": [
+    "IP",
+    "IS-IS",
+    "BGP",
+    "ICMP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ethernet8023",
+   "name": "Ethernet (IEEE 802.3)",
+   "layer": "Data link (L2)",
+   "rfc_refs": [
+    "IEEE Std 802.3-2022",
+    "RFC 894 (IP over Ethernet)"
+   ],
+   "purpose": "Local area network technology - frame format, media access, physical layer",
+   "message_format": "Frame: preamble (7B), SFD (1B), dest MAC (6B), src MAC (6B), EtherType/Length (2B), payload (46-1500B), FCS (4B CRC-32). 802.1Q VLAN tag adds 4B (TPID, PCP, DEI, VID). Jumbo frames up to ~9000B.",
+   "reliability_ordering": "Per-link only: CRC error detection, no retransmission, no ordering guarantees beyond link. Switches learn MAC addresses for forwarding.",
+   "security_properties": "No encryption/authentication; vulnerable to MAC flooding, VLAN hopping, ARP spoofing. Mitigated by port security, 802.1X, dynamic ARP inspection.",
+   "ports": "N/A (link-layer protocol).",
+   "related_protocols": [
+    "ARP",
+    "IP",
+    "VLAN (802.1Q)",
+    "LLDP",
+    "STP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "wifi80211",
+   "name": "Wi-Fi (IEEE 802.11)",
+   "layer": "Data link (L2) wireless",
+   "rfc_refs": [
+    "IEEE Std 802.11-2020, 802.11ax-2021 (Wi-Fi 6), 802.11be-2024 (Wi-Fi 7)"
+   ],
+   "purpose": "Wireless LAN - CSMA/CA media access, OFDM modulation, MIMO",
+   "message_format": "Frames: MAC header (frame control, duration, addr1-4, seq control), frame body (MSDU or A-MSDU), FCS (4B). Management frames (beacon, probe, auth, assoc), control frames (RTS/CTS/ACK), data frames.",
+   "reliability_ordering": "ACK-based reliability (stop-and-wait with retransmission); no ordering guarantees across retries. CSMA/CA for collision avoidance.",
+   "security_properties": "WPA2 (AES-CCMP), WPA3 (SAE, 192-bit mode, PMF). Vulnerable to deauth attacks, evil twin APs, KRACK (patched).",
+   "ports": "N/A (link-layer).",
+   "related_protocols": [
+    "Ethernet",
+    "IP",
+    "DHCP",
+    "DNS",
+    "RADIUS (802.1X)"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ipv4",
+   "name": "Internet Protocol version 4 (IPv4)",
+   "layer": "Network (L3)",
+   "rfc_refs": [
+    "RFC 791, RFC 1191 (PMTUD), RFC 1918 (private), RFC 4632 (CIDR)"
+   ],
+   "purpose": "Connectionless datagram delivery with 32-bit addressing and routing",
+   "message_format": "Header (20-60 bytes): version (4b), IHL (4b), DSCP/ECN (8b), total length (16b), ID (16b), flags (3b), fragment offset (13b), TTL (8b), protocol (8b), checksum (16b), source IP (32b), dest IP (32b), options. Payload: upper-layer data.",
+   "reliability_ordering": "None: best-effort delivery, no ordering, no retransmission. Fragmentation possible (DF bit controls).",
+   "security_properties": "No encryption/authentication; vulnerable to spoofing, fragmentation attacks. IPsec provides optional security. Ingress filtering (BCP 38) mitigates spoofing.",
+   "ports": "N/A (network layer).",
+   "related_protocols": [
+    "ICMP",
+    "TCP",
+    "UDP",
+    "ARP",
+    "IPv6",
+    "NAT"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ipv6",
+   "name": "Internet Protocol version 6 (IPv6)",
+   "layer": "Network (L3)",
+   "rfc_refs": [
+    "RFC 8200, RFC 4861 (NDP), RFC 4862 (SLAAC), RFC 8415 (DHCPv6), RFC 4443 (ICMPv6)"
+   ],
+   "purpose": "Connectionless datagram delivery with 128-bit addressing, simplified header",
+   "message_format": "Base header (40 bytes fixed): version (4b), traffic class (8b), flow label (20b), payload length (16b), next header (8b), hop limit (8b), source IP (128b), dest IP (128b). Extension headers: hop-by-hop, routing, fragment, destination options, AH/ESP, mobility.",
+   "reliability_ordering": "None: best-effort delivery. No router fragmentation (end hosts only).",
+   "security_properties": "No encryption by default; IPsec extension headers optional. Vast address space resists scanning. NDP secured by SEND (rarely deployed).",
+   "ports": "N/A (network layer).",
+   "related_protocols": [
+    "ICMPv6",
+    "NDP",
+    "TCP",
+    "UDP",
+    "IPv4",
+    "6to4",
+    "Teredo"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "smtp",
+   "name": "Simple Mail Transfer Protocol (SMTP)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 5321, RFC 5322 (message format), RFC 4954 (AUTH), RFC 3207 (STARTTLS)"
+   ],
+   "purpose": "Email transmission between mail servers and submission",
+   "message_format": "Text-based commands: EHLO/HELO, MAIL FROM, RCPT TO, DATA, QUIT, RSET, NOOP, VRFY. Responses: 3-digit codes (220 ready, 250 OK, 354 start data, 550 error). Message: headers + body (RFC 5322).",
+   "reliability_ordering": "TCP-based with retry on temporary failures (4xx); permanent failures (5xx) bounce. Store-and-forward model.",
+   "security_properties": "STARTTLS for opportunistic encryption (downgrade vulnerable); SMTP AUTH for submission; SPF/DKIM/DMARC for sender authentication; vulnerable to spam, phishing without these.",
+   "ports": "TCP 25 (server-to-server), 587 (submission), 465 (SMTPS).",
+   "related_protocols": [
+    "TCP",
+    "TLS",
+    "DNS (MX)",
+    "POP3",
+    "IMAP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "imap",
+   "name": "Internet Message Access Protocol (IMAP)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 9051 (IMAP4rev2), RFC 3501 (IMAP4rev1, obsoleted), RFC 8314 (TLS requirements)"
+   ],
+   "purpose": "Email access and manipulation on mail server - mailbox management",
+   "message_format": "Text commands with tags: a001 LOGIN user pass, a002 SELECT INBOX, a003 FETCH 1:* (FLAGS BODY.PEEK[]), a004 STORE 1 +FLAGS (\\Seen), a005 LOGOUT. Responses: tagged/untagged with status (OK, NO, BAD).",
+   "reliability_ordering": "TCP-based; server maintains state; no ordering guarantees for message operations.",
+   "security_properties": "TLS mandatory (RFC 8314); vulnerable to credential theft without TLS; SASL authentication.",
+   "ports": "TCP 143 (IMAP), 993 (IMAPS).",
+   "related_protocols": [
+    "TCP",
+    "TLS",
+    "SMTP",
+    "POP3",
+    "LDAP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "mqtt",
+   "name": "MQTT (Message Queuing Telemetry Transport)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "MQTT 3.1.1 (OASIS), MQTT 5.0 (OASIS 2019)"
+   ],
+   "purpose": "Lightweight pub/sub messaging for IoT and constrained devices",
+   "message_format": "Fixed header (2 bytes): packet type (4b), flags (4b). Variable header: protocol name/version, packet ID (for QoS>0). Payload: topic + message. Packet types: CONNECT, CONNACK, PUBLISH, PUBACK/PUBREC/PUBREL/PUBCOMP, SUBSCRIBE, SUBACK, UNSUBSCRIBE, UNSUBACK, PINGREQ/PINGRESP, DISCONNECT.",
+   "reliability_ordering": "QoS levels: 0 (at most once), 1 (at least once - PUBACK), 2 (exactly once - 4-way handshake). Ordering per topic via packet IDs.",
+   "security_properties": "No built-in encryption; TLS recommended; username/password auth; vulnerable to eavesdropping without TLS.",
+   "ports": "TCP 1883 (MQTT), 8883 (MQTTS).",
+   "related_protocols": [
+    "TCP",
+    "TLS",
+    "UDP (MQTT-SN)",
+    "WebSocket"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "grpc",
+   "name": "gRPC",
+   "layer": "Application/RPC (L7) over HTTP/2",
+   "rfc_refs": [
+    "gRPC specification (CNCF)",
+    "Protocol Buffers (Google)",
+    "HTTP/2 (RFC 9113)"
+   ],
+   "purpose": "High-performance RPC framework with binary serialization and streaming",
+   "message_format": "HTTP/2 frames carrying gRPC messages: 5-byte prefix (compressed flag 1b, length 31b) + protobuf payload. Four RPC types: unary, server streaming, client streaming, bidirectional streaming. Metadata in HTTP/2 headers.",
+   "reliability_ordering": "HTTP/2 provides stream multiplexing; gRPC adds flow control, error handling (status codes), deadlines. Ordered per stream.",
+   "security_properties": "TLS via HTTP/2; ALTS for Google-internal; authentication via tokens/credentials; protobuf schema validation.",
+   "ports": "HTTP/2 port (typically 443 HTTPS, 50051 default).",
+   "related_protocols": [
+    "HTTP/2",
+    "Protocol Buffers",
+    "TLS",
+    "REST"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "websocket",
+   "name": "WebSocket",
+   "layer": "Application (L7), over TCP/TLS",
+   "rfc_refs": [
+    "RFC 6455, RFC 7692 (compression), RFC 8441 (bootstrapping HTTP/2)"
+   ],
+   "purpose": "Persistent bidirectional full-duplex communication between client and server",
+   "message_format": "Handshake: HTTP GET with Upgrade: websocket, Sec-WebSocket-Key, Sec-WebSocket-Version. Frames: FIN (1b), opcode (4b: text/binary/close/ping/pong/continuation), mask (1b), payload length (7/16/64b), masking key (32b if masked), payload data. Client-to-server frames must be masked.",
+   "reliability_ordering": "TCP provides reliability/ordering; WebSocket adds message boundaries (frames vs byte stream). No application-level ordering guarantees.",
+   "security_properties": "wss:// (TLS) recommended; Origin header validation prevents CSWSH; vulnerable to XSS if messages rendered unsafely.",
+   "ports": "TCP 80 (ws://), 443 (wss://).",
+   "related_protocols": [
+    "HTTP",
+    "TCP",
+    "TLS",
+    "SSE",
+    "WebTransport"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ssh",
+   "name": "Secure Shell (SSH)",
+   "layer": "Application/transport security (L7)",
+   "rfc_refs": [
+    "RFC 4251 (architecture), RFC 4252 (auth), RFC 4253 (transport), RFC 4254 (connection), RFC 8308 (ext-info)"
+   ],
+   "purpose": "Encrypted remote login, command execution, file transfer, port forwarding",
+   "message_format": "Binary packet protocol: packet_length (32b), padding_length (8b), payload (variable), padding. Transport layer handles encryption, integrity, key exchange. Connection protocol multiplexes channels (session, direct-tcpip, forwarded-tcpip).",
+   "reliability_ordering": "TCP-based; reliable ordered delivery; channels multiplexed over single connection.",
+   "security_properties": "Strong encryption (AES, ChaCha20-Poly1305), public key authentication, perfect forward secrecy (ECDH), host key verification. Vulnerable to MITM without host key verification.",
+   "ports": "TCP 22.",
+   "related_protocols": [
+    "TCP",
+    "TLS",
+    "SFTP",
+    "SCP",
+    "VPN"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ipsec",
+   "name": "IPsec (IP Security)",
+   "layer": "Network (L3)",
+   "rfc_refs": [
+    "RFC 4301 (architecture), RFC 4302 (AH), RFC 4303 (ESP), RFC 7296 (IKEv2), RFC 8784 (mixed-mode)"
+   ],
+   "purpose": "Network-layer security - authentication, integrity, confidentiality for IP packets",
+   "message_format": "AH header: next header, payload length, reserved, SPI, sequence number, ICV. ESP header: SPI, sequence number, payload (encrypted), padding, pad length, next header, ICV. Tunnel mode wraps entire IP packet; transport mode protects payload only.",
+   "reliability_ordering": "Operates on IP packets; no ordering guarantees; AH/ESP provide integrity/authentication, ESP provides confidentiality.",
+   "security_properties": "Authentication (AH/ESP), confidentiality (ESP), integrity (both). IKEv2 for key management. Vulnerable to implementation flaws, weak algorithms if misconfigured.",
+   "ports": "IP protocol 50 (ESP), 51 (AH), UDP 500/4500 (IKE).",
+   "related_protocols": [
+    "IP",
+    "IKE",
+    "VPN",
+    "TLS",
+    "WireGuard"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "wireguard",
+   "name": "WireGuard",
+   "layer": "Network/VPN (L3)",
+   "rfc_refs": [
+    "WireGuard whitepaper (2017), draft-ietf-wireguard-protocol (not RFC)",
+    "Linux kernel module (5.6+)"
+   ],
+   "purpose": "Modern VPN - simple, fast, secure encrypted tunnels",
+   "message_format": "Binary protocol: message type (4b), reserved (4b), sender index (32b), receiver index (32b), counter (64b), encrypted payload. Handshake: initiation, response, cookie reply, transport data. Uses Noise protocol framework.",
+   "reliability_ordering": "UDP-based; no reliability guarantees (relies on TCP inside tunnel); ordered per-session via counters.",
+   "security_properties": "Strong cryptography (Curve25519, ChaCha20-Poly1305, BLAKE2s), perfect forward secrecy, no negotiation (fixed algorithms), minimal attack surface (~4k lines vs IPsec's ~600k).",
+   "ports": "UDP (configurable, typically 51820).",
+   "related_protocols": [
+    "UDP",
+    "IP",
+    "IPsec",
+    "TLS",
+    "Noise protocol"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ntp",
+   "name": "Network Time Protocol (NTP)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 5905, RFC 8633 (NTPv4), RFC 7822 (NTS)"
+   ],
+   "purpose": "Clock synchronization over IP networks",
+   "message_format": "48-byte header: LI (2b), VN (3b), Mode (3b), Stratum (8b), Poll (8b), Precision (8b), Root Delay/Dispersion (32b each), Reference ID (32b), timestamps (64b each: originate, receive, transmit, destination). Modes: client(3), server(4), broadcast(5).",
+   "reliability_ordering": "UDP-based; Marzullo's algorithm for clock selection; no ordering guarantees.",
+   "security_properties": "No authentication in base protocol - vulnerable to spoofing, amplification (monlist). NTS (RFC 7822) adds TLS-based authentication/encryption.",
+   "ports": "UDP 123.",
+   "related_protocols": [
+    "UDP",
+    "TLS (NTS)",
+    "SNMP",
+    "PTP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "rtp",
+   "name": "Real-time Transport Protocol (RTP)",
+   "layer": "Application/transport (L7)",
+   "rfc_refs": [
+    "RFC 3550, RFC 4585 (RTCP feedback), RFC 8285 (RTP header extensions)"
+   ],
+   "purpose": "Real-time audio/video streaming - timestamped, sequenced media delivery",
+   "message_format": "Header (12 bytes): V/P/X/CC (8b), M/PT (8b), sequence number (16b), timestamp (32b), SSRC (32b). Extensions: CSRC list, header extension, padding. Payload: encoded media (H.264, Opus, etc.). RTCP provides QoS feedback.",
+   "reliability_ordering": "No retransmission - real-time delivery; sequence numbers detect loss/reorder; timestamps for playout synchronization; jitter buffer handles variance.",
+   "security_properties": "No built-in security - SRTP (RFC 3711) provides encryption/authentication; vulnerable to eavesdropping without SRTP.",
+   "ports": "Dynamic UDP ports (negotiated via SDP).",
+   "related_protocols": [
+    "UDP",
+    "RTCP",
+    "SRTP",
+    "SIP",
+    "WebRTC"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "amqp",
+   "name": "Advanced Message Queuing Protocol (AMQP)",
+   "layer": "Application/messaging (L7)",
+   "rfc_refs": [
+    "AMQP 0-9-1 (RabbitMQ), AMQP 1.0 (OASIS standard)"
+   ],
+   "purpose": "Enterprise message queuing - reliable async messaging with routing",
+   "message_format": "AMQP 0-9-1: binary protocol with frame types (method, header, body, heartbeat). AMQP 1.0: type system, sections (header, delivery-annotations, message-annotations, properties, application-properties, body, footer). Exchanges, queues, bindings for routing.",
+   "reliability_ordering": "Guaranteed delivery modes (at-most-once, at-least-once, exactly-once); message ordering per queue; publisher confirms; consumer acknowledgments.",
+   "security_properties": "SASL authentication, TLS encryption; vulnerable to misconfiguration; ACLs for authorization.",
+   "ports": "TCP 5672 (AMQP), 5671 (AMQPS).",
+   "related_protocols": [
+    "TCP",
+    "TLS",
+    "MQTT",
+    "Kafka",
+    "RabbitMQ"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "oauth2_oidc",
+   "name": "OAuth 2.0 / OpenID Connect",
+   "layer": "Application/auth (L7)",
+   "rfc_refs": [
+    "RFC 6749 (OAuth 2.0), RFC 6750 (Bearer tokens), RFC 7636 (PKCE), OpenID Connect Core 1.0"
+   ],
+   "purpose": "Delegated authorization (OAuth) and authentication (OIDC) - token-based access",
+   "message_format": "OAuth: authorization code flow (redirect with code), client credentials, refresh tokens, access tokens (JWT or opaque). OIDC adds ID token (JWT with user claims), userinfo endpoint, discovery document. PKCE for public clients.",
+   "reliability_ordering": "HTTP-based; state via tokens; no ordering guarantees.",
+   "security_properties": "TLS required; PKCE prevents authorization code interception; short-lived access tokens; refresh token rotation; OIDC adds authentication (ID token signature verification).",
+   "ports": "HTTPS endpoints (typically 443).",
+   "related_protocols": [
+    "HTTP",
+    "TLS",
+    "JWT",
+    "SAML"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "icmplike_ping",
+   "name": "ICMP (Internet Control Message Protocol)",
+   "layer": "Network control (L3)",
+   "rfc_refs": [
+    "RFC 792, RFC 4443 (ICMPv6), RFC 4884 (extended structures)"
+   ],
+   "purpose": "Network layer error reporting and query - destination unreachable, time exceeded, echo",
+   "message_format": "Header (8 bytes): type (8b), code (8b), checksum (16b), rest of header (32b). Types: echo request/reply (8/0), destination unreachable (3), source quench (4, deprecated), redirect (5), echo (8/0), timestamp (13/14), time exceeded (11), parameter problem (12). ICMPv6 adds NDP types.",
+   "reliability_ordering": "No ordering guarantees; error messages quote offending packet header + 8 bytes.",
+   "security_properties": "No authentication - vulnerable to spoofing (forged errors); must not be blanket-filtered (breaks PMTUD, NDP, traceroute).",
+   "ports": "IP protocol 1 (ICMP), 58 (ICMPv6).",
+   "related_protocols": [
+    "IP",
+    "IPv6",
+    "ping",
+    "traceroute"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "lldp",
+   "name": "LLDP (Link Layer Discovery Protocol)",
+   "layer": "Data link (L2)",
+   "rfc_refs": [
+    "IEEE Std 802.1AB-2016"
+   ],
+   "purpose": "Neighbor discovery on local links - device capabilities, management addresses",
+   "message_format": "TLV-based: chassis ID, port ID, TTL, system name, system description, system capabilities, management address, port description, VLAN name. Sent as Ethernet ethertype 0x88CC multicast frames.",
+   "reliability_ordering": "Periodic transmission (default 30s); no ordering guarantees.",
+   "security_properties": "No authentication - vulnerable to spoofing; CDP/LLDP information disclosure aids attackers.",
+   "ports": "N/A (link-layer, ethertype 0x88CC).",
+   "related_protocols": [
+    "Ethernet",
+    "SNMP",
+    "CDP (Cisco)"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "stp",
+   "name": "Spanning Tree Protocol (STP)",
+   "layer": "Data link (L2)",
+   "rfc_refs": [
+    "IEEE Std 802.1D-2004, 802.1w (RSTP), 802.1s (MSTP)"
+   ],
+   "purpose": "Prevent switching loops in redundant Ethernet topologies",
+   "message_format": "BPDU (Bridge Protocol Data Unit): protocol ID, version, BPDU type, flags, root ID (priority + MAC), root path cost, bridge ID, port ID, message age, max age, hello time, forward delay. Sent as multicast MAC 01:80:C2:00:00:00.",
+   "reliability_ordering": "Periodic BPDU exchange; elects root bridge; blocking ports prevent loops; convergence time depends on variant (STP ~30-50s, RSTP ~1-5s, MSTP similar).",
+   "security_properties": "Vulnerable to BPDU injection attacks (root bridge hijacking); mitigated by BPDU guard, root guard.",
+   "ports": "N/A (link-layer).",
+   "related_protocols": [
+    "Ethernet",
+    "VLAN",
+    "LLDP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "radius",
+   "name": "RADIUS (Remote Authentication Dial-In User Service)",
+   "layer": "Application/auth (L7)",
+   "rfc_refs": [
+    "RFC 2865 (authentication/authorization), RFC 2866 (accounting), RFC 3579 (EAP), RFC 6614 (TLS)"
+   ],
+   "purpose": "Centralized authentication, authorization, accounting for network access",
+   "message_format": "UDP-based. Header: code (1b), identifier (1b), length (16b), authenticator (16b). Attributes: type (8b), length (8b), value (variable) - TLV format. Codes: Access-Request, Access-Accept, Access-Reject, Accounting-Request/Response.",
+   "reliability_ordering": "UDP with retransmission; no ordering guarantees.",
+   "security_properties": "Shared secret authentication; MD5 hash (weak); RFC 6614 adds TLS transport; vulnerable to offline dictionary attacks on weak secrets.",
+   "ports": "UDP 1812 (auth), 1813 (accounting), TCP 2083 (TLS).",
+   "related_protocols": [
+    "UDP",
+    "TCP",
+    "TLS",
+    "EAP",
+    "802.1X",
+    "LDAP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "snmp",
+   "name": "Simple Network Management Protocol (SNMP)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 3411-3418 (SNMPv3 framework), RFC 3416 (protocol ops), RFC 2578 (SMIv2)"
+   ],
+   "purpose": "Network device management - polling, traps, MIB-based monitoring",
+   "message_format": "ASN.1 BER encoded. PDUs: GetRequest, GetNextRequest, GetBulkRequest, SetRequest, Response, Trapv2, InformRequest. MIB: hierarchical OID tree of managed objects.",
+   "reliability_ordering": "UDP-based; GetBulk for efficiency; inform for confirmed traps; no ordering guarantees.",
+   "security_properties": "v1/v2c: community strings (plaintext - insecure). v3: USM (user-based security: auth + privacy via DES/AES), VACM (access control).",
+   "ports": "UDP 161 (agent), UDP 162 (manager/traps).",
+   "related_protocols": [
+    "UDP",
+    "TCP",
+    "TLS",
+    "MIB",
+    "NetFlow"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "netflow_ipfix",
+   "name": "NetFlow / IPFIX / sFlow",
+   "layer": "Network telemetry (L3/L4)",
+   "rfc_refs": [
+    "RFC 3954 (NetFlow v9), RFC 7011 (IPFIX), RFC 3176 (sFlow v5)"
+   ],
+   "purpose": "Flow-based traffic monitoring - who talks to whom, how much",
+   "message_format": "NetFlow v9: template + data records (flow key: src/dst IP, ports, protocol; counters: packets, bytes, timestamps). IPFIX: flexible template-based records. sFlow: sampled packet headers + counters.",
+   "reliability_ordering": "UDP-based export; no reliability guarantees; sampling for sFlow.",
+   "security_properties": "No encryption by default; sensitive traffic metadata exposed; use IPsec or dedicated collection networks.",
+   "ports": "UDP 2055 (NetFlow), 4739 (IPFIX), 6343 (sFlow).",
+   "related_protocols": [
+    "UDP",
+    "IP",
+    "SNMP",
+    "NetFlow collector"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "pop3",
+   "name": "Post Office Protocol version 3 (POP3)",
+   "layer": "Application (L7)",
+   "rfc_refs": [
+    "RFC 1939, RFC 2595 (STLS), RFC 8314 (TLS requirements)"
+   ],
+   "purpose": "Email retrieval - download-and-delete or keep-on-server model",
+   "message_format": "Text commands: USER, PASS, STAT, LIST, RETR, DELE, NOOP, RSET, QUIT, TOP, UIDL, CAPA. Responses: +OK/-ERR with optional data. Three states: authorization, transaction, update.",
+   "reliability_ordering": "TCP-based; stateful; no ordering guarantees.",
+   "security_properties": "TLS mandatory (RFC 8314); vulnerable to credential theft without TLS; weaker than IMAP for multi-device access.",
+   "ports": "TCP 110 (POP3), 995 (POP3S).",
+   "related_protocols": [
+    "TCP",
+    "TLS",
+    "SMTP",
+    "IMAP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "rtcp",
+   "name": "Real-time Transport Control Protocol (RTCP)",
+   "layer": "Transport control (companion to RTP, L7)",
+   "rfc_refs": [
+    "RFC 3550 (RTP/RTCP)",
+    "RFC 4585 (RTCP feedback), RFC 5104 (AVPF)",
+    "RFC 5761 (multiplexing guidance)"
+   ],
+   "purpose": "Companion control protocol to RTP providing sender/receiver reports (loss, jitter, RTT), quality feedback, and participant census for media sessions",
+   "message_format": "UDP, header: V/P/RC/packet type (8b)/length (16b)/SSRC (32b). Packet types: SR (200, sender report with NTP/LPR/RTP timestamps), RR (201, receiver report with fraction lost/cumulative lost/jitter/LSR/DLSR), SDES (202, CNAME/NAME/EMAIL), BYE (203), APP (204), RTPFB/PSFB (205/206 with fmt: NACK=1, TMMBR, FIR, PLI=1, SLI=2).",
+   "reliability_ordering": "Unreliable UDP; periodic reports tolerate loss by design; compound packets bundle SR+SDES",
+   "security_properties": "None in base spec; RTCP hijacking/SDES spoofing possible; RFC 3711 (SRTP) covers media, SRTCP covers RTCP; DTLS-SRTP used in WebRTC",
+   "ports": "UDP dynamic, typically RTP port+1 (multiplexed); RFC 5761 recommends single port with demux by payload type",
+   "related_protocols": [
+    "RTP",
+    "RTSP",
+    "WebRTC",
+    "SRTP",
+    "UDP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "stun",
+   "name": "STUN (Session Traversal Utilities for NAT)",
+   "layer": "Application/traversal (L7), UDP/TCP",
+   "rfc_refs": [
+    "RFC 8489 (obsoletes RFC 5389/3489)",
+    "RFC 8656 (TURN)",
+    "RFC 8445 (ICE)"
+   ],
+   "purpose": "Discover a host's reflexive (public) transport address behind NAT, determine NAT type/mapping behavior, and perform keepalives for connectivity checks",
+   "message_format": "UDP/TCP/TLS. Header: type (16b, class+method), length (16b, excludes 20B header), magic cookie 0x2112A442 (32b), transaction ID (96b). Attributes TLV: MAPPED-ADDRESS/XOR-MAPPED-ADDRESS, USERNAME, MESSAGE-INTEGRITY (HMAC-SHA1/256), FINGERPRINT (CRC32C), ERROR-CODE, SOFTWARE. Methods are XOR-encoded in the type field.",
+   "reliability_ordering": "Request/response with transaction IDs; retransmissions by client; UDP primarily, TCP/TLS fallback for blocked UDP",
+   "security_properties": "MESSAGE-INTEGRITY short-term credential mechanism; long-term credentials use key derivation (USERHASH); vulnerable to reflection if abused - TURN mitigates",
+   "ports": "UDP 3478, TCP 3478, TLS 5349 (STUN over TLS); dynamically allocated elsewhere",
+   "related_protocols": [
+    "TURN",
+    "ICE",
+    "WebRTC",
+    "DTLS",
+    "UDP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "turn",
+   "name": "TURN (Traversal Using Relays around NAT)",
+   "layer": "Application/traversal relay (L7), UDP/TCP/TLS",
+   "rfc_refs": [
+    "RFC 8656 (obsoletes RFC 5766)",
+    "RFC 6062 (TCP/TLS allocations)",
+    "RFC 6156 (TURN IPv6)",
+    "RFC 8445 (ICE)"
+   ],
+   "purpose": "Relay media/data through a server when direct peer-to-peer connectivity fails (symmetric NAT, restrictive firewalls); also provides relay address allocation and permissions",
+   "message_format": "Extends STUN message format with TURN methods: Allocate (request relayed transport address + username + lifetime), Refresh, Send/Data indications (channel data messages use 4-byte header: channel number 16b, length 16b), ChannelBind, CreatePermission, XOR-PEER-ADDRESS. Channel numbers 0x4000-0x7FFF for efficient data relay; Send/Data indications for unmapped peers.",
+   "reliability_ordering": "Request/response over UDP with retransmission; TCP/TLS relay provides reliable transport option; channel bindings reduce per-message overhead",
+   "security_properties": "Requires long-term credential auth (USERNAME + MESSAGE-INTEGRITY); allocations are permission-gated to peer addresses; TURN is an amplification vector if open - rate-limit and authenticate",
+   "ports": "UDP 3478, TCP 3478, TLS 5349 (same as STUN; demux by message type/method)",
+   "related_protocols": [
+    "STUN",
+    "ICE",
+    "WebRTC",
+    "DTLS",
+    "SIP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "webrtc",
+   "name": "WebRTC (Web Real-Time Communication)",
+   "layer": "Application/media framework (L7)",
+   "rfc_refs": [
+    "RFC 8825 (WebRTC architecture overview)",
+    "RFC 8830-8834 (JSEP/ICE/SDP/DTLS-SRTP)",
+    "RFC 8832 (DTLS-SRTP)",
+    "RFC 8833 (SRTP keying)",
+    "RFC 8831 (SDP offer/answer for WebRTC)",
+    "RFC 8843 (media support)"
+   ],
+   "purpose": "Browser-native real-time audio/video/data communication - peer-to-peer media with NAT traversal, encryption, and congestion control built in",
+   "message_format": "Not a single wire protocol: signaling (app-defined, typically HTTPS/WebSocket) exchanges SDP offers/answers; media flows over DTLS-SRTP (SRTP for RTP, DTLS for key exchange, fingerprint in SDP); data channels over SCTP-over-DTLS; ICE (STUN/TURN) establishes candidate pairs; RTCP feedback drives congestion control.",
+   "reliability_ordering": "Media: unordered/unreliable or partially reliable via RTP/RTCP; data channels: reliable ordered or unreliable modes via SCTP",
+   "security_properties": "Mandatory DTLS-SRTP encryption and authentication; SDP fingerprints prevent MITM during handshake; no inherent identity - signaling layer must authenticate peers; permissions API gates camera/mic",
+   "ports": "Dynamic UDP ports (media), TCP/TLS 443 for signaling typically; ICE candidates specify transport",
+   "related_protocols": [
+    "ICE",
+    "STUN",
+    "TURN",
+    "DTLS",
+    "SRTP",
+    "RTP",
+    "RTCP",
+    "SCTP",
+    "SDP",
+    "WebSocket"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "mdns",
+   "name": "mDNS (Multicast DNS)",
+   "layer": "Application/zero-config (L7), UDP multicast",
+   "rfc_refs": [
+    "RFC 6762 (obsoletes RFC 6762/6763 lineage; mDNS spec)",
+    "RFC 6763 (DNS-Based Service Discovery)"
+   ],
+   "purpose": "Resolve hostnames and discover services on local links without a configured DNS server - used by Bonjour, Avahi, Chromecast, printers",
+   "message_format": "Standard DNS wire format sent to 224.0.0.251:5353 (IPv4) and ff02::fb:5353 (IPv6) with TTL 255. Queries may be multicast (QU bit) or unicast-response. Service discovery uses PTR/SRV/TXT/A/AAAA records under service names like _http._tcp.local.",
+   "reliability_ordering": "UDP multicast, no retransmission at protocol level; queries repeated per RFC backoff schedule",
+   "security_properties": "No authentication in base protocol; cache poisoning limited to link scope; RFC 6762 recommends link-local only; spoofing possible on shared segments",
+   "ports": "UDP 5353 (multicast and unicast responses); does not use port 53",
+   "related_protocols": [
+    "DNS",
+    "LLMNR",
+    "SSDP",
+    "IPv6",
+    "Bonjour"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "isis",
+   "name": "IS-IS (Intermediate System to Intermediate System)",
+   "layer": "Routing (L3, link-state IGP)",
+   "rfc_refs": [
+    "ISO 10589 (original)",
+    "RFC 1142 (text for IPv4)",
+    "RFC 1195 (IS-IS for IP/CLNP)",
+    "RFC 5305 (te+extensions)",
+    "RFC 5304 (IS-IS cryptographic auth)"
+   ],
+   "purpose": "Link-state IGP running directly over data link (not IP) - used in large service-provider and data-center networks; supports IPv4 and IPv6 equally via TLVs",
+   "message_format": "L1/L2 protocol over LLC/SNAP (or directly). PDUs: HELLO (IIH), LSP (link-state PDU carrying TLVs: neighbor IS, prefix, metric, capability, SR sub-TLVs), CSNP/PSNP (database synchronization), PSNP. Hierarchy via areas (Level 1 intra-area, Level 2 backbone/inter-area); NET address format.",
+   "reliability_ordering": "Reliable flooding with sequence numbers, checksum, and CSNP/PSNP sync; SPF computation per level",
+   "security_properties": "Optional HMAC-SHA authentication TLV (RFC 5304); no encryption; operates on link, inheriting L2 trust",
+   "ports": "No TCP/UDP port - operates at link layer (EtherType 0x22F4 for IPv6, LLC DSAP 0xFEFE for IPv4); IP protocol 124 exists for tunneling (RFC 3358 deprecated).",
+   "related_protocols": [
+    "IP",
+    "OSPF",
+    "BGP",
+    "MPLS",
+    "IPv6"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "vrrp",
+   "name": "VRRP / HSRP / GLBP (First-Hop Redundancy Protocols)",
+   "layer": "Data link / network edge (L2/L3)",
+   "rfc_refs": [
+    "RFC 5798 (VRRPv3, obsoletes RFC 3768)",
+    "RFC 2338 (VRRPv2, historic)",
+    "RFC 2281 (HSRPv1), RFC 2335 (HSRPv2)",
+    "RFC 3221 (GLBP)"
+   ],
+   "purpose": "Provide a virtual default-gateway IP/MAC so hosts survive router failure - multiple routers share one virtual address with election and failover",
+   "message_format": "VRRP: multicast 224.0.0.18 (v2) / ff02::12 (v3); virtual router ID 8b, priority 8b (255=master), count IPs 8b, auth type/data, advertisement interval. States MASTER/BACKUP; preempt option. HSRP: UDP 1985/2029, virtual MAC 0000.0c07.acXX, active/standby/learn states. GLBP: UDP 3222, AVG/AVF roles, MAC round-robin distribution.",
+   "reliability_ordering": "Advertisement timers with skew-time preemption; failover on missed advertisements",
+   "security_properties": "VRRPv3 uses IPsec AH for authentication (RFC 5798); v2 had weak plaintext auth - disable auth rather than use it; HSRP plaintext auth weak; FHRP spoofing is a real attack (rogue gateway)",
+   "ports": "VRRPv2: IP proto 112, multicast 224.0.0.18; VRRPv3: IPv6 proto 112, ff02::12; HSRP: UDP 1985 (v1), 2029 (v2); GLBP: UDP 3222",
+   "related_protocols": [
+    "IP",
+    "ICMP",
+    "ARP",
+    "IPv6",
+    "HSRP",
+    "GLBP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ptp",
+   "name": "PTP (Precision Time Protocol)",
+   "layer": "Application/synchronization (L7), L2 multicast",
+   "rfc_refs": [
+    "IEEE 1588-2008/2019/2024 (not RFC - IEEE standard)",
+    "RFC 7384 (Security extension)",
+    "IETF draft-ietf-ntp-ptp extensions"
+   ],
+   "purpose": "Sub-microsecond clock synchronization for industrial automation, telecom (ITU-T G.8275.1/5.2 profiles), finance, and power grids - far tighter than NTP",
+   "message_format": "Ethernet multicast (01-1B-19-00-00-0x) UDP 319 (events) / 320 (general) or raw L2. Messages: Sync, Follow_Up, Delay_Req, Delay_Resp, Pdelay_Req/Resp (peer delay), Announce, Management, Signaling. Two-step/two-phase clock mechanism; transparent/boundary/ordinary clock roles; Best Master Clock Algorithm elects grandmaster.",
+   "reliability_ordering": "Event messages timestamped at PHY/MAC for accuracy; delay measurements bounded by timeout and retry",
+   "security_properties": "Base spec unauthenticated; IEEE 1588-2019 adds security (management messages signed, delay asymmetry detection); network-based attacks can shift clocks - needs authenticated/monitored deployment (G.8275.1 security)",
+   "ports": "UDP 319 (event), UDP 320 (general); multicast MAC 01:1B:19:00:00:00-FF",
+   "related_protocols": [
+    "NTP",
+    "Ethernet",
+    "IEEE 1588",
+    "gPTP",
+    "SyncE"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "coap",
+   "name": "CoAP (Constrained Application Protocol)",
+   "layer": "Application (L7), UDP-based for IoT",
+   "rfc_refs": [
+    "RFC 7252 (CoAP)",
+    "RFC 7641 (observe)",
+    "RFC 7959 (block-wise transfer)",
+    "RFC 8323 (CoAP over TCP/TLS)",
+    "RFC 8613 (OSCORE)",
+    "RFC 8974 (CoAP-MQTT mapping)"
+   ],
+   "purpose": "REST-like request/response protocol for constrained devices and lossy networks - designed to map to HTTP semantics but with tiny binary headers and UDP transport",
+   "message_format": "UDP. Header 4 bytes: ver(2)/type(2)/TKL(4)/code(8)/message ID(16). Types: CON (confirmable, needs ACK), NON, ACK, RST. Code: class.detail (0.01 GET ... 2.05 Content, 4.04 Not Found). Token for dedup; options delta-encoded (Uri-Path, Uri-Query, Content-Format, Observe, Block2/1); payload marker 0xFF.",
+   "reliability_ordering": "Application-layer retransmission for CON messages with exponential backoff and message-ID dedup; NON is fire-and-forget; observe (RFC 7641) pushes notifications",
+   "security_properties": "DTLS 1.2/1.3 binding (RFC 7252 section 9, RFC 8323); OSCORE (RFC 8613) object-level end-to-end security independent of transport; group communication via RFC 7390",
+   "ports": "UDP 5683 (default), 5684 (DTLS); TCP/TLS 5684",
+   "related_protocols": [
+    "UDP",
+    "DTLS",
+    "HTTP",
+    "MQTT",
+    "6LoWPAN",
+    "OSCORE"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "zigbee",
+   "name": "Zigbee (IEEE 802.15.4 WPAN)",
+   "layer": "Data link / application mesh (L2/L7), 2.4 GHz",
+   "rfc_refs": [
+    "IEEE 802.15.4 (PHY/MAC)",
+    "Zigbee Alliance specs (Zigbee 3.0, ZCL, ZDO) - not IETF RFCs",
+    "IETF RFC 9014-related work on 6TiSCH/6LoWPAN adaptation"
+   ],
+   "purpose": "Low-power mesh networking for home automation and IoT - self-healing multi-hop networks of sensors/actuators with standardized application profiles (Home Automation, Smart Energy)",
+   "message_format": "802.15.4 frames: beacon/command/data; Zigbee NWK layer adds routing (AODV-like mesh, many-to-one, source routing); APS layer adds binding tables and group addressing; ZCL defines cluster commands (on/off, level control, temperature measurement) with attributes; ZDO manages network join/pan ID/keys.",
+   "reliability_ordering": "MAC acks + NWK end-to-end acks; retries at each hop; mesh routing tables adapt",
+   "security_properties": "AES-128-CCM* at MAC (network key) and APS (link key); Trust Center model for key distribution; known weaknesses in early implementations (key transport, replay in some stacks)",
+   "ports": "N/A - 802.15.4 channels (11-26 at 2.4 GHz, 868/915 MHz bands); PAN ID 16-bit",
+   "related_protocols": [
+    "IEEE 802.15.4",
+    "6LoWPAN",
+    "Z-Wave",
+    "Thread",
+    "MQTT"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "zwave",
+   "name": "Z-Wave (ITU G.9959)",
+   "layer": "Data link / application mesh (L2/L7), sub-GHz",
+   "rfc_refs": [
+    "ITU-T G.9959 (radio layer)",
+    "Z-Wave Alliance application specs (not RFCs) - S0/S2 security classes",
+    "Silicon Labs ecosystem"
+   ],
+   "purpose": "Proprietary sub-GHz mesh protocol for home automation - 900 MHz band (regional variants: US 908.42 MHz, EU 868.42 MHz), interoperable certified ecosystem",
+   "message_format": "G.9959 frames with preamble/sync/header/command payload/CRC; application layer uses command classes (Basic, Multilevel Switch, Thermostat, Sensor Binary); node types: controller, slave, routing slave; mesh routing with route discovery and failover.",
+   "reliability_ordering": "Hop-by-hop ACKs at MAC, end-to-end ACKs at application layer, retries and alternate route discovery",
+   "security_properties": "S2 framework: authenticated encryption (AES-128-CCM), three security classes (S2 Unauthenticated, Authenticated, Authenticated+Encrypted), separate network key; earlier S0 had known weaknesses - legacy devices limited",
+   "ports": "N/A - ITU G.9959 channels in 863-928 MHz depending on region; 40/100 kbps data rates",
+   "related_protocols": [
+    "Zigbee",
+    "Thread",
+    "IEEE 802.15.4 (contrast)",
+    "HomeKit",
+    "MQTT"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "lorawan",
+   "name": "LoRaWAN (Low-Power Wide-Area Network)",
+   "layer": "MAC/network (L2), LPWAN over LoRa radio",
+   "rfc_refs": [
+    "LoRa Alliance regional specs (not RFCs); IETF RFC 8376 (LPWAN overview), RFC 9011 (backhaul)",
+    "TS001/TS002 regional parameters"
+   ],
+   "purpose": "Star-of-stars LPWAN: end devices transmit infrequently at very low data rates over kilometers to gateways; gateways backhaul to a network server for dedup, security, and routing to application servers",
+   "message_format": "LoRa physical layer (CSS chirp modulation, SF7-SF12, BW 125/250/500 kHz); LoRaWAN MAC: MHDR (type/Major/Dr/DIR), FHDR (DevAddr 32b, FCtrl, FCnt 16b, FOpts), FPort, FRMPayload, MIC (CMAC-AES). Classes A (Rx windows after TX), B (beacon-scheduled), C (always-on RX).",
+   "reliability_ordering": "Unacknowledged uplink by default; optional confirmed messages (up to 4 retries); gateways deduplicate via MIC; no delivery guarantee for class A downlink timing",
+   "security_properties": "AES-128 CMAC for MIC; separate AppKey (payload encryption, AES-CTR+MIC) and NwkSKey; join procedures: OTAA (over-the-air activation) with AppNonce/JoinNonce; known issue: replay if FCnt handling fails; J0 derivation per direction",
+   "ports": "N/A - LoRa modulation on sub-GHz ISM bands (EU868, US915, AU915, AS923, CN470, IN865, KR920, RU864 regional plans)",
+   "related_protocols": [
+    "LoRa",
+    "Sigfox",
+    "NB-IoT",
+    "6LoWPAN",
+    "MQTT"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ngap_sbi",
+   "name": "5G Service-Based Interface (SBI) / NGAP / GTP-U",
+   "layer": "Application/RPC (L7) over HTTP/2, plus control/user planes",
+   "rfc_refs": [
+    "3GPP TS 23.501/23.502 (5G architecture), TS 38.413 (NGAP), TS 29.244 (GTPv2-C), TS 29.281/29.282 (GTPv1-U)",
+    "IETF RFC 7540 (HTTP/2)",
+    "OAuth2 per TS 33.501"
+   ],
+   "purpose": "5G core control-plane: SBA exposes network functions as HTTP/2 REST services with OAuth2-based service authorization; NGAP carries RAN-control between gNB and AMF; GTP-U tunnels user-plane packets",
+   "message_format": "SBI: HTTPS/HTTP/2 JSON or protobuf service APIs (Nnrf, Namf, Nsmf, Nudm, Nausf...) with NF profiles, service discovery, JWT access tokens (RFC 8725 JWT profile, TS 33.501); NGAP: SCTP over IP, ASN.1-encoded messages (InitialUEMessage, NGSetup, PDU session resource setup); GTPv2-C: UDP 2123, TLV-encoded control messages; GTP-U: UDP 2152, GTP header + TEID + payload.",
+   "reliability_ordering": "HTTP/2 streams for SBI (ordered per stream); SCTP for NGAP (multi-stream, reliable); GTP-U unreliable UDP for user traffic with optional echo",
+   "security_properties": "Mandatory TLS 1.2+/mutual TLS on SBI (actually SBI uses HTTP/2 with TLS; mutual auth via X.509); OAuth2 client-credentials with NF profiles and service-level authorization; SUPI privacy via SUCI encryption; air interface via 5G AKA",
+   "ports": "SBI: TCP/TLS 443 (configurable); NGAP: SCTP 38412 (N2); GTP-C: UDP 2123; GTP-U: UDP 2152; N3/N9 user plane",
+   "related_protocols": [
+    "HTTP/2",
+    "TLS",
+    "OAuth2",
+    "JWT",
+    "SCTP",
+    "GTP",
+    "5G AKA",
+    "NAS (5GMM/5GSM)"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "tacacsplus",
+   "name": "TACACS+ (Terminal Access Controller Access-Control System Plus)",
+   "layer": "Application/auth (L7), TCP",
+   "rfc_refs": [
+    "Cisco TACACS+ documentation (proprietary but documented); draft-grant-tacacs-00 (historic IETF draft)",
+    "RFC 2865-era AAA context vs RADIUS"
+   ],
+   "purpose": "AAA protocol for device administration - separates authentication, authorization, and accounting into distinct phases with encrypted command-level authorization; dominant in enterprise network device management",
+   "message_format": "TCP. Header: major/minor version (12), type (1b: AUTHENTICATION/AUTHORIZATION/ACCOUNTING/REPLY), seq_no (4b), length (4b). Body encrypted with XOR stream using MD5(key+session_id+sequence) per packet after auth start; contains username, password, service, privilege level, commands with arguments.",
+   "reliability_ordering": "TCP reliable transport; TACACS+ sessions stateful across the three AAA phases",
+   "security_properties": "Encrypts entire packet body (unlike RADIUS which encrypts only password); supports MD5/SHA256 keys; per-command authorization audit trail; still widely criticized for MD5-based obfuscation in classic mode - recommend SHA256 + TLS where supported",
+   "ports": "TCP 49",
+   "related_protocols": [
+    "RADIUS",
+    "SSH",
+    "LDAP",
+    "Kerberos",
+    "AAA"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "kerberos",
+   "name": "Kerberos",
+   "layer": "Authentication (L7, operates over TCP/UDP)",
+   "rfc_refs": [
+    "RFC 4120 (Kerberos V5, obsoletes RFC 1510)",
+    "RFC 4556 (PKINIT preauth)",
+    "RFC 6113 (FAST)",
+    "RFC 4121 (GSS-API Kerberos)",
+    "RFC 4537 (AES enctypes)"
+   ],
+   "purpose": "Third-party trusted authentication via ticket-granting service - users get service tickets without sending passwords to each service; provides mutual authentication, session keys, and replay protection",
+   "message_format": "ASN.1-encoded messages: AS-REQ/REP (initial TGT from Authentication Server), TGS-REQ/REP (service tickets from Ticket Granting Server), AP-REQ/REP (application exchange). Encrypted in PA-ENC-TIMESTAMP / EncTicketPart (session key, flags, times, addresses); enctypes: des-cbc-crc (historic), aes128-cts-hmac-sha1-96, aes256-cts-hmac-sha1-96-96 (RFC 3961/8009 deprecate DES).",
+   "reliability_ordering": "KDC and services stateless per message; tickets are bearer credentials valid within their lifetime; clock skew tolerance 5 min",
+   "security_properties": "Strong mutual auth and forward secrecy via session keys; vulnerable to offline brute force of weak passwords at AS exchange (mitigated by FAST RFC 6113, PKINIT RFC 4556); ticket theft/replay within validity window; requires synchronized clocks (NTP)",
+   "ports": "TCP/UDP 88 (KDC)",
+   "related_protocols": [
+    "LDAP",
+    "GSS-API",
+    "SAML",
+    "Active Directory",
+    "PKI",
+    "NTP"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "saml",
+   "name": "SAML 2.0 (Security Assertion Markup Language)",
+   "layer": "Application/auth (L7), XML over HTTPS",
+   "rfc_refs": [
+    "OASIS SAML 2.0 specifications (not RFC): Core, Bindings, Profiles - saml-core-2.0-os, saml-bindings-2.0-os, saml-profiles-2.0-os",
+    "related: RFC 6749 OAuth2 (contrast)",
+    "XML Signature/Encryption W3C specs"
+   ],
+   "purpose": "XML-based federation standard exchanging authentication/authorization assertions between identity providers and service providers - enterprise SSO across domains",
+   "message_format": "XML documents: <samlp:AuthnRequest>, <samlp:Response> containing <saml:Assertion> (AuthnStatement, AttributeStatement, AuthzDecisionStatement) signed with XML Signature; bindings: HTTP Redirect (base64 deflate), HTTP POST (form), SOAP, Artifact, ECP; NameID formats (email, persistent, transient); metadata XML for IdP/SP trust.",
+   "reliability_ordering": "Synchronous request/response over HTTPS; artifact binding for large assertions; unsollicited responses allowed in some profiles",
+   "security_properties": "XML Signature on assertions and messages; XML Encryption for attributes; strict schema validation needed (XXE, signature wrapping attacks historically - mitigate with hardened parsers); no token replay if InResponseTo/NotOnOrAfter enforced; bearer assertions must use TLS",
+   "ports": "HTTPS 443 (bindings); no dedicated port",
+   "related_protocols": [
+    "HTTPS",
+    "XML Signature",
+    "OAuth2",
+    "OpenID Connect",
+    "SLO/SSO",
+    "Shibboleth"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "mtls",
+   "name": "Mutual TLS (mTLS / two-way TLS)",
+   "layer": "Transport security profile (between L4 and L7)",
+   "rfc_refs": [
+    "RFC 8446 (TLS 1.3 - client certificate support)",
+    "RFC 5280 (X.509 PKI)",
+    "RFC 8447 (IANA registry)",
+    "IETF draft-ietf-oauth-mtls (OAuth mTLS binding RFC 8705)",
+    "SPIFFE/SPIRE specs (CNCF)"
+   ],
+   "purpose": "TLS variant where both server and client present X.509 certificates - authenticates both endpoints for service-to-service, zero-trust, and high-assurance client access",
+   "message_format": "Standard TLS handshake extended: server CertificateRequest message; client sends Certificate + CertificateVerify (signature over handshake transcript proving private key possession); Certificate/Verify optional per RFC 8446 (post-handshake auth also possible). RFC 8705 binds OAuth tokens to client certs via cnf.x5t#S256.",
+   "reliability_ordering": "Inherits TLS reliability; cert chain validation adds PKI dependency and revocation checks (OCSP/CRL) affecting latency",
+   "security_properties": "Strong mutual authentication resistant to credential theft (private key never leaves HSM/TPM); eliminates shared-secret risks; operational burden: cert issuance, rotation (short-lived certs via SPIFFE/SPIRE mitigate), revocation at scale",
+   "ports": "TCP 443 (or any TLS port); UDP via DTLS for QUIC",
+   "related_protocols": [
+    "TLS 1.3",
+    "X.509",
+    "PKI",
+    "SPIFFE",
+    "OAuth2",
+    "QUIC",
+    "ZTA"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "ikev2",
+   "name": "IKEv2 / IPsec (Internet Key Exchange version 2)",
+   "layer": "Network/VPN security (L3)",
+   "rfc_refs": [
+    "RFC 7296 (IKEv2, obsoletes RFC 4306)",
+    "RFC 4301 (IPsec architecture), RFC 4302 (AH), RFC 4303 (ESP)",
+    "RFC 7296bis work (draft-ietf-ipsecme-rfc7296bis)",
+    "RFC 9370 (post-quantum key exchange)"
+   ],
+   "purpose": "Establishes Security Associations (SAs) and negotiates cryptographic keys for IPsec ESP/AH tunnels and transport mode - the standard VPN/IKE protocol; IKEv2 is also used standalone (e.g., mobile VPNs via EAP)",
+   "message_format": "UDP 500 (ISAKMP) and UDP 4500 (NAT-T encapsulated). IKE_SA_INIT (proposal SA, key exchange - DH groups 14/19/20/21 incl. ECP, nonces, transforms) \u2192 IKE_AUTH (IDi/IDr, AUTH payload - PSK or digital signature, optional EAP for remote access) \u2192 CREATE_CHILD_SA (negotiates IPsec SAs: ESP with AES-GCM/ChaCha20-Poly1305, integrity algorithms, PFS).",
+   "reliability_ordering": "Reliable IKE SA via retransmission timers; CREATE_CHILD_SA can rekey independently (rekey windows); MOBIKE extension (RFC 4555) supports address changes",
+   "security_properties": "Authenticated key exchange with PFS; resistant to offline PSK dictionary attacks? No - IKEv2 PSK remains vulnerable to offline guessing (use certs/EAP); encryption of payloads via SK_e/SK_a keys; ESP provides confidentiality+integrity; known downgrade concerns pre-7371 (RFC 8247 algorithm agility); post-quantum hybrid KE in RFC 9370",
+   "ports": "UDP 500 (IKE), UDP 4500 (NAT-T); ESP IP proto 50, AH IP proto 51",
+   "related_protocols": [
+    "IPsec",
+    "ESP",
+    "AH",
+    "NAT-T",
+    "EAP",
+    "WireGuard",
+    "IPsecVPN",
+    "MOBIKE"
+   ],
+   "verification_date": "2026-11-24"
+  },
+  {
+   "id": "sctp",
+   "name": "Stream Control Transmission Protocol (SCTP)",
+   "layer": "Transport (L4)",
+   "rfc_refs": [
+    "RFC 4960 (SCTP)",
+    "RFC 8260 (updated streams/services), RFC 6525 (stream reset)",
+    "RFC 3758 (partial reliability PR-SCTP)",
+    "RFC 4895 (auth chunks)"
+   ],
+   "purpose": "Message-oriented, multistreamed, multihomed reliable transport - message boundaries preserved, independent streams avoid head-of-line blocking across streams, multiple IP paths for redundancy; used by WebRTC data channels, SS7-over-IP, some telecom",
+   "message_format": "Common header: src/dst port (16b each), verification tag (32b), checksum (32b CRC32c). Chunks: DATA, INIT/INIT-ACK (parameters: IPv4/IPv6 addresses, hostname, state cookie, adaptations), SACK, HEARTBEAT/ACK, ABORT, SHUTDOWN, COOKIE-ECHO/ACK, ECNE/CWR (ECN), FORWARD-TSN (PR-SCTP), AUTH, ASCONF. Four-way handshake with state cookie for SYN-flood resistance.",
+   "reliability_ordering": "Reliable ordered delivery per stream; unordered/unreliable modes per stream; SACK-based selective ack; path failover via HEARTBEAT; message-oriented (not byte stream)",
+   "security_properties": "COOKIE mechanism resists SYN floods; AUTH chunk (RFC 4895) authenticates chunks using shared key; checksum CRC32c; no built-in encryption - use DTLS or IPsec overlay; historically limited middlebox support hampered adoption",
+   "ports": "IP protocol 132 (not TCP/UDP); ports within SCTP header, e.g., WebRTC uses dynamic ports",
+   "related_protocols": [
+    "TCP",
+    "UDP",
+    "DTLS",
+    "WebRTC",
+    "IP",
+    "DCCP"
+   ],
+   "verification_date": "2026-11-24"
+  }
+ ]
+}

@@ -1,0 +1,1019 @@
+{
+  "generated_at": "2026-11-30T11:29:52.435201+00:00",
+  "root": "/Users/northiamran/Desktop/the_book_of_names_by_ran",
+  "topic_count": 56,
+  "files_scanned": 56,
+  "relationship_count": 809,
+  "validation_error_count": 0,
+  "validation_errors": [],
+  "files": [
+    {
+      "file": "abu_dhabi.md",
+      "status": "ok",
+      "record_id": "geography_abu_dhabi_0001",
+      "title": "Abu Dhabi",
+      "declared": {
+        "word_count": 10735,
+        "section_count": 23,
+        "subsection_count": 185
+      },
+      "measured": {
+        "word_count": 10735,
+        "h2_count": 24,
+        "h2_numbered_count": 23,
+        "h3_count": 185
+      },
+      "errors": []
+    },
+    {
+      "file": "addis_ababa.md",
+      "status": "ok",
+      "record_id": "geography_addis_ababa_0001",
+      "title": "Addis Ababa",
+      "declared": {
+        "word_count": 12839,
+        "section_count": 28,
+        "subsection_count": 141
+      },
+      "measured": {
+        "word_count": 12839,
+        "h2_count": 29,
+        "h2_numbered_count": 28,
+        "h3_count": 141
+      },
+      "errors": []
+    },
+    {
+      "file": "adi_shankaracharya.md",
+      "status": "ok",
+      "record_id": "philosophy_adi_shankaracharya_0001",
+      "title": "Adi Shankaracharya",
+      "declared": {
+        "word_count": 3973,
+        "section_count": 9,
+        "subsection_count": 0
+      },
+      "measured": {
+        "word_count": 3973,
+        "h2_count": 10,
+        "h2_numbered_count": 9,
+        "h3_count": 0
+      },
+      "errors": []
+    },
+    {
+      "file": "amsterdam.md",
+      "status": "ok",
+      "record_id": "geography_amsterdam_0001",
+      "title": "Amsterdam",
+      "declared": {
+        "word_count": 12159,
+        "section_count": 25,
+        "subsection_count": 135
+      },
+      "measured": {
+        "word_count": 12159,
+        "h2_count": 26,
+        "h2_numbered_count": 25,
+        "h3_count": 135
+      },
+      "errors": []
+    },
+    {
+      "file": "ashtavakra.md",
+      "status": "ok",
+      "record_id": "philosophy_ashtavakra_0001",
+      "title": "Ashtavakra and the Ashtavakra Mahagita",
+      "declared": {
+        "word_count": 8761,
+        "section_count": 12,
+        "subsection_count": 44
+      },
+      "measured": {
+        "word_count": 8761,
+        "h2_count": 13,
+        "h2_numbered_count": 12,
+        "h3_count": 44
+      },
+      "errors": []
+    },
+    {
+      "file": "athens.md",
+      "status": "ok",
+      "record_id": "geography_athens_0001",
+      "title": "Athens",
+      "declared": {
+        "word_count": 14613,
+        "section_count": 34,
+        "subsection_count": 219
+      },
+      "measured": {
+        "word_count": 14613,
+        "h2_count": 35,
+        "h2_numbered_count": 34,
+        "h3_count": 219
+      },
+      "errors": []
+    },
+    {
+      "file": "bangkok.md",
+      "status": "ok",
+      "record_id": "geography_bangkok_0001",
+      "title": "Bangkok",
+      "declared": {
+        "word_count": 14469,
+        "section_count": 37,
+        "subsection_count": 220
+      },
+      "measured": {
+        "word_count": 14469,
+        "h2_count": 38,
+        "h2_numbered_count": 37,
+        "h3_count": 220
+      },
+      "errors": []
+    },
+    {
+      "file": "bankei.md",
+      "status": "ok",
+      "record_id": "philosophy_bankei_0001",
+      "title": "Bankei Yōtaku",
+      "declared": {
+        "word_count": 14795,
+        "section_count": 22,
+        "subsection_count": 0
+      },
+      "measured": {
+        "word_count": 14795,
+        "h2_count": 23,
+        "h2_numbered_count": 22,
+        "h3_count": 0
+      },
+      "errors": []
+    },
+    {
+      "file": "barcelona.md",
+      "status": "ok",
+      "record_id": "geography_barcelona_0001",
+      "title": "Barcelona",
+      "declared": {
+        "word_count": 14737,
+        "section_count": 31,
+        "subsection_count": 159
+      },
+      "measured": {
+        "word_count": 14737,
+        "h2_count": 32,
+        "h2_numbered_count": 31,
+        "h3_count": 159
+      },
+      "errors": []
+    },
+    {
+      "file": "beijing.md",
+      "status": "ok",
+      "record_id": "geography_beijing_0001",
+      "title": "Beijing",
+      "declared": {
+        "word_count": 11587,
+        "section_count": 25,
+        "subsection_count": 160
+      },
+      "measured": {
+        "word_count": 11587,
+        "h2_count": 26,
+        "h2_numbered_count": 25,
+        "h3_count": 160
+      },
+      "errors": []
+    },
+    {
+      "file": "berlin.md",
+      "status": "ok",
+      "record_id": "geography_berlin_0001",
+      "title": "Berlin",
+      "declared": {
+        "word_count": 12059,
+        "section_count": 35,
+        "subsection_count": 229
+      },
+      "measured": {
+        "word_count": 12059,
+        "h2_count": 36,
+        "h2_numbered_count": 35,
+        "h3_count": 229
+      },
+      "errors": []
+    },
+    {
+      "file": "birmingham.md",
+      "status": "ok",
+      "record_id": "geography_birmingham_0001",
+      "title": "Birmingham",
+      "declared": {
+        "word_count": 13755,
+        "section_count": 32,
+        "subsection_count": 216
+      },
+      "measured": {
+        "word_count": 13755,
+        "h2_count": 32,
+        "h2_numbered_count": 32,
+        "h3_count": 216
+      },
+      "errors": []
+    },
+    {
+      "file": "buenos_aires.md",
+      "status": "ok",
+      "record_id": "geography_buenos_aires_0001",
+      "title": "Buenos Aires",
+      "declared": {
+        "word_count": 12042,
+        "section_count": 30,
+        "subsection_count": 173
+      },
+      "measured": {
+        "word_count": 12042,
+        "h2_count": 31,
+        "h2_numbered_count": 30,
+        "h3_count": 173
+      },
+      "errors": []
+    },
+    {
+      "file": "cairo.md",
+      "status": "ok",
+      "record_id": "geography_cairo_0001",
+      "title": "Cairo",
+      "declared": {
+        "word_count": 13573,
+        "section_count": 29,
+        "subsection_count": 221
+      },
+      "measured": {
+        "word_count": 13573,
+        "h2_count": 30,
+        "h2_numbered_count": 29,
+        "h3_count": 221
+      },
+      "errors": []
+    },
+    {
+      "file": "cape_town.md",
+      "status": "ok",
+      "record_id": "geography_cape_town_0001",
+      "title": "Cape Town",
+      "declared": {
+        "word_count": 12446,
+        "section_count": 27,
+        "subsection_count": 125
+      },
+      "measured": {
+        "word_count": 12446,
+        "h2_count": 27,
+        "h2_numbered_count": 27,
+        "h3_count": 125
+      },
+      "errors": []
+    },
+    {
+      "file": "chicago.md",
+      "status": "ok",
+      "record_id": "geography_chicago_0001",
+      "title": "Chicago",
+      "declared": {
+        "word_count": 11852,
+        "section_count": 28,
+        "subsection_count": 124
+      },
+      "measured": {
+        "word_count": 11852,
+        "h2_count": 29,
+        "h2_numbered_count": 28,
+        "h3_count": 124
+      },
+      "errors": []
+    },
+    {
+      "file": "christianity.md",
+      "status": "ok",
+      "record_id": "religion_christianity_0001",
+      "title": "Christianity",
+      "declared": {
+        "word_count": 11563,
+        "section_count": 32,
+        "subsection_count": 121
+      },
+      "measured": {
+        "word_count": 11563,
+        "h2_count": 33,
+        "h2_numbered_count": 32,
+        "h3_count": 121
+      },
+      "errors": []
+    },
+    {
+      "file": "delhi.md",
+      "status": "ok",
+      "record_id": "geography_delhi_0001",
+      "title": "Delhi",
+      "declared": {
+        "word_count": 12000,
+        "section_count": 24,
+        "subsection_count": 188
+      },
+      "measured": {
+        "word_count": 12000,
+        "h2_count": 25,
+        "h2_numbered_count": 24,
+        "h3_count": 188
+      },
+      "errors": []
+    },
+    {
+      "file": "doha.md",
+      "status": "ok",
+      "record_id": "geography_doha_0001",
+      "title": "Doha",
+      "declared": {
+        "word_count": 10525,
+        "section_count": 23,
+        "subsection_count": 189
+      },
+      "measured": {
+        "word_count": 10525,
+        "h2_count": 24,
+        "h2_numbered_count": 23,
+        "h3_count": 189
+      },
+      "errors": []
+    },
+    {
+      "file": "dubai.md",
+      "status": "ok",
+      "record_id": "geography_dubai_0001",
+      "title": "Dubai",
+      "declared": {
+        "word_count": 11105,
+        "section_count": 27,
+        "subsection_count": 174
+      },
+      "measured": {
+        "word_count": 11105,
+        "h2_count": 27,
+        "h2_numbered_count": 27,
+        "h3_count": 174
+      },
+      "errors": []
+    },
+    {
+      "file": "hong_kong.md",
+      "status": "ok",
+      "record_id": "geography_hong_kong_0001",
+      "title": "Hong Kong",
+      "declared": {
+        "word_count": 12000,
+        "section_count": 25,
+        "subsection_count": 196
+      },
+      "measured": {
+        "word_count": 12000,
+        "h2_count": 26,
+        "h2_numbered_count": 25,
+        "h3_count": 196
+      },
+      "errors": []
+    },
+    {
+      "file": "istanbul.md",
+      "status": "ok",
+      "record_id": "geography_istanbul_0001",
+      "title": "Istanbul",
+      "declared": {
+        "word_count": 11708,
+        "section_count": 25,
+        "subsection_count": 173
+      },
+      "measured": {
+        "word_count": 11708,
+        "h2_count": 25,
+        "h2_numbered_count": 25,
+        "h3_count": 173
+      },
+      "errors": []
+    },
+    {
+      "file": "jerusalem.md",
+      "status": "ok",
+      "record_id": "geography_jerusalem_0001",
+      "title": "Jerusalem",
+      "declared": {
+        "word_count": 11998,
+        "section_count": 35,
+        "subsection_count": 203
+      },
+      "measured": {
+        "word_count": 11998,
+        "h2_count": 36,
+        "h2_numbered_count": 35,
+        "h3_count": 203
+      },
+      "errors": []
+    },
+    {
+      "file": "johannesburg.md",
+      "status": "ok",
+      "record_id": "geography_johannesburg_0001",
+      "title": "Johannesburg",
+      "declared": {
+        "word_count": 12085,
+        "section_count": 32,
+        "subsection_count": 146
+      },
+      "measured": {
+        "word_count": 12085,
+        "h2_count": 32,
+        "h2_numbered_count": 32,
+        "h3_count": 146
+      },
+      "errors": []
+    },
+    {
+      "file": "kathmandu.md",
+      "status": "ok",
+      "record_id": "geography_kathmandu_0001",
+      "title": "Kathmandu",
+      "declared": {
+        "word_count": 12471,
+        "section_count": 27,
+        "subsection_count": 157
+      },
+      "measured": {
+        "word_count": 12471,
+        "h2_count": 28,
+        "h2_numbered_count": 27,
+        "h3_count": 157
+      },
+      "errors": []
+    },
+    {
+      "file": "kyoto.md",
+      "status": "ok",
+      "record_id": "geography_kyoto_0001",
+      "title": "Kyoto",
+      "declared": {
+        "word_count": 16313,
+        "section_count": 33,
+        "subsection_count": 207
+      },
+      "measured": {
+        "word_count": 16313,
+        "h2_count": 34,
+        "h2_numbered_count": 33,
+        "h3_count": 207
+      },
+      "errors": []
+    },
+    {
+      "file": "lagos.md",
+      "status": "ok",
+      "record_id": "geography_lagos_0001",
+      "title": "Lagos",
+      "declared": {
+        "word_count": 12012,
+        "section_count": 34,
+        "subsection_count": 151
+      },
+      "measured": {
+        "word_count": 12012,
+        "h2_count": 34,
+        "h2_numbered_count": 34,
+        "h3_count": 151
+      },
+      "errors": []
+    },
+    {
+      "file": "london.md",
+      "status": "ok",
+      "record_id": "geography_and_places_london_0001",
+      "title": "London",
+      "declared": {
+        "word_count": 17790,
+        "section_count": 108,
+        "subsection_count": 137
+      },
+      "measured": {
+        "word_count": 17790,
+        "h2_count": 108,
+        "h2_numbered_count": 108,
+        "h3_count": 137
+      },
+      "errors": []
+    },
+    {
+      "file": "los_angeles.md",
+      "status": "ok",
+      "record_id": "geography_los_angeles_0001",
+      "title": "Los Angeles",
+      "declared": {
+        "word_count": 12022,
+        "section_count": 26,
+        "subsection_count": 147
+      },
+      "measured": {
+        "word_count": 12022,
+        "h2_count": 27,
+        "h2_numbered_count": 26,
+        "h3_count": 147
+      },
+      "errors": []
+    },
+    {
+      "file": "madrid.md",
+      "status": "ok",
+      "record_id": "geography_madrid_0001",
+      "title": "Madrid",
+      "declared": {
+        "word_count": 14334,
+        "section_count": 29,
+        "subsection_count": 142
+      },
+      "measured": {
+        "word_count": 14334,
+        "h2_count": 30,
+        "h2_numbered_count": 29,
+        "h3_count": 142
+      },
+      "errors": []
+    },
+    {
+      "file": "marrakech.md",
+      "status": "ok",
+      "record_id": "geography_marrakech_0001",
+      "title": "Marrakech",
+      "declared": {
+        "word_count": 12376,
+        "section_count": 28,
+        "subsection_count": 154
+      },
+      "measured": {
+        "word_count": 12376,
+        "h2_count": 29,
+        "h2_numbered_count": 28,
+        "h3_count": 154
+      },
+      "errors": []
+    },
+    {
+      "file": "mecca.md",
+      "status": "ok",
+      "record_id": "geography_mecca_0001",
+      "title": "Mecca",
+      "declared": {
+        "word_count": 11631,
+        "section_count": 26,
+        "subsection_count": 144
+      },
+      "measured": {
+        "word_count": 11631,
+        "h2_count": 27,
+        "h2_numbered_count": 26,
+        "h3_count": 144
+      },
+      "errors": []
+    },
+    {
+      "file": "melbourne.md",
+      "status": "ok",
+      "record_id": "geography_melbourne_0001",
+      "title": "Melbourne",
+      "declared": {
+        "word_count": 8172,
+        "section_count": 16,
+        "subsection_count": 36
+      },
+      "measured": {
+        "word_count": 8172,
+        "h2_count": 17,
+        "h2_numbered_count": 16,
+        "h3_count": 36
+      },
+      "errors": []
+    },
+    {
+      "file": "mexico_city.md",
+      "status": "ok",
+      "record_id": "geography_mexico_city_0001",
+      "title": "Mexico City",
+      "declared": {
+        "word_count": 11132,
+        "section_count": 26,
+        "subsection_count": 133
+      },
+      "measured": {
+        "word_count": 11132,
+        "h2_count": 27,
+        "h2_numbered_count": 26,
+        "h3_count": 133
+      },
+      "errors": []
+    },
+    {
+      "file": "moscow.md",
+      "status": "ok",
+      "record_id": "geography_moscow_0001",
+      "title": "Moscow",
+      "declared": {
+        "word_count": 12364,
+        "section_count": 35,
+        "subsection_count": 228
+      },
+      "measured": {
+        "word_count": 12364,
+        "h2_count": 36,
+        "h2_numbered_count": 35,
+        "h3_count": 228
+      },
+      "errors": []
+    },
+    {
+      "file": "mumbai.md",
+      "status": "ok",
+      "record_id": "geography_mumbai_0001",
+      "title": "Mumbai",
+      "declared": {
+        "word_count": 12000,
+        "section_count": 26,
+        "subsection_count": 171
+      },
+      "measured": {
+        "word_count": 12000,
+        "h2_count": 27,
+        "h2_numbered_count": 26,
+        "h3_count": 171
+      },
+      "errors": []
+    },
+    {
+      "file": "nairobi.md",
+      "status": "ok",
+      "record_id": "geography_nairobi_0001",
+      "title": "Nairobi",
+      "declared": {
+        "word_count": 12009,
+        "section_count": 35,
+        "subsection_count": 149
+      },
+      "measured": {
+        "word_count": 12009,
+        "h2_count": 35,
+        "h2_numbered_count": 35,
+        "h3_count": 149
+      },
+      "errors": []
+    },
+    {
+      "file": "new_york.md",
+      "status": "ok",
+      "record_id": "geography_new_york_0001",
+      "title": "New York",
+      "declared": {
+        "word_count": 20884,
+        "section_count": 0,
+        "subsection_count": 69
+      },
+      "measured": {
+        "word_count": 20884,
+        "h2_count": 26,
+        "h2_numbered_count": 0,
+        "h3_count": 69
+      },
+      "errors": []
+    },
+    {
+      "file": "paris.md",
+      "status": "ok",
+      "record_id": "geography_paris_0001",
+      "title": "Paris",
+      "declared": {
+        "word_count": 12011,
+        "section_count": 28,
+        "subsection_count": 139
+      },
+      "measured": {
+        "word_count": 12011,
+        "h2_count": 29,
+        "h2_numbered_count": 28,
+        "h3_count": 139
+      },
+      "errors": []
+    },
+    {
+      "file": "prague.md",
+      "status": "ok",
+      "record_id": "geography_prague_0001",
+      "title": "Prague",
+      "declared": {
+        "word_count": 17100,
+        "section_count": 36,
+        "subsection_count": 205
+      },
+      "measured": {
+        "word_count": 17100,
+        "h2_count": 37,
+        "h2_numbered_count": 36,
+        "h3_count": 205
+      },
+      "errors": []
+    },
+    {
+      "file": "rio_de_janeiro.md",
+      "status": "ok",
+      "record_id": "geography_rio_de_janeiro_0001",
+      "title": "Rio de Janeiro",
+      "declared": {
+        "word_count": 12320,
+        "section_count": 30,
+        "subsection_count": 143
+      },
+      "measured": {
+        "word_count": 12320,
+        "h2_count": 31,
+        "h2_numbered_count": 30,
+        "h3_count": 143
+      },
+      "errors": []
+    },
+    {
+      "file": "riyadh.md",
+      "status": "ok",
+      "record_id": "geography_riyadh_0001",
+      "title": "Riyadh",
+      "declared": {
+        "word_count": 11019,
+        "section_count": 25,
+        "subsection_count": 189
+      },
+      "measured": {
+        "word_count": 11019,
+        "h2_count": 26,
+        "h2_numbered_count": 25,
+        "h3_count": 189
+      },
+      "errors": []
+    },
+    {
+      "file": "rome.md",
+      "status": "ok",
+      "record_id": "geography_rome_0001",
+      "title": "Rome",
+      "declared": {
+        "word_count": 12046,
+        "section_count": 32,
+        "subsection_count": 165
+      },
+      "measured": {
+        "word_count": 12046,
+        "h2_count": 32,
+        "h2_numbered_count": 32,
+        "h3_count": 165
+      },
+      "errors": []
+    },
+    {
+      "file": "san_francisco.md",
+      "status": "ok",
+      "record_id": "geography_san_francisco_0001",
+      "title": "San Francisco",
+      "declared": {
+        "word_count": 10912,
+        "section_count": 25,
+        "subsection_count": 241
+      },
+      "measured": {
+        "word_count": 10912,
+        "h2_count": 26,
+        "h2_numbered_count": 25,
+        "h3_count": 241
+      },
+      "errors": []
+    },
+    {
+      "file": "sao_paulo.md",
+      "status": "ok",
+      "record_id": "geography_sao_paulo_0001",
+      "title": "São Paulo",
+      "declared": {
+        "word_count": 12000,
+        "section_count": 27,
+        "subsection_count": 175
+      },
+      "measured": {
+        "word_count": 12000,
+        "h2_count": 28,
+        "h2_numbered_count": 27,
+        "h3_count": 175
+      },
+      "errors": []
+    },
+    {
+      "file": "seoul.md",
+      "status": "ok",
+      "record_id": "geography_seoul_0001",
+      "title": "Seoul",
+      "declared": {
+        "word_count": 14009,
+        "section_count": 33,
+        "subsection_count": 171
+      },
+      "measured": {
+        "word_count": 14009,
+        "h2_count": 34,
+        "h2_numbered_count": 33,
+        "h3_count": 171
+      },
+      "errors": []
+    },
+    {
+      "file": "shanghai.md",
+      "status": "ok",
+      "record_id": "geography_shanghai_0001",
+      "title": "Shanghai",
+      "declared": {
+        "word_count": 11178,
+        "section_count": 26,
+        "subsection_count": 154
+      },
+      "measured": {
+        "word_count": 11178,
+        "h2_count": 27,
+        "h2_numbered_count": 26,
+        "h3_count": 154
+      },
+      "errors": []
+    },
+    {
+      "file": "shree_krishna.md",
+      "status": "ok",
+      "record_id": "religion_shree_krishna_0001",
+      "title": "Shree Krishna",
+      "declared": {
+        "word_count": 13184,
+        "section_count": 36,
+        "subsection_count": 261
+      },
+      "measured": {
+        "word_count": 13184,
+        "h2_count": 37,
+        "h2_numbered_count": 36,
+        "h3_count": 261
+      },
+      "errors": []
+    },
+    {
+      "file": "singapore.md",
+      "status": "ok",
+      "record_id": "geography_singapore_0001",
+      "title": "Singapore",
+      "declared": {
+        "word_count": 11168,
+        "section_count": 25,
+        "subsection_count": 202
+      },
+      "measured": {
+        "word_count": 11168,
+        "h2_count": 25,
+        "h2_numbered_count": 25,
+        "h3_count": 202
+      },
+      "errors": []
+    },
+    {
+      "file": "sydney.md",
+      "status": "ok",
+      "record_id": "geography_sydney_0001",
+      "title": "Sydney",
+      "declared": {
+        "word_count": 6922,
+        "section_count": 29,
+        "subsection_count": 112
+      },
+      "measured": {
+        "word_count": 6922,
+        "h2_count": 30,
+        "h2_numbered_count": 29,
+        "h3_count": 112
+      },
+      "errors": []
+    },
+    {
+      "file": "tokyo.md",
+      "status": "ok",
+      "record_id": "geography_tokyo_0001",
+      "title": "Tokyo",
+      "declared": {
+        "word_count": 12016,
+        "section_count": 23,
+        "subsection_count": 164
+      },
+      "measured": {
+        "word_count": 12016,
+        "h2_count": 24,
+        "h2_numbered_count": 23,
+        "h3_count": 164
+      },
+      "errors": []
+    },
+    {
+      "file": "toronto.md",
+      "status": "ok",
+      "record_id": "geography_toronto_0001",
+      "title": "Toronto",
+      "declared": {
+        "word_count": 11442,
+        "section_count": 25,
+        "subsection_count": 268
+      },
+      "measured": {
+        "word_count": 11442,
+        "h2_count": 26,
+        "h2_numbered_count": 25,
+        "h3_count": 268
+      },
+      "errors": []
+    },
+    {
+      "file": "vancouver.md",
+      "status": "ok",
+      "record_id": "geography_vancouver_0001",
+      "title": "Vancouver",
+      "declared": {
+        "word_count": 10922,
+        "section_count": 25,
+        "subsection_count": 245
+      },
+      "measured": {
+        "word_count": 10922,
+        "h2_count": 26,
+        "h2_numbered_count": 25,
+        "h3_count": 245
+      },
+      "errors": []
+    },
+    {
+      "file": "varanasi.md",
+      "status": "ok",
+      "record_id": "geography_varanasi_0001",
+      "title": "Varanasi",
+      "declared": {
+        "word_count": 12002,
+        "section_count": 28,
+        "subsection_count": 174
+      },
+      "measured": {
+        "word_count": 12002,
+        "h2_count": 28,
+        "h2_numbered_count": 28,
+        "h3_count": 174
+      },
+      "errors": []
+    },
+    {
+      "file": "vienna.md",
+      "status": "ok",
+      "record_id": "geography_vienna_0001",
+      "title": "Vienna",
+      "declared": {
+        "word_count": 11981,
+        "section_count": 26,
+        "subsection_count": 136
+      },
+      "measured": {
+        "word_count": 11981,
+        "h2_count": 27,
+        "h2_numbered_count": 26,
+        "h3_count": 136
+      },
+      "errors": []
+    },
+    {
+      "file": "washington_dc.md",
+      "status": "ok",
+      "record_id": "geography_washington_dc_0001",
+      "title": "Washington, D.C.",
+      "declared": {
+        "word_count": 11452,
+        "section_count": 26,
+        "subsection_count": 123
+      },
+      "measured": {
+        "word_count": 11452,
+        "h2_count": 27,
+        "h2_numbered_count": 26,
+        "h3_count": 123
+      },
+      "errors": []
+    }
+  ]
+}

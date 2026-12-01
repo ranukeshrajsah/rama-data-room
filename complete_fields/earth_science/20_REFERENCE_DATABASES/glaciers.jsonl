@@ -1,0 +1,16 @@
+{"id":"glc_antarctic","name":"Antarctic Ice Sheet","category":"ice sheet","location":"Antarctica","area_km2":13900000,"volume_gigatonnes":"~26,500,000","notes":"largest ice mass; potential sea-level rise","verification_status":"verified"}
+{"id":"glc_greenland","name":"Greenland Ice Sheet","category":"ice sheet","location":"Greenland","area_km2":1700000,"volume_gigatonnes":"~2,850,000","notes":"second largest ice sheet","verification_status":"verified"}
+{"id":"glc_pine_island","name":"Pine Island Glacier","category":"outlet glacier","location":"West Antarctica","notes":"major contributor to sea-level rise","verification_status":"verified"}
+{"id":"glc_thwaites","name":"Thwaites Glacier","category":"outlet glacier","location":"West Antarctica","notes":"'Doomsday Glacier'; unstable marine ice sheet","verification_status":"verified"}
+{"id":"glc_ross","name":"Ross Ice Shelf","category":"ice shelf","location":"Antarctica","area_km2":487000,"notes":"largest ice shelf","verification_status":"verified"}
+{"id":"glc_filchner","name":"Filchner-Ronne Ice Shelf","category":"ice shelf","location":"Antarctica","area_km2":430000,"notes":"second largest ice shelf","verification_status":"verified"}
+{"id":"glc_hubbard","name":"Hubbard Glacier","category":"valley glacier","location":"Alaska/Yukon","length_km":122,"notes":"longest tidewater glacier in North America","verification_status":"verified"}
+{"id":"glc_barrier","name":"Barrier Glacier","category":"valley glacier","location":"Alaska","notes":"advances periodically","verification_status":"unverified"}
+{"id":"glc_himalaya","name":"Himalayan Glaciers","category":"glacier system","location":"Himalaya","notes":"'Third Pole'; major water source","verification_status":"verified"}
+{"id":"glc_andes","name":"Andean Glaciers","category":"glacier system","location":"Andes","notes":"tropical glaciers; shrinking rapidly","verification_status":"verified"}
+{"id":"glc_alaska","name":"Alaskan Glaciers","category":"glacier system","location":"Alaska","notes":"largest glacier coverage in US","verification_status":"verified"}
+{"id":"glc_kilimanjaro","name":"Kilimanjaro Glaciers","category":"mountain glacier","location":"Tanzania","notes":"shrinking ice cap","verification_status":"verified"}
+{"id":"glc_paternoster","name":"Patagonia Glaciers","category":"glacier system","location":"Patagonia","notes":"Southern Patagonian Ice Field","verification_status":"verified"}
+{"id":"glc_iceland","name":"Icelandic Glaciers","category":"glacier system","location":"Iceland","notes":"Vatnajökull largest in Europe","verification_status":"verified"}
+{"id":"glc_swiss","name":"Swiss Alps Glaciers","category":"glacier system","location":"Alps","notes":"major European glaciers","verification_status":"verified"}
+{"id":"glc_newzealand","name":"New Zealand Glaciers","category":"glacier system","location":"South Island","notes":"Franz Josef, Fox glaciers","verification_status":"verified"}

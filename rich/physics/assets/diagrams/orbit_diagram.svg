@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#05070f"/>
+  <text x="20" y="28" font-family="Helvetica" font-size="16" fill="#cfe3ff">Planetary orbit diagram (fixture)</text>
+  <!-- star field -->
+  <g fill="#8899bb">
+    <circle cx="80" cy="80" r="1.2"/><circle cx="200" cy="50" r="1"/><circle cx="540" cy="90" r="1.4"/>
+    <circle cx="600" cy="200" r="1"/><circle cx="120" cy="330" r="1.2"/><circle cx="500" cy="360" r="1"/>
+    <circle cx="350" cy="60" r="1.1"/><circle cx="60" cy="250" r="1"/><circle cx="580" cy="300" r="1.3"/>
+  </g>
+  <!-- sun -->
+  <circle cx="320" cy="210" r="16" fill="#ffb347"/>
+  <circle cx="320" cy="210" r="24" fill="none" stroke="#ffb347" stroke-width="1" opacity="0.5"/>
+  <!-- orbit ellipse e=0.5 -->
+  <ellipse cx="320" cy="210" rx="220" ry="140" fill="none" stroke="#4a7fd4" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- perihelion/aphelion labels -->
+  <text x="330" y="195" font-family="Helvetica" font-size="12" fill="#8899bb">star at focus</text>
+  <text x="505" y="205" font-family="Helvetica" font-size="12" fill="#8899bb">aphelion</text>
+  <text x="130" y="205" font-family="Helvetica" font-size="12" fill="#8899bb">perihelion</text>
+  <!-- planet -->
+  <circle cx="140" cy="210" r="7" fill="#6fb3ff"/>
+  <text x="152" y="232" font-family="Helvetica" font-size="12" fill="#6fb3ff">planet</text>
+</svg>

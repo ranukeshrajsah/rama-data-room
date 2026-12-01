@@ -1,0 +1,98 @@
+id	type	label	domain_ref	file_ref	status
+ISO-000001	ISO	Hydrogen-1 (1H) — stable, 99.9885% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000002	ISO	Hydrogen-2 (2H) — stable, 0.0115% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000003	ISO	Helium-3 (3He) — stable, 0.000137% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000004	ISO	Helium-4 (4He) — stable, 99.9999% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000005	ISO	Lithium-6 (6Li) — stable, 7.59% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000006	ISO	Lithium-7 (7Li) — stable, 92.41% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000007	ISO	Beryllium-9 (9Be) — stable, 100% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000008	ISO	Boron-10 (10B) — stable, 19.9% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000009	ISO	Boron-11 (11B) — stable, 80.1% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000010	ISO	Carbon-12 (12C) — stable, 98.93% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000011	ISO	Carbon-13 (13C) — stable, 1.07% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000012	ISO	Nitrogen-14 (14N) — stable, 99.636% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000013	ISO	Nitrogen-15 (15N) — stable, 0.364% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000014	ISO	Oxygen-16 (16O) — stable, 99.757% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000015	ISO	Oxygen-17 (17O) — stable, 0.038% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000016	ISO	Oxygen-18 (18O) — stable, 0.205% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000017	ISO	Fluorine-19 (19F) — stable, 100% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000018	ISO	Neon-20 (20Ne) — stable, 90.48% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000019	ISO	Neon-21 (21Ne) — stable, 0.27% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000020	ISO	Neon-22 (22Ne) — stable, 9.25% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000021	ISO	Sodium-23 (23Na) — stable, 100% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000022	ISO	Magnesium-24 (24Mg) — stable, 78.99% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000023	ISO	Magnesium-25 (25Mg) — stable, 10% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000024	ISO	Magnesium-26 (26Mg) — stable, 11.01% abundance	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000025	ISO	Aluminium-27 (27Al) — stable, 100% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000026	ISO	Silicon-28 (28Si) — stable, 92.223% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000027	ISO	Silicon-29 (29Si) — stable, 4.685% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000028	ISO	Silicon-30 (30Si) — stable, 3.092% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000029	ISO	Phosphorus-31 (31P) — stable, 100% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000030	ISO	Sulfur-32 (32S) — stable, 94.99% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000031	ISO	Sulfur-33 (33S) — stable, 0.75% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000032	ISO	Sulfur-34 (34S) — stable, 4.25% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000033	ISO	Sulfur-36 (36S) — stable, 0.01% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000034	ISO	Chlorine-35 (35Cl) — stable, 75.78% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000035	ISO	Chlorine-37 (37Cl) — stable, 24.22% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000036	ISO	Argon-36 (36Ar) — stable, 0.336% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000037	ISO	Argon-38 (38Ar) — stable, 0.063% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000038	ISO	Argon-40 (40Ar) — stable, 99.6% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000039	ISO	Potassium-39 (39K) — stable, 93.258% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000040	ISO	Potassium-41 (41K) — stable, 6.73% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000041	ISO	Calcium-40 (40Ca) — stable, 96.941% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000042	ISO	Calcium-42 (42Ca) — stable, 0.647% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000043	ISO	Calcium-43 (43Ca) — stable, 0.135% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000044	ISO	Calcium-44 (44Ca) — stable, 2.086% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000045	ISO	Calcium-46 (46Ca) — stable, 0.004% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000046	ISO	Calcium-48 (48Ca) — stable, 0.187% abundance	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000047	ISO	Hydrogen-3 (3H) — t1/2 12.32 y; tritium; beta-minus	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000048	ISO	Carbon-14 (14C) — t1/2 5730 y; radiocarbon dating; beta-minus	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000049	ISO	Fluorine-18 (18F) — t1/2 1.83 h; PET imaging; beta+	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000050	ISO	Sodium-22 (22Na) — t1/2 2.60 y; neutron activation tracer	D006	02_ELEMENT_ARCHIVE/elements_001_012.md	archive
+ISO-000051	ISO	Aluminium-26 (26Al) — t1/2 7.17e5 y; cosmogenic; beta+	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000052	ISO	Phosphorus-32 (32P) — t1/2 14.26 d; beta-; radiopharmaceutical	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000053	ISO	Phosphorus-33 (33P) — t1/2 25.40 d; beta- tracer	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000054	ISO	Sulfur-35 (35S) — t1/2 87.51 d; beta- tracer; labelled sulfur	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000055	ISO	Chlorine-36 (36Cl) — t1/2 3.01e5 y; long-lived beta-	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000056	ISO	Argon-39 (39Ar) — t1/2 269 y; cosmogenic beta-	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000057	ISO	Potassium-40 (40K) — t1/2 1.25e9 y; natural beta-/EC; geochronology	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000058	ISO	Calcium-45 (45Ca) — t1/2 162.7 d; beta- tracer; bone-seeking	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000059	ISO	Calcium-47 (47Ca) — t1/2 4.54 d; beta- tracer	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000060	ISO	Titanium-44 (44Ti) — t1/2 60.0 y; PET calibration source; EC	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000061	ISO	Chromium-51 (51Cr) — t1/2 27.70 d; EC; red-cell labelling	D006	02_ELEMENT_ARCHIVE/elements_013_024.md	archive
+ISO-000062	ISO	Manganese-54 (54Mn) — t1/2 312.2 d; EC	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000063	ISO	Iron-55 (55Fe) — t1/2 2.74 y; EC; Mössbauer source	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000064	ISO	Iron-59 (59Fe) — t1/2 44.5 d; beta-; metabolic tracer	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000065	ISO	Cobalt-60 (60Co) — t1/2 5.27 y; gamma source; radiotherapy/industry	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000066	ISO	Nickel-63 (63Ni) — t1/2 100 y; beta-; spent-fuel tracer	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000067	ISO	Copper-64 (64Cu) — t1/2 12.70 h; PET imaging; beta+/beta-	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000068	ISO	Zinc-65 (65Zn) — t1/2 244 d; EC; autoradiography	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000069	ISO	Germanium-68 (68Ge) — t1/2 270.9 d; 68Ge/68Ga PET generator parent; EC	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000070	ISO	Bromine-82 (82Br) — t1/2 35.3 h; PET; beta+	D006	02_ELEMENT_ARCHIVE/elements_025_036.md	archive
+ISO-000071	ISO	Strontium-90 (90Sr) — t1/2 28.8 y; beta- fission product; Sr-90/Y-90 therapy	D006	02_ELEMENT_ARCHIVE/elements_037_048.md	archive
+ISO-000072	ISO	Yttrium-90 (90Y) — t1/2 2.67 d; beta-; radioembolization therapy	D006	02_ELEMENT_ARCHIVE/elements_037_048.md	archive
+ISO-000073	ISO	Niobium-95 (95Nb) — t1/2 ~35 d; beta- tracer (unverified t1/2)	D006	02_ELEMENT_ARCHIVE/elements_037_048.md	archive
+ISO-000074	ISO	Molybdenum-99 (99Mo) — t1/2 65.9 h; 99Mo/99mTc generator parent; beta-	D006	02_ELEMENT_ARCHIVE/elements_037_048.md	archive
+ISO-000075	ISO	Technetium-99m (99mTc) — t1/2 6.01 h; 99mTc diagnostic imaging (m denotes isomeric state)	D006	02_ELEMENT_ARCHIVE/elements_037_048.md	archive
+ISO-000076	ISO	Palladium-103 (103Pd) — t1/2 17.0 d; beta- brachytherapy	D006	02_ELEMENT_ARCHIVE/elements_037_048.md	archive
+ISO-000077	ISO	Indium-111 (111In) — t1/2 67.3 h; gamma emitter; medical imaging	D006	02_ELEMENT_ARCHIVE/elements_049_056.md	archive
+ISO-000078	ISO	Iodine-131 (131I) — t1/2 8.02 d; beta-; thyroid therapy/diagnostics	D006	02_ELEMENT_ARCHIVE/elements_049_056.md	archive
+ISO-000079	ISO	Iodine-125 (125I) — t1/2 59.4 d; EC; brachytherapy seed	D006	02_ELEMENT_ARCHIVE/elements_049_056.md	archive
+ISO-000080	ISO	Caesium-137 (137Cs) — t1/2 30.0 y; fission product; gamma source	D006	02_ELEMENT_ARCHIVE/elements_049_056.md	archive
+ISO-000081	ISO	Lanthanum-140 (140La) — t1/2 1.68 d; beta- tracer	D006	02_ELEMENT_ARCHIVE/elements_057_068.md	archive
+ISO-000082	ISO	Neodymium-147 (147Nd) — t1/2 11.0 d; beta- tracer	D006	02_ELEMENT_ARCHIVE/elements_057_068.md	archive
+ISO-000083	ISO	Samarium-153 (153Sm) — t1/2 46.3 h; beta-; bone-pain palliation	D006	02_ELEMENT_ARCHIVE/elements_057_068.md	archive
+ISO-000084	ISO	Gadolinium-159 (159Gd) — t1/2 18.6 h; beta-; MRI contrast agent precursor	D006	02_ELEMENT_ARCHIVE/elements_057_068.md	archive
+ISO-000085	ISO	Holmium-166 (166Ho) — t1/2 26.8 h; beta-; liver radioembolization	D006	02_ELEMENT_ARCHIVE/elements_057_068.md	archive
+ISO-000086	ISO	Lutetium-177 (177Lu) — t1/2 6.65 d; beta-; targeted radionuclide therapy	D006	02_ELEMENT_ARCHIVE/elements_069_080.md	archive
+ISO-000087	ISO	Rhenium-186 (186Re) — t1/2 3.72 d; beta-; pain palliation	D006	02_ELEMENT_ARCHIVE/elements_069_080.md	archive
+ISO-000088	ISO	Iridium-192 (192Ir) — t1/2 73.8 d; gamma; industrial radiography/brachytherapy	D006	02_ELEMENT_ARCHIVE/elements_069_080.md	archive
+ISO-000089	ISO	Gold-198 (198Au) — t1/2 2.70 d; beta-; historic therapy	D006	02_ELEMENT_ARCHIVE/elements_069_080.md	archive
+ISO-000090	ISO	Thallium-201 (201Tl) — t1/2 72.9 h; gamma; cardiac stress imaging	D006	02_ELEMENT_ARCHIVE/elements_081_092.md	archive
+ISO-000091	ISO	Astatine-211 (211At) — t1/2 7.21 h; alpha; targeted alpha therapy	D006	02_ELEMENT_ARCHIVE/elements_081_092.md	archive
+ISO-000092	ISO	Radon-222 (222Rn) — t1/2 3.82 d; alpha; environmental hazard	D006	02_ELEMENT_ARCHIVE/elements_081_092.md	archive
+ISO-000093	ISO	Radium-223 (223Ra) — t1/2 11.4 d; alpha; bone-cancer pain palliation	D006	02_ELEMENT_ARCHIVE/elements_081_092.md	archive
+ISO-000094	ISO	Uranium-238 (238U) — t1/2 4.47e9 y; primordial; fission fuel	D006	02_ELEMENT_ARCHIVE/elements_081_092.md	archive
+ISO-000095	ISO	Plutonium-239 (239Pu) — t1/2 2.41e4 y; fissile; weapons/reactor fuel	D006	02_ELEMENT_ARCHIVE/elements_093_104.md	archive
+ISO-000096	ISO	Americium-241 (241Am) — t1/2 432 y; alpha; smoke-detector/neutron source	D006	02_ELEMENT_ARCHIVE/elements_093_104.md	archive
+ISO-000097	ISO	Californium-252 (252Cf) — t1/2 2.65 y; spontaneous fission neutron source	D006	02_ELEMENT_ARCHIVE/elements_093_104.md	archive

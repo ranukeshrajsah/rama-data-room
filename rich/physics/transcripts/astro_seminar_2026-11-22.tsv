@@ -1,0 +1,17 @@
+segment_id	session_id	speaker	start_s	end_s	start_tc	end_tc	text	confidence	low_confidence_terms
+PHYS-TR2-SEG-0001	PHYS-TR-SESSION-002	prof_vasquez	0.0	5.1	00:00:00,000	00:00:05,100	Today's journal club covers the SH0ES result and the latest Hubble tension numbers.	0.96	
+PHYS-TR2-SEG-0002	PHYS-TR-SESSION-002	prof_vasquez	5.8	12.4	00:00:05,800	00:00:12,400	They get H naught equals seventy-three point zero four kilometers per second per megaparsec, with about one percent uncertainty.	0.91	H naught(H0,H-zero,H naught)
+PHYS-TR2-SEG-0003	PHYS-TR-SESSION-002	student_park	13.0	18.9	00:00:13,000	00:00:18,900	And Planck gives sixty-seven point four, so the gap is roughly five sigma now.	0.88	
+PHYS-TR2-SEG-0004	PHYS-TR-SESSION-002	prof_vasquez	19.5	26.2	00:00:19,500	00:00:26,200	Right. Neither side has found a systematics explanation that survives scrutiny — that's what makes it interesting.	0.95	
+PHYS-TR2-SEG-0005	PHYS-TR-SESSION-002	student_park	26.9	32.7	00:00:26,900	00:00:32,700	What about the Cepheid calibration? Metallicity dependence was the usual suspect.	0.9	
+PHYS-TR2-SEG-0006	PHYS-TR-SESSION-002	prof_vasquez	33.4	40.1	00:00:33,400	00:00:40,100	They re-ran with the new period-luminosity relation and the metallicity term shrank but didn't vanish. Residual worry remains.	0.86	period-luminosity(period luminosity,P-L relation)
+PHYS-TR2-SEG-0007	PHYS-TR-SESSION-002	student_okafor	40.8	46.5	00:00:40,800	00:00:46,500	Could early dark energy fix it? Or is that just curve-fitting?	0.93	
+PHYS-TR2-SEG-0008	PHYS-TR-SESSION-002	prof_vasquez	47.2	54.0	00:00:47,200	00:00:54,000	It can fit the CMB and the ladder simultaneously, but it requires fine-tuning that makes theorists uneasy. Verdict: open.	0.92	
+PHYS-TR2-SEG-0009	PHYS-TR-SESSION-002	student_park	54.6	59.3	00:00:54,600	00:00:59,300	Moving on — the HR diagram paper. They claim a new main-sequence width measurement.	0.91	
+PHYS-TR2-SEG-0010	PHYS-TR-SESSION-002	prof_vasquez	60.0	67.5	00:01:00,000	00:01:07,500	Using Gaia parallaxes plus extinction maps, the width comes out tighter than models predict for solar metallicity.	0.87	
+PHYS-TR2-SEG-0011	PHYS-TR-SESSION-002	student_okafor	68.2	73.8	00:01:08,200	00:01:13,800	Is that a problem for stellar models or just the metallicity calibration again?	0.92	
+PHYS-TR2-SEG-0012	PHYS-TR-SESSION-002	prof_vasquez	74.5	81.0	00:01:14,500	00:01:21,000	Probably a bit of both. The models use solar-calibrated opacities; if the true solar Z is off by ten percent the width shifts a lot.	0.85	opacities(opacity,opacitities);solar Z(metallicity Z)
+PHYS-TR2-SEG-0013	PHYS-TR-SESSION-002	student_park	81.7	87.4	00:01:21,700	00:01:27,400	Last item — gravitational waves. Any news on the neutron star merger rates?	0.94	
+PHYS-TR2-SEG-0014	PHYS-TR-SESSION-002	prof_vasquez	88.1	95.6	00:01:28,100	00:01:35,600	LIGO-Virgo-KAGRA O4 is running; merger rate constraints are tightening but no new multi-messenger event yet this run.	0.89	
+PHYS-TR2-SEG-0015	PHYS-TR-SESSION-002	prof_vasquez	96.3	103.0	00:01:36,300	00:01:43,000	Action items: Park, pull the SH0ES likelihood chains and compare with our Planck chains; Okafor, draft the extinction-correction sanity check for next week.	0.93	
+PHYS-TR2-SEG-0016	PHYS-TR-SESSION-002	student_park	103.7	106.2	00:01:43,700	00:01:46,200	Will do. See everyone Thursday.	0.97	

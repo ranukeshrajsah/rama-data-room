@@ -1,0 +1,534 @@
+# AIIS Knowledge Graph — Entity Registry (AI-side: Divisions 01–14)
+# author_agent: agent-support-collections
+#
+# Division legend:
+#   01 Foundations of AI and Intelligence
+#   02 Mathematical and Computational Foundations
+#   03 Classical and Symbolic AI
+#   04 Machine Learning
+#   05 Deep Learning and Neural Networks
+#   06 Generative AI and Foundation Models
+#   07 Natural Language and Speech Intelligence
+#   08 Computer Vision and Perception
+#   09 Knowledge Representation and Reasoning
+#   10 Autonomous Agents and Multi-Agent Systems
+#   11 Robotics and Embodied Intelligence
+#   12 Computational Intelligence and Optimization
+#   13 Data Science and Knowledge Discovery
+#   14 Information Theory and Information Science
+#
+# Entity types follow SPECIFICATION.md knowledge model:
+#   Concept, Theory, Principle, Definition, Algorithm, Method, Model, Architecture,
+#   System, Dataset, Benchmark, ResearchPaper, Researcher, Institution, Standard,
+#   Protocol, Software, Application, Experiment, Finding, Hypothesis, Problem,
+#   Limitation, Risk, Regulation, CaseStudy
+
+metadata:
+  corpus: AIIS (Artificial Intelligence and Information Sciences)
+  version: "0.1"
+  created: 2026-11-29
+  author_agent: agent-support-collections
+  entity_id_scheme: "ENT-<slug>"   # stable slug-based IDs; renumber-safe
+  confidence_note: "Entities listed here are canonical, well-documented subjects. Contested status is flagged per entity where relevant."
+
+entities:
+
+  # ---------------- Division 01 — Foundations ----------------
+  - id: ENT-turing-test
+    name: Turing Test
+    type: Concept
+    division: "01"
+    aliases: [Turing's imitation game, imitation game]
+    description: Behavioral criterion proposed by Turing (1950) for machine intelligence; widely cited but contested as a sufficient measure of intelligence or understanding.
+    evidence: [HISTORICAL, CONTESTED]
+
+  - id: ENT-rational-agent
+    name: Rational Agent
+    type: Concept
+    division: "01"
+    aliases: [rational agent model, agent model]
+    description: "Foundational agent model (Russell & Norvig): an agent that acts to maximize expected utility given percepts and a model of the environment."
+    evidence: [ESTABLISHED]
+
+  - id: ENT-symbolic-ai-paradigm
+    name: Symbolic AI Paradigm
+    type: Theory
+    division: "01"
+    aliases: [GOFAI, good old-fashioned AI, classical AI]
+    description: Paradigm holding that intelligence is manipulation of explicit symbols and rules; dominated AI research roughly 1956–1980s.
+    evidence: [HISTORICAL]
+
+  # ---------------- Division 02 — Math/Comp Foundations ----------------
+  - id: ENT-entropy-shannon
+    name: Shannon Entropy
+    type: Concept
+    division: "02"
+    aliases: [information entropy, H(X)]
+    description: Measure H(X) = -Σ p(x) log p(x) quantifying uncertainty of a random variable; cornerstone of information theory (Shannon 1948).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-bayesian-inference
+    name: Bayesian Inference
+    type: Method
+    division: "02"
+    aliases: [Bayes' rule application, posterior inference]
+    description: Updating beliefs via Bayes' theorem; foundational to probabilistic ML, causal inference, and information science relevance modeling.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-markov-chain
+    name: Markov Chain
+    type: Concept
+    division: "02"
+    aliases: [Markov process (discrete time)]
+    description: Stochastic process with the Markov property; basis of HMMs, PageRank, MDPs in RL, and many probabilistic models.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 04 — Machine Learning ----------------
+  - id: ENT-supervised-learning
+    name: Supervised Learning
+    type: Concept
+    division: "04"
+    aliases: [supervised ML]
+    description: Learning a mapping from inputs to labels given labeled training data; includes classification and regression.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-reinforcement-learning
+    name: Reinforcement Learning
+    type: Method
+    division: "04"
+    aliases: [RL]
+    description: Learning policies that maximize cumulative reward through interaction with an environment; includes MDPs, value/policy methods, deep RL.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-gradient-boosting
+    name: Gradient Boosting Machines
+    type: Algorithm
+    division: "04"
+    aliases: [GBM, gradient boosting, XGBoost, LightGBM, CatBoost]
+    description: Ensemble method fitting additive models to negative gradients of the loss; dominant tabular-data approach (Friedman 2001; XGBoost 2016).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-random-forest
+    name: Random Forest
+    type: Algorithm
+    division: "04"
+    aliases: [RF, random forests]
+    description: Ensemble of decision trees trained on bootstrap samples with feature subsampling (Breiman 2001); strong baseline for tabular data.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-svm
+    name: Support Vector Machine
+    type: Algorithm
+    division: "04"
+    aliases: [SVM, support vector machines, kernel machines]
+    description: Maximum-margin classifier with kernel trick for nonlinear boundaries (Cortes & Vapnik 1995); historically dominant before deep learning.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-causal-inference
+    name: Causal Inference
+    type: Method
+    division: "04"
+    aliases: [causal ML, causal discovery]
+    description: Methods for estimating causal (not merely associational) effects; spans potential-outcomes and graphical-model frameworks (Pearl, Rubin).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-anomaly-detection
+    name: Anomaly Detection
+    type: Method
+    division: "04"
+    aliases: [outlier detection, novelty detection]
+    description: Identifying observations that deviate from expected patterns; core to fraud, intrusion, and fault detection.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 05 — Deep Learning ----------------
+  - id: ENT-perceptron
+    name: Perceptron
+    type: Algorithm
+    division: "05"
+    aliases: [Rosenblatt perceptron, single-layer perceptron]
+    description: Single-layer linear classifier with threshold activation (Rosenblatt 1958); historically pivotal, limited by linear separability (Minsky & Pitts 1969).
+    evidence: [HISTORICAL, ESTABLISHED]
+
+  - id: ENT-backpropagation
+    name: Backpropagation
+    type: Algorithm
+    division: "05"
+    aliases: [backprop, backpropagation of errors, reverse-mode autodiff]
+    description: Efficient computation of gradients in feedforward networks via the chain rule (popularized by Rumelhart, Hinton & Williams 1986); enables training of deep networks.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-cnn
+    name: Convolutional Neural Network
+    type: Architecture
+    division: "05"
+    aliases: [CNN, ConvNet, convolutional net]
+    description: Architecture exploiting local connectivity, weight sharing, and translation equivariance; dominant for image data since LeCun (1998) and AlexNet (2012).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-resnet
+    name: ResNet
+    type: Architecture
+    division: "05"
+    aliases: [Residual Network, Deep Residual Learning]
+    description: CNN family using skip connections to enable very deep training (He et al. 2016); won ImageNet 2015.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-rnn
+    name: Recurrent Neural Network
+    type: Architecture
+    division: "05"
+    aliases: [RNN, recurrent net]
+    description: Architecture processing sequences via hidden-state recurrence; predecessor to LSTMs/GRUs and largely superseded by transformers for long-range modeling.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-lstm
+    name: LSTM
+    type: Architecture
+    division: "05"
+    aliases: [Long Short-Term Memory]
+    description: Gated recurrent architecture addressing vanishing gradients in sequence modeling (Hochreiter & Schmidhuber 1997); dominant for sequence tasks in the 2010s.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-transformer
+    name: Transformer
+    type: Architecture
+    division: "05"
+    aliases: [Transformer architecture, attention-based architecture]
+    description: Sequence model built on self-attention with parallelizable computation (Vaswani et al. 2017); foundation of modern LLMs and many multimodal models.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-attention-mechanism
+    name: Attention Mechanism
+    type: Concept
+    division: "05"
+    aliases: [self-attention, scaled dot-product attention, additive attention]
+    description: Mechanism computing weighted mixtures of values based on query-key similarity; introduced for seq2seq (Bahdanau 2015), generalized in transformers (2017).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-autoencoder
+    name: Autoencoder
+    type: Architecture
+    division: "05"
+    aliases: [AE]
+    description: Neural architecture learning compressed latent representations by reconstructing its input; basis of representation learning and denoising approaches.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-vae
+    name: Variational Autoencoder
+    type: Model
+    division: "05"
+    aliases: [VAE]
+    description: Probabilistic autoencoder learning a latent distribution via the reparameterization trick (Kingma & Welling 2014); enables sampling and latent manipulation.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-gnn
+    name: Graph Neural Network
+    type: Architecture
+    division: "05"
+    aliases: [GNN, graph convolutional network, GCN]
+    description: Neural architecture operating on graph-structured data via message passing; used in knowledge graphs, fraud detection, and recommender systems.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-sparse-autoencoder
+    name: Sparse Autoencoder
+    type: Method
+    division: "05"
+    aliases: [SAE, dictionary learning]
+    description: Autoencoder trained with sparsity constraints; used in mechanistic interpretability to extract monosemantic features from LLM activations (emerging practice).
+    evidence: [EMERGING]
+
+  - id: ENT-interpretability
+    name: Mechanistic Interpretability
+    type: Concept
+    division: "05"
+    aliases: [mechanistic interp, neural network interpretability]
+    description: Research program reverse-engineering learned circuits and features in neural networks; evidence base is growing but partial.
+    evidence: [EMERGING]
+
+  - id: ENT-embedding
+    name: Vector Embedding
+    type: Concept
+    division: "05"
+    aliases: [dense embedding, distributed representation, vector representation]
+    description: Mapping discrete or structured objects to dense vectors preserving similarity; central to IR, recommender systems, and foundation models.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 06 — Generative AI / Foundation Models ----------------
+  - id: ENT-llm
+    name: Large Language Model
+    type: Model
+    division: "06"
+    aliases: [LLM, foundation language model]
+    description: Transformer-based model trained at scale on text (and increasingly multimodal data); class includes GPT, Claude, Llama, Gemini families.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-gpt
+    name: GPT Model Family
+    type: Model
+    division: "06"
+    aliases: [Generative Pre-trained Transformer, GPT-3, GPT-4, GPT-4o, ChatGPT]
+    description: Family of autoregressive transformer LLMs developed by OpenAI (Radford et al. 2018; Brown et al. 2020; GPT-4 report 2023); ChatGPT product launched 2022.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-bert
+    name: BERT
+    type: Model
+    division: "06"
+    aliases: [Bidirectional Encoder Representations from Transformers]
+    description: Bidirectional transformer encoder pretrained with masked language modeling (Devlin et al. 2019); became a standard pretrained NLP backbone and was deployed in Google Search.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-diffusion-model
+    name: Diffusion Model
+    type: Method
+    division: "06"
+    aliases: [denoising diffusion probabilistic model, DDPM, score-based generative model]
+    description: Generative method learning to reverse a gradual noise process (Sohl-Dickstein 2015; Ho et al. DDPM 2020; Song & Ermon score matching 2019); dominant for image/audio generation.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-gan
+    name: Generative Adversarial Network
+    type: Architecture
+    division: "06"
+    aliases: [GAN]
+    description: Framework pitting a generator against a discriminator (Goodfellow et al. 2014); historically important for image synthesis, now less dominant than diffusion for image generation.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-rlhf
+    name: Reinforcement Learning from Human Feedback
+    type: Method
+    division: "06"
+    aliases: [RLHF, preference optimization]
+    description: Fine-tuning method aligning model outputs with human preferences using reward models trained on comparisons; central to instruction-tuned assistants (Christiano et al. 2017; Ouyang et al. 2022).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-rag
+    name: Retrieval-Augmented Generation
+    type: Architecture
+    division: "06"
+    aliases: [RAG, retrieval augmented generation, retrieval-grounded generation]
+    description: Architecture combining a parametric language model with an external retrieval component to ground generation in retrieved documents (Lewis et al. 2020); widely deployed for enterprise assistants and cited-answer systems.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-scaling-laws
+    name: Neural Scaling Laws
+    type: Finding
+    division: "06"
+    aliases: [scaling laws, power-law scaling]
+    description: Empirical finding that loss decreases predictably as a power law in model size, data, and compute (Kaplan et al. 2020; Hoffmann et al. Chinchilla 2022); guides large-model training investment, though extrapolation remains uncertain.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-model-collapse
+    name: Model Collapse
+    type: Problem
+    division: "06"
+    aliases: [model autophagy disorder, generative degeneration]
+    description: Degradation of model quality when training on recursively generated synthetic data; documented in theory and experiments (Shumailov et al. 2024). Long-run magnitude in practice is an open question.
+    evidence: [EMERGING]
+
+  - id: ENT-hallucination
+    name: Hallucination
+    type: Problem
+    division: "06"
+    aliases: [LLM hallucination, confabulation, fabricated content]
+    description: Generation of plausible but false or unsupported content by generative models; a well-documented, unresolved reliability problem.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-multimodal-model
+    name: Multimodal Foundation Model
+    type: Model
+    division: "06"
+    aliases: [multimodal LLM, vision-language model, VLM]
+    description: Foundation model processing and/or generating multiple modalities (text, image, audio, video); e.g., GPT-4o, Gemini, LLaVA-class models. Cross-modal reasoning remains uneven.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-llm-agent
+    name: LLM-based Agent
+    type: System
+    division: "10"
+    aliases: [LLM agent, tool-using agent, agentic system]
+    description: System in which an LLM plans, calls tools/APIs, and acts in loops toward goals; reliability on long-horizon tasks remains limited (see division 10).
+    evidence: [EMERGING]
+
+  - id: ENT-world-model
+    name: World Model
+    type: Concept
+    division: "06"
+    aliases: [learned world model, internal world model]
+    description: Learned model of environment dynamics supporting prediction and planning; central to debates about how language models and embodied agents represent the world.
+    evidence: [EMERGING]
+
+  # ---------------- Division 07 — NLP / Speech ----------------
+  - id: ENT-word2vec
+    name: Word2Vec
+    type: Model
+    division: "07"
+    aliases: [word embeddings, skip-gram, CBOW]
+    description: Shallow neural methods producing static word embeddings (Mikolov et al. 2013); demonstrated that vector arithmetic captures semantic regularities and catalyzed embedding-based NLP.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-machine-translation
+    name: Neural Machine Translation
+    type: Method
+    division: "07"
+    aliases: [NMT, seq2seq translation]
+    description: End-to-end translation with encoder-decoder neural networks; superseded phrase-based SMT and now largely subsumed by multilingual LLMs.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-speech-recognition
+    name: Automatic Speech Recognition
+    type: Method
+    division: "07"
+    aliases: [ASR, speech-to-text]
+    description: Transcription of speech audio to text; modern systems are neural (end-to-end or hybrid) and highly accurate for major languages/dialects.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-text-summarization
+    name: Text Summarization
+    type: Method
+    division: "07"
+    aliases: [automatic summarization, abstractive summarization]
+    description: Condensing documents into shorter text; spans extractive and abstractive methods, with LLMs now dominant for open-domain summarization.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 08 — Vision ----------------
+  - id: ENT-imagenet
+    name: ImageNet
+    type: Dataset
+    division: "08"
+    aliases: [ImageNet dataset, ILSVRC]
+    description: Large-scale image dataset (~14M images, 20k+ synsets; 1k-class ILSVRC subset) enabling the deep-learning vision boom (Deng et al. 2009); ImageNet Challenge drove CNN progress.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-object-detection
+    name: Object Detection
+    type: Method
+    division: "08"
+    aliases: [detection, object localization]
+    description: Locating and classifying objects in images; lineage from R-CNN/Faster R-CNN to YOLO and DETR-style transformer detectors.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-image-segmentation
+    name: Image Segmentation
+    type: Method
+    division: "08"
+    aliases: [semantic segmentation, instance segmentation, panoptic segmentation]
+    description: Pixel/region-level classification of images; architectures include FCN, U-Net, Mask R-CNN, and transformer-based segmenters.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-nerf
+    name: Neural Radiance Fields
+    type: Model
+    division: "08"
+    aliases: [NeRF, neural radiance field]
+    description: Method representing 3D scenes as continuous neural fields optimized from 2D images (Mildenhall et al. 2020); enabled novel-view synthesis and is influential in 3D vision.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-image-classification
+    name: Image Classification
+    type: Concept
+    division: "08"
+    aliases: [visual classification]
+    description: Canonical vision task assigning class labels to images; historically benchmarked on ImageNet; modern ViTs and CNNs exceed human-level on clean benchmarks but degrade under distribution shift.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 09 — KR & Reasoning ----------------
+  - id: ENT-knowledge-graph
+    name: Knowledge Graph
+    type: Architecture
+    division: "09"
+    aliases: [KG, knowledge bases graph-structured]
+    description: Graph-structured knowledge base of entities and typed relations; used for question answering, recommendation, and enterprise search (e.g., Google's Knowledge Graph, Wikidata).
+    evidence: [ESTABLISHED]
+
+  - id: ENT-ontology
+    name: Ontology
+    type: Concept
+    division: "09"
+    aliases: [formal ontology, domain ontology]
+    description: Formal specification of concepts, relations, and constraints in a domain; foundation for semantic interoperability and knowledge engineering.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-entity-resolution
+    name: Entity Resolution
+    type: Method
+    division: "09"
+    aliases: [record linkage, entity matching, deduplication]
+    description: Determining when records refer to the same real-world entity; critical for knowledge graph construction and data integration.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-description-logic
+    name: Description Logic
+    type: Theory
+    division: "09"
+    aliases: [DL, description logics]
+    description: Family of formal knowledge representation languages underpinning OWL; supports decidable reasoning over ontologies.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 10 — Agents ----------------
+  - id: ENT-planning
+    name: Automated Planning
+    type: Method
+    division: "10"
+    aliases: [AI planning, plan synthesis, classical planning]
+    description: Synthesizing action sequences to achieve goals; spans classical (STRIPS), hierarchical, probabilistic, and LLM-based planning approaches.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-multi-agent-system
+    name: Multi-Agent System
+    type: Architecture
+    division: "10"
+    aliases: [MAS, multi-agent systems]
+    description: Systems of interacting agents coordinating or competing; spans classical MAS, swarm intelligence, and LLM-based agent societies.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 13 — Data Science ----------------
+  - id: ENT-data-mining
+    name: Data Mining
+    type: Method
+    division: "13"
+    aliases: [knowledge discovery in databases, KDD, pattern mining]
+    description: Extraction of patterns from large datasets; encompasses association rules, clustering, classification, and sequence mining.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-data-governance
+    name: Data Governance
+    type: Concept
+    division: "13"
+    aliases: [data stewardship, data management]
+    description: Framework of policies, roles, and controls ensuring data quality, access, lineage, and accountability across an organization.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-eda
+    name: Exploratory Data Analysis
+    type: Method
+    division: "13"
+    aliases: [EDA]
+    description: Initial analysis of datasets to understand distributions, relationships, and anomalies before modeling; complements confirmatory statistics.
+    evidence: [ESTABLISHED]
+
+  # ---------------- Division 14 — Info Theory / Info Science ----------------
+  - id: ENT-information-theory
+    name: Information Theory
+    type: Theory
+    division: "14"
+    aliases: [Shannon theory, communication theory]
+    description: Mathematical theory of information quantification, compression, and transmission (Shannon 1948); extends to algorithmic, semantic, and quantum information.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-algorithmic-information
+    name: Algorithmic Information Theory
+    type: Theory
+    division: "14"
+    aliases: [Kolmogorov complexity, Solomonoff induction, MDL]
+    description: Information defined via description length / Kolmogorov complexity; foundational to Occam's razor formalizations and compression-based reasoning.
+    evidence: [ESTABLISHED]
+
+  - id: ENT-information-retrieval
+    name: Information Retrieval
+    type: Method
+    division: "14"
+    aliases: [IR, document retrieval]
+    description: Science of finding relevant information in response to queries; spans classical (BM25, vector space) and neural approaches (see division 16 for search-engine detail).
+    evidence: [ESTABLISHED]
+

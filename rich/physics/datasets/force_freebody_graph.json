@@ -1,0 +1,65 @@
+{
+  "record_id": "PHYS-DS-GRAPH-FBD-001",
+  "record_type": "physics.force_graph",
+  "topic": "mechanics",
+  "subtopic": "free_body_diagram",
+  "tags": [
+    "graph",
+    "free_body",
+    "forces"
+  ],
+  "confidence": 0.97,
+  "source_ref": "synthetic incline fixture",
+  "nodes": [
+    {
+      "id": "block",
+      "label": "Block (m=2.0 kg)",
+      "type": "body"
+    },
+    {
+      "id": "earth",
+      "label": "Earth",
+      "type": "field"
+    },
+    {
+      "id": "plane",
+      "label": "Incline 30 deg",
+      "type": "surface"
+    },
+    {
+      "id": "applied",
+      "label": "Applied force 15 N up-plane",
+      "type": "force"
+    }
+  ],
+  "edges": [
+    {
+      "from": "earth",
+      "to": "block",
+      "type": "weight",
+      "value": "19.62 N",
+      "direction": "down"
+    },
+    {
+      "from": "plane",
+      "to": "block",
+      "type": "normal_force",
+      "value": "17.0 N",
+      "direction": "perp-out"
+    },
+    {
+      "from": "plane",
+      "to": "block",
+      "type": "friction",
+      "value": "mu_k*N",
+      "direction": "down-plane"
+    },
+    {
+      "from": "applied",
+      "to": "block",
+      "type": "applied_force",
+      "value": "15 N",
+      "direction": "up-plane"
+    }
+  ]
+}

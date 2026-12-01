@@ -1,0 +1,845 @@
+{
+  "database": "cs_corpus_literature",
+  "version": "0.1",
+  "created": "2026-11-24",
+  "policy": "Landmark papers with verified bibliographic metadata. Citation counts are order-of-magnitude/contextual, not live Google Scholar figures — do not cite as exact.",
+  "entries": [
+    {
+      "id": "lit-turing-1936",
+      "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+      "authors": ["Alan M. Turing"],
+      "venue": "Proceedings of the London Mathematical Society",
+      "year": 1936,
+      "doi": "10.1112/plms/s2-42.1.230",
+      "contribution": "Defined the Turing machine and proved the unsolvability of the halting problem and first-order decision problem; foundational for computability theory.",
+      "citation_context": "Most-cited computability paper; basis of the Church-Turing thesis discourse."
+    },
+    {
+      "id": "lit-shannon-1948",
+      "title": "A Mathematical Theory of Communication",
+      "authors": ["Claude E. Shannon"],
+      "venue": "Bell System Technical Journal",
+      "year": 1948,
+      "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+      "contribution": "Founded information theory: entropy, channel capacity, source coding theorem; 'bit' terminology.",
+      "citation_context": "Single most influential paper in information theory; cited in essentially all comms/ML work."
+    },
+    {
+      "id": "lit-nyquist-1924",
+      "title": "Certain Topics in Telegraph Transmission Theory",
+      "authors": ["Harry Nyquist"],
+      "venue": "AIEE Transactions",
+      "year": 1924,
+      "contribution": "Early telegraph theory: isochronous signaling, sampling intuition precursor.",
+      "citation_context": "Historical precursor to the Nyquist-Shannon sampling theorem."
+    },
+    {
+      "id": "lit-shannon-nyquist-1949",
+      "title": "Communication in the Presence of Noise",
+      "authors": ["Claude E. Shannon"],
+      "venue": "Proceedings of the IRE",
+      "year": 1949,
+      "contribution": "Sampling theorem and capacity formula C = B log2(1+SNR) for bandlimited Gaussian channels.",
+      "citation_context": "Cornerstone of communications theory; capacity formula referenced in every wireless text."
+    },
+    {
+      "id": "lit-cook-1971",
+      "title": "The Complexity of Theorem-Proving Procedures",
+      "authors": ["Stephen A. Cook"],
+      "venue": "STOC 1971",
+      "contribution": "Proved the Boolean satisfiability problem (SAT) is NP-complete — first NP-completeness proof.",
+      "citation_context": "Foundation of NP-completeness theory; basis for Karp's list and the P vs NP question."
+    },
+    {
+      "id": "lit-karp-1972",
+      "title": "Reducibility Among Combinatorial Problems",
+      "authors": ["Richard M. Karp"],
+      "venue": "Complexity of Computer Computations (book), 1972",
+      "contribution": "Showed 21 combinatorial problems NP-complete via reductions; popularized NP-completeness.",
+      "citation_context": "Canonical 'Karp's 21 problems'; standard first reading after Cook's theorem."
+    },
+    {
+      "id": "lit-codd-1970",
+      "title": "A Relational Model of Data for Large Shared Data Banks",
+      "authors": ["E. F. Codd"],
+      "venue": "Communications of the ACM",
+      "year": 1970,
+      "doi": "10.1145/362384.362685",
+      "contribution": "Proposed the relational model: tables, tuples, relational algebra; basis of SQL.",
+      "citation_context": "Founding paper of relational databases; cited by every DB paper since."
+    },
+    {
+      "id": "lit-dijkstra-1974",
+      "title": "Notes on Structured Programming",
+      "authors": ["Edsger W. Dijkstra"],
+      "venue": "T.H.E. Communications of the ACM / structured programming literature",
+      "year": 1974,
+      "contribution": "Championed structured programming, separation of concerns, 'go to' considered harmful lineage.",
+      "citation_context": "Part of the structured programming debate; paired with Dijkstra 1968 'Go To Statement Considered Harmful'."
+    },
+    {
+      "id": "lit-dijkstra-1959",
+      "title": "A Note on Two Problems in Connexion with Graphs",
+      "authors": ["Edsger W. Dijkstra"],
+      "venue": "Numerische Mathematik",
+      "year": 1959,
+      "doi": "10.1007/BF01386390",
+      "contribution": "Dijkstra's shortest-path algorithm; also introduced the Dutch national flag problem.",
+      "citation_context": "Most-taught graph algorithm; ~100k+ citations."
+    },
+    {
+      "id": "lit-knuth-1968",
+      "title": "The Art of Computer Programming, Vol. 1 (Fundamental Algorithms)",
+      "authors": ["Donald E. Knuth"],
+      "venue": "Addison-Wesley (book)",
+      "year": 1968,
+      "contribution": "Systematic treatment of algorithms: math, sorting, searching; coined/standardized analyses.",
+      "citation_context": "Reference work cited across all of CS; multi-volume series continues to Vol. 4B."
+    },
+    {
+      "id": "lit-hoare-1961",
+      "title": "Algorithm 64: Quicksort",
+      "authors": ["C. A. R. Hoare"],
+      "venue": "Communications of the ACM",
+      "year": 1961,
+      "doi": "10.1145/366622.366644",
+      "contribution": "Partition-based quicksort with median-of-three lineage; average O(n log n), worst O(n^2).",
+      "citation_context": "Quicksort is the canonical comparison sort; ~30k citations."
+    },
+    {
+      "id": "lit-lamport-paxos-1998",
+      "title": "The Part-Time Parliament",
+      "authors": ["Leslie Lamport"],
+      "venue": "ACM Transactions on Computer Systems",
+      "year": 1998,
+      "doi": "10.1145/279227.279229",
+      "contribution": "Paxos consensus algorithm, presented as a fictional parliament narrative; safety under asynchrony with majority quorums.",
+      "citation_context": "Foundational distributed consensus paper; notoriously dense; basis of much later exposition."
+    },
+    {
+      "id": "lit-ongaro-raft-2014",
+      "title": "In Search of an Understandable Consensus Algorithm",
+      "authors": ["Diego Ongaro", "John Ousterhout"],
+      "venue": "USENIX ATC 2014",
+      "contribution": "Raft: consensus designed for understandability — leader election, log replication, safety; decomposed into subproblems.",
+      "citation_context": "Widely adopted (etcd, Consul, TiKV); standard teaching alternative to Paxos."
+    },
+    {
+      "id": "lit-lamport-byzantine-1982",
+      "title": "The Byzantine Generals Problem",
+      "authors": ["Leslie Lamport", "Robert Shostak", "Marshall Pease"],
+      "venue": "ACM TOPLAS",
+      "year": 1982,
+      "doi": "10.1145/357172.357176",
+      "contribution": "Formalized Byzantine fault tolerance; proved n >= 3f+1 bound for oral messages.",
+      "citation_context": "Foundational BFT result; basis of PBFT and modern blockchain consensus."
+    },
+    {
+      "id": "lit-cerf-kahn-1974",
+      "title": "A Protocol for Packet Network Intercommunication",
+      "authors": ["Vinton G. Cerf", "Robert E. Kahn"],
+      "venue": "IEEE Transactions on Communications",
+      "year": 1974,
+      "doi": "10.1109/TCOM.1974.1092259",
+      "contribution": "TCP design enabling internetworking of heterogeneous networks — the 'TCP' paper.",
+      "citation_context": "Founding document of the Internet architecture; cited by every networking text."
+    },
+    {
+      "id": "lit-berners-lee-1990",
+      "title": "Information Management: A Proposal",
+      "authors": ["Tim Berners-Lee"],
+      "venue": "CERN internal proposal / later published",
+      "year": 1990,
+      "contribution": "Proposed the World Wide Web: hypertext over the Internet with URLs, HTTP, HTML.",
+      "citation_context": "Origin document of the Web; CERN made it royalty-free in 1993."
+    },
+    {
+      "id": "lit-vapnik-chervonenkis-1971",
+      "title": "On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities",
+      "authors": ["Vladimir Vapnik", "Alexey Chervonenkis"],
+      "venue": "Theory of Probability and its Applications",
+      "year": 1971,
+      "contribution": "VC dimension and uniform convergence bounds — foundation of statistical learning theory.",
+      "citation_context": "Basis for generalization bounds in ML; VC theory central to learning theory courses."
+    },
+    {
+      "id": "lit-perceptron-1958",
+      "title": "The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain",
+      "authors": ["Frank Rosenblatt"],
+      "venue": "Psychological Review",
+      "year": 1958,
+      "doi": "10.1037/h0042519",
+      "contribution": "First trainable neural network model with learning rule; sparked connectionist research.",
+      "citation_context": "Historical foundation of neural networks; followed by Minsky-Papert critique (1969)."
+    },
+    {
+      "id": "lit-backprop-1986",
+      "title": "Learning Representations by Back-Propagating Errors",
+      "authors": ["David E. Rumelhart", "Geoffrey E. Hinton", "Ronald J. Williams"],
+      "venue": "Nature",
+      "year": 1986,
+      "doi": "10.1038/323533a0",
+      "contribution": "Popularized backpropagation for multi-layer networks; made deep learning practical.",
+      "citation_context": "Most-cited neural network paper (~50k+ citations); triggered deep learning revival."
+    },
+    {
+      "id": "lit-lenet-1998",
+      "title": "Gradient-Based Learning Applied to Document Recognition",
+      "authors": ["Yann LeCun", "Léon Bottou", "Yoshua Bengio", "Patrick Haffner"],
+      "venue": "Proceedings of the IEEE",
+      "year": 1998,
+      "doi": "10.1109/5.726791",
+      "contribution": "LeNet-5 CNN architecture for digit recognition; demonstrated CNNs on real tasks.",
+      "citation_context": "Bridge between classical NN research and modern deep CNNs (AlexNet lineage)."
+    },
+    {
+      "id": "lit-vaswani-2017",
+      "title": "Attention Is All You Need",
+      "authors": ["Ashish Vaswani", "Noam Shazeer", "Niki Parmar", "Jakob Uszkoreit", "Llion Jones", "Aidan N. Gomez", "Lukasz Kaiser", "Illia Polosukhin"],
+      "venue": "NeurIPS 2017",
+      "doi": "10.48550/arXiv.1706.03762",
+      "contribution": "Transformer architecture: multi-head self-attention replacing recurrence; foundation of modern LLMs.",
+      "citation_context": "Among the most-cited CS papers of the 2010s; basis of GPT/BERT/T5 family."
+    },
+    {
+      "id": "lit-he-2015",
+      "title": "Deep Residual Learning for Image Recognition",
+      "authors": ["Kaiming He", "Xiangyu Zhang", "Shaoqing Ren", "Jian Sun"],
+      "venue": "CVPR 2015",
+      "doi": "10.1109/CVPR.2016.90",
+      "contribution": "ResNet: skip connections enabling very deep networks; won ILSVRC 2015.",
+      "citation_context": "Standard backbone architecture; ~100k citations; enabled deeper vision models."
+    },
+    {
+      "id": "lit-deng-imagenet-2009",
+      "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+      "authors": ["Jia Deng", "Wei Dong", "Richard Socher", "Li-Jia Li", "Kai Li", "Li Fei-Fei"],
+      "venue": "CVPR 2009",
+      "doi": "10.1109/CVPR.2009.5206848",
+      "contribution": "Introduced ImageNet dataset (~14M labeled images, 20k categories) powering the deep learning revolution.",
+      "citation_context": "Dataset paper enabling AlexNet and the CNN era; benchmark for vision research."
+    },
+    {
+      "id": "lit-krizhevsky-2012",
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "authors": ["Alex Krizhevsky", "Ilya Sutskever", "Geoffrey E. Hinton"],
+      "venue": "NeurIPS 2012",
+      "doi": "10.1145/3065386",
+      "contribution": "AlexNet: first deep CNN to win ImageNet decisively; demonstrated GPU training viability.",
+      "citation_context": "Catalytic paper of the deep learning era; sparked massive industry investment."
+    },
+    {
+      "id": "lit-brown-2020",
+      "title": "Language Models are Few-Shot Learners",
+      "authors": ["Tom B. Brown", "Benjamin Mann", "Nick Ryder", "Melanie Subbiah", "Jared Kaplan", "Prafulla Dhariwal", "Arvind Neelakantan", "Pranav Shyam", "Girish Sastry", "Amanda Askell", "Sandhini Agarwal", "Ariel Herbert-Voss", "Gretchen Krueger", "Tom Henighan", "Rewon Child", "Aditya Ramesh", "Daniel Ziegler", "Jeffrey Wu", "Clemens Winter", "Chris Hesse", "Mark Chen", "Eric Sigler", "Mateusz Litwin", "Scott Gray", "Benjamin Chess", "Jack Clark", "Christopher Berner", "Sam McCandlish", "Alec Radford", "Ilya Sutskever", "Dario Amodei"],
+      "venue": "NeurIPS 2020",
+      "doi": "10.48550/arXiv.2005.14165",
+      "contribution": "GPT-3: 175B-parameter autoregressive LM showing few-shot learning via in-context examples.",
+      "citation_context": "Defined the modern LLM paradigm; triggered industry-wide scaling race."
+    },
+    {
+      "id": "lit-silver-2016",
+      "title": "Mastering the game of Go with deep neural networks and tree search",
+      "authors": ["David Silver", "Aja Huang", "Chris J. Maddison", "Arthur Guez", "Laurent Sifre", "George van den Driessche", "Julian Schrittwieser", "Ioannis Antonoglou", "Veda Panneershelvam", "Marc Lanctot", "Sander Dieleman", "Dominik Grewe", "John Nham", "Nal Kalchbrenner", "Ilya Sutskever", "Timothy Lillicrap", "Madeleine Leach", "Koray Kavukcuoglu", "Thore Graepel", "Demis Hassabis"],
+      "venue": "Nature",
+      "year": 2016,
+      "doi": "10.1038/nature16961",
+      "contribution": "AlphaGo: deep RL + tree search defeated Lee Sedol 4-1; landmark AI achievement.",
+      "citation_context": "Public demonstration that RL+NN could master a domain long considered AI-hard."
+    },
+    {
+      "id": "lit-mnih-2015",
+      "title": "Human-level control through deep reinforcement learning",
+      "authors": ["Volodymyr Mnih", "Koray Kavukcuoglu", "David Silver", "Andrei A. Rusu", "Joel Veness", "Marc G. Bellemare", "Alex Graves", "Martin Riedmiller", "Andreas K. Fidjeland", "Georg Ostrovski", "Stig Petersen", "Charles Beattie", "Amir Sadik", "Ioannis Antonoglou", "Helen King", "Damien Williams", "Graham W. Taylor", "Tim Pfau", "Guy Sifre", "Tim Harley", "Michael Auli", "Mat Jentzsch", "Matthew Lai", "James Schrittwieser", "Timothy Lillicrap", "David Hassabis"],
+      "venue": "Nature",
+      "year": 2015,
+      "doi": "10.1038/nature14236",
+      "contribution": "DQN: deep Q-network achieving human-level play on 49 Atari games from pixels.",
+      "citation_context": "Foundational deep RL paper; established the DQN architecture lineage."
+    },
+    {
+      "id": "lit-turing-1950",
+      "title": "Computing Machinery and Intelligence",
+      "authors": ["Alan M. Turing"],
+      "venue": "Mind",
+      "year": 1950,
+      "doi": "10.1093/mind/LIX.236.433",
+      "contribution": "Proposed the Turing test as an operational criterion for machine intelligence; framed AI as a scientific question.",
+      "citation_context": "Foundational AI manifesto; the Turing test remains the canonical reference point for machine intelligence debates."
+    },
+    {
+      "id": "lit-church-1936",
+      "title": "An Unsolvable Problem of Elementary Number Theory",
+      "authors": ["Alonzo Church"],
+      "venue": "American Journal of Mathematics",
+      "year": 1936,
+      "doi": "10.2307/2371045",
+      "contribution": "Proved the unsolvability of a decision problem via lambda calculus; introduced lambda-definability.",
+      "citation_context": "Parallel landmark to Turing 1936; basis of the Church-Turing thesis."
+    },
+    {
+      "id": "lit-kleene-1936",
+      "title": "λ-Definability and Recursiveness",
+      "authors": ["Stephen C. Kleene"],
+      "venue": "Transactions of the American Mathematical Society",
+      "year": 1936,
+      "contribution": "Characterized general recursive functions and proved equivalence with lambda-definability.",
+      "citation_context": "Third pillar of computability theory alongside Church and Turing."
+    },
+    {
+      "id": "lit-post-1944",
+      "title": "A Formal Reduction of the General Combinatorial Problem",
+      "authors": ["Emil L. Post"],
+      "venue": "American Journal of Mathematics",
+      "year": 1944,
+      "doi": "10.2307/2371086",
+      "contribution": "Showed every recursively enumerable set is many-one reducible to a tag system; early NP-flavored reduction ideas.",
+      "citation_context": "Anticipated NP-completeness reductions by 27 years."
+    },
+    {
+      "id": "lit-chomsky-1956",
+      "title": "Three Models for the Description of Language",
+      "authors": ["Noam Chomsky"],
+      "venue": "IRE Transactions on Information Theory",
+      "year": 1956,
+      "contribution": "Introduced three grammar classes (finite-state, context-free, transformational) for natural and formal languages.",
+      "citation_context": "Foundation of formal language theory and parser design."
+    },
+    {
+      "id": "lit-chomsky-1959",
+      "title": "On Certain Formal Properties of Grammars",
+      "authors": ["Noam Chomsky"],
+      "venue": "Information and Control",
+      "year": 1959,
+      "contribution": "Defined the Chomsky hierarchy and proved properties of context-free grammars.",
+      "citation_context": "Standard reference for the grammar hierarchy in every compilers textbook."
+    },
+    {
+      "id": "lit-backus-naur-1963",
+      "title": "Formal Language Descriptions for Compilers",
+      "authors": ["John W. Backus", "Peter Naur"],
+      "venue": "Communications of the ACM",
+      "year": 1963,
+      "contribution": "Introduced Backus-Naur Form (BNF) for specifying programming language syntax.",
+      "citation_context": "BNF remains the standard notation for grammar specification."
+    },
+    {
+      "id": "lit-dijkstra-1968",
+      "title": "Go To Statement Considered Harmful",
+      "authors": ["Edsger W. Dijkstra"],
+      "venue": "Communications of the ACM",
+      "year": 1968,
+      "contribution": "Argued against goto statements; catalyzed the structured programming movement.",
+      "citation_context": "Iconic programming essay; sparked decades of debate on control flow."
+    },
+    {
+      "id": "lit-hoare-1969",
+      "title": "An Axiomatic Basis for Computer Programming",
+      "authors": ["C. A. R. Hoare"],
+      "venue": "Communications of the ACM",
+      "year": 1969,
+      "contribution": "Introduced Hoare logic: pre/postcondition reasoning for program correctness.",
+      "citation_context": "Foundation of formal program verification."
+    },
+    {
+      "id": "lit-kruskal-1956",
+      "title": "On the Shortest Spanning Subtree of a Graph",
+      "authors": ["Joseph B. Kruskal"],
+      "venue": "Proceedings of the American Mathematical Society",
+      "year": 1956,
+      "contribution": "Published the greedy algorithm for minimum spanning trees.",
+      "citation_context": "Classic greedy algorithm; still taught as canonical MST method."
+    },
+    {
+      "id": "lit-aho-corasick-1975",
+      "title": "Efficient String Matching: An Aid to Bibliographic Search",
+      "authors": ["Alfred V. Aho", "Margaret R. Corasick"],
+      "venue": "Communications of the ACM",
+      "year": 1975,
+      "contribution": "Automaton-based multi-pattern string matching in linear time.",
+      "citation_context": "Standard algorithm for keyword filtering and bioinformatics."
+    },
+    {
+      "id": "lit-karger-1997",
+      "title": "Consistent Hashing and Random Trees",
+      "authors": ["David Karger", "Eric Lehman", "Tom Leighton", "Rina Panigrahy", "Matthew Levine", "Daniel Lewin"],
+      "venue": "STOC 1997",
+      "year": 1997,
+      "contribution": "Formalized consistent hashing for distributed cache/table load balancing.",
+      "citation_context": "Foundational for Dynamo-style and CDN key placement."
+    },
+    {
+      "id": "lit-gray-1981",
+      "title": "The Transaction Concept: Virtues and Limitations",
+      "authors": ["Jim Gray"],
+      "venue": "VLDB",
+      "year": 1981,
+      "contribution": "Analyzed ACID transaction properties and their costs and limitations.",
+      "citation_context": "Canonical reference for transaction processing theory."
+    },
+    {
+      "id": "lit-fielding-2000",
+      "title": "Architectural Styles and the Design of Network-based Software Architectures",
+      "authors": ["Roy T. Fielding"],
+      "venue": "PhD dissertation, UC Irvine",
+      "year": 2000,
+      "contribution": "Defined REST as an architectural style for networked hypermedia systems.",
+      "citation_context": "Theoretical basis of the modern web API ecosystem."
+    },
+    {
+      "id": "lit-brewer-2000",
+      "title": "Towards Robust Distributed Systems",
+      "authors": ["Eric A. Brewer"],
+      "venue": "PODC 2000 keynote",
+      "year": 2000,
+      "contribution": "Stated the CAP conjecture: consistency, availability, partition tolerance trade-offs.",
+      "citation_context": "Origin of the CAP theorem discourse."
+    },
+    {
+      "id": "lit-gilbert-lynch-2002",
+      "title": "Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+      "authors": ["Seth Gilbert", "Nancy Lynch"],
+      "venue": "SIGACT News",
+      "year": 2002,
+      "contribution": "Proved CAP formally: under partition, choose consistency or availability.",
+      "citation_context": "Formal foundation of CAP theorem."
+    },
+    {
+      "id": "lit-flp-1985",
+      "title": "Impossibility of Distributed Consensus with One Faulty Process",
+      "authors": ["Michael J. Fischer", "Nancy A. Lynch", "Michael S. Paterson"],
+      "venue": "Journal of the ACM",
+      "year": 1985,
+      "contribution": "Proved no deterministic consensus protocol guarantees termination in a fully asynchronous system with one crash fault.",
+      "citation_context": "Foundational impossibility result for distributed computing."
+    },
+    {
+      "id": "lit-paxos-simple-2001",
+      "title": "Paxos Made Simple",
+      "authors": ["Leslie Lamport"],
+      "venue": "ACM SIGACT News",
+      "year": 2001,
+      "contribution": "Simplified exposition of the Paxos consensus algorithm.",
+      "citation_context": "Standard readable introduction to Paxos."
+    },
+    {
+      "id": "lit-brin-page-1998",
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine",
+      "authors": ["Sergey Brin", "Lawrence Page"],
+      "venue": "WWW8 conference",
+      "year": 1998,
+      "contribution": "Described PageRank and the architecture of the original Google search engine.",
+      "citation_context": "Blueprint of modern web search."
+    },
+    {
+      "id": "lit-nakamoto-2008",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "authors": ["Satoshi Nakamoto"],
+      "venue": "bitcoin.org whitepaper",
+      "year": 2008,
+      "contribution": "Proposed a decentralized electronic cash system using proof-of-work and blockchain.",
+      "citation_context": "Founding document of cryptocurrencies and blockchain systems."
+    },
+    {
+      "id": "lit-diffie-hellman-1976",
+      "title": "New Directions in Cryptography",
+      "authors": ["Whitfield Diffie", "Martin E. Hellman"],
+      "venue": "IEEE Transactions on Information Theory",
+      "year": 1976,
+      "doi": "10.1109/TIT.1976.1055638",
+      "contribution": "Introduced public-key cryptography concepts and the Diffie-Hellman key exchange.",
+      "citation_context": "Foundational paper of public-key cryptography."
+    },
+    {
+      "id": "lit-rsa-1978",
+      "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+      "authors": ["Ronald L. Rivest", "Adi Shamir", "Leonard M. Adleman"],
+      "venue": "Communications of the ACM",
+      "year": 1978,
+      "doi": "10.1145/359340.359342",
+      "contribution": "Presented the RSA cryptosystem for public-key encryption and digital signatures.",
+      "citation_context": "Most widely deployed public-key algorithm."
+    },
+    {
+      "id": "lit-merkle-1987",
+      "title": "A Digital Signature Based on a Conventional Encryption Function",
+      "authors": ["Ralph C. Merkle"],
+      "venue": "CRYPTO 1987",
+      "year": 1987,
+      "contribution": "Introduced Merkle signatures and hash-tree techniques for digital signatures.",
+      "citation_context": "Foundation of hash-based post-quantum signatures."
+    },
+    {
+      "id": "lit-gmr-1985",
+      "title": "The Knowledge Complexity of Interactive Proof-Systems",
+      "authors": ["Shafi Goldwasser", "Silvio Micali", "Charles Rackoff"],
+      "venue": "STOC 1985",
+      "year": 1985,
+      "contribution": "Introduced zero-knowledge proofs: prover convinces verifier without revealing the witness.",
+      "citation_context": "Birth of zero-knowledge proof theory."
+    },
+    {
+      "id": "lit-shor-1994",
+      "title": "Algorithms for Quantum Computation: Discrete Logarithms and Factoring",
+      "authors": ["Peter W. Shor"],
+      "venue": "FOCS 1994",
+      "year": 1994,
+      "doi": "10.1109/SFCS.1994.365700",
+      "contribution": "Showed quantum algorithms solve factoring and discrete log in polynomial time.",
+      "citation_context": "Showed RSA/ECC vulnerable to quantum computers; catalyzed post-quantum crypto."
+    },
+    {
+      "id": "lit-grover-1996",
+      "title": "A Fast Quantum Mechanical Algorithm for Database Search",
+      "authors": ["Lov K. Grover"],
+      "venue": "STOC 1996",
+      "year": 1996,
+      "contribution": "Proved quantum search achieves quadratic speedup over classical search.",
+      "citation_context": "Canonical quantum algorithm alongside Shor's."
+    },
+    {
+      "id": "lit-valiant-1984",
+      "title": "A Theory of the Learnable",
+      "authors": ["Leslie G. Valiant"],
+      "venue": "STOC 1984",
+      "year": 1984,
+      "contribution": "Formalized PAC (probably approximately correct) learning framework.",
+      "citation_context": "Foundation of computational learning theory."
+    },
+    {
+      "id": "lit-cortes-vapnik-1995",
+      "title": "Support-Vector Networks",
+      "authors": ["Corinna Cortes", "Vladimir Vapnik"],
+      "venue": "Machine Learning",
+      "year": 1995,
+      "contribution": "Formulated SVMs: maximum-margin classification with kernel methods.",
+      "citation_context": "Dominant classical ML algorithm of the 1990s-2000s."
+    },
+    {
+      "id": "lit-freund-schapire-1997",
+      "title": "A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting",
+      "authors": ["Yoav Freund", "Robert E. Schapire"],
+      "venue": "Journal of Computer and System Sciences",
+      "year": 1997,
+      "contribution": "Introduced AdaBoost: adaptive boosting of weak learners.",
+      "citation_context": "Foundation of ensemble learning."
+    },
+    {
+      "id": "lit-hochreiter-1997",
+      "title": "Long Short-Term Memory",
+      "authors": ["Sepp Hochreiter", "Jürgen Schmidhuber"],
+      "venue": "Neural Computation",
+      "year": 1997,
+      "contribution": "Introduced LSTM cells with gated memory for long-range dependencies.",
+      "citation_context": "Dominant sequence model before transformers."
+    },
+    {
+      "id": "lit-bahdanau-2015",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "authors": ["Dzmitry Bahdanau", "Kyunghyun Cho", "Yoshua Bengio"],
+      "venue": "ICLR 2015",
+      "year": 2015,
+      "contribution": "Introduced attention mechanism for neural machine translation.",
+      "citation_context": "Direct precursor of the transformer attention."
+    },
+    {
+      "id": "lit-mikolov-2013",
+      "title": "Efficient Estimation of Word Representations in Vector Space",
+      "authors": ["Tomas Mikolov", "Kai Chen", "Greg Corrado", "Jeffrey Dean"],
+      "venue": "ICLR Workshop",
+      "year": 2013,
+      "contribution": "Introduced Word2Vec skip-gram/CBOW word embeddings.",
+      "citation_context": "Launched the neural embedding era in NLP."
+    },
+    {
+      "id": "lit-sutskever-2014",
+      "title": "Sequence to Sequence Learning with Neural Networks",
+      "authors": ["Ilya Sutskever", "Oriol Vinyals", "Quoc V. Le"],
+      "venue": "NeurIPS 2014",
+      "year": 2014,
+      "contribution": "Encoder-decoder LSTM architecture for machine translation.",
+      "citation_context": "Established seq2seq paradigm for sequence tasks."
+    },
+    {
+      "id": "lit-goodfellow-2014",
+      "title": "Generative Adversarial Nets",
+      "authors": ["Ian J. Goodfellow", "Jean Pouget-Abadie", "Mehdi Mirza", "Bing Xu", "David Warde-Farley", "Sherjil Ozair", "Aaron Courville", "Yoshua Bengio"],
+      "venue": "NeurIPS 2014",
+      "year": 2014,
+      "contribution": "Proposed GANs: generator-discriminator adversarial training for generative modeling.",
+      "citation_context": "Foundational generative modeling framework."
+    },
+    {
+      "id": "lit-kingma-2015",
+      "title": "Adam: A Method for Stochastic Optimization",
+      "authors": ["Diederik P. Kingma", "Jimmy Ba"],
+      "venue": "ICLR 2015",
+      "year": 2015,
+      "contribution": "Introduced Adam optimizer combining momentum and adaptive learning rates.",
+      "citation_context": "De facto default optimizer for deep learning."
+    },
+    {
+      "id": "lit-lecun-bengio-hinton-2015",
+      "title": "Deep Learning",
+      "authors": ["Yann LeCun", "Yoshua Bengio", "Geoffrey Hinton"],
+      "venue": "Nature",
+      "year": 2015,
+      "doi": "10.1038/nature14539",
+      "contribution": "Comprehensive review establishing deep learning as the dominant ML paradigm.",
+      "citation_context": "Canonical survey cited across all of ML."
+    },
+    {
+      "id": "lit-devlin-2019",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "authors": ["Jacob Devlin", "Ming-Wei Chang", "Kenton Lee", "Kristina Toutanova"],
+      "venue": "NAACL 2019",
+      "year": 2019,
+      "contribution": "Introduced BERT: bidirectional transformer pretraining for NLP.",
+      "citation_context": "Established the pretrain-then-finetune LLM paradigm."
+    },
+    {
+      "id": "lit-radford-clip-2021",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "authors": ["Alec Radford", "Jong Wook Kim", "Chris Hallacy", "Aditya Ramesh", "Gabriel Goh", "Sandhini Agarwal", "Girish Sastry", "Amanda Askell", "Pamela Mishkin", "Jack Clark", "Gretchen Krueger", "Ilya Sutskever"],
+      "venue": "ICML 2021",
+      "year": 2021,
+      "contribution": "Introduced CLIP: contrastive language-image pretraining for zero-shot vision.",
+      "citation_context": "Foundation of modern multimodal models."
+    },
+    {
+      "id": "lit-ho-ddpm-2020",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "authors": ["Jonathan Ho", "Ajay Jain", "Pieter Abbeel"],
+      "venue": "NeurIPS 2020",
+      "year": 2020,
+      "contribution": "Introduced DDPMs: iterative denoising generative models.",
+      "citation_context": "Foundation of modern diffusion-based image generation."
+    },
+    {
+      "id": "lit-wei-2022",
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "authors": ["Jason Wei", "Xuezhi Wang", "Dale Schuurmans", "Maarten Bosma", "Brian Ichter", "Fei Xia", "Ed Chi", "Quoc Le", "Denny Zhou"],
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "contribution": "Showed chain-of-thought prompting elicits multi-step reasoning in LLMs.",
+      "citation_context": "Established CoT as a core LLM capability."
+    },
+    {
+      "id": "lit-ouyang-2022",
+      "title": "Training language models to follow instructions with human feedback",
+      "authors": ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul F. Christiano", "Jan Leike", "Ryan Lowe"],
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "contribution": "Introduced InstructGPT: RLHF pipeline for instruction-following aligned LLMs.",
+      "citation_context": "Blueprint for modern LLM alignment."
+    },
+    {
+      "id": "lit-bai-2022",
+      "title": "Constitutional AI: Harmlessness from AI Feedback",
+      "authors": ["Yuntao Bai", "Saurav Kadavath", "Sandipan Kundu", "Amanda Askell", "Jackson Kernion", "Andy Jones", "Anna Chen", "Anna Goldie", "Azalia Mirhoseini", "Cameron McKinnon", "Carol Chen", "Catherine Olsson", "Christopher Olah", "Danny Hernandez", "Dawn Drain", "Deep Ganguli", "Dustin Li", "Eli Tran-Johnson", "Ethan Perez", "Jamie Kerr"],
+      "venue": "arXiv",
+      "year": 2022,
+      "contribution": "Proposed Constitutional AI: RLHF using AI feedback guided by a constitution.",
+      "citation_context": "Alternative alignment approach reducing human labeling."
+    },
+    {
+      "id": "lit-rafailov-2023",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "authors": ["Rafael Rafailov", "Archit Sharma", "Eric Mitchell", "Christopher D. Manning", "Stefano Ermon", "Chelsea Finn"],
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "contribution": "Introduced DPO: direct preference optimization without explicit reward modeling.",
+      "citation_context": "Simplified alignment training widely adopted post-2023."
+    },
+    {
+      "id": "lit-lewis-rag-2020",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "authors": ["Patrick Lewis", "Ethan Perez", "Aleksandra Piktus", "Fabio Petroni", "Vladimir Karpukhin", "Naman Goyal", "Heinrich Küttler", "Mike Lewis", "Wen-tau Yih", "Tim Rocktäschel", "Sebastian Riedel", "Douwe Kiela"],
+      "venue": "NeurIPS 2020",
+      "year": 2020,
+      "contribution": "Combined parametric LLMs with non-parametric retrieval for knowledge-intensive tasks.",
+      "citation_context": "Founded the RAG paradigm for grounded LLMs."
+    },
+    {
+      "id": "lit-hu-lora-2021",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": ["Edward J. Hu", "Yelong Shen", "Phillip Wallis", "Zeyuan Allen-Zhu", "Yuanzhi Li", "Shean Wang", "Weizhu Chen", "Wenhu Chen"],
+      "venue": "ICLR 2022",
+      "year": 2021,
+      "contribution": "Introduced LoRA: low-rank adapter fine-tuning with frozen base weights.",
+      "citation_context": "Standard parameter-efficient fine-tuning method."
+    },
+    {
+      "id": "lit-dettmers-qlora-2023",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "authors": ["Tim Dettmers", "Artidoro Pagnoni", "Ari Holtzman", "Luke Zettlemoyer"],
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "contribution": "Combined 4-bit quantization with LoRA for memory-efficient LLM fine-tuning.",
+      "citation_context": "Enabled fine-tuning of 65B+ models on consumer GPUs."
+    },
+    {
+      "id": "lit-dao-flashattention-2022",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "authors": ["Tri Dao", "Daniel Y. Fu", "Stefano Ermon", "Atri Rudra", "Christopher Ré"],
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "contribution": "Introduced FlashAttention: IO-aware tiling for exact attention without approximation.",
+      "citation_context": "De facto standard attention implementation for LLM training."
+    },
+    {
+      "id": "lit-gu-mamba-2023",
+      "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "authors": ["Albert Gu", "Tri Dao"],
+      "venue": "arXiv",
+      "year": 2023,
+      "contribution": "Introduced Mamba: selective state-space models with linear-time sequence modeling.",
+      "citation_context": "Leading sub-quadratic alternative to transformers."
+    },
+    {
+      "id": "lit-yao-react-2023",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "authors": ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"],
+      "venue": "ICLR 2023",
+      "year": 2023,
+      "contribution": "Combined reasoning traces and task actions in LLM agents.",
+      "citation_context": "Foundation of modern LLM agent architectures."
+    },
+    {
+      "id": "lit-yao-tot-2023",
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "authors": ["Shunyu Yao", "Dian Yu", "Jeffrey Zhao", "Izhak Shafran", "Thomas L. Griffiths", "Yuan Cao", "Karthik Narasimhan"],
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "contribution": "Extended chain-of-thought to tree-structured search over reasoning steps.",
+      "citation_context": "Advanced LLM reasoning via deliberate search."
+    },
+    {
+      "id": "lit-wang-voyager-2023",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "authors": ["Guanzhi Wang", "Yuqi Xie", "Yunfan Jiang", "Ajay Mandlekar", "Chaowei Xiao", "Yuke Zhu", "Linxi Fan", "Anima Anandkumar"],
+      "venue": "arXiv",
+      "year": 2023,
+      "contribution": "LLM-driven Minecraft agent with automatic curriculum and skill library.",
+      "citation_context": "Landmark LLM-agent paper for embodied AI."
+    },
+    {
+      "id": "lit-deepseek-r1-2025",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "authors": ["DeepSeek-AI"],
+      "venue": "arXiv",
+      "year": 2025,
+      "contribution": "Showed RL alone can elicit long chain-of-thought reasoning at frontier level.",
+      "citation_context": "Demonstrated RL-driven reasoning emergence in open models."
+    },
+    {
+      "id": "lit-touvron-2023",
+      "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+      "authors": ["Hugo Touvron", "Louis Martin", "Kevin Stone", "Peter Albert", "Amjad Almahairi", "Yasmine Babaei", "Nikolay Bashlykov", "Soumya Batra", "Prajjwal Bhargava", "Shruti Bhosale"],
+      "venue": "arXiv",
+      "year": 2023,
+      "contribution": "Released open-weight Llama 2 models with chat fine-tuning and safety work.",
+      "citation_context": "Catalyzed the open-weights LLM ecosystem."
+    },
+    {
+      "id": "lit-openai-gpt4-2023",
+      "title": "GPT-4 Technical Report",
+      "authors": ["OpenAI"],
+      "venue": "arXiv",
+      "year": 2023,
+      "contribution": "Technical report for GPT-4 multimodal large language model.",
+      "citation_context": "Reference for frontier closed-model capabilities."
+    },
+    {
+      "id": "lit-silver-2017",
+      "title": "Mastering the game of Go without human knowledge",
+      "authors": ["David Silver", "Julian Schrittwieser", "Karen Simonyan", "Ioannis Antonoglou", "Aja Huang", "Arthur Guez", "Thomas Hubert", "Lucas Baker", "Matthew Lai", "Adrian Bolton"],
+      "venue": "Nature",
+      "year": 2017,
+      "doi": "10.1038/nature24270",
+      "contribution": "AlphaZero: self-play RL achieved superhuman Go without human data.",
+      "citation_context": "Showed general RL could discover strategies beyond human knowledge."
+    },
+    {
+      "id": "lit-campbell-2002",
+      "title": "Deep Blue",
+      "authors": ["Murray Campbell", "A. Joseph Hoane Jr.", "Feng-hsiung Hsu"],
+      "venue": "Artificial Intelligence",
+      "year": 2002,
+      "contribution": "Described the Deep Blue system that defeated Garry Kasparov in 1997.",
+      "citation_context": "First computer victory over a reigning world chess champion."
+    },
+    {
+      "id": "lit-ghemawat-gfs-2003",
+      "title": "The Google File System",
+      "authors": ["Sanjay Ghemawat", "Howard Gobioff", "Shun-Tak Leung"],
+      "venue": "SOSP 2003",
+      "year": 2003,
+      "contribution": "Described GFS: distributed filesystem for large-scale data-intensive applications.",
+      "citation_context": "Blueprint for modern distributed storage systems."
+    },
+    {
+      "id": "lit-dean-mapreduce-2004",
+      "title": "MapReduce: Simplified Data Processing on Large Clusters",
+      "authors": ["Jeffrey Dean", "Sanjay Ghemawat"],
+      "venue": "OSDI 2004",
+      "year": 2004,
+      "contribution": "Introduced MapReduce: simple programming model for large-scale batch processing.",
+      "citation_context": "Sparked the big-data processing era."
+    },
+    {
+      "id": "lit-chang-bigtable-2006",
+      "title": "Bigtable: A Distributed Storage System for Structured Data",
+      "authors": ["Fay Chang", "Jeffrey Dean", "Sanjay Ghemawat", "Wilson C. Hsieh", "Deborah A. Wallach", "Mike Burrows", "Tushar Chandra", "Andrew Fikes", "Robert E. Gruber"],
+      "venue": "OSDI 2006",
+      "year": 2006,
+      "contribution": "Described Bigtable: distributed storage for structured data at Google scale.",
+      "citation_context": "Inspired HBase, Cassandra, and wide-column stores."
+    },
+    {
+      "id": "lit-decandia-dynamo-2007",
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "authors": ["Giuseppe DeCandia", "Deniz Hastorun", "Madan Jampani", "Gunavardhan Kakulapati", "Avinash Lakshman", "Alex Pilchin", "Swaminathan Sivasubramanian", "Peter Vosshall", "Werner Vogels"],
+      "venue": "SOSP 2007",
+      "year": 2007,
+      "contribution": "Described Dynamo: highly available eventually-consistent key-value store.",
+      "citation_context": "Foundational paper for NoSQL and eventual consistency."
+    },
+    {
+      "id": "lit-mnih-2013",
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "authors": ["Volodymyr Mnih", "Koray Kavukcuoglu", "David Silver", "Alex Graves", "Ioannis Antonoglou", "Daan Wierstra", "Martin Riedmiller"],
+      "venue": "arXiv",
+      "year": 2013,
+      "contribution": "DQN precursor: deep Q-network playing Atari games from pixels.",
+      "citation_context": "ArXiv precursor to the Nature DQN paper."
+    },
+    {
+      "id": "lit-rfc8446",
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "authors": ["E. Rescorla"],
+      "venue": "RFC 8446, IETF",
+      "year": 2018,
+      "contribution": "TLS 1.3: modernized encryption protocol with improved security and performance.",
+      "citation_context": "Current standard for secure transport."
+    },
+    {
+      "id": "lit-rfc9000",
+      "title": "QUIC: A UDP-Based Multiplexed and Secure Transport",
+      "authors": ["J. Iyengar", "M. Thomson"],
+      "venue": "RFC 9000, IETF",
+      "year": 2021,
+      "contribution": "QUIC: UDP-based transport with integrated TLS 1.3 and multiplexing.",
+      "citation_context": "Foundation of HTTP/3 and modern low-latency transport."
+    },
+    {
+      "id": "lit-fips197",
+      "title": "Advanced Encryption Standard (AES)",
+      "authors": ["NIST"],
+      "venue": "FIPS PUB 197",
+      "year": 2001,
+      "contribution": "Specified AES: the Rijndael block cipher selected as the U.S. encryption standard.",
+      "citation_context": "Global symmetric encryption standard."
+    }
+  ]
+}

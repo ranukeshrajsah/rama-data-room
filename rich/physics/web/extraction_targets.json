@@ -1,0 +1,49 @@
+{
+  "record_id": "PHYS-WEB-EXTRACT-001",
+  "record_type": "web.extraction_target",
+  "source_url_fixture": "web/lab_page_raw.html",
+  "clean_version": "web/lab_page_clean.md",
+  "page_title": "Optics & Photonics Lab — Weekly Status",
+  "expected_main_text_headings": [
+    "Bench calibration results",
+    "Quantum harmonic oscillator demo",
+    "Projectile range experiment",
+    "Action items",
+    "Open questions"
+  ],
+  "boilerplate_to_remove": [
+    "header nav menu (Home/Labs/Courses/People/Calendar/Sign in)",
+    "search form",
+    "ad banner block (.ad-banner, .ad-disclosure)",
+    "sidebar related links and newsletter form",
+    "footer links and cache/server metadata",
+    "analytics script tag"
+  ],
+  "expected_quantities": [
+    {"name": "R", "value": "1 kOhm", "context": "RC nominal"},
+    {"name": "C", "value": "47 uF", "context": "RC nominal"},
+    {"name": "tau_nominal", "value": "47 ms", "context": "RC time constant"},
+    {"name": "tau_fitted", "value": "48.2 ms", "context": "oscilloscope fit"},
+    {"name": "V0", "value": "5 V", "context": "function generator"},
+    {"name": "hbar", "value": "1.054571817e-34 J s", "context": "reduced Planck constant"},
+    {"name": "projectile_range_vacuum", "value": "254.8 m", "context": "v0=50 m/s, 45 deg"},
+    {"name": "projectile_range_drag", "value": "214.4 m", "context": "k=0.001 m^-1"},
+    {"name": "drag_coefficient", "value": "0.001 m^-1", "context": "quadratic drag"}
+  ],
+  "expected_equations": [
+    "V_C(t) = V_0 (1 - e^{-t/RC})",
+    "E_n = hbar*omega*(n + 1/2)",
+    "F/A = hbar*pi^2/(240 d^4) (Casimir, footnote 4)"
+  ],
+  "footnotes_expected": 4,
+  "entities_expected": ["Dr. Amara Okafor", "Tech Liu", "Rigol DS1054Z", "Northgate University", "CODATA 2022"],
+  "action_items_expected": [
+    "Log tau fit residuals for all 200 samples",
+    "Re-run projectile simulation using the measured drag coefficient",
+    "Update the constants table to CODATA 2022"
+  ],
+  "related_records": [
+    "PHYS-DS-CONST-003", "PHYS-DS-SERIES-RC-001", "PHYS-DS-SERIES-QHO-001",
+    "PHYS-DS-SERIES-PROJ-001", "PHYS-DS-PROJ-002", "PHYS-DS-PROJ-004"
+  ]
+}

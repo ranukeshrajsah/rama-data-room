@@ -1,0 +1,130 @@
+id	type	label	domain_ref	file_ref	status
+DATA-000001	DATA	Carbon cycle record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000002	DATA	Nitrogen cycle record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000003	DATA	Sulfur cycle record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000004	DATA	Phosphorus cycle record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000005	DATA	POPs screening criteria record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000006	DATA	Heavy metals/metalloids record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000007	DATA	Criteria air pollutants record	D043	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000008	DATA	Microplastics record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000009	DATA	Eutrophication/HABs record	D044	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000010	DATA	Radioactive contamination record	D045	14_ENVIRONMENTAL_CHEMISTRY/env_cycles_pollutants.md	archive
+DATA-000011	DATA	Environmental partitioning record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_transport_fate_remediation.md	archive
+DATA-000012	DATA	Abiotic degradation record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_transport_fate_remediation.md	archive
+DATA-000013	DATA	Biodegradation record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_transport_fate_remediation.md	archive
+DATA-000014	DATA	Remediation technology class record	D079	14_ENVIRONMENTAL_CHEMISTRY/env_transport_fate_remediation.md	archive
+DATA-000015	DATA	NAPL source behavior record	D079	14_ENVIRONMENTAL_CHEMISTRY/env_transport_fate_remediation.md	archive
+DATA-000016	DATA	PFAS environmental behavior record	D041	14_ENVIRONMENTAL_CHEMISTRY/env_transport_fate_remediation.md	archive
+INST-000001	INST	Analytical Balance	D021	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000002	INST	Microbalance	D021	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000003	INST	Volumetric Glassware (Flasks, Pipettes, Burettes)	D021	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000004	INST	Micropipettes	D021	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000005	INST	pH Meter	D023	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000006	INST	Conductivity Meter	D023	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000007	INST	Refractometer	D022	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000008	INST	Melting Point Apparatus	D022	10_INSTRUMENTATION/instruments_balance_volumetric_ph.md	archive
+INST-000009	INST	UV–Vis Spectrophotometer	D088	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000010	INST	FTIR Spectrometer	D088	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000011	INST	Raman Spectrometer	D088	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000012	INST	Fluorescence Spectrometer	D010	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000013	INST	Gas Chromatograph (GC)	D024	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000014	INST	High-Performance Liquid Chromatograph (HPLC/UPLC)	D024	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000015	INST	HPLC Detectors (UV, PDA, RI, ELSD)	D024	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000016	INST	TLC Densitometer / Plate Reader	D024	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000017	INST	Preparative HPLC / Flash Chromatography System	D024	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000018	INST	Ion Chromatograph	D024	10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md	archive
+INST-000019	INST	Mass Spectrometer (General)	D086	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000020	INST	Quadrupole Mass Spectrometer (Single/Triple)	D086	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000021	INST	Time-of-Flight Mass Spectrometer (TOF)	D086	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000022	INST	Orbitrap Mass Spectrometer	D086	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000023	INST	Nuclear Magnetic Resonance (NMR) Spectrometer	D087	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000024	INST	X-Ray Diffractometer (XRD)	D089	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000025	INST	Optical Microscope	D090	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000026	INST	Fluorescence Microscope	D090	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000027	INST	Scanning Electron Microscope (SEM)	D090	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000028	INST	Transmission Electron Microscope (TEM)	D090	10_INSTRUMENTATION/instruments_ms_nmr_xray_microscopes.md	archive
+INST-000029	INST	Potentiostat / Galvanostat	D023	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000030	INST	pH Electrode (Glass)	D023	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000031	INST	Ion-Selective Electrodes (ISE)	D023	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000032	INST	Thermogravimetric Analyzer (TGA)	D022	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000033	INST	Differential Scanning Calorimeter (DSC)	D022	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000034	INST	Dynamic Mechanical Analyzer (DMA)	D022	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000035	INST	Rotary Evaporator	D022	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000036	INST	Vacuum Oven / Vacuum Drying Oven	D022	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000037	INST	Freeze Dryer (Lyophilizer)	D022	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000038	INST	Vacuum Line / Schlenk Line	D022	10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md	archive
+INST-000039	INST	Autosampler (Chromatography)	D024	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+INST-000040	INST	Laboratory Information Management System (LIMS)	D025	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+INST-000041	INST	Liquid Handling Robot / Pipetting Station	D022	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+INST-000042	INST	Flow Chemistry Platform	D022	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+INST-000043	INST	Automated Synthesis Platform / Self-Driving Lab	D022	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+INST-000044	INST	Robotic Sample Preparation System	D022	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+INST-000045	INST	Automated Titrator	D021	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+INST-000046	INST	Condition Monitoring and Predictive Maintenance Sensors	D025	10_INSTRUMENTATION/instruments_automation_lims.md	archive
+METHOD-000001	METHOD	Acid–Base Titration (Volumetric)	D021	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000002	METHOD	Redox Titration	D021	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000003	METHOD	Complexometric Titration (EDTA)	D021	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000004	METHOD	Precipitation Gravimetric Analysis	D021	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000005	METHOD	Volatilisation Gravimetry	D021	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000006	METHOD	Coulometric Titration (Absolute Coulometry)	D023	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000007	METHOD	Karl Fischer Titration (Coulometric/Volumetric)	D023	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000008	METHOD	Precipitation Titration (Argentometric)	D021	09_EXPERIMENTAL_METHODS/methods_titration_gravimetric.md	archive
+METHOD-000009	METHOD	Thin-Layer Chromatography (TLC)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000010	METHOD	Gas Chromatography (GC)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000011	METHOD	High-Performance Liquid Chromatography (HPLC/UPLC)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000012	METHOD	Size-Exclusion Chromatography (SEC/GPC)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000013	METHOD	Ion Chromatography (IC)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000014	METHOD	Affinity Chromatography	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000015	METHOD	Gel Electrophoresis (SDS-PAGE)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000016	METHOD	Capillary Electrophoresis (CE)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000017	METHOD	Two-Dimensional Gel Electrophoresis (2D-PAGE)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000018	METHOD	Electrophoretic Mobility Shift Assay (EMSA) / Gel Shift	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000019	METHOD	Chromatography–Mass Spectrometry Coupling (GC–MS, LC–MS)	D024	09_EXPERIMENTAL_METHODS/methods_chromatography_electrophoresis.md	archive
+METHOD-000020	METHOD	UV–Vis Absorption Spectrophotometry	D088	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000021	METHOD	Fourier-Transform Infrared Spectroscopy (FTIR)	D088	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000022	METHOD	Raman Spectroscopy	D088	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000023	METHOD	Fluorescence / Photoluminescence Spectroscopy	D010	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000024	METHOD	NMR Sample Preparation	D087	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000025	METHOD	Atomic Spectroscopy Sample Digestion (AA/ICP)	D010	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000026	METHOD	General Sample Preparation (Homogenisation, Drying, Grinding)	D021	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000027	METHOD	Microanalysis (CHN/O/X/S) and Elemental Analysis	D021	09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md	archive
+METHOD-000028	METHOD	Potentiometry and Potentiometric Titration	D023	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000029	METHOD	Amperometry and Amperometric Titration	D023	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000030	METHOD	Controlled-Potential Coulometry	D023	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000031	METHOD	Cyclic Voltammetry (CV)	D023	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000032	METHOD	Thermogravimetric Analysis (TGA)	D022	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000033	METHOD	Differential Scanning Calorimetry (DSC) / Differential Thermal Analysis (DTA)	D022	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000034	METHOD	Thermomechanical Analysis (TMA) / Dynamic Mechanical Analysis (DMA)	D022	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000035	METHOD	Isothermal Titration Calorimetry (ITC)	D022	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000036	METHOD	Simultaneous Thermal Analysis (STA: TGA–DSC, TGA–MS)	D022	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000037	METHOD	Thermogravimetric Analysis of Polymers (TGA for Polymer Characterisation)	D022	09_EXPERIMENTAL_METHODS/methods_electrochem_thermal.md	archive
+METHOD-000038	METHOD	Analytical Weighing and Balance Use	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000039	METHOD	Volumetric Glassware Handling and Use	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000040	METHOD	Preparation of Standard Solutions and Calibration Curves	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000041	METHOD	Blanks, Controls, and Spike Recovery	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000042	METHOD	Method Validation: Accuracy, Precision, LOD/LOQ	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000043	METHOD	Cleaning of Glassware for Trace Analysis	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000044	METHOD	Reference Materials and Certified Reference Materials (CRM)	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000045	METHOD	Documentation, Records, and Data Integrity	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000046	METHOD	Sampling Plans and Sample Handling	D025	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000047	METHOD	Safety Data Sheets and Hazard Communication	D093	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+METHOD-000048	METHOD	Waste Handling and Environmental Compliance	D093	09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md	archive
+SAFE-000001	SAFE	GHS classification framework record	D094	15_SAFETY_AND_TOXICOLOGY/safety_hazard_classification.md	archive
+SAFE-000002	SAFE	EU CLP classification framework record	D094	15_SAFETY_AND_TOXICOLOGY/safety_hazard_classification.md	archive
+SAFE-000003	SAFE	US OSHA HazCom framework record	D094	15_SAFETY_AND_TOXICOLOGY/safety_hazard_classification.md	archive
+SAFE-000004	SAFE	Transport classification framework record	D094	15_SAFETY_AND_TOXICOLOGY/safety_hazard_classification.md	archive
+SAFE-000005	SAFE	Toxicokinetic/pharmacokinetic framework record	D085	15_SAFETY_AND_TOXICOLOGY/safety_exposure_toxicology.md	archive
+SAFE-000006	SAFE	Dose–response and risk-assessment framework record	D085	15_SAFETY_AND_TOXICOLOGY/safety_exposure_toxicology.md	archive
+SAFE-000007	SAFE	Acute lethality endpoints record	D085	15_SAFETY_AND_TOXICOLOGY/safety_exposure_toxicology.md	archive
+SAFE-000008	SAFE	IARC carcinogen classification record	D085	15_SAFETY_AND_TOXICOLOGY/safety_exposure_toxicology.md	archive
+SAFE-000009	SAFE	ATSDR MRL framework record	D085	15_SAFETY_AND_TOXICOLOGY/safety_exposure_toxicology.md	archive
+SAFE-000010	SAFE	Risk assessment framework record	D093	15_SAFETY_AND_TOXICOLOGY/safety_lab_industrial_practice.md	archive
+SAFE-000011	SAFE	Occupational exposure limit framework record	D093	15_SAFETY_AND_TOXICOLOGY/safety_lab_industrial_practice.md	archive
+SAFE-000012	SAFE	Engineering controls and PPE framework record	D093	15_SAFETY_AND_TOXICOLOGY/safety_lab_industrial_practice.md	archive
+SAFE-000013	SAFE	Hazardous waste management record	D093	15_SAFETY_AND_TOXICOLOGY/safety_lab_industrial_practice.md	archive
+SAFE-000014	SAFE	Laboratory safety practice record	D093	15_SAFETY_AND_TOXICOLOGY/safety_lab_industrial_practice.md	archive
+SAFE-000015	SAFE	SDS structure record	D094	15_SAFETY_AND_TOXICOLOGY/safety_regulatory_sds.md	archive
+SAFE-000016	SAFE	EU REACH framework record	D094	15_SAFETY_AND_TOXICOLOGY/safety_regulatory_sds.md	archive
+SAFE-000017	SAFE	US TSCA framework record	D094	15_SAFETY_AND_TOXICOLOGY/safety_regulatory_sds.md	archive
+SAFE-000018	SAFE	International chemical-management frameworks record	D094	15_SAFETY_AND_TOXICOLOGY/safety_regulatory_sds.md	archive
+SAFE-000019	SAFE	Global chemicals treaties record	D094	15_SAFETY_AND_TOXICOLOGY/safety_regulatory_sds.md	archive

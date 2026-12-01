@@ -1,0 +1,46 @@
+{
+ "record_id": "PHYS-QUANTITATIVE-BINOMIAL_TREE",
+ "record_type": "chart.series",
+ "series_name": "CRR binomial tree option price ≈ 9.032",
+ "x_label": "node",
+ "y_label": "option value",
+ "series": [
+  {
+   "series": "V",
+   "points": [
+    [
+     0.0,
+     9.03215
+    ],
+    [
+     1.0,
+     4.095575
+    ],
+    [
+     2.0,
+     1.134993
+    ],
+    [
+     3.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "topic": "quantitative_finance",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "N=5 steps, u=e^{σ√dt}"
+}

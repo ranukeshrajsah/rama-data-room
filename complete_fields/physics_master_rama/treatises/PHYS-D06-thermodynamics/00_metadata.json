@@ -1,0 +1,361 @@
+{
+  "document_id": "PHYS-D06",
+  "department": "II — Classical and Continuum Physics",
+  "domain": "Thermodynamics",
+  "domain_number": 6,
+  "version": "1.0",
+  "status": "complete_audited",
+  "target_words": 75000,
+  "actual_words": 62206,
+  "parts_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "parts_in_progress": [],
+  "installments": [
+    {
+      "file": "PHYS-D06-Inst-01.md",
+      "words": 4199,
+      "parts": [
+        "1",
+        "2a"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-02.md",
+      "words": 6716,
+      "parts": [
+        "2b",
+        "3"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-03.md",
+      "words": 5670,
+      "parts": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-04.md",
+      "words": 7439,
+      "parts": [
+        "6"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-05.md",
+      "words": 7315,
+      "parts": [
+        "7a"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-06.md",
+      "words": 7138,
+      "parts": [
+        "7b",
+        "8"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-07.md",
+      "words": 7023,
+      "parts": [
+        "9",
+        "10a"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-08.md",
+      "words": 5390,
+      "parts": [
+        "10b"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-09.md",
+      "words": 2918,
+      "parts": [
+        "11",
+        "12"
+      ]
+    },
+    {
+      "file": "PHYS-D06-Inst-10.md",
+      "words": 7593,
+      "parts": [
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "file": "PHYS-D06-ERRATA-01.md",
+      "words": 874,
+      "parts": [
+        "errata"
+      ]
+    }
+  ],
+  "sections_completed": [
+    "Part 1 Introduction/Scope (complete)",
+    "Part 2 Historical Development Part A: ancient engines to Joule (complete)",
+    "Part 2 Historical Development Part B: Clausius through modern (complete)",
+    "Part 3 Fundamental Concepts & Terminology §§3.1–3.15 (complete incl. close-out)",
+    "Part 4 Mathematical Foundations §§4.1–4.11 (complete)",
+    "Part 5 Fundamental Laws, Principles & Equations §§5.1–5.9 (complete)",
+    "Part 6 Theoretical Frameworks & Models §§6.1–6.9 (complete)",
+    "Part 7 Physical Phenomena & Mechanisms §§7.1–7.10 (complete across Inst-05/06)",
+    "Part 8 Experimental Foundations & Measurement §§8.1–8.8 (complete)",
+    "Part 9 Applications & Technological Implementations §§9.1–9.9 (complete)",
+    "Part 10 Advanced & Specialized Topics §§10.1–10.11 (complete across Inst-07/08)",
+    "Part 11 Comparative Analysis §§11.1–11.5 (complete)",
+    "Part 12 Open Problems & Frontiers §§12.1–12.7 (complete)",
+    "Part 13 Reference & Technical Archive §§13.1–13.9 (complete)",
+    "Part 14 Critical Synthesis §§14.1–14.4 (complete)",
+    "Part 15 Bibliography §15.1 (complete — all parts 1–15 covered; prose series finished)"
+  ],
+  "sections_in_progress": [],
+  "equations": [
+    "ΔU = Q + W (sign convention: Q to system, W on system)",
+    "H = U + pV; Q_p = ΔH (const p, pV work only)",
+    "dS = δQ_rev/T",
+    "∮ δQ/T ≤ 0 (Clausius inequality)",
+    "ΔS_isolated ≥ 0",
+    "lim_{T→0} ΔS = 0 (third law)",
+    "pV = nRT (ideal gas)",
+    "dU = TdS − pdV (+Σμᵢdnᵢ) (Gibbs fundamental)",
+    "U = TS − pV + Σμᵢnᵢ (Euler)",
+    "SdT − Vdp + Σnᵢdμᵢ = 0 (Gibbs–Duhem)",
+    "C_p − C_V = TVα²/κ_T",
+    "κ_T/κ_S = γ",
+    "(∂p/∂T)_V = α/κ_T",
+    "dp/dT = L/(TΔV) (Clausius–Clapeyron)",
+    "F = C − P + 2 (phase rule)",
+    "ΔG° = −RT ln K",
+    "dlnK/dT = ΔH°/RT² (van 't Hoff)",
+    "E = E° − (RT/nF)lnQ (Nernst)",
+    "η_Carnot = 1 − T_c/T_h",
+    "COP_ref ≤ T_c/(T_h − T_c)",
+    "dM/dt = Σṁ_in − Σṁ_out (CV mass balance)",
+    "steady-flow: q − w = h₂ − h₁",
+    "vdW: (p + a/v²)(v − b) = RT",
+    "vdW critical: T_c = 8a/27Rb; p_c = a/27b²; v_c = 3b",
+    "virial: Z = pV/nRT = 1 + B/v + C/v² + …",
+    "Landau free energy f(ψ,T) = f₀ + a(T)ψ² + b(T)ψ⁴ + c(T)ψ⁶",
+    "Ṡ_gen = Σ JᵢXᵢ; Jᵢ = Σ LᵢⱼXⱼ; Lᵢⱼ = Lⱼᵢ (Onsager)",
+    "Ṡ_gen = Q̇(1/T_c − 1/T_h) (heat conduction)",
+    "E_min = k_B T ln 2 (Landauer bound)",
+    "T√g₀₀ = const (Tolman–Ehrenfest)",
+    "η_Carnot = 1 − Tc/Th (equality iff reversible)",
+    "Q_h/Th − Q_c/Tc ≤ 0 (engine entropy balance)",
+    "COP_ref ≤ Tc/(Th−Tc); COP_HP = COP_ref + 1 ≤ Th/(Th−Tc)",
+    "W_polytropic = nR(T₂−T₁)/(1−n); C_n = C_V(γ−n)/(1−n)",
+    "ΔS_free_expansion = nR ln(V₂/V₁) > 0 (ideal gas)",
+    "μ_JT = (∂T/∂p)_h (Joule–Thomson coefficient)",
+    "η_Otto = 1 − r^(1−γ)",
+    "η_Diesel = 1 − (ρ^γ−1)/(r^(γ−1)·γ·(ρ−1))",
+    "η_Brayton = 1 − r_p^(-(γ−1)/γ)",
+    "η_Stirling → 1 − Tc/Th (perfect regeneration)",
+    "Ṡ_gen = Q_c(1/T_c − 1/T_h) (refrigerator entropy production)",
+    "η_CA = 1 − √(Tc/Th) (Curzon–Ahlborn endoreversible model)",
+    "dp/dT = L/(TΔv) (Clausius–Clapeyron); ln(p₂/p₁) = −(LM/R)(1/T₂−1/T₁)",
+    "ΔT_b = K_b·m; ΔT_f = −iK_f·m; Π = (RT/V̄₁)x_solute (colligative)",
+    "E = E° − (RT/nF) ln Q (Nernst EMF; duplicate of §5.8 kept for cross-ref)",
+    "Ṡ_gen = Q̇(1/T_c − 1/T_h) (heat transfer entropy production)",
+    "ΔS_mix = −RΣnᵢ ln xᵢ (ideal-gas mixing)",
+    "S_BH = k_B c³ A/(4Gℏ); T_H = ℏ c³/(8πGMk_B) (Bekenstein–Hawking)",
+    "T = 273.16 · p/p_tp (constant-volume gas thermometry)",
+    "first-order: latent heat L, coexistence curve, kinked G; second-order/lambda: order parameter + diverging C_p"
+  ],
+  "concepts": [
+    "exact vs inexact differentials; integrating factor as second-law content",
+    "Pfaffian fundamental form; Legendre duality U↔H↔F↔G",
+    "Maxwell relations; Jacobian calculus; Gibbs–Duhem constraint",
+    "convexity = stability; Le Chatelier as theorem",
+    "state postulate vs EOS; response-function interrelations",
+    "zeroth law as equivalence relation; third-law unattainability; residual entropy",
+    "axiomatic frameworks: Callen postulates, Carathéodory inaccessibility, Gibbs extremum",
+    "control-volume vs control-mass bookkeeping; enthalpy as flow energy variable",
+    "steady-flow energy equation; isentropic efficiency; Joule–Thomson throttling",
+    "exergy/availability; exergy destruction = T₀·s_gen",
+    "chemical potential as universal equilibrium variable; activity/fugacity",
+    "EOS hierarchy: ideal → vdW → virial → cubic → Helmholtz fundamental",
+    "corresponding states; law of corresponding states",
+    "Ehrenfest classification; Landau order parameter; symmetry breaking; critical exponents",
+    "Onsager linear response; reciprocal relations; entropy production",
+    "finite-time thermodynamics; Curzon–Ahlborn efficiency",
+    "Szilard engine; Landauer bound; information as entropy ledger",
+    "Tolman–Ehrenfest; relativistic temperature debate",
+    "model hierarchy: cumulative lenses on shared axioms",
+    "four equilibrium criteria (thermal/mechanical/phase/chemical) as independent conditions",
+    "equilibrium as conditional extremum; metastability & nucleation",
+    "quasi-static vs reversible hierarchy; adiabatic ≠ isentropic",
+    "free expansion/Joule experiment; μ_JT as nonideality signature",
+    "Carnot bound as theorem; T–s diagram as natural cycle plane",
+    "COP as heat ratio not efficiency; vapor-compression cycle",
+    "air-standard cycles as ceilings; real-cycle irreversibility inventory",
+    "combined cycle & CHP as exergy recovery",
+    "Curzon–Ahlborn as endoreversible model not universal bound",
+    "first-order vs second-order/lambda transitions; Ehrenfest vs universality classification",
+    "critical point & opalescence as diverging-correlation-length signature",
+    "water negative melting slope; eutectic & azeotrope phase-diagram features",
+    "colligative properties as measurable entropy of mixing",
+    "electrochemical EMF as chemical-potential voltmeter",
+    "entropy production as universal loss currency (throttling, mixing, ΔT heat transfer)",
+    "negative absolute temperature requires bounded energy spectrum",
+    "black-hole thermodynamics: S ∝ area, T ∝ 1/M, negative heat capacity",
+    "ITS-90 as practical realization not definition of thermodynamic temperature",
+    "reference EOS (IAPWS/REFPROP) as measurement-constrained model with stated uncertainties"
+  ],
+  "scientists": [
+    "Sadi Carnot",
+    "Julius Robert von Mayer",
+    "James Prescott Joule",
+    "Rudolf Clausius",
+    "William Thomson (Lord Kelvin)",
+    "Benoît Paul Émile Clapeyron",
+    "Hermann von Helmholtz",
+    "Josiah Willard Gibbs",
+    "Max Planck",
+    "Walther Nernst",
+    "Constantin Carathéodory",
+    "Herbert B. Callen",
+    "Lars Onsager",
+    "Leo Szilard",
+    "Rolf Landauer",
+    "Johannes Diderik van der Waals",
+    "Thomas Andrews",
+    "Henri Victor Regnault",
+    "Albert Einstein (blackbody thermodynamics)",
+    "Lev Davidovich Landau",
+    "Enrico Fermi",
+    "Richard Tolman",
+    "Thomas Andrews",
+    "Louis Paul Cailletet",
+    "Zygmunt Wórblewski",
+    "Heike Kamerlingh Onnes",
+    "William Francis Giauque",
+    "Jacobus Henricus van 't Hoff"
+  ],
+  "experiments": [
+    "Joule paddle-wheel experiments (mechanical equivalent of heat)",
+    "Regnault calorimetric measurements",
+    "Joule–Thomson porous-plug expansion",
+    "Andrews's CO2 isotherms (critical point demonstration)",
+    "Cailletet and Mathias gas liquefaction experiments",
+    "Giauque low-temperature work / adiabatic demagnetization",
+    "Nernst low-temperature reaction calorimetry (heat theorem verification)",
+    "Bérut et al. colloidal Landauer-bound verification (reported, Level B)",
+    "differential scanning calorimetry (DSC) latent-heat measurement",
+    "ITS-90 fixed-point realization and platinum resistance thermometry",
+    "gas thermometry / compressibility Z-factor EOS determination",
+    "diamond-anvil-cell high-pressure diffraction phase-diagram measurement",
+    "potentiometric EMF measurement (null method)",
+    "Linde liquefaction cycle / adiabatic demagnetization / ³He–⁴He dilution refrigeration"
+  ],
+  "references": [
+    "D06-B1",
+    "D06-B10",
+    "D06-B11",
+    "D06-B13",
+    "D06-B14",
+    "D06-B15",
+    "D06-B17",
+    "D06-B18",
+    "D06-B19",
+    "D06-B20",
+    "D06-B21",
+    "D06-B22",
+    "D06-B23",
+    "D06-B24",
+    "D06-B25",
+    "D06-B26",
+    "D06-B27",
+    "D06-B28",
+    "D06-B29",
+    "D06-B3",
+    "D06-B30",
+    "D06-B33",
+    "D06-B34",
+    "D06-B35",
+    "D06-B36",
+    "D06-B37",
+    "D06-B38",
+    "D06-B39",
+    "D06-B4",
+    "D06-B40",
+    "D06-B41",
+    "D06-B42",
+    "D06-B44",
+    "D06-B45",
+    "D06-B46",
+    "D06-B47",
+    "D06-B48",
+    "D06-B49",
+    "D06-B5",
+    "D06-B52",
+    "D06-B53",
+    "D06-B54",
+    "D06-B55",
+    "D06-B6",
+    "D06-B7",
+    "D06-B8",
+    "D06-B9"
+  ],
+  "related_domains": [
+    "PHYS-D01",
+    "PHYS-D03",
+    "PHYS-D04",
+    "PHYS-D07",
+    "PHYS-D08",
+    "PHYS-D16",
+    "PHYS-D17",
+    "PHYS-D20",
+    "PHYS-D24",
+    "PHYS-D26",
+    "PHYS-D34",
+    "PHYS-D36",
+    "PHYS-D39",
+    "PHYS-D41",
+    "PHYS-D46",
+    "PHYS-D49",
+    "PHYS-D50"
+  ],
+  "open_problems": [
+    "Special-relativistic definition of temperature (Planck/Ott/Landsberg debate unresolved)",
+    "Nonlinear nonequilibrium thermodynamics beyond local equilibrium",
+    "Microscopic derivation of irreversibility/arrow of time (→ D07)",
+    "Information thermodynamics of quantum systems (→ D20/D24)"
+  ],
+  "last_revised": "2026-11-24",
+  "research_cutoff": "2026-11-24",
+  "audit_history": [
+    {
+      "date": "2026-11-24",
+      "audit": "audit/PHYS-D06_AUDIT.md",
+      "findings": "0 CRITICAL; 1 MAJOR (F1 spin-temperature arithmetic); 2 MODERATE (F2 CNT barrier figure, F3 word-count shortfall); 1 MODERATE bibliography gaps (F4); MINOR F5-F7",
+      "disposition": "ERRATA-01 issued; F3/F5/F7 waived with justification; F4 deferred to bibliography maintenance (D06-B56+)"
+    },
+    {
+      "date": "2026-11-24",
+      "reaudit": "audit/PHYS-D06_REAUDIT.md",
+      "result": "all findings resolved or waived; status -> complete_audited"
+    }
+  ]
+}

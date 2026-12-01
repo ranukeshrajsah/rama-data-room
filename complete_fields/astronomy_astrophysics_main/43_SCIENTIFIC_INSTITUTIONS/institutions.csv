@@ -1,0 +1,47 @@
+name,country,founded,type,key_facilities,url
+International Astronomical Union,International,1919,international,General Assemblies; Divisions; Commissions; NameExoWorlds; OAD,https://www.iau.org
+NASA,United States,1958,space_agency,"SMD; GSFC; JPL; HST; JWST; Chandra; TESS; Parker Solar Probe; DART; Cassini; Voyager",https://www.nasa.gov
+ESA,International,1975,space_agency,"ESTEC; ESOC; ESAC; Gaia; XMM-Newton; Herschel; Planck; Rosetta; BepiColombo; JUICE; Euclid; Solar Orbiter",https://www.esa.int
+JAXA,Japan,2003,space_agency,"ISAS; Hayabusa; Hayabusa2; Akatsuki; SLIM; XRISM; MMX; ISS Kibo",https://www.jaxa.jp
+ISRO,India,1969,space_agency,"PSLV; GSLV; LVM3; Chandrayaan-1/2/3; Mangalyaan; Aditya-L1; Gaganyaan; NISAR; SHAR Sriharikota",https://www.isro.gov.in
+CNSA,China,1993,space_agency,"Chang'e 1-8; Tianwen-1/2; Tiangong; Xuntian; ILRS; SVOM; Long March",https://www.cnsa.gov.cn
+CSA,Canada,1989,space_agency,"Canadarm; Canadarm2/3; JWST FGS+NIRISS; NEOSSat; RADARSAT; MOST; Gateway contributions",https://www.asc-csa.gc.ca
+ESO,International,1962,ground_observatory,"La Silla; Paranal VLT; VLTI; VST; VISTA; APEX; ELT; ESO Science Archive; A&A journal",https://www.eso.org
+ALMA partnership (ESO/NRAO/NAOJ),International,2011,ground_observatory,"ALMA 66 antennas; ALMA North American Science Center; East Asian ALMA Science Center; ALMA Science Archive",https://www.almaobservatory.org
+NRAO,United States,1956,ground_observatory,"VLA; VLBA; Green Bank GBT (via GBO); ALMA North American partner; ngVLA concept",https://www.nrao.edu
+ASTRON,Netherlands,1949,ground_observatory,"LOFAR; Westerbork; Dwingeloo 25m; APERTIF; SKA low-frequency R&D",https://www.astron.nl
+SKAO,International,2021,ground_observatory,"SKA-Low (Murchison Australia); SKA-Mid (Karoo South Africa); HQ Jodrell Bank",https://www.skao.int
+NOIRLab,United States,2019,ground_observatory,"Gemini North/South; CTIO; KPNO; Blanco 4m; SOAR; DKIST; Rubin/LSST support",https://noirlab.edu
+STScI,United States,1981,space_agency,"HST ops; JWST ops; Roman ops; MAST archive; TESS; proposal peer review",https://www.stsci.edu
+Chandra X-ray Center,United States,1999,mission_center,"Chandra X-ray Observatory ops; Chandra Source Catalog; CIAO software; Chandra archive",https://cxc.harvard.edu
+Institute of Astronomy Cambridge,United Kingdom,1839,university,"Astrophysics departments; instrumentation; Gaia/JWST/VLT/ELT participation; Cambridge Observatory heritage",https://www.ast.cam.ac.uk
+Caltech/IPAC,United States,1891,university,"IPAC; IRSA; NED; NASA Exoplanet Archive; Palomar Observatory; JPL management",https://www.ipac.caltech.edu
+CfA Harvard & Smithsonian,United States,1973,university,"Harvard College Observatory 1839; SAO 1890; Chandra; SMA; MMT; HCO 'computers' heritage",https://www.cfa.harvard.edu
+MPIA Heidelberg,Germany,1962,university,"Star/galaxy/exoplanet research; ELT instruments; Calar Alto; Gaia/JWST/WFIRST participation",https://www.mpia.de
+MPI for Astrophysics Garching,Germany,1958,university,"Cosmology; numerical simulations (IllustrisTNG); black holes; gravitational-wave theory; AREPO code",https://www.mpa-garching.mpg.de
+NAOJ,Japan,1988,university,"Subaru 8.2m; Nobeyama 45m; VERA; ALMA East Asia; Hinode ops; Maunakea",https://www.nao.ac.jp
+IISc Bengaluru,India,1909,university,"Theoretical astrophysics; ISRO ISTRAC campus; LIGO-India studies; gravitational physics",https://www.iisc.ac.in
+TIFR Mumbai,India,1945,university,"Division of Astronomy & Astrophysics; GMRT (NCRA-TIFR); Indian Neutrino Observatory; pulsar research",https://www.tifr.res.in
+IUCAA Pune,India,1988,university,"Theoretical astrophysics; numerical relativity; LIGO theory; Girawali 2m telescope; graduate programs",https://www.iucaa.in
+LIGO Scientific Collaboration,International,1997,collaboration,"Advanced LIGO Hanford/Livingston; GW150914; GWTC catalogues; LIGO-India planned",https://www.ligo.org
+Virgo Collaboration,International,2000,collaboration,"Advanced Virgo Cascina Italy; EGO; GW170814; GW170817; multimessenger astronomy",https://www.virgo-gw.eu
+KAGRA,Japan,2010,collaboration,"3km cryogenic interferometer; Kamioka Observatory; joined O4b 2024; ICRR University of Tokyo",https://www.kagra.org
+IceCube,United States,2004,collaboration,"1 km^3 South Pole detector; astrophysical neutrinos; TXS 0506+056; IceTop; IceCube-Gen2 planned",https://icecube.wisc.edu
+ANTARES,France,2006,collaboration,"12-line Mediterranean neutrino telescope; atmospheric neutrinos; joint analyses with KM3NeT",https://antares.in2p3.fr
+KM3NeT,International,2008,collaboration,"ARCA Sicily; ORCA Toulon; neutrino oscillations; astrophysical neutrinos",https://www.km3net.org
+Super-Kamiokande,Japan,1996,collaboration,"50kt water Cherenkov; atmospheric/solar neutrino oscillations; SN1987A; proton decay; Hyper-K successor",https://www-sk.icrr.u-tokyo.ac.jp
+JPL,United States,1936,mission_center,"Voyager; Cassini; Mars rovers; Juno; Europa Clipper; OSIRIS-REx; Dawn; New Horizons heritage",https://www.jpl.nasa.gov
+APL,United States,1942,mission_center,"New Horizons; Parker Solar Probe; DART; Psyche; Lucy; Messenger; Van Allen Probes",https://www.jhuapl.edu
+DLR,Germany,1969,mission_center,"Philae lander; Mascot; planetary research institute; Mars Express; BepiColombo instruments",https://www.dlr.de
+ISAS Japan,Japan,1964,mission_center,"Hayabusa; Hayabusa2; Akatsuki; SLIM; XRISM; Sakigake/Suisei; part of JAXA",https://www.isas.jaxa.jp
+Royal Greenwich Observatory,United Kingdom,1675,historical,"Greenwich Meridian; Nautical Almanac; Flamsteed; astrographic telescopes; Herstmonceux",https://www.rmg.co.uk
+Pulkovo Observatory,Russia,1839,historical,"Struve double stars; 26in refractor; geodetic arc; stellar astrometry",https://www.gao.spb.ru
+US Naval Observatory,United States,1830,historical,"Precise time; VLBI astrometry; atomic clocks; celestial navigation heritage",https://www.usno.navy.mil
+Harvard College Observatory,United States,1839,historical,"Henry Draper Catalogue; Harvard Computers (Leavitt/Cannon/Fleming); OBAFGKM classification",https://www.cfa.harvard.edu/oir/HCO
+Lick Observatory,United States,1888,historical,"36in refractor; Mount Hamilton; Shane 120in; radial velocities; Lick-Carnegie Exoplanet Survey",https://www.ucolick.org
+Yerkes Observatory,United States,1892,historical,"40in refractor; Hale solar physics; stellar spectroscopy; McDonald Observatory successor",https://yerkesobservatory.org
+Mount Wilson Observatory,United States,1904,historical,"100in Hooker; Hubble expansion discovery; Michelson interferometry; Carnegie Observatories",https://www.mtwilson.edu
+Palomar Observatory,United States,1936,historical,"200in Hale; Oschin 48in Schmidt; Zwicky Transient Facility; exoplanet imaging",https://www.palomar.caltech.edu
+Smithsonian Astrophysical Observatory,United States,1890,historical,"SAO; Chandra X-ray Center; MMT; CfA merger",https://www.cfa.harvard.edu/sao
+European Southern Observatory Archive,International,2001,ground_observatory,"ESO Science Archive Facility; Phase 3 data products; TAP queries",https://archive.eso.org
+NASA Astrophysics Data System,United States,1949,data_archive,"ADS; bibliographic index; ~15M records; citation analysis; export tools",https://ui.adsabs.harvard.edu

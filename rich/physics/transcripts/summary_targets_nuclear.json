@@ -1,0 +1,38 @@
+{
+  "record_id": "PHYS-TR-SUMMARY-003",
+  "record_type": "transcript.extraction_target",
+  "session_id": "PHYS-TR-SESSION-003",
+  "source_files": [
+    "transcripts/nuclear_lecture_2026-11-23.jsonl",
+    "transcripts/nuclear_lecture_2026-11-23.tsv",
+    "transcripts/nuclear_lecture_2026-11-23.srt",
+    "transcripts/nuclear_lecture_2026-11-23.vtt"
+  ],
+  "title": "Nuclear physics lecture 2026-11-23 — semi-empirical mass formula",
+  "summary": "Single-speaker lecture on the liquid-drop model and semi-empirical mass formula: volume, surface, Coulomb, asymmetry, and pairing terms; binding energy per nucleon peaks at iron-56/nickel-62 (~8.8 MeV), explaining why fusion releases energy below iron and fission above. Covered U-235 fission (~200 MeV per event, Ba/Kr fragments) and the solar p-p chain (~26.7 MeV per He-4). Assigned homework: compute He-4 binding energy per nucleon (~7.07 MeV) from mass excess; reading: Bethe 1936.",
+  "key_quantities": [
+    {"quantity": "binding_energy_per_nucleon_peak", "value": 8.8, "unit": "MeV"},
+    {"quantity": "Fe-56 binding per nucleon", "value": 8.79, "unit": "MeV"},
+    {"quantity": "Ni-62 binding per nucleon", "value": 8.795, "unit": "MeV"},
+    {"quantity": "fission_energy_per_event", "value": 200, "unit": "MeV"},
+    {"quantity": "pp_chain_energy_per_He4", "value": 26.7, "unit": "MeV"},
+    {"quantity": "He4 binding per nucleon homework", "value": 7.07, "unit": "MeV"}
+  ],
+  "action_items": [
+    {"owner": "students", "action": "Compute binding energy per nucleon for He-4 using mass excess table (~7.07 MeV)", "due": "next lecture"},
+    {"owner": "students", "action": "Read Bethe 1936 original derivation", "due": null},
+    {"owner": "students", "action": "Think about why liquid-drop model fails for light nuclei (surface-to-volume hint)", "due": "next lecture"}
+  ],
+  "decisions": [],
+  "low_confidence_terms": [
+    {"asr_text": "a sub V", "intended": "a_V volume coefficient", "segment": "PHYS-TR3-SEG-0002", "confidence": 0.55},
+    {"asr_text": "A to the two-thirds", "intended": "A^(2/3)", "segment": "PHYS-TR3-SEG-0002", "confidence": 0.50},
+    {"asr_text": "uranium two thirty-five", "intended": "U-235", "segment": "PHYS-TR3-SEG-0007", "confidence": 0.88},
+    {"asr_text": "seven point oh seven", "intended": "7.07 MeV", "segment": "PHYS-TR3-SEG-0010", "confidence": 0.70}
+  ],
+  "topic_tags": ["semi_empirical_mass_formula", "liquid_drop", "fission", "fusion", "binding_energy", "nuclear_physics"],
+  "related_records": [
+    "PHYS-DS-NUC-004", "PHYS-DS-NUC-005", "PHYS-DS-NUC-006", "PHYS-DS-NUC-007",
+    "PHYS-DS-DECAY-001", "PHYS-ART-NUC-001", "PHYS-ART-ASTRO-001", "PHYS-ART-STATMECH-001"
+  ]
+}

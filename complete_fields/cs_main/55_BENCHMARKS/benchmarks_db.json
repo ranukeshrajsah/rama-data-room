@@ -1,0 +1,762 @@
+{
+  "database": "cs_corpus_benchmarks",
+  "version": "0.1",
+  "created": "2026-11-24",
+  "policy": "Methodology descriptions only. NO measured results are stored here; entries document what a benchmark measures and how to reproduce it. Any numeric results must be produced by running the benchmark and recorded separately with hardware/OS provenance.",
+  "entries": [
+    {
+      "id": "bm-spec-cpu",
+      "name": "SPEC CPU 2017",
+      "workload": "Integer and floating-point compute across ~43 application workloads (compilers, interpreters, scientific codes, web servers)",
+      "dataset": "Bundled benchmark suites; integer (speed) and floating-point (rate) runs",
+      "hardware_class": "Single-socket to multi-socket servers/workstations; normalized to a reference machine",
+      "methodology": "Run each workload N times, take median; compute ratio of candidate runtime to reference runtime; aggregate via geometric mean",
+      "metrics": [
+        "SPECrate",
+        "SPECspeed"
+      ],
+      "reproducibility": "SPEC distributes binaries + scripts; requires SPEC's harness license for official runs; community mirrors exist but official numbers need SPEC toolchain",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "cpu",
+      "official_source": "https://www.spec.org/cpu2017/"
+    },
+    {
+      "id": "bm-linpack",
+      "name": "LINPACK / TOP500",
+      "workload": "Dense LU factorization of a large linear system (Ax=b)",
+      "dataset": "Synthetic dense matrix sized to fill memory (~N^2 doubles)",
+      "hardware_class": "From laptops to supercomputers; TOP500 ranks systems by Rmax",
+      "methodology": "Solve with partial pivoting, measure GFLOPS; report Rmax (best run) and Rpeak (theoretical peak); TOP500 requires submitting to netlib",
+      "metrics": [
+        "Rmax GFLOPS",
+        "Rpeak GFLOPS",
+        "N (problem size)"
+      ],
+      "reproducibility": "HPL source is public (netlib); results reproducible given identical hardware/BLAS; vendor-tuned BLAS changes numbers",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "hpc",
+      "official_source": "https://www.top500.org/project/linpack/"
+    },
+    {
+      "id": "bm-coremark",
+      "name": "CoreMark / CoreMark Pro",
+      "workload": "CoreMark: matrix manipulation, state machine, CRC, FIR filter loops. CoreMark Pro adds real applications (DSP, imaging, crypto)",
+      "dataset": "Embedded in benchmark binary",
+      "hardware_class": "Embedded cores to desktop CPUs",
+      "methodology": "Compile with vendor/compiler flags, run iterations scaled to ~10-100 s, report iterations/sec normalized per MHz (CoreMark/MHz)",
+      "metrics": [
+        "iterations/sec",
+        "CoreMark/MHz"
+      ],
+      "reproducibility": "Open-source on GitHub/EEMBC; results depend heavily on compiler flags — record flags exactly",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "cpu",
+      "official_source": "https://www.eembc.org/coremark/"
+    },
+    {
+      "id": "bm-stream",
+      "name": "STREAM Triad",
+      "workload": "Four simple vector kernels: copy, scale, add, triad (a=b+c)",
+      "dataset": "Large arrays exceeding cache, sized to working set",
+      "hardware_class": "Any CPU; measures sustainable memory bandwidth",
+      "methodology": "Run each kernel 10+ times after warmup, verify checksum, report best sustained GB/s",
+      "metrics": [
+        "GB/s per kernel",
+        "bytes/s achieved vs theoretical"
+      ],
+      "reproducibility": "Open source (CSRC); sensitive to compiler vectorization flags and NUMA placement — document flags",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "memory",
+      "official_source": "https://www.cs.virginia.edu/stream/"
+    },
+    {
+      "id": "bm-tpc-c",
+      "name": "TPC-C",
+      "workload": "OLTP: warehouse/district/customer/order/stock/new-order/payment transactions with think time",
+      "dataset": "Generated warehouses scaled to target tpmC (e.g., 1000 warehouses)",
+      "hardware_class": "Database servers, typically x86 or mainframe",
+      "methodology": "Official audited benchmark; run driver terminals with think time, measure new-order transactions per minute",
+      "metrics": [
+        "tpmC",
+        "$/tpmC",
+        "price/performance"
+      ],
+      "reproducibility": "Requires TPC-approved audit for official numbers; open-source implementations (e.g., BenchmarkSQL, HammerDB) approximate methodology",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "database",
+      "official_source": "https://www.tpc.org/tpcc/"
+    },
+    {
+      "id": "bm-ycsb",
+      "name": "YCSB (Yahoo! Cloud Serving Benchmark)",
+      "workload": "Key-value CRUD workloads A-F mixing reads/writes/updates/scans",
+      "dataset": "Synthetic record store, configurable record count and zipfian/uniform distributions",
+      "hardware_class": "KV stores: Cassandra, HBase, MongoDB, Redis, RocksDB",
+      "methodology": "Load phase then run phase with target throughput/threads; report ops/sec and latency percentiles",
+      "metrics": [
+        "throughput ops/sec",
+        "p50/p95/p99 latency"
+      ],
+      "reproducibility": "Open source (github.com/brianfrankcooper/YCSB); results vary with client count, record size, and distribution parameters — record config",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "category": "kv",
+      "official_source": "https://github.com/brianfrankcooper/YCSB"
+    },
+    {
+      "id": "bm-graph500",
+      "name": "Graph 500",
+      "workload": "Breadth-first search (BFS) and single-source shortest paths on large synthetic/sampled graphs",
+      "dataset": "Kronecker-generated undirected graphs, scale 24-30+ edges",
+      "hardware_class": "HPC clusters; GPU variants exist",
+      "methodology": "Generate graph (generation timed separately), run BFS kernels, report traversed edges/sec (TEPS)",
+      "metrics": [
+        "TEPS",
+        "edge generation rate"
+      ],
+      "reproducibility": "Open source (graph500.org); list generation time separately; kernel implementation affects results — specify kernel",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "hpc",
+      "official_source": "https://graph500.org/"
+    },
+    {
+      "id": "bm-mlperf",
+      "name": "MLPerf Training / Inference",
+      "workload": "Training and inference for ResNet, BERT, GPT-style LLMs, recommendation, vision tasks",
+      "dataset": "Public datasets per task (ImageNet, C4/OpenWebText derivatives, etc.)",
+      "hardware_class": "Datacenter accelerators (GPU/TPU/custom) down to edge",
+      "methodology": "Submit system with sealed reference implementations; measure time-to-quality (training) or latency/throughput under SLA (inference); audited",
+      "metrics": [
+        "samples/sec",
+        "time-to-train",
+        "inference latency",
+        "$/perf"
+      ],
+      "reproducibility": "MLCommons-governed; results only 'official' when submitted/audited — local runs approximate",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "ml",
+      "official_source": "https://mlcommons.org/benchmarks/"
+    },
+    {
+      "id": "bm-sorts",
+      "name": "SORT / integer sorting benchmarks",
+      "workload": "Sorting large integer arrays (e.g., 1B 64-bit keys) end-to-end",
+      "dataset": "Synthetic uniform/random key distributions",
+      "hardware_class": "Single node to clusters (e.g., SORT benchmarks from ACM PPoPP community)",
+      "methodology": "Measure end-to-end sort time including I/O where specified; verify sortedness",
+      "metrics": [
+        "keys/sec or seconds for fixed N"
+      ],
+      "reproducibility": "Academic benchmarks; parameters (N, distribution, memory) must be stated; sortbenchmark.org is one maintained harness but there is no single canonical suite",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "category": "algorithms",
+      "official_source": "https://sortbenchmark.org/"
+    },
+    {
+      "id": "bm-nas-parallel",
+      "name": "NAS Parallel Benchmarks (NPB)",
+      "workload": "Eight kernel benchmarks: CG, BT, EP, FT, LU, MG, SP, UA",
+      "dataset": "Class A-E problem sizes",
+      "hardware_class": "Serial to massively parallel systems",
+      "methodology": "Run class-scaled problems, report times in seconds (or Mop/s for verification runs)",
+      "metrics": [
+        "runtime seconds per benchmark"
+      ],
+      "reproducibility": "Public Fortran/C source from NPB site; reference implementations widely mirrored",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "hpc",
+      "official_source": "https://www.nas.nasa.gov/software/npb.html"
+    },
+    {
+      "id": "bm-rodinia",
+      "name": "Rodinia benchmark suite",
+      "workload": "GPU compute kernels: CFD, data mining, graph traversal, medical imaging, etc.",
+      "dataset": "Bundled or generated inputs per benchmark",
+      "hardware_class": "Discrete and integrated GPUs (CUDA/OpenCL)",
+      "methodology": "Run each benchmark, report runtime; suite designed for architecture studies more than product ranking",
+      "metrics": [
+        "runtime seconds",
+        "speedup vs CPU baseline"
+      ],
+      "reproducibility": "Open source (github.com/compbiomed/rodinia or university mirrors); CUDA-version dependent — record toolkit version",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "category": "gpu",
+      "official_source": "https://www.cs.virginia.edu/~skadron/wiki/rodinia/"
+    },
+    {
+      "id": "bm-heaven",
+      "name": "Heaven / Portal 2 (GPU gaming)",
+      "workload": "Real-time graphics: tessellation, compute shaders, deferred rendering",
+      "dataset": "In-engine scenes",
+      "hardware_class": "Consumer GPUs",
+      "methodology": "Fixed camera path / scene, measure average and 1% low FPS at target resolution",
+      "metrics": [
+        "avg FPS",
+        "1% low FPS"
+      ],
+      "reproducibility": "Publicly available engines; scores vary with driver version — record driver and settings",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "category": "graphics",
+      "official_source": "https://benchmark.unigine.com/heaven"
+    },
+    {
+      "id": "bm-web-search",
+      "name": "Web search benchmark (e.g., Bing/Google academic)",
+      "workload": "Query processing over web-scale inverted indices",
+      "dataset": "Proprietary crawl data; academic approximations use ClueWeb/TREC collections",
+      "hardware_class": "Search clusters",
+      "methodology": "Academic: run TREC query sets against indexed collection, measure query latency and relevance (nDCG/MAP); industry numbers not reproducible externally",
+      "metrics": [
+        "query latency",
+        "nDCG@k",
+        "MAP"
+      ],
+      "reproducibility": "TREC tracks reproducible with public corpora; production search benchmarks are not",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "category": "information_retrieval",
+      "official_source": "https://trec.nist.gov/"
+    },
+    {
+      "id": "bm-deepbench",
+      "name": "DeepBench / inference microbenchmarks",
+      "workload": "Layer-level primitives: GEMM, convolution, attention, LSTM kernels",
+      "dataset": "Synthetic tensors at model-relevant shapes",
+      "hardware_class": "GPUs/TPUs/CPUs",
+      "methodology": "Time each primitive over iterations after warmup; report TFLOPS/latency per shape",
+      "metrics": [
+        "TFLOPS",
+        "latency ms per kernel"
+      ],
+      "reproducibility": "Academic code often released; shapes must be recorded; results highly library-version dependent",
+      "verification_date": "2026-11-24",
+      "evidence_class": "preliminary",
+      "category": "ml",
+      "official_source": "https://github.com/baidu-research/DeepBench"
+    },
+    {
+      "id": "bm-sort-benchmark-suite",
+      "name": "DBLP / academic sorting contests (e.g., ACM Grand Challenge)",
+      "workload": "Sorting and related primitives under fixed I/O models",
+      "dataset": "Fixed generated inputs distributed by organizers",
+      "hardware_class": "Varies per contest",
+      "methodology": "Submit implementation; organizers run on fixed hardware with fairness rules",
+      "metrics": [
+        "total runtime",
+        "I/O counts"
+      ],
+      "reproducibility": "Only reproducible within a specific contest edition and hardware",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "category": "algorithms",
+      "official_source": "https://en.wikipedia.org/wiki/ACM_Grand_Challenge"
+    },
+    {
+      "id": "bm-tpc-h",
+      "name": "TPC-H",
+      "category": "database",
+      "workload": "Decision-support OLAP: 22 analytical queries over a normalized sales schema with joins, aggregations, subqueries",
+      "dataset": "dbgen-generated synthetic data at scale factors 1-30000+",
+      "hardware_class": "Database servers; price/performance metric requires audited submission",
+      "methodology": "Run refresh + query phases; measure query throughput and price/performance; composite query metric (TPC-H Composite Query-per-Hour Performance Metric)",
+      "metrics": [
+        "composite QphH@Size",
+        "single-stream query time",
+        "power metric"
+      ],
+      "reproducibility": "dbgen is public; official results need TPC audit. Local runs approximate methodology",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://www.tpc.org/tpch/"
+    },
+    {
+      "id": "bm-tpc-ds",
+      "name": "TPC-DS",
+      "category": "database",
+      "workload": "Decision support with 99 queries spanning reporting, ad-hoc analysis, data mining over a retail star schema",
+      "dataset": "dsdgen-generated data at scale factors",
+      "hardware_class": "Database/analytics platforms",
+      "methodology": "Three phases: data maintenance, refresh, query execution; report QphDS@Size composite metric",
+      "metrics": [
+        "QphDS@Size",
+        "maintenance throughput",
+        "power"
+      ],
+      "reproducibility": "dsdgen public; official numbers audited; community ports (e.g., DuckDB, Spark) approximate",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://www.tpc.org/tpcds/"
+    },
+    {
+      "id": "bm-hammerdb",
+      "name": "HammerDB",
+      "category": "database",
+      "workload": "Open-source implementation of TPC-C and TPC-H workloads for Oracle, SQL Server, PostgreSQL, MySQL, MariaDB, MongoDB",
+      "dataset": "Auto-generated warehouse schemas per TPC specs",
+      "hardware_class": "Any server running supported databases",
+      "methodology": "GUI/CLI driver creates schema, runs virtual users, reports tpmC or query metrics",
+      "metrics": [
+        "tpmC",
+        "query throughput",
+        "response times"
+      ],
+      "reproducibility": "Open source (hammerdb.com); not TPC-audited, so results are indicative not official",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://www.hammerdb.com/"
+    },
+    {
+      "id": "bm-fio",
+      "name": "Flexible I/O Tester (fio)",
+      "category": "storage",
+      "workload": "Configurable block I/O: sequential/random read/write, mixed, sync/async, various block sizes and queue depths",
+      "dataset": "Synthetic on test file or raw device",
+      "hardware_class": "SSDs, HDDs, NVMe, network storage",
+      "methodology": "Job files define iodepth/bss/rw mix; report IOPS, bandwidth, latency percentiles; steady-state vs ramp",
+      "metrics": [
+        "IOPS",
+        "MB/s",
+        "clat p50/p99",
+        "iops bw"
+      ],
+      "reproducibility": "Open source (fio project); highly sensitive to filesystem, mount options, CPU pinning — record job file and environment",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://github.com/axboe/fio"
+    },
+    {
+      "id": "bm-iperf3",
+      "name": "iperf3",
+      "category": "network",
+      "workload": "TCP/UDP/ SCTP throughput and jitter between two endpoints",
+      "dataset": "Synthetic generated traffic; optional bidirectional, parallel streams",
+      "hardware_class": "Any two hosts; measures path not endpoint storage",
+      "methodology": "Server/client model; run for fixed duration, discard warmup, report sender/receiver throughput, retransmits, jitter",
+      "metrics": [
+        "Gbit/s or Mbit/s",
+        "retransmits",
+        "jitter ms",
+        "lost packets"
+      ],
+      "reproducibility": "Open source; results depend on window sizes, parallelism, CPU affinity — record flags (-P, -w, -t)",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://iperf.fr/iperf-doc.php"
+    },
+    {
+      "id": "bm-sysbench",
+      "name": "sysbench",
+      "category": "system",
+      "workload": "CPU prime/float/string, memory memcpy/latency, file I/O, OLTP (prepared-statement transactions), threads scheduler",
+      "dataset": "Synthetic tables for OLTP (e.g., 10k tables x rows)",
+      "hardware_class": "Servers/desktops; commonly used for VPS comparisons",
+      "methodology": "Time-limited or fixed-events runs; report events/sec per test",
+      "metrics": [
+        "events/sec",
+        "transactions/sec",
+        "latency ms"
+      ],
+      "reproducibility": "Open source; defaults (threads=2, time=10s) must be overridden for meaningful comparisons — record all options",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://github.com/akopytov/sysbench"
+    },
+    {
+      "id": "bm-wrk2",
+      "name": "wrk / wrk2 (HTTP benchmarking)",
+      "category": "web",
+      "workload": "wrk: constant request rate with Lua scripting. wrk2: constant throughput with correct latency measurement (Coordinated Omission fixed)",
+      "dataset": "Target URL or generated request mix via Lua",
+      "hardware_class": "Web servers/app servers behind a client host",
+      "methodology": "wrk2 measures achieved throughput vs latency distribution under fixed rate; wrk uses closed-loop threads",
+      "metrics": [
+        "requests/sec",
+        "p50/p99 latency",
+        "socket errors"
+      ],
+      "reproducibility": "Open source (github.com/wg/wrk, giltene/wrk2); must co-locate or network-limit client; record Lua scripts and connection counts",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://github.com/giltene/wrk2"
+    },
+    {
+      "id": "bm-k6",
+      "name": "k6 (Grafana)",
+      "category": "web",
+      "workload": "Scriptable load testing in JS: HTTP/WS/gRPC/custom protocols, thresholds and SLO checks",
+      "dataset": "Test scripts define request mix and payloads",
+      "hardware_class": "Distributed via k6-operator/k6 cloud for large scale",
+      "methodology": "VUs and arrival-rate executors; built-in checks and thresholds; results export to JSON/InfluxDB",
+      "metrics": [
+        "http_req_duration percentiles",
+        "http_reqs rate",
+        "threshold pass rate"
+      ],
+      "reproducibility": "Open source (grafana/k6); results depend on runner hardware — record script version and runner specs",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://k6.io/docs/"
+    },
+    {
+      "id": "bm-locust",
+      "name": "Locust",
+      "category": "web",
+      "workload": "Python-defined user behavior simulation for web/API load testing",
+      "dataset": "User classes define request flows and weights",
+      "hardware_class": "Single process to distributed swarm mode",
+      "methodology": "Spawn users at hatch rate; measure requests/sec, failures, response time percentiles via web UI",
+      "metrics": [
+        "requests/sec",
+        "failures",
+        "response time ms p50/p95"
+      ],
+      "reproducibility": "Open source; Python clients scale less than Go-based tools — document user count and think time",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://locust.io/"
+    },
+    {
+      "id": "bm-gatling",
+      "name": "Gatling",
+      "category": "web",
+      "workload": "Scala/Kotlin DSL load testing with detailed HTML reports and percentile breakdowns",
+      "dataset": "Scenario scripts with feeders for realistic data",
+      "hardware_class": "JVM-based injectors; enterprise usage common",
+      "methodology": "Closed/open model injection; async Netty engine; reports response time percentiles and throughput",
+      "metrics": [
+        "requests/sec",
+        "response time percentiles",
+        "users active"
+      ],
+      "reproducibility": "Open core (gatling.io); enterprise features paid — record edition and JVM heap settings",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://gatling.io/"
+    },
+    {
+      "id": "bm-jmh",
+      "name": "JMH (Java Microbenchmark Harness)",
+      "category": "jvm",
+      "workload": "Microbenchmarking Java/Kotlin/Scala code: JIT warmup, dead-code elimination protection, forked JVMs",
+      "dataset": "Benchmark methods annotated @Benchmark",
+      "hardware_class": "JVM on any platform",
+      "methodology": "Warmup iterations then measurement iterations; forked JVMs; report ns/op with confidence intervals",
+      "metrics": [
+        "ns/op",
+        "ops/sec",
+        "score confidence interval"
+      ],
+      "reproducibility": "Open source (openjdk/jmh); must avoid common pitfalls (constant folding, classloading) — follow JMH guidance",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://openjdk.org/projects/code-tools/jmh/"
+    },
+    {
+      "id": "bm-dacapo",
+      "name": "DaCapo benchmark suite",
+      "category": "jvm",
+      "workload": "Realistic Java applications: Eclipse compiler, Hadoop mini-challenges, Xalan, Scrabble, Sunflow renderer, tradebeans",
+      "dataset": "Bundled workloads with realistic inputs",
+      "hardware_class": "Any JVM; measures end-to-end app performance incl. GC",
+      "methodology": "Run workloads with fixed iteration counts; report wall-clock time; widely used for GC/compiler research",
+      "metrics": [
+        "runtime per workload",
+        "throughput"
+      ],
+      "reproducibility": "Open source (dacapobench.org); version-pinned suites (dacapo-9.12 etc.); JDK version strongly affects results",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://dacapobench.org/"
+    },
+    {
+      "id": "bm-specjvm",
+      "name": "SPECjvm2008",
+      "category": "jvm",
+      "workload": "Composite of real-world Java applications (compiler, compressor, XML parser, Derby DB, crypto, scientific, sunflow)",
+      "dataset": "Bundled workloads; singleScore aggregates them",
+      "hardware_class": "Server JVMs",
+      "methodology": "Run each workload in separate JVM with specified heap; geometric-mean singleScore; official runs audited by SPEC",
+      "metrics": [
+        "SPECjvm2008 singleScore",
+        "per-workload scores"
+      ],
+      "reproducibility": "SPEC-licensed binaries; community approximations possible but official numbers need SPEC harness",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://www.spec.org/jvm2008/"
+    },
+    {
+      "id": "bm-hpcg",
+      "name": "HPCG (High Performance Conjugate Gradient)",
+      "category": "hpc",
+      "workload": "Sparse-matrix operations: SpMV, sparse triangular solve, vector ops, multigrid smoothing — memory-bound proxy for real HPC codes",
+      "dataset": "Synthetic unstructured 27-point stencil grid sized to system memory",
+      "hardware_class": "Top supercomputers; submitted to TOP500 alongside HPL",
+      "methodology": "Conjugate-gradient solve; report GFLOPS of the full algorithm (includes memory-bound phases)",
+      "metrics": [
+        "HPCG GFLOPS",
+        "scalability vs node count"
+      ],
+      "reproducibility": "Open source (hpcg.org); reference MPI+OpenMP implementation; results comparable only with same build config",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://www.hpcg.org/"
+    },
+    {
+      "id": "bm-polybench",
+      "name": "PolyBench/C",
+      "category": "hpc",
+      "workload": "Polyhedral-compiler benchmark suite: linear algebra kernels (gemm, jacobi-2d, durbin, deriche, floyd-warshall) with compile-time polyhedral annotations",
+      "dataset": "Embedded problem sizes (SMALL/MEDIUM/LARGE_DATASET variants)",
+      "hardware_class": "CPUs; used to evaluate polyhedral compilers (Polly, Pluto)",
+      "methodology": "Run each kernel, optionally verify correctness; report runtime; designed so polyhedral analysis applies statically",
+      "metrics": [
+        "runtime per kernel",
+        "speedup vs baseline compiler"
+      ],
+      "reproducibility": "Open source (sourceforge polybench); compile flags matter enormously — record -O level and polyhedral flags",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://sourceforge.net/projects/polybench/"
+    },
+    {
+      "id": "bm-parsec",
+      "name": "PARSEC benchmark suite",
+      "category": "parallel",
+      "workload": "Multithreaded applications: blackscholes, bodytrack, canneal, dedup, facesim, ferret, fluidanimate, freqmine, raytrace, streamcluster, swaptions, vips",
+      "dataset": "Bundled realistic inputs at native/large/simsmall scales",
+      "hardware_class": "Multicore CPUs (pthreads/TBB/OpenMP)",
+      "methodology": "Run with native input, measure wall time and throughput; 'simsmall' variant for simulation studies",
+      "metrics": [
+        "execution time",
+        "throughput",
+        "speedup vs serial"
+      ],
+      "reproducibility": "Open source (parsec.cs.princeton.edu); pinned toolchain versions needed; cmake-based builds",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://parsec.cs.princeton.edu/"
+    },
+    {
+      "id": "bm-splash2",
+      "name": "SPLASH-2 / SPLASH-3",
+      "category": "parallel",
+      "workload": "Shared-memory scientific/engineering kernels: FFT, LU, Radiosity, Barnes, FMM, Raytrace, Volrend, WaterNSpatial",
+      "dataset": "Problem-size parameters per benchmark",
+      "hardware_class": "Shared-memory multiprocessors",
+      "methodology": "Run with native inputs, report execution time; designed for cache/coherence architecture studies",
+      "metrics": [
+        "runtime",
+        "instruction counts",
+        "cache miss rates"
+      ],
+      "reproducibility": "Public sources (Stanford SPLASH site); requires pthreads/OpenMP variants; archive status — last maintained ~2000s",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://parsec.cs.princeton.edu/osdi12/ or splash.cs.princeton.edu (archival)"
+    },
+    {
+      "id": "bm-dhrystone",
+      "name": "Dhrystone / Whetstone",
+      "category": "cpu",
+      "workload": "Dhrystone: synthetic mix of integer/string/record operations. Whetstone: floating-point-heavy kernel suite",
+      "dataset": "Embedded in binary",
+      "hardware_class": "Any CPU; historic standard for MIPS comparisons",
+      "methodology": "Run loops until time threshold; Dhrystone reports VAX MIPS equivalent, Whetstone reports MFLOPS",
+      "metrics": [
+        "Dhrystones/sec (VAX MIPS)",
+        "Whetstone MFLOPS"
+      ],
+      "reproducibility": "Open source; compiler optimization drastically affects scores — record flags; largely superseded by CoreMark",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://www.netlib.org/benchmark/"
+    },
+    {
+      "id": "bm-geekbench",
+      "name": "Geekbench 6",
+      "category": "cpu",
+      "workload": "Cross-platform CPU benchmark: integer, floating-point, AES, ML inference, compression, rendering subtests",
+      "dataset": "Embedded workloads; AI subtests use small models",
+      "hardware_class": "Phones, laptops, desktops, ARM/x86",
+      "methodology": "Proprietary harness; runs multi-core and single-core scenarios; reports scores normalized per test group",
+      "metrics": [
+        "single-core score",
+        "multi-core score",
+        "subtest scores"
+      ],
+      "reproducibility": "Proprietary binary (Primate Labs); methodology published but harness closed — results not independently auditable",
+      "verification_date": "2026-11-24",
+      "evidence_class": "preliminary",
+      "official_source": "https://www.geekbench.com/"
+    },
+    {
+      "id": "bm-cinebench",
+      "name": "Cinebench 2024 / 2013",
+      "category": "graphics",
+      "workload": "CPU rendering (Cinema 4D engine) and GPU rendering (Redshift/Octane path tracing)",
+      "dataset": "Built-in scene; fixed camera and sampling settings",
+      "hardware_class": "CPUs and GPUs incl. workstations",
+      "methodology": "Render scene at fixed resolution/settings; measure render time; higher score = faster",
+      "metrics": [
+        "pts (points) CPU",
+        "pts GPU"
+      ],
+      "reproducibility": "Free binary (Maxon); scene/settings standardized; GPU results driver-dependent — record driver version",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://www.maxon.net/en/cinebench"
+    },
+    {
+      "id": "bm-3dmark",
+      "name": "3DMark (Speed Way / Steel Nomad / Night Raid)",
+      "category": "graphics",
+      "workload": "GPU stress tests: ray tracing, rasterization, compute, AI workloads across DirectX/Vulkan/Metal",
+      "dataset": "Built-in demo loops with fixed scene content",
+      "hardware_class": "Discrete and integrated GPUs, incl. mobile",
+      "methodology": "Run predefined loops (e.g., 3x25s), report average and minimum FPS; Time Spy variants for DX12",
+      "metrics": [
+        "overall score",
+        "avg FPS",
+        "1% low FPS"
+      ],
+      "reproducibility": "Proprietary (UL Solutions/Benchmarks); presets standardized but driver versions matter",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://benchmarks.ul.com/3dmark"
+    },
+    {
+      "id": "bm-unixbench",
+      "name": "UnixBench (formerly BYTE UnixBench)",
+      "category": "system",
+      "workload": "Composite of ~10-15 tests: Dhrystone, Whetstone, file copy, pipe throughput, process creation, shell scripts, system call overhead",
+      "dataset": "Synthetic",
+      "hardware_class": "Unix-like OSes (Linux, macOS, BSD)",
+      "methodology": "Run tests multiple times, index scores normalized to reference SPARCstation baseline",
+      "metrics": [
+        "composite index score",
+        "per-test index"
+      ],
+      "reproducibility": "Open source (github.com/kdlucas/byte-unixbench); baseline normalization is dated — scores not comparable across OS versions without care",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://github.com/kdlucas/byte-unixbench"
+    },
+    {
+      "id": "bm-memtier",
+      "name": "memtier_benchmark (Redis)",
+      "category": "kv",
+      "workload": "Redis/Memcached protocol benchmarking: GET/SET ratios, pipelines, TLS, clustering",
+      "dataset": "Synthetic keys; ratio option sets read:write mix",
+      "hardware_class": "Redis/Memcached servers",
+      "methodology": "Clients threads x connections; measure throughput (ops/sec) and latency percentiles",
+      "metrics": [
+        "ops/sec",
+        "P50/P99/P999 latency",
+        "MB/s"
+      ],
+      "reproducibility": "Open source (redislabs); disable persistence/replicas for clean runs; record dataset size and ratio flags",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://github.com/redis/memtier_benchmark"
+    },
+    {
+      "id": "bm-spec-gpu",
+      "name": "SPEC GPU 2019",
+      "category": "gpu",
+      "workload": "GPU compute workloads: Earth mover's distance, Finite element weather model, computational fluid dynamics, medical imaging, molecular dynamics",
+      "dataset": "Bundled OpenCL workloads",
+      "hardware_class": "Discrete GPUs and professional accelerators",
+      "methodology": "OpenCL workloads scored vs reference; large/medium/small data sets; official runs audited",
+      "metrics": [
+        "SPEC GPU score",
+        "per-workload ratios"
+      ],
+      "reproducibility": "SPEC-licensed harness; OpenCL source viewable — local builds approximate",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://www.spec.org/gpu2019/"
+    },
+    {
+      "id": "bm-specviewperf",
+      "name": "SPECviewperf 2020",
+      "category": "graphics",
+      "workload": "Professional workstation graphics: SolidWorks, CATIA, Siemens NX, Maya, 3ds Max, medical/energy viz apps",
+      "dataset": "Embedded application scenes",
+      "hardware_class": "Workstation GPUs (Quadro/RTX Pro/Radeon Pro)",
+      "methodology": "Run each viewset; measure fps during scripted camera moves; composite viewperf score",
+      "metrics": [
+        "viewperf score",
+        "fps per viewset"
+      ],
+      "reproducibility": "SPEC-licensed; public runs list; requires vendor drivers — record driver/CAD version",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://www.spec.org/viewperf2020/"
+    },
+    {
+      "id": "bm-phoronix",
+      "name": "Phoronix Test Suite / OpenBenchmarking",
+      "category": "system",
+      "workload": "Aggregated suite of hundreds of open benchmarks (CPU, GPU, disk, memory, compile, render)",
+      "dataset": "Per-benchmark inputs",
+      "hardware_class": "Any Linux/Android/Windows hardware",
+      "methodology": "pts run orchestrates tests; results uploaded to OpenBenchmarking for comparison",
+      "metrics": [
+        "per-test scores",
+        "composite indices"
+      ],
+      "reproducibility": "Open source; community-tested; quality varies per test — check test maturity flags",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://www.phoronix-test-suite.com/"
+    },
+    {
+      "id": "bm-lm-eval",
+      "name": "lm-evaluation-harness",
+      "category": "ml",
+      "workload": "Standardized few-shot evaluation of language models across academic tasks (MMLU, GSM8K, HumanEval, etc.)",
+      "dataset": "Public task datasets via EleutherAI harness",
+      "hardware_class": "Any model/hardware combo the model runs on",
+      "methodology": "Task configs specify shots, normalization, metric; report accuracy/loglikelihood per task",
+      "metrics": [
+        "accuracy",
+        "exact_match",
+        "loglikelihood"
+      ],
+      "reproducibility": "Open source (EleutherAI/lm-evaluation-harness); highly reproducible given model + task config",
+      "verification_date": "2026-11-24",
+      "evidence_class": "widely_accepted_practice",
+      "official_source": "https://github.com/EleutherAI/lm-evaluation-harness"
+    },
+    {
+      "id": "bm-mlperf-tiny",
+      "name": "MLPerf Tiny / Mobile",
+      "category": "ml",
+      "workload": "TinyML benchmarks: keyword spotting, image classification, visual wake words on microcontrollers",
+      "dataset": "Public datasets per task",
+      "hardware_class": "MCUs, edge accelerators, mobile SoCs",
+      "methodology": "Measure inference latency, energy per inference, accuracy on-device; MLCommons-governed",
+      "metrics": [
+        "latency ms",
+        "uJ/inference",
+        "accuracy"
+      ],
+      "reproducibility": "MLCommons rules; official results audited; local runs need power measurement setup for energy numbers",
+      "verification_date": "2026-11-24",
+      "evidence_class": "officially_specified",
+      "official_source": "https://mlcommons.org/en/benchmarks/"
+    }
+  ]
+}

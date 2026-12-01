@@ -1,0 +1,21 @@
+segment_id	session_id	speaker	start_s	end_s	start_tc	end_tc	text	confidence	low_confidence_terms
+PHYS-TR-SEG-0001	PHYS-TR-SESSION-001	dr_okafor	0.0	4.2	00:00:00,000	00:00:04,200	Alright, let's calibrate the RC board before we trust any numbers.	0.97	
+PHYS-TR-SEG-0002	PHYS-TR-SESSION-001	dr_okafor	4.4	9.8	00:00:04,400	00:00:09,800	Resistor is one kilo-ohm, capacitor is forty-seven microfarads, so tau should be forty-seven milliseconds.	0.95	tau(tow,Tao)
+PHYS-TR-SEG-0003	PHYS-TR-SESSION-001	tech_liu	10.1	14.5	00:00:10,100	00:00:14,500	Scope shows the cap voltage climbing, looks exponential-ish.	0.93	
+PHYS-TR-SEG-0004	PHYS-TR-SESSION-001	dr_okafor	15.0	20.3	00:00:15,000	00:00:20,300	Good. Fit Vc equals V naught times one minus e to the minus t over RC.	0.88	V naught(V0,V-not)
+PHYS-TR-SEG-0005	PHYS-TR-SESSION-001	tech_liu	21.0	26.7	00:00:21,000	00:00:26,700	Fitted tau came out at forty-eight point two milliseconds, within two percent.	0.91	
+PHYS-TR-SEG-0006	PHYS-TR-SESSION-001	dr_okafor	27.5	33.1	00:00:27,500	00:00:33,100	Acceptable. Now the interesting part — h-bar. Planck's constant over two pi.	0.9	h-bar(h bar,aitch bar,HB)
+PHYS-TR-SEG-0007	PHYS-TR-SESSION-001	tech_liu	33.8	38.4	00:00:33,800	00:00:38,400	One point oh five four times ten to the minus thirty-four joule seconds.	0.86	1.054e-34(one point oh five four)
+PHYS-TR-SEG-0008	PHYS-TR-SESSION-001	dr_okafor	39.2	45.6	00:00:39,200	00:00:45,600	Right. Quantum harmonic oscillator levels — E sub n equals h-bar omega n plus one half.	0.84	E_n(E sub n,E-n);h-bar omega()
+PHYS-TR-SEG-0009	PHYS-TR-SESSION-001	tech_liu	46.3	51.0	00:00:46,300	00:00:51,000	So there's a zero-point energy we can't turn off? Half h-bar omega at n equals zero.	0.89	
+PHYS-TR-SEG-0010	PHYS-TR-SESSION-001	dr_okafor	51.8	57.9	00:00:51,800	00:00:57,900	Exactly. Casimir effect is the cleanest proof it's real, not bookkeeping.	0.92	
+PHYS-TR-SEG-0011	PHYS-TR-SESSION-001	tech_liu	58.5	63.2	00:00:58,500	00:01:03,200	Switching topics — projectile data. Drag coefficient came back at point zero zero one.	0.9	
+PHYS-TR-SEG-0012	PHYS-TR-SESSION-001	dr_okafor	64.0	70.4	00:01:04,000	00:01:10,400	That's the quadratic drag regime. Range dropped from two fifty-six meters vacuum to about about two fourteen with drag.	0.87	
+PHYS-TR-SEG-0013	PHYS-TR-SESSION-001	tech_liu	71.1	75.5	00:01:11,100	00:01:15,500	And optimal launch angle is no longer forty-five degrees.	0.93	
+PHYS-TR-SEG-0014	PHYS-TR-SESSION-001	dr_okafor	76.0	82.8	00:01:16,000	00:01:22,800	Correct — noticeably below forty-five degrees for this drag. Vacuum forty-five is a special case, not a law of nature.	0.94	
+PHYS-TR-SEG-0015	PHYS-TR-SESSION-001	tech_liu	83.6	88.0	00:01:23,600	00:01:28,000	One more — the fine structure constant. Alpha. Seven point two nine seven e minus three.	0.72	fine structure(fine-structure,fine structure constant);alpha()
+PHYS-TR-SEG-0016	PHYS-TR-SESSION-001	dr_okafor	88.9	95.3	00:01:28,900	00:01:35,300	Seven two nine seven three five two five six nine three e minus three — write it down carefully, it's CODATA.	0.78	
+PHYS-TR-SEG-0017	PHYS-TR-SESSION-001	tech_liu	96.0	100.7	00:01:36,000	00:01:40,700	Blackbody next? Planck curve peaks shift with temperature.	0.95	
+PHYS-TR-SEG-0018	PHYS-TR-SESSION-001	dr_okafor	101.4	108.2	00:01:41,400	00:01:48,200	Wien's law — lambda max T equals two point eight nine seven e minus three meter-kelvin. Sun peaks around five hundred nanometers.	0.89	lambda max(lambda-max)
+PHYS-TR-SEG-0019	PHYS-TR-SESSION-001	tech_liu	108.9	113.6	00:01:48,900	00:01:53,600	And the ultraviolet catastrophe is why Planck invented the quantum.	0.92	
+PHYS-TR-SEG-0020	PHYS-TR-SESSION-001	dr_okafor	114.5	121.0	00:01:54,500	00:02:01,000	Debatable how 'invented' — but yes, E equals h nu fixed the divergence. Action items: log the tau fit residuals, re-run the projectile with measured drag, and update the constants table with CODATA twenty twenty-two.	0.9	

@@ -1,0 +1,71 @@
+{
+ "record_id": "PHYS-PHYS-D47-SERIES-STRING_SPECTRUM",
+ "record_type": "chart.series",
+ "series_name": "Open-string excitation spectrum m²=4N/α′",
+ "x_label": "oscillator level N",
+ "y_label": "m² (units 1/α′)",
+ "series": [
+  {
+   "series": "m²=4N",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     4.0
+    ],
+    [
+     2.0,
+     8.0
+    ],
+    [
+     3.0,
+     12.0
+    ],
+    [
+     4.0,
+     16.0
+    ],
+    [
+     5.0,
+     20.0
+    ],
+    [
+     6.0,
+     24.0
+    ],
+    [
+     7.0,
+     28.0
+    ],
+    [
+     8.0,
+     32.0
+    ],
+    [
+     9.0,
+     36.0
+    ],
+    [
+     10.0,
+     40.0
+    ],
+    [
+     11.0,
+     44.0
+    ]
+   ]
+  }
+ ],
+ "topic": "PHYS-D47-string-theory",
+ "tags": [
+  "generated",
+  "chart_series",
+  "treatise"
+ ],
+ "confidence": 1.0,
+ "source_ref": "physics_master_rama/scripts/build_real_assets.py",
+ "source_formula_or_dataset": "m²=4N/α′"
+}

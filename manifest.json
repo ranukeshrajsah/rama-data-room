@@ -1,0 +1,97 @@
+{
+ "record_id": "RAMA-DATA-ROOM-MANIFEST-001",
+ "record_type": "corpus.manifest",
+ "corpus": "rama_data_room",
+ "sections": {
+  "complete_fields": {
+   "files": 10943,
+   "bytes": 222220407,
+   "extensions": {
+    ".md": 9730,
+    ".png": 615,
+    ".json": 221,
+    ".jsonl": 200,
+    ".svg": 63,
+    ".py": 57,
+    ".csv": 27,
+    ".tsv": 22,
+    ".yaml": 3,
+    ".txt": 2,
+    ".pyc": 2,
+    ".sql": 1
+   }
+  },
+  "default": {
+   "files": 2,
+   "bytes": 72410433,
+   "extensions": {
+    ".jsonl": 2
+   }
+  },
+  "figures": {
+   "files": 536,
+   "bytes": 22576081,
+   "extensions": {
+    ".md": 536
+   }
+  },
+  "main": {
+   "files": 72,
+   "bytes": 4627577,
+   "extensions": {
+    ".md": 72
+   }
+  },
+  "rich": {
+   "files": 113,
+   "bytes": 939598,
+   "extensions": {
+    ".json": 28,
+    ".md": 17,
+    ".png": 17,
+    ".tsv": 11,
+    ".py": 11,
+    ".jsonl": 10,
+    ".svg": 10,
+    ".srt": 3,
+    ".vtt": 3,
+    ".html": 3
+   }
+  },
+  "topics": {
+   "files": 10,
+   "bytes": 1690123,
+   "extensions": {
+    ".txt": 10
+   }
+  },
+  "the_book_of_names_by_ran": {
+   "files": 60,
+   "bytes": 6841039,
+   "extensions": {
+    ".md": 56,
+    ".jsonl": 2,
+    ".py": 1,
+    ".json": 1
+   }
+  },
+  "knowledge_source": {
+   "files": 1,
+   "bytes": 36231614,
+   "extensions": {
+    ".jsonl": 1
+   }
+  },
+  "knowledge_store": {
+   "files": 1,
+   "bytes": 36231614,
+   "extensions": {
+    ".jsonl": 1
+   }
+  }
+ },
+ "totals": {
+  "files": 11738,
+  "bytes": 403768486
+ }
+}

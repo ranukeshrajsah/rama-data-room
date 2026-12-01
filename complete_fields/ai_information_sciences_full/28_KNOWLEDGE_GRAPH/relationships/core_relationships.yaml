@@ -1,0 +1,138 @@
+# AIIS Knowledge Graph — Relationship Registry (seed records)
+# author_agent: agent-support-collections
+#
+# Fields: id, entity_a, relation, entity_b, division, confidence (high|medium|low),
+#         evidence_note (verifiable grounding; contested items flagged).
+#
+# Entity IDs reference: entities/entities_ai_div01_14.yaml and entities/entities_infosci_div15_24.yaml.
+# Relation vocabulary per SPECIFICATION.md Section "Knowledge model" (extended with
+# has_limitation, queries, evaluated_by, trained_on, developed_by, published_by where needed).
+
+metadata:
+  corpus: AIIS
+  version: "0.1"
+  created: 2026-11-29
+  author_agent: agent-support-collections
+  record_count_target: "60–80"
+
+relationships:
+
+  # ----- Architecture / composition -----
+  - {id: REL-001, entity_a: ENT-transformer, relation: based_on, entity_b: ENT-attention-mechanism, division: "05", confidence: high, evidence_note: "Vaswani et al. 2017 'Attention Is All You Need' builds entirely on scaled dot-product self-attention."}
+  - {id: REL-002, entity_a: ENT-transformer, relation: contrasts_with, entity_b: ENT-perceptron, division: "01", confidence: medium, evidence_note: "Transformers are deep learned representations vs. the single-layer perceptron; marked as historical contrast across paradigms."}
+  - {id: REL-003, entity_a: ENT-transformer, relation: contrasts_with, entity_b: ENT-rnn, division: "05", confidence: high, evidence_note: "Transformers replace recurrence with attention, enabling parallel training; RNNs retain inductive bias for sequences."}
+  - {id: REL-004, entity_a: ENT-transformer, relation: contrasts_with, entity_b: ENT-cnn, division: "05", confidence: medium, evidence_note: "CNNs exploit locality/translation equivariance; transformers rely on attention. Vision transformers (ViT) show transformers can subsume vision tasks."}
+  - {id: REL-005, entity_a: ENT-resnet, relation: is_a, entity_b: ENT-cnn, division: "05", confidence: high, evidence_note: "ResNet is a CNN family with residual (skip) connections (He et al. 2016)."}
+  - {id: REL-006, entity_a: ENT-resnet, relation: improves, entity_b: ENT-cnn, division: "05", confidence: high, evidence_note: "Residual connections enable training of very deep networks, improving over plain CNNs on ImageNet."}
+  - {id: REL-007, entity_a: ENT-lstm, relation: is_a, entity_b: ENT-rnn, division: "05", confidence: high, evidence_note: "LSTM is a gated recurrent architecture (Hochreiter & Schmidhuber 1997)."}
+  - {id: REL-008, entity_a: ENT-perceptron, relation: contrasts_with, entity_b: ENT-symbolic-ai-paradigm, division: "01", confidence: medium, evidence_note: "The perceptron (1958) was an early connectionist alternative to symbolic AI; historically parallel rather than 'part_of'."}
+  - {id: REL-009, entity_a: ENT-backpropagation, relation: requires, entity_b: ENT-perceptron, division: "05", confidence: medium, evidence_note: "Backprop generalizes perceptron learning to multi-layer nets via gradient descent; lineage runs through delta rule to Rumelhart et al. 1986."}
+
+  # ----- LLM / foundation models -----
+  - {id: REL-010, entity_a: ENT-bert, relation: based_on, entity_b: ENT-transformer, division: "06", confidence: high, evidence_note: "BERT is a bidirectional transformer encoder (Devlin et al. 2019)."}
+  - {id: REL-011, entity_a: ENT-gpt, relation: based_on, entity_b: ENT-transformer, division: "06", confidence: high, evidence_note: "GPT family is autoregressive decoder-only transformer (Radford et al. 2018 onward)."}
+  - {id: REL-012, entity_a: ENT-gpt, relation: is_a, entity_b: ENT-llm, division: "06", confidence: high, evidence_note: "GPT models are members of the LLM class."}
+  - {id: REL-013, entity_a: ENT-bert, relation: is_a, entity_b: ENT-llm, division: "06", confidence: medium, evidence_note: "BERT is a pretrained language model; 'LLM' usually denotes larger autoregressive models — borderline membership, marked medium."}
+  - {id: REL-014, entity_a: ENT-llm, relation: uses, entity_b: ENT-backpropagation, division: "06", confidence: high, evidence_note: "LLM pretraining relies on gradient-based optimization via backpropagation."}
+  - {id: REL-015, entity_a: ENT-llm, relation: trained_on, entity_b: ENT-wikipedia, division: "06", confidence: high, evidence_note: "Major LLM training corpora include Wikipedia dumps (plus web crawl, books, code)."}
+  - {id: REL-016, entity_a: ENT-gpt, relation: developed_by, entity_b: ENT-openai, division: "06", confidence: high, evidence_note: "OpenAI developed the GPT family and ChatGPT."}
+  - {id: REL-017, entity_a: ENT-gpt, relation: uses, entity_b: ENT-rlhf, division: "06", confidence: high, evidence_note: "InstructGPT/GPT-3.5+ used RLHF (Ouyang et al. 2022) for alignment."}
+  - {id: REL-018, entity_a: ENT-rlhf, relation: part_of, entity_b: ENT-alignment, division: "21", confidence: high, evidence_note: "RLHF is a primary technique in the AI alignment toolbox."}
+  - {id: REL-019, entity_a: ENT-llm, relation: has_limitation, entity_b: ENT-hallucination, division: "06", confidence: high, evidence_note: "Hallucination is a documented, unresolved LLM failure mode (Ji et al. 2023 survey)."}
+  - {id: REL-020, entity_a: ENT-llm, relation: has_limitation, entity_b: ENT-model-collapse, division: "06", confidence: medium, evidence_note: "Model collapse concerns recursive training on synthetic data (Shumailov et al. 2024); real-world magnitude unproven."}
+  - {id: REL-021, entity_a: ENT-scaling-laws, relation: explains, entity_b: ENT-llm, division: "06", confidence: high, evidence_note: "Scaling laws describe predictable performance gains with compute/data/model size for LLMs."}
+  - {id: REL-022, entity_a: ENT-multimodal-model, relation: based_on, entity_b: ENT-transformer, division: "06", confidence: high, evidence_note: "Multimodal foundation models are typically transformer-based (e.g., GPT-4o, Gemini, LLaVA)."}
+  - {id: REL-023, entity_a: ENT-llm-agent, relation: uses, entity_b: ENT-llm, division: "10", confidence: high, evidence_note: "LLM agents use LLMs as planners/reasoners with tool-calling loops."}
+  - {id: REL-024, entity_a: ENT-llm-agent, relation: uses, entity_b: ENT-interpretability, division: "05", confidence: low, evidence_note: "Interpretability is increasingly applied to understand agent failures; not a core dependency. Low confidence."}
+  - {id: REL-025, entity_a: ENT-word2vec, relation: is_a, entity_b: ENT-embedding, division: "07", confidence: high, evidence_note: "Word2Vec produces static word embeddings — an instance of the embedding concept (Mikolov et al. 2013)."}
+  - {id: REL-026, entity_a: ENT-bert, relation: uses, entity_b: ENT-embedding, division: "06", confidence: high, evidence_note: "BERT produces contextual token embeddings; embeddings are its core representation."}
+  - {id: REL-027, entity_a: ENT-transformer, relation: uses, entity_b: ENT-embedding, division: "05", confidence: high, evidence_note: "Transformers map tokens/subwords to embedding vectors as input."}
+
+  # ----- Generative models -----
+  - {id: REL-028, entity_a: ENT-diffusion-model, relation: contrasts_with, entity_b: ENT-gan, division: "06", confidence: high, evidence_note: "Diffusion models avoid adversarial training and mode collapse issues common in GANs; dominant for image generation since ~2020."}
+  - {id: REL-029, entity_a: ENT-vae, relation: part_of, entity_b: ENT-autoencoder, division: "05", confidence: high, evidence_note: "VAE is a probabilistic variant of the autoencoder architecture."}
+  - {id: REL-030, entity_a: ENT-sparse-autoencoder, relation: is_a, entity_b: ENT-autoencoder, division: "05", confidence: high, evidence_note: "SAEs are autoencoders with sparsity constraints used for feature extraction."}
+  - {id: REL-031, entity_a: ENT-interpretability, relation: applied_to, entity_b: ENT-llm, division: "05", confidence: high, evidence_note: "Mechanistic interpretability research focuses heavily on transformer LLMs."}
+  - {id: REL-032, entity_a: ENT-world-model, relation: associated_with, entity_b: ENT-llm-agent, division: "10", confidence: medium, evidence_note: "Debate over whether LLM agents hold implicit world models; contested (Mahowald et al. 2024 critique)."}
+
+  # ----- IR / Search -----
+  - {id: REL-033, entity_a: ENT-rag, relation: uses, entity_b: ENT-information-retrieval, division: "16", confidence: high, evidence_note: "RAG is retrieval-augmented generation: an IR component supplies grounding context to a generator (Lewis et al. 2020)."}
+  - {id: REL-034, entity_a: ENT-rag, relation: depends_on, entity_b: ENT-embedding, division: "06", confidence: high, evidence_note: "Standard RAG uses dense embeddings + ANN vector search over chunks."}
+  - {id: REL-035, entity_a: ENT-rag, relation: uses, entity_b: ENT-vector-database, division: "17", confidence: high, evidence_note: "Production RAG pipelines store and query embeddings in vector databases."}
+  - {id: REL-036, entity_a: ENT-rag, relation: uses, entity_b: ENT-llm, division: "06", confidence: high, evidence_note: "RAG conditions an LLM's generation on retrieved documents."}
+  - {id: REL-037, entity_a: ENT-rag, relation: uses, entity_b: ENT-knowledge-graph, division: "09", confidence: medium, evidence_note: "Graph RAG retrieves over knowledge graphs in addition to/instead of vector stores; an active research direction."}
+  - {id: REL-038, entity_a: ENT-rag, relation: uses, entity_b: ENT-bm25, division: "16", confidence: high, evidence_note: "Hybrid RAG combines sparse lexical (BM25) and dense retrieval; BM25 remains a strong baseline."}
+  - {id: REL-039, entity_a: ENT-rag, relation: uses, entity_b: ENT-dense-retrieval, division: "16", confidence: high, evidence_note: "Dense retrieval/bi-encoder is the dominant neural retrieval component in modern RAG."}
+  - {id: REL-040, entity_a: ENT-bm25, relation: is_a, entity_b: ENT-information-retrieval, division: "16", confidence: high, evidence_note: "BM25 is a probabilistic IR ranking function (Robertson & Walker 1994)."}
+  - {id: REL-041, entity_a: ENT-tf-idf, relation: part_of, entity_b: ENT-information-retrieval, division: "16", confidence: high, evidence_note: "TF-IDF is a foundational IR weighting scheme within the vector space model."}
+  - {id: REL-042, entity_a: ENT-bm25, relation: improves, entity_b: ENT-tf-idf, division: "16", confidence: medium, evidence_note: "BM25 is a probabilistic refinement of tf-idf-style weighting with document-length normalization and term saturation."}
+  - {id: REL-043, entity_a: ENT-inverted-index, relation: part_of, entity_b: ENT-search-engine, division: "16", confidence: high, evidence_note: "Inverted indexes are the core lexical data structure of web search engines."}
+  - {id: REL-044, entity_a: ENT-search-engine, relation: uses, entity_b: ENT-bm25, division: "16", confidence: high, evidence_note: "BM25 and descendants remain components of production ranking pipelines alongside learned rankers."}
+  - {id: REL-045, entity_a: ENT-search-engine, relation: uses, entity_b: ENT-pagerank, division: "16", confidence: medium, evidence_note: "PageRank-style link analysis informed early Google ranking; modern systems use many more signals — link features persist."}
+  - {id: REL-046, entity_a: ENT-search-engine, relation: uses, entity_b: ENT-schema-org, division: "15", confidence: high, evidence_note: "Search engines consume schema.org structured data for rich results and entity understanding."}
+  - {id: REL-047, entity_a: ENT-search-engine, relation: evaluated_by, entity_b: ENT-trec, division: "16", confidence: high, evidence_note: "TREC tracks have long served as public IR evaluation benchmarks derived from search tasks."}
+  - {id: REL-048, entity_a: ENT-dense-retrieval, relation: uses, entity_b: ENT-ann-index, division: "16", confidence: high, evidence_note: "Dense retrieval at scale relies on ANN indexes (HNSW, IVF, FAISS) over embeddings."}
+  - {id: REL-049, entity_a: ENT-dense-retrieval, relation: uses, entity_b: ENT-embedding, division: "16", confidence: high, evidence_note: "Dense retrievers encode queries/documents into embedding vectors."}
+  - {id: REL-050, entity_a: ENT-trec, relation: uses, entity_b: ENT-ndcg, division: "16", confidence: high, evidence_note: "NDCG is a standard metric reported in TREC-style ranked-retrieval evaluations."}
+  - {id: REL-051, entity_a: ENT-conversational-search, relation: uses, entity_b: ENT-llm, division: "16", confidence: high, evidence_note: "Modern conversational search is built on LLMs with retrieval/tool grounding."}
+  - {id: REL-052, entity_a: ENT-conversational-search, relation: contrasts_with, entity_b: ENT-search-engine, division: "16", confidence: medium, evidence_note: "Conversational search emphasizes dialogue and synthesized answers vs. ranked result lists; complementary rather than strictly opposed."}
+
+  # ----- Knowledge representation / semantic web -----
+  - {id: REL-053, entity_a: ENT-rdf, relation: part_of, entity_b: ENT-linked-open-data, division: "15", confidence: high, evidence_note: "LOD publishes data as RDF triples following linked-data principles."}
+  - {id: REL-054, entity_a: ENT-rdfs, relation: based_on, entity_b: ENT-rdf, division: "15", confidence: high, evidence_note: "RDFS is an RDF vocabulary for describing classes and properties."}
+  - {id: REL-055, entity_a: ENT-owl, relation: based_on, entity_b: ENT-rdfs, division: "15", confidence: high, evidence_note: "OWL 2 extends RDFS with description-logic constructs."}
+  - {id: REL-056, entity_a: ENT-owl, relation: based_on, entity_b: ENT-rdf, division: "15", confidence: high, evidence_note: "OWL ontologies are serialized as RDF graphs."}
+  - {id: REL-057, entity_a: ENT-sparql, relation: queries, entity_b: ENT-rdf, division: "15", confidence: high, evidence_note: "SPARQL queries RDF graph data."}
+  - {id: REL-058, entity_a: ENT-knowledge-graph, relation: uses, entity_b: ENT-rdf, division: "09", confidence: high, evidence_note: "W3C-style knowledge graphs are commonly represented as RDF graphs; property-graph KGs are an alternative model."}
+  - {id: REL-059, entity_a: ENT-knowledge-graph, relation: uses, entity_b: ENT-owl, division: "09", confidence: high, evidence_note: "OWL ontologies provide schema/semantics for many enterprise and public KGs."}
+  - {id: REL-060, entity_a: ENT-ontology, relation: based_on, entity_b: ENT-description-logic, division: "09", confidence: high, evidence_note: "OWL (and many ontologies) are grounded in description logics for decidable reasoning."}
+  - {id: REL-061, entity_a: ENT-dublin-core, relation: part_of, entity_b: ENT-controlled-vocabulary, division: "15", confidence: medium, evidence_note: "Dublin Core element set is a controlled vocabulary of metadata terms; broader relation is 'instantiates'."}
+  - {id: REL-062, entity_a: ENT-marc, relation: contrasts_with, entity_b: ENT-dublin-core, division: "15", confidence: high, evidence_note: "MARC is a rich, library-specific cataloging format; Dublin Core is a simple cross-domain 15-element set."}
+  - {id: REL-063, entity_a: ENT-rda, relation: based_on, entity_b: ENT-frbr, division: "15", confidence: high, evidence_note: "RDA implements FRBR's Work/Expression/Manifestation/Item model."}
+  - {id: REL-064, entity_a: ENT-skos, relation: based_on, entity_b: ENT-rdf, division: "15", confidence: high, evidence_note: "SKOS represents KOS (thesauri/taxonomies) as RDF."}
+  - {id: REL-065, entity_a: ENT-schema-org, relation: based_on, entity_b: ENT-rdf, division: "15", confidence: medium, evidence_note: "schema.org has an RDFa/OWL-compatible vocabulary; primarily deployed as microdata/JSON-LD for search."}
+
+  # ----- Datasets / institutions -----
+  - {id: REL-066, entity_a: ENT-image-classification, relation: evaluated_by, entity_b: ENT-imagenet, division: "08", confidence: high, evidence_note: "ImageNet (ILSVRC) is the canonical benchmark for image classification."}
+  - {id: REL-067, entity_a: ENT-resnet, relation: evaluated_by, entity_b: ENT-imagenet, division: "08", confidence: high, evidence_note: "ResNet won ILSVRC 2015 on ImageNet."}
+  - {id: REL-068, entity_a: ENT-imagenet, relation: based_on, entity_b: ENT-wikipedia, division: "08", confidence: high, evidence_note: "ImageNet synsets/labels derive from the WordNet hierarchy linked to Wikipedia."}
+  - {id: REL-069, entity_a: ENT-wikidata, relation: based_on, entity_b: ENT-rdf, division: "18", confidence: high, evidence_note: "Wikidata is stored and exchanged as RDF; it is a flagship LOD dataset."}
+  - {id: REL-070, entity_a: ENT-wikidata, relation: developed_by, entity_b: ENT-wikipedia, division: "18", confidence: high, evidence_note: "Wikidata is a Wikimedia Foundation project, sibling to Wikipedia."}
+  - {id: REL-071, entity_a: ENT-openai, relation: competes_with, entity_b: ENT-deepmind, division: "24", confidence: medium, evidence_note: "OpenAI and DeepMind are major competing AI research labs; competition framing is journalistic shorthand — both publish openly. Marked contested/interpretive."}
+  - {id: REL-072, entity_a: ENT-mmlu, relation: part_of, entity_b: ENT-model-evaluation, division: "21", confidence: high, evidence_note: "MMLU is one benchmark within the broader model-evaluation practice for LLMs."}
+  - {id: REL-073, entity_a: ENT-bert, relation: evaluated_by, entity_b: ENT-glue, division: "21", confidence: high, evidence_note: "GLUE was a standard benchmark for evaluating BERT-era models."}
+  - {id: REL-074, entity_a: ENT-llm, relation: evaluated_by, entity_b: ENT-mmlu, division: "21", confidence: high, evidence_note: "MMLU is widely reported for LLM evaluation; subject to contamination and saturation concerns."}
+  - {id: REL-075, entity_a: ENT-llm, relation: evaluated_by, entity_b: ENT-red-teaming, division: "21", confidence: high, evidence_note: "Frontier LLMs undergo red-teaming before deployment (OpenAI, Anthropic, DeepMind practices)."}
+  - {id: REL-076, entity_a: ENT-deepmind, relation: developed_by, entity_b: ENT-google, division: "10", confidence: high, evidence_note: "DeepMind became Google DeepMind after Alphabet's 2014 acquisition."}
+
+  # ----- Applied AI -----
+  - {id: REL-077, entity_a: ENT-recommendation-system, relation: uses, entity_b: ENT-embedding, division: "23", confidence: high, evidence_note: "Modern recommenders use learned embeddings for users/items (two-tower models)."}
+  - {id: REL-078, entity_a: ENT-recommendation-system, relation: uses, entity_b: ENT-pagerank, division: "23", confidence: medium, evidence_note: "Graph-based recommenders draw on PageRank-style link analysis; direct usage varies."}
+  - {id: REL-079, entity_a: ENT-fraud-detection, relation: uses, entity_b: ENT-anomaly-detection, division: "23", confidence: high, evidence_note: "Production fraud systems combine rules, anomaly detection, and supervised models."}
+  - {id: REL-080, entity_a: ENT-fraud-detection, relation: uses, entity_b: ENT-gnn, division: "23", confidence: high, evidence_note: "Graph neural networks are used for fraud rings and collusion detection in financial networks."}
+  - {id: REL-081, entity_a: ENT-predictive-maintenance, relation: uses, entity_b: ENT-anomaly-detection, division: "23", confidence: high, evidence_note: "PdM relies on sensor time-series anomaly detection and remaining-useful-life estimation; anomaly detection is a registered entity (ENT-anomaly-detection)."}
+  - {id: REL-082, entity_a: ENT-medical-imaging-ai, relation: uses, entity_b: ENT-cnn, division: "23", confidence: high, evidence_note: "Medical imaging models are predominantly CNN/transformer architectures."}
+  - {id: REL-083, entity_a: ENT-content-moderation, relation: uses, entity_b: ENT-llm, division: "23", confidence: high, evidence_note: "LLMs increasingly used for nuanced moderation judgments alongside dedicated classifiers."}
+  - {id: REL-084, entity_a: ENT-content-moderation, relation: associated_with, entity_b: ENT-algorithmic-fairness, division: "22", confidence: high, evidence_note: "Moderation systems show documented disparities across languages/dialects and protected groups."}
+  - {id: REL-085, entity_a: ENT-autonomous-vehicle, relation: uses, entity_b: ENT-world-model, division: "23", confidence: medium, evidence_note: "AV stacks use learned prediction/world models for planning; exact architecture varies by vendor."}
+
+  # ----- Governance / ethics -----
+  - {id: REL-086, entity_a: ENT-eu-ai-act, relation: regulates, entity_b: ENT-llm, division: "22", confidence: high, evidence_note: "EU AI Act imposes obligations on GPAI models (transparency, systemic-risk duties) from 2025."}
+  - {id: REL-087, entity_a: ENT-gdpr, relation: regulates, entity_b: ENT-personal-data, division: "22", confidence: high, evidence_note: "GDPR governs processing of personal data, including in AI training pipelines."}
+  - {id: REL-088, entity_a: ENT-nist-ai-rmf, relation: supports, entity_b: ENT-ai-governance, division: "22", confidence: high, evidence_note: "NIST AI RMF provides functions (Govern/Map/Measure/Manage) for organizational AI risk management."}
+  - {id: REL-089, entity_a: ENT-algorithmic-fairness, relation: part_of, entity_b: ENT-ai-governance, division: "22", confidence: high, evidence_note: "Fairness assessment is a component of AI governance and impact assessment."}
+  - {id: REL-090, entity_a: ENT-agi-debate, relation: associated_with, entity_b: ENT-llm, division: "24", confidence: medium, evidence_note: "LLM capabilities are central evidence in AGI-timeline debates; interpretation contested."}
+
+  # ----- Infra / ML engineering -----
+  - {id: REL-091, entity_a: ENT-mlops, relation: applied_to, entity_b: ENT-llm, division: "20", confidence: high, evidence_note: "LLMOps extends MLOps practices to large-model lifecycle (prompt/version/eval management)."}
+  - {id: REL-092, entity_a: ENT-inference-optimization, relation: applied_to, entity_b: ENT-llm, division: "20", confidence: high, evidence_note: "Quantization/distillation/speculative decoding target LLM serving costs."}
+  - {id: REL-093, entity_a: ENT-gpu-cluster, relation: required_by, entity_b: ENT-llm, division: "20", confidence: high, evidence_note: "Frontier LLM training requires large GPU/accelerator clusters."}
+  - {id: REL-094, entity_a: ENT-vector-database, relation: part_of, entity_b: ENT-mlops, division: "17", confidence: low, evidence_note: "Vector DBs are infrastructure components managed under MLOps/data engineering; 'part_of' loose. Low confidence."}
+
+  # ----- IR foundations ties -----
+  - {id: REL-095, entity_a: ENT-entropy-shannon, relation: part_of, entity_b: ENT-information-theory, division: "14", confidence: high, evidence_note: "Shannon entropy is the foundational quantity of classical information theory."}
+  - {id: REL-096, entity_a: ENT-algorithmic-information, relation: contrasts_with, entity_b: ENT-entropy-shannon, division: "14", confidence: high, evidence_note: "Algorithmic (Kolmogorov) information assigns complexity to individual objects vs. Shannon's probabilistic ensembles."}
+  - {id: REL-097, entity_a: ENT-bayesian-inference, relation: used_by, entity_b: ENT-information-retrieval, division: "16", confidence: high, evidence_note: "Probabilistic retrieval models (BM25 lineage) are grounded in Bayesian/probabilistic IR theory."}
+  - {id: REL-098, entity_a: ENT-markov-chain, relation: used_by, entity_b: ENT-pagerank, division: "16", confidence: high, evidence_note: "PageRank models web surfing as a Markov chain over pages."}
+  - {id: REL-099, entity_a: ENT-reinforcement-learning, relation: used_by, entity_b: ENT-rlhf, division: "06", confidence: high, evidence_note: "RLHF applies RL (policy optimization) to human preference reward models."}
+  - {id: REL-100, entity_a: ENT-cnn, relation: used_by, entity_b: ENT-gnn, division: "05", confidence: low, evidence_note: "GNNs generalize convolution to graphs; loosely 'used_by'. Low confidence — relation is conceptual extension."}

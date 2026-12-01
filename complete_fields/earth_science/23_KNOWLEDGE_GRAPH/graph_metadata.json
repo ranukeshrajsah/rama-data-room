@@ -1,0 +1,78 @@
+{
+  "graph_name": "Earth Sciences Knowledge Graph",
+  "version": "1.1.0",
+  "date": "2026-11-25",
+  "authoring_agent": "AG-TP8",
+  "entity_count": 1959,
+  "relationship_count": 2843,
+  "entity_types": {
+    "discipline": 41,
+    "concept": 568,
+    "hazard": 46,
+    "mineral": 124,
+    "rock": 75,
+    "element": 76,
+    "isotope": 37,
+    "process": 130,
+    "location": 147,
+    "instrument": 59,
+    "equation": 34,
+    "model": 32,
+    "theory": 13,
+    "period": 116,
+    "formation": 210,
+    "aquifer": 20,
+    "climate_index": 12,
+    "soil_order": 40,
+    "scientist": 57,
+    "method": 42,
+    "plate": 18,
+    "glacier": 16,
+    "ocean_current": 16,
+    "volcano": 10,
+    "dataset": 20
+  },
+  "predicates": {
+    "COMPOSED_OF": 501,
+    "FORMED_BY": 398,
+    "OCCURS_IN": 320,
+    "DERIVED_FROM": 12,
+    "TRANSFORMS_INTO": 18,
+    "EVIDENCED_BY": 16,
+    "EXPLAINS": 43,
+    "PRECEDES": 137,
+    "INTERACTS_WITH": 1,
+    "REQUIRES": 55,
+    "ASSOCIATED_WITH": 200,
+    "CAUSED_BY": 58,
+    "MEASURED_BY": 152,
+    "MODELED_BY": 19,
+    "INFLUENCES": 225,
+    "AFFECTS": 48,
+    "PART_OF": 336,
+    "APPLIED_IN": 289,
+    "FOLLOWS": 1,
+    "IS_A": 14
+  },
+  "entity_confidence": {
+    "high": 1941,
+    "medium": 18
+  },
+  "entity_verification_status": {
+    "established": 1945,
+    "accepted": 8,
+    "debated": 5,
+    "unverified": 1
+  },
+  "relationship_confidence": {
+    "high": 2019,
+    "medium": 783,
+    "low": 41
+  },
+  "files": [
+    "entities.jsonl",
+    "relationships.jsonl",
+    "ontology.json",
+    "graph_metadata.json"
+  ]
+}

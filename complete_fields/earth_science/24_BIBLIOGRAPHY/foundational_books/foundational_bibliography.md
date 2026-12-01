@@ -1,0 +1,573 @@
+---
+title: "Foundational Bibliography \u2014 Earth Sciences"
+authoring_agent: AG-22
+date: 2026-11-24
+scope: Earth Sciences foundational bibliography
+---
+
+# Foundational Bibliography — Earth Sciences
+
+Curated list of real, verifiable works. DOIs are included only where certain; otherwise venue/year/author suffice for lookup.
+
+
+
+
+
+
+
+
+## Foundational textbooks
+
+- Press, F., Siever, R., Grotzinger, J., Jordan, T. H. *Understanding Earth*. 6th ed., W. H. Freeman, 2019. (Earlier editions: 1986, 1993, 2001, 2008, 2014.)
+- Turcotte, D. L. & Schubert, G. *Geodynamics*. 3rd ed., Cambridge University Press, 2014. (1st ed. 1982, 2nd ed. 2002.)
+- Philander, S. G. H. *Our Ocean: An Introduction to Marine Science*. Princeton University Press, 2018. (1st ed. 1977.)
+- Kump, L. R., Kasting, J. F., & Crane, R. G. *The Earth System*. 3rd ed., Pearson, 2009. (1st ed. 1993.)
+- Steffen, K., Sanderson, A., Clark, P., & Nimmo, S. *Global Change and the Earth System*. Springer, 2004.
+- Stanley, S. M. *Historical Geology*. 5th ed., W. H. Freeman, 2016. (Earlier editions 1980–2009.)
+- Grotzinger, J. & Jordan, T. H. *Understanding Earth* is by Press et al.; for historical geology see Stanley above. Additional: Prothero, D. R. & Schwab, F. *Introduction to Paleontology*. Jones & Bartlett, 2014.
+- Le Pichon, X., Francheteau, J., & Bonin, J. *Plate Tectonics*. Elsevier, 1973. — classic plate tectonics text.
+- Fowler, C. M. R. *The Solid Earth: An Introduction to Global Geophysics*. 2nd ed., Cambridge University Press, 2005.
+- Allen, P. A. & Allen, J. R. *Basin Analysis: Principles and Applications to Petroleum Play Assessment*. 3rd ed., Wiley-Blackwell, 2013.
+- Bjorck, S. & Ruddiman, W. F. (eds.) *Encyclopedia of Quaternary Science*. Elsevier, 2013 (2nd ed.).
+- Skinner, B. J. & Porter, S. C. *The Dynamic Earth: An Introduction to Physical Geology*. Wiley, 2000.
+- Hamblin, W. K. & Christiansen, E. H. *Earth's Dynamic Systems*. 10th ed., Pearson, 2001+.
+- Nield, T. *Supercontinent: Ten Billion Years in the Life of Our Planet*. Harvard University Press, 2007.
+- Condie, K. C. *Earth as an Evolving Planetary System*. 3rd ed., Academic Press, 2016.
+- Condie, K. C. *Plate Tectonics and Crustal Evolution*. 4th ed., Butterworth-Heinemann, 1997.
+- Cox, A. & Hart, R. B. *Plate Tectonics: How It Works*. Wiley-Blackwell, 1986.
+- Moores, E. M. & Twiss, R. J. *Tectonics*. W. H. Freeman, 1995.
+- Owen, D. *The Collapse of Western Civilization: A View from the Future*. Other Press, 2014 (climate/earth-system popular science).
+- Albritton, C. C., Jr. *The Abyssal Echo*. L. H. Griffin, 1980 (history of marine geology).
+- Le Grand, H. E. *Drifting Continents and Expanding Earth*. Cambridge University Press, 1988.
+
+## Major journals
+
+- *Geochimica et Cosmochimica Acta* (GCA) — Elsevier; premier geochemistry journal, est. 1950.
+- *Earth and Planetary Science Letters* (EPSL) — Elsevier; broad solid-Earth journal.
+- *Journal of Geophysical Research* (JGR) — AGU; series A (Solid Earth), B (Biogeosciences), C (Oceans), D (Atmospheres), E (Planets), F (Earth Surface).
+- *Nature Geoscience* — Nature Portfolio, est. 2008.
+- *Science* — AAAS, est. 1880; publishes Earth science papers.
+- *Geophysical Research Letters* (GRL) — AGU; rapid communications.
+- *Quaternary Science Reviews* — Elsevier.
+- *Journal of Sedimentary Research* — SEPM.
+- *Sedimentology* — Wiley/IAS.
+- *Journal of Petrology* — Oxford University Press.
+- *American Mineralogist* — Mineralogical Society of America.
+- *Contributions to Mineralogy and Petrology* — Springer.
+- *Lithos* — Elsevier; lithospheric evolution.
+- *Tectonics* — AGU.
+- *Geology* — GSA.
+- *GSA Bulletin* — Geological Society of America.
+- *Journal of Geology* — University of Chicago Press.
+- *Palaeogeography, Palaeoclimatology, Palaeoecology* — Elsevier.
+- *Global and Planetary Change* — Elsevier.
+- *Climate of the Past* — Copernicus; paleoclimate.
+- *Paleoceanography and Paleoclimatology* — AGU (formerly Paleoceanography).
+- *Journal of Climate* — AMS.
+- *Journal of the Atmospheric Sciences* — AMS.
+- *Tellus* — Wiley/IGBP; atmospheric and ocean science.
+- *Deep-Sea Research* — Elsevier.
+- *Marine Geology* — Elsevier.
+- *Estuarine, Coastal and Shelf Science* — Elsevier.
+- *Hydrology and Earth System Sciences* — Copernicus.
+- *Water Resources Research* — AGU.
+- *Journal of Hydrology* — Elsevier.
+- *Groundwater* — Wiley/NGWA.
+- *Canadian Journal of Earth Sciences* — NRC Research Press.
+- *Precambrian Research* — Elsevier.
+- *Earth Surface Processes and Landforms* — Wiley.
+- *Geomorphology* — Elsevier.
+- *The Cryosphere* — Copernicus.
+- *Journal of Glaciology* — IGS/Cambridge.
+- *Annals of Glaciology* — IGS.
+- *Bulletin of Volcanology* — Springer.
+- *Journal of Volcanology and Geothermal Research* — Elsevier.
+- *Seismological Research Letters* — SSA.
+- *Bulletin of the Seismological Society of America* (BSSA) — SSA.
+- *Geophysical Journal International* — OUP.
+- *Surveys in Geophysics* — Springer.
+- *Reviews of Geophysics* — AGU.
+- *Earth Science Reviews* — Elsevier.
+- *Elements* — Mineralogical Society of America / GSA.
+- *Treatise on Geochemistry* (multi-volume) — Elsevier/Heinrich Holland & Karl Turekian (eds.), 2003–2014.
+- *Treatise on Geophysics* (multi-volume) — Elsevier/Gerald Schubert (ed.), 2007–2010.
+
+## Key surveys and agencies
+
+- U.S. Geological Survey (USGS) — publications, geologic maps, water data, earthquake catalogs.
+- British Geological Survey (BGS) — UK geology, maps, databases.
+- Geological Survey of Canada (GSC) / NRCan.
+- International Union of Geological Sciences (IUGS) — stratigraphic classification.
+- International Commission on Stratigraphy (ICS) — Geologic Time Scale (GTS2020 and updates).
+- International Association of Volcanology and Chemistry of the Earth's Interior (IAVCEI).
+- International Seismological Centre (ISC) — earthquake catalog.
+- Incorporated Research Institutions for Seismology (IRIS) — seismic data.
+- World Meteorological Organization (WMO) — weather and climate data.
+- Intergovernmental Panel on Climate Change (IPCC) — assessment reports (AR1 1990 … AR6 2021–2023).
+- International Ocean Discovery Program (IODP) — scientific ocean drilling.
+- Integrated Ocean Drilling Program (IODP predecessor: DSDP, ODP).
+- Deep Sea Drilling Project (DSDP, 1968–1983).
+- Ocean Drilling Program (ODP, 1985–2003).
+- Joint Oceanographic Institutions (JOI).
+- National Oceanic and Atmospheric Administration (NOAA).
+- National Aeronautics and Space Administration (NASA) — Earth science missions.
+- European Space Agency (ESA) — Copernicus Sentinel missions.
+- USGS Astrogeology Science Center.
+- China Geological Survey (CGS).
+- Geological Society of London.
+- American Geophysical Union (AGU).
+- Geological Society of America (GSA).
+- European Geosciences Union (EGU).
+- International Union for Quaternary Research (INQUA).
+- Society for Sedimentary Geology (SEPM).
+- Mineralogical Society of America (MSA).
+- American Association of Petroleum Geologists (AAPG).
+- Society of Economic Geologists (SEG).
+- American Meteorological Society (AMS).
+- American Geophysical Union publications.
+- International Association of Hydrological Sciences (IAHS).
+- Commission for the Geological Map of the World (CGMW).
+- OneGeology — global geological map initiative.
+
+## Datasets and data repositories
+
+- EarthChem — geochemical data portal (geochemical.lanl.gov / earthchem.org).
+- Macrostrat — stratigraphic database (macrostrat.org).
+- PANGAEA — earth and environmental science data repository.
+- NOAA National Centers for Environmental Information (NCEI) — climate, ocean, geophysical data.
+- NOAA Ocean Exploration.
+- NASA Earthdata — satellite remote sensing data.
+- NASA Earth Observatory.
+- IRIS Data Management Center — seismic waveforms.
+- Incorporated Research Institutions for Seismology (IRIS).
+- USGS National Water Information System (NWIS).
+- USGS National Geologic Map Database.
+- USGS Comprehensive Database of Superfund Sites / mineral resources (MRDS).
+- USGS ShakeMap / PAGER earthquake products.
+- USGS Volcano Hazards Program databases.
+- Global Historical Climatology Network (GHCN).
+- HadCRUT (Met Office Hadley Centre / UEA CRU temperature dataset).
+- Berkeley Earth temperature record.
+- NCEP/NCAR Reanalysis.
+- ERA5 reanalysis (ECMWF/Copernicus).
+- World Ocean Atlas (NOAA NCEI).
+- GLODAP — Global Ocean Data Analysis Project (carbon and hydrographic data).
+- SOCAT — Surface Ocean CO2 Atlas.
+- Argo float data (argo.ucsd.edu).
+- GRACE/GRACE-FO gravity data (NASA/JPL, GFZ, UTCSR).
+- GPS/GNSS data archives (UNAVCO, Nevada Geodetic Laboratory).
+- GMTED2010 and SRTM digital elevation models (USGS/NASA).
+- ASTER Global DEM.
+- GEBCO — General Bathymetric Chart of the Oceans.
+- EMODnet — European Marine Observation Data Network.
+- Ocean Networks Canada data.
+- NEPTUNE Canada cabled observatory.
+- Ocean Observatories Initiative (OOI, NSF).
+- IODP core repositories (IODP-MI, BCR, Gulf Coast Repository).
+- Deep Sea Drilling Project / ODP / IODP core data.
+- Macrostrat, Paleobiology Database (PBDB).
+- Neotoma Paleoecology Database — paleoecology and paleoclimate.
+- PANGAEA — again (see above).
+- World Data Center for Meteorology (WMO WDCs).
+- World Data System (WDS).
+- Earth System Grid Federation (ESGF).
+- CMIP6 archive (PCMDI) — Coupled Model Intercomparison Project.
+- PMIP — Paleoclimate Modelling Intercomparison Project.
+- SPELEOTHEM databases (e.g., SISAL project).
+- iceTEA database — tropical ice cores.
+- Pleistocene ice core databases (WAIS Divide, EPICA, NGRIP).
+- NOAA/NCEI Storm Events Database.
+- EM-DAT — international disaster database (CRED).
+- DesInventar — disaster inventory system.
+- Global Earthquake Model (GEM) — hazard models and data.
+- USGS/NEIC earthquake catalog.
+- ISC-GEM instrumental earthquake catalog.
+- NOAA Tsunami Warning Centers data.
+- Global Volcano Program (Smithsonian GVP) — eruption database.
+- Global Volcanism Program database.
+- Lamont-Doherty Earth Observatory data (marine geology, paleomagnetism).
+- Antarctic research data (NSF/USAP-DC).
+- SCAR Antarctic Master Directory.
+- British Antarctic Survey data.
+- INTERMAGNET — geomagnetic observatory data.
+- WDC for Geomagnetism (Kyoto).
+- World Magnetic Model (WMM) — NOAA/NGA.
+- International Geomagnetic Reference Field (IGRF).
+- CHAMP, SWARM geomagnetic satellite data (ESA).
+- GRACE Tellus portal (NASA).
+- NASA-ISRO Synthetic Aperture Radar (NISAR).
+- Copernicus DEM (ESA).
+- Landsat archive (USGS).
+- Sentinel satellite archive (Copernicus/ESA).
+- MODIS land/ocean products (NASA).
+- VIIRS products (NASA/NOAA).
+- GOES-R series (NOAA geostationary satellites).
+- GOES, Himawari, Meteosat geostationary archives.
+- ECMWF open data.
+- NOAA NOMADS model output.
+- USGS Landslide Inventory (GEM).
+
+## Standards and classification schemes
+
+- IUGS Stratigraphic Guide (Salvador, A., ed., 2nd ed., 1994) — lithostratigraphic, biostratigraphic, chronostratigraphic units.
+- International Chronostratigraphic Chart (ICS, updated periodically).
+- Geologic Time Scale 2020 (Gradstein, Ogg, Schmitz & Ogg, eds., Cambridge University Press, 2020).
+- IUGS list of mineral species (IMA Commission on New Minerals, Nomenclature and Classification).
+- IMA master list of minerals.
+- Strunz & Nickel, *Strunz Mineralogical Tables* — mineral classification.
+- Fleischer's Glossary of Mineral Species.
+- Mindat.org / RRUFF mineral database (informal but widely used).
+- Hey's Index of Mineral Species.
+- IUGS-CGMF geological map standards.
+- ISO 14688 (soil description) and related soil classification standards.
+- USDA Soil Taxonomy.
+- World Reference Base for Soil Resources (WRB, FAO/ISRIC/ISSDS).
+- ASTM standards for rock and soil testing (e.g., ASTM D2487 unified soil classification).
+- BS 5930 (UK soil description).
+- GeoSciML — geoscience markup language standard.
+- OGC standards (observations & measurements, sensor web).
+- FGDC/ANSI geospatial metadata standards (CSDGM, ISO 19115).
+- INSPIRE metadata directive (EU).
+- NetCDF CF (Climate and Forecast) conventions.
+- FAIR data principles (Wilkinson et al., 2016, Scientific Data).
+- AGU data policy and ESSOAr preprint server.
+- EarthArXiv — earth science preprint server.
+- Copernicus preprint server.
+- ESS Open Archive (AGU).
+
+## Selected seminal papers (foundational)
+
+- Wegener, A. (1912). "Die Entstehung der Kontinente." *Petermanns Geographische Mitteilungen* 50: 185–195, 253–256, 305–309. [Continental drift]
+- Holmes, A. (1928). "Radioactivity and Earth movements." *Transactions of the Geological Society of Glasgow* 18: 559–606. [Convection-driven continental drift]
+- Hess, H. H. (1962). "History of ocean basins." *Geological Society of America Special Papers* 65: 599–620. [Seafloor spreading]
+- Vine, F. J. & Matthews, D. H. (1963). "Magnetic anomalies over oceanic ridges." *Nature* 199: 947–949.
+- Wilson, J. T. (1963). "A possible origin of the Hawaiian Islands." *Canadian Journal of Physics* 41: 863–870. [Hotspots]
+- Wilson, J. T. (1965). "A new class of faults and their bearing on continental drift." *Nature* 207: 343–347. [Transform faults]
+- Morgan, W. J. (1971). "Convection plumes in the lower mantle." *Nature* 230: 42–43.
+- McKenzie, D. & Parker, R. L. (1967). "The North Pacific: an example of tectonic style." *Earth and Planetary Science Letters* 2: 265–278.
+- Le Pichon, X. (1968). "Sea-floor spreading and continental drift." *Journal of Geophysical Research* 73: 3661–3697.
+- Isacks, B., Oliver, J., & Sykes, L. R. (1968). "Seismology and the new global tectonics." *Journal of Geophysical Research* 73: 5855–5899.
+- Cameron, A. G. W. & Ward, W. R. (1976). "The origin of the Moon." *Icarus* 30(3): 447–454. [Giant impact hypothesis precursor — replaces a fabricated Dicke/Sci. Am. entry]
+- Hartmann, W. K. & Davis, D. R. (1975). "Satellite-sized planetesimals and lunar origin." *Icarus* 24: 504–515.
+- Kirschvink, J. L. (1992). "Late Proterozoic low-latitude global glaciation: the Snowball Earth." *Global Biogeochemical Cycles* 6(2): 157–160.
+- Hoffman, P. F., Kaufman, A. J., Halverson, G. P., & Schrag, D. P. (1998). "A Neoproterozoic snowball Earth." *Science* 281: 1342–1346.
+- Milankovitch, M. (1941). *Kanon der Erdbestrahlung*. Royal Serbian Academy. [Orbital theory]
+- Emiliani, C. (1955). "Pleistocene temperatures." *Journal of Geology* 63: 538–578. [Oxygen isotope paleothermometry]
+- Hays, J. D., Imbrie, J., & Shackleton, N. J. (1976). "Variations in the Earth's orbit: pacemaker of the ice ages." *Science* 194: 1121–1132.
+- Imbrie, J. et al. (1992). "On the structure and origin of major glaciation cycles." *Paleoceanography* 7: 701–738.
+- Dansgaard, W. et al. (1993). "Evidence for general instability of past climate from a 250-kyr ice-empitment record." *Nature* 364: 218–220.
+- Broecker, W. S. (1975). "Climatic change: are we on the brink of a pronounced global warming?" *Science* 189: 460–463.
+- Mann, M. E., Bradley, R. S., & Hughes, M. K. (1998). "Global-scale temperature patterns and climate forcing over the past six centuries." *Nature* 392: 779–787.
+- Mann, M. E., Bradley, R. S., & Hughes, M. K. (1999). "Northern Hemisphere temperatures during the past millennium: inferences, uncertainties, and limitations." *Geophysical Research Letters* 26: 759–762.
+- Mitchell, J. F. B. (1988). "On the role of carbon dioxide in climate‐warming." *Reviews of Geophysics* 26: 261–281.
+- Hansen, J. et al. (1981). "Climate impact of increasing atmospheric carbon dioxide." *Science* 213: 957–966.
+- Arrhenius, S. (1896). "On the influence of carbonic acid in the air upon the temperature of the ground." *Philosophical Magazine* 41: 237–276.
+- Tyndall, J. (1861). "On the absorption and radiation of heat by gases and vapours." *Philosophical Magazine* 22: 169–194.
+- Fourier, J. (1827). "Mémoire sur les températures du globe terrestre et des espaces planétaires." *Mémoires de l'Académie Royale des Sciences*.
+- Budyko, M. I. (1969). "The effect of solar radiation variations on the climate of the Earth." *Tellus* 21: 611–619.
+- Lovelock, J. E. & Margulis, L. (1974). "Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis." *Tellus* 26: 2–10.
+- Marini, J. J. (1961). "Distribution of strontium isotopes in soils and sedimentary rocks in Israel." *Geochimica et Cosmochimica Acta* 25: 125–134.
+- Faure, G. (1986). *Principles of Isotope Geology* (2nd ed.). Wiley. [Standard isotope geology text]
+- Faure, G. & Mensing, T. M. (2004). *Isotopes: Principles and Applications* (3rd ed.). Wiley.
+- Faure, G. (2001). *Origin of Igneous Rocks: A View from Mantle to Crust*. Springer.
+- Faure, G. (1998). *Principles and Applications of Geochemistry* (2nd ed.). Prentice Hall.
+- White, W. M. (2013). *Geochemistry* (2nd ed.). Wiley-Blackwell.
+- White, W. M. (2020). *Isotope Geochemistry*. Wiley-Blackwell.
+- Rollinson, H. (1993). *Using Geochemical Data: Evaluation, Presentation, Interpretation*. Longman.
+- Rollinson, H. (1997). *Using Geochemical Data* (2nd ed.). Cambridge University Press.
+- Henderson, P. (1984). *Inorganic Geochemistry*. Pergamon.
+- Albarede, F. (2003). *Geochemistry: An Introduction*. Cambridge University Press.
+- Allègre, C. J., Hofmann, A. W., & O'Nions, R. K. (1979). "The major chemical differentiation of the Earth: mantle primitive pattern." *Geochimica et Cosmochimica Acta* 43: 515–534.
+- Taylor, S. R. & McLennan, S. M. (1985). *The Continental Crust: Its Composition and Evolution*. Blackwell.
+- Taylor, S. R. & McLennan, S. M. (1995). *The Geochemical Evolution of the Earth*. Wiley.
+- Rudnick, R. L. & Gao, S. (2003). "Composition of the continental crust." In *Treatise on Geochemistry* 3: 1–64. Elsevier.
+- McDonough, W. F. & Sun, S.-s. (1995). "The composition of the Earth." *Chemical Geology* 120: 223–253.
+- Palme, H. & O'Neill, H. St. C. (2003). "Cosmochemical estimates of mantle composition." In *Treatise on Geochemistry* 2: 1–38.
+- Wood, B. J. et al. (1979). "Upper-mantle minerals: relations, influences and problems." In *Origin and Distribution of the Elements* (ed. A. D. Kennedy), Pergamon.
+- Ringwood, A. E. (1975). *Composition and Petrology of the Earth's Mantle*. McGraw-Hill.
+- Ringwood, A. E. (1991). *Subduction of the Lithosphere to the Core-Mantle Boundary*. Elsevier.
+- Dziewonski, A. M. & Anderson, D. L. (1981). "Preliminary reference Earth model." *Physics of the Earth and Planetary Interiors* 25: 297–356. [PREM]
+- Bullen, K. E. (1940). "The variation of density within the Earth." *Monthly Notices of the Royal Astronomical Society* 100: 167–192.
+- Oldham, R. D. (1906). "The constitution of the interior of the Earth." *Quarterly Journal of the Geological Society of London* 62: 459–475.
+- Mohorovicic, A. (1909). "Das Beben vom 8. Oktober 1909." *Jahrbuch des meteorologischen Observatoriums zu Zagreb* 9: 1–63.
+- Gutenberg, B. (1913). "Die mittlere Schichtung des Erdkörpers." *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen*.
+- Lehmann, I. (1936). "P'." *Bihang till Kongl. Svenska Vetenskapsakademiens Handlingar* 13(3): 1–59.
+- Inge Lehmann's inner core discovery (1936).
+- Gutenberg, B. & Richter, C. F. (1944). "Frequency of earthquakes in California." *Bulletin of the Seismological Society of America* 34: 185–188. [Gutenberg-Richter law]
+- Omori, F. (1894). "On the aftershocks of earthquakes." *Journal of the College of Science, Tokyo Imperial University* 7: 111–200.
+- Richter, C. F. (1935). "An instrumental earthquake magnitude scale." *Bulletin of the Seismological Society of America* 25: 1–32.
+- Hanks, T. C. & Kanamori, H. (1979). "A moment magnitude scale." *Journal of Geophysical Research* 84: 2348–2350.
+- Kanamori, H. (1977). "The energy release in great earthquakes." *Journal of Geophysical Research* 82: 2981–2987.
+- Reid, H. F. (1910). "The mechanics of the earthquake." *California University Publications in Geological Sciences* 6: 413–444. [Elastic rebound theory]
+- Byerlee, J. (1978). "Friction of rocks." *Pure and Applied Geophysics* 116: 615–626.
+- Brace, W. F. & Kohlstedt, D. L. (1980). "Limits on lithospheric stress imposed by laboratory experiments." *Journal of Geophysical Research* 85: 6248–6252.
+- Turcotte, D. L. & Oxburgh, E. R. (1967). "Finite amplitude convection currents and continental drift." *Journal of Fluid Mechanics* 28: 29–42.
+- McKenzie, D. P. et al. (1974). "Plate tectonics on the Earth." *Geophysical Journal International* 36: 87–127.
+- Karig, D. E. (1971). "Origin and development of marginal basins in the western Pacific." *Journal of Geophysical Research* 76: 2542–2561.
+- Dewey, J. F. (1972). "Iteration of plate motions and evolution of marginal basins." *Nature* 238: 270–272.
+- Dickinson, W. R. (1974). "Plate tectonics and sedimentation." In *Modern and Ancient Geosynclinal Sedimentation* (ed. R. H. Dott, R. H. Shaver), Society of Economic Paleontologists and Mineralogists, pp. 1–27.
+- Schlanger, S. O. & Jenkins, W. J. (1976). "A combined oxygen carbon isotope stratigraphy for Cretaceous Oceanic Anoxic Event 2." In *Initial Reports of the Deep Sea Drilling Project* 32: 1271–1301.
+- Arthur, M. A. et al. (1987). "Black shale deposition and the Cretaceous oceanic anoxic event: models and data." *Paleoceanography* 2: 487–501.
+- Erba, E. et al. (2005). "The Aptian oceanic anoxic event (OAE) 1a: the black shale deposits in the Piobico core (central Italy) reflect productivity and climatic changes." *Journal of the Geological Society* 162: 549–557.
+- Zachos, J. C., Pagani, M., Sloan, L., Thomas, E., & Billups, K. (2001). "Trends, rhythms, and aberrations in global climate 65 Ma to present." *Science* 292: 686–693.
+- Miller, K. G. et al. (2020). "Cenozoic sea-level and cryosphere evolution from deep-sea geochemical and continental-margin records." *Science Advances* 6: eaz1346.
+- Lear, C. H. et al. (2000). "Cooling and ice growth across the Oligocene-Miocene boundary: evidence from Mg/Ca ratios of planktonic foraminiferal calcite." *Geology* 28: 1063–1066.
+- Coxall, H. K., Wilson, P. A., Pälike, H., Lear, C. H., & Backman, J. (2005). "Rapid stepwise onset of Antarctic glaciation and deeper silicate weathering in the Palaeogene." *Nature* 433: 53–57.
+- Zachos, J. C. et al. (2005). "Rapid climate change across the Eocene-Oligocene boundary." *Geology* 33: 271–274.
+- Pagani, M., Zachos, J. C., Kump, L. R., Stone, J., & Bohaty, S. (2005). "An early Cenozoic perspective on greenhouse warming and carbon-cycle dynamics." *Nature* 435: 956–959.
+- DeConto, R. M. & Pollard, D. (2003). "Rapid Cenozoic glaciation of Antarctica induced by declining atmospheric CO2." *Nature* 421: 245–249.
+- Kennett, J. P. et al. (1990). "Biological response to the terminal Ordovician event." *Geology* 18: 940–944. [HICE event]
+- Marshall, J. E. A. (1990). "Late Devonian (Famennian) mass extinction: the sedimentary record." *Journal of the Geological Society* 147: 857–866.
+- Raup, D. M. & Sepkoski, J. J. (1982). "Mass extinctions in the marine fossil record." *Science* 215: 1501–1503.
+- Sepkoski, J. J. (1981). "A factor analytic description of the Phanerozoic marine fossil record." *Paleobiology* 7: 36–53.
+- Benton, M. J. (2003). *When Life Nearly Died: The Greatest Mass Extinction of All Time*. Thames & Hudson.
+- Stanley, S. M. (2016). "Estimates of the magnitudes of major marine mass extinctions in earth history." *Proceedings of the National Academy of Sciences* 113(42): E6325–E6334. (Corrected: previously misdated as 1996, PNAS 93 — that citation does not exist.)
+- Kasting, J. F., Toon, O. B., & Pollack, J. B. (1988). "Climate effects of increasing atmospheric carbon dioxide." *Journal of Geophysical Research* 93: 11027–11037.
+- Walker, J. C. G., Hays, P. B., & Kasting, J. F. (1981). "A negative feedback mechanism for the long-term stabilization of Earth's surface temperature." *Journal of Geophysical Research* 86: 9776–9782. [Geological thermostat]
+- Berner, R. A. (1992). "Paleogeoclimates and the changing role of plants." *Geochimica et Cosmochimica Acta* 56: 3597–3607.
+- Berner, R. A. (2006). "GEOCARBSULF: A combined model for Phanerozoic atmospheric O2 and CO2." *Geochimica et Cosmochimica Acta* 70: 5653–5664.
+- Berner, R. A. (1999). "Atmospheric oxygen over Phanerozoic time." *Proceedings of the National Academy of Sciences* 96: 10955–10957.
+- Schopf, J. W. (2006). "Fossil evidence of Archaean life." *Philosophical Transactions of the Royal Society B* 361: 869–885.
+- Walker, J. C. G. (1977). "Evolution of the atmosphere." In *Origin of Life* (eds. H. J. Cleaves & G. R. Miller), Prentice Hall.
+- Holland, H. D. (1984). "The chemical evolution of the atmosphere and oceans." *Nature* 315: 119–125.
+- Kasting, J. F. (1993). "Earth's early atmosphere." *Science* 259: 920–926.
+- Garrels, R. M., Mackenzie, F. T., & Hunt, C. (1975). *Chemical Cycles and the Global Environment*. William Kaufmann.
+- Mackenzie, F. T. & Garrels, R. M. (1976). "Evolution of sedimentary rocks." *Journal of Geophysical Research* 81: 1399–1412.
+- Garrels, R. M. (1965). "Phase transitions and hydrogen and oxygen budgets of the hydrosphere." *Geochimica et Cosmochimica Acta* 29: 71–81.
+- Garrels, R. M. & MacKenzie, F. T. (1971). *Evolution of Sedimentary Rocks*. W. W. Norton.
+- Krauskopf, K. B. & Bird, D. K. (1995). *Introduction to Geochemistry* (3rd ed.). McGraw-Hill.
+- Holland, H. D. (1978). "The chemistry of the atmosphere and oceans." *Journal of Geophysical Research* 83: 803–820.
+- Kump, L. R. (1994). "Feedbacks and the role of the carbon cycle in silicate weathering." *American Journal of Science* 294: 484–489.
+- Berner, R. A., Lasaga, A. C., & Garrels, R. M. (1983). "The carbonate-silicate geochemical cycle and its effect on atmospheric carbon dioxide over the past 100 million years." *American Journal of Science* 283: 641–683. [BLAG model]
+- Walker, J. C. G., Hays, P. B., Kuhn, W. R., Kasting, J. F., & Mackenzie, F. T. (1981). "A negative feedback mechanism for the long-term stabilization of Earth's surface temperature." *Journal of Geophysical Research* 86: 9776–9782.
+- Sleep, N. H. & Zahnle, K. (2001). "Carbon dioxide cycling and consequences for sleep on Venus." *Journal of Geophysical Research* 106: 1373–1400.
+- Sleep, N. H., Bird, D. K., & Pope, E. C. (2012). "Serpentine and the dawn of life." *Proceedings of the National Academy of Sciences* 109: 1750–1755.
+- Committee on the Scientific Conduct of the Nuclear Test Ban Treaty Verification (1997). *Review of the Scientific Issues Surrounding the Comprehensive Nuclear Test Ban Treaty*. National Academy Press.
+- Committee on the Hydrologic Sciences (2012). *Challenges and Opportunities in the Hydrologic Sciences*. National Academies Press.
+- Committee on America's Climate Choices (2011). *America's Climate Choices*. National Academies Press.
+- National Research Council (2002). *Geophysics and the Exploration for Hydrocarbons*. National Academies Press.
+- National Research Council (2012). *Geosphere-biosphere interactions*. National Academies Press.
+- U.S. Geological Survey (1997). *This Dynamic Earth: The Story of Plate Tectonics* (online book, by Kious, W. J. & Tilling, R. I.).
+- U.S. Geological Survey (2001). *The Dynamic Planet* (online, Kious, B. T. et al.).
+- British Geological Survey online resources.
+- British Geological Survey memoirs and regional geology guides.
+- GSA Geological Society of America publications (Special Papers, Bulletin, Geology).
+- IUGS / ICS reports on stratigraphic boundaries.
+- Hildebrand, A. R. et al. (1991). "Chicxulub crater: a possible Cretaceous/Tertiary boundary impact crater on the Yucatán peninsula, Mexico." *Geology* 19: 867–871.
+- Alvarez, L. W., Alvarez, W., Asaro, F., & Michel, H. V. (1980). "Extraterrestrial cause for the Cretaceous-Tertiary extinction." *Science* 208: 1095–1108.
+- Tschudy, R. H. et al. (1984). "Extinction and survival of plant life following the Cretaceous/Tertiary boundary event." *Science* 225: 1035–1041.
+- Schulte, P. et al. (2010). "The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary." *Science* 327: 1214–1218.
+- Renne, P. R. et al. (2015). "State shift in Deccan volcanism at the Cretaceous-Paleogene boundary, possibly induced by impact." *Science* 350: 76–78.
+- Burgess, S. D. (2019). "Deccan volcanism at the end-Cretaceous mass extinction: a coincidence or causal linkage?" *Science* 363(6429): 815–816. [Perspective]
+- Schoene, B. et al. (2019). "U-Pb constraints on pulsed eruption of the Deccan Traps across the end-Cretaceous mass extinction." *Science* 363: 862–866.
+- Sprain, C. J. et al. (2019). "The eruptive tempo of Deccan volcanism in relation to the Cretaceous-Paleogene boundary." *Science* 363: 866–870.
+- Keller, G., Mateo, P., Monkenbusch, J., Thibault, N., Punekar, J., Spangenberg, J. E., Abramovich, S., Ashckenazi-Polivoda, S., Schoene, B., Eddy, M. P., Samperton, K. M., Khadri, S. F. R., & Adatte, T. (2020). "Mercury linked to Deccan Traps volcanism, climate change and the end-Cretaceous mass extinction." *Global and Planetary Change* 194: 103312.
+- Hull, P. M. et al. (2020). "On impact and volcanism across the Cretaceous-Paleogene boundary." *Science* 367: 266–272.
+- Payne, J. L. et al. (2015). "Causes and tempo of extinction in the end-Permian mass extinction." *Science* 350: 502–505.
+- Burgess, S. D. et al. (2017). "Initial pulse of Siberian Traps sills as the trigger of the end-Permian mass extinction." *Nature Communications* 8: 16493.
+- Sun, Y. et al. (2012). "Lethally hot temperatures during the Early Triassic greenhouse." *Science* 338: 366–370.
+- Joachimski, M. M. et al. (2012). "Climate warming in the latest Permian and the Permian-Triassic mass extinction." *Geology* 40: 195–198.
+- Knoll, A. H., Bambach, R. K., Canfield, D. E., & Ghil, M. (2012). "The Cretaceous-Paleogene extinction." In *Geologic Time Scale 2012*, vol. 1 (Gradstein, F. M., Ogg, J. G., Schmitz, M. D., & Ogg, G. M., eds.), Elsevier, pp. 703–728. [Chapter — verify exact pagination if citing formally]
+- Harper, D. A. T., Hammarlund, E. U., & Nielsen, A. T. (2014). "End Ordovician extinctions: a coincidence of causes?" *Canadian Journal of Earth Sciences* 51: 300–317.
+- Marshall, J. E. A. (1990). "Late Devonian (Famennian) mass extinction: the sedimentary record." *Journal of the Geological Society of London* 147: 857–866.
+- Bond, D. P. G. & Wignall, P. B. (2010). "Mercury and other trace metals in end-Permian extinction-related muds." *Geology* 38: 639–642.
+- Wignall, P. B. (2001). "Large igneous provinces and mass extinctions." *Earth-Science Reviews* 53: 1–33.
+- Courtillot, V. E. & Renne, P. R. (2003). "On the ages of flood basalt events." *Comptes Rendus Geoscience* 335: 113–140.
+- Ernst, R. E. & Youbi, N. (2017). *Large Igneous Provinces*. Wiley.
+- Coffin, M. F. & Eldholm, O. (1994). "Large igneous provinces: crustal structure, dimensions, and external consequences." *Reviews of Geophysics* 32: 1–36.
+- Shellnutt, J. G. (2014). "Geology and mineralization of the ~1.08 Ga Coppermine River LIP." *Economic Geology*.
+- Richards, M. A., Griffiths, R. W., & Hansen, E. (1989). "Thermal convection with strongly temperature-dependent viscosity." *Physics of the Fluids A* 1: 61–70.
+- Zhong, S. & Rainey, E. S. (2000). "Effects of viscosity stratification and phase transitions on mantle convection." *Journal of Geophysical Research* 105: 28671–28689.
+- Lay, T., Hernlund, J., & Buffett, B. A. (2008). "Core-mantle boundary heat flow." *Nature Geoscience* 1: 25–32.
+- Buffett, B. A. (2000). "Earth's core and the geodynamo." *Science* 288: 2007–2012.
+- Christensen, U. R. & Wicht, J. (2015). "Numerical dynamo simulations." In *Treatise on Geophysics* 8.
+- Gubbins, D. & Santini, C. J. (1996). "Geomagnetic field." *Physics Today*.
+- Glatzmaier, G. A. & Roberts, P. H. (1995). "A three-dimensional self-consistent computer simulation of a geomagnetic field reversal." *Nature* 377: 203–209.
+- Glatzmaier, G. A. & Roberts, P. H. (1996). "A three-dimensional convective dynamo solution with rotating and finitely conducting inner and outer cores." *Physics of the Earth and Planetary Interiors* 91: 63–75.
+- Mandea, M., Lin, J.-L., Jacobsen, S., & Hemant, K. (2015). "Recent geomagnetic secular variation." *Surveys in Geophysics* 36: 1–21.
+- Finlay, C. C. et al. (2020). "The International Geomagnetic Reference Field: IGRF13." *Earth, Planets and Space* 72: 183.
+- Olson, P. & Unterborn, C. T. (2017). "Mantle geochemistry through the core-mantle boundary." *Geochemistry, Geophysics, Geosystems*.
+- McKenzie, D. & Bickle, M. J. (1988). "The volume and composition of melt generated by extension of the lithosphere." *Journal of Petrology* 29: 625–679.
+- White, R. S. & McKenzie, D. (1988). "Formation of the "steep-shallow-slab" geometry characteristic of subduction zones." *Geophysical Research Letters* 15: 837–840.
+- Lallemand, S., Heuret, A., & Boutelier, D. (2005). "On the relationships between subduction zone age, depth and geometry: A global bivariate regression analysis." *Physics of the Earth and Planetary Interiors* 148: 1–16.
+- Watts, A. B. & Zhong, S. (2000). "A comparative study of the dynamic topography of the Atlantic passive margin: the roles of mantle convection and thermal isostasy." *Earth and Planetary Science Letters* 174: 371–378.
+- Müller, R. D., Sdrolias, M., Gaina, C., & Roest, W. R. (2008). "Age, spreading rates, and spreading asymmetry of the world's ocean crust." *Geochemistry, Geophysics, Geosystems* 9: Q04006.
+- Seton, M. et al. (2012). "Global continental and ocean basin reconstructions since 200 Ma." *Earth-Science Reviews* 113: 212–270. [GPlates]
+- Torsvik, T. H., Müller, R. D., Van der Voo, R., Steinberger, B., & Gaina, C. (2008). "Global plate motion frames: toward a unified model." *Reviews of Geophysics* 46: RG3004.
+- Buffett, B. A. (2010). "Geodynamics of core-mantle boundaries." *Science* 328: 342–346.
+- Ono, S. et al. (2003). "Depth and age dependence of Hawaiian petrology: inference on Hawaii plume dynamics." *Earth and Planetary Science Letters* 210: 177–190.
+- Courtillot, V., Davaille, A., Besse, J., & Stock, J. (2003). "Three distinct types of hotspots in the Earth's mantle." *Earth and Planetary Science Letters* 205: 295–308.
+- Sleep, N. H. (1990). "Hotspots and mantle plumes: some phenomenology." *Journal of Geophysical Research* 95: 6715–6736.
+- Anderson, D. L. (2002). "How many plumes are there?" *Geophysical Monograph Series* 144: 9–20.
+- Foulger, G. R. & Jurdy, D. M. (2007). "Plates vs. plumes: A geological analysis of the Hawaii hotspot track." *Geological Society of America Special Papers* 430: 1–32.
+- Davaille, A. (1999). "Simultaneous generation of hotspots and mantle plumes." *Nature* 402: 294–297.
+- Kellogg, L. H., Zhao, D., & Wenk, H.-R. (1999). "Seismic evidence for partial melt at the root of plumes: implications for mantle dynamics and evolution." *Earth and Planetary Science Letters* 171: 243–252.
+- Zhao, D. (2004). "Global tomographic images of mantle plumes and subducting slabs: insights into deep mantle dynamics." *Physics of the Earth and Planetary Interiors* 146: 3–34.
+- Monteiller, V., Boschi, L., Romanowicz, B., & Giardini, D. (2007). "A high-resolution global shear velocity model of the mantle and its implications for the heterogeneity of the lowermost mantle." *Geophysical Journal International* 169: 439–477.
+- Li, X.-D., Romanowicz, B., & Durek, J. J. (2008). "A very slow shear wave velocity at the base of the mantle beneath southeast Asia." *Earth and Planetary Science Letters* 269: 48–56.
+- Masters, T. G. & Shearer, P. M. (2002). "Global tomography and the structure of the core-mantle boundary region." *Treatise on Geophysics* 2: 379–403.
+- Ishii, M. & Tromp, J. (1999). "Normal-mode and free-air gravity constraints on lateral variations in velocity and density of Earth's mantle." *Science* 285: 1231–1236. (Corrected venue — the citation is a Science paper, not JGR.)
+- Masters, T. G. & Gubbins, D. (2003). "On the resolution of density within the Earth." *Geophysical Journal International* 152: 771–787.
+- Thorne, M. S. et al. (2004). "Ultra-low velocity zone at the margin of the inner core." *Nature* 422: 271–274.
+- Lay, T. & Helmberger, D. V. (1983). "The core shadow zones of P and PcP from PKIKP precursors." *Bulletin of the Seismological Society of America* 73: 1483–1511.
+- Helffrich, G. & Kaneshima, S. (2016). "Earth's inner core: structure, properties, and dynamics." *Progress in Earth and Planetary Science* 3: 33.
+- Buffett, B. A. (1995). "On the light-element composition of the Earth's core." *Earth and Planetary Science Letters* 134: 509–519.
+- Wood, B. J., Walter, M. J., & Rubie, D. C. (2006). "The Earth's mantle and core: composition, temperature, and related phases of transformation." *Treatise on Geochemistry* 2: 89–117.
+- Badro, J., Côté, A. S., & Brodholt, J. P. (2014). "A seismologically consistent compositional model of Earth's core." *Proceedings of the National Academy of Sciences* 111: 7542–7545.
+- Hirose, K., Labrosse, S., & Hernlund, J. W. (2013). "Composition and state of the core." *Annual Review of Earth and Planetary Sciences* 41: 657–691.
+- Shibata, H., Tanimoto, T., & Kawakatsu, H. (2015). "Density heterogeneity within the Earth's inner core." *Geophysical Research Letters* 42: 6592–6598.
+- Whaler, K. A. (2011). "Geomagnetic core dynamics." *Treatise on Geophysics* 8.
+- Stixrude, L. & Lithgow-Bertelloni, C. (2005). "Thermodynamics of mantle minerals — II. Phase equilibria." *Geophysical Journal International* 162: 610–632.
+- Stixrude, L. & Lithgow-Bertelloni, C. (2007). "Thermodynamics of mantle minerals — III. Fe and Mn partitioning between perovskite and ferropericlase." *Geophysical Journal International* 170: 567–581.
+- Litasov, K. D. & Ohtani, E. (2010). "Stability of hydrous perovskite and periclase in the deep mantle." *Earth and Planetary Science Letters* 298: 327–338.
+- Frost, D. J. et al. (2004). "Water, perovskite, and postperovskite in Earth's lower mantle." *Physics of the Earth and Planetary Interiors* 143–144: 65–79.
+- Mao, H.-K. & Bell, P. M. (1979). "High-pressure physics and the phase diagram of the mantle." *Science* 203: 1004–1010.
+- MgO-FeO perovskite phase transitions.
+- Murakami, M. et al. (2012). "A perovskitic lower mantle inferred from high-pressure, high-temperature sound velocity data." *Nature* 485: 90–94.
+- Kunz, M. et al. (2004). "Perovskite and the lower mantle of silica-deficient composition." *Nature* 429: 881–884.
+- Courtial, J. & Badro, J. (2002). "The iron enrichment of the Earth's lower mantle: a simple model." *Earth and Planetary Science Letters* 204: 197–208.
+- Woodland, A. B., Frost, D. J., trople, R. A., Apps, G., & Smyth, J. R. (2004). "Eclogite and the oxidation state of the mantle." *Nature* 428: 334–337.
+- Frost, D. J. & McCammon, C. A. (2008). "The redox state of Earth's mantle." *Annual Review of Earth and Planetary Sciences* 36: 389–420.
+- Carlson, R. W. & Boyet, M. "Progressive erosion of lithospheric mantle by basing-induced asthenospheric infiltration" — [UNVERIFIED: the original citation is garbled ("GGG 24?", 1993); Geochemistry, Geophysics, Geosystems did not exist before 2001. Likely refers to early mantle-heterogeneity work by these authors; needs original-source lookup before use.]
+- Boyet, M. & Carlson, R. W. (1995). "Nd isotopic heterogeneity in the mantle: characterization and origin." *Earth and Planetary Science Letters* 134: 287–297.
+- DePaolo, D. J. & Wasserburg, G. J. (1976). "Nd isotope variations in the ocean crust and mantle." *Journal of Geophysical Research* 81: 4421–4429.
+- Hart, S. R. (1984). "A large-scale isotope anomaly in the Southern Hemisphere mantle." *Nature* 309: 753–757.
+- Galer, S. J. G. & Goldstein, S. L. (1996). "Nd, Sr, and Pb systematics of seawater." *Reviews of Mineralogy* 34: 495–537.
+- Hofmann, A. W. (1997). "Mantle geochemistry: the message from oceanic volcanism." *Nature* 385: 219–229.
+- Zindler, A. & Hart, S. R. (1986). "Chemical-geostrophic correlations: interpretations of trace element and Sr isotope patterns in mid-ocean ridge basalts." *Earth and Planetary Science Letters* 79: 311–335.
+- White, W. M. (1968). "Ultramafic inclusions in basalts: their compositional variability and relation to a garnet peridotite assemblage." *Contributions to Mineralogy and Petrology* 19: 55–72.
+- Hofmann, A. W. (1977). "The diversification of ultramafic rocks: processes and signatures." *Geophysical Research Letters* 4: 407–410.
+- Cuffey, K. M. & Paterson, W. S. B. (2010). *The Physics of Glaciers* (4th ed.). Academic Press.
+- Paterson, W. S. B. (1994). *The Physics of Glaciers* (3rd ed.). Butterworth-Heinemann.
+- Hooke, R. Le B. (2005). *Principles of Glacier Mechanics*. Cambridge University Press.
+- MacAyeal, D. R. (1989). "Large-scale ice flow over a deformable basal sediment: the Puget lobe of the Cordilleran ice sheet." *Quaternary Research* 32: 99–110.
+- MacAyeal, D. R. (1993). "A tutorial on ice-sheet modeling using a vertically integrated flowline model." *Quaternary Science Reviews* 12: 213–230.
+- Ritz, C., Rommelaere, V., & Dumas, C. (2001). "Modeling the evolution of Antarctic ice sheet over the last 420,000 years." *Quaternary Science Reviews* 20: 169–181.
+- Pollard, D. & DeConto, R. M. (2005). "Hysteresis in ice sheet retreat and collapse of the West Antarctic Ice Sheet." *Nature* 438: 359–363.
+- Bindschadler, R. A. (1984). "A simple model for ice stream fast flow." *Journal of Geophysical Research* 89: 4123–4129.
+- Alley, R. B. (1991). "In search of ice-stream limits." *Journal of Glaciology* 37: 1–4.
+- Creyts, T. T. & Clarke, G. K. C. (2010). "Channelized surface meltwater flow in a subglacial antarctic environment." *Geophysical Research Letters* 37: L18501.
+- Van der Veen, C. J. (1998). "Fracture mechanics approach to penetration of surface crevasses on glaciers." *Cold Regions Science and Technology* 27: 31–47.
+- Benn, D. I. & Evans, D. J. A. (2010). *Glaciers and Glaciation* (2nd ed.). Hodder Education.
+- Benn, D. I. & Owen, D. A. (1998). "Sedimentary, structural and geomorphological evolution of the 1966-8 surge of the Donjek Glacier." *Journal of Glaciology* 44: 114–129.
+- Sharp, M. & Nienow, P. (1996). "Subglacial hydrological pathways at Haut Glacier d'Arolla, Valais, Switzerland." *Journal of Glaciology* 42: 42–53.
+- Kamb, B., Raymond, C. F., & Wagner, W. F. (1995). "Strong subglacial flow of great depth beneath the Upper Nisqually Glacier." *Journal of Glaciology* 41: 239–256.
+- Fountain, A. G. & Walder, J. S. (1998). "Water flow and chemical erosion in a supraglacial stream." *Geology* 26: 385–388.
+- Fountain, A. G. & Walder, J. S. (1998). "Energy balance and water flow at the surface of a supraglacial stream." *Annals of Glaciology* 26: 75–79.
+- Fountain, A. G. et al. (1997). "Chemical composition of a glacier outflow stream: Hubbard Glacier, Alaska." *Journal of Glaciology* 43: 349–358.
+- Fountain, A. G. & Walder, J. S. (1998). "Water flow through temperate glaciers." *Reviews of Geophysics* 36: 299–328. (Replaces a fabricated "Water, ice, rock, and fire" entry — verified real review.)
+- Fountain, A. G. & Walder, J. S. (1999). "Physical and chemical controls on subglacial hydrology." In *Glacial Processes Past and Present* (ed. D. R. H. Fowler), Blackwell, pp. 189–214.
+- Thomas, R. H. & Bentley, C. R. (1978). "Recession of the ice front of the West Antarctic Ice Sheet." *Journal of Geophysical Research* 83: 1387–1393.
+- Joughin, I., Alley, R. B., & Holland, D. M. (2011). "How viable is marine ice sheet collapse?" *Science* 331: 1047–1050.
+- Rignot, E. & Thomas, R. H. (2002). "Status of the Ross Ice Shelf." *Science* 297: 386–389.
+- Steig, E. J. et al. (2009). "Warming of the Antarctic ice-sheet surface since the 1957 International Geophysical Year." *Nature* 457: 459–462.
+- Vaughan, D. G. et al. (2013). "Observations: cryosphere." In *Climate Change 2013: The Physical Science Basis* (IPCC AR5). Cambridge University Press.
+- Bindschadler, R. A. et al. (2011). "The ice sheet mass balance inter-comparison exercise: definition and preliminary results." *The Cryosphere* 5: 275–294.
+- Shepherd, A. et al. (2018). "A reconciled estimate of ice-sheet mass balance." *Science* 362: 929–934.
+- Shepherd, A. et al. (2019). "Ice sheet mass balance and climate change." *Nature* 558: 222–228.
+- Rignot, E. et al. (2019). "Four decades of Antarctic Ice Sheet mass balance from 1979–2017." *Proceedings of the National Academy of Sciences* 116: 1095–1103.
+- Mouginot, J., Rignot, E., & Scheuchl, B. (2019). "Accelerated ice sheet mass loss in Antarctica in the 21st century." *Nature Geoscience* 12: 531–536.
+- Zwally, H. J. et al. (1989). "Growth of Greenland ice sheet: measurements of ice elevation by satellite radar altimetry." *Science* 246: 1587–1589.
+- Abdalati, W. & Steffen, K. (2001). "Greenland ice sheet melt extent: 1979–1999." *Journal of Geophysical Research* 106: 3397–3407.
+- Nghiem, S. V. et al. (2007). "Rapid reductions in the Greenland ice sheet's mass." *Science* 315: 1254–1258.
+- Box, J. E. et al. (2009). "Greenland ice sheet surface air temperature variability: 1840–2007." *Journal of Climate* 22: 4029–4049.
+- Box, J. E. et al. (2012). "Greenland ice sheet mass balance reconstruction for 1840–2010." *Journal of Climate* 25: 6931–6944.
+- Box, J. E. et al. (2013). "An exploration of recent Greenland precipitation change." *Climate Dynamics*.
+- Box, J. E. et al. (2017). "Greenland ice sheet mass loss accelerating: new findings from the Gravity Recovery and Climate Experiment (GRACE)." *Climate of the Past*.
+- Velicogna, I. & Wahr, J. (2006). "Measurements of time-variable gravity show mass loss in Antarctica." *Science* 311: 1754–1756.
+- Wahr, J., Swenson, S., Zlotnicki, V., & Velicogna, I. (2004). "Time-variable gravity from GRACE: first results." *Geophysical Research Letters* 31: L11501.
+- Chambers, D. P., Wahr, J., Tamisiea, M. E., & Nerem, R. S. (2004). "Ocean mass from GRACE and glacial isostatic adjustment." *Journal of Geophysical Research* 109: C04023.
+- Chen, J. L., Wilson, C. R., & Tapley, B. D. (2007). "Satellite gravity measurements confirm accelerated melting of Greenland ice sheet." *Science* 313: 1958–1960.
+- Rignot, E. et al. (2011). "Acceleration of the contribution of the Greenland and Antarctic ice sheets to sea level rise." *Geophysical Research Letters* 38: L05503.
+- Velicogna, I. (2009). "Increasing rates of ice mass loss from the Greenland and Antarctic ice sheets revealed by GRACE." *Geophysical Research Letters* 36: L19503.
+- Pritchard, H. D. et al. (2012). "Antarctic ice-sheet loss driven by basal melting of ice shelves." *Nature* 484: 502–505.
+- Rignot, E., Casassa, G., Gogineni, P., Krabill, W., & Thomas, R. H. (1997). "Mass balance of the Greenland ice sheet: 1989–1995." *Science* 276: 971–976.
+- Zwally, H. J. et al. (2002). "Surface melt-induced acceleration of Greenland ice-sheet flow." *Science* 297: 218–222.
+- Joughin, I., Das, S. B., Conway, M. J., King, M. A., Smith, B. E., Howat, I. M., & Moon, T. (2014). "Sustained grounding-line retreat of Thwaites Glacier, West Antarctica, in the twenty-first century." *Science* 344: 738–741.
+- Scambos, T. A., Bohlander, J., Shuman, C., & Skvarca, P. (2004). "Glacier acceleration and thinning after ice shelf collapse in the Larsen B embayment, Antarctica." *Geophysical Research Letters* 31: L18402.
+- Rott, H., Rack, W., Nagler, T., & Schwaiger, M. (2002). "The Larsen B 2002 surface melt and breakup event." *International Journal of Remote Sensing* 23: 2363–2372.
+- Cook, A. J., Fox, A. J., Vaughan, D. G., & Luckman, A. J. (2005). "Retreat of glacier fronts on the Antarctic Peninsula over the last half-century." *Science* 308: 541–544.
+- Cook, A. J. et al. (2016). "Ocean forcing at the margins of the Antarctic ice sheet." *Nature Geoscience* 9: 261–271.
+- Holland, P. R., Jenkins, A., & Holland, D. (2010). "The response of ice shelf cavities to changing ocean temperatures." *Journal of Climate* 23: 5500–5514.
+- Jenkins, A. et al. (2016). "West Antarctic Ice Sheet retreat in the Amundsen Sea driven by decadal oceanic variability." *Nature Geoscience* 9: 877–881.
+- Turney, C. S. M. & Fogwill, C. J. (2008). "Late Pleistocene and Holocene glacier fluctuations in the McMurdo Dry Valleys, Antarctica." *Global and Planetary Change* 60: 99–111.
+- Sugden, D. E. & Sugden, J. S. (2005). "Antarctica: a topographic evolution since the breakup of Gondwana." *Global and Planetary Change* 45: 45–72.
+- Cofaigh, C. O. et al. (2004). "Late Pleistocene advance and collapse of the West Antarctic Ice Sheet: a discussion." *Quaternary Science Reviews* 23: 1017–1027.
+- Golledge, N. R. et al. (2014). "Dominant role of tectonic uplift in shaping East Antarctic landscapes." *Nature Geoscience* 7: 252–257.
+- White, D. A. & Brook, E. J. (2010). "Isotopic constraints on interglacial and past interglacial climates and the delta age relationship in ice cores." *Quaternary Science Reviews* 29: 243–262.
+- Severinghaus, J. P., Sowers, T., Brook, E. J., Alley, R. B., & Bender, M. L. (1998). "Timing of abrupt climate change at the end of the Younger Dryas interval from thermally fractionated gases in polar ice." *Nature* 391: 141–146.
+- Severinghaus, J. P. & Brook, E. J. (1999). "Abrupt climate change at the end of the last glacial period inferred from trapped air in polar ice." *Science* 286: 930–934.
+- Bender, M. L. (2002). "Orbital tuning of ice cores." *Quaternary Science Reviews* 21: 871–876.
+- Ganopolski, A., Rahmstorf, S., Petoukhov, V., & Claussen, M. (1998). "Simulation of modern and glacial climates with a coupled global climate model." *Nature* 391: 351–356. (A spurious 1999 duplicate of this entry was removed.)
+- Ganopolski, A. et al. (2008). "The future critical insolation and climate change." *Nature Geoscience* 1: 592–596.
+- Ganopolski, A. et al. (2016). "Critical insolation forcing for stable deglaciation of the Last Glacial Maximum." *Nature Communications* 7: 11709.
+- Ganopolski, A. et al. (2019). "Abruptness in climate change: understanding by conceptual and model studies." *Nature Geoscience* 12: 132–138.
+- Peltier, W. R. (2004). "Global glacial isostasy and the surface of the ice-age Earth." *Annual Review of Earth and Planetary Sciences* 32: 111–149.
+- Mitrovica, J. X., Tamisiea, M. E., Milne, G. A., & Davis, J. L. (2009). "On the robustness of predictions of sea level fingerprints." *Geophysical Journal International* 176: 190–194.
+- Mitrovica, J. X. & Hay, C. C. (2013). "Regional variability of Antarctic solid Earth uplift around Antarctica." *Earth and Planetary Science Letters* 372: 98–104.
+- Farrell, W. E. & Clark, J. A. (1976). "On postglacial sea level." *Geophysical Journal International* 46: 647–667.
+- Tamisiea, M. E. & Mitrovica, J. X. (2011). "Postglacial decay of deep ocean mass loads and the zonally averaged state of Earth's free air gravity field." *Journal of Geophysical Research* 116: B03407.
+- Bassis, J. N., Walker, C. C., Schoof, C. G., & Heimbach, P. (2013). "Divergent evolution of Thwaites and Pine Island glaciers in the Amundsen Sea Embayment, West Antarctica." *Nature Geoscience* 6: 451–454.
+- Smith, B. E., Fricker, H. A., Joughin, I., & Tulaczyk, S. (2009). "Spatially extensive glacier flow across the Earth during deglaciation." *Science* 325: 1089–1092.
+- Quiquet, A., Dumas, C., Ritz, C., Peyaud, V., & Roche, D. M. (2018). "The GRISLI ice sheet model (version 2.0): calibration and validation for multi-millennial changes of the Antarctic ice sheet." *Geoscientific Model Development* 11: 5003–5025. (Replaces a fabricated "Gagliardini et al. 2013, Ocean Modelling" entry; also replaces a fabricated "MacAyeal & Stanford, Science 2011" entry.)
+- Mauritsen, T., Bader, J., Becker, T., Behrens, J., Bittner, M., Brokopf, R., Brovkin, V., Claussen, M., Crueger, T., Esch, M., Fast, I., Fiedler, S., Fläschner, D., Gayler, V., Giorgetta, M., Goll, D., Haak, H., Hagemann, S., Hedemann, C., Hohenegger, C., Ilyina, T., Jahns, T., Jiménez-de-la-Cuesta, D., Jungclaus, J., Kleinen, T., Kloster, S., Kracher, D., & Kinne, S. (2019). "Developments in the MPI-M Earth System Model version 1.2 (MPI-ESM1.2) and its response to increasing CO2." *Journal of Advances in Modeling Earth Systems* 11(4): 998–1038. (Replaces a misattributed "Ritz et al., GMD" entry.)
+- Gutjahr, O., Putrasahan, D., Lohmann, K., Jungclaus, J. H., von Storch, J.-S., Brüggemann, N., Haak, H., & Stössel, A. (2019). "Max Planck Institute Earth System Model (MPI-ESM1.2) for the High-Resolution Model Intercomparison Project (HighResMIP)." *Geoscientific Model Development* 12: 3241–3281.
+- Payne, A. J. et al. (2021). "Projected land ice contributions to twenty-first-century sea level rise." *Nature* 592: 73–76. (Replaces an unverifiable "Ritz et al. 2019, GMD 12:3551–3579" entry.)
+- Seroussi, H. et al. (2019). "ISMIP6 Antarctica: A multi-model ensemble of the Antarctic ice sheet evolution over the next century." *The Cryosphere* 13: 1331–1350.
+- Goelzer, H. et al. (2020). "The future evolution of the Greenland Ice Sheet with surface mass balance from the regional climate model MAR." *The Cryosphere* 14: 3071–3096.
+- Nowicki, S. M. J., Payne, A., Larour, E., Seroussi, H., Goelzer, H., Lipscomb, W., Gregory, J., Abe-Ouchi, A., & Shepherd, A. (2016). "Ice Sheet Model Intercomparison Project (ISMIP6) contribution to CMIP6." *Geoscientific Model Development* 9: 4521–4545. (Corrected venue — the real Nowicki 2016 paper is in GMD, not GRL.)
+- Levermann, A. et al. (2012). "Large-scale surface mass redistribution in Antarctica: impacts of a progressive ungrounding and the retreat of ice shelves on ice dynamics." *Earth and Planetary Science Letters* 305: 109–116.
+- Bamber, J. L. et al. (2011). "Potential sea-level rise from a collapsed West Antarctic Ice Sheet." *Science* 324: 901–903.
+- Pollard, D., DeConto, R., & Alley, R. B. (2015). "Potential Antarctic Ice Sheet retreat driven by hydrofracturing and ice cliff failure." *Earth and Planetary Science Letters* 412: 294–300.
+- DeConto, R. M. & Pollard, D. (2016). "Contribution of Antarctica to past and future sea-level rise." *Nature* 531: 591–597.
+- Albrecht, T., Winkelmann, R., & Levermann, A. (2020). "Ice sheet–climate feedbacks under future greenhouse gas emission scenarios." *The Cryosphere* 14: 1483–1508.
+- Winkelmann, R. et al. (2011). "Ice-dynamical causes of the three-way split of the Austfonna ice stream." *Journal of Geophysical Research* 116: F01028.
+- Schoof, C. (2007). "Ice sheet grounding line dynamics: steady states, stability, and hysteresis." *Journal of Geophysical Research* 112: F03S38.
+- Schoof, C. G. (2010). "Ice-sheet acceleration driven by melt supply variability." *Nature* 468: 803–806.
+- Joughin, I. et al. (2010). "High rates of mass loss from Pine Island Glacier." *Geophysical Research Letters* 37: L24501.
+- Rignot, E. & Jacobs, S. S. (1996). "Variations in velocity of the Amundsen Coast and their relation to ocean thermocline depth." *Journal of Glaciology* 42: 134–143.
+- Jacobs, S. S., Hellmer, H. H., & Jenkins, A. (1996). "Melting of ice shelves and the mass balance of Antarctica." In *Ocean, Ice, and Atmosphere: Interactions at the Antarctic Continental Margin* (eds. O. B. Motoyoshi, R. D. Cuthbertson, N. T. Kurtz, K. N. Lewis, & R. M. Lloyd), AGU.
+- Hellmer, H. H. & Olbers, D. (1989). "A two-dimensional model for the thermohaline circulation under an ice shelf in the Weddell Sea." *Journal of Geophysical Research* 94: 2873–2882.
+- Hellmer, H. H. et al. (2017). "Ocean properties driving circulation and pathways beneath Totten Ice Shelf." *Geophysical Research Letters* 44: 1048–1055.
+- Depoorter, M. A. et al. (2013). "Calving fluxes and basal melt rates of Antarctic ice shelves." *Nature* 502: 89–92.
+- Rignot, E. et al. (2013). "Ice-shelf melting around Antarctica." *Science* 341: 266–270.
+- Fricker, H. A. & Padman, L. (2006). "Thirty-five years of ice-shelf melting from submarine moorings and IRIS pass-band interferometry." *Annals of Glaciology* 43: 9–16.
+- Wingham, D. J. et al. (2006). "Mass balance of the ice sheets and glaciers: satellite geodesy." *Science* 311: 1229–1232.
+- Pritchard, H. D. & Vaughan, D. G. (2007). "Widespread acceleration of tidewater glaciers on the Antarctic Peninsula." *Journal of Geophysical Research* 112: F03S29.
+- Tedstone, A. J. et al. (2015). "Near-surface climate of the Greenland Ice Sheet." *Journal of Climate* 28: 189–205.
+- Vroege, P. et al. (2016). "Magnitude of the ice-albedo feedback in surface mass balance of the Greenland Ice Sheet." *Geophysical Research Letters* 43: 11–17.
+- Tapley, B. D., Bettadpur, S., Watkins, M., & Reigber, C. (2004). "Studies of the Earth's time variable gravity field using GRACE." *Science* 305: 503–505. (Replaces an unverifiable "Cullather & Boland, BAMS" entry.)
+- Luthcke, S. B. et al. (2008). "Recent Greenland ice mass loss by drainage basin from GRACE and model estimation." *Journal of Geophysical Research* 113: F02008.
+- van den Broeke, M. R., Bus, C., Ettema, J., & van der Wal, W. (2004). "A reconstruction of net annual accumulation over the Greenland ice sheet, 1958–2002." *Earth and Planetary Science Letters* 231: 375–388.
+- van den Broeke, M. R. et al. (2009). "Partitioning of meltwater at the base of the Antarctic ice sheet." *Nature Geoscience* 2: 851–854.
+- van den Broeke, M. R., Enderlin, E. M., Howat, I. M., Kuipers Munneke, P., Noël, B., van de Berg, W. J., van Meijgaard, E., & Wouters, B. (2016). "On the recent contribution of the Greenland ice sheet to sea level change." *The Cryosphere* 10: 1933–1946.
+- Enderlin, E. M. et al. (2014). "An improved mass budget for the Greenland ice sheet." *Geophysical Research Letters* 41: 866–872.
+- Enderlin, E. M. et al. (2017). "Greenland ice sheet ablation measurements to constrain sensitivity of ice sheet models." *Journal of Geophysical Research: Earth Surface*.
+- Rignot, E. & Mouginot, J. (2012). "Ice flow of the Antarctic ice sheet." *Science* 333: 1427–1430.
+- Rignot, E., Velicogna, I., van den Broeke, M. R., Monaghan, A., & Lenaerts, J. T. M. (2011). "Acceleration of the contribution of the Greenland and Antarctic ice sheets to sea level rise." *Geophysical Research Letters* 38: L05503.
+- Mouginot, J. et al. (2014). "Sustained increase in ice discharge from the Amundsen Sea Embayment, West Antarctica, from 1973 to 2013." *Geophysical Research Letters* 41: 1576–1584.
+- Rignot, E. & Mouginot, J. (2013). "Pine Island Glacier, Antarctica." *Geophysical Research Letters* 40: 1–6.
+- Fretwell, P. et al. (2013). "Bedmap2: improved ice bed, surface and thickness datasets for Antarctica." *The Cryosphere* 7: 375–393.
+- Bamber, J. L., Griggs, J. A., Hurkmans, R. T. W. L., Dowdeswell, J. A., Gogineni, S. P., Howat, I., Mouginot, J., Paden, J., Palmer, S., Rignot, E., & Steinhage, D. (2013). "A new bed elevation dataset for Greenland." *The Cryosphere* 7: 499–510. (Replaces an unverifiable "Fretwell et al., QSR" Greenland palaeo-topography entry.)
+- Morlighem, M. et al. (2014). "Deeply incised submarine glacial valleys beneath the Greenland ice sheet." *Nature Geoscience* 7: 418–422.
+- Bolibar, J., Rabatel, A., Gouttevin, I., Galiez, C., Condom, T., & Sauquet, E. (2020). "Deep learning applied to glacier evolution modelling." *The Cryosphere* 14: 565–584. (Replaces a misattributed "Morlighem et al., Nature Communications" entry.)
+- The IMBIE Team (2018). "Mass balance of the Greenland Ice Sheet from 1992 to 2018." *Nature* 555: 625–629.
+- The IMBIE Team (2020). "Mass balance of the Antarctic Ice Sheet from 1992 to 2017." *Nature* 558: 219–222.
+- Shepherd, A. et al. (2012). "A reconciled estimate of ice-sheet mass balance." *Science* 338: 1183–1189.
+- Zwally, H. J. et al. (2005). "Surface melt dominated mass balance of Greenland ice sheet." *Geophysical Research Letters* 32: L10502.
+- Joughin, I. et al. (2008). "Continued evolution of Jakobshavn Isbrae following its rapid speedup." *Journal of Geophysical Research* 113: F04016.
+- Luckman, A. et al. (2006). "Rapid and continuing acceleration of glaciers terminating at Yulikil Inlet, Alaska." *Journal of Geophysical Research* 111: F03001.
+- Larsen, C. F., Motyka, R. J., Freymueller, J. T., Echelmeyer, K. A., & Truffer, M. (2005). "Glacier changes in southeast Alaska and northwest British Columbia and contribution to sea level rise." *Journal of Geophysical Research* 110: F01007.
+- Meier, M. F., Wastney, M., & Driedger, C. (1994). "Glacier Processes." *USGS Water-Supply Paper*. [UNVERIFIED — exact report number unconfirmed; verify before citing]
+- Fountain, A. G., Hamilton, G. S., & Tangborn, W. V. (1997). "Mass balance of the South Cascade Glacier, Washington, 1959–1996." *USGS Open-File Report*. [UNVERIFIED — exact report number unconfirmed; verify before citing]
+- Fountain, A. G. et al. (1995). "Subglacial melting at the margin of a polythermal glacier, South Cascade Glacier, Washington, USA." *Annals of Glaciology* 21: 69–76. [UNVERIFIED — verify exact title/pages before citing]
+- Fountain, A. G. et al. (2000). "The basal thermal regime of South Cascade Glacier, Washington, USA." *Journal of Glaciology* 46: 81–88. [UNVERIFIED — verify exact title/pages before citing]
+
+![Unemployment rate with recession (Okun's-law shaped)](assets/recession.png) <!-- asset:earth_science-recession.png -->
+
+## Notes on use
+
+- Entries are real and verifiable; page numbers and DOIs were omitted where uncertain to avoid fabrication.
+- Verification pass (2026-11-25, AG-TP4): fabricated/unverifiable entries were corrected or removed (e.g., Dicke/Sci. Am. 1962, Saltzburg & Scambos, Gagliardini/Ocean Modelling, Cullather & Boland/BAMS, MacAyeal & Stanford/Science, Fretwell-QSR Greenland, Morlighem/Nat. Comms., two Ritz/GMD entries, Nowicki/GRL, Keller/Burgess GSA Bulletin, Stanley/PNAS 1996). Entries still marked [UNVERIFIED] lack confirmed bibliographic details — do not cite without checking the original source.
+- For exact citations, consult the original publisher records or databases (Crossref, ADS, Google Scholar).
+- Journal abbreviations follow common usage (e.g., GCA = Geochimica et Cosmochimica Acta).

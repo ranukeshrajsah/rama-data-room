@@ -1,0 +1,5 @@
+record_id	record_type	topic	subtopic	tags	confidence	source_ref	case	mass_kg	spring_k_N_m	damping_c_Ns_m	natural_freq_Hz	damping_ratio	period_s
+PHYS-DS-HO-001	physics.oscillator_params	mechanics	harmonic_oscillator	oscillator;undamped	0.97	derived	undamped	1.0	40.0	0.0	1.0066	0.0	0.9934
+PHYS-DS-HO-002	physics.oscillator_params	mechanics	harmonic_oscillator	oscillator;underdamped	0.97	derived	underdamped	1.0	40.0	2.0	1.0066	0.158	0.9934
+PHYS-DS-HO-003	physics.oscillator_params	mechanics	harmonic_oscillator	oscillator;critical	0.97	derived	critical	1.0	40.0	12.649	1.0066	1.0	NA
+PHYS-DS-HO-004	physics.oscillator_params	mechanics	harmonic_oscillator	oscillator;overdamped	0.97	derived	overdamped	1.0	40.0	30.0	1.0066	2.37	NA

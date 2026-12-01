@@ -1,0 +1,16 @@
+{"id":"oc_gulf_stream","name":"Gulf Stream","category":"ocean current","location":"North Atlantic","current_type":"western boundary current","notes":"warm current; major heat transport","verification_status":"verified"}
+{"id":"oc_kuroscio","name":"Kuroshio Current","category":"ocean current","location":"North Pacific","current_type":"western boundary current","notes":"warm current off Japan","verification_status":"verified"}
+{"id":"oc_brazil","name":"Brazil Current","category":"ocean current","location":"South Atlantic","current_type":"western boundary current","notes":"warm southward current","verification_status":"verified"}
+{"id":"oc_east_australia","name":"East Australian Current","category":"ocean current","location":"South Pacific","current_type":"western boundary current","notes":"warm southward current","verification_status":"verified"}
+{"id":"oc_leyte","name":"Agulhas Current","category":"ocean current","location":"Indian Ocean","current_type":"western boundary current","notes":"warm current along SE Africa","verification_status":"verified"}
+{"id":"oc_peru","name":"Peru (Humboldt) Current","category":"ocean current","location":"South Pacific","current_type":"eastern boundary current","notes":"cold upwelling current","verification_status":"verified"}
+{"id":"oc_california","name":"California Current","category":"ocean current","location":"NE Pacific","current_type":"eastern boundary current","notes":"cold current","verification_status":"verified"}
+{"id":"oc_benguela","name":"Benguela Current","category":"ocean current","location":"SE Atlantic","current_type":"eastern boundary current","notes":"cold upwelling current","verification_status":"verified"}
+{"id":"oc_canary","name":"Canary Current","category":"ocean current","location":"NE Atlantic","current_type":"eastern boundary current","notes":"cold current","verification_status":"verified"}
+{"id":"oc_mozambique","name":"Mozambique Current","category":"ocean current","location":"SW Indian Ocean","current_type":"western boundary current","notes":"warm current","verification_status":"verified"}
+{"id":"oc_westwind","name":"Antarctic Circumpolar Current","category":"ocean current","location":"Southern Ocean","current_type":"circumpolar","notes":"largest current; connects oceans","verification_status":"verified"}
+{"id":"oc_north_equatorial","name":"North Equatorial Current","category":"ocean current","location":"Tropical Pacific","current_type":"equatorial","notes":"westward equatorial flow","verification_status":"verified"}
+{"id":"oc_kuroshio_extension","name":"Kuroshio Extension","category":"ocean current","location":"NW Pacific","current_type":"western boundary","notes":"extension of Kuroshio","verification_status":"verified"}
+{"id":"oc_leeuwin","name":"Leeuwin Current","category":"ocean current","location":"Western Australia","current_type":"boundary current","notes":"warm poleward current","verification_status":"verified"}
+{"id":"oc_falkland","name":"Falkland Current","category":"ocean current","location":"South Atlantic","current_type":"cold current","notes":"cold northward flow","verification_status":"verified"}
+{"id":"oc_labrador","name":"Labrador Current","category":"ocean current","location":"NW Atlantic","current_type":"cold current","notes":"cold current off Canada","verification_status":"verified"}

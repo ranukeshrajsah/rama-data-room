@@ -1,0 +1,312 @@
+{
+ "record_id": "PHYS-CF-MANIFEST-001",
+ "record_type": "corpus.manifest",
+ "corpus": "complete_fields",
+ "domains": [
+  {
+   "domain": "ai_information_sciences_full",
+   "files_total": 172,
+   "markdown_files": 169,
+   "extensions": {
+    ".md": 169,
+    ".yaml": 3
+   },
+   "markdown_files_with_assets": 0,
+   "asset_embeds": 0,
+   "asset_pngs": 0,
+   "asset_svgs": 0,
+   "asset_metadata_records": 0,
+   "chart_series_files": 0,
+   "has_generated_extras": false
+  },
+  {
+   "domain": "astronomy_astrophysics_main",
+   "files_total": 719,
+   "markdown_files": 601,
+   "extensions": {
+    ".md": 601,
+    ".png": 72,
+    ".csv": 21,
+    ".json": 14,
+    ".jsonl": 8,
+    ".sql": 1,
+    ".svg": 1,
+    ".py": 1
+   },
+   "markdown_files_with_assets": 23,
+   "asset_embeds": 35,
+   "asset_pngs": 72,
+   "asset_svgs": 0,
+   "asset_metadata_records": 72,
+   "chart_series_files": 12,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "chemistry_master_corpus",
+   "files_total": 298,
+   "markdown_files": 202,
+   "extensions": {
+    ".md": 202,
+    ".png": 54,
+    ".tsv": 21,
+    ".json": 10,
+    ".jsonl": 6,
+    ".py": 4,
+    ".svg": 1
+   },
+   "markdown_files_with_assets": 11,
+   "asset_embeds": 17,
+   "asset_pngs": 54,
+   "asset_svgs": 0,
+   "asset_metadata_records": 54,
+   "chart_series_files": 9,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "cs_main",
+   "files_total": 874,
+   "markdown_files": 733,
+   "extensions": {
+    ".md": 733,
+    ".png": 67,
+    ".py": 40,
+    ".json": 23,
+    ".jsonl": 9,
+    ".txt": 1,
+    ".svg": 1
+   },
+   "markdown_files_with_assets": 17,
+   "asset_embeds": 28,
+   "asset_pngs": 67,
+   "asset_svgs": 0,
+   "asset_metadata_records": 66,
+   "chart_series_files": 11,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "earth_science",
+   "files_total": 315,
+   "markdown_files": 210,
+   "extensions": {
+    ".md": 210,
+    ".png": 53,
+    ".jsonl": 34,
+    ".json": 14,
+    ".csv": 2,
+    ".svg": 1,
+    ".py": 1
+   },
+   "markdown_files_with_assets": 15,
+   "asset_embeds": 24,
+   "asset_pngs": 53,
+   "asset_svgs": 0,
+   "asset_metadata_records": 53,
+   "chart_series_files": 10,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "economics_master_corpus",
+   "files_total": 718,
+   "markdown_files": 609,
+   "extensions": {
+    ".md": 609,
+    ".png": 78,
+    ".json": 14,
+    ".jsonl": 11,
+    ".csv": 4,
+    ".svg": 1,
+    ".py": 1
+   },
+   "markdown_files_with_assets": 22,
+   "asset_embeds": 33,
+   "asset_pngs": 78,
+   "asset_svgs": 0,
+   "asset_metadata_records": 78,
+   "chart_series_files": 13,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "evolutionary_biology_full",
+   "files_total": 224,
+   "markdown_files": 151,
+   "extensions": {
+    ".md": 151,
+    ".png": 54,
+    ".json": 10,
+    ".jsonl": 7,
+    ".svg": 1,
+    ".py": 1
+   },
+   "markdown_files_with_assets": 13,
+   "asset_embeds": 23,
+   "asset_pngs": 54,
+   "asset_svgs": 0,
+   "asset_metadata_records": 54,
+   "chart_series_files": 9,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "mathematics_one",
+   "files_total": 1347,
+   "markdown_files": 1265,
+   "extensions": {
+    ".md": 1265,
+    ".png": 60,
+    ".json": 11,
+    ".jsonl": 9,
+    ".svg": 1,
+    ".py": 1
+   },
+   "markdown_files_with_assets": 26,
+   "asset_embeds": 35,
+   "asset_pngs": 60,
+   "asset_svgs": 0,
+   "asset_metadata_records": 60,
+   "chart_series_files": 10,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "microbiology_full",
+   "files_total": 267,
+   "markdown_files": 191,
+   "extensions": {
+    ".md": 191,
+    ".png": 56,
+    ".json": 10,
+    ".jsonl": 8,
+    ".svg": 1,
+    ".py": 1
+   },
+   "markdown_files_with_assets": 11,
+   "asset_embeds": 22,
+   "asset_pngs": 56,
+   "asset_svgs": 0,
+   "asset_metadata_records": 56,
+   "chart_series_files": 0,
+   "has_generated_extras": false
+  },
+  {
+   "domain": "physics_master_rama",
+   "files_total": 1320,
+   "markdown_files": 1012,
+   "extensions": {
+    ".md": 1012,
+    ".json": 102,
+    ".jsonl": 100,
+    ".svg": 54,
+    ".png": 50,
+    ".py": 2
+   },
+   "markdown_files_with_assets": 150,
+   "asset_embeds": 158,
+   "asset_pngs": 50,
+   "asset_svgs": 54,
+   "asset_metadata_records": 104,
+   "chart_series_files": 50,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "psychology_full",
+   "files_total": 322,
+   "markdown_files": 322,
+   "extensions": {
+    ".md": 322
+   },
+   "markdown_files_with_assets": 0,
+   "asset_embeds": 0,
+   "asset_pngs": 0,
+   "asset_svgs": 0,
+   "asset_metadata_records": 0,
+   "chart_series_files": 0,
+   "has_generated_extras": false
+  },
+  {
+   "domain": "quantitative_finance",
+   "files_total": 920,
+   "markdown_files": 838,
+   "extensions": {
+    ".md": 838,
+    ".png": 62,
+    ".json": 11,
+    ".jsonl": 7,
+    ".svg": 1,
+    ".py": 1
+   },
+   "markdown_files_with_assets": 10,
+   "asset_embeds": 18,
+   "asset_pngs": 62,
+   "asset_svgs": 0,
+   "asset_metadata_records": 61,
+   "chart_series_files": 10,
+   "has_generated_extras": true
+  },
+  {
+   "domain": "rama_animals_100",
+   "files_total": 1270,
+   "markdown_files": 1270,
+   "extensions": {
+    ".md": 1270
+   },
+   "markdown_files_with_assets": 0,
+   "asset_embeds": 0,
+   "asset_pngs": 0,
+   "asset_svgs": 0,
+   "asset_metadata_records": 0,
+   "chart_series_files": 0,
+   "has_generated_extras": false
+  },
+  {
+   "domain": "rama_plants_100",
+   "files_total": 2026,
+   "markdown_files": 2026,
+   "extensions": {
+    ".md": 2026
+   },
+   "markdown_files_with_assets": 0,
+   "asset_embeds": 0,
+   "asset_pngs": 0,
+   "asset_svgs": 0,
+   "asset_metadata_records": 0,
+   "chart_series_files": 0,
+   "has_generated_extras": false
+  },
+  {
+   "domain": "statistics_probability_full",
+   "files_total": 129,
+   "markdown_files": 128,
+   "extensions": {
+    ".md": 128,
+    ".json": 1
+   },
+   "markdown_files_with_assets": 0,
+   "asset_embeds": 0,
+   "asset_pngs": 0,
+   "asset_svgs": 0,
+   "asset_metadata_records": 0,
+   "chart_series_files": 0,
+   "has_generated_extras": false
+  }
+ ],
+ "totals": {
+  "domains": 15,
+  "files": 10921,
+  "markdown": 9727,
+  "asset_pngs": 606,
+  "asset_svgs": 54,
+  "asset_embeds": 393,
+  "chart_series": 134
+ },
+ "ingest_exclude": "INGEST_EXCLUDE.txt",
+ "generators": [
+  "scripts/build_domain_assets.py",
+  "scripts/build_domain_extras.py",
+  "scripts/build_corpus_manifest.py",
+  "complete_fields/../rich/physics/scripts/build_corpus_assets.py"
+ ],
+ "conventions": {
+  "asset_location": "<dir-containing-md>/assets/ (extractor source boundary)",
+  "embed_syntax": "![caption](assets/file.png) <!-- asset:KEY -->",
+  "metadata": "assets/images.jsonl per directory",
+  "extras": "<domain>/generated/{series,diagrams,code,targets}"
+ }
+}

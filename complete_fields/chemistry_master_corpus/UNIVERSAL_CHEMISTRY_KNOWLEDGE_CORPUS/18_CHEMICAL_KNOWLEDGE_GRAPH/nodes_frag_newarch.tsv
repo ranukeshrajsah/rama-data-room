@@ -1,0 +1,269 @@
+id	type	label	domain_ref	file_ref	status
+PATH-000001	PATH	Glycolysis (Embden–Meyerhof–Parnas pathway)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000002	PATH	Gluconeogenesis	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000003	PATH	Pentose phosphate pathway (hexose monophosphate shunt)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000004	PATH	Pyruvate metabolism and the PDH complex (acetyl-CoA hub)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000005	PATH	Tricarboxylic acid (TCA/Krebs) cycle	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000006	PATH	Glyoxylate cycle (glyoxylate shunt)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000007	PATH	Oxidative phosphorylation and the electron transport chain	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000008	PATH	Urea cycle (ornithine cycle)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000009	PATH	Purine de novo synthesis	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000010	PATH	Purine salvage pathway	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000011	PATH	Purine catabolism → uric acid	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000012	PATH	Pyrimidine de novo synthesis	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000013	PATH	Fatty acid synthesis (cytosolic, FAS)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000014	PATH	Fatty acid β-oxidation	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000015	PATH	Cholesterol biosynthesis (mevalonate pathway tail)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000016	PATH	Ketogenesis	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000017	PATH	Glycogen metabolism	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000018	PATH	Oxygenic photosynthesis (light reactions + Calvin cycle)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000019	PATH	Photorespiration (C2 oxidative photosynthetic carbon cycle)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000020	PATH	Biological nitrogen fixation	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000021	PATH	Nitrogen assimilation (GS/GOGAT and alternatives)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000022	PATH	Sulfur assimilation	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000023	PATH	One-carbon (folate/B12) metabolism	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000024	PATH	Fermentation: lactic and alcoholic	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000025	PATH	Mevalonate/isoprenoid pathway (IPP/DMAPP → terpenoids)	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+PATH-000026	PATH	Shikimate pathway	D082	12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md	archive
+ENZ-000001	ENZ	Hexokinase / glucokinase (HK1/HK2 vs GCK)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000002	ENZ	Phosphofructokinase-1 (PFK-1)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000003	ENZ	Pyruvate kinase (PKM1/PKM2/PKL/PKR)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000004	ENZ	Glyceraldehyde-3-phosphate dehydrogenase (GAPDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000005	ENZ	Lactate dehydrogenase (LDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000006	ENZ	Citrate synthase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000007	ENZ	Isocitrate dehydrogenase (IDH1/2/3)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000008	ENZ	α-Ketoglutarate dehydrogenase (OGDH/KGDH)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000009	ENZ	Succinate dehydrogenase (SDH; complex II)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000010	ENZ	NADH dehydrogenase (complex I; NDUFS subunits)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000011	ENZ	Cytochrome bc1 complex (complex III; Rieske/cyt c1/cyt b)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000012	ENZ	Cytochrome c oxidase (complex IV; COX)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000013	ENZ	ATP synthase (FoF1 / complex V)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000014	ENZ	Ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000015	ENZ	Nitrogenase (MoFe + Fe proteins)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000016	ENZ	Carbonic anhydrase (CA II etc.)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000017	ENZ	Catalase	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000018	ENZ	Superoxide dismutase (SOD1/SOD2/SOD3)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000019	ENZ	Cytochrome P450 (CYP superfamily)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000020	ENZ	DNA polymerase (replicative + repair)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000021	ENZ	RNA polymerase (DNA-directed RNA polymerase)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000022	ENZ	DNA topoisomerase (gyrase example)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000023	ENZ	Restriction endonuclease (EcoRI example)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000024	ENZ	Proteasome (26S eukaryotic)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+ENZ-000025	ENZ	Vacuolar H+-ATPase (V-ATPase)	D081	12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md	archive
+PROC-000001	PROC	Haber–Bosch process (ammonia synthesis)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000004	PROC	Ostwald process (nitric acid manufacture)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000002	PROC	Contact process (sulfuric acid manufacture)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000032	PROC	Nitric acid manufacture variants and concentration	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000005	PROC	Solvay process (soda ash)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000006	PROC	Steam methane reforming (SMR)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000007	PROC	Water-gas shift (WGS)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000008	PROC	Steam cracking	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000009	PROC	Fluid catalytic cracking (FCC)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000010	PROC	Hydrocracking	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000011	PROC	Catalytic reforming (CCR)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000012	PROC	Alkylation (motor gasoline)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000013	PROC	Hydrodesulfurization (HDS)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000014	PROC	Bayer process (alumina from bauxite)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000015	PROC	Hall–Héroult process (aluminium electrolysis)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000016	PROC	Claus process (sulfur recovery)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000017	PROC	Merox process (mercaptan removal)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000018	PROC	Ethylene oxide (EO) production	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000019	PROC	Cumene process (phenol/acetone)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000020	PROC	Purified terephthalic acid (PTA)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000021	PROC	Adipic acid (KA oil route)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000022	PROC	Caprolactam (nylon-6 monomer)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000023	PROC	PVC suspension polymerization	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000024	PROC	LDPE autoclave polymerization	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000025	PROC	HDPE Ziegler–Natta/Ni polymerization	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000026	PROC	LLDPE (UNIPOL/solution processes)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000027	PROC	Methanol synthesis	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000028	PROC	Fischer–Tropsch synthesis	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000029	PROC	Partial oxidation / gasification	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000030	PROC	Amine carbon capture (post-combustion)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000031	PROC	Calcium-looping carbon capture (CaL)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000003	PROC	Chlor-alkali process (NaOH/Cl₂/H₂)	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000033	PROC	Wacker oxidation	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+PROC-000034	PROC	Ethylene oxychlorination / VCM manufacture	D036	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md	archive
+DATA-000017	DATA	NOMAD Repository	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000018	DATA	Materials Project (MP)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000019	DATA	AFLOW (Automatic FLOW for Materials Discovery)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000020	DATA	OQMD (Open Quantum Materials Database)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000021	DATA	Materials Cloud Archive / MC3D	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000022	DATA	NIST CCCBDB (Computational Chemistry Comparison and Benchmark Database)	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000023	DATA	PubChem3D	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000024	DATA	ChEMBL	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000025	DATA	ZINC (ZINC20 / ZINC22)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000026	DATA	GEOM (Drug-Like Conformer Ensemble Dataset)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000027	DATA	QM9	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000028	DATA	QM7-X	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000029	DATA	GDB-9 / GDB-17	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000030	DATA	ANI-1x / ANI-2x / ANI-1ccx	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000031	DATA	transition1x / Transition1x / ANI-1x reaction data	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000032	DATA	MD17 / MD22	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000033	DATA	SPICE (Small-molecule PerIodic table dataset for	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000034	DATA	PCQM4Mv2 / PCQM4Mv2-M	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000035	DATA	Open Catalyst Project (OC20 / OC22 / ODAC23)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000036	DATA	QMugs / QM7b / QM8 (small-molecule QM sets)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000037	DATA	PubChemQC / PubChemQC PM6 / B3LYP	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000038	DATA	ioChem-BD / iBART / BigQM (niche QM datasets)	D047	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000039	DATA	OrbNet / OrbNet-Equi datasets (model + data lineage)	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_databases.md	archive
+DATA-000040	DATA	Steels and stainless steels (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000041	DATA	Aluminium alloys	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000042	DATA	Titanium alloys and superalloys (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000043	DATA	Magnesium alloys	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000044	DATA	Commodity thermoplastics (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000045	DATA	Engineering thermoplastics (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000046	DATA	Elastomers (class record)	D041	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000047	DATA	Polymers — conjugated conductive (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000048	DATA	Oxide ceramics (class record)	D039	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000049	DATA	Technical and optical glass (class record)	D039	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000050	DATA	Portland cement and concrete (class record)	D039	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000051	DATA	Composites (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000052	DATA	Semiconductors (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000053	DATA	Superconductors, magnetic and functional materials (class record)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+DATA-000054	DATA	MOFs, perovskites, TBCs and biomaterials (class records)	D038	13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/materials_classes.md	archive
+METHOD-000049	METHOD	Geometry Optimization (Minimum-Energy Structure)	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000050	METHOD	Frequency and Thermochemistry Calculation	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000051	METHOD	Transition-State Search: Nudged Elastic Band (NEB)	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000052	METHOD	Transition-State Search: Dimer Method	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000053	METHOD	Transition-State Search: Quasi-Newton / QST Methods	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000054	METHOD	Intrinsic Reaction Coordinate (IRC) Calculation	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000055	METHOD	Solvation Single-Point Correction	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000056	METHOD	Conformer Search / Conformational Ensemble Generation	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000057	METHOD	Molecular Docking	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000058	METHOD	Molecular Dynamics: System Setup	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000059	METHOD	Molecular Dynamics: Production Simulation	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000060	METHOD	Molecular Dynamics: Analysis	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000061	METHOD	Free-Energy Perturbation / Thermodynamic Integration (FEP/TI)	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000062	METHOD	Metadynamics / Enhanced Sampling	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000063	METHOD	QM/MM Setup and Simulation	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000064	METHOD	Basis-Set Extrapolation to the Complete Basis Set (CBS) Limit	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000065	METHOD	Composite Thermochemical Methods (G4, CBS-QB3, W1/W2/W4)	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000066	METHOD	DFT Functional Selection and Validation	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000067	METHOD	Periodic Boundary Conditions and Plane-Wave DFT Setup	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000068	METHOD	Machine-Learned Interatomic Potential: Training	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000069	METHOD	Machine-Learned Potential: Inference and Simulation	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000070	METHOD	Potential Energy Surface Scan / Relaxed Scan	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000071	METHOD	Ab Initio / Born–Oppenheimer Molecular Dynamics (AIMD)	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000072	METHOD	QM/MM Molecular Dynamics	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+METHOD-000073	METHOD	MM/PBSA–GBSA Binding Free-Energy Estimate	D046	11_COMPUTATIONAL_CHEMISTRY/comp_chem_methods.md	archive
+DISC-000001	DISC	systematic use and control of fire [c. 400,000–50,000 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000002	DISC	first fired ceramic figures and vessels [c. 30,000–26,000 BCE (unverified)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000003	DISC	pottery kilns and ceramics in Anatolia/Near East [c. 10,000–8000 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000004	DISC	first metallurgy — cold-hammered native copper, then annealed copper [c. 9000–6000 BCE (Iran/Caucasus)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000005	DISC	smelting of lead/tin ores and casting in Mesopotamia/Middle East [c. 6000–5000 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000006	DISC	first pigmented chemistry — ochre, malachite/azurite powders, caulking [c. 4500–3500 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000007	DISC	tin-bronze metallurgy and casting [c. 3300–3000 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000008	DISC	Egyptian blue and faience production — first synthetic pigment [c. 2500–1800 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000009	DISC	soda-lime glass making in Mesopotamia and Egypt [c. 2000–1500 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000010	DISC	iron-smelting practice in Anatolia [c. 1500 BCE (Hittite trial)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000011	DISC	conical iron bloomery furnaces and carburized steel/iron weapons [c. 1200–900 BCE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000012	DISC	Greek natural philosophy — Empedocles' four-element theory [c. 600 BCE – 300 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000013	DISC	Chinese metallurgy and mineral texts — *Kao Gong Ji* describes bron... [c. 300 BCE – 200 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000014	DISC	Roman glass and cement chemistry — Roman concrete pozzolanic reactions [c. 1st–3rd c. CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000015	DISC	Indian metallurgy — Delhi Iron Pillar (r [c. 300 BCE – 300 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000016	DISC	Greek and Roman distillation practice and vessel designs [c. 100 BCE – 300 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000017	DISC	Jābir ibn Ḥayyān corpus — earliest systematic alchemical books in A... [c. 800–900 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000018	DISC	al-Kindī's work on distillation, metals, and mineral acids — one of... [c. 850–950 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000019	DISC	al-Bīrūnī's mineralogical/geodetic measurements — precise mineral c... [c. 980–1050 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000020	DISC	al-Zahrawī's surgical and chemical apparatus in *Kitāb al-Taṣrīf* [c. 1100–1150 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000021	DISC	Latin alchemical translations — Arabic alchemy translated at Toledo... [c. 1150–1300 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000022	DISC	Chinese gunpowder development — Wu Jing Zong Yao describes fire med... [c. 1220–1250 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000023	DISC	European soap manufacture — recorded in Italy/Naples [c. 1250–1400 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000024	DISC	Chinese alchemical metallurgy and mercury, sulfur, arsenic pharmaco... [c. 1400–1500 CE]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000025	DISC	Paracelsus' *Chemical Philosophy* and *Great Surgery* — Paracelsus... [1477–1570, published posthumously]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000026	DISC	Georgius Agricola's *De re metallica* — the first comprehensive min... [1500–1530]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000027	DISC	Vannoccio Biringuccio's *De la pirotechnia* — pyrotechnics: gunpowd... [1530–1540]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000028	DISC	Andreas Libavius' *Alchemia* — first systematic textbook of alchemi... [1556–1566]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000029	DISC	Johann Rudolf Glauber — *Furni novos* saltpeter recipe and *Miracul... [1604–1680]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000030	DISC	Jean Beguin's *Tyrocinium Chymicum* — first chemistry textbook to u... [1600–1647]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000031	DISC	Robert Boyle's *The Sceptical Chymist* — proposes that "elements" a... [1661]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000032	DISC	Robert Hooke's *Micrographia* — observation of cellular structure i... [1660–1680]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000033	DISC	Hennig Brand isolates phosphorus by distilling urine residue [1672–1680]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000034	DISC	Georg Ernst Stahl's phlogiston theory — combustible materials conta... [1670–1731]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000035	DISC	Johann Joachim Becher's tria prima — precursor to phlogiston [1674–1699]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000036	DISC	John Mayow's *Sal-Nitro et spiritus nitro-aereus* — nitro-aerial pa... [1665–1674]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000037	DISC	Robert Boyle and Robert Hooke's air-pump experiments [1675–1685]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000038	DISC	Georg Bohn, then later Georg Ernst Stahl, publish on fermentation,... [1674–1710]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000039	DISC	Stephen Hales' *Vegetable Staticks* — first quantitative study of p... [1733–1773]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000040	DISC	Joseph Black's thesis and papers — "fixed air" distinguished from "... [1756]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000041	DISC	Henry Cavendish's experiments — isolation and measurement of "infla... [1766–1770]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000042	DISC	Joseph Priestley's six-volume *Experiments and Observations on Diff... [1774–1780]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000043	DISC	Carl Wilhelm Scheele independently obtains "fire air" by heating po... [1774–1778]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000044	DISC	Antoine Lavoisier's combustion work — repeats Scheele's mercury exp... [1775–1789]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000045	DISC	Lavoisier and Laplace — synthesis and analysis of water by combusti... [1783]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000046	DISC	Henry Cavendish independently synthesizes water by exploding hydrog... [1783–1785]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000047	DISC	Lavoisier, Guyton de Morveau, Berthollet, Fourcroy — *Méthode de no... [1787–1790]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000048	DISC	Edward Jenner's smallpox vaccine and Alessandro Volta's pile — the... [1796–1800]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000049	DISC	John Dalton's atomic theory — indivisible atoms [1803–1810]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000050	DISC	Berzelius' atomic weights — accurate weights for ~45 elements [1800–1813]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000051	DISC	Amedeo Avogadro's hypothesis — equal volumes of gases contain equal... [1811]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000052	DISC	Joseph Proust's law of definite proportions — compounds always cont... [1808–1810]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000053	DISC	Gay-Lussac's gas laws — combining volumes of gases are in simple wh... [1811–1826]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000054	DISC	Hans Christian Ørsted discovers that electric current deflects a co... [1820]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000055	DISC	Michael Faraday discovers benzene by distilling illuminating gas re... [1827–1830]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000056	DISC	Michael Faraday's laws of electrolysis — mass of substance deposite... [1831–1834]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000057	DISC	Friedrich Wöhler's synthesis of urea by heating ammonium cyanate —... [1828]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000058	DISC	Eilhard Mitscherlich's crystal isomorphism and benzene formula [1829–1835]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000059	DISC	Justus von Liebig's radical theory — organic compounds consist of r... [1832–1846]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000060	DISC	August Kekulé's early work — carbon tetravalence [1838–1855]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000061	DISC	Stanislao Cannizzaro's revival of Avogadro's hypothesis [1849–1860]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000062	DISC	Louis Pasteur's tartaric acid work — separates racemic acid into an... [1851–1858]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000063	DISC	Archibald Scott Couper and Kekulé independently propose structural... [1858–1865]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000064	DISC	Gustav Kirchhoff and Robert Bunsen's spectral analysis — flame emis... [1860–1863]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000065	DISC	John Newlands' law of octaves [1865–1869]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000066	DISC	Josiah Willard Gibbs' *On the Equilibrium of Heterogeneous Substanc... [1873–1879]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000067	DISC	Jacobus Henricus van't Hoff's *La chimie dans l'espace* and Joseph... [1876–1877]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000068	DISC	Svante Arrhenius' dissociation theory of electrolytes — explains co... [1884–1888]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000069	DISC	Walther Nernst's electrode potential theory — Nernst equation [1884–1897]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000070	DISC	Emil Fischer's sugar chemistry — establishes D-glucose structure, F... [1884–1893]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000071	DISC	Wilhelm Ostwald's catalysis and dilution law [1894–1898]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000072	DISC	Wilhelm Röntgen discovers X-rays [1895–1903]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000073	DISC	J.J [1897–1911]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000074	DISC	Max Planck's quantum hypothesis — energy emitted in discrete quanta... [1900–1905]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000075	DISC	Fritz Haber and Carl Bosch develop Haber-Bosch process — ammonia sy... [1908–1913]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000076	DISC	Niels Bohr's atomic model [1913–1916]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000077	DISC	Gilbert N [1918–1920]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000078	DISC	Linus Pauling's early work on chemical bond (1926 PhD [1920–1927]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000079	DISC	Louis de Broglie's matter waves [1924–1927]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000080	DISC	Lennard-Jones potential [1929–1932]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000081	DISC	Pauling's resonance theory — benzene as resonance hybrid [1928–1935]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000082	DISC	James Chadwick discovers neutron [1930–1932]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000083	DISC	Linus Pauling's hydrogen bond concept (1939 book [1935–1950]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000084	DISC	Glenn T [1940–1952]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000085	DISC	Max Perutz and John Kendrew solve hemoglobin and myoglobin structur... [1944–1955]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000086	DISC	Edward Purcell and Felix Bloch independently discover nuclear magne... [1945–1955]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000087	DISC	Archer John Porter Martin and Richard Laurence Millingen Synge deve... [1946–1953]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000088	DISC	Wolfgang Paul develops ion trap mass spectrometry [1947–1955]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000089	DISC	James Watson and Francis Crick's DNA double helix [1953]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000090	DISC	Max Perutz's hemoglobin structure [1958–1963]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000091	DISC	Linus Pauling's "Nature of the Chemical Bond" [1962–1969]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000092	DISC	Karl Ziegler's TiCl4/AlEt3 catalyst and Giulio Natta's isotactic po... [1964–1972]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000093	DISC	Geoffrey Wilkinson and Ernst Fischer's ferrocene — first sandwich c... [1965–1975]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000094	DISC	Yves Chauvin's mechanism for olefin metathesis [1973–1980]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000095	DISC	K [1982–1990]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000096	DISC	Paul E [1983–2005]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000097	DISC	Harry Kroto, Richard Smalley, Robert Curl discover C60 fullerene [1985–2004]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000098	DISC	Omar Yaghi's MOF-5 and Omar M [1995–2012]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000099	DISC	Robert H [2003–2015]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000100	DISC	Karikó and Weissman's nucleoside-modified mRNA enabling therapeutic... [2004–2020]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000101	DISC	Nobel Prize in Chemistry to Jean-Pierre Sauvage, Fraser Stoddart, B... [2016]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000102	DISC	Frances Arnold's directed evolution of enzymes [2018–2020]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000103	DISC	Nobel Prize to Carolyn Bertozzi, Morten Meldal, K [2022]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000104	DISC	Nobel Prize to Moungi Bawendi, Louis Brus, Aleksey Yekimov for quan... [2023]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000105	DISC	Nobel Prize to David Baker, Demis Hassabis and John Jumper — chemis... [2024]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000106	DISC	Possible early distillation of alcohol in China and India — archaeo... [c. 300 BCE – 200 CE (unverified)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000107	DISC	Alchemical mercury-sulfur theories attributed to Chinese *dan* alch... [c. 1st–3rd c. CE (unverified)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000108	DISC	Priority dispute between Dalton, Berzelius, and Wollaston on atomic... [1808–1810 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000109	DISC	Justus von Liebig's laboratory at Giessen becomes the model for tea... [1840s (unverified)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000110	DISC	Priority dispute over structural formulas — Kekulé vs Couper vs But... [1858–1865 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000111	DISC	Priority dispute over periodic table — Mendeleev, Lothar Meyer, New... [1869–1870 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000112	DISC	Radioactivity priority — Becquerel vs Curie vs Schmidt [1898–1903 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000113	DISC	Quantum mechanics priority — Schrödinger vs Heisenberg vs Dirac [1926–1928 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000114	DISC	DNA structure priority — Watson-Crick vs Franklin vs Wilkins [1946–1953 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000115	DISC	Protein folding and "Anfinsen's dogma" — Christian Anfinsen's ribon... [1950s–1970s (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000116	DISC	Fullerene and graphene priority — Kroto/Smalley/Curl vs earlier car... [1985–2010 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000117	DISC	CRISPR-Cas9 priority — Doudna/Charpentier vs Feng Zhang's parallel... [2012–2020 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000118	DISC	mRNA vaccine chemistry priority — Karikó/Weissman pseudouridine wor... [2016–2024 (contested)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000119	DISC	LK-99 claimed room-temperature superconductor — claims retracted [2020–2024 (unverified)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive
+DISC-000120	DISC	AI-driven autonomous chemistry labs demonstrate closed-loop materia... [2024–2026 (emerging, unverified)]	D091	16_HISTORY_AND_DISCOVERIES/discoveries_timeline.md	archive

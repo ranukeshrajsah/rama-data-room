@@ -1,0 +1,145 @@
+{
+  "document_id": "PHYS-D13",
+  "department": "III \u2014 Electromagnetism and Optics",
+  "domain": "Electronics and Circuit Physics",
+  "domain_number": 13,
+  "slug": "electronics",
+  "version": "1.0",
+  "status": "complete_audited",
+  "target_words": 75000,
+  "actual_words": 66329,
+  "installments": [
+    {
+      "file": "installments/PHYS-D13-Inst-01.md",
+      "words": 4050,
+      "coverage": "Part 1 complete; Part 2 \u00a7\u00a72.1\u20132.5 (through ~1907)"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-02.md",
+      "words": 7626,
+      "coverage": "Part 2 complete (\u00a7\u00a72.6\u20132.13, 1907 \u2192 present)"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-03.md",
+      "words": 8286,
+      "coverage": "Part 3 complete (\u00a7\u00a73.1\u20133.14) + Part 4 complete (\u00a7\u00a74.1\u20134.12)"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-04.md",
+      "words": 8040,
+      "coverage": "Part 5 complete (\u00a7\u00a75.1\u20135.13) + Part 6 complete (\u00a7\u00a76.1\u20136.9)"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-05.md",
+      "words": 7339,
+      "coverage": "Part 7a complete (\u00a7\u00a77.1\u20137.7: lumped circuits, AC/DC, transients, transmission lines, waveguides)"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-06.md",
+      "words": 7798,
+      "coverage": "Part 7b complete (\u00a7\u00a77.8\u20137.16: noise physics + semiconductor devices)"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-07.md",
+      "words": 6770,
+      "coverage": "Part 7c complete (\u00a7\u00a77.17\u20137.24); Part 7 COMPLETE"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-08.md",
+      "words": 7446,
+      "coverage": "Parts 8+9+10 complete (\u00a7\u00a78.1\u20138.6, 9.1\u20139.6, 10.1\u201310.10); treatise body COMPLETE"
+    },
+    {
+      "file": "installments/PHYS-D13-Inst-09.md",
+      "words": 8974,
+      "coverage": "Parts 11\u201315 complete (comparative, open problems, reference archive, synthesis, bibliography); TREATISE BODY COMPLETE"
+    },
+    {
+      "file": "installments/PHYS-D13-ERRATA-01.md",
+      "words": null,
+      "coverage": "ERRATA-01: dated corrections for audit findings A-1..A-10"
+    }
+  ],
+  "sections_completed": [
+    "Part 1 \u2014 Introduction, Scope & Definition (\u00a7\u00a71.1\u20131.7)",
+    "Part 2 \u2014 Historical Development (\u00a7\u00a72.1\u20132.13 complete)",
+    "Part 3 \u2014 Fundamental Concepts & Terminology (\u00a7\u00a73.1\u20133.14 complete)",
+    "Part 4 \u2014 Mathematical Foundations (\u00a7\u00a74.1\u20134.12 complete)",
+    "Part 5 \u2014 Fundamental Laws, Principles & Equations (\u00a7\u00a75.1\u20135.13 complete)",
+    "Part 6 \u2014 Theoretical Frameworks & Models (\u00a7\u00a76.1\u20136.9 complete)",
+    "Part 7a \u2014 Lumped circuits & transmission phenomena (\u00a7\u00a77.1\u20137.7 complete)",
+    "Part 7b \u2014 Noise & semiconductor device physics (\u00a7\u00a77.8\u20137.16 complete)",
+    "Part 7c \u2014 Analog, digital, power, signals, radio, displays (\u00a7\u00a77.17\u20137.24 complete); Part 7 COMPLETE",
+    "Part 8 \u2014 Experimental Foundations & Measurement (\u00a7\u00a78.1\u20138.6 complete)",
+    "Part 9 \u2014 Applications & Technology (\u00a7\u00a79.1\u20139.6 complete)",
+    "Part 10 \u2014 Advanced & Specialized Topics (\u00a7\u00a710.1\u201310.10 complete)",
+    "Part 11 \u2014 Comparative Analysis (\u00a711 complete)",
+    "Part 12 \u2014 Open Problems & Frontiers (\u00a712 complete)",
+    "Part 13 \u2014 Reference & Technical Archive (\u00a713 complete)",
+    "Part 14 \u2014 Critical Synthesis (\u00a714 complete)",
+    "Part 15 \u2014 Bibliography (\u00a715 complete)"
+  ],
+  "parts_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "parts_in_progress": [],
+  "equations": [],
+  "concepts": [],
+  "scientists": [],
+  "experiments": [],
+  "references": "plan/BIBLIOGRAPHY.md (60 candidate entries, staged)",
+  "related_domains": [
+    11,
+    12,
+    14,
+    15,
+    16,
+    20,
+    26,
+    27,
+    28,
+    30,
+    36,
+    41,
+    42,
+    43,
+    49,
+    50
+  ],
+  "open_problems": [],
+  "known_limitations": [
+    "Word count 66,329 vs 75,000 target (-11.6%); Parts 8-10 denser than planned",
+    "Inst-01 used provisional \u00a72.5/\u00a72.6 numbering for vacuum tubes (documented; Inst-02+ use plan TOC numbering)",
+    "1/f noise microscopic theory remains Level C/D open problem (Part 12)",
+    "ITRS/IRDS predictive status Level C/D",
+    "ERRATA-01 corrections apply to Inst-06/07/08 worked examples and headers; original prose unchanged per S4",
+    "Deep band theory, antennas, lasers, information theory proofs deferred to D11/D12/D14/D15/D27/D30"
+  ],
+  "last_revised": "2026-11-24",
+  "research_cutoff": "2026-11-24",
+  "audit_history": [
+    {
+      "date": "2026-11-24",
+      "type": "audit",
+      "file": "audit/PHYS-D13_AUDIT.md",
+      "result": "4 MAJOR, 5 MODERATE, 6 MINOR findings; no CRITICAL"
+    },
+    {
+      "date": "2026-11-24",
+      "type": "errata",
+      "file": "installments/PHYS-D13-ERRATA-01.md",
+      "result": "all findings dispositioned with verified corrections"
+    },
+    {
+      "date": "2026-11-24",
+      "type": "reaudit",
+      "file": "audit/PHYS-D13_REAUDIT.md",
+      "result": "all findings resolved or waived; status complete_audited"
+    }
+  ]
+}

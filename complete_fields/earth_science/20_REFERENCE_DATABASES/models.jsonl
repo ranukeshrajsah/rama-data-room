@@ -1,0 +1,18 @@
+{"id":"model_cesm","name":"CESM (Community Earth System Model)","category":"Earth system model","institution":"NCAR/DOE","resolution":"varies","description":"coupled atmosphere-ocean-land-ice model","verification_status":"verified"}
+{"id":"model_mpi_esm","name":"MPI-ESM","category":"Earth system model","institution":"MPI-M (Germany)","resolution":"~1.9°","description":"coupled climate model","verification_status":"verified"}
+{"id":"model_ukesm","name":"UKESM","category":"Earth system model","institution":"UK Met Office","resolution":"varies","description":"includes biogeochemistry","verification_status":"verified"}
+{"id":"model_canesm","name":"CanESM","category":"Earth system model","institution":"Environment Canada","resolution":"varies","description":"Canadian Earth System Model","verification_status":"verified"}
+{"id":"model_miroc","name":"MIROC-ESM","category":"Earth system model","institution":"NIES/JAMSTEC (Japan)","resolution":"varies","description":"Japanese Earth system model","verification_status":"verified"}
+{"id":"model_gfdl","name":"GFDL-CM4","category":"Earth system model","institution":"NOAA GFDL","resolution":"~1°","description":"US climate model","verification_status":"verified"}
+{"id":"model_ipsl","name":"IPSL-CM","category":"Earth system model","institution":"IPSL (France)","resolution":"varies","description":"French climate model","verification_status":"verified"}
+{"id":"model_hadgem","name":"HadGEM","category":"Earth system model","institution":"UK Met Office","resolution":"varies","description":"UK climate model family","verification_status":"verified"}
+{"id":"model_aurora","name":"Aurora","category":"Earth system model","institution":"NCAR","resolution":"high","description":"next-gen NCAR model","verification_status":"verified"}
+{"id":"model_hycom","name":"HYCOM","category":"ocean model","institution":"NOAA","resolution":"varies","description":"Hybrid Coordinate Ocean Model","verification_status":"verified"}
+{"id":"model_roms","name":"ROMS","category":"ocean model","institution":"UCSD/URI","resolution":"varies","description":"Regional Ocean Modeling System","verification_status":"verified"}
+{"id":"model_mom6","name":"MOM6","category":"ocean model","institution":"NOAA GFDL","resolution":"varies","description":"Modular Ocean Model","verification_status":"verified"}
+{"id":"model_nemo","name":"NEMO","category":"ocean model","institution":"European consortium","resolution":"varies","description":"European ocean model","verification_status":"verified"}
+{"id":"model_wrf","name":"WRF","category":"atmospheric model","institution":"NCAR/US community","resolution":"varies","description":"Weather Research and Forecasting model","verification_status":"verified"}
+{"id":"model_ecmwf","name":"IFS","category":"atmospheric model","institution":"ECMWF","resolution":"~9 km","description":"European Integrated Forecast System","verification_status":"verified"}
+{"id":"model_clm","name":"CLM","category":"land surface model","institution":"NCAR","resolution":"varies","description":"Community Land Model","verification_status":"verified"}
+{"id":"model_mead","name":"MEAD","category":"carbon cycle model","institution":"various","resolution":"—","description":"carbon-climate feedback","verification_status":"unverified"}
+{"id":"model_seismic","name":"OpenSHA","category":"seismic hazard model","institution":"USGS","resolution":"—","description":"earthquake probability model","verification_status":"verified"}

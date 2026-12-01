@@ -1,0 +1,67 @@
+{
+ "record_id": "PHYS-CS-MAIN-SORT_SCALING",
+ "record_type": "chart.series",
+ "series_name": "Sorting algorithm timing comparison (simulated)",
+ "x_label": "n log n",
+ "y_label": "time (s)",
+ "series": [
+  {
+   "series": "merge",
+   "points": [
+    [
+     100.0,
+     0.000133
+    ],
+    [
+     500.0,
+     0.000897
+    ],
+    [
+     1000.0,
+     0.001993
+    ],
+    [
+     5000.0,
+     0.012288
+    ],
+    [
+     20000.0,
+     0.057151
+    ]
+   ]
+  },
+  {
+   "series": "quick",
+   "points": [
+    [
+     100.0,
+     0.000266
+    ],
+    [
+     500.0,
+     0.001793
+    ],
+    [
+     1000.0,
+     0.003986
+    ],
+    [
+     5000.0,
+     0.024575
+    ],
+    [
+     20000.0,
+     0.114302
+    ]
+   ]
+  }
+ ],
+ "topic": "cs_main",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "O(n log n) both; constants differ"
+}

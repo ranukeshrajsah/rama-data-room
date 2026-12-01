@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "transcript.schema.json",
+  "title": "Transcript segment record (transcripts/*.jsonl)",
+  "allOf": [{"$ref": "record.schema.json"}],
+  "required": ["session_id", "speaker", "start_s", "end_s", "text"],
+  "properties": {
+    "record_type": {"enum": ["transcript.segment", "transcript.extraction_target"]},
+    "session_id": {"type": "string"},
+    "speaker": {"type": "string"},
+    "start_s": {"type": "number", "minimum": 0},
+    "end_s": {"type": "number", "minimum": 0},
+    "text": {"type": "string"},
+    "terms": {"type": "array", "items": {"type": "object", "required": ["term", "confidence"], "properties": {"term": {"type": "string"}, "confidence": {"type": "number"}, "alternates": {"type": "array", "items": {"type": "string"}}}}},
+    "key_quantities": {"type": "array"},
+    "action_items": {"type": "array"},
+    "low_confidence_terms": {"type": "array"},
+    "source_files": {"type": "array", "items": {"type": "string"}}
+  }
+}

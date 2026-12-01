@@ -1,0 +1,50 @@
+{
+ "record_id": "PHYS-ECONOMICS-MA-YIELD_CURVE",
+ "record_type": "chart.series",
+ "series_name": "Treasury yield curve (normal, upward sloping)",
+ "x_label": "maturity (yr)",
+ "y_label": "yield (%)",
+ "series": [
+  {
+   "series": "y(m)",
+   "points": [
+    [
+     0.083333,
+     4.0
+    ],
+    [
+     0.25,
+     4.1
+    ],
+    [
+     0.5,
+     4.0
+    ],
+    [
+     1.0,
+     3.9
+    ],
+    [
+     2.0,
+     3.7
+    ],
+    [
+     5.0,
+     3.5
+    ],
+    [
+     10.0,
+     3.4
+    ]
+   ]
+  }
+ ],
+ "topic": "economics_master_corpus",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "slope≈term premium"
+}

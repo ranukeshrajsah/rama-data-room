@@ -1,0 +1,1476 @@
+# PHYS-D46 QUANTUM GRAVITY — TABLE OF CONTENTS & WORD ALLOCATION
+
+**Target:** 75,000 words | **Installments planned:** 14 | **Parts:** 15 (universal blueprint spine) | **Research cutoff:** 2026-11-24
+**Status:** Stage-2 outline; awaits generation.
+**Allocation note:** BLUEPRINT §13 assigns D46 the corpus-standard 75,000-word target. The standard percentage-derived word column sums to 71,250 rather than 75,000, so this plan uses an explicit 75,000-word allocation: modest increases to Parts 3–7 and 10–15 reflect the breadth of competing quantum-gravity programs, black-hole information, phenomenology, and mathematical machinery.
+
+## Installment plan
+
+| Inst | File | Contents | Parts covered | Est. words |
+|------|------|----------|---------------|------------|
+| 01 | PHYS-D46-Inst-01.md | Front matter; Part 1; Part 2 §§2.1–2.5 | 1, 2a | 4,000 + 7,000 total for parts; installment target ~7,500 |
+| 02 | PHYS-D46-Inst-02.md | Part 2 §§2.6–2.13 | 2 | remaining ~4,500 plus front matter to reach ~7,000 for Part 2 |
+| 03 | PHYS-D46-Inst-03.md | Part 3 — concepts and terminology | 3 | 8,500 |
+| 04 | PHYS-D46-Inst-04.md | Part 4 — mathematical foundations | 4 | 8,500 |
+| 05 | PHYS-D46-Inst-05.md | Part 5 — laws, equations, and constraints | 5 | 8,500 |
+| 06 | PHYS-D46-Inst-06.md | Part 6 — theoretical frameworks and models | 6 | 7,000 |
+| 07 | PHYS-D46-Inst-07.md | Part 7 — phenomena and mechanisms | 7 | 7,000 |
+| 08 | PHYS-D46-Inst-08.md | Part 8 — experimental and observational foundations | 8 | 5,000 |
+| 09 | PHYS-D46-Inst-09.md | Part 9 — applications and technological implications | 9 | 4,000 |
+| 10 | PHYS-D46-Inst-10.md | Part 10 — advanced and specialized topics | 10 | 6,000 |
+| 11 | PHYS-D46-Inst-11.md | Parts 11–12 — comparative analysis and open problems | 11, 12 | 3,500 |
+| 12 | PHYS-D46-Inst-12.md | Part 13 — reference and technical archive | 13 | 2,500 |
+| 13 | PHYS-D46-Inst-13.md | Part 14 — critical scientific synthesis | 14 | 1,875 |
+| 14 | PHYS-D46-Inst-14.md | Part 15 — research bibliography and source archive | 15 | 1,625 |
+
+**Installment note:** Installments 01–02 jointly deliver Part 2; installments 11–14 group the shorter reference, synthesis, and bibliography parts. The sum of part allocations is exactly 75,000 words; installment estimates are nominal and may be adjusted at generation time without changing part totals.
+
+## Word allocation (sums to 75,000)
+
+| Part | Title | Words |
+|------|-------|-------|
+| 1 | Introduction, Scope & Definition | 4,000 |
+| 2 | Complete Historical Development | 7,000 |
+| 3 | Fundamental Concepts & Terminology | 8,500 |
+| 4 | Mathematical Foundations | 8,500 |
+| 5 | Fundamental Laws, Principles & Equations | 8,500 |
+| 6 | Theoretical Frameworks & Models | 7,000 |
+| 7 | Physical Phenomena & Mechanisms | 7,000 |
+| 8 | Experimental Foundations & Measurement | 5,000 |
+| 9 | Applications & Technological Implementations | 4,000 |
+| 10 | Advanced & Specialized Topics | 6,000 |
+| 11 | Comparative Analysis & Scientific Relationships | 1,750 |
+| 12 | Open Problems & Research Frontiers | 1,750 |
+| 13 | Reference & Technical Archive | 2,500 |
+| 14 | Critical Scientific Synthesis | 1,875 |
+| 15 | Research Bibliography & Source Archive | 1,625 |
+| **Total** |  | **75,000** |
+
+---
+
+## Hierarchical topic tree (Part → chapter → section → leaf topics)
+
+### PART 1 — INTRODUCTION, SCOPE AND DEFINITION (~4,000 w)
+- 1.1 Formal definition and etymology
+  - 1.1.1 “Quantum gravity” as a research program rather than one theory
+  - 1.1.2 “Gravity” as geometry, force, information, or emergent phenomenon
+  - 1.1.3 “Quantum” as superposition, operator algebra, path integral, or information
+  - 1.1.4 Why the phrase must be defined before comparing approaches
+- 1.2 Objects of investigation
+  - 1.2.1 Spacetime geometry, topology, causality, and measurement
+  - 1.2.2 Graviton-like fluctuations and metric perturbations
+  - 1.2.3 Spin-network and spin-foam states
+  - 1.2.4 Simplicial, causal-set, tensor, and holographic degrees of freedom
+- 1.3 Central questions
+  - 1.3.1 What is the microscopic structure of spacetime?
+  - 1.3.2 How does classical general relativity emerge?
+  - 1.3.3 How are singularities resolved or reinterpreted?
+  - 1.3.4 How is black-hole information preserved or transformed?
+  - 1.3.5 What replaces absolute time?
+- 1.4 Scope and boundaries
+  - 1.4.1 Boundary with GR foundations → D17
+  - 1.4.2 Boundary with cosmology → D33
+  - 1.4.3 Boundary with black holes → D34
+  - 1.4.4 Boundary with gravitational waves → D35
+  - 1.4.5 Boundary with string/M-theory → D47
+  - 1.4.6 Boundary with quantum information → D24
+  - 1.4.7 Boundary with quantum foundations → D25
+  - 1.4.8 Boundary with particle physics → D22
+- 1.5 Importance to physics
+  - 1.5.1 Completion of the physical law hierarchy
+  - 1.5.2 Test of background independence and emergence
+  - 1.5.3 Interface between geometry, information, and thermodynamics
+  - 1.5.4 Potential constraints on early-universe and black-hole physics
+- 1.6 Major branches overview
+  - 1.6.1 Perturbative and effective approaches
+  - 1.6.2 Canonical and loop approaches
+  - 1.6.3 Covariant, lattice, and discrete approaches
+  - 1.6.4 Holographic and information-theoretic approaches
+  - 1.6.5 Phenomenological and experimental approaches
+- 1.7 Reading conventions
+  - 1.7.1 SI units, Planck units, and natural units
+  - 1.7.2 Level A–E epistemic tags and source classes
+  - 1.7.3 Cross-domain citation conventions
+  - 1.7.4 Distinction between established results and proposals
+
+- 1.8 Level-3 leaf topics
+  - 1.8.1 Domain identity
+    - 1.8.1.1 Formal statement of what D46 owns
+  - 1.8.2 Problem taxonomy
+    - 1.8.2.1 UV, singularity, information, time, emergence
+  - 1.8.3 Approach taxonomy
+    - 1.8.3.1 Canonical, covariant, discrete, holographic, phenomenological
+  - 1.8.4 Boundary precision
+    - 1.8.4.1 Authoritative-home rulings against D17–D48
+  - 1.8.5 Epistemic framing
+    - 1.8.5.1 Level A–E classification of major claims
+  - 1.8.6 Central questions
+    - 1.8.6.1 Five benchmark problems stated precisely
+  - 1.8.7 Objects of study
+    - 1.8.7.1 Geometry, topology, causality, information
+  - 1.8.8 Neighbor map
+    - 1.8.8.1 Cross-domain dependency table
+  - 1.8.9 Contemporary relevance
+    - 1.8.9.1 Why D46 sits at the frontier
+  - 1.8.10 Notation plan
+    - 1.8.10.1 Units, indices, and signature conventions
+  - 1.8.11 Source plan
+    - 1.8.11.1 Primary versus review versus textbook anchors
+  - 1.8.12 Risk register
+    - 1.8.12.1 Fabrication, overclaim, and duplication risks
+  - 1.8.13 Reading path
+    - 1.8.13.1 Prerequisite order for installments
+  - 1.8.14 Completion metrics
+    - 1.8.14.1 Word, citation, and audit criteria
+  - 1.8.15 Terminology guardrails
+    - 1.8.15.1 Terms requiring explicit definition
+  - 1.8.16 Evidence guardrails
+    - 1.8.16.1 Established versus conjectural status
+  - 1.8.17 Mathematical guardrails
+    - 1.8.17.1 Where D03/D17/D21/D24 supplies tools
+  - 1.8.18 Experimental guardrails
+    - 1.8.18.1 Bounds versus discoveries
+  - 1.8.19 Historical guardrails
+    - 1.8.19.1 Priority and attribution cautions
+  - 1.8.20 Deliverable checklist
+    - 1.8.20.1 Stage-2 acceptance criteria
+
+### PART 2 — COMPLETE HISTORICAL DEVELOPMENT (~7,000 w)
+- 2.1 Pre-quantum gravity and natural units
+  - 2.1.1 Newtonian gravity and action-at-a-distance
+  - 2.1.2 Planck 1899 natural units and the Planck scale
+  - 2.1.3 Einstein 1915–1916 general relativity
+  - 2.1.4 Early attempts to quantize fields before renormalization
+- 2.2 First quantization attempts
+  - 2.2.1 Bronstein 1936 quantized weak gravity
+  - 2.2.2 Fierz–Pauli 1939 linear spin-2 field
+  - 2.2.3 Gupta and BRST-inspired gauge structure
+  - 2.2.4 Deser 1970 self-interaction and consistency
+- 2.3 Canonical quantum gravity
+  - 2.3.1 ADM formulation and Hamiltonian constraints
+  - 2.3.2 DeWitt 1960s Wheeler–DeWitt program
+  - 2.3.3 Problem of time and frozen formalism
+  - 2.3.4 Dirac quantization and master constraint ideas
+- 2.4 Path-integral and particle approaches
+  - 2.4.1 Feynman 1963 graviton lectures
+  - 2.4.2 Euclidean path integral over metrics
+  - 2.4.3 One-loop divergences and higher-loop obstructions
+  - 2.4.4 Effective field theory interpretation
+- 2.5 The divergence crisis and field-theoretic reformulation
+  - 2.5.1 ’t Hooft–Veltman 1974 one-loop calculation
+  - 2.5.2 Weinberg 1979 asymptotic safety seed
+  - 2.5.3 Donoghue’s low-energy effective gravity
+  - 2.5.4 Shift from “quantize gravity” to “complete gravity”
+- 2.6 Loop quantum gravity
+  - 2.6.1 Ashtekar 1986/87 new variables
+  - 2.6.2 Spin networks and discrete geometry
+  - 2.6.3 LQG kinematics and spectra
+  - 2.6.4 Loop quantum cosmology and bounce scenarios
+  - 2.6.5 Rovelli’s relational and covariant programs
+- 2.7 Spin foams, GFT, and simplicial gravity
+  - 2.7.1 Ponzano–Regge and 3D state sums
+  - 2.7.2 Barrett–Crane 1998 relativistic spin networks
+  - 2.7.3 EPRL/FK and modern spin-foam models
+  - 2.7.4 Group field theory and tensor models
+  - 2.7.5 Semiclassical limits and continuum problems
+- 2.8 Alternative nonperturbative programs
+  - 2.8.1 Regge calculus and dynamical triangulation
+  - 2.8.2 CDT by Ambjørn, Jurkiewicz, and Loll
+  - 2.8.3 Asymptotic safety by Weinberg and Reuter
+  - 2.8.4 Causal sets by Sorkin
+  - 2.8.5 Twistor gravity and noncommutative geometry
+- 2.9 Holography and black-hole information
+  - 2.9.1 Bekenstein–Hawking entropy
+  - 2.9.2 ’t Hooft 1993 dimensional reduction
+  - 2.9.3 Susskind 1995 holographic principle
+  - 2.9.4 Bousso covariant entropy bound
+  - 2.9.5 Maldacena AdS/CFT and its D47 boundary
+- 2.10 Modern black-hole information crisis
+  - 2.10.1 Hawking 1976 information-loss argument
+  - 2.10.2 Page curve and black-hole complementarity
+  - 2.10.3 AMPS 2012 firewall argument
+  - 2.10.4 Islands, replica wormholes, and quantum extremal surfaces
+  - 2.10.5 Soft hair, fuzzballs, N-portrait, and final-state proposals
+- 2.11 Emergent and phenomenological gravity
+  - 2.11.1 Jacobson 1995 Einstein equation as thermodynamic state
+  - 2.11.2 Padmanabhan thermodynamic gravity
+  - 2.11.3 Verlinde entropic/emergent gravity
+  - 2.11.4 Analog gravity and experimental programs
+- 2.12 Contemporary synthesis and fragmentation
+  - 2.12.1 Convergence around geometry, information, and renormalization
+  - 2.12.2 Remaining disagreements about background, discreteness, and time
+  - 2.12.3 Role of numerical and observational constraints
+  - 2.12.4 Why quantum gravity remains an open frontier
+
+- 2.13 Level-3 leaf topics
+  - 2.13.1 Planck-scale origins
+    - 2.13.1.1 Planck 1899 units and their later interpretation
+  - 2.13.2 Relativistic foundations
+    - 2.13.2.1 Einstein 1915–1916 GR as the classical target
+  - 2.13.3 Early quantization
+    - 2.13.3.1 Bronstein 1936 weak-field program
+  - 2.13.4 Spin-2 kinematics
+    - 2.13.4.1 Fierz–Pauli 1939 linearized gravity
+  - 2.13.5 Self-interaction
+    - 2.13.5.1 Deser 1970 consistency derivation
+  - 2.13.6 Canonical turn
+    - 2.13.6.1 DeWitt and the Wheeler–DeWitt equation
+  - 2.13.7 Path-integral turn
+    - 2.13.7.1 Feynman 1963 graviton lectures
+  - 2.13.8 Divergence crisis
+    - 2.13.8.1 ’t Hooft–Veltman 1974 one-loop result
+  - 2.13.9 EFT reinterpretation
+    - 2.13.9.1 Donoghue low-energy effective gravity
+  - 2.13.10 Ashtekar revolution
+    - 2.13.10.1 New variables 1986–1987
+  - 2.13.11 Spin-network history
+    - 2.13.11.1 Penrose 1971 combinatorial precursor
+  - 2.13.12 Covariant LQG
+    - 2.13.12.1 Barrett–Crane to EPRL/FK
+  - 2.13.13 GFT unification
+    - 2.13.13.1 Oriti tensor/GFT synthesis
+  - 2.13.14 CDT history
+    - 2.13.14.1 Ambjørn–Jurkiewicz–Loll program
+  - 2.13.15 Asymptotic safety
+    - 2.13.15.1 Weinberg 1979 to Reuter 1998
+  - 2.13.16 Causal-set history
+    - 2.13.16.1 Sorkin discreteness and order
+  - 2.13.17 Holographic turn
+    - 2.13.17.1 ’t Hooft–Susskind–Bousso bounds
+  - 2.13.18 Information crisis
+    - 2.13.18.1 Hawking 1976 to AMPS 2012
+  - 2.13.19 Modern resolutions
+    - 2.13.19.1 Islands, Page curve, and replica wormholes
+  - 2.13.20 Historical cautions
+    - 2.13.20.1 Priority, myth, and presentist readings
+
+### PART 3 — FUNDAMENTAL CONCEPTS & TERMINOLOGY (~8,500 w)
+- 3.1 Foundational concepts
+  - 3.1.1 Background independence
+  - 3.1.2 Diffeomorphism invariance and active/passive views
+  - 3.1.3 General covariance versus coordinate invariance
+  - 3.1.4 Dynamical geometry and causal structure
+  - 3.1.5 Emergence of classical spacetime
+- 3.2 Quantum-geometric degrees of freedom
+  - 3.2.1 Graviton and spin-2 excitations
+  - 3.2.2 Holonomy and flux variables
+  - 3.2.3 Spin networks and intertwiners
+  - 3.2.4 Spin foams and simplicial amplitudes
+  - 3.2.5 Causal sets, partial orders, and sprinklings
+  - 3.2.6 Tensor networks, matrix models, and random geometry
+- 3.3 Constraints and time
+  - 3.3.1 Hamiltonian constraint
+  - 3.3.2 Diffeomorphism constraint
+  - 3.3.3 Master constraint and anomaly freedom
+  - 3.3.4 Problem of time and frozen formalism
+  - 3.3.5 Semiclassical time, relational time, and clock variables
+  - 3.3.6 Quantum reference frames
+- 3.4 Renormalization and effective descriptions
+  - 3.4.1 Perturbative nonrenormalizability
+  - 3.4.2 Effective field theory and curvature expansion
+  - 3.4.3 Functional renormalization group
+  - 3.4.4 Asymptotic safety and fixed points
+  - 3.4.5 Continuum limit and universality
+- 3.5 Black holes, entropy, and information
+  - 3.5.1 Event horizon, apparent horizon, and quantum extremal surface
+  - 3.5.2 Bekenstein–Hawking entropy
+  - 3.5.3 Hawking radiation and temperature
+  - 3.5.4 Information paradox and Page curve
+  - 3.5.5 Firewalls, complementarity, and state dependence
+  - 3.5.6 Soft hair, fuzzballs, remnants, and microstate programs
+- 3.6 Semiclassical gravity
+  - 3.6.1 Quantum field theory in curved spacetime
+  - 3.6.2 Renormalized stress tensor
+  - 3.6.3 Semiclassical Einstein equation
+  - 3.6.4 Particle creation and vacuum ambiguity
+  - 3.6.5 Strong versus weak singularities
+- 3.7 Holography and information bounds
+  - 3.7.1 Bekenstein bound
+  - 3.7.2 Covariant entropy bound and light sheets
+  - 3.7.3 Holographic principle
+  - 3.7.4 AdS/CFT as boundary reference
+  - 3.7.5 Entanglement wedge and quantum extremal surface
+- 3.8 Quantum gravity phenomenology
+  - 3.8.1 Lorentz violation and modified dispersion
+  - 3.8.2 Doubly special relativity and deformed special relativity
+  - 3.8.3 Minimal length and generalized uncertainty principle
+  - 3.8.4 Spacetime foam and holographic noise
+  - 3.8.5 Analog gravity and laboratory analogs
+- 3.9 Terminology distinctions
+  - 3.9.1 Canonical gravity versus loop quantum gravity
+  - 3.9.2 Spin network versus spin foam
+  - 3.9.3 Background independence versus background dependence
+  - 3.9.4 Renormalizable, nonrenormalizable, asymptotically safe
+  - 3.9.5 Hawking radiation, Unruh effect, and analog radiation
+  - 3.9.6 Information loss versus information retrieval
+- 3.10 Common misconceptions catalog
+  - 3.10.1 “Quantum gravity means gravitons only”
+  - 3.10.2 “Planck scale means all experiments are impossible”
+  - 3.10.3 “Singularity resolution is already proven”
+  - 3.10.4 “AdS/CFT solves quantum gravity for our universe”
+  - 3.10.5 “Emergent gravity is automatically confirmed by thermodynamic analogies”
+
+- 3.11 Level-3 leaf topics
+  - 3.11.1 Background independence
+    - 3.11.1.1 Definition and active/passive readings
+  - 3.11.2 Diffeomorphism invariance
+    - 3.11.2.1 Gauge versus physical redundancy
+  - 3.11.3 Quantum geometry
+    - 3.11.3.1 Discrete area, volume, and causal structure
+  - 3.11.4 Constraints
+    - 3.11.4.1 Hamiltonian, diffeomorphism, and master constraint
+  - 3.11.5 Problem of time
+    - 3.11.5.1 Frozen formalism and clock variables
+  - 3.11.6 Renormalization
+    - 3.11.6.1 Perturbative failure versus asymptotic safety
+  - 3.11.7 Singularities
+    - 3.11.7.1 Classical theorems and quantum criteria
+  - 3.11.8 Black-hole information
+    - 3.11.8.1 Unitarity, complementarity, and firewalls
+  - 3.11.9 Entropy bounds
+    - 3.11.9.1 Bekenstein, covariant, and RT formulas
+  - 3.11.10 Emergence
+    - 3.11.10.1 Classical GR, locality, and Lorentz invariance
+  - 3.11.11 Phenomenology
+    - 3.11.11.1 Lorentz violation, GUP, foam, and analogs
+  - 3.11.12 Terminology pairs
+    - 3.11.12.1 Canonical vs loop; spin network vs spin foam
+  - 3.11.13 Misconception checks
+    - 3.11.13.1 Gravitons-only and Planck-scale myths
+  - 3.11.14 Evidence labels
+    - 3.11.14.1 Level A–E claim tagging
+  - 3.11.15 Boundary labels
+    - 3.11.15.1 D17/D21/D24/D25/D33/D34/D47 handoffs
+  - 3.11.16 Mathematical objects
+    - 3.11.16.1 Holonomy, flux, intertwiner, causal set
+  - 3.11.17 Physical mechanisms
+    - 3.11.17.1 Particle creation, evaporation, bounce
+  - 3.11.18 Measurement concepts
+    - 3.11.18.1 Decoherence, reference frames, clocks
+  - 3.11.19 Status categories
+    - 3.11.19.1 Established, candidate, conjectural, speculative
+  - 3.11.20 Concept index plan
+    - 3.11.20.1 Glossary and symbol crosswalk
+
+### PART 4 — MATHEMATICAL FOUNDATIONS (~8,500 w)
+- 4.1 Geometry and fields on manifolds
+  - 4.1.1 Manifolds, metrics, connections, and curvature
+  - 4.1.2 ADM decomposition and constraint surfaces
+  - 4.1.3 Covariant derivatives and diffeomorphism covariance
+  - 4.1.4 Index notation, abstract indices, and tensor densities
+- 4.2 Canonical quantization mathematics
+  - 4.2.1 Phase space, Poisson brackets, and Dirac brackets
+  - 4.2.2 First- and second-class constraints
+  - 4.2.3 Dirac quantization of constrained systems
+  - 4.2.4 Master constraint and relational observables
+  - 4.2.5 Ashtekar variables, Barbero–Immirzi parameter, and reality conditions
+- 4.3 Representation theory and quantum geometry
+  - 4.3.1 SU(2), SL(2,C), and Spin(4) representations
+  - 4.3.2 Intertwiners and recoupling theory
+  - 4.3.3 Spin networks and holonomy-flux algebra
+  - 4.3.4 Area, volume, and length operators
+  - 4.3.5 Semiclassical coherent and weave states
+- 4.4 Path integrals and lattice geometry
+  - 4.4.1 Sum over histories and measure problem
+  - 4.4.2 Regge calculus and deficit angles
+  - 4.4.3 Dynamical triangulations and CDT
+  - 4.4.4 Causal sets as discrete path-integral histories
+  - 4.4.5 Heat-kernel and Schwinger–Keldysh techniques
+- 4.5 Spin foams and group field theory
+  - 4.5.1 Plebanski formulation and BF theory
+  - 4.5.2 Barrett–Crane, EPRL, and FK models
+  - 4.5.3 Vertex amplitudes, edge amplitudes, and face amplitudes
+  - 4.5.4 GFT partition functions and Feynman diagrams
+  - 4.5.5 Tensor models and large-N expansions
+- 4.6 Renormalization and functional methods
+  - 4.6.1 Wilsonian renormalization group
+  - 4.6.2 Functional RG equation and truncations
+  - 4.6.3 Fixed points, critical exponents, and relevant directions
+  - 4.6.4 Einstein–Hilbert truncation and matter couplings
+  - 4.6.5 Perturbative effective field theory
+- 4.7 Holography and quantum information mathematics
+  - 4.7.1 Entropy bounds and light sheets
+  - 4.7.2 Ryu–Takayanagi and quantum extremal surfaces
+  - 4.7.3 Replica trick and replica wormholes
+  - 4.7.4 Tensor networks and error correction
+  - 4.7.5 Complexity geometry and circuit interpretations
+- 4.8 Twistor, noncommutative, and spectral methods
+  - 4.8.1 Twistor algebra and incidence geometry
+  - 4.8.2 MHV amplitudes and twistor-string connections
+  - 4.8.3 Noncommutative geometry and spectral triples
+  - 4.8.4 Spectral action and gravity-plus-matter models
+- 4.9 Asymptotic and semiclassical methods
+  - 4.9.1 WKB approximation in gravity
+  - 4.9.2 Coherent states and polymer quantization
+  - 4.9.3 Effective equations and Born–Oppenheimer expansion
+  - 4.9.4 Saddle-point and large-spin limits
+- 4.10 Numerical and computational mathematics
+  - 4.10.1 Lattice sums and Monte Carlo methods
+  - 4.10.2 Spin-foam amplitude evaluation
+  - 4.10.3 Functional RG numerics
+  - 4.10.4 CDT simulations and observables
+  - 4.10.5 Verification, validation, and continuum extrapolation
+
+- 4.11 Level-3 leaf topics
+  - 4.11.1 Manifold toolkit
+    - 4.11.1.1 Metrics, connections, curvature, and ADM split
+  - 4.11.2 Constraint mechanics
+    - 4.11.2.1 Dirac brackets and anomaly freedom
+  - 4.11.3 Ashtekar variables
+    - 4.11.3.1 Canonical transformation and Barbero–Immirzi parameter
+  - 4.11.4 Spin networks
+    - 4.11.4.1 SU(2) graphs, intertwiners, and spectra
+  - 4.11.5 Path integrals
+    - 4.11.5.1 Measure problem and sum over histories
+  - 4.11.6 Regge calculus
+    - 4.11.6.1 Deficit angles and simplicial geometry
+  - 4.11.7 CDT
+    - 4.11.7.1 Lorentzian gluing and phase structure
+  - 4.11.8 Spin foams
+    - 4.11.8.1 Plebanski, BF, EPRL/FK amplitudes
+  - 4.11.9 GFT/tensor models
+    - 4.11.9.1 Combinatorial amplitudes and large-N limits
+  - 4.11.10 Functional RG
+    - 4.11.10.1 Wilsonian flow, truncations, fixed points
+  - 4.11.11 Holographic math
+    - 4.11.11.1 Entropy bounds, RT surfaces, replica trick
+  - 4.11.12 Twistor math
+    - 4.11.12.1 Twistors, incidence, and MHV amplitudes
+  - 4.11.13 Noncommutative math
+    - 4.11.13.1 Spectral triples and spectral action
+  - 4.11.14 Semiclassical methods
+    - 4.11.14.1 WKB, coherent states, Born–Oppenheimer
+  - 4.11.15 Numerical methods
+    - 4.11.15.1 Lattice Monte Carlo and amplitude evaluation
+  - 4.11.16 Validation plan
+    - 4.11.16.1 Dimensional checks and classical limits
+  - 4.11.17 Notation standards
+    - 4.11.17.1 Indices, signatures, and unit conventions
+  - 4.11.18 Prerequisite map
+    - 4.11.18.1 D03/D17/D20/D21/D24 tools used
+  - 4.11.19 Common pitfalls
+    - 4.11.19.1 Euclidean/Lorentzian and continuum errors
+  - 4.11.20 Mathematical deliverables
+    - 4.11.20.1 Equation derivations and worked examples
+
+### PART 5 — FUNDAMENTAL LAWS, PRINCIPLES & EQUATIONS (~8,500 w)
+- 5.1 Classical baseline laws
+  - 5.1.1 Einstein field equations
+  - 5.1.2 Bianchi identities and contracted Bianchi identity
+  - 5.1.3 Geodesic equation and conservation laws
+  - 5.1.4 Newtonian limit and post-Newtonian correspondence
+- 5.2 Perturbative quantum gravity equations
+  - 5.2.1 Linearized Einstein equations and Fierz–Pauli operator
+  - 5.2.2 Graviton propagator and vertex rules
+  - 5.2.3 One-loop divergences and counterterms
+  - 5.2.4 Effective action and curvature expansion
+- 5.3 Canonical constraints
+  - 5.3.1 Hamiltonian constraint
+  - 5.3.2 Spatial diffeomorphism constraint
+  - 5.3.3 Constraint algebra and anomaly freedom
+  - 5.3.4 Dirac observables and relational evolution
+- 5.4 Loop quantum gravity equations
+  - 5.4.1 Holonomy-flux algebra
+  - 5.4.2 Spin-network states and intertwiners
+  - 5.4.3 Area, volume, and length spectra
+  - 5.4.4 Hamiltonian constraint operators and master constraint
+  - 5.4.5 Spin-foam amplitudes and boundary states
+- 5.5 Path-integral and discrete equations
+  - 5.5.1 Regge action and deficit-angle equations
+  - 5.5.2 CDT partition function and causal gluing
+  - 5.5.3 Spin-foam vertex and face amplitudes
+  - 5.5.4 GFT action and combinatorial amplitudes
+  - 5.5.5 Causal-set growth rules and d’Alembertian
+- 5.6 Renormalization-group equations
+  - 5.6.1 Exact functional RG equation
+  - 5.6.2 Einstein–Hilbert truncation beta functions
+  - 5.6.3 Fixed-point conditions and critical exponents
+  - 5.6.4 Matter-gravity fixed points
+- 5.7 Semiclassical equations
+  - 5.7.1 Semiclassical Einstein equation
+  - 5.7.2 Renormalized stress-energy tensor
+  - 5.7.3 Particle-creation rate and Bogoliubov coefficients
+  - 5.7.4 Quantum singularity conditions
+- 5.8 Black-hole thermodynamics and information equations
+  - 5.8.1 Bekenstein–Hawking entropy formula
+  - 5.8.2 Hawking temperature and flux
+  - 5.8.3 Page curve and entropy inequalities
+  - 5.8.4 Quantum extremal surface and island formula
+  - 5.8.5 Replica wormhole prescription
+- 5.9 Holographic and entropic equations
+  - 5.9.1 Bekenstein bound
+  - 5.9.2 Covariant entropy bound
+  - 5.9.3 Ryu–Takayanagi entropy formula
+  - 5.9.4 Complexity conjectures
+  - 5.9.5 Jacobson and Verlinde thermodynamic-gravity equations
+- 5.10 Phenomenological equations
+  - 5.10.1 Modified dispersion relations
+  - 5.10.2 Generalized uncertainty principle
+  - 5.10.3 Minimal length and deformed commutators
+  - 5.10.4 Rainbow metrics and energy-dependent geometry
+  - 5.10.5 Analog-gravity dispersion and horizon conditions
+- 5.11 Equation catalog and validity map
+  - 5.11.1 Exact classical laws
+  - 5.11.2 Approximate and effective equations
+  - 5.11.3 Model-dependent equations
+  - 5.11.4 Conjectural equations
+  - 5.11.5 Cross-references to D17, D21, D33, D34, D47
+
+- 5.12 Level-3 leaf topics
+  - 5.12.1 Einstein equations
+    - 5.12.1.1 Classical baseline and semiclassical extension
+  - 5.12.2 Linearized gravity
+    - 5.12.2.1 Fierz–Pauli operator and graviton propagator
+  - 5.12.3 Divergences
+    - 5.12.3.1 One-loop counterterms and power counting
+  - 5.12.4 Constraints
+    - 5.12.4.1 Hamiltonian and diffeomorphism constraints
+  - 5.12.5 Holonomy-flux algebra
+    - 5.12.5.1 Ashtekar variables and spectra
+  - 5.12.6 Spin-foam amplitudes
+    - 5.12.6.1 Vertex, edge, and face amplitudes
+  - 5.12.7 GFT equations
+    - 5.12.7.1 Action, Feynman diagrams, and amplitudes
+  - 5.12.8 RG equations
+    - 5.12.8.1 Exact flow, truncations, fixed points
+  - 5.12.9 Semiclassical equations
+    - 5.12.9.1 Renormalized stress tensor and particle creation
+  - 5.12.10 Entropy formulas
+    - 5.12.10.1 Bekenstein–Hawking, Page, RT, islands
+  - 5.12.11 Holographic formulas
+    - 5.12.11.1 Bounds, light sheets, complexity conjectures
+  - 5.12.12 Phenomenological formulas
+    - 5.12.12.1 Dispersion, GUP, minimal length, rainbow metrics
+  - 5.12.13 Equation catalog
+    - 5.12.13.1 Exact, effective, model-dependent, conjectural
+  - 5.12.14 Derivation plan
+    - 5.12.14.1 Assumptions, steps, and validity limits
+  - 5.12.15 Units plan
+    - 5.12.15.1 SI, natural, and Planck units
+  - 5.12.16 Limiting cases
+    - 5.12.16.1 Newtonian, weak-field, and continuum limits
+  - 5.12.17 Cross-equation relations
+    - 5.12.17.1 GR, QFT, entropy, and RG connections
+  - 5.12.18 Numerical examples
+    - 5.12.18.1 Planck scales and black-hole scales
+  - 5.12.19 Common mistakes
+    - 5.12.19.1 Signature, index, and approximation errors
+  - 5.12.20 Equation index plan
+    - 5.12.20.1 Stable numbering and cross-references
+
+### PART 6 — THEORETICAL FRAMEWORKS AND MODELS (~7,000 w)
+- 6.1 Perturbative and effective frameworks
+  - 6.1.1 Graviton perturbation theory
+  - 6.1.2 General relativity as effective field theory
+  - 6.1.3 Heat-kernel and background-field methods
+  - 6.1.4 Limitations and UV completion problem
+- 6.2 Canonical quantum gravity
+  - 6.2.1 ADM variables and constraints
+  - 6.2.2 Dirac quantization
+  - 6.2.3 Master constraint program
+  - 6.2.4 Problem of time and relational dynamics
+- 6.3 Loop quantum gravity
+  - 6.3.1 Ashtekar–Barbero variables
+  - 6.3.2 Spin-network kinematics
+  - 6.3.3 Hamiltonian constraint and spin foams
+  - 6.3.4 Semiclassical states and recovery of GR
+  - 6.3.5 Status, successes, and unresolved issues
+- 6.4 Covariant spin-foam and GFT frameworks
+  - 6.4.1 Plebanski formulation
+  - 6.4.2 Barrett–Crane model
+  - 6.4.3 EPRL/FK models
+  - 6.4.4 Group field theory and tensor models
+  - 6.4.5 Continuum limit and semiclassical limit
+- 6.5 Lattice, simplicial, and discrete frameworks
+  - 6.5.1 Regge calculus
+  - 6.5.2 Dynamical triangulation and CDT
+  - 6.5.3 Quantum cellular automata and discrete gravity
+  - 6.5.4 Causal sets
+  - 6.5.5 Emergent geometry from random structures
+- 6.6 Renormalization-group frameworks
+  - 6.6.1 Functional RG and asymptotic safety
+  - 6.6.2 Einstein–Hilbert truncation
+  - 6.6.3 Matter-coupled fixed points
+  - 6.6.4 Predictivity and universality
+  - 6.6.5 Evidence and open problems
+- 6.7 Holographic and information frameworks
+  - 6.7.1 Holographic principle
+  - 6.7.2 AdS/CFT boundary reference
+  - 6.7.3 Ryu–Takayanagi and islands
+  - 6.7.4 Error correction and spacetime
+  - 6.7.5 ER=EPR and complexity conjectures
+- 6.8 Twistor, noncommutative, and geometric frameworks
+  - 6.8.1 Twistor gravity and MHV amplitudes
+  - 6.8.2 Noncommutative geometry
+  - 6.8.3 Spectral action
+  - 6.8.4 Quantum reference frames
+- 6.9 Emergent and thermodynamic frameworks
+  - 6.9.1 Jacobson thermodynamic gravity
+  - 6.9.2 Padmanabhan emergent gravity
+  - 6.9.3 Verlinde entropic gravity
+  - 6.9.4 Gravity as elasticity or fluid
+  - 6.9.5 Relation to holography and information
+- 6.10 Phenomenological and analog frameworks
+  - 6.10.1 DSR and rainbow gravity
+  - 6.10.2 Minimal length and GUP
+  - 6.10.3 Spacetime foam
+  - 6.10.4 Analog gravity systems
+  - 6.10.5 Experimental model discrimination
+- 6.11 Comparative status map
+  - 6.11.1 Established semiclassical framework
+  - 6.11.2 Strong candidate programs
+  - 6.11.3 Speculative but active programs
+  - 6.11.4 Dead ends and abandoned models
+
+- 6.12 Level-3 leaf topics
+  - 6.12.1 Perturbative framework
+    - 6.12.1.1 Graviton EFT and its limits
+  - 6.12.2 Canonical framework
+    - 6.12.2.1 Constraints, observables, and time
+  - 6.12.3 LQG framework
+    - 6.12.3.1 Spin networks and quantum geometry
+  - 6.12.4 Spin-foam framework
+    - 6.12.4.1 Covariant amplitudes and semiclassical limit
+  - 6.12.5 GFT framework
+    - 6.12.5.1 Third quantization and continuum limit
+  - 6.12.6 CDT framework
+    - 6.12.6.1 Causal triangulations and emergent de Sitter phase
+  - 6.12.7 Asymptotic safety
+    - 6.12.7.1 Fixed point, truncations, and predictivity
+  - 6.12.8 Causal sets
+    - 6.12.8.1 Order, discreteness, and nonlocal dynamics
+  - 6.12.9 Holographic framework
+    - 6.12.9.1 Bounds, islands, and emergent bulk
+  - 6.12.10 Emergent gravity
+    - 6.12.10.1 Thermodynamic and entropic derivations
+  - 6.12.11 Twistor framework
+    - 6.12.11.1 Amplitude geometry and quantum twistor gravity
+  - 6.12.12 Noncommutative framework
+    - 6.12.12.1 Spectral triples and spectral action
+  - 6.12.13 Phenomenological framework
+    - 6.12.13.1 DSR, GUP, foam, and analog tests
+  - 6.12.14 Status taxonomy
+    - 6.12.14.1 Established, candidate, conjectural, speculative
+  - 6.12.15 Comparative criteria
+    - 6.12.15.1 Background independence, UV, time, information
+  - 6.12.16 Failure modes
+    - 6.12.16.1 Anomalies, wrong limits, and measure problems
+  - 6.12.17 Cross-approach links
+    - 6.12.17.1 LQG/GFT/CDT/AS convergence points
+  - 6.12.18 Evidence review
+    - 6.12.18.1 Numerical, analytic, and observational status
+  - 6.12.19 Open questions per framework
+    - 6.12.19.1 Continuum limit, unitarity, and time
+  - 6.12.20 Framework index plan
+    - 6.12.20.1 Assumptions, predictions, and citations
+
+### PART 7 — PHYSICAL PHENOMENA & MECHANISMS (~7,000 w)
+*Typographical note: heading retained as “PHENOMENA” in generation.*
+- 7.1 Quantization of geometry
+  - 7.1.1 Discrete area and volume spectra
+  - 7.1.2 Spin-network excitations
+  - 7.1.3 Quantum fluctuations of causal structure
+  - 7.1.4 Spacetime foam
+- 7.2 Black-hole quantum phenomena
+  - 7.2.1 Hawking radiation and temperature
+  - 7.2.2 Black-hole entropy and microstate counting
+  - 7.2.3 Evaporation, remnants, and final state
+  - 7.2.4 Black-to-white transitions and tunneling
+  - 7.2.5 Fuzzballs, soft hair, and N-portrait
+- 7.3 Singularity resolution
+  - 7.3.1 Classical singularity theorems
+  - 7.3.2 Quantum singularity criteria
+  - 7.3.3 Loop quantum cosmology bounce
+  - 7.3.4 Black-hole interior resolution
+  - 7.3.5 Pre-big-bang and ekpyrotic alternatives
+- 7.4 Problem of time and relational dynamics
+  - 7.4.1 Frozen formalism
+  - 7.4.2 Internal clocks and evolving observables
+  - 7.4.3 Semiclassical time recovery
+  - 7.4.4 Quantum reference frames
+  - 7.4.5 Emergent time from entanglement or complexity
+- 7.5 Emergence of classical gravity
+  - 7.5.1 Coherent-state limit
+  - 7.5.2 Spin-foam semiclassical asymptotics
+  - 7.5.3 CDT de Sitter phase
+  - 7.5.4 Effective field theory matching
+  - 7.5.5 Post-Newtonian and weak-field limits
+- 7.6 Holographic and entanglement phenomena
+  - 7.6.1 Entanglement entropy and geometry
+  - 7.6.2 Ryu–Takayanagi surfaces
+  - 7.6.3 Islands and replica wormholes
+  - 7.6.4 Complexity growth
+  - 7.6.5 Error-corrected spacetime
+- 7.7 Quantum gravity phenomenology
+  - 7.7.1 Modified dispersion and Lorentz violation
+  - 7.7.2 Minimal length and GUP effects
+  - 7.7.3 Holographic noise
+  - 7.7.4 Vacuum birefringence and polarization tests
+  - 7.7.5 Analog radiation and laboratory analogs
+- 7.8 Cosmological quantum-gravity phenomena
+  - 7.8.1 Initial singularity and quantum cosmology
+  - 7.8.2 No-boundary and tunneling proposals
+  - 7.8.3 Inflationary initial conditions
+  - 7.8.4 Trans-Planckian problem
+  - 7.8.5 Primordial gravitational-wave signatures
+- 7.9 Gravitational-wave and strong-field probes
+  - 7.9.1 Ringdown deviations
+  - 7.9.2 Echoes and near-horizon structure
+  - 7.9.3 Polarization anomalies
+  - 7.9.4 Modified dispersion in propagation
+  - 7.9.5 Constraints from LIGO/Virgo/KAGRA/LISA prospects
+- 7.10 Entanglement and gravity experiments
+  - 7.10.1 Entanglement generation by gravitational interaction
+  - 7.10.2 Optomechanical and atom-interferometric tests
+  - 7.10.3 Bose–Einstein condensate analogs
+  - 7.10.4 Tabletop quantum-gravity signatures
+- 7.11 Cross-scale phenomena
+  - 7.11.1 Planck-scale discreteness
+  - 7.11.2 Mesoscopic quantum geometry
+  - 7.11.3 Black-hole horizon microphysics
+  - 7.11.4 Cosmological perturbations from quantum geometry
+
+- 7.12 Level-3 leaf topics
+  - 7.12.1 Geometry quantization
+    - 7.12.1.1 Area/volume spectra and spin-network excitations
+  - 7.12.2 Hawking radiation
+    - 7.12.2.1 Temperature, flux, and information content
+  - 7.12.3 Evaporation endpoint
+    - 7.12.3.1 Remnants, complete evaporation, or transition
+  - 7.12.4 Singularity resolution
+    - 7.12.4.1 LQC bounce and black-hole interior proposals
+  - 7.12.5 Problem of time
+    - 7.12.5.1 Clocks, observables, and semiclassical time
+  - 7.12.6 Emergence of GR
+    - 7.12.6.1 Coherent states, RG flow, and CDT phase
+  - 7.12.7 Entanglement geometry
+    - 7.12.7.1 RT surfaces, islands, and error correction
+  - 7.12.8 Lorentz phenomenology
+    - 7.12.8.1 Dispersion, birefringence, and threshold tests
+  - 7.12.9 Minimal length
+    - 7.12.9.1 GUP modifications to measurement and spectra
+  - 7.12.10 Holographic noise
+    - 7.12.10.1 Interferometric and atom-optical signatures
+  - 7.12.11 Analog radiation
+    - 7.12.11.1 Unruh/Hawking analogs and their limits
+  - 7.12.12 Quantum cosmology
+    - 7.12.12.1 Initial singularity, bounce, and inflation interface
+  - 7.12.13 Strong-field probes
+    - 7.12.13.1 Ringdown, echoes, and near-horizon structure
+  - 7.12.14 Entanglement experiments
+    - 7.12.14.1 Gravitational entanglement and optomechanics
+  - 7.12.15 Cross-scale mechanisms
+    - 7.12.15.1 Planck discreteness to macroscopic geometry
+  - 7.12.16 Mechanism status
+    - 7.12.16.1 Established, model-dependent, conjectural
+  - 7.12.17 Observable consequences
+    - 7.12.17.1 Spectra, timing, polarization, and noise
+  - 7.12.18 Failure modes
+    - 7.12.18.1 Wrong classical limit and Lorentz violation
+  - 7.12.19 Interdisciplinary links
+    - 7.12.19.1 Condensed matter, information, and cosmology
+  - 7.12.20 Mechanism index plan
+    - 7.12.20.1 Cause, effect, evidence, and domain handoff
+
+### PART 8 — EXPERIMENTAL FOUNDATIONS & MEASUREMENT (~5,000 w)
+- 8.1 Status of direct quantum-gravity detection
+  - 8.1.1 No confirmed direct detection
+  - 8.1.2 Indirect and model-dependent constraints
+  - 8.1.3 Distinction between bounds and discovery
+- 8.2 Lorentz-invariance and dispersion tests
+  - 8.2.1 Gamma-ray burst timing
+  - 8.2.2 Active galactic nuclei and TeV photons
+  - 8.2.3 Cosmic-ray threshold anomalies
+  - 8.2.4 Neutrino oscillation constraints
+  - 8.2.5 Gravitational-wave dispersion constraints
+- 8.3 Minimal length and uncertainty-principle tests
+  - 8.3.1 GUP-motivated optomechanics
+  - 8.3.2 Atomic and molecular spectroscopy bounds
+  - 8.3.3 Tabletop interferometry
+  - 8.3.4 Quantum-limited measurement interpretation
+- 8.4 Spacetime-foam and holographic-noise searches
+  - 8.4.1 Hogan-style interferometric noise
+  - 8.4.2 Atom-interferometer geometry tests
+  - 8.4.3 Optomechanical displacement noise
+  - 8.4.4 Existing null results and model dependence
+- 8.5 Analog gravity experiments
+  - 8.5.1 Unruh-effect analogs
+  - 8.5.2 Hawking-radiation analogs in fluids and optics
+  - 8.5.3 Bose–Einstein condensate horizons
+  - 8.5.4 Fiber-optical and water-wave analogs
+  - 8.5.5 What analogs do and do not prove
+- 8.6 Black-hole and strong-field observations
+  - 8.6.1 Event Horizon Telescope context
+  - 8.6.2 Gravitational-wave ringdown
+  - 8.6.3 Echo searches and near-horizon probes
+  - 8.6.4 X-ray and timing constraints
+- 8.7 Cosmological probes
+  - 8.7.1 CMB and inflationary constraints
+  - 8.7.2 Primordial gravitational waves
+  - 8.7.3 Large-scale structure and non-Gaussianity
+  - 8.7.4 Trans-Planckian sensitivity limits
+- 8.8 Experimental methodology
+  - 8.8.1 Calibration and systematic uncertainty
+  - 8.8.2 Model-dependent bounds
+  - 8.8.3 Null-result reporting
+  - 8.8.4 Future facilities: LISA, atom interferometers, optical clocks
+- 8.9 Evidence classification
+  - 8.9.1 Established semiclassical phenomena
+  - 8.9.2 Strong indirect constraints
+  - 8.9.3 Model-dependent predictions
+  - 8.9.4 Speculative signatures
+
+- 8.10 Level-3 leaf topics
+  - 8.10.1 Detection status
+    - 8.10.1.1 No confirmed direct quantum-gravity detection
+  - 8.10.2 Dispersion tests
+    - 8.10.2.1 GRB, AGN, cosmic-ray, neutrino, and GW timing
+  - 8.10.3 Minimal-length tests
+    - 8.10.3.1 Optomechanics, spectroscopy, and interferometry
+  - 8.10.4 Foam/noise tests
+    - 8.10.4.1 Holographic noise and geometry fluctuations
+  - 8.10.5 Analog experiments
+    - 8.10.5.1 Unruh/Hawking analogs in fluids, optics, BECs
+  - 8.10.6 Black-hole observations
+    - 8.10.6.1 EHT, ringdown, echoes, and timing
+  - 8.10.7 Cosmological probes
+    - 8.10.7.1 CMB, primordial GWs, and non-Gaussianity
+  - 8.10.8 Precision methodology
+    - 8.10.8.1 Calibration, systematics, and null results
+  - 8.10.9 Future facilities
+    - 8.10.9.1 LISA, atom interferometers, clocks, optomechanics
+  - 8.10.10 Evidence classes
+    - 8.10.10.1 Established, constrained, model-dependent, speculative
+  - 8.10.11 Experimental pitfalls
+    - 8.10.11.1 Backgrounds, model dependence, and overclaiming
+  - 8.10.12 Cross-domain tests
+    - 8.10.12.1 D35 GW, D44 AMO, D41 methods handoffs
+  - 8.10.13 Data interpretation
+    - 8.10.13.1 Bounds versus discovery claims
+  - 8.10.14 Reproducibility
+    - 8.10.14.1 Collaboration, calibration, and archival data
+  - 8.10.15 Sensitivity estimates
+    - 8.10.15.1 Planck-scale reach and realistic limits
+  - 8.10.16 Analog validity
+    - 8.10.16.1 Kinematic versus dynamical analogy
+  - 8.10.17 Astrophysical uncertainties
+    - 8.10.17.1 Source modeling and propagation effects
+  - 8.10.18 Experimental bibliography hooks
+    - 8.10.18.1 Collaboration papers and instrument references
+  - 8.10.19 Open experimental questions
+    - 8.10.19.1 What would constitute evidence
+  - 8.10.20 Experiment index plan
+    - 8.10.20.1 Observable, apparatus, bound, and status
+
+### PART 9 — APPLICATIONS & TECHNOLOGICAL IMPLEMENTATIONS (~4,000 w)
+- 9.1 Quantum information technology links
+  - 9.1.1 Holographic quantum error correction
+  - 9.1.2 Tensor networks and many-body simulation
+  - 9.1.3 Entanglement as geometric resource
+  - 9.1.4 Quantum simulation of lattice gravity models
+- 9.2 Precision measurement technology
+  - 9.2.1 Atom interferometry
+  - 9.2.2 Optical clocks and frequency combs
+  - 9.2.3 Optomechanical sensors
+  - 9.2.4 Gravitational-wave detector technology
+- 9.3 Computational physics applications
+  - 9.3.1 CDT and lattice simulations
+  - 9.3.2 Spin-foam amplitude computations
+  - 9.3.3 Functional RG numerical methods
+  - 9.3.4 Quantum geometry and tensor networks
+- 9.4 Astrophysics and cosmology applications
+  - 9.4.1 Black-hole microphysics and observations
+  - 9.4.2 Early-universe model building
+  - 9.4.3 Gravitational-wave signatures
+  - 9.4.4 Multi-messenger constraints
+- 9.5 Fundamental-physics crossovers
+  - 9.5.1 Particle physics and quantum gravity
+  - 9.5.2 Condensed-matter analogs
+  - 9.5.3 Quantum foundations and reference frames
+  - 9.5.4 Mathematics and theoretical computer science
+- 9.6 Technology readiness assessment
+  - 9.6.1 Demonstrated technology
+  - 9.6.2 Laboratory prototypes
+  - 9.6.3 Conceptual proposals
+  - 9.6.4 Speculative future applications
+
+- 9.7 Level-3 leaf topics
+  - 9.7.1 Quantum information links
+    - 9.7.1.1 Error correction, tensor networks, and geometry
+  - 9.7.2 Precision measurement
+    - 9.7.2.1 Atom interferometry, clocks, and optomechanics
+  - 9.7.3 Computational applications
+    - 9.7.3.1 Lattice gravity, spin foams, and functional RG numerics
+  - 9.7.4 Astrophysics applications
+    - 9.7.4.1 Black-hole microphysics and early-universe models
+  - 9.7.5 Fundamental crossovers
+    - 9.7.5.1 Particle physics, condensed matter, and foundations
+  - 9.7.6 Technology readiness
+    - 9.7.6.1 Demonstrated, prototype, conceptual, speculative
+  - 9.7.7 Sensor physics
+    - 9.7.7.1 Quantum-limited displacement and phase measurements
+  - 9.7.8 Simulation platforms
+    - 9.7.8.1 Quantum simulators and analog systems
+  - 9.7.9 Data-analysis methods
+    - 9.7.9.1 Bounds extraction and model comparison
+  - 9.7.10 Engineering constraints
+    - 9.7.10.1 Noise, stability, and systematic control
+  - 9.7.11 Cross-domain handoffs
+    - 9.7.11.1 D41/D42/D44/D24 authoritative boundaries
+  - 9.7.12 Societal context
+    - 9.7.12.1 Why precision tests matter beyond QG
+  - 9.7.13 Application risks
+    - 9.7.13.1 Overstating technological readiness
+  - 9.7.14 Validation metrics
+    - 9.7.14.1 Reproducibility and independent confirmation
+  - 9.7.15 Future instrumentation
+    - 9.7.15.1 Space-based and tabletop prospects
+  - 9.7.16 Analog-to-fundamental mapping
+    - 9.7.16.1 When analogies constrain real gravity
+  - 9.7.17 Computational validation
+    - 9.7.17.1 Convergence, continuum limit, and error budgets
+  - 9.7.18 Application bibliography hooks
+    - 9.7.18.1 Instrument and collaboration references
+  - 9.7.19 Open application questions
+    - 9.7.19.1 Which signatures are realistically reachable
+  - 9.7.20 Application index plan
+    - 9.7.20.1 Technology, physics basis, and maturity
+
+### PART 10 — ADVANCED & SPECIALIZED TOPICS (~6,000 w)
+- 10.1 Canonical quantum gravity in depth
+  - 10.1.1 ADM and Ashtekar formulations compared
+  - 10.1.2 Constraint algebra and anomalies
+  - 10.1.3 Master constraint and Dirac observables
+  - 10.1.4 Problem of time programs
+- 10.2 Loop quantum gravity research frontiers
+  - 10.2.1 Spin-network dynamics
+  - 10.2.2 Spin-foam amplitudes and semiclassical limit
+  - 10.2.3 Loop quantum cosmology and effective equations
+  - 10.2.4 Quantum reduced loop gravity
+  - 10.2.5 Black-hole entropy in LQG
+- 10.3 Covariant quantum gravity
+  - 10.3.1 Plebanski and BF formulations
+  - 10.3.2 Barrett–Crane model and its defects
+  - 10.3.3 EPRL/FK models and simplicity constraints
+  - 10.3.4 Lorentzian spin foams
+  - 10.3.5 Group field theory and continuum limit
+- 10.4 Discrete quantum gravity
+  - 10.4.1 Regge calculus
+  - 10.4.2 Dynamical triangulation
+  - 10.4.3 CDT phase diagram and de Sitter phase
+  - 10.4.4 Causal sets and nonlocal dynamics
+  - 10.4.5 Tensor models and matrix models
+- 10.5 Asymptotic safety in depth
+  - 10.5.1 Functional RG equation
+  - 10.5.2 Einstein–Hilbert truncation
+  - 10.5.3 Higher-derivative and matter truncations
+  - 10.5.4 Fixed-point evidence and criticism
+  - 10.5.5 Phenomenological implications
+- 10.6 Holography, information, and complexity
+  - 10.6.1 Entanglement entropy and geometry
+  - 10.6.2 Replica wormholes and islands
+  - 10.6.3 Complexity conjectures
+  - 10.6.4 Error correction and bulk reconstruction
+  - 10.6.5 ER=EPR and traversable wormholes
+- 10.7 Twistor and amplitude approaches
+  - 10.7.1 Twistor algebra and incidence relations
+  - 10.7.2 MHV and generalized unitarity
+  - 10.7.3 Twistor-string theory boundary with D47
+  - 10.7.4 Twistor gravity status
+- 10.8 Noncommutative and spectral approaches
+  - 10.8.1 Spectral triples
+  - 10.8.2 Spectral action
+  - 10.8.3 Noncommutative spacetime and UV regularization
+  - 10.8.4 Relation to standard model and gravity
+- 10.9 Quantum cosmology frontier
+  - 10.9.1 Wheeler–DeWitt quantum cosmology
+  - 10.9.2 Hartle–Hawking and Vilenkin proposals
+  - 10.9.3 Loop quantum cosmology bounce
+  - 10.9.4 Ekpyrotic and pre-big-bang scenarios
+  - 10.9.5 Inflationary initial conditions
+- 10.10 Black-hole microphysics frontier
+  - 10.10.1 State counting across approaches
+  - 10.10.2 Isolated horizons and quasinormal modes
+  - 10.10.3 Remnants versus complete evaporation
+  - 10.10.4 Firewalls and state dependence
+  - 10.10.5 Soft hair and microstate geometry
+- 10.11 Quantum gravity phenomenology frontier
+  - 10.11.1 Lorentz violation and DSR
+  - 10.11.2 Minimal length and GUP
+  - 10.11.3 Holographic noise and spacetime foam
+  - 10.11.4 Analog gravity and entanglement tests
+- 10.12 Mathematical open problems
+  - 10.12.1 Measure problem in path integrals
+  - 10.12.2 Continuum limit in spin foams/GFT
+  - 10.12.3 Anomaly freedom in quantum constraints
+  - 10.12.4 Definition of time and observables
+  - 10.12.5 Rigorous semiclassical limit
+
+- 10.13 Level-3 leaf topics
+  - 10.13.1 Canonical depth
+    - 10.13.1.1 Constraint algebra and anomaly freedom
+  - 10.13.2 LQG depth
+    - 10.13.2.1 Spin-network dynamics and semiclassical states
+  - 10.13.3 Spin-foam depth
+    - 10.13.3.1 Vertex asymptotics and simplicity constraints
+  - 10.13.4 GFT depth
+    - 10.13.4.1 Continuum limit and renormalization
+  - 10.13.5 CDT depth
+    - 10.13.5.1 Phase diagram and effective action
+  - 10.13.6 Asymptotic safety depth
+    - 10.13.6.1 Matter couplings and predictive power
+  - 10.13.7 Holography depth
+    - 10.13.7.1 Islands, replica wormholes, and complexity
+  - 10.13.8 Twistor depth
+    - 10.13.8.1 MHV amplitudes and twistor gravity
+  - 10.13.9 Noncommutative depth
+    - 10.13.9.1 Spectral triples and spectral action
+  - 10.13.10 Quantum cosmology depth
+    - 10.13.10.1 No-boundary, tunneling, and LQC
+  - 10.13.11 Black-hole depth
+    - 10.13.11.1 Microstates, soft hair, fuzzballs, N-portrait
+  - 10.13.12 Phenomenology depth
+    - 10.13.12.1 DSR, GUP, foam, and analog tests
+  - 10.13.13 Mathematical open problems
+    - 10.13.13.1 Measure, convergence, and observables
+  - 10.13.14 Advanced derivations
+    - 10.13.14.1 Worked examples for each program
+  - 10.13.15 Specialist comparisons
+    - 10.13.15.1 Where programs agree and diverge
+  - 10.13.16 Frontier criteria
+    - 10.13.16.1 What would count as progress
+  - 10.13.17 Technical cautions
+    - 10.13.17.1 Truncation, approximation, and signature errors
+  - 10.13.18 Cross-domain depth
+    - 10.13.18.1 D21/D24/D33/D34/D35/D47 handoffs
+  - 10.13.19 Research-frontier map
+    - 10.13.19.1 Active, stalled, and abandoned directions
+  - 10.13.20 Advanced index plan
+    - 10.13.20.1 Topic, method, evidence, and status
+
+### PART 11 — COMPARATIVE ANALYSIS & SCIENTIFIC RELATIONSHIPS (~1,750 w)
+- 11.1 Relationship to D17 General Relativity
+  - 11.1.1 GR as classical baseline
+  - 11.1.2 Where quantum gravity modifies GR
+  - 11.1.3 Post-Newtonian correspondence
+- 11.2 Relationship to D21 Quantum Field Theory
+  - 11.2.1 Canonical and path-integral methods
+  - 11.2.2 Renormalization and effective field theory
+  - 11.2.3 Failure of perturbative gravity
+- 11.3 Relationship to D20 Quantum Mechanics
+  - 11.3.1 Superposition, measurement, and gravity
+  - 11.3.2 Decoherence and classical geometry
+  - 11.3.3 Quantum reference frames
+- 11.4 Relationship to D24 Quantum Information
+  - 11.4.1 Entanglement and geometry
+  - 11.4.2 Error correction and spacetime
+  - 11.4.3 Quantum channels and black holes
+- 11.5 Relationship to D25 Foundations
+  - 11.5.1 Problem of time
+  - 11.5.2 Interpretation dependence
+  - 11.5.3 Measurement and emergence
+- 11.6 Relationship to D33/D34/D35/D47/D48
+  - 11.6.1 Cosmology, black holes, gravitational waves
+  - 11.6.2 String theory and holography
+  - 11.6.3 Dark sector and modified gravity context
+- 11.7 Comparative table of approaches
+  - 11.7.1 Background independence
+  - 11.7.2 UV behavior
+  - 11.7.3 Singularities
+  - 11.7.4 Black-hole information
+  - 11.7.5 Time and observables
+  - 11.7.6 Phenomenological reach
+
+- 11.8 Level-3 leaf topics
+  - 11.8.1 GR relationship
+    - 11.8.1.1 Classical baseline and quantum corrections
+  - 11.8.2 QFT relationship
+    - 11.8.2.1 Background fields, renormalization, and EFT
+  - 11.8.3 QM relationship
+    - 11.8.3.1 Superposition, measurement, and decoherence
+  - 11.8.4 Quantum information relationship
+    - 11.8.4.1 Entanglement, error correction, and geometry
+  - 11.8.5 Foundations relationship
+    - 11.8.5.1 Time, ontology, and interpretation boundaries
+  - 11.8.6 Cosmology/black-hole/GW relationships
+    - 11.8.6.1 D33/D34/D35 handoffs and shared problems
+  - 11.8.7 String/holography relationship
+    - 11.8.7.1 D47 boundary and AdS/CFT evidence
+  - 11.8.8 Dark-sector context
+    - 11.8.8.1 D48 modified/emergent gravity cautions
+  - 11.8.9 Comparative table axes
+    - 11.8.9.1 Background independence, UV, time, information
+  - 11.8.10 Approach contrasts
+    - 11.8.10.1 LQG, AS, CDT, causal sets, holography
+  - 11.8.11 Shared assumptions
+    - 11.8.11.1 Quantum principles and relativistic covariance
+  - 11.8.12 Divergent assumptions
+    - 11.8.12.1 Discreteness, topology, and emergence
+  - 11.8.13 Evidence comparison
+    - 11.8.13.1 Numerical, analytic, and observational status
+  - 11.8.14 Boundary enforcement
+    - 11.8.14.1 Authoritative-home and cross-reference rules
+  - 11.8.15 Conceptual dependencies
+    - 11.8.15.1 Which domains supply prerequisites
+  - 11.8.16 Methodological differences
+    - 11.8.16.1 Canonical, path-integral, lattice, information
+  - 11.8.17 Phenomenological overlap
+    - 11.8.17.1 Shared signatures and discriminating tests
+  - 11.8.18 Synthesis cautions
+    - 11.8.18.1 Avoiding false equivalence between programs
+  - 11.8.19 Comparative index plan
+    - 11.8.19.1 Domain, overlap, boundary, citation
+  - 11.8.20 Relationship checklist
+    - 11.8.20.1 What D46 must not duplicate
+
+### PART 12 — OPEN PROBLEMS & RESEARCH FRONTIERS (~1,750 w)
+- 12.1 Black-hole information
+  - 12.1.1 Full resolution of unitarity
+  - 12.1.2 State-dependent interiors
+  - 12.1.3 Firewalls versus complementarity
+  - 12.1.4 Endpoint of evaporation
+- 12.2 Singularity resolution
+  - 12.2.1 Physical mechanism
+  - 12.2.2 Black-hole interior
+  - 12.2.3 Cosmological initial singularity
+  - 12.2.4 Quantum singularity criteria
+- 12.3 Problem of time
+  - 12.3.1 Physical clock variables
+  - 12.3.2 Relational observables
+  - 12.3.3 Semiclassical time recovery
+  - 12.3.4 Quantum reference frames
+- 12.4 Renormalization and UV completion
+  - 12.4.1 Asymptotic safety proof
+  - 12.4.2 Nonperturbative fixed points
+  - 12.4.3 Effective field theory limits
+  - 12.4.4 Relation to string theory
+- 12.5 Emergence and semiclassical limit
+  - 12.5.1 Recovery of GR
+  - 12.5.2 Lorentz invariance
+  - 12.5.3 Locality and causality
+  - 12.5.4 Decoherence of geometry
+- 12.6 Experimental and phenomenological problems
+  - 12.6.1 Planck-scale probes
+  - 12.6.2 Lorentz-violation tests
+  - 12.6.3 Minimal-length tests
+  - 12.6.4 Analog and tabletop experiments
+- 12.7 Foundational and interpretive problems
+  - 12.7.1 Measurement in quantum gravity
+  - 12.7.2 Ontology of spacetime
+  - 12.7.3 Background independence versus emergence
+  - 12.7.4 Relation to quantum foundations
+- 12.8 Cross-domain frontiers
+  - 12.8.1 Holographic dictionary
+  - 12.8.2 Swampland and landscape
+  - 12.8.3 Primordial gravitational waves
+  - 12.8.4 Quantum gravity and particle physics
+- 12.9 Classification of open problems
+  - 12.9.1 Established but unresolved
+  - 12.9.2 Actively researched
+  - 12.9.3 Conjectural
+  - 12.9.4 Speculative
+
+- 12.10 Level-3 leaf topics
+  - 12.10.1 Information problem
+    - 12.10.1.1 Unitarity, islands, and endpoint
+  - 12.10.2 Singularity problem
+    - 12.10.2.1 Physical mechanism and quantum criteria
+  - 12.10.3 Time problem
+    - 12.10.3.1 Clocks, observables, and reference frames
+  - 12.10.4 UV problem
+    - 12.10.4.1 Fixed point, continuum limit, or string completion
+  - 12.10.5 Emergence problem
+    - 12.10.5.1 GR, locality, Lorentz invariance, and decoherence
+  - 12.10.6 Experimental problem
+    - 12.10.6.1 Planck-scale probes and realistic bounds
+  - 12.10.7 Microstate problem
+    - 12.10.7.1 Counting states and horizon geometry
+  - 12.10.8 Evaporation problem
+    - 12.10.8.1 Endpoint, remnants, and information retrieval
+  - 12.10.9 Holographic dictionary
+    - 12.10.9.1 Bulk-boundary map and swampland boundary
+  - 12.10.10 Foundational problems
+    - 12.10.10.1 Measurement, ontology, and interpretation
+  - 12.10.11 Cosmological problems
+    - 12.10.11.1 Initial conditions and trans-Planckian modes
+  - 12.10.12 Mathematical problems
+    - 12.10.12.1 Anomalies, measures, and convergence
+  - 12.10.13 Phenomenological problems
+    - 12.10.13.1 Lorentz violation, GUP, and foam tests
+  - 12.10.14 Cross-domain problems
+    - 12.10.14.1 D33/D34/D35/D47/D48 interfaces
+  - 12.10.15 Problem status labels
+    - 12.10.15.1 Established, active, conjectural, speculative
+  - 12.10.16 Evidence needed
+    - 12.10.16.1 What observation or theorem would resolve each
+  - 12.10.17 Theoretical obstacles
+    - 12.10.17.1 Background independence and nonperturbativity
+  - 12.10.18 Research approaches
+    - 12.10.18.1 Analytic, numerical, observational, mathematical
+  - 12.10.19 Risk of premature closure
+    - 12.10.19.1 Claims beyond current evidence
+  - 12.10.20 Problem index plan
+    - 12.10.20.1 Statement, importance, evidence, and status
+
+### PART 13 — REFERENCE & TECHNICAL ARCHIVE (~2,500 w)
+- 13.1 Glossary
+  - 13.1.1 Quantum-gravity terminology
+  - 13.1.2 Loop-quantum-gravity terminology
+  - 13.1.3 Holography and information terminology
+  - 13.1.4 Phenomenology terminology
+- 13.2 Equation index
+  - 13.2.1 Einstein and linearized equations
+  - 13.2.2 Constraints and spectra
+  - 13.2.3 Spin-foam and GFT amplitudes
+  - 13.2.4 Entropy and holographic formulas
+- 13.3 Symbol index
+  - 13.3.1 Geometric symbols
+  - 13.3.2 Quantum and representation symbols
+  - 13.3.3 Information and entropy symbols
+- 13.4 Constants and units
+  - 13.4.1 Planck length, mass, time, energy
+  - 13.4.2 CODATA constants
+  - 13.4.3 Natural units and SI conversions
+- 13.5 Classification systems
+  - 13.5.1 Approach taxonomy
+  - 13.5.2 Evidence-level taxonomy
+  - 13.5.3 Problem taxonomy
+- 13.6 Historical timeline
+  - 13.6.1 1899–1945
+  - 13.6.2 1946–1980
+  - 13.6.3 1981–2000
+  - 13.6.4 2001–present
+- 13.7 Important scientists table
+  - 13.7.1 Founders and early contributors
+  - 13.7.2 Canonical and loop gravity figures
+  - 13.7.3 Holography and information figures
+  - 13.7.4 Phenomenology figures
+- 13.8 Landmark publications table
+  - 13.8.1 Primary papers
+  - 13.8.2 Books and reviews
+  - 13.8.3 Experimental and observational papers
+- 13.9 Numerical and observational reference tables
+  - 13.9.1 Planck-scale quantities
+  - 13.9.2 Black-hole scales
+  - 13.9.3 Lorentz-violation bounds summary
+  - 13.9.4 Analog-gravity systems
+- 13.10 Cross-domain reference map
+  - 13.10.1 D17–D47 dependency table
+  - 13.10.2 Authoritative-home rules
+  - 13.10.3 Citation conventions
+
+- 13.11 Level-3 leaf topics
+  - 13.11.1 Glossary coverage
+    - 13.11.1.1 Terms needing definitions and distinctions
+  - 13.11.2 Equation index
+    - 13.11.2.1 Stable numbering and cross-domain references
+  - 13.11.3 Symbol index
+    - 13.11.3.1 Geometric, quantum, and information symbols
+  - 13.11.4 Constants archive
+    - 13.11.4.1 Planck units and CODATA values
+  - 13.11.5 Unit conversion
+    - 13.11.5.1 SI, natural units, and Planck units
+  - 13.11.6 Approach taxonomy
+    - 13.11.6.1 Canonical, covariant, discrete, holographic
+  - 13.11.7 Evidence taxonomy
+    - 13.11.7.1 Level A–E and source-class mapping
+  - 13.11.8 Historical timeline
+    - 13.11.8.1 1899–1945, 1946–1980, 1981–2000, 2001–present
+  - 13.11.9 Scientist table
+    - 13.11.9.1 Founders, program leaders, and experimentalists
+  - 13.11.10 Publication table
+    - 13.11.10.1 Landmark papers, books, and reviews
+  - 13.11.11 Numerical tables
+    - 13.11.11.1 Scales, bounds, and observables
+  - 13.11.12 Classification systems
+    - 13.11.12.1 Problem, approach, and evidence categories
+  - 13.11.13 Mathematical identities
+    - 13.11.13.1 Useful formulas for each framework
+  - 13.11.14 Terminology distinctions
+    - 13.11.14.1 Commonly confused QG terms
+  - 13.11.15 Cross-domain map
+    - 13.11.15.1 D17–D48 authoritative-home table
+  - 13.11.16 Data provenance
+    - 13.11.16.1 Sources, uncertainties, and cutoffs
+  - 13.11.17 Archive conventions
+    - 13.11.17.1 Citation keys and errata handling
+  - 13.11.18 Reference validation
+    - 13.11.18.1 DOI/ISBN/arXiv verification plan
+  - 13.11.19 Archive risks
+    - 13.11.19.1 Stale bounds and superseded claims
+  - 13.11.20 Archive index plan
+    - 13.11.20.1 Topic, location, source, and status
+
+### PART 14 — CRITICAL SCIENTIFIC SYNTHESIS (~1,875 w)
+- 14.1 Intellectual achievements
+  - 14.1.1 Clarification of the quantum-gravity problem
+  - 14.1.2 Semiclassical gravity and black-hole thermodynamics
+  - 14.1.3 Development of multiple candidate frameworks
+- 14.2 Strongest verified results
+  - 14.2.1 Einstein gravity as effective low-energy theory
+  - 14.2.2 Hawking radiation and entropy framework
+  - 14.2.3 Constraints on Lorentz violation and Planck-scale effects
+- 14.3 Conceptual limitations
+  - 14.3.1 Lack of a confirmed complete theory
+  - 14.3.2 Background and measure ambiguities
+  - 14.3.3 Problem of time
+- 14.4 Mathematical limitations
+  - 14.4.1 Nonrenormalizability
+  - 14.4.2 Continuum limit and convergence
+  - 14.4.3 Anomaly and constraint problems
+- 14.5 Unresolved questions
+  - 14.5.1 Black-hole information
+  - 14.5.2 Singularity resolution
+  - 14.5.3 Emergence of classical spacetime
+- 14.6 Historical transformation
+  - 14.6.1 From quantized gravitons to geometry and information
+  - 14.6.2 Shift from unique theory to program landscape
+- 14.7 Relationship with other sciences
+  - 14.7.1 Physics, mathematics, and computer science
+  - 14.7.2 Interdisciplinary analogies and their limits
+- 14.8 Future development
+  - 14.8.1 Likely experimental directions
+  - 14.8.2 Theoretical convergence possibilities
+  - 14.8.3 Criteria for a successful theory
+
+- 14.9 Level-3 leaf topics
+  - 14.9.1 Intellectual achievements
+    - 14.9.1.1 Problem clarification and framework diversity
+  - 14.9.2 Verified results
+    - 14.9.2.1 EFT, semiclassical gravity, and entropy framework
+  - 14.9.3 Candidate results
+    - 14.9.3.1 LQG spectra, CDT phase, AS fixed point
+  - 14.9.4 Conceptual limits
+    - 14.9.4.1 No confirmed complete theory
+  - 14.9.5 Mathematical limits
+    - 14.9.5.1 Nonrenormalizability, anomalies, and convergence
+  - 14.9.6 Unresolved questions
+    - 14.9.6.1 Information, singularities, time, emergence
+  - 14.9.7 Historical transformation
+    - 14.9.7.1 From gravitons to geometry and information
+  - 14.9.8 Scientific relationships
+    - 14.9.8.1 Interdisciplinary links and boundaries
+  - 14.9.9 Future directions
+    - 14.9.9.1 Experiments, mathematics, and convergence
+  - 14.9.10 Synthesis cautions
+    - 14.9.10.1 Separating consensus from speculation
+  - 14.9.11 Evidence balance
+    - 14.9.11.1 Strong, suggestive, and weak support
+  - 14.9.12 Program comparison
+    - 14.9.12.1 Strengths and weaknesses by approach
+  - 14.9.13 Philosophical boundary
+    - 14.9.13.1 Physics claims versus interpretation
+  - 14.9.14 Predictive power
+    - 14.9.14.1 Falsifiability and model dependence
+  - 14.9.15 Corpus contribution
+    - 14.9.15.1 What D46 uniquely preserves
+  - 14.9.16 Critical risks
+    - 14.9.16.1 Overclaim, duplication, and stale evidence
+  - 14.9.17 Synthesis metrics
+    - 14.9.17.1 Coverage, balance, and honesty checks
+  - 14.9.18 Future research agenda
+    - 14.9.18.1 Highest-value open problems
+  - 14.9.19 Long-term outlook
+    - 14.9.19.1 Possible convergence scenarios
+  - 14.9.20 Synthesis index plan
+    - 14.9.20.1 Achievement, limit, question, and status
+
+### PART 15 — RESEARCH BIBLIOGRAPHY & SOURCE ARCHIVE (~1,625 w)
+- 15.1 Bibliographic method
+  - 15.1.1 Primary, review, textbook, and institutional sources
+  - 15.1.2 Verification and DOI/ISBN policy
+  - 15.1.3 Epistemic tagging of references
+- 15.2 Primary historical sources
+  - 15.2.1 Planck, Bronstein, Fierz–Pauli, DeWitt, Feynman
+  - 15.2.2 ’t Hooft–Veltman, Deser, Weinberg
+- 15.3 Canonical and loop gravity sources
+  - 15.3.1 Ashtekar papers and reviews
+  - 15.3.2 Rovelli and Smolin books/reviews
+  - 15.3.3 Thiemann and canonical quantization texts
+- 15.4 Spin foam, GFT, and discrete gravity sources
+  - 15.4.1 Barrett–Crane and EPRL/FK
+  - 15.4.2 Oriti GFT reviews
+  - 15.4.3 Ambjørn–Jurkiewicz–Loll CDT reviews
+  - 15.4.4 Sorkin causal sets and tensor models
+- 15.5 Holography, black holes, and information sources
+  - 15.5.1 Hawking, Bekenstein, Page
+  - 15.5.2 Holographic principle reviews
+  - 15.5.3 AMPS, islands, replica wormholes, Page curve
+  - 15.5.4 Maldacena boundary reference and D47 handoff
+- 15.6 Emergent gravity and phenomenology sources
+  - 15.6.1 Jacobson, Padmanabhan, Verlinde
+  - 15.6.2 Amelino-Camelia, Maggiore, Kempf et al.
+  - 15.6.3 Hogan holographic noise and analog gravity
+- 15.7 Cross-domain bibliography handoffs
+  - 15.7.1 D17 GR references
+  - 15.7.2 D21 QFT references
+  - 15.7.3 D24/D25 quantum information and foundations
+  - 15.7.4 D33/D34/D35/D47/D48 boundary references
+- 15.8 Source archive conventions
+  - 15.8.1 Citation keys
+  - 15.8.2 Errata and correction notes
+  - 15.8.3 Research cutoff statement
+- 15.9 Level-3 leaf topics
+  - 15.9.1 Bibliographic method
+    - 15.9.1.1 Primary, review, textbook, and institutional tiers
+  - 15.9.2 Historical sources
+    - 15.9.2.1 Planck through Weinberg anchors
+  - 15.9.3 Canonical/LQG sources
+    - 15.9.3.1 Ashtekar, Rovelli, Smolin, Thiemann
+  - 15.9.4 Covariant/discrete sources
+    - 15.9.4.1 Spin foams, GFT, CDT, causal sets
+  - 15.9.5 Holography/information sources
+    - 15.9.5.1 Entropy bounds, islands, Page curve
+  - 15.9.6 Emergent/phenomenology sources
+    - 15.9.6.1 Jacobson, Padmanabhan, Verlinde, DSR/GUP
+  - 15.9.7 Cross-domain handoffs
+    - 15.9.7.1 D17/D21/D24/D25/D33/D34/D35/D47/D48
+  - 15.9.8 Citation verification
+    - 15.9.8.1 DOI/ISBN/arXiv checks and no fabrication
+  - 15.9.9 Errata policy
+    - 15.9.9.1 Corrections via dated notes, not silent edits
+  - 15.9.10 Source stability
+    - 15.9.10.1 Prefer DOI/ISBN over unstable URLs
+  - 15.9.11 Cutoff discipline
+    - 15.9.11.1 2026-11-24 literature boundary
+  - 15.9.12 Annotation style
+    - 15.9.12.1 Why each source matters to D46
+  - 15.9.13 Boundary citations
+    - 15.9.13.1 When to cite versus defer
+  - 15.9.14 Historical caution
+    - 15.9.14.1 Priority and attribution checks
+  - 15.9.15 Current-research sources
+    - 15.9.15.1 Recent peer-reviewed status checks
+  - 15.9.16 Speculative-source labels
+    - 15.9.16.1 Level D/E marking for proposals
+  - 15.9.17 Archive completeness
+    - 15.9.17.1 Coverage across all major programs
+  - 15.9.18 Bibliography risks
+    - 15.9.18.1 Fake citations, wrong years, wrong titles
+  - 15.9.19 Source index plan
+    - 15.9.19.1 Author, title, venue, year, role
+  - 15.9.20 Final bibliography checklist
+    - 15.9.20.1 ~50 verified entries and boundary notes
+
+---
+
+## Generation progress (actual word counts)
+
+| Inst | File | Parts covered | Actual words |
+|------|------|---------------|--------------|
+| 01 | PHYS-D46-Inst-01.md | Parts 1, 2 §§2.1–2.5 | 7,156 |
+| 02 | PHYS-D46-Inst-02.md | Part 2 §§2.6–2.13 | 7,518 |
+| 03 | PHYS-D46-Inst-03.md | Part 3 §§3.1–3.6 | 8,352 |
+| 04 | PHYS-D46-Inst-04.md | Part 3 §§3.7–3.11 | 5,113 |
+| 05 | PHYS-D46-Inst-05.md | Part 4 §§4.1–4.11 | 12,874 |
+| 06 | PHYS-D46-Inst-06.md | Part 5 §§5.1–5.12 | 9,781 |
+| 07 | PHYS-D46-Inst-07.md | Part 6 §§6.1–6.12 | 6,495 |
+| 08 | PHYS-D46-Inst-08.md | Part 7 §§7.1–7.12 | 6,543 |
+| 09 | PHYS-D46-Inst-09.md | Part 8 §§8.1–8.10 | 4,618 |
+| 10 | PHYS-D46-Inst-10.md | Part 9 §§9.1–9.7 | 3,485 |
+| 11 | PHYS-D46-Inst-11.md | Part 10 §§10.1–10.13 | 7,353 |
+| 12 | PHYS-D46-Inst-12.md | Parts 11–12 §§11–12 | 6,631 |
+| 13 | PHYS-D46-Inst-13.md | Part 13 §§13.1–13.11 | 4,821 |
+| 14 | PHYS-D46-Inst-14.md | Part 14 §§14.1–14.9 | 3,108 |
+| 15 | PHYS-D46-Inst-15.md | Part 15 §§15.1–15.9 | 2,405 |
+| **Cumulative** | | All 15 parts complete | **96,253** |

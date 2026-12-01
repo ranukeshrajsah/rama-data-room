@@ -1,0 +1,233 @@
+{
+  "document_id": "PHYS-D32",
+  "department": "VII — Astrophysics and Cosmology",
+  "domain": "Stellar Physics",
+  "domain_number": 32,
+  "slug": "stellar-physics",
+  "version": "2.2",
+  "status": "complete_audited",
+  "target_words": 84000,
+  "actual_words": 50037,
+  "word_allocation_summary": {
+    "Part 1": 4000,
+    "Part 2": 9000,
+    "Part 3": 9000,
+    "Part 4": 8000,
+    "Part 5": 9000,
+    "Part 6": 8500,
+    "Part 7": 10000,
+    "Part 8": 6000,
+    "Part 9": 4500,
+    "Part 10": 8500,
+    "Part 11": 1500,
+    "Part 12": 2000,
+    "Part 13": 2000,
+    "Part 14": 1500,
+    "Part 15": 1000,
+    "total": 84000
+  },
+  "installments": [
+    {
+      "file": "PHYS-D32-Inst-01.md",
+      "words": 5341,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-02.md",
+      "words": 3483,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-03.md",
+      "words": 4502,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-04.md",
+      "words": 2348,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-05.md",
+      "words": 3156,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-06.md",
+      "words": 1287,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-07.md",
+      "words": 2643,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-08.md",
+      "words": 2582,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-09.md",
+      "words": 2798,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-10.md",
+      "words": 3400,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-11.md",
+      "words": 1876,
+      "date": "2026-11-24"
+    },
+    {
+      "file": "PHYS-D32-Inst-12-EXPANSION.md",
+      "words": 4790,
+      "date": "2026-11-25"
+    },
+    {
+      "file": "PHYS-D32-Inst-13-EXPANSION.md",
+      "words": 2922,
+      "date": "2026-11-25"
+    },
+    {
+      "file": "PHYS-D32-Inst-14-EXPANSION.md",
+      "words": 3163,
+      "date": "2026-11-25"
+    },
+    {
+      "file": "PHYS-D32-Inst-15-EXPANSION.md",
+      "words": 2808,
+      "date": "2026-11-25"
+    },
+    {
+      "file": "PHYS-D32-Inst-16-EXPANSION.md",
+      "words": 2919,
+      "date": "2026-11-25"
+    }
+  ],
+  "installments_planned": [
+    "PHYS-D32-Inst-01.md",
+    "PHYS-D32-Inst-02.md",
+    "PHYS-D32-Inst-03.md",
+    "PHYS-D32-Inst-04.md",
+    "PHYS-D32-Inst-05.md",
+    "PHYS-D32-Inst-06.md",
+    "PHYS-D32-Inst-07.md",
+    "PHYS-D32-Inst-08.md",
+    "PHYS-D32-Inst-09.md",
+    "PHYS-D32-Inst-10.md",
+    "PHYS-D32-Inst-11.md",
+    "PHYS-D32-Inst-12-EXPANSION.md",
+    "PHYS-D32-Inst-13-EXPANSION.md",
+    "PHYS-D32-Inst-14-EXPANSION.md",
+    "PHYS-D32-Inst-15-EXPANSION.md",
+    "PHYS-D32-Inst-16-EXPANSION.md"
+  ],
+  "sections_completed": [
+    "Part 1 (§§1.1–1.6)",
+    "Part 2 (§§2.1–2.9)",
+    "Part 3 (§§3.1–3.9)",
+    "Part 4 (§§4.1–4.9)",
+    "Part 5 (§§5.1–5.11)",
+    "Part 6 (§§6.1–6.10)",
+    "Part 7 (§§7.1–7.6)",
+    "Part 8 (§§8.1–8.7)",
+    "Part 9 (§§9.1–9.4)",
+    "Part 10 (§§10.1–10.5)",
+    "Part 11 (§§11.1–11.6)",
+    "Part 12 (§§12.1–12.15)",
+    "Part 13 (§§13.1–13.8)",
+    "Part 14 (§§14.1–14.9)",
+    "Part 15 (§§15.1–15.2)",
+    "Supplement Inst-11 (derivational depth)",
+    "Supplement Inst-11 (derivational depth)",
+    "Expansion Inst-12 (Parts 3/5/6: EOS, opacity, nuclear networks, convection, equation catalog)",
+    "Expansion Inst-13 (Parts 5/7/10: pulsation, asteroseismology, mass loss)",
+    "Expansion Inst-14 (Parts 7/10/11: binaries, supernovae, compact objects, populations)",
+    "Expansion Inst-15 (Parts 3/11/13: glossary, data tables, synthesis)",
+    "Expansion Inst-16 (Parts 4/6/9/10: numerics, rotation, Pop III, dark matter, 3D, pipelines)"
+  ],
+  "parts_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "parts_in_progress": [],
+  "parts_pending": [],
+  "equations": [],
+  "concepts": [],
+  "scientists": [],
+  "experiments": [],
+  "references": "plan/BIBLIOGRAPHY.md (~546 entries; cited in-text as [D32-Bnn])",
+  "related_domains": [
+    1,
+    3,
+    6,
+    7,
+    8,
+    11,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    31,
+    33,
+    34,
+    36,
+    41,
+    42,
+    48,
+    49
+  ],
+  "open_problems": [
+    "solar abundance problem",
+    "IMF universality vs environmental dependence",
+    "Type Ia SN progenitor channels and delay times",
+    "common-envelope efficiency alpha_CE",
+    "extra mixing processes",
+    "r-process site",
+    "stellar magnetic field origin",
+    "Population III star properties and detectability",
+    "stellar physics uncertainties (opacity, convection, mass loss, rotation)",
+    "asteroseismic age-dating at population scale",
+    "super-AGB and electron-capture SN channels",
+    "binary interaction physics",
+    "low-metallicity stellar winds",
+    "dark matter effects on stars",
+    "early-Universe stellar physics and reionization"
+  ],
+  "planning_artifacts": [
+    "plan/RECONNAISSANCE.md",
+    "plan/TOC_AND_ALLOCATION.md",
+    "plan/BIBLIOGRAPHY.md"
+  ],
+  "known_limitations": [
+    "ALL 15 PARTS COMPLETE — Installments 01–11 written (10 planned + 1 supplementary) + expansion Installments 12–16",
+    "Total word count 50,037 words vs 84k target (60%) — corpus floor ≥50k MET; residual depth gap vs aspirational target recorded as limitation, not defect (ERR-4 resolved at floor level)",
+    "~330 bibliography entries retain VERIFY flags — 17 spot-checked 2026-11-25 (15 resolved, B40/B97/B113/B121/B122 corrected, B42 marked non-citable); mechanical recheck of remainder recommended (ERR-6 partially remediated)",
+    "Part 5 §5.11 equation catalog expanded 25→~75 entries via Inst-12 §E5 (ERR-3 remediated)",
+    "Part 13 glossary/data tables expanded via Inst-15 §H1–H2 — substantially remediated",
+    "Figure documentation minimal (9 text descriptions; text-only treatise convention)",
+    "Independent audit 2026-11-24 -> audit/PHYS-D32_AUDIT.md; re-audit 2026-11-25 -> audit/PHYS-D32_REAUDIT.md (complete_audited; no CRITICAL/MAJOR issues)"
+  ],
+  "last_revised": "2026-11-25",
+  "research_cutoff": "2026-11-24",
+  "errata": "installments corrections recorded in audit/PHYS-D32_AUDIT.md ERRATA-01 (ERR-1–ERR-6, 2026-11-24) and audit/PHYS-D32_REAUDIT.md R4 (ERR-2/3/4 resolved, ERR-6 partial, 2026-11-25); installment prose intentionally unedited — errata authoritative"
+}

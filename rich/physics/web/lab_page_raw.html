@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Optics &amp; Photonics Lab — Weekly Status | Northgate University Physics</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="LabWiki CMS 4.2">
+<link rel="stylesheet" href="/static/css/labwiki.min.css?v=4.2.1">
+<script src="/static/js/analytics.js"></script>
+<!-- analytics: UA-12345-6 -->
+</head>
+<body>
+<header class="site-header" role="banner">
+  <nav aria-label="Main">
+    <ul class="nav-menu">
+      <li><a href="/">Home</a></li>
+      <li><a href="/labs">Labs</a></li>
+      <li><a href="/courses">Courses</a></li>
+      <li><a href="/people">People</a></li>
+      <li><a href="/calendar">Calendar</a></li>
+      <li><a href="/login">Sign in</a></li>
+    </ul>
+    <form class="search" action="/search" method="get">
+      <input type="search" name="q" placeholder="Search lab wiki…">
+      <button type="submit">Go</button>
+    </form>
+  </nav>
+</header>
+
+<div class="ad-banner" data-ad-slot="leaderboard-728x90">
+  <a href="https://example-ads.invalid/promo?utm=labwiki"><img src="/ads/banners/physics-tools-728x90.png" alt="PhysicsTools Pro — 30% off oscilloscopes"></a>
+  <p class="ad-disclosure">Advertisement</p>
+</div>
+
+<main id="content" class="lab-page">
+  <article>
+    <h1>Optics &amp; Photonics Lab — Weekly Status</h1>
+    <p class="byline">Posted by <a href="/people/dr-okafor">Dr. Amara Okafor</a> on <time datetime="2026-11-20">20 November 2026</time> · Last edited 22 Nov 2026</p>
+
+    <h2>Bench calibration results</h2>
+    <p>This week we calibrated the series RC test board used for the transient-response labs. Nominal values: <strong>R = 1&nbsp;k&#8486;</strong>, <strong>C = 47&nbsp;&#181;F</strong>, giving a theoretical time constant <em>&tau; = RC = 47&nbsp;ms</em>. The oscilloscope fit returned <strong>&tau;&#x2082; = 48.2&nbsp;ms</strong>, within 2% of nominal, which we accepted as a passing calibration.<sup><a href="#fn1" id="fnref1">1</a></sup></p>
+
+    <p>The charging curve follows</p>
+    <p class="eq">V<sub>C</sub>(t) = V<sub>0</sub> (1 &minus; e<sup>&minus;t/RC</sup>)</p>
+    <p>with V<sub>0</sub> = 5&nbsp;V from the function generator. Channel 2 probe attenuation was verified at 10&times; before the run.<sup><a href="#fn2" id="fnref2">2</a></sup></p>
+
+    <h2>Quantum harmonic oscillator demo</h2>
+    <p>For the demonstration unit we computed the level spacing of a model oscillator. Energy levels are</p>
+    <p class="eq">E<sub>n</sub> = &#8467;&omega;(n + 1/2),&ensp;n = 0,1,2,&hellip;</p>
+    <p>where &#8467; = 1.054571817&times;10<sup>&minus;34</sup>&nbsp;J&middot;s is the reduced Planck constant. The n = 0 ground state retains a zero-point energy of &#8531;&#8467;&omega;, confirmed indirectly by the observed line positions in last month's spectrum.<sup><a href="#fn3" id="fnref3">3</a></sup></p>
+
+    <h2>Projectile range experiment</h2>
+    <p>Ballistic-pendulum cross-checks of the spring launcher gave a vacuum-equivalent range of <strong>254.8&nbsp;m</strong> at v<sub>0</sub> = 50&nbsp;m/s, &theta; = 45&deg;. With the measured quadratic drag coefficient k = 0.001&nbsp;m<sup>&minus;1</sup> the simulated range dropped to <strong>214.4&nbsp;m</strong>, and the optimal launch angle shifted below 45&deg;. The classic "forty-five degrees is optimal" rule is therefore only a special case.</p>
+
+    <h2>Action items</h2>
+    <ul>
+      <li>Log &tau; fit residuals for all 200 samples (owner: Tech Liu)</li>
+      <li>Re-run projectile simulation using the measured drag coefficient</li>
+      <li>Update the constants table to CODATA 2022</li>
+    </ul>
+
+    <h2>Open questions</h2>
+    <p>Whether the zero-point energy should be interpreted as real vacuum energy or a formal offset remains a matter of interpretation; the Casimir-force measurement scheduled for next month should help bound the discussion.<sup><a href="#fn4" id="fnref4">4</a></sup></p>
+  </article>
+
+  <aside class="sidebar">
+    <section class="related">
+      <h3>Related pages</h3>
+      <ul>
+        <li><a href="/labs/optics/equipment">Equipment list</a></li>
+        <li><a href="/courses/phys-341">PHYS 341 syllabus</a></li>
+        <li><a href="/people/tech-liu">Tech Liu profile</a></li>
+      </ul>
+    </section>
+    <section class="newsletter">
+      <h3>Lab newsletter</h3>
+      <form action="/newsletter" method="post"><input type="email" name="email" placeholder="you@uni.edu"><button>Subscribe</button></form>
+    </section>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Northgate University Department of Physics. All rights reserved.</p>
+  <ul class="footer-links">
+    <li><a href="/privacy">Privacy</a></li>
+    <li><a href="/terms">Terms</a></li>
+    <li><a href="/accessibility">Accessibility</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul>
+  <p class="footer-meta">Page generated in 0.042s · Cache: HIT · Server: labwiki-04</p>
+</footer>
+
+<section class="footnotes" id="footnotes">
+  <h2>Footnotes</h2>
+  <ol>
+    <li id="fn1"><a href="#fnref1">↩</a> Oscilloscope: Rigol DS1054Z, 1 MSa/s, probe 10&times;.</li>
+    <li id="fn2"><a href="#fnref2">↩</a> Probe compensation verified with the built-in 1&nbsp;k&#8486; cal output.</li>
+    <li id="fn3"><a href="#fnref3">↩</a> See PHYS-DS-SERIES-QHO-001 for the computed level series.</li>
+    <li id="fn4"><a href="#fnref4">↩</a> Casimir prediction: F/A = &hslash;&pi;&sup2;/(240 d&#8308;) for parallel plates.</li>
+  </ol>
+</section>
+</body>
+</html>

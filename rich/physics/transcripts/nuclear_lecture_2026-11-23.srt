@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:06,800
+LECTURER_VOSS: Okay, today we're doing the semi-empirical mass formula. Um, this is the liquid drop model of the nucleus.
+
+2
+00:00:07,400 --> 00:00:15,200
+LECTURER_VOSS: The binding energy B equals a sub V times A, minus a sub S times A to the two-thirds, minus the Coulomb term a sub C Z times Z minus one over A to the one-third.
+
+3
+00:00:15,900 --> 00:00:22,600
+LECTURER_VOSS: Then there's the asymmetry term, a sub A times N minus Z squared over A — wait, A minus two Z squared over A. Let me get that right.
+
+4
+00:00:23,200 --> 00:00:30,500
+LECTURER_VOSS: Right: delta times... the pairing term delta of A Z. Even-even nuclei get plus delta, odd-odd get minus delta, odd-A get zero.
+
+5
+00:00:31,100 --> 00:00:38,900
+LECTURER_VOSS: So binding energy per nucleon peaks around iron — fifty-six, or nickel sixty-two if you count strictly. Eight point eight MeV per nucleon, give or take.
+
+6
+00:00:39,600 --> 00:00:47,300
+LECTURER_VOSS: That's why fusion releases energy below iron and fission releases energy above it. The curve is the whole story, really.
+
+7
+00:00:48,000 --> 00:00:55,700
+LECTURER_VOSS: Fission: uranium two thirty-five absorbs a neutron, splits into barium and krypton plus a couple neutrons, releases about two hundred MeV.
+
+8
+00:00:56,400 --> 00:01:03,000
+LECTURER_VOSS: Fusion in the sun: proton-proton chain, four protons to helium four, net energy about twenty-six point seven MeV per helium.
+
+9
+00:01:03,700 --> 00:01:11,400
+LECTURER_VOSS: Question for next time: why does the liquid drop model fail for light nuclei? Hint — the surface-to-volume ratio.
+
+10
+00:01:12,000 --> 00:01:19,800
+LECTURER_VOSS: Also, homework: compute binding energy per nucleon for helium four using the mass excess values in the table. Should get about seven point oh seven MeV.
+
+11
+00:01:20,500 --> 00:01:26,100
+LECTURER_VOSS: That's it for today. Read Bethe's 1936 paper if you want the original derivation.
+

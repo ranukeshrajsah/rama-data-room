@@ -1,0 +1,41 @@
+{
+  "record_id": "PHYS-TR-SUMMARY-002",
+  "record_type": "transcript.extraction_target",
+  "session_id": "PHYS-TR-SESSION-002",
+  "source_files": [
+    "transcripts/astro_seminar_2026-11-22.jsonl",
+    "transcripts/astro_seminar_2026-11-22.tsv",
+    "transcripts/astro_seminar_2026-11-22.srt",
+    "transcripts/astro_seminar_2026-11-22.vtt"
+  ],
+  "title": "Astrophysics journal club 2026-11-22 — Hubble tension, HR diagram, GW rates",
+  "summary": "Journal club discussion of the SH0ES Hubble constant measurement (H0 = 73.04 +/- 1.04 km/s/Mpc) versus Planck CMB (67.4 +/- 0.5), a ~5-sigma tension with no confirmed systematics explanation. Cepheid metallicity corrections were reviewed; early dark energy remains a viable but fine-tuned hypothesis. A Gaia-based HR-diagram main-sequence width measurement came out tighter than solar-metallicity models predict, possibly implicating opacity/metallicity calibration. LIGO-Virgo-KAGRA O4 run reported no new multi-messenger event.",
+  "key_quantities": [
+    {"quantity": "H0_SH0ES", "value": 73.04, "unit": "km/s/Mpc", "uncertainty": 1.04},
+    {"quantity": "H0_Planck", "value": 67.4, "unit": "km/s/Mpc", "uncertainty": 0.5},
+    {"quantity": "hubble_tension_sigma", "value": 5.0, "unit": "sigma"},
+    {"quantity": "solar_metallicity_uncertainty", "value": 0.10, "unit": "fraction"}
+  ],
+  "action_items": [
+    {"owner": "student_park", "action": "Pull SH0ES likelihood chains and compare with Planck chains", "due": "next session"},
+    {"owner": "student_okafor", "action": "Draft extinction-correction sanity check", "due": "next week"}
+  ],
+  "decisions": [
+    "Hubble tension classified as open problem, not yet systematics-explained",
+    "Early dark energy verdict: fits data but fine-tuning concern; status open"
+  ],
+  "low_confidence_terms": [
+    {"asr_text": "H naught", "intended": "H0", "segment": "PHYS-TR2-SEG-0002", "confidence": 0.60},
+    {"asr_text": "SH0ES", "asr_alternates": ["shoes", "S-H-O-E-S"], "segment": "PHYS-TR2-SEG-0001", "confidence": 0.88},
+    {"asr_text": "period-luminosity", "intended": "period-luminosity relation (P-L)", "segment": "PHYS-TR2-SEG-0006", "confidence": 0.72},
+    {"asr_text": "opacities", "asr_alternates": ["opacity"], "segment": "PHYS-TR2-SEG-0012", "confidence": 0.70},
+    {"asr_text": "solar Z", "intended": "solar metallicity Z", "segment": "PHYS-TR2-SEG-0012", "confidence": 0.62},
+    {"asr_text": "LIGO-Virgo-KAGRA", "asr_alternates": ["LVK", "LIGO Virgo KAGRA"], "segment": "PHYS-TR2-SEG-0014", "confidence": 0.82}
+  ],
+  "topic_tags": ["hubble_tension", "cepheids", "hr_diagram", "gaia", "gravitational_waves", "dark_energy"],
+  "related_records": [
+    "PHYS-DS-UNC-005", "PHYS-DS-UNC-006", "PHYS-DS-UNC-007",
+    "PHYS-DS-STAR-005", "PHYS-DS-SERIES-HR-001", "PHYS-DS-SERIES-MB-001",
+    "PHYS-ART-ASTRO-001", "PHYS-ART-REL-001", "PHYS-ART-OPTICS-001"
+  ]
+}
