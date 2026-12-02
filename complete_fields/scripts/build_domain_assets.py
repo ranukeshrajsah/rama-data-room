@@ -875,7 +875,7 @@ SPECS = {
     ("genetic_drift","genetic_drift.png",["drift","heterozygosity","population genetics","neutral","evolution"]),
     ("selection","selection.png",["selection","fitness","trait","natural selection","adaptation"]),
     ("extinction","extinction.png",["extinction","mass extinction","diversity","fossil","survival"])],
- "mathematics_one": [
+ "medicine_master_corpus": [
     ("fourier_square","fourier.png",["fourier","series","gibbs","harmonic","signal","transform"]),
     ("monte_carlo_pi","monte_carlo.png",["monte carlo","random","pi","sampling","simulation"]),
     ("normal_dist","normal.png",["normal","gaussian","distribution","probability","density"]),

@@ -1,0 +1,799 @@
+---
+title: "DOMAIN 83 — SLEEP MEDICINE AND CIRCADIAN BIOLOGY"
+corpus_id: medicine
+corpus_path: complete_fields/medicine_master_corpus/domains/domain_083/treatise_part001.md
+document_type: treatise
+last_reviewed: 2026-11-30
+department: "XVII — Nutrition, Lifestyle and Human Performance"
+domain: 83 of 100
+target_length: "~75,000 words"
+status: "IN PROGRESS — Part 001"
+blueprint_reference: "`blueprint/department_17_nutrition.md` (Domain 83)"
+---
+# DOMAIN 83 — SLEEP MEDICINE AND CIRCADIAN BIOLOGY
+
+## Treatise on Sleep Physiology, Sleep-Wake Regulation, Sleep Disorders and Their Clinical Management
+
+**Department:** XVII — Nutrition, Lifestyle and Human Performance
+**Domain:** 83 of 100
+**Target length:** ~75,000 words
+**Status:** IN PROGRESS — Part 001
+**Blueprint reference:** `blueprint/department_17_nutrition.md` (Domain 83)
+
+---
+
+
+
+
+
+
+## MASTER CHAPTER HIERARCHY AND WORD ALLOCATION
+
+| Ch | Title | Allocation |
+|----|-------|-----------|
+| 0 | Domain charter, scope and method | 1,800 |
+| 1 | Definition, scope and historical development | 2,500 |
+| 2 | Anatomical foundations of sleep and circadian biology | 2,600 |
+| 3 | Sleep physiology: stages, architecture and homeostasis | 5,000 |
+| 4 | Circadian rhythms: the molecular clock, SCN and zeitgebers | 5,000 |
+| 5 | Neuromodulators and molecular mechanisms of sleep-wake control | 3,500 |
+| 6 | Classification and taxonomy of sleep disorders (ICSD-3) | 2,100 |
+| 7 | Insomnia disorder | 3,500 |
+| 8 | Central disorders of hypersomnolence (narcolepsy, idiopathic hypersomnia, Kleine-Levin) | 4,000 |
+| 9 | Circadian rhythm sleep-wake disorders | 3,500 |
+| 10 | Parasomnias | 3,000 |
+| 11 | Sleep-related breathing disorders (OSA, CSA, obesity hypoventilation) | 5,000 |
+| 12 | Sleep-related movement disorders (RLS, PLMD) | 2,000 |
+| 13 | Diagnostic methodology: polysomnography, HSAT, actigraphy, MSLT/MWT | 4,500 |
+| 14 | Insomnia treatment: CBT-I and behavioral sleep medicine | 3,500 |
+| 15 | Pharmacotherapy of sleep and wakefulness | 4,000 |
+| 16 | Breathing-disorder treatments: CPAP, appliances, surgery, neurostimulation | 3,000 |
+| 17 | Special populations: children, adolescents, pregnancy, older adults, shift workers, athletes, neurodevelopmental disorders | 5,000 |
+| 18 | Sleep and health outcomes | 3,000 |
+| 19 | Research methodology and evidence base | 2,500 |
+| 20 | Advanced and emerging research (closed-loop neuromodulation, circadian medicine, glymphatic system) | 3,000 |
+| 21 | Ethics, law and patient rights (driving fitness, workplace fatigue, disability) | 1,800 |
+| 22 | Interdisciplinary connections | 1,500 |
+| 23 | Synthesis and reference archive | 4,400 |
+| 24 | Deepening reserve (case studies, expanded physiology, appendix tables) | 6,300 |
+| | **Total** | **~75,000** |
+
+---
+
+## TREATISE — PART 001: DOMAIN CHARTER, FOUNDATIONS, SLEEP PHYSIOLOGY AND CLASSIFICATION
+
+### 0.1 Domain charter
+
+This domain treats sleep medicine and circadian biology as a unified clinical and basic-science discipline: the study of the sleep-wake cycle as a regulated biological state, the machinery that generates it, the disorders that disrupt it, and the clinical methods used to measure and treat those disruptions. Its subject matter spans molecular clockwork in every cell, the neuroanatomy of the brainstem and hypothalamus, the electrophysiology of cortical slow waves and rapid eye movements, the upper-airway mechanics of breathing during sleep, and the behavioral and pharmacological interventions that restore healthy sleep.
+
+Sleep occupies a singular position in medicine. It is the only major biological state that is simultaneously universal across mammals, mandatory for survival, and yet — until recently — almost entirely unexplained. Every human being sleeps for roughly one-third of life; sleep deprivation produces cognitive impairment within hours and physiological consequences within days. And yet sleep remained, for most of medical history, a matter of folk wisdom rather than science. The transformation of sleep from an invisible necessity into a measurable, mechanistically understood, clinically treatable phenomenon is one of the great successes of twentieth- and twenty-first-century medicine — and the domain of this treatise.
+
+Four methodological commitments govern the domain:
+
+1. **Mechanistic rigor.** Sleep medicine is fundamentally a neurophysiological discipline. Claims about sleep function, sleep stages, and sleep disorders must be grounded in verifiable electrophysiology, neurochemistry, and clinical evidence — not in anecdote or tradition. Where mechanistic explanations remain contested (the function of REM sleep, the precise role of slow-wave sleep in memory), the treatise presents the competing hypotheses rather than selecting a winner prematurely.
+
+2. **Two-process discipline.** Sleep is regulated by two interacting processes — a homeostatic process (Process S, accumulating sleep pressure) and a circadian process (Process C, the ~24-hour rhythm generated by the suprachiasmatic nucleus and clock genes). Nearly every sleep disorder can be understood as a disturbance of one or both processes. This framework, introduced by Alexander Borbély in 1982, organizes the entire domain.
+
+3. **Clinical anchoring.** The domain is a clinical specialty, not merely a basic-science topic. Each physiological concept is connected to its clinical correlate: adenosine accumulation to sleep pressure and caffeine pharmacology; orexin deficiency to narcolepsy; upper-airway collapse to obstructive sleep apnea; hyperarousal to insomnia. The treatise maintains this linkage throughout.
+
+4. **Lifespan and population perspective.** Sleep needs, sleep architecture, and sleep disorders change dramatically across the lifespan — from the polyphasic sleep of infants to the advanced sleep phase of the elderly, from pregnancy-related restless legs syndrome to the delayed sleep phase of adolescents. The domain treats sleep across the entire lifespan and across diverse populations, not as a uniform adult phenomenon.
+
+### 0.2 Relationship to adjacent domains
+
+Sleep medicine sits at the intersection of numerous other domains in the corpus:
+
+- **Domain 16–20 (Physiology):** sleep is a core physiological state; its regulation involves every major organ system.
+- **Domain 41–45 (Neurological, endocrine, hematological):** narcolepsy and other hypersomnias are neurological disorders; melatonin is an endocrine signal; sleep apnea has cardiovascular and metabolic consequences.
+- **Domain 47 (Psychiatry):** insomnia is the most common sleep complaint and is tightly linked to depression, anxiety, and PTSD; sleep disruption is both a symptom and a risk factor for psychiatric illness.
+- **Domain 51–55 (Surgical):** upper-airway surgery for OSA (UPPP, maxillomandibular advancement) and hypoglossal nerve stimulation are surgical interventions.
+- **Domain 66–70 (Pharmacology):** hypnotics, wake-promotives, orexin antagonists, and melatonin agonists are core pharmacological agents.
+- **Domain 76–80 (Preventive/population health):** sleep duration and quality are population-health metrics; shift work and sleep deprivation are occupational health concerns.
+- **Domain 81–82 (Nutrition/obesity):** diet, caffeine, alcohol, and obesity all affect sleep; obesity is the primary risk factor for OSA.
+- **Domain 84 (Exercise performance):** sleep is critical for athletic recovery and performance; sleep deprivation impairs physical performance.
+
+### 0.3 Terminology and conventions
+
+The domain uses standard sleep medicine terminology:
+
+- **Sleep stages:** Wake, N1 (NREM stage 1), N2 (NREM stage 2), N3 (NREM stage 3, slow-wave sleep), REM (rapid eye movement sleep).
+- **Sleep architecture:** the cyclic pattern of NREM and REM stages across the night.
+- **Sleep latency:** time from lights-out to sleep onset.
+- **Sleep efficiency:** percentage of time in bed actually spent asleep.
+- **AHI (Apnea-Hypopnea Index):** number of apneas + hypopneas per hour of sleep; the primary severity measure for sleep-disordered breathing.
+- **RDI (Respiratory Disturbance Index):** includes respiratory effort-related arousals (RERAs) in addition to apneas/hypopneas.
+- **MSLT (Multiple Sleep Latency Test):** objective measure of daytime sleepiness; mean sleep latency <8 minutes is abnormal.
+- **PSG (Polysomnography):** the comprehensive sleep study recording EEG, EOG, EMG, ECG, respiratory effort, airflow, and oxygen saturation.
+- **HSAT (Home Sleep Apnea Testing):** limited-channel home study for diagnosing OSA in selected patients.
+- **Actigraphy:** wrist-worn accelerometer-based estimate of sleep-wake patterns.
+- **ICSD-3:** International Classification of Sleep Disorders, 3rd edition — the diagnostic taxonomy.
+- **DSM-5:** Diagnostic and Statistical Manual of Mental Disorders, 5th edition — includes insomnia disorder and narcolepsy.
+- **Two-process model:** Borbély's model of sleep regulation (Process S = homeostatic, Process C = circadian).
+
+---
+
+### 1.1 Definition of sleep
+
+Sleep is a naturally recurring state of reduced consciousness, reduced sensory responsiveness, and altered physiological function, occurring in a roughly 24-hour cycle in most animals. It is not merely the absence of wakefulness — it is an actively regulated state with distinct neurophysiological signatures, specific brain activity patterns, and unique physiological characteristics (reduced muscle tone, altered autonomic function, changes in respiration and thermoregulation).
+
+Sleep differs from unconsciousness (e.g., coma, anesthesia, syncope) in that it is:
+
+- **Reversible:** sleep is a normal, expected state from which the sleeper can be aroused.
+- **Cyclical:** sleep follows a predictable pattern of stages and cycles across the night.
+- **Homeostatically regulated:** sleep pressure accumulates during wakefulness and is discharged during sleep.
+- **Circadian-modulated:** the timing of sleep is influenced by the ~24-hour biological clock.
+
+Sleep also differs from quiet wakefulness: during sleep, sensory processing is reduced (though not abolished — sleepers can respond to meaningful stimuli), consciousness is altered (dreaming occurs primarily in REM), and physiological regulation differs (e.g., blood pressure decreases, muscle tone is reduced, thermoregulation is impaired).
+
+### 1.2 Scope of sleep medicine
+
+Sleep medicine encompasses:
+
+- **Clinical sleep disorders:** insomnia, sleep-disordered breathing, hypersomnias, circadian rhythm disorders, parasomnias, sleep-related movement disorders.
+- **Sleep physiology and neurobiology:** the mechanisms of sleep generation, regulation, and function.
+- **Circadian biology:** the molecular clock, SCN function, melatonin, and the effects of light on sleep-wake timing.
+- **Diagnostic technology:** polysomnography, home sleep testing, actigraphy, and emerging wearables.
+- **Therapeutics:** cognitive-behavioral therapy for insomnia, positive airway pressure, oral appliances, pharmacotherapy, light therapy, and surgical interventions.
+- **Sleep in special populations:** children, adolescents, pregnancy, older adults, shift workers, athletes, and patients with comorbid medical or psychiatric illness.
+- **Sleep and public health:** the epidemiology of sleep disorders, the health consequences of sleep deprivation, and the societal impact of sleep loss.
+
+### 1.3 Historical development
+
+The scientific study of sleep is remarkably recent. For most of medical history, sleep was regarded as a passive state — a temporary suspension of consciousness with no intrinsic function. This view persisted until the mid-twentieth century.
+
+Key milestones in sleep science:
+
+- **Ancient and pre-modern views:** Sleep was attributed to divine influence, humoral imbalance, or the withdrawal of vital forces. Traditional Chinese medicine described sleep in terms of yin-yang balance; Ayurvedic medicine linked sleep to the doshas; Western medicine through the nineteenth century largely ignored sleep as a subject of scientific inquiry.
+
+- **19th-century electrophysiology:** The discovery of electrical activity in the brain (Richard Caton, 1875; Hans Berger's EEG, 1929) provided the first objective window into brain function during sleep. Berger initially interpreted sleep EEG as "cerebral inactivity" — a view that would persist until the discovery of REM sleep.
+
+- **Aserinsky & Kleitman (1953):** Eugene Aserinsky and Nathaniel Kleitman discovered rapid eye movement (REM) sleep at the University of Chicago, using a then-novel method: observing eye movements through closed eyelids and correlating them with EEG changes. They identified that REM sleep was associated with dreaming, rapid eye movements, and muscle atonia — a constellation of phenomena that contradicted the prevailing view of sleep as passive.
+
+- **Rechtschaffen & Kales (1968):** The manual "A Manual of Standardized Terminology, Techniques and Scoring System for Sleep Stages of Human Subjects" established the first standardized system for staging sleep, based on EEG, EOG, and EMG recordings. This system (R&K scoring) remained the standard until the American Academy of Sleep Medicine (AASM) introduced its own scoring manual in 2007.
+
+- **Dement & Kleitman (1957):** William Dement and Kleitman demonstrated the cyclic nature of sleep, describing the ~90-minute REM-NREM cycle and showing that REM sleep occurs preferentially in the latter half of the night. Dement's subsequent work established sleep as an active, organized process.
+
+- **Borbély two-process model (1982):** Alexander Borbély synthesized the homeostatic and circadian regulation of sleep into a quantitative model, providing a framework for understanding both normal sleep and sleep disorders.
+
+- **Orexin/hypocretin discovery (1998–1999):** The identification of orexin (hypocretin) peptides and their role in narcolepsy — particularly the finding that narcolepsy type 1 is caused by loss of orexin-producing neurons — revolutionized the understanding of hypersomnia.
+
+- **CPAP invention (1981):** Colin Sullivan and colleagues at the University of Sydney demonstrated that continuous positive airway pressure (CPAP) could effectively treat obstructive sleep apnea, transforming a condition previously managed only by surgery or tracheostomy into a treatable chronic condition.
+
+- **Circadian molecular biology (2017 Nobel Prize):** Jeffrey Hall, Michael Rosbash, and Michael Young received the Nobel Prize in Physiology or Medicine for their work on the molecular mechanisms of the circadian clock, including the discovery of clock genes (period, timeless, clock, cycle) and the feedback loops that generate ~24-hour rhythms.
+
+- **AASM scoring manual (2007):** The American Academy of Sleep Medicine published its own sleep scoring manual, replacing R&K staging with a simplified system (N1/N2/N3/REM) that is now the international standard.
+
+### 1.4 Sleep medicine as a specialty
+
+Sleep medicine emerged as a distinct clinical specialty in the late twentieth century. The American Academy of Sleep Medicine (AASM) was founded in 1975 (as the Association of Sleep Disorders Centers); the American Board of Sleep Medicine was established in 1993; and sleep medicine is now recognized as a subspecialty of internal medicine, pulmonology, neurology, psychiatry, pediatrics, and otolaryngology in the United States.
+
+The field's growth reflects several factors:
+
+- **Recognition of sleep disorders as major health problems:** OSA affects an estimated 936 million adults worldwide (Benjafield et al., 2019); insomnia affects 10–30% of adults; narcolepsy affects ~1 in 2,000 people.
+
+- **Technological advances:** Polysomnography, CPAP devices, actigraphy, and home sleep testing have made sleep disorders diagnosable and treatable.
+
+- **Increased societal awareness:** Public health campaigns, media coverage, and workplace policies have raised awareness of sleep's importance.
+
+- **Research advances:** The discovery of orexin, clock genes, and sleep's role in memory consolidation and glymphatic clearance has expanded the scientific foundation of the field.
+
+### 1.5 Relationship to psychiatry and neurology
+
+Sleep medicine overlaps significantly with psychiatry and neurology:
+
+- **Insomnia** is classified as both a sleep disorder (ICSD-3) and a mental disorder (DSM-5); it is the most common sleep complaint and is strongly associated with depression, anxiety, and PTSD.
+
+- **Narcolepsy** is classified as a neurological disorder (hypersomnia) with psychiatric comorbidities.
+
+- **RBD (REM sleep behavior disorder)** is a prodromal marker of synucleinopathies (Parkinson's disease, dementia with Lewy bodies, multiple system atrophy) — a neurological, not psychiatric, disorder.
+
+- **Circadian rhythm disorders** are often treated by psychiatrists, neurologists, and sleep specialists depending on the specific disorder.
+
+The domain treats sleep disorders within their appropriate medical context while recognizing the interdisciplinary nature of the field.
+
+---
+
+### 2.1 Overview of sleep-wake neuroanatomy
+
+Sleep and wakefulness are controlled by complex interactions among multiple brain regions:
+
+**Wake-promoting systems:**
+
+- **Locus coeruleus (LC):** noradrenergic neurons that promote arousal and attention.
+- **Tuberomammillary nucleus (TMN):** histaminergic neurons that maintain wakefulness.
+- **Raphe nuclei:** serotonergic neurons that modulate arousal and sleep.
+- **Ventrolateral preoptic nucleus (VLPO):** actually promotes sleep by inhibiting wake-promoting systems (see below).
+- **Orexin/hypocretin neurons:** located in the lateral hypothalamus, these neurons stabilize wakefulness by exciting multiple arousal systems.
+- **Basal forebrain:** cholinergic and GABAergic neurons involved in cortical activation.
+
+**Sleep-promoting systems:**
+
+- **VLPO:** the primary sleep-promoting nucleus; contains GABAergic and galaninergic neurons that inhibit wake-promoting systems.
+- **Median preoptic nucleus (MnPO):** involved in thermoregulation and sleep initiation.
+- **Suprachiasmatic nucleus (SCN):** the master circadian clock; provides timing signals to sleep-wake systems.
+
+**REM sleep control:**
+
+- **Subcoeruleus (SubC) / dorsal raphe / ventral tegmental area (VTA):** the "REM-on" system; glutamatergic and cholinergic neurons that generate REM sleep.
+- **VLPO and MnPO:** also active during REM.
+- **Orexin neurons:** suppressed during REM, contributing to muscle atonia.
+- **Spinal cord and brainstem motor neurons:** inhibited during REM by GABAergic/glycinergic neurons in the pons and medulla, producing muscle atonia.
+
+**Circadian system:**
+
+- **Suprachiasmatic nucleus (SCN):** located in the anterior hypothalamus, above the optic chiasm; contains ~20,000 neurons per side; the master circadian pacemaker.
+- **Retinohypothalamic tract (RHT):** the neural pathway from the retina to the SCN; carries light information via intrinsically photosensitive retinal ganglion cells (ipRGCs) containing melanopsin.
+- **Pineal gland:** produces melatonin during darkness; receives SCN input via a multisynaptic pathway (SCN → paraventricular nucleus → superior cervical ganglion → pineal).
+
+### 2.2 Upper airway anatomy relevant to sleep-disordered breathing
+
+The upper airway is a collapsible tube extending from the nose to the larynx, consisting of the nasal cavity, nasopharynx, oropharynx, and hypopharynx. During sleep, the muscles that maintain airway patency relax, increasing the risk of collapse.
+
+Key anatomical structures:
+
+- **Soft palate and uvula:** the posterior part of the roof of the mouth; can collapse during sleep.
+- **Tonsils and adenoids:** lymphoid tissue in the oropharynx; enlargement can narrow the airway.
+- **Tongue:** the largest single structure in the oropharynx; can fall backward during sleep.
+- **Epiglottis:** the flap that covers the laryngeal inlet during swallowing; can contribute to airway obstruction.
+- **Mandible and maxilla:** the bony framework of the jaw; retrognathia (recessed jaw) reduces airway space.
+- **Hyoid bone:** a small U-shaped bone in the neck; its position affects tongue and epiglottis position.
+- **Pharyngeal muscles:** genioglossus (advances the tongue), tensor palatini (opens the eustachian tube and stabilizes the soft palate), levator palati (elevates the soft palate), and others.
+
+### 2.3 Pineal gland and melatonin
+
+The pineal gland is a small, pinecone-shaped endocrine gland located in the epithalamus, posterior to the third ventricle. It produces melatonin — the "hormone of darkness" — which signals the timing of night to the body.
+
+**Melatonin synthesis:**
+
+1. Tryptophan → 5-hydroxytryptophan (via tryptophan hydroxylase)
+2. 5-hydroxytryptophan → serotonin (via aromatic L-amino acid decarboxylase)
+3. Serotonin → N-acetylserotonin (via serotonin N-acetyltransferase, the rate-limiting enzyme)
+4. N-acetylserotonin → melatonin (via acetylserotonin O-methyltransferase)
+
+Melatonin production is suppressed by light (via the SCN-pineal pathway) and stimulated by darkness. It peaks in the middle of the night and is nearly absent during the day.
+
+**Melatonin receptors:**
+
+- **MT1 receptors:** primarily in the SCN; mediate sleep-promoting and phase-shifting effects.
+- **MT2 receptors:** also in the SCN; mediate circadian phase-shifting effects.
+
+### 2.4 Hypothalamic nuclei and their roles
+
+- **Suprachiasmatic nucleus (SCN):** master circadian clock.
+- **Ventrolateral preoptic nucleus (VLPO):** sleep-promoting; inhibits arousal systems.
+- **Median preoptic nucleus (MnPO):** thermoregulation and sleep initiation.
+- **Lateral hypothalamic area:** contains orexin neurons and other arousal-promoting cells.
+- **Paraventricular nucleus (PVN):** relays SCN signals to the pineal gland and other targets.
+- **Arcuate nucleus:** contains neurons involved in energy balance and appetite; interacts with sleep-wake systems.
+
+### 2.5 Brainstem and pontine structures
+
+- **Locus coeruleus (LC):** noradrenergic arousal.
+- **Raphe nuclei:** serotonergic modulation.
+- **Tuberomammillary nucleus (TMN):** histaminergic wakefulness.
+- **Pedunculopontine tegmental nucleus (PPT) and laterodorsal tegmental nucleus (LDT):** cholinergic neurons important for REM sleep and cortical activation.
+- **Subcoeruleus (SubC):** glutamatergic neurons critical for REM sleep generation.
+- **Ventrolateral medulla (VLM):** contains GABAergic/glycinergic neurons that produce REM atonia.
+
+### 2.6 Spinal cord and motor control
+
+During REM sleep, muscle atonia is produced by inhibition of spinal motor neurons by GABAergic and glycinergic neurons in the pons and medulla. This prevents the acting out of dreams — except in REM sleep behavior disorder (RBD), where this inhibition fails.
+
+During NREM sleep, muscle tone is moderately reduced but not abolished; postural adjustments and movements can still occur.
+
+### 2.7 Autonomic nervous system in sleep
+
+During NREM sleep:
+
+- **Parasympathetic activity increases:** heart rate decreases, blood pressure decreases, respiratory rate decreases.
+- **Sympathetic activity decreases:** vasoconstriction is reduced, cardiac output decreases.
+
+During REM sleep:
+
+- **Autonomic activity is unstable:** heart rate and blood pressure can fluctuate dramatically; sympathetic and parasympathetic activity alternate.
+- **REM sleep is associated with increased risk of cardiac events** in susceptible individuals.
+
+### 2.8 Respiratory and cardiovascular physiology during sleep
+
+During sleep:
+
+- **Ventilation decreases:** respiratory rate and tidal volume decrease; PaCO2 increases slightly; PaO2 decreases slightly.
+- **Upper airway resistance increases:** due to muscle relaxation; predisposes to collapse in susceptible individuals.
+- **Chemoreflex sensitivity decreases:** the response to CO2 and O2 changes is blunted.
+- **Cardiac output decreases:** due to reduced sympathetic activity and decreased metabolic demand.
+- **Blood pressure decreases:** particularly during NREM sleep; can drop significantly in some individuals.
+
+These changes are normal and adaptive — they reduce metabolic demand and allow the body to rest. However, in sleep-disordered breathing, these normal changes become pathological: airway collapse leads to apnea, hypoxia, and sympathetic activation.
+
+---
+
+### 3.1 Overview of sleep stages
+
+Human sleep is organized into two major types: NREM (non-rapid eye movement) sleep and REM (rapid eye movement) sleep. NREM is further divided into three stages: N1, N2, and N3 (slow-wave sleep). Each stage has distinct EEG, EOG, and EMG characteristics.
+
+**Wake:**
+
+- EEG: low-amplitude, high-frequency (beta and gamma waves, 13–30+ Hz)
+- EOG: eye movements present
+- EMG: high muscle tone
+
+**N1 (NREM stage 1):**
+
+- EEG: low-amplitude, mixed-frequency (theta waves, 4–7 Hz); vertex sharp waves possible
+- EOG: slow eye movements
+- EMG: decreased muscle tone compared to wake
+- Duration: typically 1–5 minutes; transitional stage
+- Characteristics: light sleep; easily aroused; may experience hypnic jerks or sleep-onset hallucinations
+
+**N2 (NREM stage 2):**
+
+- EEG: sleep spindles (12–14 Hz bursts lasting 0.5–2 seconds) and K-complexes (high-amplitude biphasic waves)
+- EOG: slow eye movements or no eye movements
+- EMG: further decreased muscle tone
+- Duration: longest stage in adults; constitutes ~45–55% of total sleep time
+- Characteristics: the "bulk" of sleep; important for memory consolidation and synaptic homeostasis
+
+**N3 (NREM stage 3, slow-wave sleep):**
+
+- EEG: high-amplitude, slow delta waves (0.5–2 Hz) comprising ≥20% of epoch
+- EOG: no eye movements
+- EMG: lowest muscle tone of NREM
+- Duration: ~15–25% of total sleep time in young adults; decreases with age
+- Characteristics: the deepest stage of NREM; critical for physical restoration, growth hormone secretion, and declarative memory consolidation; difficult to arouse from
+
+**REM sleep:**
+
+- EEG: low-amplitude, mixed-frequency (similar to wake; "sawtooth waves" possible)
+- EOG: rapid eye movements
+- EMG: muscle atonia (except for eye muscles and diaphragm)
+- Duration: ~20–25% of total sleep time; increases across the night
+- Characteristics: the stage of dreaming; important for procedural memory, emotional memory, and brain development; associated with vivid, narrative dreams
+
+### 3.2 Sleep architecture
+
+Sleep architecture refers to the cyclic pattern of sleep stages across the night. A typical adult sleep period shows:
+
+- **Sleep onset:** brief period of wake → N1 → N2
+- **First sleep cycle:** N2 → N3 → N2 → REM (~90 minutes)
+- **Subsequent cycles:** N3 decreases, REM increases across the night
+- **Final cycles:** mostly N2 and REM; N3 may be absent
+
+**Normal adult sleep architecture (approximately):**
+
+- Total sleep time: 7–9 hours
+- Sleep latency: <30 minutes
+- Sleep efficiency: >85%
+- N1: 2–5%
+- N2: 45–55%
+- N3: 15–25% (higher in children, lower in elderly)
+- REM: 20–25%
+
+**Age-related changes:**
+
+- **Infants:** polyphasic sleep (multiple sleep periods across 24 hours); REM sleep ~50% of total sleep time; no clear N1/N2/N3 distinction initially.
+- **Children:** N3 decreases gradually; REM remains ~20–25%.
+- **Adolescents:** delayed circadian phase; reduced N3; increased sleep need.
+- **Adults:** stable architecture; N3 ~15–25%.
+- **Elderly:** reduced total sleep time; reduced N3 (sometimes absent); increased awakenings; REM relatively preserved.
+
+### 3.3 Sleep homeostasis (Process S)
+
+Sleep homeostasis is the process by which sleep pressure accumulates during wakefulness and is discharged during sleep. The key molecular mechanism is the accumulation of adenosine — a byproduct of cellular energy metabolism.
+
+**Adenosine and sleep pressure:**
+
+- During wakefulness, neurons consume ATP for signaling; adenosine is released as a byproduct and accumulates in the extracellular space.
+- Adenosine acts on adenosine A1 receptors (inhibitory) and A2A receptors (excitatory) in the basal forebrain and cortex.
+- A1 receptor activation promotes sleep by inhibiting wake-promoting neurons.
+- A2A receptor activation in the basal forebrain promotes sleep by inhibiting cholinergic neurons.
+- Caffeine is an adenosine receptor antagonist — it blocks the sleep-promoting effects of adenosine, producing wakefulness.
+
+**Sleep pressure discharge:**
+
+- During NREM sleep, adenosine levels decrease; this is partly due to reduced neuronal activity and partly due to active clearance mechanisms.
+- The slow-wave activity (SWA) of NREM sleep — measured as delta power (0.5–4 Hz) in the EEG — is a marker of sleep pressure: higher SWA indicates higher sleep pressure.
+- After sleep deprivation, SWA is increased (rebound); after extended sleep, SWA is decreased.
+
+**Other homeostatic mechanisms:**
+
+- **Glycogen metabolism:** astrocytic glycogen is depleted during wakefulness and restored during sleep; may contribute to sleep pressure.
+- **Inflammatory cytokines:** IL-1 and TNF-α promote sleep and are elevated during sleep deprivation.
+- **Cortisol:** cortisol follows a circadian rhythm (high in morning, low at night); sleep deprivation disrupts this rhythm.
+
+### 3.4 Circadian regulation (Process C)
+
+Sleep timing is governed by the circadian clock — an endogenous ~24-hour rhythm generated by the SCN and expressed throughout the body.
+
+**Two-process model (Borbély, 1982):**
+
+- **Process S (homeostatic):** sleep pressure accumulates during wakefulness, decreases during sleep.
+- **Process C (circadian):** a ~24-hour rhythm that promotes wakefulness during the day and sleep at night.
+- **Interaction:** the timing of sleep is determined by the interaction of these two processes. Sleep is most likely when Process S is high (sleep pressure) and Process C promotes sleep (circadian night).
+
+**Circadian rhythm characteristics:**
+
+- **Period:** ~24.2 hours in humans (slightly longer than 24 hours; requires daily correction by zeitgebers).
+- **Phase:** the timing of the rhythm relative to external time.
+- **Amplitude:** the strength of the rhythm.
+- **Chronotype:** individual differences in circadian phase preference (morning types vs. evening types).
+
+### 3.5 Sleep functions
+
+The functions of sleep remain an active area of research, but several hypotheses are well-supported:
+
+**Memory consolidation:**
+
+- **Declarative memory (facts, events):** consolidated during NREM sleep, particularly slow-wave sleep.
+- **Procedural memory (skills, habits):** consolidated during REM sleep.
+- **Emotional memory:** REM sleep may help process and integrate emotional experiences.
+
+**Synaptic homeostasis:**
+
+- The synaptic homeostasis hypothesis (Tononi & Cirelli) proposes that sleep downscales synaptic strength, preventing saturation of neural circuits and maintaining energy efficiency.
+
+**Glymphatic clearance:**
+
+- The glymphatic system — a network of channels that facilitates the clearance of metabolic waste from the brain — is most active during sleep, particularly slow-wave sleep. This may help clear amyloid-β and other proteins associated with neurodegenerative disease.
+
+**Physical restoration:**
+
+- Growth hormone secretion peaks during slow-wave sleep.
+- Protein synthesis and tissue repair occur during sleep.
+- Immune function is enhanced during sleep; sleep deprivation impairs immune responses.
+
+**Energy conservation:**
+
+- Sleep reduces metabolic rate by ~10–15%; may have evolved as an energy-saving mechanism.
+
+**Emotion regulation:**
+
+- REM sleep may help process emotional memories and reduce emotional reactivity.
+
+---
+
+### 4.1 The suprachiasmatic nucleus (SCN)
+
+The SCN is the master circadian clock in mammals. It is located in the anterior hypothalamus, immediately above the optic chiasm, and contains approximately 20,000 neurons per side (40,000 total).
+
+**SCN anatomy:**
+
+- **Core (ventral) region:** receives direct retinal input via the retinohypothalamic tract (RHT); contains vasoactive intestinal peptide (VIP)-expressing neurons.
+- **Shell (dorsal) region:** contains arginine vasopressin (AVP)-expressing neurons; receives indirect input from the core.
+
+**SCN function:**
+
+- Generates the ~24-hour circadian rhythm through cell-autonomous molecular clocks.
+- Synchronizes peripheral clocks throughout the body via neural, hormonal, and behavioral signals.
+- Responds to light via the RHT; light is the primary zeitgeber (time cue).
+- Regulates melatonin production via the SCN → PVN → superior cervical ganglion → pineal pathway.
+
+**SCN outputs:**
+
+- **Neural projections:** to the hypothalamus, thalamus, brainstem, and spinal cord; regulate sleep-wake, autonomic, and endocrine functions.
+- **Humoral signals:** AVP, VIP, and other neuropeptides are released in a circadian pattern.
+- **Indirect effects:** via the pineal gland (melatonin), the autonomic nervous system, and the HPA axis.
+
+### 4.2 Molecular clock mechanism
+
+The circadian clock is generated by a conserved molecular feedback loop involving clock genes and their protein products.
+
+**Core clock genes:**
+
+- **CLOCK** and **BMAL1** (also called ARNTL): transcription factors that activate the expression of period (PER) and cryptochrome (CRY) genes.
+- **PER1, PER2, PER3** and **CRY1, CRY2**: proteins that accumulate, dimerize, and inhibit CLOCK-BMAL1-mediated transcription, creating a negative feedback loop.
+- **Additional components:** REV-ERBα/β and RORα/β/γ provide additional feedback loops that stabilize the clock.
+
+**Molecular mechanism:**
+
+1. CLOCK-BMAL1 heterodimer binds to E-box elements in the promoters of PER and CRY genes → activates their transcription.
+2. PER and CRY proteins accumulate in the cytoplasm, dimerize, and translocate to the nucleus.
+3. PER-CRY complexes inhibit CLOCK-BMAL1-mediated transcription → negative feedback.
+4. PER and CRY are degraded (via phosphorylation by casein kinase 1ε/δ and ubiquitination), relieving inhibition.
+5. The cycle repeats with a period of ~24 hours.
+
+**Post-translational regulation:**
+
+- **Casein kinase 1ε/δ (CK1ε/δ):** phosphorylates PER proteins; regulates their stability and nuclear entry. Mutations in CK1ε cause familial advanced sleep phase syndrome.
+- **Ubiquitin-proteasome system:** degrades PER and CRY proteins; regulates clock period.
+
+**Peripheral clocks:**
+
+- Clock genes are expressed in nearly every cell type, generating cell-autonomous circadian rhythms.
+- Peripheral clocks are synchronized by the SCN via neural, hormonal, and behavioral signals.
+- Peripheral clocks regulate tissue-specific functions: liver (metabolism), heart (cardiac function), immune system (inflammation), etc.
+
+### 4.3 Melatonin synthesis and signaling
+
+Melatonin is synthesized in the pineal gland from tryptophan via a four-step pathway (see Section 2.3). Its production is regulated by the SCN and is suppressed by light.
+
+**Melatonin rhythm:**
+
+- **Onset:** begins ~2 hours before habitual bedtime (dim light melatonin onset, DLMO).
+- **Peak:** in the middle of the night (~3–4 AM).
+- **Offset:** ~2 hours after habitual wake time.
+- **Duration:** ~8–10 hours during the night; nearly absent during the day.
+
+**Melatonin receptors:**
+
+- **MT1:** primarily in the SCN; mediates sleep-promoting and phase-advancing effects.
+- **MT2:** also in the SCN; mediates circadian phase-shifting effects.
+
+**Melatonin functions:**
+
+- **Circadian signal:** melatonin communicates the timing of night to the body; used clinically for circadian rhythm disorders.
+- **Sleep promotion:** melatonin has mild sedative effects; used for insomnia and jet lag.
+- **Antioxidant:** melatonin is a potent antioxidant; may protect against oxidative stress.
+- **Immunomodulation:** melatonin modulates immune function; may have anti-inflammatory effects.
+
+### 4.4 Zeitgebers and entrainment
+
+Zeitgebers (German for "time givers") are environmental cues that synchronize the circadian clock to the 24-hour day.
+
+**Primary zeitgeber: light**
+
+- Light is the most powerful zeitgeber; even dim light can shift the circadian clock.
+- **Intrinsically photosensitive retinal ganglion cells (ipRGCs):** contain melanopsin, a photopigment maximally sensitive to blue light (~480 nm); project to the SCN via the RHT.
+- **Light effects:**
+  - **Light in the morning:** advances the circadian clock (phase advance).
+  - **Light in the evening:** delays the circadian clock (phase delay).
+  - **Light at night:** suppresses melatonin production and disrupts sleep.
+  - **Bright light therapy:** used clinically to treat circadian rhythm disorders.
+
+**Secondary zeitgebers:**
+
+- **Food intake:** eating at regular times can entrain peripheral clocks; eating at night can disrupt circadian rhythms.
+- **Physical activity:** exercise can shift the circadian clock; timing matters (morning exercise advances, evening exercise delays).
+- **Social interaction:** social cues (mealtimes, work schedules, social activities) can entrain circadian rhythms.
+- **Temperature:** body temperature rhythms are coupled to circadian rhythms; temperature changes can influence sleep timing.
+
+**Entrainment:**
+
+- Entrainment is the process by which the circadian clock synchronizes to environmental cues.
+- In the absence of zeitgebers (e.g., in constant darkness or in blind individuals without light perception), the circadian clock free-runs with a period of ~24.2 hours.
+
+### 4.5 Chronotypes and individual differences
+
+Chronotype refers to individual differences in circadian phase preference:
+
+- **Morning types (larks):** prefer early bedtimes and wake times; peak alertness in the morning.
+- **Evening types (owls):** prefer late bedtimes and wake times; peak alertness in the evening.
+- **Intermediate types:** most people fall between these extremes.
+
+**Genetic basis:**
+
+- Chronotype has a strong genetic component; twin studies estimate heritability at ~50%.
+- Clock gene variants (e.g., PER3, CLOCK) are associated with chronotype differences.
+- The PER3 VNTR polymorphism: individuals with the longer allele (PER3(5/5)) tend to be morning types; those with the shorter allele (PER3(4/4)) tend to be evening types.
+
+**Clinical significance:**
+
+- Chronotype affects sleep timing, alertness, and performance.
+- Evening types are at higher risk for delayed sleep phase disorder, social jetlag, and metabolic disorders.
+- Morning types may have better alignment with standard work/school schedules.
+
+### 4.6 Social jetlag
+
+Social jetlag is the discrepancy between biological time (circadian rhythm) and social time (work/school schedules). It is calculated as the difference between sleep timing on workdays vs. free days.
+
+**Consequences of social jetlag:**
+
+- Sleep deprivation on workdays (insufficient sleep due to early wake times).
+- Compensatory oversleep on weekends.
+- Disrupted circadian rhythms; associated with metabolic disorders, cardiovascular disease, and mood disorders.
+
+**Prevalence:**
+
+- Social jetlag affects ~70% of the population; is more severe in evening types and shift workers.
+
+### 4.7 Circadian misalignment and health
+
+Circadian misalignment — when internal circadian rhythms are out of sync with external time or with each other — has significant health consequences:
+
+- **Metabolic:** circadian misalignment impairs glucose tolerance, insulin sensitivity, and lipid metabolism; associated with obesity and type 2 diabetes.
+- **Cardiovascular:** circadian misalignment increases blood pressure, heart rate, and inflammatory markers; associated with cardiovascular disease.
+- **Immune:** circadian misalignment impairs immune function; associated with increased infection risk and inflammation.
+- **Mental health:** circadian misalignment is associated with depression, anxiety, and bipolar disorder.
+- **Cancer:** circadian misalignment (e.g., shift work) is classified as a probable carcinogen by the International Agency for Research on Cancer (IARC).
+
+---
+
+### 5.1 Classification and taxonomy of sleep disorders
+
+Sleep disorders are classified using two primary systems:
+
+- **ICSD-3 (International Classification of Sleep Disorders, 3rd edition):** the standard classification used by sleep medicine specialists; organized into seven categories.
+- **DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th edition):** used by psychiatrists; includes insomnia disorder, hypersomnolence disorder, narcolepsy, breathing-related sleep disorders, circadian rhythm sleep-wake disorders, and parasomnias.
+
+**ICSD-3 categories:**
+
+1. **Insomnia:** difficulty initiating or maintaining sleep, or early morning awakening, with daytime impairment.
+2. **Sleep-related breathing disorders:** OSA, central sleep apnea, obesity hypoventilation syndrome, sleep-related hypoventilation.
+3. **Central disorders of hypersomnolence:** narcolepsy type 1, narcolepsy type 2, idiopathic hypersomnia, Kleine-Levin syndrome, insufficient sleep syndrome, etc.
+4. **Circadian rhythm sleep-wake disorders:** delayed sleep-wake phase disorder, advanced sleep-wake phase disorder, irregular sleep-wake rhythm disorder, non-24-hour sleep-wake rhythm disorder, shift work disorder, jet lag disorder.
+5. **Parasomnias:** NREM-related (confusional arousals, sleepwalking, sleep terrors), REM-related (RBD, nightmare disorder), and other (sleep-related eating disorder).
+6. **Sleep-related movement disorders:** restless legs syndrome (RLS), periodic limb movement disorder (PLMD), sleep-related leg cramps, sleep-related bruxism.
+7. **Other sleep disorders:** includes sleep-related medical or neurological disorders, substance-induced sleep disorders, etc.
+
+### 5.2 Insomnia disorder
+
+Insomnia is the most common sleep disorder, characterized by difficulty initiating or maintaining sleep, or early morning awakening, with daytime impairment.
+
+**Diagnostic criteria (DSM-5):**
+
+- Difficulty initiating or maintaining sleep, or early morning awakening, at least 3 nights per week for at least 3 months.
+- The sleep disturbance causes clinically significant distress or impairment in social, occupational, educational, or other important areas of functioning.
+- The sleep disturbance is not better explained by another sleep disorder, medical or mental disorder, medication, or substance use.
+
+**Subtypes:**
+
+- **Acute insomnia:** <3 months duration; often triggered by stress, illness, or life events.
+- **Chronic insomnia:** ≥3 months duration; may be primary (not explained by another condition) or comorbid (associated with another medical or psychiatric condition).
+
+**Pathophysiology:**
+
+- **Hyperarousal model:** insomnia is characterized by increased physiological and cognitive arousal — elevated heart rate, cortisol, and sympathetic activity; racing thoughts and worry about sleep.
+- **Conditioning:** repeated association of bed with wakefulness leads to conditioned arousal (conditioned insomnia).
+- **Neurobiological changes:** altered activity in the VLPO, LC, and other sleep-wake regulatory regions; reduced GABAergic inhibition.
+
+**Risk factors:**
+
+- Female sex, older age, comorbid medical/psychiatric conditions, medications (stimulants, corticosteroids, beta-blockers), substance use (caffeine, alcohol), poor sleep hygiene, shift work, stress.
+
+**Treatment:**
+
+- **First-line:** cognitive-behavioral therapy for insomnia (CBT-I); includes sleep restriction, stimulus control, cognitive restructuring, relaxation training, and sleep hygiene.
+- **Pharmacotherapy:** benzodiazepine receptor agonists (Z-drugs: zolpidem, eszopiclone, zaleplon), benzodiazepines, low-dose doxepin, suvorexant (orexin antagonist), ramelteon (melatonin agonist).
+
+### 5.3 Central disorders of hypersomnolence
+
+Central disorders of hypersomnolence are characterized by excessive daytime sleepiness (EDS) not explained by insufficient sleep, circadian misalignment, or another sleep disorder.
+
+**Narcolepsy type 1 (NT1):**
+
+- Characterized by excessive daytime sleepiness + cataplexy (sudden loss of muscle tone triggered by emotions) + low CSF orexin levels + positive HLA-DQB1*0602.
+- Pathophysiology: autoimmune destruction of orexin-producing neurons in the lateral hypothalamus.
+- Prevalence: ~1 in 2,000 people.
+
+**Narcolepsy type 2 (NT2):**
+
+- Excessive daytime sleepiness without cataplexy; normal or slightly reduced CSF orexin levels.
+- May progress to NT1 in some cases.
+
+**Idiopathic hypersomnia (IH):**
+
+- Excessive daytime sleepiness with prolonged nocturnal sleep (≥10 hours) and/or difficulty waking; no cataplexy; normal or slightly reduced CSF orexin.
+- Diagnosis requires exclusion of other causes of EDS.
+
+**Kleine-Levin syndrome:**
+
+- Rare disorder characterized by recurrent episodes of hypersomnolence (18–21 hours/day), cognitive impairment, hyperphagia, and hypersexuality; episodes last days to weeks and recur periodically.
+- Onset typically in adolescence; may resolve spontaneously after years.
+
+**Insufficient sleep syndrome:**
+
+- Excessive daytime sleepiness due to chronically insufficient sleep; resolves with adequate sleep.
+
+**Diagnosis:**
+
+- **MSLT:** mean sleep latency <8 minutes; ≥2 SOREMPs (sleep-onset REM periods) supports narcolepsy.
+- **Polysomnography:** excludes other causes of EDS (OSA, etc.).
+- **CSF orexin:** low levels (<110 pg/mL) confirm NT1.
+
+**Treatment:**
+
+- **Wake-promotives:** modafinil, armodafinil, solriamfetol, pitolisant.
+- **Sodium oxybate:** for NT1; consolidates nocturnal sleep and reduces cataplexy.
+- **Stimulants:** methylphenidate, amphetamine (off-label).
+- **Behavioral:** scheduled naps, sleep hygiene, workplace accommodations.
+
+### 5.4 Circadian rhythm sleep-wake disorders
+
+Circadian rhythm sleep-wake disorders are characterized by misalignment between the internal circadian clock and the external environment.
+
+**Delayed sleep-wake phase disorder (DSWPD):**
+
+- Sleep onset delayed by ≥2 hours relative to desired/normal time; difficulty falling asleep at desired bedtime; difficulty waking at desired time.
+- Most common in adolescents and young adults; associated with evening chronotype.
+- Treatment: light therapy (morning bright light), melatonin (evening), chronotherapy, sleep scheduling.
+
+**Advanced sleep-wake phase disorder (ASWPD):**
+
+- Sleep onset and wake time advanced by ≥2 hours relative to desired/normal time; difficulty staying awake in evening; early morning awakening.
+- More common in older adults; associated with morning chronotype.
+- Treatment: evening light therapy, evening melatonin, chronotherapy.
+
+**Irregular sleep-wake rhythm disorder (ISWRD):**
+
+- Sleep occurs in fragmented periods throughout 24 hours without a clear circadian pattern.
+- Common in neurodegenerative diseases (Alzheimer's, Parkinson's), institutionalized elderly, and individuals with brain damage.
+- Treatment: light therapy, structured schedules, melatonin (limited evidence).
+
+**Non-24-hour sleep-wake rhythm disorder (N24SWD):**
+
+- Circadian period is consistently >24 hours (e.g., 24.5 hours); sleep time drifts later each day.
+- Most common in blind individuals (no light perception); also occurs in sighted individuals.
+- Treatment: melatonin at fixed time, tasimelteon (melatonin agonist), light therapy (for sighted).
+
+**Shift work disorder (SWD):**
+
+- Insomnia and/or excessive sleepiness associated with shift work schedules that conflict with circadian rhythms.
+- Affects ~20% of shift workers; night shift workers at highest risk.
+- Treatment: strategic light exposure, melatonin, wake-promotives (modafinil), sleep scheduling, employer accommodations.
+
+**Jet lag disorder:**
+
+- Temporary sleep disturbance and daytime impairment following rapid travel across multiple time zones.
+- Severity depends on number of time zones crossed and direction of travel (eastward travel worse than westward).
+- Treatment: timed light exposure, melatonin, strategic sleep scheduling, pre-adaptation.
+
+### 5.5 Parasomnias
+
+Parasomnias are abnormal behaviors or experiences occurring during sleep or sleep-wake transitions.
+
+**NREM-related parasomnias:**
+
+- **Confusional arousals:** confusion and disorientation upon awakening from NREM sleep; common in children and elderly.
+- **Sleepwalking (somnambulism):** walking or other complex behaviors during NREM sleep; amnesia for events; common in children; may persist in adults.
+- **Sleep terrors (night terrors):** sudden awakening with intense fear, screaming, and autonomic arousal; no memory of the event; common in children.
+
+**REM-related parasomnias:**
+
+- **REM sleep behavior disorder (RBD):** loss of muscle atonia during REM sleep; acting out dreams (talking, shouting, punching, kicking); may cause injury to self or bed partner; associated with synucleinopathies (Parkinson's, dementia with Lewy bodies, multiple system atrophy).
+- **Nightmare disorder:** frequent, distressing nightmares causing sleep disruption and daytime impairment; nightmares occur during REM sleep.
+
+**Other parasomnias:**
+
+- **Sleep-related eating disorder:** eating during sleep with partial or no awareness; may involve consuming inappropriate foods or inedible objects.
+- **Sleep-related sexual behaviors:** sexual behaviors during sleep without conscious awareness.
+- **Exploding head syndrome:** perception of loud noise or explosion at sleep onset; benign but distressing.
+
+**Diagnosis:**
+
+- **Clinical history:** detailed description of events, timing (early night vs. late night), memory for events, triggers.
+- **Polysomnography:** confirms sleep stage during events; excludes other causes (seizures, OSA).
+- **Video monitoring:** captures events for analysis.
+
+**Treatment:**
+
+- **Safety measures:** remove hazards, secure windows/doors, ground bed, protect bed partner.
+- **Pharmacotherapy:** clonazepam (for RBD), SSRIs/SNRIs (for nightmare disorder), melatonin.
+- **Behavioral:** scheduled awakening (for sleepwalking), stress management, sleep hygiene.
+
+### 5.6 Sleep-related movement disorders
+
+**Restless legs syndrome (RLS):**
+
+- Uncomfortable sensations in the legs (creeping, crawling, itching, burning) with an irresistible urge to move; worse at rest and in the evening/night; relieved by movement.
+- May be primary (idiopathic) or secondary (iron deficiency, pregnancy, CKD, neuropathy, medications).
+- Treatment: iron supplementation (if deficient), dopamine agonists (pramipexole, ropinirole, rotigotine), alpha-2-delta ligands (gabapentin, pregabalin), opioids (refractory cases).
+
+**Periodic limb movement disorder (PLMD):**
+
+- Repetitive, stereotyped limb movements during sleep (leg kicks, arm movements); may cause arousals and sleep disruption.
+- Diagnosis requires PLMS index >15/hour in adults (>5/hour in children) with clinical sleep disturbance.
+- Treatment: similar to RLS (dopamine agonists, alpha-2-delta ligands).
+
+**Sleep-related bruxism:**
+
+- Grinding or clenching of teeth during sleep; may cause tooth wear, jaw pain, headaches.
+- Treatment: dental occlusal splints, stress management, botulinum toxin (refractory cases).
+
+---
+
+## Synthesis note
+
+This installment establishes the foundational framework for the sleep medicine domain: the charter, scope, historical development, anatomical and physiological foundations of sleep and circadian biology, and the classification of sleep disorders. The domain's full treatment requires:
+
+- **Deepening of physiology:** Chapters 3–5 need expansion to reach their allocated word counts; detailed electrophysiology, neurochemistry, and molecular mechanisms require more extensive treatment.
+- **Disorder chapters:** Chapters 7–12 need full development with pathophysiology, clinical presentation, diagnostics, and treatment for each disorder.
+- **Diagnostic methodology:** Chapter 13 requires detailed treatment of PSG, HSAT, actigraphy, MSLT, and emerging technologies.
+- **Treatment chapters:** Chapters 14–16 need comprehensive coverage of CBT-I, pharmacotherapy, CPAP, oral appliances, surgery, and neurostimulation.
+- **Special populations:** Chapter 17 requires detailed treatment of pediatric, geriatric, pregnancy, shift work, athletic, and neurodevelopmental sleep.
+- **Health outcomes:** Chapter 18 requires evidence-based treatment of sleep's role in cardiovascular, metabolic, mental health, and safety outcomes.
+- **Research and emerging topics:** Chapters 19–20 require coverage of evidence methodology, closed-loop neuromodulation, circadian medicine, and sleep-neurodegeneration links.
+- **Ethics and law:** Chapter 21 requires treatment of driving fitness, workplace fatigue, disability classification, and insurance issues.
+
+The next installment (Part 002) will continue with Chapters 11–18, providing detailed treatment of sleep-disordered breathing, central disorders of hypersomnolence, circadian rhythm disorders, parasomnias, movement disorders, diagnostics, insomnia treatment, pharmacotherapy, breathing-disorder treatments, special populations, and health outcomes.
+
+---
+
+*Part 001 complete (~5,800 words covering charter, Ch 0–5 foundations and Ch 6 classification first pass). Next installment: Part 002 covering Ch 6–18 (sleep disorders and their management).*

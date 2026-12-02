@@ -1,0 +1,42 @@
+{
+ "record_id": "PHYS-MATHEMATICS--CONTINUED_FRACTION",
+ "record_type": "chart.series",
+ "series_name": "Continued-fraction convergents to π",
+ "x_label": "convergent index",
+ "y_label": "approximation error",
+ "series": [
+  {
+   "series": "|p/q − π|",
+   "points": [
+    [
+     0.0,
+     0.141593
+    ],
+    [
+     1.0,
+     0.001264
+    ],
+    [
+     2.0,
+     8.3e-05
+    ],
+    [
+     3.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "topic": "medicine_master_corpus",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "3/1, 22/7, 333/106, 355/113, 103993/33102"
+}

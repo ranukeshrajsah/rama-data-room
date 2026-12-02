@@ -1,0 +1,42 @@
+{
+ "record_id": "PHYS-MATHEMATICS--NUMERICAL_ERROR",
+ "record_type": "chart.series",
+ "series_name": "Richardson convergence — trapezoid error vs h",
+ "x_label": "h",
+ "y_label": "|error| (log)",
+ "series": [
+  {
+   "series": "error",
+   "points": [
+    [
+     -0.30103,
+     -0.657607
+    ],
+    [
+     -0.60206,
+     -0.968266
+    ],
+    [
+     -0.90309,
+     -1.274165
+    ],
+    [
+     -1.20412,
+     -1.577646
+    ],
+    [
+     -1.50515,
+     -1.879907
+    ]
+   ]
+  }
+ ],
+ "topic": "medicine_master_corpus",
+ "tags": [
+  "generated",
+  "chart_series"
+ ],
+ "confidence": 1.0,
+ "source_ref": "scripts/build_domain_extras.py",
+ "source_formula_or_dataset": "∫₀¹ sin x dx = 1−cos1"
+}

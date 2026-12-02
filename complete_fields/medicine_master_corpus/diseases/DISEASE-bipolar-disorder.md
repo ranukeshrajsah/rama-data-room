@@ -1,0 +1,40 @@
+---
+title: "DISEASE-000032 — Bipolar Disorder"
+corpus_id: medicine
+corpus_path: complete_fields/medicine_master_corpus/diseases/DISEASE-bipolar-disorder.md
+document_type: document
+last_reviewed: 2026-11-30
+mania: "elevated/expansive/irritable mood, decreased need for sleep (feeling rested after 3 hours), pressured speech, racing thoughts, distractibility, increased goal-directed activity (hypersexuality, spending sprees, risky behaviors), grandiosity — ≥3 symptoms for ≥1 week or hospitalization. **Hypomania:** same symptoms but less severe, no functional impairment, no psychosis — often unrecognized as illness. **Depression:** identical to MDD (see DISEASE-000031) but with higher suicide risk and atypical"
+---
+# DISEASE-000032 — Bipolar Disorder
+
+- **Filename slug:** `DISEASE-bipolar-disorder.md`
+- **System:** Psychiatry / Neurology
+- **Classification:** Bipolar I (≥1 manic episode ± hypomanic/depressive), Bipolar II (≥1 hypomanic + ≥1 major depressive, no full mania), Cyclothymic disorder (chronic mild fluctuations); specifiers — with/without psychotic features, rapid cycling (≥4 episodes/year), mixed features, seasonal pattern, peripartum onset
+
+## Definition
+Bipolar disorder is a chronic recurrent mood disorder characterized by episodes of mania or hypomania alternating with depressive episodes. Mania is a distinct period of abnormally elevated/expansive/irritable mood lasting ≥1 week (or any duration if hospitalized) with associated symptoms; hypomania is a less severe form lasting ≥4 days. Bipolar I requires at least one manic episode; Bipolar II requires hypomania + major depression without full mania.
+
+## Epidemiology
+Bipolar disorder affects ~40–60 million people worldwide (~2–4% lifetime prevalence, GBD early-2020s, approximate). Bipolar I and II are equally prevalent; onset typically in late adolescence/early adulthood (15–25 years) though can occur in childhood or late life. Women and men are equally affected overall, though Bipolar II is more common in women. Risk factors: family history (heritability ~60–70% — strongest genetic risk), stressful life events, substance use (cannabis, stimulants, alcohol), sleep disruption/circadian rhythm disorders, and possibly perinatal complications. Bipolar disorder is a leading cause of disability and premature mortality — suicide risk is ~10–20× general population, highest in mixed states and early illness.
+
+## Pathophysiology
+Bipolar disorder involves dysregulation of mood circuits — prefrontal cortex (executive control), amygdala (emotion), and limbic structures — with monoamine neurotransmitter dysfunction (dopamine/norepinephrine hyperactivity in mania, serotonin/norepinephrine depletion in depression). Circadian rhythm disruption is prominent — sleep deprivation can trigger mania; phase-advancing light therapy treats depression. Inflammatory markers (IL-6, TNF-α, CRP) are elevated in both mood states; neuroimaging shows reduced gray matter volume in prefrontal regions and increased amygdala activity during mania. Genetics: polygenic risk plus rare high-penetrance variants (ANK3, CACNA1C, DISC1 — calcium channel and synaptic genes); mitochondrial dysfunction implicated. Kindling hypothesis — each episode sensitizes the brain to subsequent episodes, explaining episode frequency acceleration over time.
+
+## Clinical presentation
+**Mania:** elevated/expansive/irritable mood, decreased need for sleep (feeling rested after 3 hours), pressured speech, racing thoughts, distractibility, increased goal-directed activity (hypersexuality, spending sprees, risky behaviors), grandiosity — ≥3 symptoms for ≥1 week or hospitalization. **Hypomania:** same symptoms but less severe, no functional impairment, no psychosis — often unrecognized as illness. **Depression:** identical to MDD (see DISEASE-000031) but with higher suicide risk and atypical features (hypersomnia, hyperphagia, leaden paralysis). **Mixed features:** simultaneous manic and depressive symptoms — highest suicide risk. **Rapid cycling:** ≥4 mood episodes/year — associated with worse prognosis, thyroid dysfunction, and substance use. **Psychotic features:** mood-congruent delusions/hallucinations in severe mania/depression. Insight is often impaired during episodes — patients may not recognize illness.
+
+## Diagnosis
+Clinical diagnosis — DSM-5 criteria for manic/hypomanic/depressive episodes with duration and functional impairment thresholds. Critical to distinguish from MDD (antidepressant monotherapy risks mania/hypomania induction and rapid cycling) and substance-induced mood disorders (stimulants, cannabis, steroids, thyroid dysfunction). Screening: Mood Disorder Questionnaire (MDQ) for bipolar screening; HCL-32 for hypomania. Medical workup: TSH (thyroid — bipolar depression can be thyroid-related), CBC, CMP, toxicology, ECG (before mood stabilizers), sleep study if indicated. Family history is a major diagnostic clue — first-degree relatives have ~10× risk. Collateral history from family is essential — patients often minimize manic symptoms.
+
+## Management overview
+**Acute mania:** mood stabilizers (lithium, valproate, carbamazepine) + atypical antipsychotics (olanzapine, risperidone, quetiapine, aripiprazole, ziprasidone, asenapine, lumateperone) — combination therapy for severe mania; benzodiazepines for agitation; avoid antidepressants. **Acute bipolar depression:** quetiapine, lurasidone, cariprazine, lumateperone (FDA-approved for bipolar depression); lithium/valproate augmentation; avoid antidepressant monotherapy (can precipitate mania — use only with mood stabilizer if necessary). **Maintenance:** lithium (gold standard — reduces suicide risk ~3×, requires monitoring — narrow therapeutic window, renal/thyroid effects), valproate (effective but teratogenic — contraindicated in pregnancy, PCOS risk), lamotrigine (bipolar depression prevention — slow titration to avoid Stevens-Johnson), carbamazepine, atypical antipsychotics (quetiapine, olanzapine, aripiprazole, lurasidone — maintenance indications). **Psychotherapy:** CBT, interpersonal/social rhythm therapy (IPSRT — stabilizes circadian rhythms), family-focused therapy — adjunct to medication, improve adherence and outcomes. **Lifestyle:** sleep hygiene (critical — sleep disruption triggers episodes), regular routine, avoid alcohol/cannabis, stress management, exercise. **ECT:** for severe/refractory mania or depression, catatonia, or suicide risk — safe and effective in pregnancy.
+
+## Prognosis and natural history
+Bipolar disorder is lifelong but manageable — with appropriate treatment, most patients achieve mood stability and functional recovery. Episode frequency typically decreases with treatment; rapid cycling worsens prognosis. Suicide risk is highest early in illness and in mixed states — lithium specifically reduces suicide risk. Comorbidities are common: substance use disorders (~40–60% lifetime), anxiety disorders, metabolic syndrome (from medications + lifestyle), cardiovascular disease (leading cause of excess mortality), and thyroid dysfunction (lithium). Life expectancy is reduced ~10–15 years primarily from cardiovascular disease and suicide. Pregnancy: valproate contraindicated (neural tube defects ~1–2%), lamotrigine/lithium preferred with monitoring; relapse risk is high postpartum — maintenance treatment essential.
+
+## Cross-domain links
+Links to DISEASE-000031 (MDD — critical differential), DISEASE-000006/7 (diabetes — metabolic comorbidity), DISEASE-000001 (CAD — cardiovascular mortality), DISEASE-000028 (MS — immunotherapy overlap), DISEASE-000033/34/35/36 (neurological differentials), domains 41–45 (psychiatry/neuroscience), 66–70 (mood stabilizer/antipsychotic pharmacology), 71–75 (ECT), 76–80 (suicide prevention).
+
+## Evidence grade
+**A** for lithium, valproate, atypical antipsychotics, quetiapine/lurasidone for bipolar depression (landmark RCTs); ECT for severe/refractory **A**; combination therapy and maintenance strategies **B+**; suicide risk reduction by lithium well-established.
