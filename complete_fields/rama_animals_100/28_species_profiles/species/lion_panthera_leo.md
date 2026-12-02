@@ -2,7 +2,7 @@
 title: Species Profile — Lion (Panthera leo)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: lion
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Panthera leo]
 synonyms: [Panthera leo Linnaeus, 1758]
 taxon_ids: {gbif: "2433542", ncbi: "txid9689", iucn: "15951"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/lion_panthera_leo.md
 ---
 
 # Species Profile — Lion (Panthera leo)

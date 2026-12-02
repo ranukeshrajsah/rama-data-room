@@ -2,7 +2,7 @@
 title: Species Profile — Giant Panda — Supplementary Genetics and Conservation Detail
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: giant-panda-supplementary
 document_type: profile
 biological_scale: organismal
@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 accepted_names: [Ailuropoda melanoleuca]
 taxon_ids: {gbif: "2433534", ncbi: "txid9646", iucn: "41675"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/giant_panda_supplementary.md
 ---
 
 # Species Profile — Giant Panda — Supplementary Genetics and Conservation Detail

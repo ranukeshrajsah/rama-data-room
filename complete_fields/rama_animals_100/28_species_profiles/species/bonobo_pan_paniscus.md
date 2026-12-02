@@ -2,7 +2,7 @@
 title: Species Profile — Bonobo (Pan paniscus)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: bonobo
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Pan paniscus]
 synonyms: [Pan paniscus (Schwarz, 1929)]
 taxon_ids: {gbif: "2433530", ncbi: "txid9597", iucn: "15932"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/bonobo_pan_paniscus.md
 ---
 
 # Species Profile — Bonobo (Pan paniscus)

@@ -18,6 +18,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/family_phocidae.md
 ---
 
 # Family Profile — Phocidae (True Seals)

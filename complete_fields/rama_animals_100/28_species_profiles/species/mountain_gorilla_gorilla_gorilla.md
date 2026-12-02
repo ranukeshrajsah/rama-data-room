@@ -1,23 +1,25 @@
 ---
-title: Species Profile — Mountain Gorilla (Gorilla gorilla gorilla)
-corpus_id: animals
-domain: 28_species_profiles
+title: "Species Profile — Mountain Gorilla (Gorilla gorilla gorilla)"
+corpus_id: "animals"
+domain: "28_species_profiles"
 subdomain: species
-topic: gorilla-gorilla-gorilla-profile
-taxon_ids: "GBIF:2439898; ITIS:573123; NCBI:9595"
-accepted_names: "Gorilla gorilla gorilla (Savage & Wyman, 1847)"
-synonyms: "Gorilla gorilla Savage & Wyman, 1847 (species); Gorilla beringei graueri (western lowland)"
-taxonomic_rank: subspecies
+topic: "gorilla-gorilla-gorilla-profile"
+document_type: "profile"
+biological_scale: "organismal"
+geographic_scope: "regional — Virunga Mountains, Uganda, Rwanda, DR Congo"
+evidence_type: "taxonomy"
+confidence: "high"
+last_reviewed: "2026-11-30"
+sources: "see References section"
+time_period: "extant"
+taxon_ids: {gbif: "2439898", itis: "573123", ncbi: "txid9595"}
+accepted_names: ["Gorilla gorilla gorilla (Savage & Wyman, 1847)"]
+synonyms: ["Gorilla gorilla gorilla", "Gorilla gorilla gorilla (Savage & Wyman, 1847)", "Gorilla gorilla Savage & Wyman, 1847 (species)", "Gorilla beringei graueri (western lowland)"]
+taxonomic_rank: "subspecies"
 taxon_name: "Gorilla gorilla gorilla"
 habitat: "Montane forest, bamboo forest"
-time_period: "Extant"
-document_type: profile
-biological_scale: organismal
-geographic_scope: regional — Virunga Mountains, Uganda, Rwanda, DR Congo
-evidence_type: taxonomy
-confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/mountain_gorilla_gorilla_gorilla.md
 ---
 
 # Species Profile — Mountain Gorilla (*Gorilla gorilla gorilla*)

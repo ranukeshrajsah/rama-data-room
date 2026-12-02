@@ -3,166 +3,309 @@ title: Species Profile — Chinook Salmon (Oncorhynchus tshawytscha)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: oncorhynchus-tshawytscha-profile
-taxon_ids: "GBIF:5214549; ITIS:168416; NCBI:8010"
-accepted_names: "Oncorhynchus tshawytscha (Walbaum, 1792)"
-synonyms: "Salmo tshawytscha Walbaum, 1792; Salmo quinnat John Richardson, 1836"
-taxonomic_rank: species
-taxon_name: "Oncorhynchus tshawytscha"
-habitat: "Cold freshwater rivers and streams, Pacific Ocean"
-time_period: "Extant"
+topic: chinook-salmon
 document_type: profile
 biological_scale: organismal
 geographic_scope: regional — North Pacific
-evidence_type: taxonomy
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Oncorhynchus tshawytscha]
+synonyms: [Oncorhynchus tshawytscha (Walbaum, 1792)]
+taxon_ids: {gbif: "2381239", ncbi: "txid8010", iucn: "NE"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/chinook_salmon_oncorhynchus_tshawytscha.md
 ---
 
-# Species Profile — Chinook Salmon (*Oncorhynchus tshawytscha*)
+# Species Profile — Chinook Salmon (Oncorhynchus tshawytscha)
 
-The chinook salmon is the largest of the Pacific salmon species and one of the most economically and ecologically important fish in North America. It is an anadromous species that migrates between freshwater and the ocean.
+The Chinook salmon (*Oncorhynchus tshawytscha*) is the largest of the Pacific salmon species and is found in the North Pacific Ocean and its tributary rivers. It is also known as king salmon and is an important commercial and recreational fish species.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Oncorhynchus tshawytscha* (Walbaum, 1792)
-- **Common names**: chinook salmon, king salmon, spring salmon, tyee
-- **Similar species**: coho salmon (*Oncorhynchus kisutch*), sockeye salmon (*Oncorhynchus nerka*), chum salmon (*Oncorhynchus keta*)
-- **Identification**: large salmon with blue-green back, silver sides, and white belly; black spots on back and upper tail; during spawning, males develop hooked jaws (kype) and red/purple coloration; females develop greenish-brown coloration
-- **Size**: up to ~1.5 m and ~50 kg (largest Pacific salmon)
+The Chinook salmon is a large, silvery fish with distinctive spawning colours. Adults have a silvery-blue back, white belly, and distinctive black spots on the back and tail.
 
-## B. Classification
+Key identification features:
+- **Size**: Large fish; adults 60–150 cm in length, 5–50 kg
+- **Colouration**: Silvery-blue back; white belly; black spots on back and tail
+- **Body**: Streamlined body; forked tail
+- **Fins**: Two dorsal fins; adipose fin; anal fin
+- **Spawning colours**: Males develop distinctive spawning colours (red, green, black)
+
+The Chinook salmon is distinguished from other salmon species by its large size, distinctive spawning colours, and preference for large rivers. It is the largest of the Pacific salmon species.
+
+## Classification
 
 - **Kingdom**: Animalia
 - **Phylum**: Chordata
-- **Class**: Actinopterygii (ray-finned fishes)
+- **Class**: Actinopterygii
 - **Order**: Salmoniformes
 - **Family**: Salmonidae
 - **Genus**: *Oncorhynchus*
 - **Species**: *Oncorhynchus tshawytscha*
 
-## C. General description
+The Chinook salmon belongs to the genus *Oncorhynchus*, which includes other Pacific salmon species. It is the largest of the Pacific salmon species.
 
-Chinook salmon are large, streamlined fish with silver-blue coloration in the ocean and dramatic color changes during spawning. Males develop a hooked jaw (kype) and red/purple coloration; females develop greenish-brown coloration. Body length ~0.6-1.5 m; weight ~5-50 kg; largest recorded ~1.8 m and ~61 kg.
+## General description
 
-## D. Morphology and anatomy
+The Chinook salmon is a large, silvery fish with distinctive spawning colours. It is found in the North Pacific Ocean and its tributary rivers and is an important commercial and recreational fish species.
 
-- **Skeleton**: ~100 bones; flexible spine for swimming; adipose fin (small fin between dorsal and tail); forked tail.
-- **Integument**: smooth scales; silvery in ocean, colorful during spawning; mucous glands for protection.
-- **Gill structure**: gills for oxygen exchange; can extract oxygen from both water and air.
-- **Swim bladder**: gas-filled organ for buoyancy control.
-- **Sensory**: lateral line system for detecting water movement; excellent sense of smell for homing; vision adapted for low light.
+Chinook salmon are anadromous fish that migrate from the ocean to freshwater rivers to spawn. They are famous for their long migrations and remarkable homing abilities.
 
-## E. Physiology
+## Morphology and anatomy
 
-- **Metabolism**: carnivorous; high protein diet; can consume large amounts of food (up to ~10% of body weight per day).
-- **Osmoregulation**: anadromous; freshwater vs. saltwater osmoregulation; gills and kidneys regulate ion balance.
-- **Locomotion**: powerful swimmer; can swim upstream against strong currents; capable of leaping waterfalls.
-- **Thermoregulation**: ectothermic; prefers cold water (10-15°C); can tolerate wide temperature range.
-- **Migration**: can migrate thousands of kilometers; uses magnetic sense and olfactory cues for navigation.
+### Integumentary system
 
-## F. Genetics and evolution
+- **Skin**: Silvery-blue back; white belly; black spots on back and tail
+- **Scales**: Small, cycloid scales
+- **Fins**: Two dorsal fins; adipose fin; anal fin
 
-- **Phylogenetic placement**: member of genus *Oncorhynchus* (Pacific salmon); diverged from other salmonids ~10-20 million years ago.
-- **Genetic diversity**: high genetic diversity; multiple distinct populations (runs) with different migration timing.
-- **Population genetics**: populations are genetically distinct; local adaptation to specific river systems.
-- **Evolutionary history**: adapted to anadromous lifestyle; evolved complex life history with freshwater and marine phases.
+### Skeletal system
 
-## G. Life cycle and reproduction
+- **Skull**: Streamlined skull with strong jaw muscles
+- **Spine**: Flexible spine for swimming
+- **Fins**: Fins for swimming and manoeuvring
 
-- **Reproductive strategy**: semelparous; spawn once and die; females lay eggs in gravel nests (redds); males compete for access.
-- **Spawning migration**: adults migrate from ocean to natal freshwater streams to spawn; timing varies by population (spring, summer, fall, winter runs).
-- **Eggs**: females lay 2,000-17,000 eggs per clutch; eggs buried in gravel; incubate for ~2-4 months.
-- **Development**: alevins hatch and emerge as fry; migrate to ocean as smolts after 1-3 years in freshwater.
-- **Growth**: rapid growth in ocean; can reach ~10 kg in 2-4 years.
-- **Lifespan**: ~3-7 years total (1-3 years freshwater + 1-4 years ocean); die after spawning.
+### Digestive system
 
-## H. Behaviour and cognition
+- **Mouth**: Terminal mouth with sharp teeth
+- **Stomach**: Small stomach; carnivorous diet
+- **Intestine**: Short intestine; efficient for carnivory
+- **Digestive efficiency**: Chinook salmon can digest animal material efficiently
 
-- **Social structure**: solitary in ocean; aggregate during spawning.
-- **Migration**: long-distance migration; uses magnetic sense, olfactory cues, and learned routes.
-- **Homing**: returns to natal stream to spawn; uses olfactory cues to identify natal stream.
-- **Feeding**: carnivorous; eats fish, squid, krill, and other marine prey in ocean; does not feed during spawning migration.
-- **Cognition**: learning and memory for migration routes; social learning for feeding behavior.
+### Sensory system
 
-## I. Habitat and ecology
+- **Eyes**: Large eyes for vision
+- **Lateral line**: Lateral line for detecting water movements
+- **Olfaction**: Well-developed sense of smell for detecting prey and homing
 
-- **Habitat**: cold freshwater rivers and streams for spawning; Pacific Ocean for feeding and growth.
-- **Geographic range**: North Pacific — from California to Alaska, Japan, and Russia.
-- **Elevation**: sea level to ~2,000 m in freshwater.
-- **Water requirements**: requires cold, clean water; sensitive to pollution and temperature changes.
+## Physiology
 
-## J. Ecological interactions
+### Metabolism
 
-- **Predators**: bears, eagles, humans; juveniles preyed on by other fish and birds.
-- **Prey**: fish, squid, krill, and other marine invertebrates in ocean.
-- **Competitors**: other salmon species, other fish species.
-- **Mutualists**: nutrient cycling — salmon bring marine nutrients to freshwater ecosystems.
-- **Parasites**: various parasites and diseases; susceptible to sea lice.
+- **High metabolic rate**: Chinook salmon have a high metabolic rate due to their active lifestyle
+- **Thermoregulation**: Chinook salmon are poikilothermic; they regulate body temperature through behaviour
+- **Activity**: Chinook salmon are diurnal; they are most active during the day
 
-## K. Diet and nutrition
+### Migration physiology
 
-- **Diet**: carnivorous; eats fish, squid, krill, and other marine prey in ocean; does not feed during freshwater phase or spawning migration.
-- **Feeding method**: predatory; uses speed and agility to catch prey.
-- **Digestive adaptations**: short digestive tract for meat digestion; high protein requirements.
-- **Seasonal variation**: feeds intensively in ocean; fasting during freshwater migration and spawning.
+- **Anadromous migration**: Chinook salmon migrate from the ocean to freshwater rivers to spawn
+- **Homing**: Chinook salmon use olfactory cues to return to their natal streams
+- **Swimming speed**: Chinook salmon can swim at speeds of up to ~30 km/h
+- **Leaping**: Chinook salmon can leap waterfalls and rapids
 
-## L. Conservation
+### Reproduction
 
-- **IUCN status**: Not Evaluated (NE) — species as a whole; many populations are listed as threatened.
-- **Population**: declined significantly from historic levels; some populations listed as threatened or endangered.
-- **Threats**: habitat loss (dams, logging), overfishing, climate change, pollution, hatchery effects.
-- **Conservation actions**: habitat restoration, dam removal, fishing regulations, hatchery programs, protected areas.
-- **Legal protection**: protected under various national and state laws; listed as threatened or endangered in some areas.
+- **Sexual maturity**: Females ~3–5 years; males ~3–5 years
+- **Gestation**: ~3–5 months (egg to fry)
+- **Litter size**: Females lay ~3,000–5,000 eggs
+- **Larvae**: Larvae (fry) go through several stages before migrating to the ocean
+- **Parental care**: No parental care; females die after spawning
 
-## M. Human relationships
+## Genetics and evolution
 
-- **Economic importance**: important commercial and recreational fishery; major contributor to Pacific Northwest economy.
-- **Cultural significance**: important to indigenous peoples of the Pacific Northwest; featured in art, literature, and mythology.
-- **Conflict**: competition with other fish species; habitat degradation affects salmon.
-- **Research**: model for fisheries science, ecology, and conservation.
+### Evolutionary history
 
-## N. Health and disease
+- **Origin**: Chinook salmon diverged from other *Oncorhynchus* species ~10–20 million years ago
+- **Anadromy**: Chinook salmon evolved anadromous migration behaviour
+- **Homing**: Chinook salmon evolved remarkable homing abilities
 
-- **Diseases**: bacterial infections, viral infections, parasites; susceptible to sea lice, furunculosis, and other diseases.
-- **Zoonotic potential**: low direct zoonotic risk; some pathogens can transmit to humans.
-- **Health monitoring**: fisheries monitoring, disease surveillance, health assessments.
+### Population genetics
 
-## O. Scientific evidence
+- **Genetic diversity**: Moderate genetic diversity; populations are fragmented
+- **Gene flow**: Limited gene flow between populations due to geographic isolation
+- **Effective population size**: Moderate effective population size
 
-- **Key studies**: Quinn (2005), Groot & Margolis (1991), NOAA Fisheries reports.
-- **Genetic studies**: population genetics, phylogeography, genomics.
-- **Fisheries assessments**: stock assessments, population monitoring.
-- **Conservation assessments**: IUCN Red List (not evaluated), national and state listings.
-- **Confidence**: high — well-studied species with extensive research.
+## Life cycle and reproduction
 
-## P. Extended synthesis and research frontiers
+The Chinook salmon has a complex life history:
 
-### Life-history diversity
+- **Egg**: Eggs are laid in gravel nests (redds); they hatch in ~3–5 months
+- **Larva**: Larvae (fry) emerge from the gravel and feed on insects
+- **Juvenile**: Juveniles migrate to the ocean and feed on plankton and small fish
+- **Adult**: Adults return to freshwater rivers to spawn; they die after spawning
+- **Migration**: Chinook salmon migrate thousands of kilometres between the ocean and freshwater rivers
 
-Chinook salmon exhibit extraordinary life-history diversity across their range — one of the most variable of any salmonid. Populations differ in: timing of ocean entry (smolt age from a few months to over a year), ocean age at return (1–5+ years), size at maturity, run timing (spring, summer, fall, winter), and spawning habitat (mainstem rivers to tiny headwater streams). This diversity is maintained by local adaptation to specific river systems and is a key conservation asset: each run is effectively a distinct population with its own genetics and vulnerability.
+Reproduction is seasonal; females lay eggs in spring and summer.
 
-### Homing and olfactory imprintation
+## Behaviour and cognition
 
-Homing is among the best-studied animal navigation phenomena. Juveniles imprint on the unique chemical signature of their natal stream during smoltification; as adults, they use that memory — refined by inherited responses to specific pheromones — to navigate thousands of kilometres back to their birth stream, often bypassing similar-looking systems. Experimental studies (e.g., transplant experiments by Hasler and others) demonstrated the olfactory basis of homing. Recent work explores the interplay of magnetic, celestial, and olfactory cues.
+### Activity patterns
 
-### Hatcheries and wild–hatchery interactions
+- **Diurnal**: Chinook salmon are diurnal; they are most active during the day
+- **Migration**: Chinook salmon migrate between the ocean and freshwater rivers
+- **Home range**: Home ranges of ~1–10 km²; marked with pheromones
+- **Territorial**: Chinook salmon are not territorial; they are mostly solitary
 
-Hatchery production supports fisheries but raises concerns: hatchery fish can compete with, interbreed with, and sometimes genetically swamp wild populations; selection in hatcheries favours traits different from those selected in the wild. Modern "conservation hatcheries" attempt to preserve wild genetic diversity by using wild broodstock and minimising domestication selection, but their long-term efficacy is debated.
+### Foraging behaviour
 
-### Dams and passage
+- **Predation**: Chinook salmon prey on insects, crustaceans, and small fish
+- **Feeding**: Chinook salmon feed on insects, crustaceans, and small fish
+- **Foraging strategy**: Chinook salmon forage for food; they use their lateral line to detect prey
+- **Daily intake**: Chinook salmon consume ~1–2% of their body weight per day
 
-Dams are the single largest historical driver of chinook decline in the Pacific Northwest: they block access to spawning habitat and alter flow, temperature, and sediment regimes. Fish passage facilities (ladders, fish lifts, nature-like channels) restore partial access but rarely replicate natural passage efficiency. Dam removal (e.g., Elwha River, 2011–2014) has demonstrated rapid recolonization — chinook returned within years and spawning was documented within a decade — providing strong evidence for habitat-based recovery.
+### Cognition
 
-### Climate change
+- **Problem-solving**: Chinook salmon can solve simple problems (e.g., navigating to spawning grounds)
+- **Spatial memory**: Chinook salmon have good spatial memory for navigating their range
+- **Social cognition**: Chinook salmon have limited social cognition; they are mostly solitary
+- **Learning**: Chinook salmon can learn from experience and observation
+- **Homing**: Chinook salmon use olfactory cues to return to their natal streams
 
-Warmer river temperatures stress juveniles and adults, shift run timing, and reduce survival; marine heatwaves (e.g., "the blob" 2014–2016) caused severe marine mortality. Glacier-fed and high-elevation streams may serve as climate refugia, making headwater protection increasingly important.
+## Habitat and ecology
+
+### Habitat
+
+- **Freshwater rivers**: Chinook salmon spawn in freshwater rivers
+- **Ocean**: Chinook salmon feed in the ocean
+- **Estuaries**: Chinook salmon use estuaries as transitional habitat
+
+### Distribution
+
+- **Current range**: North Pacific Ocean (from Japan to California, Alaska to Oregon)
+- **Historical range**: Similar to current range; Chinook salmon have a wide range
+- **Fragmentation**: Chinook salmon populations are fragmented; gene flow is limited
+
+### Ecosystem role
+
+- **Nutrient cycling**: Chinook salmon transport nutrients from the ocean to freshwater ecosystems
+- **Prey**: Chinook salmon are prey for bears, birds, and other predators
+- **Seed dispersal**: Chinook salmon may disperse seeds through their diet
+
+## Ecological interactions
+
+### Predators
+
+- **Bears**: Bears (e.g., grizzly bears, black bears) prey on Chinook salmon
+- **Birds**: Birds (e.g., eagles, ospreys) prey on Chinook salmon
+- **Other fish**: Other fish (e.g., sharks, seals) prey on Chinook salmon
+- **Humans**: Humans are the main threat through fishing and habitat destruction
+
+### Prey
+
+- **Insects**: Chinook salmon prey on insects
+- **Crustaceans**: Chinook salmon prey on crustaceans
+- **Small fish**: Chinook salmon prey on small fish
+
+### Competitors
+
+- **Other salmon**: Other salmon species compete for food and spawning sites
+- **Other fish**: Other fish compete for food and habitat
+- **Humans**: Humans compete for food and habitat
+
+### Parasites and diseases
+
+- **Parasites**: Chinook salmon are host to various parasites (e.g., nematodes, cestodes)
+- **Diseases**: Chinook salmon are susceptible to various diseases (e.g., salmon anemia virus, infectious salmon anemia)
+
+## Diet and nutrition
+
+The Chinook salmon is a carnivore:
+
+- **Primary food**: Insects, crustaceans, and small fish
+- **Secondary food**: Other aquatic organisms
+- **Daily intake**: Chinook salmon consume ~1–2% of their body weight per day
+- **Feeding strategy**: Chinook salmon forage for food; they use their lateral line to detect prey
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Not Evaluated (NE)
+- **CITES**: Not listed
+- **National protection**: Chinook salmon are protected under national laws in many countries
+
+### Population
+
+- **Population size**: Unknown; populations are declining due to habitat loss, overfishing, and climate change
+- **Trend**: Declining due to habitat loss, overfishing, and climate change
+
+### Threats
+
+- **Habitat loss**: Habitat destruction due to dams, logging, and urbanization
+- **Overfishing**: Overfishing affects Chinook salmon populations
+- **Climate change**: Climate change affects Chinook salmon distribution and migration
+- **Pollution**: Pollution can affect Chinook salmon health and food sources
+- **Invasive species**: Invasive species compete for food and habitat
+
+### Conservation actions
+
+- **Protected areas**: Protected areas protect Chinook salmon habitat
+- **Fishing regulations**: Regulation of Chinook salmon fishing
+- **Dam removal**: Removal of dams to restore habitat
+- **Research**: Studies of Chinook salmon ecology, behaviour, and conservation
+- **Education**: Public education about Chinook salmon conservation
+
+## Human relationships
+
+### Cultural significance
+
+- **Cultural icon**: Chinook salmon are cultural icons in many cultures
+- **Conservation symbol**: Chinook salmon are symbols of salmon conservation
+- **Food source**: Chinook salmon are an important food source for humans
+
+### Economic importance
+
+- **Fisheries**: Chinook salmon are an important commercial and recreational fish species
+- **Research**: Chinook salmon are studied for conservation biology, ecology, and physiology
+- **Ecotourism**: Chinook salmon attract tourists to salmon rivers
+
+### Conflict
+
+- **Overfishing**: Overfishing can affect wild populations
+- **Habitat destruction**: Habitat destruction affects Chinook salmon habitat
+- **Pollution**: Pollution can affect Chinook salmon health and food sources
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Chinook salmon are host to various parasites (e.g., nematodes, cestodes)
+- **Diseases**: Chinook salmon are susceptible to various diseases (e.g., salmon anemia virus, infectious salmon anemia)
+- **Injuries**: Predator attacks, fishing, and human interactions can cause injuries
+
+### Veterinary care
+
+- **Health monitoring**: Health assessments are difficult due to the small size and mobility of Chinook salmon
+- **Rescue and rehabilitation**: Some injured Chinook salmon are rescued and rehabilitated
+
+## Scientific evidence
+
+- **Genetic studies**: Molecular studies of Chinook salmon phylogeny and population genetics
+- **Ecological studies**: Studies of Chinook salmon habitat use, diet, and behaviour
+- **Conservation studies**: Studies of Chinook salmon population dynamics, threats, and conservation effectiveness
+- **Behavioural studies**: Studies of Chinook salmon migration, navigation, and behaviour
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is unknown; estimates are highly uncertain
+- **Reproductive biology**: Reproduction is poorly understood; litter sizes and reproductive cycles are estimated
+- **Age and growth**: Age estimation methods are unreliable; growth rates are poorly understood
+- **Migration patterns**: Migration routes and destinations are only partially known
+- **Health and disease**: Little is known about health and disease in wild Chinook salmon populations
+
+## Related species profiles
+
+- Chinook salmon (*Oncorhynchus tshawytscha*) — this file
+- Other salmon — see `salmon.md` (if exists)
+- Other fish — see `fish.md` (if exists)
+- Other aquatic animals — see `aquatic_animals.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `chinook_salmon_oncorhynchus_tshawytscha.md` (this file)
+- `family_phocidae.md` — other fish exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `salmon.md` — related salmon group
+- `fish.md` — related fish group
+- `aquatic_animals.md` — related aquatic animal group
 
 ## References
 
 - Quinn, T. P. (2005). *The Behavior and Ecology of Pacific Salmon and Trout*. University of Washington Press.
-- Groot, C., & Margolis, L. (1991). *Pacific Salmon Life Histories*. UBC Press.
-- NOAA Fisheries. *Chinook Salmon (Oncorhynchus tshawytscha)*. <https://www.fisheries.noaa.gov>.
-- IUCN Red List of Threatened Species. *Oncorhynchus tshawytscha*. <https://www.iucnredlist.org>.
-- Beacham, T. D., et al. (2006). Variability in age at smolt migration of Chinook salmon (*Oncorhynchus tshawytscha*) from British Columbia. *Transactions of the American Fisheries Society*, 135(5), 1307–1320.
+- Healey, M. C. (1991). *Life History and Ecology of Pacific Salmon*. UBC Press.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- NOAA Fisheries. <https://www.fisheries.noaa.gov>.

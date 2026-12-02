@@ -2,7 +2,7 @@
 title: Species Profile — Gray Wolf (Canis lupus)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: gray-wolf
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Canis lupus]
 synonyms: [Canis lupus Linnaeus, 1758]
 taxon_ids: {gbif: "2433421", ncbi: "txid9612", iucn: "23010"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/gray_wolf_canis_lupus.md
 ---
 
 # Species Profile — Gray Wolf (Canis lupus)

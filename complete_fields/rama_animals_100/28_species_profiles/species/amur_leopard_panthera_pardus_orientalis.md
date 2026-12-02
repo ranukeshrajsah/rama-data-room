@@ -2,7 +2,7 @@
 title: Species Profile — Amur Leopard (Panthera pardus orientalis)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: amur-leopard
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Panthera pardus orientalis]
 synonyms: [Panthera pardus orientalis (Schlegel, 1857)]
 taxon_ids: {gbif: "2433520", ncbi: "txid148077", iucn: "15951"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/amur_leopard_panthera_pardus_orientalis.md
 ---
 
 # Species Profile — Amur Leopard (Panthera pardus orientalis)

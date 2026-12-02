@@ -2,7 +2,7 @@
 title: Species Profile — African Elephant (Loxodonta africana)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: african-elephant
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Loxodonta africana]
 synonyms: [Loxodonta africana (Blumenbach, 1797)]
 taxon_ids: {gbif: "2433516", ncbi: "txid9789", iucn: "18100873"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/african_elephant_loxodonta_africana.md
 ---
 
 # Species Profile — African Elephant (Loxodonta africana)

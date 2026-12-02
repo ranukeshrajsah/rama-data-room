@@ -2,7 +2,7 @@
 title: Species Profile — Great White Shark (Carcharodon carcharias)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: great-white-shark
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Carcharodon carcharias]
 synonyms: [Carcharodon carcharias (Linnaeus, 1758)]
 taxon_ids: {gbif: "2416708", ncbi: "txid136097", iucn: "3855"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/great_white_shark_carcharodon_carcharias.md
 ---
 
 # Species Profile — Great White Shark (Carcharodon carcharias)

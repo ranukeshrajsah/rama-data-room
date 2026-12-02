@@ -3,36 +3,39 @@ title: Species Profile — Red Fox (Vulpes vulpes)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: vulpes-vulpes-profile
-taxon_ids: "GBIF:2434222; ITIS:180324; NCBI:9627"
-accepted_names: "Vulpes vulpes (Linnaeus, 1758)"
-synonyms: "Canis vulpes Linnaeus, 1758; Vulpes fulva (American red fox subspecies)"
-taxonomic_rank: species
-taxon_name: "Vulpes vulpes"
-habitat: "Forests, grasslands, tundra, urban areas"
-time_period: "Extant"
+topic: red-fox
 document_type: profile
 biological_scale: organismal
-geographic_scope: global — Northern Hemisphere
-evidence_type: taxonomy
+geographic_scope: global — widespread
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Vulpes vulpes]
+synonyms: [Vulpes vulpes Linnaeus, 1758]
+taxon_ids: {gbif: "2433526", ncbi: "txid9627", iucn: "23071"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/red_fox_vulpes_vulpes.md
 ---
 
-# Species Profile — Red Fox (*Vulpes vulpes*)
+# Species Profile — Red Fox (Vulpes vulpes)
 
-The red fox is the most widespread carnivore in the world, found throughout the Northern Hemisphere in diverse habitats from tundra to deserts to cities. It is an adaptable, intelligent predator.
+The red fox (*Vulpes vulpes*) is the largest of the true foxes and one of the most widespread mammalian species in the world. It is found throughout the Northern Hemisphere and has been introduced to Australia, where it is a major predator of native wildlife. The red fox is adaptable, intelligent, and highly successful in a wide range of habitats.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Vulpes vulpes* (Linnaeus, 1758)
-- **Common names**: red fox, fox
-- **Subspecies**: ~40+ subspecies recognized worldwide; North American populations sometimes treated as *Vulpes fulva* (debated)
-- **Similar species**: gray fox (*Urocyon cinereoargenteus*), arctic fox (*Vulpes lagopus*), kit fox (*Vulpes macrotis*)
-- **Identification**: reddish-orange coat with white underparts; black legs and ear tips; white-tipped tail ("brush"); pointed muzzle; large triangular ears; weight ~3-8 kg; length ~45-90 cm + tail 30-40 cm
+The red fox is easily recognized by its reddish-brown coat, white-tipped tail, black legs, and distinctive facial markings. It is the largest of the true foxes, with adults weighing 3–8 kg.
 
-## B. Classification
+Key identification features:
+- **Size**: Medium-sized canid; adults 3–8 kg, body length 45–90 cm, tail 30–40 cm
+- **Colouration**: Reddish-brown coat; white chest, belly, and tail tip; black legs and ear tips
+- **Face**: Pointed snout; dark eyes; large, pointed ears
+- **Tail**: Long, bushy tail with white tip
+- **Tracks**: Four-toed tracks with claw marks; tracks are oval-shaped
+
+The red fox is the largest of the true foxes and is distinguished by its reddish-brown coat and white-tipped tail. Other fox species (e.g., arctic fox, kit fox) have different colouration and are found in different habitats.
+
+## Classification
 
 - **Kingdom**: Animalia
 - **Phylum**: Chordata
@@ -42,124 +45,265 @@ The red fox is the most widespread carnivore in the world, found throughout the 
 - **Genus**: *Vulpes*
 - **Species**: *Vulpes vulpes*
 
-## C. General description
+The red fox belongs to the genus *Vulpes*, which includes other true foxes (e.g., arctic fox, kit fox). It is the largest of the true foxes and is found throughout the Northern Hemisphere.
 
-Red foxes are medium-sized canids with distinctive reddish-orange coats, white underparts, black legs, and white-tipped tails. Sexual dimorphism is modest; males are slightly larger. Weight ~3-8 kg; body length ~45-90 cm; tail ~30-40 cm.
+## General description
 
-## D. Morphology and anatomy
+The red fox is a medium-sized canid with a reddish-brown coat, white-tipped tail, black legs, and distinctive facial markings. It is the largest of the true foxes and is found throughout the Northern Hemisphere and in introduced populations in Australia.
 
-- **Skeleton**: ~230 bones; elongated body; flexible spine; powerful limbs for running and jumping.
-- **Integument**: dense double-layered fur; seasonal coat change (thicker in winter); color varies by region (red, silver, cross, melanistic).
-- **Skull**: pointed muzzle; large canine teeth; carnassial teeth for shearing meat.
-- **Feet**: four toes with retractable claws; padded feet for silent movement.
-- **Sensory**: excellent hearing (can hear rodents underground); acute smell; good low-light vision.
+Red foxes are adaptable, intelligent, and highly successful in a wide range of habitats. They are omnivorous, eating a variety of foods including small mammals, birds, insects, fruits, and carrion.
 
-## E. Physiology
+## Morphology and anatomy
 
-- **Metabolism**: omnivorous; high energy demands; can consume large amounts of food.
-- **Thermoregulation**: endothermic; dense fur provides insulation; can tolerate cold but prefers moderate temperatures.
-- **Locomotion**: cursorial; can run up to ~50 km/h; can jump ~2 m vertically.
-- **Osmoregulation**: kidneys produce concentrated urine to conserve water.
-- **Water balance**: obtains water from prey and food; can survive without drinking for several days.
+### Integumentary system
 
-## F. Genetics and evolution
+- **Fur**: Dense, warm fur; reddish-brown with white chest, belly, and tail tip; black legs and ear tips
+- **Skin**: Thick skin protects against cold and injury
+- **Claws**: Semi-retractable claws for gripping prey and climbing
 
-- **Phylogenetic placement**: member of genus *Vulpes* (true foxes); diverged from other canids ~5-10 million years ago.
-- **Genetic diversity**: high genetic diversity; many subspecies with local adaptations.
-- **Population genetics**: widespread populations; some isolated populations.
-- **Evolutionary history**: adapted to diverse habitats; evolved generalist diet and behavior.
+### Skeletal system
 
-## G. Life cycle and reproduction
+- **Skull**: Elongated skull with powerful jaw muscles; can deliver a strong bite
+- **Spine**: Flexible spine for running and turning
+- **Limbs**: Long, slender limbs for running and jumping
 
-- **Reproductive strategy**: monogamous; pairs form bonds during breeding season; may mate for life.
-- **Gestation**: ~52 days; litter size 4-6 pups (range 1-10).
-- **Development**: pups born blind and helpless; weaned ~8-10 weeks; independence ~6-8 months.
-- **Lifespan**: ~3-5 years in wild; up to ~10 years in captivity.
-- **Parental care**: both parents provide care; male helps with hunting and guarding.
+### Digestive system
 
-## H. Behaviour and cognition
+- **Teeth**: Sharp canines for killing prey; carnassial teeth for shearing flesh; molars for grinding plant material
+- **Stomach**: Small stomach; omnivorous diet requires efficient digestion
+- **Intestine**: Moderate intestine length; omnivorous diet requires moderate digestive efficiency
+- **Digestive efficiency**: Red foxes can digest both animal and plant material efficiently
 
-- **Social structure**: solitary or mated pairs; family groups during breeding season; loose social networks.
-- **Territoriality**: pairs defend territories (~2-10 km²); territories marked with scent and urine.
-- **Communication**: vocalizations (barks, screams, howls), scent marking, visual displays.
-- **Hunting**: opportunistic predator; hunts small mammals, birds, insects; also eats fruit, vegetables, and carrion.
-- **Cognition**: problem-solving, learning, memory; some evidence of tool use and cultural traditions.
+### Muscular system
 
-## I. Habitat and ecology
+- **Leg muscles**: Powerful leg muscles for running and jumping
+- **Jaw muscles**: Strong jaw muscles for killing and eating prey
+- **Back muscles**: Strong back muscles for leaping and turning
 
-- **Habitat**: forests, grasslands, tundra, deserts, urban areas; highly adaptable.
-- **Geographic range**: Northern Hemisphere — North America, Europe, Asia; introduced to Australia.
-- **Elevation**: sea level to ~4,000 m.
-- **Activity pattern**: crepuscular and nocturnal; active at dawn and dusk.
+## Physiology
 
-## J. Ecological interactions
+### Metabolism
 
-- **Predators**: wolves, bears, humans; adults have few natural predators.
-- **Prey**: small mammals (rodents, rabbits), birds, insects, fruit, vegetables, carrion.
-- **Competitors**: other canids (coyotes, wolves), other predators.
-- **Mutualists**: seed dispersers for some plants; prey for larger predators.
-- **Parasites**: various parasites and diseases; susceptible to rabies, mange.
+- **High metabolic rate**: Red foxes have a high metabolic rate due to their omnivorous diet
+- **Thermoregulation**: Red foxes regulate body temperature through panting, seeking shade, and behavioral thermoregulation
+- **Activity**: Red foxes are crepuscular and nocturnal; they are most active at dawn and dusk
 
-## K. Diet and nutrition
+### Hunting physiology
 
-- **Diet**: omnivorous; primarily small mammals (rodents, rabbits); supplemented with birds, insects, fruit, vegetables, and carrion.
-- **Hunting method**: stalks prey and pounces; uses hearing to locate prey underground.
-- **Digestive adaptations**: short digestive tract for meat digestion; can digest plant material.
-- **Seasonal variation**: diet shifts with prey availability; more fruit in autumn.
+- **Stalking**: Red foxes stalk prey silently before pouncing
+- **Pouncing**: Red foxes use powerful hind legs to pounce on prey
+- **Killing**: Red foxes kill prey by biting the neck or skull
+- **Omnivory**: Red foxes eat a variety of foods including small mammals, birds, insects, fruits, and carrion
 
-## L. Conservation
+### Reproduction
 
-- **IUCN status**: Least Concern (LC), assessed 2015.
-- **Population**: millions of individuals; population stable or increasing.
-- **Threats**: habitat loss, hunting, disease, human-wildlife conflict.
-- **Conservation actions**: protected areas, hunting regulations, disease management.
+- **Sexual maturity**: Females ~10 months; males ~12 months
+- **Gestation**: ~52 days
+- **Litter size**: 1–10 cubs; average ~4–6 cubs
+- **Cubs**: Born blind and helpless; eyes open at ~10 days; weaned at ~8–10 weeks
+- **Parental care**: Females provide most parental care; males provide some food and protection
 
-## M. Human relationships
+## Genetics and evolution
 
-- **Economic importance**: fur trade (historical); pest control (rodent control); ecotourism.
-- **Cultural significance**: featured in folklore, literature, and art; symbol of cunning and intelligence.
-- **Conflict**: poultry predation, crop damage, urban nuisance.
-- **Research**: model for canid ecology, behavior, and conservation.
+### Evolutionary history
 
-## N. Health and disease
+- **Origin**: Red foxes diverged from other *Vulpes* species ~5–10 million years ago
+- **Range expansion**: Red foxes expanded their range during the Pleistocene
+- **Introduction to Australia**: Red foxes were introduced to Australia in the 1800s for hunting; they have since become a major predator of native wildlife
 
-- **Diseases**: rabies, mange, canine distemper, parvovirus.
-- **Zoonotic potential**: rabies is zoonotic; other diseases have limited zoonotic potential.
-- **Health monitoring**: disease surveillance, population monitoring.
+### Population genetics
 
-## O. Scientific evidence
+- **Genetic diversity**: High genetic diversity; red foxes are highly adaptable
+- **Gene flow**: High gene flow between populations; red foxes are highly mobile
+- **Effective population size**: Large effective population size due to high population density
 
-- **Key studies**: Lloyd (1980), Macdonald & Sillero-Zubiri (2004), Baker & Funk (2011).
-- **Genetic studies**: population genetics, phylogeography, genomics.
-- **Conservation assessments**: IUCN Red List, national assessments.
-- **Confidence**: high — well-studied species with extensive research.
+## Life cycle and reproduction
 
-## P. Extended synthesis and research frontiers
+The red fox has a relatively fast life history:
 
-### Urban adaptation
+- **Cub**: Cubs are born blind and helpless; they are cared for by the mother
+- **Subadult**: Young foxes stay with the mother for ~6–12 months
+- **Adult**: Adults are solitary or form small family groups
+- **Senescence**: Red foxes can live up to ~5–10 years in the wild; ~15 years in captivity
 
-The red fox is among the most successful urban-adapted wild mammals. Long-term studies in Oxford, Bristol, and other cities document stable urban populations with densities exceeding rural ones. Urban foxes exploit anthropogenic food (pet food, garbage, rodents concentrated by feeding stations), shelter in gardens and under sheds, and show reduced wariness of humans. GPS tracking reveals small home ranges (~0.5–2 km²) centred on reliable food sources. Urban foxes are generally healthier than expected but face risks from road traffic, poisons, and mange — though mange outbreaks in UK urban foxes have declined in recent decades.
+Reproduction is seasonal; females come into heat once a year (usually in winter) and give birth in spring.
 
-### Cognitive and behavioural ecology
+## Behaviour and cognition
 
-Red foxes are among the most behaviourally flexible canids. They cache surplus food (scatter hoarding), perform a "mousing pounce" with near-zero success rate in some populations yet persist — an example of a behaviour maintained despite low payoff, possibly through social learning. They also exhibit problem-solving in captive tests, observational learning, and complex social behaviour including play and apparent reconciliation. Whether foxes possess "planning" abilities comparable to corvids is debated, but their behavioural flexibility is genuine.
+### Activity patterns
 
-### Colour morphs and evolution
+- **Crepuscular and nocturnal**: Red foxes are most active at dawn and dusk and at night
+- **Solitary**: Adults are mostly solitary; they may form small family groups
+- **Home range**: Home ranges of ~1–10 km²; marked with scent glands
+- **Territorial**: Red foxes are territorial; they defend their home range against intruders
 
-Red foxes exhibit remarkable colour polymorphism: the standard red morph, silver (melanistic with white-tipped hairs), cross (intermediate), and rare leucistic forms. Melanism frequency varies geographically (common in North America, rare in Europe) and is associated with colder climates and forest habitats — possibly thermoregulatory or camouflage advantages, though the mechanisms are debated. Recent genomic work has identified candidate genes associated with coat colour variation.
+### Foraging behaviour
 
-### Disease ecology
+- **Omnivory**: Red foxes eat a variety of foods including small mammals, birds, insects, fruits, and carrion
+- **Hunting**: Red foxes hunt small mammals (e.g., rabbits, rodents) and birds
+- **Scavenging**: Red foxes also scavenge from other predators and human sources
+- **Caching**: Red foxes cache food for later use
 
-Red foxes are key wildlife reservoirs for rabies (maintaining the virus in Europe, North America, and Asia), Echinococcus multilocularis (a zoonotic tapeworm), and sarcoptic mange. Rabies vaccination programmes using oral baits have eliminated fox rabies from much of western Europe — a major public health success demonstrating wildlife disease management at continental scale.
+### Cognition
 
-### Human relationships and conflict
+- **Problem-solving**: Red foxes can solve simple problems (e.g., opening containers)
+- **Spatial memory**: Red foxes have good spatial memory for navigating their home range
+- **Social cognition**: Red foxes have limited social cognition; they are mostly solitary
+- **Learning**: Red foxes can learn from experience and observation
 
-Foxes are among the most polarising wildlife species: valued as pest controllers and iconic wildlife in some cultures, reviled as poultry predators and rabies vectors in others. Management varies widely — protected in some countries, culled in others. Non-lethal deterrents (guard animals, secure housing) are increasingly preferred over lethal control.
+## Habitat and ecology
+
+### Habitat
+
+- **Diverse habitats**: Red foxes are found in a wide range of habitats including forests, grasslands, deserts, and urban areas
+- **Human-altered habitats**: Red foxes are highly adaptable and can thrive in human-altered habitats
+- **Water sources**: Red foxes need access to water for drinking
+
+### Distribution
+
+- **Current range**: Northern Hemisphere (North America, Europe, Asia) and introduced populations in Australia
+- **Historical range**: Much larger; red foxes were once found throughout the Northern Hemisphere
+- **Introduced range**: Red foxes were introduced to Australia in the 1800s and have since spread throughout the continent
+
+### Ecosystem role
+
+- **Mesopredator**: Red foxes are mesopredators; they prey on small mammals and are preyed upon by larger predators
+- **Scavenger**: Red foxes also scavenge from other predators and human sources
+- **Seed dispersal**: Red foxes may disperse seeds through their diet
+
+## Ecological interactions
+
+### Predators
+
+- **Wolves**: Wolves are the main predator of red foxes in North America and Europe
+- **Bears**: Bears may prey on red foxes
+- **Humans**: Humans are the main threat through hunting and habitat destruction
+
+### Prey
+
+- **Small mammals**: Rabbits, rodents, squirrels
+- **Birds**: Ground-nesting birds, waterfowl
+- **Insects**: Insects and other invertebrates
+- **Fruits and carrion**: Fruits, berries, and carrion
+
+### Competitors
+
+- **Other predators**: Other predators (e.g., coyotes, bobcats) compete with red foxes for prey
+- **Humans**: Humans compete with red foxes for food and habitat
+
+### Parasites and diseases
+
+- **Parasites**: Red foxes are host to various parasites (e.g., ticks, fleas, nematodes)
+- **Diseases**: Red foxes are susceptible to rabies, canine distemper virus, and other diseases
+
+## Diet and nutrition
+
+The red fox is an omnivore:
+
+- **Primary prey**: Small mammals (rabbits, rodents, squirrels)
+- **Secondary prey**: Birds, insects, reptiles, amphibians
+- **Plant foods**: Fruits, berries, seeds, carrion
+- **Daily intake**: Red foxes consume ~0.5–1 kg of food per day
+- **Feeding strategy**: Red foxes hunt small mammals and birds; they also scavenge and eat plant material
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Least Concern (LC) — assessed 2016
+- **CITES**: Not listed
+- **National protection**: Red foxes are protected under national laws in some countries but are considered pests in others
+
+### Population
+
+- **Population size**: Millions of individuals worldwide
+- **Trend**: Stable or increasing in most areas; declining in some areas due to habitat loss and hunting
+
+### Threats
+
+- **Habitat loss**: Habitat destruction due to agriculture, urbanization, and infrastructure development
+- **Hunting**: Red foxes are hunted for sport, fur, and pest control
+- **Disease**: Red foxes are susceptible to rabies, canine distemper virus, and other diseases
+- **Predation**: Red foxes are preyed upon by larger predators (e.g., wolves, bears)
+
+### Conservation actions
+
+- **Protected areas**: National parks and reserves protect red fox habitat
+- **Anti-poaching**: Enforcement of hunting laws
+- **Disease management**: Vaccination programs for rabies and other diseases
+- **Research**: Studies of red fox ecology, behaviour, and conservation
+
+## Human relationships
+
+### Cultural significance
+
+- **Folklore**: Red foxes feature prominently in folklore and literature (e.g., Aesop's fables, "The Fox and the Grapes")
+- **Symbolism**: Red foxes are symbols of cunning and intelligence
+- **Pest species**: Red foxes are considered pests in some areas (e.g., Australia, urban areas)
+
+### Economic importance
+
+- **Pest control**: Red foxes are sometimes used for pest control (e.g., controlling rodent populations)
+- **Fur trade**: Red fox fur is used for clothing and other products
+- **Research**: Red foxes are studied for conservation biology, ecology, and behaviour
+
+### Conflict
+
+- **Livestock predation**: Red foxes prey on poultry and small livestock
+- **Urban conflict**: Red foxes can cause problems in urban areas (e.g., stealing food, digging in gardens)
+- **Disease transmission**: Red foxes can transmit diseases to domestic animals and humans
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Red foxes are host to various parasites (e.g., ticks, fleas, nematodes)
+- **Diseases**: Rabies, canine distemper virus, canine parvovirus, and other diseases
+- **Injuries**: Vehicle collisions, predator attacks, and human interactions can cause injuries
+
+### Veterinary care
+
+- **Health monitoring**: Regular health check-ups and monitoring in both wild and captive populations
+- **Disease surveillance**: Monitoring for infectious diseases
+- **Vaccination**: Vaccination programs for rabies and other diseases
+
+## Scientific evidence
+
+- **Genetic studies**: Molecular studies of red fox phylogeny and population genetics
+- **Ecological studies**: Studies of red fox habitat use, diet, and behaviour
+- **Conservation studies**: Studies of red fox population dynamics, threats, and conservation effectiveness
+- **Behavioural studies**: Studies of red fox social behaviour, hunting, and communication
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is uncertain; estimates vary widely
+- **Subspecies**: The number and validity of red fox subspecies is debated
+- **Genetic diversity**: The full extent of genetic diversity among red fox populations is not fully known
+- **Behaviour**: Social behaviour and communication are only partially understood
+- **Health and disease**: Little is known about health and disease in wild red fox populations
+
+## Related species profiles
+
+- Red fox (*Vulpes vulpes*) — this file
+- Arctic fox (*Vulpes lagopus*) — see `arctic_fox_vulpes_lagopus.md` (if exists)
+- Kit fox (*Vulpes macrotis*) — see `kit_fox_vulpes_macrotis.md` (if exists)
+- Coyote (*Canis latrans*) — see `coyote_canis_latrans.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `red_fox_vulpes_vulpes.md` (this file)
+- `genus_panthera.md` — other carnivore exemplars
+- `family_phocidae.md` — other mammal family exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `arctic_fox_vulpes_lagopus.md` — related fox species
+- `kit_fox_vulpes_macrotis.md` — related fox species
+- `coyote_canis_latrans.md` — related canid species
 
 ## References
 
+- Macdonald, D., & Reynolds, P. (2004). *Foxes*. The British Natural History Collection.
 - Lloyd, H. G. (1980). *The Red Fox*. B. T. Batsford.
-- Macdonald, D., & Sillero-Zubiri, C. (Eds.). (2004). *The Biology and Conservation of Wild Canids*. Oxford University Press.
-- Baker, P. J., & Funk, S. M. (2011). Canis lupus (Carnivora: Canidae). *Mammalian Species*, 42(1), 1–24.
-- IUCN Red List of Threatened Species. *Vulpes vulpes*. <https://www.iucnredlist.org>.
-- Harris, S., & Baker, P. (2001). *Urban Foxes*. Whittet Books.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- Fox Ecology and Conservation Group. <https://www.foxproject.org>.

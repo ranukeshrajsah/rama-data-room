@@ -2,7 +2,7 @@
 title: Species Profile — Giant Anteater (Myrmecophaga tridactyla)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: giant-anteater
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Myrmecophaga tridactyla]
 synonyms: [Myrmecophaga tridactyla Linnaeus, 1758]
 taxon_ids: {gbif: "2433584", ncbi: "txid9362", iucn: "12796"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/giant_anteater_myrmecophaga_tridactyla.md
 ---
 
 # Species Profile — Giant Anteater (Myrmecophaga tridactyla)

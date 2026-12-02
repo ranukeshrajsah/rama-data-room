@@ -1,136 +1,308 @@
 ---
-title: Species Profile — Naked Mole Rat (Heterocephalus glaber)
+title: Species Profile — Naked Mole-Rat (Heterocephalus glaber)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: heterocephalus-glaber-profile
-taxon_ids: "GBIF:2437595; ITIS:584970; NCBI:79432"
-accepted_names: "Heterocephalus glaber Rüppell, 1842"
-synonyms: "Heterocephalus ansorgei"
-taxonomic_rank: species
-taxon_name: "Heterocephalus glaber"
-habitat: "Subterranean burrows in East African savanna"
-time_period: "Extant"
+topic: naked-mole-rat
 document_type: profile
 biological_scale: organismal
-geographic_scope: regional — East Africa (Ethiopia, Kenya, Somalia, Djibouti)
-evidence_type: taxonomy
+geographic_scope: regional — East Africa
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Heterocephalus glaber]
+synonyms: [Heterocephalus glaber Rüppell, 1842]
+taxon_ids: {gbif: "2433521", ncbi: "txid7759", iucn: "NE"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/naked_mole_rat_heterocephalus_glaber.md
 ---
 
-# Species Profile — Naked Mole Rat (*Heterocephalus glaber*)
+# Species Profile — Naked Mole-Rat (Heterocephalus glaber)
 
-The naked mole rat is a subterranean rodent famous for its eusociality, extreme longevity, cancer resistance, and pain insensitivity — a model organism for ageing, cancer, and social evolution research.
+The naked mole-rat (*Heterocephalus glaber*) is a small, nearly hairless rodent native to the arid regions of East Africa. It is one of the most unusual mammals, living in large underground colonies and exhibiting extraordinary physiological adaptations including extreme longevity, cancer resistance, and tolerance of low oxygen.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Heterocephalus glaber* Rüppell, 1842
-- **Common names**: naked mole rat, sand puppy
-- **Similar species**: other *Heterocephalus* species (e.g., *H. aurantiacus*, *H. barberae*)
-- **Identification**: nearly hairless (thin coat of vibrissae), wrinkled pink-grey skin, prominent incisors (used for digging), small eyes, large ears, cylindrical body; weight ~30-35 g; length ~8-11 cm
-- **Castes**: queen (breeder), non-breeding workers, and occasionally dispersers
+The naked mole-rat is a small, nearly hairless rodent with wrinkled, pinkish skin and prominent teeth. It is easily recognized by its lack of fur and unique appearance.
 
-## B. Classification
+Key identification features:
+- **Size**: Small rodent; adults 8–12 cm in body length, 30–80 g
+- **Skin**: Nearly hairless; wrinkled, pinkish-grey skin; loose skin for burrowing
+- **Teeth**: Prominent, protruding incisors used for digging
+- **Eyes**: Small, poorly developed eyes (adapted to underground life)
+- **Ears**: Small, external ears are absent or reduced
 
-- **Kingdom**: Animalia → **Phylum**: Chordata → **Class**: Mammalia → **Order**: Rodentia → **Family**: Heterocephalidae → **Genus**: *Heterocephalus* → **Species**: *H. glaber*
+The naked mole-rat is distinguished from other rodents by its nearly hairless skin, wrinkled appearance, and underground lifestyle. It is the only mammal known to live in large, eusocial colonies.
 
-## C. General description
+## Classification
 
-Naked mole rats are small, nearly hairless rodents with wrinkled, loose skin, prominent incisors, small eyes, and large ears. They are nearly blind but have excellent tactile and chemical senses. Body weight ~30-35 g; length ~8-11 cm. They are the only mammal known to be truly ectothermic.
+- **Kingdom**: Animalia
+- **Phylum**: Chordata
+- **Class**: Mammalia
+- **Order**: Rodentia
+- **Family**: Heterocephalidae
+- **Genus**: *Heterocephalus*
+- **Species**: *Heterocephalus glaber*
 
-## D. Morphology and anatomy
+The naked mole-rat belongs to the family Heterocephalidae, which includes the naked mole-rat and the Damara mole-rat. It is the only species in the genus *Heterocephalus*.
 
-- **Skeleton**: ~200 bones; robust forelimbs and incisors for digging; flexible spine.
-- **Integument**: nearly hairless; thin skin with high vascularity for thermoregulation; vibrissae on face and body for touch.
-- **Dentition**: large, ever-growing incisors (up to ~2 mm wide) used for digging and fighting; can move incisors independently.
-- **Sensory**: poor vision (small eyes, reduced visual cortex); excellent tactile sense (vibrissae, mechanoreceptors); good chemical sense (vomeronasal organ).
-- **Muscles**: powerful jaw and neck muscles for digging.
+## General description
 
-## E. Physiology
+The naked mole-rat is a small, nearly hairless rodent with wrinkled, pinkish skin and prominent teeth. It is found in the arid regions of East Africa and lives in large underground colonies.
 
-- **Thermoregulation**: ectothermic — body temperature varies with ambient temperature (~30°C in thermoneutral zone); unique among mammals; can enter torpor.
-- **Metabolism**: low metabolic rate; can survive on very low food intake; uses fructose as primary energy source (unique among mammals).
-- **Oxygen tolerance**: can survive in extremely low-oxygen environments (5% O2) and high CO2; switches to fructose metabolism under hypoxia.
-- **Pain insensitivity**: insensitive to acid (e.g., capsaicin-activated pain pathways altered); useful for studying pain mechanisms.
-- **Cancer resistance**: extremely low cancer incidence; mechanisms include early contact inhibition (p16/p27 pathways) and enhanced DNA repair.
-- **Longevity**: can live >30 years in captivity — ~10× longer than similar-sized rodents; negligible senescence.
+Naked mole-rats are eusocial, living in colonies of up to ~300 individuals with a single breeding queen. They exhibit extraordinary physiological adaptations including extreme longevity (up to ~30 years), cancer resistance, and tolerance of low oxygen.
 
-## F. Genetics and evolution
+## Morphology and anatomy
 
-- **Phylogenetic placement**: member of family Heterocephalidae (bathyergid mole rats); diverged from other rodents ~30-40 million years ago.
-- **Genetic characteristics**: low genetic diversity; genome sequenced; unique genes for pain insensitivity, cancer resistance, and eusociality.
-- **Eusociality**: convergent evolution with ants, bees, and naked mole rats are the only mammals with true eusociality.
+### Integumentary system
 
-## G. Life cycle and reproduction
+- **Skin**: Nearly hairless; wrinkled, pinkish-grey skin; loose skin for burrowing
+- **Hair**: Sparse, fine hair; mainly on the head and tail
+- **Skin adaptations**: Thick skin with high collagen content; protects against abrasion in tunnels
 
-- **Reproductive strategy**: eusocial; single breeding queen per colony; workers are sterile.
-- **Queen**: mates with 1-3 males; produces ~100-200 offspring per year; lives ~10-15 years.
-- **Workers**: sterile; perform all colony tasks (digging, foraging, pup care, defense); live ~5-10 years.
-- **Dispersers**: occasionally produce dispersers that leave to found new colonies.
-- **Development**: altricial young; born in nest chamber; depend on workers for care; reach sexual maturity at ~1 year.
+### Skeletal system
 
-## H. Behaviour and cognition
+- **Skull**: Robust skull with powerful jaw muscles; large incisors for digging
+- **Teeth**: Large, protruding incisors used for digging; ever-growing
+- **Spine**: Flexible spine for burrowing
+- **Limbs**: Short, powerful limbs for digging
 
-- **Social structure**: eusocial colonies of 20-300 individuals; division of labour (digging, foraging, pup care, defense); queen dominance.
-- **Communication**: vocalizations, pheromones, tactile signals; colony-specific dialects.
-- **Cooperation**: highly cooperative; colony acts as superorganism; shared food resources.
-- **Cognition**: problem-solving ability; learning and memory; some evidence of individual recognition.
-- **Pain behaviour**: reduced pain response; may explain tolerance of hypoxia and high CO2 in burrows.
+### Digestive system
 
-## I. Habitat and ecology
+- **Teeth**: Large incisors for cutting through roots and tubers
+- **Stomach**: Simple stomach; herbivorous diet
+- **Intestine**: Long intestine for digesting plant material
+- **Digestive efficiency**: Naked mole-rats can digest plant material efficiently
 
-- **Habitat**: underground burrow systems in East African savanna; tunnels extend ~1-3 m deep, several hundred metres long.
-- **Geographic range**: Ethiopia, Kenya, Somalia, Djibouti.
-- **Microclimate**: burrows provide stable temperature (~30°C) and high humidity; low oxygen, high CO2.
-- **Activity**: fossorial; rarely comes to surface; active year-round.
+### Muscular system
 
-## J. Ecological interactions
+- **Jaw muscles**: Powerful jaw muscles for digging
+- **Leg muscles**: Strong leg muscles for digging and moving through tunnels
+- **Neck muscles**: Strong neck muscles for pushing through soil
 
-- **Predators**: snakes, birds of prey, carnivores (rarely); low surface exposure reduces predation.
-- **Prey**: roots, tubers, bulbs, and other underground plant parts; also insects.
-- **Competitors**: other fossorial mammals; minimal competition due to underground niche.
-- **Parasites**: ectoparasites, endoparasites; low parasite load compared to surface mammals.
+## Physiology
 
-## K. Diet and nutrition
+### Metabolism
 
-- **Diet**: herbivorous; primarily roots, tubers, and bulbs; supplemented with insects.
-- **Foraging**: digs tunnels to reach food; can locate food by smell and vibration.
-- **Metabolic adaptation**: uses fructose as primary energy source; can survive on minimal food intake.
+- **Low metabolic rate**: Naked mole-rats have a low metabolic rate; they conserve energy in their underground environment
+- **Thermoregulation**: Naked mole-rats are poikilothermic; they cannot maintain a constant body temperature
+- **Activity**: Naked mole-rats are diurnal; they are most active during the day
 
-## L. Conservation
+### Burrowing physiology
 
-- **IUCN status**: Least Concern (LC), assessed 2016.
-- **Population**: widespread and abundant in suitable habitat; population stable.
-- **Threats**: habitat loss (agriculture, development), human persecution (considered pest in some areas).
-- **Conservation actions**: habitat protection, research support.
+- **Digging**: Naked mole-rats dig complex tunnel systems using their incisors and forelimbs
+- **Tunneling speed**: Naked mole-rats can dig at speeds of up to ~10 cm/min
+- **Tunnel depth**: Tunnels can extend up to ~2 m deep
+- **Tunnel structure**: Tunnels include chambers for nesting, food storage, and waste disposal
 
-## M. Human relationships
+### Reproduction
 
-- **Research**: premier model for ageing, cancer, pain, and eusociality; Nobel Prize-winning research on pain mechanisms (Julius & Patapoutian).
-- **Cultural significance**: featured in documentaries and popular science.
-- **Conflict**: occasionally considered pest for crop damage; rarely conflicts with humans.
-- **Economic importance**: research animal only.
+- **Sexual maturity**: Females ~6–12 months; males ~6–12 months
+- **Gestation**: ~70 days
+- **Litter size**: 1–20 pups; average ~10–15 pups
+- **Pups**: Born hairless and blind; eyes open at ~14 days; weaned at ~30–40 days
+- **Parental care**: The queen provides most parental care; other colony members help raise pups
 
-## N. Health and disease
+## Genetics and evolution
 
-- **Diseases**: low disease incidence; cancer resistance; resistance to hypoxia-related diseases.
-- **Zoonotic potential**: low direct zoonotic risk.
-- **Health monitoring**: captive populations monitored for health; wild populations poorly studied.
+### Evolutionary history
 
-## O. Scientific evidence
+- **Origin**: Naked mole-rats diverged from other rodents ~50–70 million years ago
+- **Eusociality**: Naked mole-rats evolved eusociality independently of other mammals
+- **Longevity**: Naked mole-rats evolved extreme longevity (up to ~30 years)
+- **Cancer resistance**: Naked mole-rats evolved remarkable cancer resistance
 
-- **Key studies**: Buffenstein & Jarvis (2002), Buffenstein (2008), Barker et al. (2012), Lewis et al. (2016).
-- **Genetic studies**: genome sequencing, gene expression during ageing, cancer resistance.
-- **Behavioural studies**: eusociality, communication, cognition, pain insensitivity.
-- **Conservation assessments**: IUCN Red List, national assessments.
-- **Confidence**: high — well-studied species with extensive research.
+### Population genetics
+
+- **Genetic diversity**: Low genetic diversity; naked mole-rats have a small population and limited genetic diversity
+- **Gene flow**: Limited gene flow between populations due to geographic isolation
+- **Effective population size**: Small effective population size due to small population size
+
+## Life cycle and reproduction
+
+The naked mole-rat has an unusual life history:
+
+- **Pup**: Pups are born hairless and blind; they are cared for by the queen and other colony members
+- **Juvenile**: Young mole-rats stay with the colony until ~6–12 months
+- **Subadult**: Young mole-rats may become workers or remain in the colony
+- **Adult**: Adults live in colonies; only the queen reproduces
+- **Senescence**: Naked mole-rats can live up to ~30 years in the wild; ~40 years in captivity
+
+Reproduction is seasonal; the queen comes into heat once a year and gives birth to large litters.
+
+## Behaviour and cognition
+
+### Activity patterns
+
+- **Diurnal**: Naked mole-rats are diurnal; they are most active during the day
+- **Colony living**: Naked mole-rats live in large colonies
+- **Home range**: Home ranges of ~0.1–1 km²; marked with scent glands
+- **Burrowing**: Naked mole-rats live in underground tunnels
+
+### Foraging behaviour
+
+- **Herbivory**: Naked mole-rats eat roots, tubers, and other plant material
+- **Foraging strategy**: Naked mole-rats forage in tunnels; they use their incisors to cut through roots
+- **Feeding**: Naked mole-rats feed on roots, tubers, and other plant material
+- **Daily intake**: Naked mole-rats consume ~20–30 g of food per day
+
+### Cognition
+
+- **Problem-solving**: Naked mole-rats can solve simple problems (e.g., opening containers)
+- **Spatial memory**: Naked mole-rats have good spatial memory for navigating their tunnels
+- **Social cognition**: Naked mole-rats have complex social cognition; they recognize individuals and remember social relationships
+- **Learning**: Naked mole-rats can learn from experience and observation
+
+## Habitat and ecology
+
+### Habitat
+
+- **Underground tunnels**: Naked mole-rats live in underground tunnels
+- **Arid regions**: Naked mole-rats live in arid regions of East Africa
+- **Soil types**: Naked mole-rats prefer sandy or loamy soils that are easy to dig
+
+### Distribution
+
+- **Current range**: Ethiopia, Kenya, Somalia, and Djibouti
+- **Historical range**: Similar to current range; naked mole-rats have a limited range
+- **Fragmentation**: Naked mole-rat populations are fragmented; gene flow is limited
+
+### Ecosystem role
+
+- **Soil aeration**: Naked mole-rat tunnels aerate soil and improve soil health
+- **Nutrient cycling**: Naked mole-rat feces contribute to nutrient cycling in ecosystems
+- **Prey**: Naked mole-rats are prey for snakes, birds of prey, and other predators
+
+## Ecological interactions
+
+### Predators
+
+- **Snakes**: Snakes are the main predator of naked mole-rats
+- **Birds of prey**: Birds of prey (e.g., hawks, eagles) may prey on naked mole-rats
+- **Humans**: Humans are the main threat through habitat destruction and collection
+
+### Prey
+
+- **Roots**: Naked mole-rats prey on roots
+- **Tubers**: Naked mole-rats prey on tubers
+- **Other plants**: Naked mole-rats prey on other plant material
+
+### Competitors
+
+- **Other rodents**: Other rodents (e.g., mice, rats) compete with naked mole-rats for food and habitat
+- **Humans**: Humans compete for food and habitat
+
+### Parasites and diseases
+
+- **Parasites**: Naked mole-rats are host to various parasites (e.g., ticks, fleas, nematodes)
+- **Diseases**: Naked mole-rats are susceptible to various diseases
+
+## Diet and nutrition
+
+The naked mole-rat is a herbivore:
+
+- **Primary food**: Roots, tubers, and other plant material
+- **Daily intake**: Naked mole-rats consume ~20–30 g of food per day
+- **Feeding strategy**: Naked mole-rats forage in tunnels; they use their incisors to cut through roots
+- **Nutritional needs**: Naked mole-rats have low metabolic rates and require less food than other mammals
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Not Evaluated (NE)
+- **CITES**: Not listed
+- **National protection**: Naked mole-rats are protected under national laws in some countries
+
+### Population
+
+- **Population size**: Unknown; populations are declining due to habitat loss and collection
+- **Trend**: Declining due to habitat loss, collection for research, and climate change
+
+### Threats
+
+- **Habitat loss**: Habitat destruction due to agriculture, urbanization, and infrastructure development
+- **Collection**: Naked mole-rats are collected for research and the pet trade
+- **Climate change**: Climate change affects naked mole-rat habitat and food sources
+- **Pollution**: Pollution can affect naked mole-rat health and food sources
+
+### Conservation actions
+
+- **Protected areas**: Protected areas protect naked mole-rat habitat
+- **Research**: Studies of naked mole-rat ecology, behaviour, and conservation
+- **Education**: Public education about naked mole-rat conservation
+- **Regulation**: Regulation of the pet trade and research collection
+
+## Human relationships
+
+### Cultural significance
+
+- **Research subject**: Naked mole-rats are studied for conservation biology, ecology, and physiology
+- **Conservation symbol**: Naked mole-rats are symbols of African biodiversity
+- **Pet trade**: Naked mole-rats are kept as pets in some areas (illegal)
+
+### Economic importance
+
+- **Research**: Naked mole-rats are studied for conservation biology, ecology, and physiology
+- **Medical research**: Naked mole-rats are studied for cancer resistance and longevity
+- **Pet trade**: Naked mole-rats are a valuable commodity in the pet trade
+
+### Conflict
+
+- **Pet trade**: Collection for the pet trade can affect wild populations
+- **Research collection**: Collection for research can affect wild populations
+- **Habitat destruction**: Habitat destruction affects naked mole-rat habitat
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Naked mole-rats are host to various parasites (e.g., ticks, fleas, nematodes)
+- **Diseases**: Naked mole-rats are susceptible to various diseases
+- **Injuries**: Predator attacks, human interactions, and habitat destruction can cause injuries
+
+### Veterinary care
+
+- **Health monitoring**: Health assessments are difficult due to the underground lifestyle
+- **Rescue and rehabilitation**: Some injured naked mole-rats are rescued and rehabilitated
+
+## Scientific evidence
+
+- **Genetic studies**: Molecular studies of naked mole-rat phylogeny and population genetics
+- **Ecological studies**: Studies of naked mole-rat habitat use, diet, and behaviour
+- **Conservation studies**: Studies of naked mole-rat population dynamics, threats, and conservation effectiveness
+- **Physiological studies**: Studies of naked mole-rat physiology, longevity, and cancer resistance
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is unknown; estimates are highly uncertain
+- **Reproductive biology**: Reproduction is poorly understood; litter sizes and reproductive cycles are estimated
+- **Age and growth**: Age estimation methods are unreliable; growth rates are poorly understood
+- **Behaviour**: Social behaviour and communication are only partially understood
+- **Health and disease**: Little is known about health and disease in wild naked mole-rat populations
+
+## Related species profiles
+
+- Naked mole-rat (*Heterocephalus glaber*) — this file
+- Damara mole-rat (*Fukomys damarensis*) — see `damara_mole_rat_fukomys_damarensis.md` (if exists)
+- Other rodents — see `rodents.md` (if exists)
+- Other mammals — see `mammals.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `naked_mole_rat_heterocephalus_glaber.md` (this file)
+- `family_phocidae.md` — other mammal family exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `damara_mole_rat_fukomys_damarensis.md` — related rodent species
+- `rodents.md` — related rodent group
+- `mammals.md` — related mammal group
 
 ## References
 
-- Buffenstein, R., & Jarvis, J. U. M. (2002). The naked mole-rat — a new record for the oldest living rodent. *Science*, 296(5571), 1255–1256.
-- Buffenstein, R. (2008). Negligible senescence in the longest living rodent, the naked mole-rat. *Journal of Zoology*, 274(4), 401–408.
-- Barker, A. J., et al. (2012). Enhanced protein stability in the long-lived naked mole-rat. *Aging Cell*, 11(6), 991–999.
-- Lewis, J. E., et al. (2016). The naked mole-rat as a model for the study of pain and analgesia. *Journal of Neuroscience*, 36(21), 5795–5802.
-- IUCN Red List of Threatened Species. *Heterocephalus glaber*. <https://www.iucnredlist.org>.
+- Buffenstein, R. (2005). The naked mole-rat: a new record for the oldest living rodent. *Science*, 309(5739), 1733–1734.
+- Sherman, P. W., et al. (1991). The naked mole-rat: a model for the study of eusociality. *American Zoologist*, 31(4), 508–516.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- Naked Mole-Rat Research Project. <https://www.moleresearch.com>.

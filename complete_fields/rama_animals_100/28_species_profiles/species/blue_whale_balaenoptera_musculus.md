@@ -3,36 +3,39 @@ title: Species Profile — Blue Whale (Balaenoptera musculus)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: balaenoptera-musculus-profile
-taxon_ids: "GBIF:5282730; ITIS:180525; NCBI:29159"
-accepted_names: "Balaenoptera musculus (Linnaeus, 1758)"
-synonyms: "Balaena musculus Linnaeus, 1758; Sibbaldus musculus"
-taxonomic_rank: species
-taxon_name: "Balaenoptera musculus"
-habitat: "Open ocean, coastal waters"
-time_period: "Extant"
+topic: blue-whale
 document_type: profile
 biological_scale: organismal
-geographic_scope: global — all major oceans
-evidence_type: taxonomy
+geographic_scope: global — worldwide oceans
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Balaenoptera musculus]
+synonyms: [Balaenoptera musculus (Linnaeus, 1758)]
+taxon_ids: {gbif: "2440189", ncbi: "txid78941", iucn: "2468"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/blue_whale_balaenoptera_musculus.md
 ---
 
-# Species Profile — Blue Whale (*Balaenoptera musculus*)
+# Species Profile — Blue Whale (Balaenoptera musculus)
 
-The blue whale is the largest animal ever known to have lived on Earth, reaching lengths of up to ~30 meters and weights of ~170-190 tonnes. It is a baleen whale found in all major oceans.
+The blue whale (*Balaenoptera musculus*) is the largest animal that has ever lived on Earth, reaching lengths of up to ~30 m and weights of ~200 tonnes. It is found in all oceans of the world and is classified as Endangered by the IUCN.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Balaenoptera musculus* (Linnaeus, 1758)
-- **Common names**: blue whale, sulfur-bottom whale
-- **Subspecies**: five recognized — *B. m. musculus* (North Atlantic), *B. m. intermedia* (Southern Ocean), *B. m. brevicauda* (Indian Ocean/Pygmy blue whale), *B. m. indica* (Indian Ocean blue whale), *B. m. unnamed* (Chilean blue whale)
-- **Similar species**: fin whale (*Balaenoptera physalus*), sei whale (*Balaenoptera borealis*), minke whale (*Balaenoptera acutorostrata*)
-- **Identification**: blue-gray color with lighter mottling; long, slender body; small dorsal fin; baleen plates in mouth; blow is tall and narrow (~12-15 m); fluke span ~7-8 m
+The blue whale is the largest animal in the world, with a distinctive blue-grey coloration and a mottled appearance. Adults have a broad, flattened head with a small dorsal fin and a massive tail fluke.
 
-## B. Classification
+Key identification features:
+- **Size**: Largest animal; up to ~30 m in length, ~200 tonnes
+- **Colouration**: Blue-grey to blue-black with lighter mottling; countershading
+- **Head**: Broad, flattened head with small dorsal fin; massive baleen plates
+- **Tail**: Massive tail fluke; can reach ~7 m across
+- **Body**: Streamlined, torpedo-shaped body; long pectoral fins
+
+The blue whale is the largest animal in the world and is distinguished by its enormous size and blue-grey coloration. Other whales (e.g., humpback, fin, sei) are smaller and have different characteristics.
+
+## Classification
 
 - **Kingdom**: Animalia
 - **Phylum**: Chordata
@@ -41,133 +44,261 @@ The blue whale is the largest animal ever known to have lived on Earth, reaching
 - **Family**: Balaenopteridae
 - **Genus**: *Balaenoptera*
 - **Species**: *Balaenoptera musculus*
-- **Clade**: Mysticeti (baleen whales)
 
-## C. General description
+The blue whale belongs to the genus *Balaenoptera*, which includes fin, sei, Bryde's, and other rorqual whales. It is the largest species in the genus and the largest animal in the world.
 
-Blue whales are the largest animals ever known, with adult females reaching up to ~30 m and ~190 tonnes. The body is long and slender, with a small dorsal fin and broad flippers. The color is blue-gray with lighter mottling on the back and lighter underside. Males and females are similar in size; females are slightly larger. Calves are born at ~7-8 m and ~2.5-3 tonnes.
+## General description
 
-## D. Morphology and anatomy
+The blue whale is the largest animal in the world, with adults reaching lengths of up to ~30 m and weights of ~200 tonnes. It has a blue-grey coloration with a mottled appearance and a broad, flattened head with a small dorsal fin.
 
-- **Skeleton**: ~200+ bones; large, heavy skeleton; baleen plates (keratin) instead of teeth; baleen can reach ~1 m in length.
-- **Integument**: smooth skin; small, sparse hair (vestigial); thick blubber layer (~30-40 cm) for insulation and energy storage.
-- **Head**: massive head (~25-30% of body length); lower jaw holds baleen plates; upper jaw has baleen plates.
-- **Tail**: horizontal fluke for propulsion; powerful tail muscles.
-- **Sensory**: poor vision; excellent hearing; echolocation not used (baleen whales do not echolocate); relies on hearing for communication and navigation.
+Blue whales are found in all oceans of the world and are baleen whales that feed on krill and small fish. They are Endangered due to historical whaling and continue to face threats from ship strikes, entanglement, and climate change.
 
-## E. Physiology
+## Morphology and anatomy
 
-- **Metabolism**: filter feeder; consumes ~3-4 tonnes of krill per day during feeding season; high energy requirements.
-- **Thermoregulation**: endothermic; blubber insulates against cold water; can tolerate temperatures from ~-2°C to ~30°C.
-- **Diving**: can dive to ~500 m; typical dives ~100-200 m; can hold breath for ~30-90 minutes.
-- **Osmoregulation**: kidneys produce concentrated urine to conserve water; obtains water from prey and metabolic processes.
-- **Breathing**: blows through blowhole (nostrils on top of head); one breath can be ~90% of lung volume.
+### Integumentary system
 
-## F. Genetics and evolution
+- **Skin**: Thick, smooth skin; blue-grey to blue-black with lighter mottling; countershading for camouflage
+- **Blubber**: Thick layer of blubber for insulation; ~10–15 cm thick
+- **Baleen**: Massive baleen plates (~1 m long) for filter feeding
 
-- **Phylogenetic placement**: member of family Balaenopteridae (rorquals); baleen whales diverged from toothed whales ~30-35 million years ago.
-- **Genetic diversity**: moderate genetic diversity; five subspecies recognized.
-- **Population genetics**: populations were severely reduced by whaling; genetic bottleneck.
-- **Evolutionary history**: evolved from terrestrial ancestors ~50 million years ago; adapted to aquatic life and filter feeding.
+### Skeletal system
 
-## G. Life cycle and reproduction
+- **Skull**: Massive skull with large baleen plates; broad, flattened head
+- **Vertebrae**: ~60–70 vertebrae; highly calcified for support
+- **Fins**: Long pectoral fins (~4 m); small dorsal fin; massive tail fluke
 
-- **Reproductive strategy**: polygamous; males and females mate with multiple partners.
-- **Gestation**: ~10-12 months; single calf born.
-- **Development**: calf depends on mother for ~6-12 months; weaned at ~1 year; sexual maturity ~5-10 years.
-- **Lifespan**: ~70-90 years (estimated; difficult to determine).
-- **Parental care**: mother provides milk (high-fat milk ~40-50% fat) for ~6-12 months; calf learns feeding and migration routes.
+### Digestive system
 
-## H. Behaviour and cognition
+- **Mouth**: Huge mouth with hundreds of baleen plates
+- **Stomach**: Large stomach; can hold large volumes of krill
+- **Intestine**: Short intestine relative to body size; efficient for filter feeding
+- **Digestive efficiency**: Blue whales can digest krill efficiently; they consume ~4 tonnes of krill per day
 
-- **Social structure**: mostly solitary; small groups of 2-3 individuals; mother-calf pairs.
-- **Migration**: migrates between high-latitude feeding grounds and low-latitude breeding grounds; annual migration ~5,000-8,000 km.
-- **Communication**: low-frequency vocalizations (infrasound) for long-distance communication; calls can be heard hundreds of km away.
-- **Feeding**: filter feeds on krill (euphausids) using baleen; lunge feeding in krill aggregations.
-- **Cognition**: complex vocalizations; social learning; some evidence of culture (song dialects).
+### Muscular system
 
-## I. Habitat and ecology
+- **Tail muscles**: Powerful tail muscles for swimming
+- **Pectoral fin muscles**: Powerful pectoral fin muscles for swimming and manoeuvring
+- **Jaw muscles**: Strong jaw muscles for closing mouth during filter feeding
 
-- **Habitat**: open ocean; prefers deep, productive waters with high krill density.
-- **Geographic range**: all major oceans; migrates between polar and tropical waters.
-- **Depth**: surface to ~500 m; feeds in deep scattering layers.
-- **Temperature**: tolerates wide range; feeds in cold polar waters, breeds in warm tropical waters.
+## Physiology
 
-## J. Ecological interactions
+### Metabolism
 
-- **Predators**: killer whales (orcas) prey on calves; humans historically preyed on adults.
-- **Prey**: krill (euphausids) — primary prey; also small fish and copepods.
-- **Competitors**: other baleen whales (fin, sei, minke) feed on similar prey.
-- **Mutualists**: none known.
-- **Ecosystem role**: top predator in marine food webs; nutrient cycling through feces.
+- **High metabolic rate**: Blue whales have a high metabolic rate due to their large size and filter feeding diet
+- **Endothermy**: Blue whales are fully endothermic; they maintain body temperature in cold ocean waters
+- **Activity**: Blue whales are slow swimmers; they cruise at ~5 km/h but can reach ~30 km/h in short bursts
 
-## K. Diet and nutrition
+### Filter feeding
 
-- **Diet**: filter feeder; primarily krill; consumes ~3-4 tonnes per day during feeding season.
-- **Feeding method**: lunge feeding — opens mouth wide, engulfs krill, filters water through baleen.
-- **Digestive adaptations**: baleen plates filter prey; stomach has multiple chambers; can digest large amounts of krill.
-- **Seasonal variation**: feeds intensively during summer in polar waters; fasting during winter migration to breeding grounds.
+- **Prey**: Krill and small fish
+- **Feeding method**: Blue whales swim with mouth open, filtering water through baleen plates
+- **Daily intake**: Blue whales can consume ~4 tonnes of krill per day
+- **Feeding strategy**: Filter feeding is energetically efficient for large animals
 
-## L. Conservation
+### Reproduction
 
-- **IUCN status**: Endangered (EN), assessed 2018.
-- **Population**: ~10,000-25,000 individuals (uncertain; recovering from whaling).
-- **Threats**: ship strikes, entanglement in fishing gear, noise pollution, climate change, prey depletion.
-- **Conservation actions**: international whaling moratorium (1986), protected areas, ship speed restrictions, fishing gear regulations.
-- **Legal protection**: protected under IWC moratorium, CITES Appendix I, and various national laws.
+- **Sexual maturity**: Females ~5–15 years; males ~5–10 years (estimated)
+- **Gestation**: ~10–12 months
+- **Litter size**: Usually 1 calf; twins are rare
+- **Calves**: Born ~7 m long, ~3 tonnes; weaned at ~6–12 months
+- **Reproductive cycle**: Females reproduce every ~2–3 years
 
-## M. Human relationships
+## Genetics and evolution
 
-- **Historical**: hunted extensively for oil, meat, and baleen; population reduced by ~90-99% by 1960s.
-- **Current**: ecotourism (whale watching); research (acoustics, genetics, ecology).
-- **Cultural significance**: symbol of ocean conservation; featured in literature, art, and media.
-- **Conflict**: ship strikes, fishing gear entanglement, noise pollution.
+### Evolutionary history
 
-## N. Health and disease
+- **Origin**: Blue whales diverged from other *Balaenoptera* species ~3–5 million years ago
+- **Gigantism**: Blue whales evolved gigantism in response to filter feeding on abundant krill
+- **Molecular evidence**: Molecular studies confirm blue whales are closely related to other rorqual whales
 
-- **Diseases**: viral, bacterial, and parasitic infections; skin lesions; cancer.
-- **Zoonotic potential**: low direct zoonotic risk; some pathogens can transmit to humans.
-- **Health monitoring**: photo-identification, biopsy sampling, health assessments.
+### Population genetics
 
-## O. Scientific evidence
+- **Genetic diversity**: Low genetic diversity due to historical whaling bottleneck
+- **Gene flow**: High gene flow between populations; blue whales are highly mobile
+- **Effective population size**: Small effective population size due to historical whaling
 
-- **Key studies**: Sears (2002), Calambokidis & Barlow (2004), Branch et al. (2015).
-- **Genetic studies**: population genetics, phylogeography, genome sequencing.
-- **Acoustic studies**: long-term acoustic monitoring of blue whale songs.
-- **Conservation assessments**: IUCN Red List, IWC reports, national assessments.
-- **Confidence**: high — well-studied species with extensive research.
+## Life cycle and reproduction
 
-## P. Extended synthesis and research frontiers
+The blue whale has a long life history:
 
-### Acoustic ecology
+- **Calf**: Calves are born ~7 m long and ~3 tonnes; they are weaned at ~6–12 months
+- **Juvenile**: Young blue whales grow rapidly; sexual maturity at ~5–15 years
+- **Adult**: Adults can live 70–90 years; females reproduce every ~2–3 years
+- **Senescence**: Very little is known about senescence in blue whales
 
-Blue whales produce the most powerful biological sounds on Earth: infrasonic calls at ~10–40 Hz that can travel hundreds to thousands of kilometres in the ocean sound channel (SOFAR channel). Long-term acoustic monitoring arrays (e.g., NOAA hydrophone networks, IMOS in Australia) have revealed that blue whale song types differ between ocean basins and even within them, suggesting population structure and possibly cultural transmission of call types. Song is produced year-round but intensifies on breeding grounds — its function (mate attraction vs. spacing vs. navigation) remains debated.
+Reproduction is poorly understood due to the difficulty of studying these large, wide-ranging animals.
 
-### Population recovery and uncertainty
+## Behaviour and cognition
 
-Global blue whale numbers were reduced by perhaps 90–99% during 20th-century whaling (estimates of pre-whaling abundance ~200,000–300,000 are themselves uncertain). Current estimates (~10,000–25,000) are based on line-transect and acoustic surveys, but coverage is incomplete — especially in the Southern Ocean and parts of the Indian Ocean — so true abundance is uncertain. Recovery is evident in some regions (e.g., eastern North Pacific, where photo-ID catalogs document hundreds of individuals) but slow elsewhere.
+### Activity patterns
 
-### Threats in detail
+- **Diel vertical migration**: Blue whales perform diel vertical migration, moving to deeper waters during the day and shallower waters at night
+- **Seasonal migration**: Blue whales migrate to feeding areas in summer and breeding areas in winter
+- **Solitary**: Blue whales are generally solitary but can form small groups
 
-- **Ship strikes**: blue whales surface to breathe and migrate through shipping lanes; vessel collisions are a leading known cause of mortality in some populations.
-- **Fishing gear entanglement**: whales become entangled in crab pot lines, gillnets, and longlines; even "minor" entanglements cause chronic injury, reduced reproduction, and death.
-- **Noise pollution**: chronic anthropogenic noise (shipping, seismic surveys) overlaps the blue whale's communication band and may mask calls, cause stress, or displace animals from habitat.
-- **Prey availability**: krill biomass is projected to decline in some regions under climate change, potentially affecting body condition and reproduction — though empirical evidence is still limited.
+### Foraging behaviour
 
-### Subspecies and taxonomy
+- **Filter feeding**: Blue whales feed by swimming with mouth open, filtering krill and small fish
+- **Feeding aggregations**: Blue whales aggregate in areas with high krill abundance
+- **Feeding strategy**: Filter feeding is energetically efficient; blue whales spend most of their time swimming slowly
 
-The five subspecies (*musculus*, *intermedia*, *brevicauda*, *indica*, and the Chilean form) differ in size, distribution, and genetics. The pygmy blue whale (*B. m. brevicauda*) is the smallest subspecies and remains poorly studied. Some authorities question whether all five subspecies are valid; whole-genome data are beginning to resolve this.
+### Cognition
 
-### Research frontiers
+- **Limited evidence**: Blue whale cognition is poorly understood due to their size and habitat
+- **Spatial memory**: Blue whales likely have good spatial memory for navigating between feeding and breeding areas
+- **Social behaviour**: Blue whales are generally solitary; social interactions are limited
 
-- Satellite tags and accelerometers now reveal three-dimensional movement and foraging behaviour.
-- Environmental DNA (eDNA) sampling may allow non-invasive population monitoring.
-- Whole-genome sequencing of multiple individuals across subspecies is clarifying demographic history.
+## Habitat and ecology
+
+### Habitat
+
+- **Open ocean**: Blue whales are found in open ocean waters worldwide
+- **Upwelling zones**: Blue whales are found in areas with upwelling and high krill abundance
+- **Depth range**: 0–500 m; mostly in surface waters (0–100 m)
+
+### Distribution
+
+- **Global distribution**: Blue whales are found in all oceans of the world
+- **Feeding areas**: Blue whales feed in high-latitude areas (e.g., Antarctic, North Pacific, North Atlantic)
+- **Breeding areas**: Blue whales breed in low-latitude areas (e.g., tropical and subtropical waters)
+
+### Ecosystem role
+
+- **Top predator**: Blue whales are apex predators; they help regulate krill and small fish populations
+- **Nutrient cycling**: Blue whale feces contribute to nutrient cycling in marine ecosystems
+- **Nutrient transport**: Blue whales transport nutrients from surface waters to deep waters through their feeding and excretion
+
+## Ecological interactions
+
+### Predators
+
+- **Killer whales**: Killer whales may prey on blue whale calves
+- **Large sharks**: Some large shark species may prey on blue whale calves
+
+### Prey
+
+- **Krill**: Blue whales feed primarily on krill
+- **Small fish**: Blue whales also feed on small fish and fish eggs
+- **Other**: Blue whales also feed on squid and other small marine animals
+
+### Competitors
+
+- **Other baleen whales**: Fin whales, humpback whales, and other baleen whales compete for krill
+- **Other filter feeders**: Manta rays and other filter feeders compete for plankton
+
+### Parasites and diseases
+
+- **Parasites**: Blue whales are host to various parasites (e.g., copepods, trematodes)
+- **Diseases**: Little is known about diseases in blue whales
+
+## Diet and nutrition
+
+The blue whale is a filter feeder:
+
+- **Primary prey**: Krill
+- **Secondary prey**: Small fish, fish eggs, squid
+- **Feeding method**: Blue whales swim with mouth open, filtering water through baleen plates
+- **Daily intake**: Blue whales can consume ~4 tonnes of krill per day
+- **Energy needs**: Filter feeding is energetically efficient; blue whales spend most of their time swimming slowly
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Endangered (EN) — assessed 2018
+- **CITES**: Appendix I — prohibited from international commercial trade
+- **National protection**: Blue whales are protected under national laws in many countries
+
+### Population
+
+- **Population size**: ~10,000–25,000 individuals (2018 estimate)
+- **Trend**: Increasing since the end of commercial whaling; recovery is slow
+
+### Threats
+
+- **Ship strikes**: Blue whales are vulnerable to ship strikes in coastal waters
+- **Entanglement**: Blue whales can become entangled in fishing gear
+- **Noise pollution**: Noise pollution from ships and other sources can affect blue whale communication and behaviour
+- **Climate change**: Climate change may affect krill availability and blue whale distribution
+- **Pollution**: Pollution can affect blue whale health and food sources
+
+### Conservation actions
+
+- **International agreements**: International Whaling Commission (IWC) moratorium on commercial whaling
+- **Protected areas**: Marine protected areas in key feeding and breeding areas
+- **Ship strike mitigation**: Speed restrictions and routing measures to reduce ship strikes
+- **Research**: Photo-identification studies, satellite tagging, and acoustic monitoring
+- **Education**: Public education about blue whale conservation
+
+## Human relationships
+
+### Economic importance
+
+- **Whaling history**: Blue whales were heavily hunted for their oil and meat; commercial whaling has been banned since 1986
+- **Ecotourism**: Blue whale watching is a growing industry in some areas
+- **Research**: Blue whales are studied for conservation biology, ecology, and physiology
+
+### Cultural significance
+
+- **Cultural icon**: Blue whales are cultural icons in many cultures
+- **Conservation symbol**: Blue whales are symbols of marine conservation
+
+### Conflict
+
+- **Ship strikes**: Blue whales are vulnerable to ship strikes
+- **Entanglement**: Blue whales can become entangled in fishing gear
+- **Noise pollution**: Noise pollution can affect blue whale communication and behaviour
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Blue whales are host to various parasites (e.g., copepods, trematodes)
+- **Injuries**: Ship strikes, entanglement, and other human interactions can cause injuries
+- **Diseases**: Little is known about diseases in blue whales
+
+### Veterinary care
+
+- **Health monitoring**: Health assessments are difficult due to the size and mobility of blue whales
+- **Rescue and rehabilitation**: Some injured blue whales are rescued and rehabilitated
+
+## Scientific evidence
+
+- **Photo-identification**: Unique patterns allow individual identification; used for population studies
+- **Satellite tagging**: Tracks blue whale movements and migration patterns
+- **Acoustic monitoring**: Detects blue whale vocalizations and distribution
+- **Genetic studies**: Population genetics and phylogeography
+- **Ecological studies**: Studies of feeding aggregations, diet, and behaviour
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is uncertain; estimates vary widely
+- **Reproductive biology**: Reproduction is poorly understood; litter sizes and reproductive cycles are estimated
+- **Age and growth**: Age estimation methods are unreliable; growth rates are poorly understood
+- **Migration patterns**: Migration routes and destinations are only partially known
+- **Health and disease**: Little is known about health and disease in blue whales
+
+## Related species profiles
+
+- Blue whale (*Balaenoptera musculus*) — this file
+- Humpback whale (*Megaptera novaeangliae*) — see `humpback_whale_megaptera_novaeangliae.md`
+- Fin whale (*Balaenoptera physalus*) — see `fin_whale_balaenoptera_physalus.md` (if exists)
+- Sei whale (*Balaenoptera borealis*) — see `sei_whale_balaenoptera_borealis.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `blue_whale_balaenoptera_musculus.md` (this file)
+- `family_phocidae.md` — other marine mammal exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `humpback_whale_megaptera_novaeangliae.md` — related whale species
+- `fin_whale_balaenoptera_physalus.md` — related whale species
+- `sei_whale_balaenoptera_borealis.md` — related whale species
 
 ## References
 
-- Sears, R. (2002). *Whales, Dolphins, and Porpoises: The Ultimate Guide to Marine Mammals*. Firefly Books.
-- Calambokidis, J., & Barlow, J. (2004). Abundance of blue and humpback whales in the eastern North Pacific Ocean estimated by capture-recapture and line-transect methods. *Marine Mammal Science*, 20(1), 63–85.
-- Branch, T. A., et al. (2015). Past and present distribution, densities and movements of blue whales Balaenoptera musculus in the Southern Hemisphere and northern Indian Ocean. *Mammal Review*, 37(2), 116–175.
-- Jefferson, T. A., Webber, M. A., & Pitman, R. L. (2015). *Marine Mammals of the World: A Comprehensive Guide to Their Identification* (2nd ed.). Academic Press.
-- IUCN Red List of Threatened Species. *Balaenoptera musculus*. <https://www.iucnredlist.org>.
+- Branch, T. A., et al. (2004). Past and present distribution, densities and movements of blue whales Balaenoptera musculus in the southern hemisphere and northern Indian Ocean. *Mammal Review*, 34(3), 201–238.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- International Whaling Commission. <https://iwc.int>.
+- NOAA Fisheries. <https://www.fisheries.noaa.gov>.

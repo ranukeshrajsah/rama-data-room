@@ -2,7 +2,7 @@
 title: Species Profile — Sumatran Orangutan (Pongo abelii)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: sumatran-orangutan
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Pongo abelii]
 synonyms: [Pongo abelii (Groves, 2001)]
 taxon_ids: {gbif: "2433557", ncbi: "txid33872", iucn: "39989"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/sumatran_orangutan_pongo_abelii.md
 ---
 
 # Species Profile — Sumatran Orangutan (Pongo abelii)

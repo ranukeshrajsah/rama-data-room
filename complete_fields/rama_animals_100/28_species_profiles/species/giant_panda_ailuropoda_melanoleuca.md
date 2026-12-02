@@ -2,7 +2,7 @@
 title: Species Profile — Giant Panda (Ailuropoda melanoleuca)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: giant-panda
 document_type: profile
 biological_scale: organismal
@@ -17,6 +17,7 @@ sources: see References section
 accepted_names: [Ailuropoda melanoleuca]
 synonyms: [Magasthos melanoleucus David, 1869]
 taxon_ids: {gbif: "2433534", ncbi: "txid9646", iucn: "41675"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/giant_panda_ailuropoda_melanoleuca.md
 ---
 
 # Species Profile — Giant Panda (Ailuropoda melanoleuca)

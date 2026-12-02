@@ -2,7 +2,7 @@
 title: Species Profile — Whale Shark (Rhincodon typus)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: whale-shark
 document_type: profile
 biological_scale: organismal
@@ -17,6 +17,7 @@ sources: see References section
 accepted_names: [Rhincodon typus]
 synonyms: [Rhincodon typus Smith, 1828]
 taxon_ids: {gbif: "2416687", ncbi: "txid7905", iucn: "19488"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/whale_shark_rhincodon_typus.md
 ---
 
 # Species Profile — Whale Shark (Rhincodon typus)

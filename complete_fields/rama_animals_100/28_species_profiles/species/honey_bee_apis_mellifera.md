@@ -2,7 +2,7 @@
 title: Species Profile — Honey Bee (Apis mellifera)
 corpus_id: animals
 domain: 28_species_profiles
-subdomain: species_profiles
+subdomain: species
 topic: honey-bee
 document_type: profile
 biological_scale: organismal
@@ -15,6 +15,7 @@ sources: see References section
 accepted_names: [Apis mellifera]
 synonyms: [Apis mellifera Linnaeus, 1758]
 taxon_ids: {gbif: "2223821", ncbi: "txid7460", iucn: "NE"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/honey_bee_apis_mellifera.md
 ---
 
 # Species Profile — Honey Bee (Apis mellifera)

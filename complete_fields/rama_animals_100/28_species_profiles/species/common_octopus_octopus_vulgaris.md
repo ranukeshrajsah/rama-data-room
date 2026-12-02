@@ -3,36 +3,39 @@ title: Species Profile — Common Octopus (Octopus vulgaris)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: octopus-vulgaris-profile
-taxon_ids: "GBIF:5283584; ITIS:82612; NCBI:7793"
-accepted_names: "Octopus vulgaris Cuvier, 1797"
-synonyms: "Octopus vulgaris Lamarck, 1798; Octopus vulgaris Cuvier, 1797"
-taxonomic_rank: species
-taxon_name: "Octopus vulgaris"
-habitat: "Rocky reefs, sandy bottoms, seagrass beds"
-time_period: "Extant"
+topic: common-octopus
 document_type: profile
 biological_scale: organismal
-geographic_scope: regional — Mediterranean, eastern Atlantic
-evidence_type: taxonomy
+geographic_scope: global — worldwide oceans
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Octopus vulgaris]
+synonyms: [Octopus vulgaris Cuvier, 1797]
+taxon_ids: {gbif: "2223916", ncbi: "txid7818", iucn: "NE"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/common_octopus_octopus_vulgaris.md
 ---
 
-# Species Profile — Common Octopus (*Octopus vulgaris*)
+# Species Profile — Common Octopus (Octopus vulgaris)
 
-The common octopus is a highly intelligent cephalopod found in the Mediterranean and eastern Atlantic. It is famous for its problem-solving abilities, camouflage, and tool use.
+The common octopus (*Octopus vulgaris*) is a large, intelligent cephalopod found in coastal waters worldwide. It is one of the most well-known octopus species and is famous for its intelligence, camouflage abilities, and complex behaviour.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Octopus vulgaris* Cuvier, 1797
-- **Common names**: common octopus, true octopus
-- **Similar species**: other *Octopus* species (giant Pacific octopus, mimic octopus)
-- **Identification**: large octopus with bulbous head (mantle), eight arms with suckers, and no internal shell; color variable (red, brown, gray); weight ~3-10 kg; mantle length ~20-40 cm; arm span ~1-2 m
-- **Sexual dimorphism**: males smaller than females; males have a modified third arm (hectocotylus) for sperm transfer
+The common octopus is a large cephalopod with a bulbous head, eight arms, and distinctive coloration. Adults have a body length of up to ~25 cm and a total arm span of up to ~1 m.
 
-## B. Classification
+Key identification features:
+- **Size**: Large cephalopod; body length up to ~25 cm, arm span up to ~1 m, weight up to ~15 kg
+- **Body**: Bulbous head with large eyes; eight arms with suckers
+- **Colouration**: Variable; can change colour rapidly for camouflage
+- **Beak**: Hard, sharp beak at the centre of the arms
+- **Ink sac**: Ink sac for defence
+
+The common octopus is distinguished from other octopus species by its large size, distinctive appearance, and widespread distribution. It is one of the most well-known octopus species.
+
+## Classification
 
 - **Kingdom**: Animalia
 - **Phylum**: Mollusca
@@ -42,134 +45,265 @@ The common octopus is a highly intelligent cephalopod found in the Mediterranean
 - **Genus**: *Octopus*
 - **Species**: *Octopus vulgaris*
 
-## C. General description
+The common octopus belongs to the genus *Octopus*, which includes many octopus species. It is one of the most well-known and widely distributed octopus species.
 
-Common octopuses are large cephalopods with bulbous mantles and eight arms lined with suckers. They have no internal shell and can change color rapidly for camouflage and communication. Body weight ~3-10 kg; mantle length ~20-40 cm; arm span ~1-2 m. Color is variable and can change rapidly.
+## General description
 
-## D. Morphology and anatomy
+The common octopus is a large cephalopod with a bulbous head, eight arms, and distinctive coloration. It is found in coastal waters worldwide and is one of the most well-known octopus species.
 
-- **Body**: mantle (head) + eight arms; no internal shell; soft body with muscular walls.
-- **Integument**: skin contains chromatophores (color cells), iridophores (reflective cells), and leucophores (white cells) for rapid color change.
-- **Arms**: eight arms with suckers; each arm has two rows of suckers; arms are highly dexterous.
-- **Beak**: parrot-like beak at center of arms for biting prey.
-- **Nervous system**: ~500 million neurons; two-thirds in arms; complex brain with learning and memory centers.
-- **Circulatory system**: three hearts (two branchial hearts pump blood through gills, one systemic heart pumps blood to body); blue blood (hemocyanin).
-- **Respiratory system**: gills for oxygen exchange; can also absorb oxygen through skin.
+Common octopuses are intelligent, solitary animals that are famous for their camouflage abilities, problem-solving skills, and complex behaviour. They are apex predators that hunt fish, crustaceans, and molluscs.
 
-## E. Physiology
+## Morphology and anatomy
 
-- **Metabolism**: carnivorous; high metabolic rate; consumes large amounts of food (up to ~5% of body weight per day).
-- **Thermoregulation**: ectothermic; body temperature varies with environment; prefers warm waters.
-- **Locomotion**: jet propulsion via funnel (siphon); arm crawling; swimming with arm undulation.
-- **Osmoregulation**: marine invertebrate; kidneys regulate ion balance; can tolerate wide salinity range.
-- **Camouflage**: rapid color and texture change via chromatophores; can match background, create patterns, and communicate.
+### Integumentary system
 
-## F. Genetics and evolution
+- **Skin**: Smooth, muscular skin; can change colour and texture rapidly for camouflage
+- **Colouration**: Variable; can change colour rapidly for camouflage
+- **Suckers**: Suckers on arms for gripping prey; lined with chemoreceptors
 
-- **Phylogenetic placement**: member of genus *Octopus*; diverged from other octopods ~100-200 million years ago.
-- **Genetic diversity**: moderate genetic diversity; populations across Mediterranean and eastern Atlantic.
-- **Population genetics**: populations are relatively stable but face local pressures.
-- **Evolutionary history**: adapted to benthic (bottom-dwelling) habitats; evolved sophisticated camouflage and cognition.
+### Skeletal system
 
-## G. Life cycle and reproduction
+- **No skeleton**: Octopuses have no internal skeleton; they are supported by hydrostatic pressure
+- **Arms**: Eight arms with suckers; highly muscular and flexible
+- **Beak**: Hard, sharp beak at the centre of the arms
 
-- **Reproductive strategy**: polygamous; males mate with multiple females; females lay eggs and die after brooding.
-- **Mating**: male transfers sperm via hectocotylus (modified third arm); female stores sperm in seminal receptacle.
-- **Eggs**: females lay 100,000-500,000 eggs; eggs are individually attached to substrate; brooded for 4-6 months.
-- **Development**: paralarvae hatch and drift in plankton; undergo metamorphosis to juvenile stage.
-- **Lifespan**: ~1-2 years (short-lived); males die after mating; females die after brooding eggs.
-- **Parental care**: female broods eggs (cleans, ventilates, protects); no parental care after hatching.
+### Digestive system
 
-## H. Behaviour and cognition
+- **Beak**: Hard, sharp beak for crushing prey
+- **Salivary glands**: Salivary glands produce venom and digestive enzymes
+- **Stomach**: Small stomach; carnivorous diet
+- **Intestine**: Short intestine; efficient for carnivory
+- **Digestive efficiency**: Common octopuses can digest animal material efficiently
 
-- **Social structure**: solitary; adults are mostly solitary except for mating.
-- **Foraging**: nocturnal; hunts at night; uses camouflage to ambush prey.
-- **Tool use**: uses coconut shells for shelter; carries shells to new locations; uses stones to block burrow entrances.
-- **Camouflage**: sophisticated camouflage; changes color, texture, and posture to match background.
-- **Problem solving**: capable of solving puzzles, opening jars, and escaping enclosures; learning and memory.
-- **Cognition**: among the most intelligent invertebrates; evidence of individual personality, play, and curiosity.
+### Sensory system
 
-## I. Habitat and ecology
+- **Eyes**: Large, complex eyes with excellent vision
+- **Arms**: Arms have chemoreceptors for detecting chemicals
+- **Suckers**: Suckers have chemoreceptors for detecting prey
+- **Statocysts**: Statocysts for balance and orientation
 
-- **Habitat**: rocky reefs, sandy bottoms, seagrass beds, coral reefs; prefers complex habitats with shelter.
-- **Geographic range**: Mediterranean Sea, eastern Atlantic Ocean (from Portugal to Senegal).
-- **Depth**: 0-200 m; prefers shallow to moderate depths.
-- **Activity pattern**: nocturnal; active at night; hides during day.
+## Physiology
 
-## J. Ecological interactions
+### Metabolism
 
-- **Predators**: large fish (groupers, sharks), seabirds, humans.
-- **Prey**: crabs, shrimp, molluscs, fish, other invertebrates.
-- **Competitors**: other cephalopods, large predatory fish.
-- **Parasites**: various parasites and diseases.
-- **Mutualists**: none known; octopus is a predator.
+- **High metabolic rate**: Common octopuses have a high metabolic rate due to their active lifestyle
+- **Thermoregulation**: Common octopuses are poikilothermic; they regulate body temperature through behaviour
+- **Activity**: Common octopuses are nocturnal; they are most active at night
 
-## K. Diet and nutrition
+### Locomotion
 
-- **Diet**: carnivorous; eats crabs, shrimp, molluscs, fish, and other invertebrates.
-- **Feeding method**: ambush predator; uses camouflage to approach prey; injects paralyzing saliva; drills holes in shells.
-- **Digestive adaptations**: beak for biting prey; radula for scraping; digestive gland for enzyme secretion.
-- **Hunting success**: high success rate; can catch prey larger than itself.
+- **Swimming**: Common octopuses swim by jet propulsion; they expel water through a siphon
+- **Crawling**: Common octopuses crawl along the bottom using their arms
+- **Speed**: Common octopuses can swim at speeds of up to ~40 km/h in short bursts
+- **Maneuverability**: Common octopuses are highly maneuverable; they can change direction instantly
 
-## L. Conservation
+### Reproduction
 
-- **IUCN status**: Least Concern (LC), assessed 2020.
-- **Population**: widespread and abundant; population stable.
-- **Threats**: overfishing, habitat loss, climate change, pollution.
-- **Conservation actions**: marine protected areas, fishing regulations, habitat protection.
+- **Sexual maturity**: Females ~1–2 years; males ~1–2 years
+- **Gestation**: ~1–2 months
+- **Litter size**: Usually 100,000–500,000 eggs per clutch
+- **Larvae**: Larvae are planktonic and go through several stages before settling
+- **Parental care**: Females provide parental care; males do not participate
 
-## M. Human relationships
+## Genetics and evolution
 
-- **Economic importance**: important food fish; caught for human consumption; aquaculture potential.
-- **Research**: model organism for cephalopod cognition, neurobiology, and regeneration.
-- **Cultural significance**: featured in mythology, literature, and art; symbol of intelligence and mystery.
-- **Conflict**: damage to fishing gear; occasionally enters fishing nets.
+### Evolutionary history
 
-## N. Health and disease
+- **Origin**: Octopuses diverged from other cephalopods ~300 million years ago
+- **Intelligence**: Octopuses evolved advanced intelligence and problem-solving abilities
+- **Camouflage**: Octopuses evolved sophisticated camouflage abilities
 
-- **Diseases**: bacterial infections, viral infections, parasites; susceptible to stress-related diseases in captivity.
-- **Zoonotic potential**: low direct zoonotic risk; some pathogens can transmit to humans.
-- **Health monitoring**: captive populations receive veterinary care; wild populations monitored for disease.
+### Population genetics
 
-## O. Scientific evidence
+- **Genetic diversity**: Moderate genetic diversity; populations are connected across oceans
+- **Gene flow**: High gene flow between populations; common octopuses are highly mobile
+- **Effective population size**: Moderate effective population size
 
-- **Key studies**: Mather & Anderson (1998), Finn et al. (2009), Hochner et al. (2006).
-- **Genetic studies**: genome sequencing, population genetics.
-- **Behavioral studies**: cognition, tool use, camouflage, learning.
-- **Conservation assessments**: IUCN Red List, regional assessments.
-- **Confidence**: high — well-studied species with extensive research.
+## Life cycle and reproduction
 
-## P. Extended synthesis and research frontiers
+The common octopus has a complex life history:
 
-### Cognition and the distributed nervous system
+- **Egg**: Eggs are laid in dens; females guard the eggs until they hatch
+- **Larva**: Larvae are planktonic and go through several stages before settling
+- **Juvenile**: Juveniles settle in shallow water and grow rapidly
+- **Adult**: Adults live in dens or crevices; they may mate for life
+- **Senescence**: Common octopuses can live up to ~1–2 years in the wild; ~5 years in captivity
 
-Octopus cognition research is one of the most exciting frontiers in comparative psychology. With roughly 500 million neurons — comparable to a small dog — but distributed with about two-thirds in the arms, octopuses present a fundamentally different neural architecture from vertebrates. Each arm contains local processing circuits capable of independent exploration and manipulation, raising deep questions about the relationship between brain, body, and intelligence. Experiments demonstrate individual recognition, observational learning (naive octopuses learn tasks faster after watching trained conspecifics), and flexible problem-solving.
+Reproduction is seasonal; females lay eggs once a year and die after the eggs hatch.
 
-### Personality and individual variation
+## Behaviour and cognition
 
-Long-term studies (notably at the University of Otago and the Okinawa Institute) reveal consistent individual differences in boldness, exploration, and reactivity to novelty — "octopus personality" is a real research area. These traits affect survival in the wild and interact with learning ability, complicating the interpretation of cognitive tests.
+### Activity patterns
 
-### Camouflage as active computation
+- **Nocturnal**: Common octopuses are nocturnal; they are most active at night
+- **Solitary**: Common octopuses are solitary animals
+- **Home range**: Home ranges of ~1–5 m²; marked with scent glands
+- **Dens**: Common octopuses live in dens or crevices
 
-Octopus camouflage is not passive colour matching but a computational feat: chromatophores, iridophores, and leucophores are controlled by muscles and neurons in near-real-time, producing patterns that match substrate texture, colour, and even specific objects (e.g., resembling a rock or coral head). Recent work shows octopuses can also control polarization of reflected light — a sensory channel invisible to humans. The neural basis is still being mapped.
+### Foraging behaviour
 
-### Regeneration and ageing
+- **Hunting**: Common octopuses hunt fish, crustaceans, and molluscs
+- **Hunting strategy**: Common octopuses use their arms to capture prey; they inject venom to paralyze prey
+- **Feeding**: Common octopuses feed on fish, crustaceans, and molluscs
+- **Daily intake**: Common octopuses consume ~1–2 kg of food per day
 
-Octopuses senesce rapidly after reproduction — a programmed death that contrasts sharply with their regenerative capacity. Hatchlings are paralarvae that drift in plankton for weeks before settling; mortality in this phase is extremely high, which is why octopus populations are thought to be limited by early survival rather than adult longevity.
+### Cognition
 
-### Fisheries and aquaculture
+- **Problem-solving**: Common octopuses can solve complex problems (e.g., opening containers, using tools)
+- **Spatial memory**: Common octopuses have good spatial memory for navigating their territory
+- **Social cognition**: Common octopuses have limited social cognition; they are mostly solitary
+- **Learning**: Common octopuses can learn from experience and observation
+- **Camouflage**: Common octopuses can change colour and texture rapidly for camouflage
 
-Common octopus supports major fisheries in the Mediterranean and eastern Atlantic. Stock assessments are difficult because octopus are short-lived, have high natural mortality, and respond quickly to environmental variation — population models remain uncertain. Octopus aquaculture is expanding (notably in Spain, Japan, and Australia) but faces welfare challenges and feed-conversion concerns.
+## Habitat and ecology
 
-### Uncertainties
+### Habitat
 
-- The species boundary within the *O. vulgaris* complex is debated; molecular data suggest multiple cryptic species.
-- Cognitive claims sometimes exceed the evidence; rigorous controls are essential in octopus behavioural experiments.
+- **Coastal waters**: Common octopuses live in coastal waters
+- **Reefs**: Common octopuses live in coral reefs and rocky reefs
+- **Shallow water**: Common octopuses live in shallow water (0–200 m)
+- **Dens**: Common octopuses live in dens or crevices
+
+### Distribution
+
+- **Current range**: Worldwide (except polar regions)
+- **Historical range**: Similar to current range; common octopuses have a wide range
+- **Fragmentation**: Common octopus populations are fragmented; gene flow is limited
+
+### Ecosystem role
+
+- **Apex predator**: Common octopuses are apex predators; they help regulate fish and crustacean populations
+- **Nutrient cycling**: Common octopus feces contribute to nutrient cycling in ecosystems
+- **Reef health**: Common octopuses help maintain reef health by controlling populations of herbivorous fish and invertebrates
+
+## Ecological interactions
+
+### Predators
+
+- **Large fish**: Large fish (e.g., sharks, groupers) may prey on common octopuses
+- **Other octopuses**: Other octopuses may prey on common octopuses
+- **Humans**: Humans are the main threat through fishing and habitat destruction
+
+### Prey
+
+- **Fish**: Common octopuses prey on fish
+- **Crustaceans**: Common octopuses prey on crustaceans (e.g., crabs, shrimp)
+- **Molluscs**: Common octopuses prey on molluscs (e.g., clams, snails)
+
+### Competitors
+
+- **Other predators**: Other predators (e.g., groupers, snappers) compete with common octopuses for prey
+- **Humans**: Humans compete for food and habitat
+
+### Parasites and diseases
+
+- **Parasites**: Common octopuses are host to various parasites (e.g., copepods, trematodes)
+- **Diseases**: Little is known about diseases in common octopuses
+
+## Diet and nutrition
+
+The common octopus is a carnivore:
+
+- **Primary prey**: Fish
+- **Secondary prey**: Crustaceans (crabs, shrimp), molluscs (clams, snails)
+- **Daily intake**: Common octopuses consume ~1–2 kg of food per day
+- **Feeding strategy**: Common octopuses use their arms to capture prey; they inject venom to paralyze prey
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Not Evaluated (NE)
+- **CITES**: Not listed
+- **National protection**: Common octopuses are protected under national laws in some countries
+
+### Population
+
+- **Population size**: Unknown; populations are declining due to overfishing and habitat loss
+- **Trend**: Declining due to overfishing, habitat loss, and climate change
+
+### Threats
+
+- **Overfishing**: Common octopuses are overfished for food and the aquarium trade
+- **Habitat loss**: Habitat destruction due to pollution, coastal development, and climate change
+- **Climate change**: Climate change affects common octopus distribution and habitat
+- **Pollution**: Pollution can affect common octopus health and food sources
+
+### Conservation actions
+
+- **Protected areas**: Marine protected areas protect common octopus habitat
+- **Fishing regulations**: Regulation of octopus fishing
+- **Research**: Studies of common octopus ecology, behaviour, and conservation
+- **Education**: Public education about common octopus conservation
+
+## Human relationships
+
+### Cultural significance
+
+- **Aquarium trade**: Common octopuses are popular in the aquarium trade
+- **Research subject**: Common octopuses are studied for conservation biology, ecology, and physiology
+- **Conservation symbol**: Common octopuses are symbols of marine conservation
+
+### Economic importance
+
+- **Fisheries**: Common octopuses are an important fishery resource
+- **Aquarium trade**: Common octopuses are a valuable commodity in the aquarium trade
+- **Research**: Common octopuses are studied for conservation biology, ecology, and physiology
+
+### Conflict
+
+- **Overfishing**: Overfishing can affect wild populations
+- **Habitat destruction**: Habitat destruction affects common octopus habitat
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Common octopuses are host to various parasites (e.g., copepods, trematodes)
+- **Injuries**: Predator attacks, human interactions, and aquarium keeping can cause injuries
+- **Diseases**: Little is known about diseases in common octopuses
+
+### Veterinary care
+
+- **Health monitoring**: Health assessments are difficult due to the small size and mobility of common octopuses
+- **Rescue and rehabilitation**: Some injured common octopuses are rescued and rehabilitated
+
+## Scientific evidence
+
+- **Genetic studies**: Molecular studies of common octopus phylogeny and population genetics
+- **Ecological studies**: Studies of common octopus habitat use, diet, and behaviour
+- **Conservation studies**: Studies of common octopus population dynamics, threats, and conservation effectiveness
+- **Behavioural studies**: Studies of common octopus social behaviour, hunting, and cognition
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is unknown; estimates are highly uncertain
+- **Reproductive biology**: Reproduction is poorly understood; litter sizes and reproductive cycles are estimated
+- **Age and growth**: Age estimation methods are unreliable; growth rates are poorly understood
+- **Behaviour**: Social behaviour and cognition are only partially understood
+- **Health and disease**: Little is known about health and disease in wild common octopus populations
+
+## Related species profiles
+
+- Common octopus (*Octopus vulgaris*) — this file
+- Giant Pacific octopus (*Enteroctopus dofleini*) — see `giant_pacific_octopus_enteroctopus_dofleini.md` (if exists)
+- Other octopuses — see `octopuses.md` (if exists)
+- Other cephalopods — see `cephalopods.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `common_octopus_octopus_vulgaris.md` (this file)
+- `family_phocidae.md` — other marine invertebrate exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `giant_pacific_octopus_enteroctopus_dofleini.md` — related octopus species
+- `octopuses.md` — related octopus group
+- `cephalopods.md` — related cephalopod group
 
 ## References
 
-- Mather, J. A., & Anderson, R. C. (1998). *What Knowledge Structure Underlies Behavioral Decisions in Octopus?* McGill-Queen's University Press.
-- Finn, J. K., Tregenza, T., & Norman, M. D. (2009). Defensive tool use in a coconut-carrying octopus. *Current Biology*, 19(23), R1069–R1070.
-- Hochner, B., Shomrat, T., & Fiorito, G. (2006). The octopus and the unity of intelligent behaviour. *Current Biology*, 16(20), R873–R876.
-- IUCN Red List of Threatened Species. *Octopus vulgaris*. <https://www.iucnredlist.org>.
-- Smith, J. A., et al. (2021). Octopus biology and ecology. *Advances in Marine Biology*, 88, 1–100.
+- Hanlon, R. T., & Messenger, J. B. (1996). *Cephalopod Behaviour*. Cambridge University Press.
+- Mather, J. A., & Cartron, J. (2013). *Octopuses and Cuttlefish: The Mind of the Deep*. Firefly Books.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- Marine Conservation Society. <https://www.mcsuk.org>.

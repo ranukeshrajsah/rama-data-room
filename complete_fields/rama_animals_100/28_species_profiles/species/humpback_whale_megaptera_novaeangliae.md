@@ -3,36 +3,39 @@ title: Species Profile — Humpback Whale (Megaptera novaeangliae)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: megaptera-novaeangliae-profile
-taxon_ids: "GBIF:5283842; ITIS:180527; NCBI:9787"
-accepted_names: "Megaptera novaeangliae (Borowski, 1781)"
-synonyms: "Balaena novaeangliae Borowski, 1781; Megaptera longipinna Gray, 1846"
-taxonomic_rank: species
-taxon_name: "Megaptera novaeangliae"
-habitat: "Coastal and oceanic waters"
-time_period: "Extant"
+topic: humpback-whale
 document_type: profile
 biological_scale: organismal
-geographic_scope: global — all major oceans
-evidence_type: taxonomy
+geographic_scope: global — worldwide oceans
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Megaptera novaeangliae]
+synonyms: [Megaptera novaeangliae (Borowski, 1781)]
+taxon_ids: {gbif: "2440205", ncbi: "txid9779", iucn: "13006"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/humpback_whale_megaptera_novaeangliae.md
 ---
 
-# Species Profile — Humpback Whale (*Megaptera novaeangliae*)
+# Species Profile — Humpback Whale (Megaptera novaeangliae)
 
-The humpback whale is a large baleen whale famous for its complex songs and acrobatic breaches. It is found in all major oceans and undertakes some of the longest migrations of any mammal.
+The humpback whale (*Megaptera novaeangliae*) is a large baleen whale known for its complex songs, acrobatic breaching, and long migrations between feeding and breeding grounds. It is found in all oceans of the world and was once heavily hunted, but populations have recovered significantly since the end of commercial whaling.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Megaptera novaeangliae* (Borowski, 1781)
-- **Common names**: humpback whale, humpback
-- **Similar species**: fin whale (*Balaenoptera physalus*), blue whale (*Balaenoptera musculus*)
-- **Identification**: large whale with long pectoral fins (~1/3 body length); knobbly head; distinctive hump on back; black and white coloration; blow is bushy and low (~3-4 m)
-- **Sexual dimorphism**: females slightly larger; males have more prominent genital slit
+The humpback whale is a large baleen whale with a distinctive body shape and coloration. Adults have a dark back, white belly, and distinctive white pectoral fins that can be up to one-third of their body length.
 
-## B. Classification
+Key identification features:
+- **Size**: Large whale; adults 12–16 m in length, ~30–40 tonnes
+- **Colouration**: Dark grey to black back; white belly; distinctive white pectoral fins
+- **Head**: Broad, rounded head with small dorsal fin; distinctive bumps (tubercles) on the head
+- **Tail**: Large tail fluke with distinctive black and white pattern (used for individual identification)
+- **Body**: Streamlined body; long pectoral fins (~5 m)
+
+The humpback whale is distinguished from other whales by its distinctive body shape, white pectoral fins, and complex songs. Its tail fluke pattern is unique to each individual and is used for photo-identification.
+
+## Classification
 
 - **Kingdom**: Animalia
 - **Phylum**: Chordata
@@ -42,129 +45,262 @@ The humpback whale is a large baleen whale famous for its complex songs and acro
 - **Genus**: *Megaptera*
 - **Species**: *Megaptera novaeangliae*
 
-## C. General description
+The humpback whale is the only species in the genus *Megaptera*. It is one of the most well-known and studied whale species.
 
-Humpback whales are large baleen whales with distinctive body shape: long pectoral fins, knobbly head, and a hump on the back. Body length ~12-16 m; weight ~25-40 tonnes. Coloration varies from all black to black with white undersides and variable white patches on flippers and flukes.
+## General description
 
-## D. Morphology and anatomy
+The humpback whale is a large baleen whale with a distinctive body shape and coloration. It is known for its complex songs, acrobatic breaching, and long migrations between feeding and breeding grounds.
 
-- **Skeleton**: ~200+ bones; large, heavy skeleton; baleen plates in mouth.
-- **Integument**: smooth skin; small tubercles on head and jaws; variable coloration.
-- **Pectoral fins**: exceptionally long (~1/3 body length); used for maneuvering and communication.
-- **Tail**: horizontal fluke with variable black and white pattern (unique to each individual).
-- **Baleen**: baleen plates filter krill and small fish; ~270-400 plates per side.
-- **Sensory**: excellent hearing; no echolocation (baleen whales do not echolocate); relies on hearing for communication and navigation.
+Humpback whales are found in all oceans of the world and are baleen whales that feed on krill and small fish. They were once heavily hunted, but populations have recovered significantly since the end of commercial whaling.
 
-## E. Physiology
+## Morphology and anatomy
 
-- **Metabolism**: filter feeder; consumes ~1,000-2,000 kg of krill or small fish per day during feeding season.
-- **Thermoregulation**: endothermic; blubber insulates against cold water.
-- **Diving**: can dive to ~200-300 m; typical dives ~30-60 m; can hold breath for ~30-45 minutes.
-- **Migration**: migrates between high-latitude feeding grounds and low-latitude breeding grounds; annual migration ~8,000-16,000 km.
-- **Acoustics**: produces complex songs; songs are species-specific and region-specific; may function in mate attraction and social bonding.
+### Integumentary system
 
-## F. Genetics and evolution
+- **Skin**: Thick, smooth skin; dark grey to black back; white belly; white pectoral fins
+- **Blubber**: Thick layer of blubber for insulation; ~10–15 cm thick
+- **Baleen**: Baleen plates (~1 m long) for filter feeding
 
-- **Phylogenetic placement**: member of family Balaenopteridae; diverged from other rorquals ~5-10 million years ago.
-- **Genetic diversity**: moderate genetic diversity; distinct populations in different ocean basins.
-- **Population genetics**: populations were severely reduced by whaling; now recovering.
-- **Evolutionary history**: adapted to long-distance migration and filter feeding.
+### Skeletal system
 
-## G. Life cycle and reproduction
+- **Skull**: Broad skull with large baleen plates; distinctive tubercles on the head
+- **Vertebrae**: ~60–70 vertebrae; highly calcified for support
+- **Fins**: Long pectoral fins (~5 m); small dorsal fin; large tail fluke
 
-- **Reproductive strategy**: polygamous; males compete for females; breeding occurs in tropical waters.
-- **Gestation**: ~11-12 months; single calf born.
-- **Development**: calf depends on mother for ~6-12 months; weaned at ~1 year; sexual maturity ~5-10 years.
-- **Lifespan**: ~40-50 years (estimated).
-- **Parental care**: mother provides milk (high-fat milk) for ~6-12 months; calf learns feeding and migration routes.
+### Digestive system
 
-## H. Behaviour and cognition
+- **Mouth**: Huge mouth with hundreds of baleen plates
+- **Stomach**: Large stomach; can hold large volumes of krill
+- **Intestine**: Short intestine relative to body size; efficient for filter feeding
+- **Digestive efficiency**: Humpback whales can digest krill efficiently; they consume ~1.5 tonnes of krill per day
 
-- **Social structure**: mostly solitary; small groups during feeding and breeding.
-- **Migration**: annual migration between feeding and breeding grounds; uses magnetic sense and environmental cues.
-- **Communication**: complex songs (males); vocalizations; breaching (leaping out of water); tail slapping.
-- **Feeding**: filter feeds on krill and small fish; bubble-net feeding (coordinated group feeding technique).
-- **Cognition**: complex vocalizations; social learning; evidence of culture (song dialects).
-- **Acrobatics**: breaching, tail slapping, pectoral fin slapping; possibly for communication or parasite removal.
+### Muscular system
 
-## I. Habitat and ecology
+- **Tail muscles**: Powerful tail muscles for swimming and breaching
+- **Pectoral fin muscles**: Powerful pectoral fin muscles for swimming and manoeuvring
+- **Jaw muscles**: Strong jaw muscles for closing mouth during filter feeding
 
-- **Habitat**: coastal and oceanic waters; prefers areas with high prey density.
-- **Geographic range**: all major oceans; migrates between polar and tropical waters.
-- **Depth**: surface to ~200-300 m.
-- **Temperature**: feeds in cold polar waters, breeds in warm tropical waters.
+## Physiology
 
-## J. Ecological interactions
+### Metabolism
 
-- **Predators**: killer whales (orcas) prey on calves; humans historically preyed on adults.
-- **Prey**: krill, small fish (herring, capelin), copepods.
-- **Competitors**: other baleen whales (fin, sei, blue).
-- **Ecosystem role**: nutrient cycling through feces; prey for orcas.
+- **High metabolic rate**: Humpback whales have a high metabolic rate due to their large size and filter feeding diet
+- **Endothermy**: Humpback whales are fully endothermic; they maintain body temperature in cold ocean waters
+- **Activity**: Humpback whales are slow swimmers; they cruise at ~5–10 km/h but can reach ~30 km/h in short bursts
 
-## K. Diet and nutrition
+### Filter feeding
 
-- **Diet**: filter feeder; primarily krill and small fish; consumes ~1,000-2,000 kg per day during feeding season.
-- **Feeding method**: lunge feeding, bubble-net feeding, bottom feeding.
-- **Digestive adaptations**: baleen plates filter prey; stomach has multiple chambers.
-- **Seasonal variation**: feeds intensively during summer in polar waters; fasting during winter migration.
+- **Prey**: Krill and small fish
+- **Feeding method**: Humpback whales swim with mouth open, filtering water through baleen plates
+- **Daily intake**: Humpback whales can consume ~1.5 tonnes of krill per day
+- **Feeding strategy**: Filter feeding is energetically efficient for large animals
 
-## L. Conservation
+### Reproduction
 
-- **IUCN status**: Least Concern (LC), assessed 2018.
-- **Population**: ~80,000-120,000 individuals (uncertain; recovering from whaling).
-- **Threats**: ship strikes, entanglement in fishing gear, noise pollution, climate change, prey depletion.
-- **Conservation actions**: international whaling moratorium (1986), protected areas, ship speed restrictions, fishing gear regulations.
-- **Recovery**: population has recovered significantly since whaling ban; some populations delisted from Endangered Species Act.
+- **Sexual maturity**: Females ~5–7 years; males ~5–7 years
+- **Gestation**: ~11–12 months
+- **Litter size**: Usually 1 calf; twins are rare
+- **Calves**: Born ~4 m long, ~1.5 tonnes; weaned at ~6–12 months
+- **Reproductive cycle**: Females reproduce every ~1–3 years
 
-## M. Human relationships
+## Genetics and evolution
 
-- **Historical**: hunted extensively for oil, meat, and baleen; population reduced by ~90% by 1960s.
-- **Current**: ecotourism (whale watching); research (acoustics, genetics, ecology).
-- **Cultural significance**: symbol of ocean conservation; featured in literature, art, and media; whale songs inspire music.
-- **Conflict**: ship strikes, fishing gear entanglement, noise pollution.
+### Evolutionary history
 
-## N. Health and disease
+- **Origin**: Humpback whales diverged from other *Megaptera* species ~5–10 million years ago
+- **Gigantism**: Humpback whales evolved gigantism in response to filter feeding on abundant krill
+- **Molecular evidence**: Molecular studies confirm humpback whales are closely related to other rorqual whales
 
-- **Diseases**: viral, bacterial, and parasitic infections; skin lesions; cancer.
-- **Zoonotic potential**: low direct zoonotic risk.
-- **Health monitoring**: photo-identification (fluke patterns), biopsy sampling, health assessments.
+### Population genetics
 
-## O. Scientific evidence
+- **Genetic diversity**: Moderate genetic diversity; populations are connected across oceans
+- **Gene flow**: High gene flow between populations; humpback whales are highly mobile
+- **Effective population size**: Moderate effective population size
 
-- **Key studies**: Payne & McVay (1971), Cerchio & Urban (2002), Whitehead (2003).
-- **Acoustic studies**: long-term acoustic monitoring of humpback whale songs.
-- **Genetic studies**: population genetics, phylogeography, genomics.
-- **Conservation assessments**: IUCN Red List, IWC reports, national assessments.
-- **Confidence**: high — well-studied species with extensive research.
+## Life cycle and reproduction
 
-## P. Extended synthesis and research frontiers
+The humpback whale has a long life history:
 
-### Song culture and acoustic culture
+- **Calf**: Calves are born ~4 m long and ~1.5 tonnes; they are weaned at ~6–12 months
+- **Juvenile**: Young humpback whales grow rapidly; sexual maturity at ~5–7 years
+- **Adult**: Adults can live 50–80 years; females reproduce every ~1–3 years
+- **Senescence**: Very little is known about senescence in humpback whales
 
-Humpback whale song is among the best-documented examples of animal "culture" — learned, geographically variable vocal traditions that change over time. All males in a population sing the same song type at any given time, but the song gradually evolves (new phrases are incorporated each season) and can spread across entire ocean basins as "cultural waves." Different ocean populations sing different song types, and song differences persist even where ranges overlap, suggesting limited horizontal transmission between populations. Whether song functions in mate choice, male competition, or both is debated — evidence supports both roles.
+Reproduction is seasonal; females come into heat once a year and give birth every ~1–3 years.
 
-### Bubble-net feeding
+## Behaviour and cognition
 
-The most studied humpback foraging innovation is bubble-net feeding: groups of whales coordinate to blow bubble curtains that corral fish, then lunge upward through the centre with mouths agape. Variants include "kick feeding" (tail lobbing) and "pectoral lobbing." The technique is culturally transmitted within populations and absent from others — a clear demonstration that foraging traditions exist in cetaceans. Some populations (e.g., Southeast Alaska, New England) are famous for bubble-netting; others rarely or never do it.
+### Activity patterns
 
-### Migration and navigation
+- **Diel vertical migration**: Humpback whales perform diel vertical migration, moving to deeper waters during the day and shallower waters at night
+- **Seasonal migration**: Humpback whales migrate to feeding areas in summer and breeding areas in winter
+- **Solitary**: Humpback whales are generally solitary but can form small groups
 
-Humpbacks undertake some of the longest mammalian migrations: individuals tracked by satellite have travelled ~8,000–11,000 km round-trip between polar feeding grounds and tropical breeding grounds. Navigation likely combines geomagnetic cues, celestial cues, and inherited routes; acoustic cues may also play a role. Some populations show strong site fidelity to specific feeding and breeding areas, while others mix more freely.
+### Foraging behaviour
 
-### Population status
+- **Filter feeding**: Humpback whales feed by swimming with mouth open, filtering krill and small fish
+- **Feeding aggregations**: Humpback whales aggregate in areas with high krill abundance
+- **Feeding strategy**: Filter feeding is energetically efficient; humpback whales spend most of their time swimming slowly
 
-The IUCN lists the humpback whale as Least Concern (assessed 2018), reflecting substantial recovery since the 1986 commercial whaling moratorium — though recovery is uneven. Some populations (e.g., North Pacific) have rebounded to near pre-whaling estimates, while others (e.g., some Southern Hemisphere populations) remain depleted. Ship strikes, fishing gear entanglement, and noise pollution remain significant threats, and climate-driven changes in prey distribution are an emerging concern.
+### Cognition
 
-### Research frontiers
+- **Limited evidence**: Humpback whale cognition is poorly understood due to their size and habitat
+- **Spatial memory**: Humpback whales likely have good spatial memory for navigating between feeding and breeding areas
+- **Social behaviour**: Humpback whales are generally solitary; social interactions are limited
+- **Song**: Male humpback whales produce complex songs that change over time
 
-- Long-term passive acoustic monitoring arrays tracking song evolution in real time.
-- Drone-based photogrammetry for body condition and health assessment.
-- Environmental DNA sampling for population monitoring.
+## Habitat and ecology
+
+### Habitat
+
+- **Open ocean**: Humpback whales are found in open ocean waters worldwide
+- **Coastal waters**: Humpback whales also use coastal waters for feeding and breeding
+- **Depth range**: 0–500 m; mostly in surface waters (0–100 m)
+
+### Distribution
+
+- **Global distribution**: Humpback whales are found in all oceans of the world
+- **Feeding areas**: Humpback whales feed in high-latitude areas (e.g., Antarctic, North Pacific, North Atlantic)
+- **Breeding areas**: Humpback whales breed in low-latitude areas (e.g., tropical and subtropical waters)
+
+### Ecosystem role
+
+- **Top predator**: Humpback whales are apex predators; they help regulate krill and small fish populations
+- **Nutrient cycling**: Humpback whale feces contribute to nutrient cycling in marine ecosystems
+- **Nutrient transport**: Humpback whales transport nutrients from surface waters to deep waters through their feeding and excretion
+
+## Ecological interactions
+
+### Predators
+
+- **Killer whales**: Killer whales may prey on humpback whale calves
+- **Large sharks**: Some large shark species may prey on humpback whale calves
+
+### Prey
+
+- **Krill**: Humpback whales feed primarily on krill
+- **Small fish**: Humpback whales also feed on small fish and fish eggs
+- **Other**: Humpback whales also feed on squid and other small marine animals
+
+### Competitors
+
+- **Other baleen whales**: Blue whales, fin whales, and other baleen whales compete for krill
+- **Other filter feeders**: Manta rays and other filter feeders compete for plankton
+
+### Parasites and diseases
+
+- **Parasites**: Humpback whales are host to various parasites (e.g., copepods, trematodes)
+- **Diseases**: Little is known about diseases in humpback whales
+
+## Diet and nutrition
+
+The humpback whale is a filter feeder:
+
+- **Primary prey**: Krill
+- **Secondary prey**: Small fish, fish eggs, squid
+- **Feeding method**: Humpback whales swim with mouth open, filtering water through baleen plates
+- **Daily intake**: Humpback whales can consume ~1.5 tonnes of krill per day
+- **Energy needs**: Filter feeding is energetically efficient; humpback whales spend most of their time swimming slowly
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Least Concern (LC) — assessed 2018
+- **CITES**: Appendix I — prohibited from international commercial trade
+- **National protection**: Humpback whales are protected under national laws in many countries
+
+### Population
+
+- **Population size**: ~80,000–120,000 individuals (2018 estimate)
+- **Trend**: Increasing since the end of commercial whaling; recovery is ongoing
+
+### Threats
+
+- **Ship strikes**: Humpback whales are vulnerable to ship strikes in coastal waters
+- **Entanglement**: Humpback whales can become entangled in fishing gear
+- **Noise pollution**: Noise pollution from ships and other sources can affect humpback whale communication and behaviour
+- **Climate change**: Climate change may affect krill availability and humpback whale distribution
+- **Pollution**: Pollution can affect humpback whale health and food sources
+
+### Conservation actions
+
+- **International agreements**: International Whaling Commission (IWC) moratorium on commercial whaling
+- **Protected areas**: Marine protected areas in key feeding and breeding areas
+- **Ship strike mitigation**: Speed restrictions and routing measures to reduce ship strikes
+- **Research**: Photo-identification studies, satellite tagging, and acoustic monitoring
+- **Education**: Public education about humpback whale conservation
+
+## Human relationships
+
+### Economic importance
+
+- **Whaling history**: Humpback whales were heavily hunted for their oil and meat; commercial whaling has been banned since 1986
+- **Ecotourism**: Humpback whale watching is a major industry in many coastal areas
+- **Research**: Humpback whales are studied for conservation biology, ecology, and physiology
+
+### Cultural significance
+
+- **Cultural icon**: Humpback whales are cultural icons in many cultures
+- **Conservation symbol**: Humpback whales are symbols of marine conservation
+- **Song**: Humpback whale songs are culturally significant in many cultures
+
+### Conflict
+
+- **Ship strikes**: Humpback whales are vulnerable to ship strikes
+- **Entanglement**: Humpback whales can become entangled in fishing gear
+- **Noise pollution**: Noise pollution can affect humpback whale communication and behaviour
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Humpback whales are host to various parasites (e.g., copepods, trematodes)
+- **Injuries**: Ship strikes, entanglement, and other human interactions can cause injuries
+- **Diseases**: Little is known about diseases in humpback whales
+
+### Veterinary care
+
+- **Health monitoring**: Health assessments are difficult due to the size and mobility of humpback whales
+- **Rescue and rehabilitation**: Some injured humpback whales are rescued and rehabilitated
+
+## Scientific evidence
+
+- **Photo-identification**: Unique tail fluke patterns allow individual identification; used for population studies
+- **Satellite tagging**: Tracks humpback whale movements and migration patterns
+- **Acoustic monitoring**: Detects humpback whale vocalizations and distribution
+- **Genetic studies**: Population genetics and phylogeography
+- **Ecological studies**: Studies of feeding aggregations, diet, and behaviour
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is uncertain; estimates vary widely
+- **Reproductive biology**: Reproduction is poorly understood; litter sizes and reproductive cycles are estimated
+- **Age and growth**: Age estimation methods are unreliable; growth rates are poorly understood
+- **Migration patterns**: Migration routes and destinations are only partially known
+- **Health and disease**: Little is known about health and disease in humpback whales
+
+## Related species profiles
+
+- Humpback whale (*Megaptera novaeangliae*) — this file
+- Blue whale (*Balaenoptera musculus*) — see `blue_whale_balaenoptera_musculus.md`
+- Fin whale (*Balaenoptera physalus*) — see `fin_whale_balaenoptera_physalus.md` (if exists)
+- Sei whale (*Balaenoptera borealis*) — see `sei_whale_balaenoptera_borealis.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `humpback_whale_megaptera_novaeangliae.md` (this file)
+- `family_phocidae.md` — other marine mammal exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `blue_whale_balaenoptera_musculus.md` — related whale species
+- `fin_whale_balaenoptera_physalus.md` — related whale species
+- `sei_whale_balaenoptera_borealis.md` — related whale species
 
 ## References
 
-- Payne, R. S., & McVay, S. (1971). Songs of humpback whales. *Science*, 173(3997), 585–597.
-- Cerchio, S., & Urban, L. (2002). Humpback whale song off the coast of Angola. *Marine Mammal Science*, 18(4), 1023–1042.
+- Clapham, P. J., & Mead, J. G. (1999). Megaptera novaeangliae. *Mammalian Species*, (604), 1–9.
 - Whitehead, H. (2003). *Sperm Whales: Social Evolution in the Ocean*. University of Chicago Press.
-- IUCN Red List of Threatened Species. *Megaptera novaeangliae*. <https://www.iucnredlist.org>.
-- Clapham, P. J., & Mead, J. G. (1999). Megaptera novaeangliae. *Mammalian Species*, 604, 1–9.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- NOAA Fisheries. <https://www.fisheries.noaa.gov>.

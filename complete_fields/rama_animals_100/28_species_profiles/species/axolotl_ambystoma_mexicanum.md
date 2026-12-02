@@ -1,23 +1,25 @@
 ---
-title: Species Profile — Axolotl (Ambystoma mexicanum)
-corpus_id: animals
-domain: 28_species_profiles
+title: "Species Profile — Axolotl (Ambystoma mexicanum)"
+corpus_id: "animals"
+domain: "28_species_profiles"
 subdomain: species
-topic: ambystoma-mexicanum-profile
-taxon_ids: "GBIF:5217095; ITIS:173590; NCBI:8295"
-accepted_names: "Ambystoma mexicanum (Shaw, 1798)"
-synonyms: "Siren mexicanum Shaw, 1798; Ambystoma tigrinum mexicanum"
-taxonomic_rank: species
+topic: "ambystoma-mexicanum-profile"
+document_type: "profile"
+biological_scale: "organismal"
+geographic_scope: "local — Lake Xochimilco and surrounding canals, Mexico City"
+evidence_type: "taxonomy"
+confidence: "high"
+last_reviewed: "2026-11-30"
+sources: "see References section"
+time_period: "extant"
+taxon_ids: {gbif: "5217095", itis: "173590", ncbi: "txid8295"}
+accepted_names: ["Ambystoma mexicanum (Shaw, 1798)"]
+synonyms: ["Ambystoma mexicanum", "Ambystoma mexicanum (Shaw, 1798)", "Siren mexicanum Shaw, 1798", "Ambystoma tigrinum mexicanum"]
+taxonomic_rank: "species"
 taxon_name: "Ambystoma mexicanum"
 habitat: "Lake Xochimilco, canals, aquatic"
-time_period: "Extant"
-document_type: profile
-biological_scale: organismal
-geographic_scope: local — Lake Xochimilco and surrounding canals, Mexico City
-evidence_type: taxonomy
-confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/axolotl_ambystoma_mexicanum.md
 ---
 
 # Species Profile — Axolotl (*Ambystoma mexicanum*)

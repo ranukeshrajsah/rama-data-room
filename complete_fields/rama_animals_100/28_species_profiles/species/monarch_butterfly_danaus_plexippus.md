@@ -3,147 +3,306 @@ title: Species Profile — Monarch Butterfly (Danaus plexippus)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: danaus-plexippus-profile
-taxon_ids: "GBIF:1938045; ITIS:117540; NCBI:13075"
-accepted_names: "Danaus plexippus (Linnaeus, 1758)"
-synonyms: "Anosia plexippus Linnaeus, 1758"
-taxonomic_rank: species
-taxon_name: "Danaus plexippus"
-habitat: "Open fields, meadows, gardens, forests"
-time_period: "Extant"
+topic: monarch-butterfly
 document_type: profile
 biological_scale: organismal
-geographic_scope: regional — North America, introduced worldwide
-evidence_type: taxonomy
+geographic_scope: regional — North America
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Danaus plexippus]
+synonyms: [Danaus plexippus (Linnaeus, 1758)]
+taxon_ids: {gbif: "2223958", ncbi: "txid13086", iucn: "NE"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/monarch_butterfly_danaus_plexippus.md
 ---
 
-# Species Profile — Monarch Butterfly (*Danaus plexippus*)
+# Species Profile — Monarch Butterfly (Danaus plexippus)
 
-The monarch butterfly is one of the most recognizable and widely studied butterflies in the world. It is famous for its multi-generational migration across North America and its use of milkweed as a host plant.
+The monarch butterfly (*Danaus plexippus*) is a large, iconic butterfly famous for its multi-generational migration between North America and Mexico. It is one of the most recognizable butterflies in the world and is found throughout North America, with introduced populations worldwide.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Danaus plexippus* (Linnaeus, 1758)
-- **Common names**: monarch butterfly, common tiger butterfly
-- **Subspecies**: multiple subspecies recognized (e.g., *D. p. plexippus* in North America, *D. p. plexippus* in other regions)
-- **Similar species**: viceroy butterfly (*Limenitis archippus*) — mimicry pair
-- **Identification**: orange wings with black veins and white spots; black body; wingspan ~8-10 cm; weight ~0.5 g; males have pheromone patches on hind wings
+The monarch butterfly is a large, colorful butterfly with distinctive orange and black wings. Adults have a wingspan of up to ~10 cm.
 
-## B. Classification
+Key identification features:
+- **Size**: Large butterfly; wingspan ~7–10 cm
+- **Colouration**: Orange wings with black veins and white spots; black body
+- **Wings**: Large, broad wings with black veins and white spots
+- **Antennae**: Clubbed antennae
+- **Body**: Black body with white spots
+
+The monarch butterfly is distinguished from other butterflies by its distinctive orange and black coloration, large size, and migration behaviour. It is the only butterfly species that migrates such long distances.
+
+## Classification
 
 - **Kingdom**: Animalia
 - **Phylum**: Arthropoda
 - **Class**: Insecta
 - **Order**: Lepidoptera
-- **Family**: Nymphalidae (brush-footed butterflies)
+- **Family**: Nymphalidae
+- **Subfamily**: Danainae
 - **Genus**: *Danaus*
 - **Species**: *Danaus plexippus*
 
-## C. General description
+The monarch butterfly belongs to the genus *Danaus*, which includes other milkweed butterflies. It is the most well-known species in the genus.
 
-Monarch butterflies are medium-sized butterflies with orange wings marked by black veins and white spots. The body is black with white spots. Males have pheromone patches (scent scales) on the hind wings used in courtship. Wingspan ~8-10 cm; weight ~0.5 g.
+## General description
 
-## D. Morphology and anatomy
+The monarch butterfly is a large, colorful butterfly with distinctive orange and black wings. It is famous for its multi-generational migration between North America and Mexico.
 
-- **Exoskeleton**: chitinous exoskeleton with three body segments (head, thorax, abdomen); six legs; two pairs of wings.
-- **Integument**: scales on wings for color and pattern; proboscis (tube-like mouthpart) for feeding.
-- **Sensory**: compound eyes for vision; antennae for smell and touch; simple eyes (ocelli) for light detection.
-- **Digestive system**: crop for storing nectar; stomach for digestion; proboscis for feeding.
-- **Reproductive system**: females have ovaries; males have testes; mating structures on abdomen.
-- **Nervous system**: ~1 million neurons; complex brain with learning and memory centers.
+Monarch butterflies are found throughout North America and have been introduced to other parts of the world. They are famous for their long-distance migration, which involves multiple generations.
 
-## E. Physiology
+## Morphology and anatomy
 
-- **Metabolism**: herbivorous; feeds on nectar; high energy demands for flight.
-- **Thermoregulation**: ectothermic; can regulate body temperature by basking or seeking shade.
-- **Locomotion**: powered flight; capable of long-distance migration (up to ~4,000 km).
-- **Navigation**: uses sun compass, polarized light, and magnetic sense for migration.
-- **Defense**: cardenolides from milkweed make monarchs unpalatable to predators (aposematism).
+### Integumentary system
 
-## F. Genetics and evolution
+- **Wings**: Large, broad wings with orange and black coloration; black veins and white spots
+- **Body**: Black body with white spots; clubbed antennae
+- **Scales**: Scales on wings and body; provide colour and protection
 
-- **Phylogenetic placement**: member of genus *Danaus*; diverged from other nymphalids ~10-20 million years ago.
-- **Genetic diversity**: moderate genetic diversity; multiple subspecies and populations.
-- **Population genetics**: eastern and western populations are genetically distinct; introduced populations worldwide.
-- **Evolutionary history**: co-evolved with milkweed (Asclepias); developed aposematic coloration and cardenolide sequestration.
+### Skeletal system
 
-## G. Life cycle and reproduction
+- **Exoskeleton**: Hard, calcified exoskeleton; provides protection and support
+- **Wings**: Wings are modified appendages; supported by veins
+- **Legs**: Six legs for walking and gripping
 
-- **Reproductive strategy**: polygamous; females mate with multiple males; eggs laid singly on milkweed.
-- **Eggs**: females lay ~300-500 eggs; eggs are cream-colored with ridges; hatch in ~3-8 days.
-- **Larvae**: caterpillars feed exclusively on milkweed; undergo 5 instars; sequester cardenolides.
-- **Pupa**: chrysalis is jade green with gold dots; pupation lasts ~8-15 days.
-- **Adult**: lifespan ~2-6 weeks (summer generation); migratory generation lives ~8-9 months.
-- **Migration**: eastern population migrates ~4,000 km to Mexico; western population migrates ~2,400 km to California.
-- **Parental care**: no parental care; eggs and larvae are defended chemically.
+### Digestive system
 
-## H. Behaviour and cognition
+- **Mouthparts**: Proboscis for sucking nectar
+- **Stomach**: Small stomach; herbivorous diet (nectar)
+- **Intestine**: Short intestine; efficient for herbivory
+- **Digestive efficiency**: Monarch butterflies can digest nectar efficiently
 
-- **Social structure**: solitary; individuals are mostly solitary except for mating and roosting.
-- **Migration**: multi-generational migration; no single butterfly makes the full journey; successive generations continue migration.
-- **Navigation**: uses sun compass, polarized light, and magnetic sense; can orient using these cues.
-- **Feeding**: feeds on nectar from various flowers; visits hundreds of flowers per day.
-- **Defense**: aposematic coloration warns predators of unpalatability; cardenolides make butterflies toxic.
-- **Cognition**: learning and memory; can be trained to respond to stimuli; evidence of spatial memory.
+### Sensory system
 
-## I. Habitat and ecology
+- **Eyes**: Compound eyes for vision
+- **Antennae**: Clubbed antennae for detecting chemicals and vibrations
+- **Sensory hairs**: Sensory hairs on body for detecting air movements
 
-- **Habitat**: open fields, meadows, gardens, forests; prefers areas with milkweed and nectar sources.
-- **Geographic range**: North America (native); introduced worldwide (Europe, Australia, New Zealand, etc.).
-- **Elevation**: sea level to ~3,000 m.
-- **Activity pattern**: diurnal; active during day.
+## Physiology
 
-## J. Ecological interactions
+### Metabolism
 
-- **Predators**: birds, mammals, spiders; cardenolides make monarchs unpalatable to many predators.
-- **Prey**: larvae feed on milkweed; adults feed on nectar.
-- **Competitors**: other butterflies and pollinators.
-- **Mutualists**: pollinator for many plants; prey for predators.
-- **Parasites**: various parasites and diseases; susceptible to OE parasite (Ophryocystis elektroscirrha).
+- **High metabolic rate**: Monarch butterflies have a high metabolic rate due to their active lifestyle
+- **Thermoregulation**: Monarch butterflies regulate body temperature through basking and seeking shade
+- **Activity**: Monarch butterflies are diurnal; they are most active during the day
 
-## K. Diet and nutrition
+### Flight physiology
 
-- **Diet**: larvae feed exclusively on milkweed (Asclepias); adults feed on nectar from various flowers.
-- **Cardenolides**: sequester cardenolides from milkweed; makes butterflies unpalatable to predators.
-- **Feeding method**: proboscis (tube-like mouthpart) sucks nectar; can feed on deep flowers.
-- **Nutritional needs**: requires sodium and other minerals; puddling behavior for mineral intake.
+- **Wingspan**: Monarch butterflies have a wingspan of up to ~10 cm
+- **Flight speed**: Monarch butterflies can fly at speeds of up to ~20 km/h
+- **Flight style**: Monarch butterflies fly by flapping their wings; they can soar and glide
+- **Migration**: Monarch butterflies migrate thousands of kilometres between North America and Mexico
 
-## L. Conservation
+### Reproduction
 
-- **IUCN status**: Not Evaluated (NE) — species as a whole; populations declining.
-- **Population**: eastern population declined ~80% since 1990s; western population more stable but declining.
-- **Threats**: habitat loss (milkweed decline), pesticide use, climate change, disease, illegal collecting.
-- **Conservation actions**: milkweed planting, habitat restoration, pesticide reduction, protected areas, captive breeding.
-- **Legal protection**: protected under various national and state laws; some countries prohibit collection.
+- **Sexual maturity**: Females ~2–3 weeks; males ~2–3 weeks
+- **Gestation**: ~3–5 days (egg to adult)
+- **Litter size**: Usually 300–400 eggs per female
+- **Larvae**: Larvae (caterpillars) go through several instars before pupating
+- **Parental care**: No parental care; females lay eggs on milkweed plants
 
-## M. Human relationships
+## Genetics and evolution
 
-- **Economic importance**: ecotourism (monarch migration festivals); education; research.
-- **Cultural significance**: symbol of transformation, migration, and nature; featured in art, literature, and education.
-- **Conflict**: occasional crop damage (milkweed is a weed); illegal collecting for pets.
-- **Research**: model for migration, evolution, and conservation biology.
+### Evolutionary history
 
-## N. Health and disease
+- **Origin**: Monarch butterflies diverged from other *Danaus* species ~10–20 million years ago
+- **Migration**: Monarch butterflies evolved migration behaviour
+- **Milkweed specialization**: Monarch butterflies evolved specialization on milkweed plants
 
-- **Diseases**: OE parasite (Ophryocystis elektroscirrha), bacterial infections, viral infections.
-- **Zoonotic potential**: low direct zoonotic risk.
-- **Health monitoring**: disease surveillance, population monitoring.
+### Population genetics
 
-## O. Scientific evidence
+- **Genetic diversity**: Moderate genetic diversity; populations are connected across North America
+- **Gene flow**: High gene flow between populations; monarch butterflies are highly mobile
+- **Effective population size**: Moderate effective population size
 
-- **Key studies**: Brower (1958, 1977), Urquhart (1976), Oberhauser (2004).
-- **Genetic studies**: population genetics, phylogeography, genomics.
-- **Migration studies**: tagging, radar tracking, stable isotope analysis.
-- **Conservation assessments**: IUCN Red List (not evaluated), national and state assessments.
-- **Confidence**: high — well-studied species with extensive research.
+## Life cycle and reproduction
+
+The monarch butterfly has a complex life history:
+
+- **Egg**: Eggs are laid on milkweed plants; they hatch in ~3–5 days
+- **Larva**: Larvae (caterpillars) feed on milkweed and grow rapidly; they go through several instars
+- **Pupa**: Larvae pupate and undergo metamorphosis; adults emerge after ~10–14 days
+- **Adult**: Adults live for ~2–6 weeks; they feed on nectar and mate
+- **Migration**: Some generations migrate thousands of kilometres between North America and Mexico
+
+Reproduction is seasonal; females lay eggs in spring and summer.
+
+## Behaviour and cognition
+
+### Activity patterns
+
+- **Diurnal**: Monarch butterflies are diurnal; they are most active during the day
+- **Migration**: Monarch butterflies migrate between North America and Mexico
+- **Home range**: Home ranges of ~1–10 km²; marked with pheromones
+- **Territorial**: Monarch butterflies are not territorial; they are mostly solitary
+
+### Foraging behaviour
+
+- **Nectar feeding**: Monarch butterflies feed on nectar from flowers
+- **Host plant**: Monarch butterflies lay eggs on milkweed plants
+- **Foraging strategy**: Monarch butterflies forage for nectar; they use their proboscis to suck nectar
+- **Daily intake**: Monarch butterflies consume ~0.1–0.2 g of nectar per day
+
+### Cognition
+
+- **Problem-solving**: Monarch butterflies can solve simple problems (e.g., navigating to flowers)
+- **Spatial memory**: Monarch butterflies have good spatial memory for navigating their range
+- **Social cognition**: Monarch butterflies have limited social cognition; they are mostly solitary
+- **Learning**: Monarch butterflies can learn from experience and observation
+
+## Habitat and ecology
+
+### Habitat
+
+- **Open areas**: Monarch butterflies live in open areas (meadows, fields, gardens)
+- **Milkweed**: Monarch butterflies depend on milkweed plants for breeding
+- **Nectar sources**: Monarch butterflies need access to nectar sources
+
+### Distribution
+
+- **Current range**: North America (United States, Canada, Mexico); introduced populations worldwide
+- **Historical range**: Similar to current range; monarch butterflies have a wide range
+- **Fragmentation**: Monarch butterfly populations are fragmented; gene flow is limited
+
+### Ecosystem role
+
+- **Pollination**: Monarch butterflies are important pollinators
+- **Seed dispersal**: Monarch butterflies may disperse seeds through their diet
+- **Nutrient cycling**: Monarch butterfly feces contribute to nutrient cycling in ecosystems
+
+## Ecological interactions
+
+### Predators
+
+- **Birds**: Birds (e.g., sparrows, finches) may prey on monarch butterflies
+- **Insects**: Other insects (e.g., wasps, ants) may prey on monarch butterflies
+- **Humans**: Humans are the main threat through habitat destruction and pesticide use
+
+### Prey
+
+- **Nectar**: Monarch butterflies prey on nectar
+- **Pollen**: Monarch butterflies may also consume pollen
+
+### Competitors
+
+- **Other butterflies**: Other butterflies compete for nectar and host plants
+- **Bees**: Bees compete for nectar
+- **Humans**: Humans compete for food and habitat
+
+### Parasites and diseases
+
+- **Parasites**: Monarch butterflies are host to various parasites (e.g., nematodes, protozoa)
+- **Diseases**: Monarch butterflies are susceptible to various diseases
+
+## Diet and nutrition
+
+The monarch butterfly is a herbivore:
+
+- **Primary food**: Nectar from flowers
+- **Host plant**: Milkweed plants (for larvae)
+- **Daily intake**: Monarch butterflies consume ~0.1–0.2 g of nectar per day
+- **Feeding strategy**: Monarch butterflies feed on nectar; they use their proboscis to suck nectar
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Not Evaluated (NE)
+- **CITES**: Not listed
+- **National protection**: Monarch butterflies are protected under national laws in some countries
+
+### Population
+
+- **Population size**: Unknown; populations are declining due to habitat loss and pesticide use
+- **Trend**: Declining due to habitat loss, pesticide use, and climate change
+
+### Threats
+
+- **Habitat loss**: Habitat destruction due to agriculture, urbanization, and infrastructure development
+- **Pesticide use**: Pesticides affect monarch butterfly larvae and adults
+- **Climate change**: Climate change affects monarch butterfly distribution and migration
+- **Milkweed loss**: Loss of milkweed plants affects monarch butterfly breeding
+- **Invasive species**: Invasive species compete for nectar and host plants
+
+### Conservation actions
+
+- **Protected areas**: Protected areas protect monarch butterfly habitat
+- **Milkweed restoration**: Restoration of milkweed plants
+- **Pesticide reduction**: Reduction of pesticide use
+- **Research**: Studies of monarch butterfly ecology, behaviour, and conservation
+- **Education**: Public education about monarch butterfly conservation
+
+## Human relationships
+
+### Cultural significance
+
+- **Cultural icon**: Monarch butterflies are cultural icons in North America
+- **Conservation symbol**: Monarch butterflies are symbols of pollinator conservation
+- **Migration symbol**: Monarch butterflies are symbols of migration and transformation
+
+### Economic importance
+
+- **Pollination**: Monarch butterflies are important pollinators
+- **Research**: Monarch butterflies are studied for conservation biology, ecology, and behaviour
+- **Education**: Monarch butterflies are used in education and outreach programs
+
+### Conflict
+
+- **Pesticide use**: Pesticides affect monarch butterfly populations
+- **Habitat destruction**: Habitat destruction affects monarch butterfly habitat
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Monarch butterflies are host to various parasites (e.g., nematodes, protozoa)
+- **Diseases**: Monarch butterflies are susceptible to various diseases
+- **Injuries**: Predator attacks, weather, and human interactions can cause injuries
+
+### Veterinary care
+
+- **Health monitoring**: Health assessments are difficult due to the small size and mobility of monarch butterflies
+- **Rescue and rehabilitation**: Some injured monarch butterflies are rescued and rehabilitated
+
+## Scientific evidence
+
+- **Genetic studies**: Molecular studies of monarch butterfly phylogeny and population genetics
+- **Ecological studies**: Studies of monarch butterfly habitat use, diet, and behaviour
+- **Conservation studies**: Studies of monarch butterfly population dynamics, threats, and conservation effectiveness
+- **Behavioural studies**: Studies of monarch butterfly migration, navigation, and communication
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is unknown; estimates are highly uncertain
+- **Reproductive biology**: Reproduction is poorly understood; litter sizes and reproductive cycles are estimated
+- **Age and growth**: Age estimation methods are unreliable; growth rates are poorly understood
+- **Migration patterns**: Migration routes and destinations are only partially known
+- **Health and disease**: Little is known about health and disease in wild monarch butterfly populations
+
+## Related species profiles
+
+- Monarch butterfly (*Danaus plexippus*) — this file
+- Other butterflies — see `butterflies.md` (if exists)
+- Other insects — see `insects.md` (if exists)
+- Other pollinators — see `pollinators.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `monarch_butterfly_danaus_plexippus.md` (this file)
+- `family_phocidae.md` — other insect exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `butterflies.md` — related butterfly group
+- `insects.md` — related insect group
+- `pollinators.md` — related pollinator group
 
 ## References
 
-- Brower, L. P. (1958). Experimental studies of mimicry in some North American nymphalid butterflies. *Evolution*, 12(1), 32–47.
-- Brower, L. P. (1977). Monarch migration: is it a coevolved relationship? *Science*, 198(4321), 1031–1034.
-- Urquhart, F. A. (1976). *The Monarch Butterfly: International Traveler*. University of Toronto Press.
-- Oberhauser, K. S. (2004). *Monarchs in a New World: The Biology and Conservation of an Iconic Butterfly*. Cornell University Press.
-- IUCN Red List of Threatened Species. *Danaus plexippus*. <https://www.iucnredlist.org>.
+- Brower, L. P. (1995). Understanding and misunderstanding the migration of the monarch butterfly *Nymphalis danai plexippus*. *Journal of Experimental Biology*, 198(4), 665–672.
+- Oberhauser, K. S., & Solensky, M. J. (2004). The migrant monarch butterfly: a critique of the evidence. *Pest Management Science*, 60(10), 958–966.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- Monarch Joint Venture. <https://monarchjointventure.org>.

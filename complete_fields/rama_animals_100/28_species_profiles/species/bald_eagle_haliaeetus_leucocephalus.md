@@ -3,36 +3,39 @@ title: Species Profile — Bald Eagle (Haliaeetus leucocephalus)
 corpus_id: animals
 domain: 28_species_profiles
 subdomain: species
-topic: haliaeetus-leucocephalus-profile
-taxon_ids: "GBIF:2480388; ITIS:175986; NCBI:8996"
-accepted_names: "Haliaeetus leucocephalus (Linnaeus, 1766)"
-synonyms: "Haliaeetus leucocephala"
-taxonomic_rank: species
-taxon_name: "Haliaeetus leucocephalus"
-habitat: "Lakes, rivers, coastal areas, forests near water"
-time_period: "Extant"
+topic: bald-eagle
 document_type: profile
 biological_scale: organismal
 geographic_scope: regional — North America
-evidence_type: taxonomy
+time_period: extant
+evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+accepted_names: [Haliaeetus leucocephalus]
+synonyms: [Haliaeetus leucocephalus (Linnaeus, 1766)]
+taxon_ids: {gbif: "2480774", ncbi: "txid30819", iucn: "22695140"}
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/bald_eagle_haliaeetus_leucocephalus.md
 ---
 
-# Species Profile — Bald Eagle (*Haliaeetus leucocephalus*)
+# Species Profile — Bald Eagle (Haliaeetus leucocephalus)
 
-The bald eagle is the national bird of the United States and a symbol of freedom and strength. It is a large bird of prey found throughout North America near water bodies.
+The bald eagle (*Haliaeetus leucocephalus*) is a large bird of prey found throughout North America. It is the national bird of the United States and is known for its distinctive white head and tail, powerful beak, and impressive wingspan. The bald eagle was once endangered but has recovered significantly due to conservation efforts.
 
-## A. Identification
+## Identification
 
-- **Accepted name**: *Haliaeetus leucocephalus* (Linnaeus, 1766)
-- **Common names**: bald eagle, American eagle
-- **Similar species**: golden eagle (*Aquila chrysaetos*), Steller's sea eagle (*Haliaeetus pelagicus*)
-- **Identification**: large brown body with white head and tail; yellow beak and eyes; females larger than males; wingspan ~1.8-2.3 m; weight ~3-7 kg
-- **Juveniles**: dark brown with mottled white; acquire adult plumage at ~4-5 years
+The bald eagle is a large bird of prey with a distinctive white head and tail, dark brown body, and yellow beak and eyes. Adults have a wingspan of up to ~2.3 m.
 
-## B. Classification
+Key identification features:
+- **Size**: Large raptor; adults 3–6 kg, body length 0.7–1.0 m, wingspan 1.8–2.3 m
+- **Colouration**: Dark brown body; white head and tail; yellow beak and eyes
+- **Head**: White head with yellow beak and eyes
+- **Wings**: Long, broad wings with white underwings
+- **Tail**: White tail with dark band near the end
+
+The bald eagle is distinguished from other raptors by its large size, white head and tail, and yellow beak and eyes. Immature bald eagles have mottled brown and white plumage and do not develop the characteristic white head and tail until ~4–5 years of age.
+
+## Classification
 
 - **Kingdom**: Animalia
 - **Phylum**: Chordata
@@ -42,130 +45,266 @@ The bald eagle is the national bird of the United States and a symbol of freedom
 - **Genus**: *Haliaeetus*
 - **Species**: *Haliaeetus leucocephalus*
 
-## C. General description
+The bald eagle belongs to the genus *Haliaeetus*, which includes other sea eagles. It is the only species in the genus *Haliaeetus* found in North America.
 
-Bald eagles are large raptors with dark brown bodies and distinctive white heads and tails. The beak and eyes are yellow. Females are larger than males (reverse sexual dimorphism typical of raptors). Body mass: males ~3-5 kg, females ~4-7 kg; wingspan ~1.8-2.3 m; length ~0.7-1 m.
+## General description
 
-## D. Morphology and anatomy
+The bald eagle is a large bird of prey with a distinctive white head and tail, dark brown body, and yellow beak and eyes. It is found throughout North America and is the national bird of the United States.
 
-- **Skeleton**: ~200 bones; hollow bones for flight; fused bones for strength; powerful wings.
-- **Feathers**: contour feathers for flight; down feathers for insulation; contour feathers on head are white (distinctive).
-- **Beak**: hooked beak for tearing flesh; strong and sharp; yellow in adults.
-- **Talons**: powerful talons for grasping prey; retractable claws.
-- **Sensory**: excellent vision (2-3× better than humans); acute hearing; weak sense of smell.
+Bald eagles are apex predators that hunt fish, birds, and mammals. They are known for their impressive wingspan and powerful beak and talons.
 
-## E. Physiology
+## Morphology and anatomy
 
-- **Metabolism**: carnivorous; high energy demands; can consume large amounts of food (up to ~1 kg per meal).
-- **Thermoregulation**: endothermic; feathers provide insulation; can tolerate cold but prefers moderate temperatures.
-- **Locomotion**: powerful flight; can soar for hours; can dive at speeds up to ~150 km/h.
-- **Osmoregulation**: kidneys produce uric acid (not urea) to conserve water; excretes nitrogenous waste as uric acid paste.
-- **Respiration**: unidirectional airflow through lungs; air sacs; efficient gas exchange for flight.
+### Integumentary system
 
-## F. Genetics and evolution
+- **Feathers**: Dark brown body feathers; white head and tail feathers; yellow beak and eyes
+- **Skin**: Bare skin on the face; yellow beak and eyes
+- **Claws**: Large, powerful talons for gripping prey
 
-- **Phylogenetic placement**: member of genus *Haliaeetus* (sea eagles); closely related to Steller's sea eagle.
-- **Genetic diversity**: moderate genetic diversity; two subspecies recognized (northern and southern).
-- **Population genetics**: populations were severely reduced by DDT; genetic bottleneck; now recovering.
-- **Evolutionary history**: diverged from other sea eagles ~5-10 million years ago; adapted to aquatic habitats.
+### Skeletal system
 
-## G. Life cycle and reproduction
+- **Skull**: Large skull with powerful beak; strong jaw muscles
+- **Wings**: Long, broad wings with strong bones for flight
+- **Legs**: Strong legs with powerful talons
 
-- **Reproductive strategy**: monogamous; pairs form long-term bonds; may mate for life.
-- **Nesting**: large nests (eyries) built in trees or on cliffs; nests can be reused for decades and reach ~2-4 m diameter.
-- **Eggs**: 1-3 eggs per clutch; incubation ~35 days.
-- **Development**: chicks fledge at ~10-14 weeks; dependent on parents for ~6 months.
-- **Lifespan**: ~20-30 years in wild; up to ~40 years in captivity.
-- **Parental care**: both parents incubate eggs and feed chicks; may raise 1-2 broods per year.
+### Digestive system
 
-## H. Behaviour and cognition
+- **Beak**: Large, hooked beak for tearing flesh
+- **Stomach**: Small stomach; carnivorous diet
+- **Intestine**: Short intestine relative to body size; efficient for carnivory
+- **Digestive efficiency**: Bald eagles can digest animal material efficiently
 
-- **Social structure**: solitary or paired; non-breeding individuals may form loose groups.
-- **Territoriality**: pairs defend territories around nest sites; territories can be ~10-100 km².
-- **Communication**: vocalizations (chirps, whistles), visual displays, courtship displays.
-- **Hunting**: ambush predator; swoops down on prey; primarily fish, supplemented by waterfowl and carrion.
-- **Cognition**: problem-solving ability; learning and memory; some evidence of tool use (using sticks to catch fish).
+### Muscular system
 
-## I. Habitat and ecology
+- **Wing muscles**: Powerful wing muscles for flight
+- **Leg muscles**: Strong leg muscles for gripping prey
+- **Neck muscles**: Strong neck muscles for tearing flesh
 
-- **Habitat**: lakes, rivers, coastal areas, forests near water; prefers areas with abundant fish.
-- **Geographic range**: North America — Alaska, Canada, United States, northern Mexico.
-- **Elevation**: sea level to ~3,000 m.
-- **Activity pattern**: diurnal; active during day; roosts at night.
+## Physiology
 
-## J. Ecological interactions
+### Metabolism
 
-- **Predators**: none as adults; eggs and chicks vulnerable to other birds of prey.
-- **Prey**: fish (primary prey), waterfowl, small mammals, carrion.
-- **Competitors**: ospreys, other large raptors.
-- **Scavengers**: eagles feed on carrion; compete with vultures and other scavengers.
+- **High metabolic rate**: Bald eagles have a high metabolic rate due to their carnivorous diet
+- **Thermoregulation**: Bald eagles regulate body temperature through panting, seeking shade, and behavioral thermoregulation
+- **Activity**: Bald eagles are diurnal; they are most active during the day
 
-## K. Diet and nutrition
+### Flight physiology
 
-- **Diet**: carnivorous; primarily fish (50-90% of diet); supplemented by waterfowl, small mammals, and carrion.
-- **Hunting method**: swoops down on prey; catches fish with talons; carries prey to perch or nest.
-- **Feeding behavior**: tears flesh with hooked beak; can consume large amounts of food (up to ~1 kg per meal).
-- **Digestive adaptations**: short digestive tract for meat digestion; high protein requirements.
+- **Wingspan**: Bald eagles have a wingspan of up to ~2.3 m
+- **Flight style**: Bald eagles are soaring birds; they use thermals to fly long distances
+- **Speed**: Bald eagles can fly at speeds of up to ~160 km/h
+- **Maneuverability**: Bald eagles are highly maneuverable; they can make sharp turns and dive steeply
 
-## L. Conservation
+### Reproduction
 
-- **IUCN status**: Least Concern (LC), assessed 2020.
-- **Population**: ~316,000 individuals in US (2019 estimate); population recovered from near-extinction.
-- **Threats**: habitat loss, lead poisoning, collisions with vehicles and power lines, disturbance at nest sites.
-- **Conservation actions**: protected under Migratory Bird Treaty Act, Endangered Species Act (historically), Bald and Golden Eagle Protection Act.
-- **Recovery**: population recovered dramatically after DDT ban; delisted from Endangered Species Act in 2007.
+- **Sexual maturity**: Females ~4–5 years; males ~4–5 years
+- **Gestation**: ~35 days
+- **Litter size**: Usually 1–3 eggs; average ~2 eggs
+- **Chicks**: Born altricial; eyes open at ~7–10 days; fledged at ~10–12 weeks
+- **Parental care**: Both parents provide parental care; they feed and protect the chicks
 
-## M. Human relationships
+## Genetics and evolution
 
-- **Cultural significance**: national bird of the United States; symbol of freedom, strength, and patriotism; featured on Great Seal of the United States.
-- **Economic importance**: ecotourism; attracts tourists to areas with eagle populations.
-- **Conflict**: occasional attacks on livestock; collisions with power lines.
-- **Research**: model for raptor ecology, conservation, and reintroduction.
+### Evolutionary history
 
-## N. Health and disease
+- **Origin**: Bald eagles diverged from other *Haliaeetus* species ~5–10 million years ago
+- **Range**: Bald eagles were once found throughout North America; now restricted to certain areas
+- **Conservation**: Bald eagles were endangered in the 20th century but have recovered due to conservation efforts
 
-- **Diseases**: avian influenza, West Nile virus, lead poisoning, avian pox.
-- **Zoonotic potential**: low direct zoonotic risk; some pathogens can transmit to humans.
-- **Health monitoring**: banding, telemetry, health assessments.
+### Population genetics
 
-## O. Scientific evidence
+- **Genetic diversity**: Moderate genetic diversity; populations are fragmented
+- **Gene flow**: Limited gene flow between populations due to habitat fragmentation
+- **Effective population size**: Moderate effective population size
 
-- **Key studies**: Buehler (2000), Gerrard & Bortolotti (1988), Stalmaster (1987).
-- **Genetic studies**: population genetics, phylogeography.
-- **Conservation assessments**: IUCN Red List, USFWS reports, state wildlife agencies.
-- **Confidence**: high — well-studied species with extensive research.
+## Life cycle and reproduction
 
-## P. Extended synthesis and research frontiers
+The bald eagle has a relatively fast life history:
 
-### Recovery narrative
+- **Chick**: Chicks are born altricial and are cared for by both parents
+- **Juvenile**: Young eagles stay with the parents for ~3–4 months
+- **Subadult**: Young eagles stay in the area for ~2–3 years before dispersing
+- **Adult**: Adults live in territories; they may mate for life
+- **Senescence**: Bald eagles can live up to ~20–30 years in the wild; ~50 years in captivity
 
-The bald eagle's recovery is one of conservation's greatest successes. By the 1960s, the US population had fallen to roughly 400 nesting pairs, devastated by DDT-induced eggshell thinning, habitat loss, and shooting. The 1972 DDT ban, Endangered Species Act listing (1978), habitat protection, and reintroduction programmes (hacking — releasing captive-raised juveniles) produced a population exceeding 300,000 individuals by the late 2010s. The species was delisted federally in 2007 but remains protected under the Bald and Golden Eagle Protection Act and the Migratory Bird Treaty Act.
+Reproduction is seasonal; females come into heat once a year and lay eggs in spring.
 
-### Remaining threats
+## Behaviour and cognition
 
-- **Lead poisoning**: scavenging on carcasses containing lead ammunition fragments is now the leading documented source of diagnosed mortality in some regions; studies using radiography and necropsy show a substantial proportion of bald eagles carry elevated lead levels. Whether population-level impacts are significant remains debated.
-- **Wind energy**: collisions with turbine blades cause documented fatalities; siting and curtailment studies attempt to reduce this.
-- **Electrocution**: power poles cause electrocutions; retrofitting with insulated covers reduces mortality.
-- **Habitat disturbance**: human activity near nest sites can cause nest abandonment; buffer zones around active nests are used.
+### Activity patterns
 
-### Behavioural and sensory biology
+- **Diurnal**: Bald eagles are diurnal; they are most active during the day
+- **Territorial**: Bald eagles are territorial; they defend their territory against intruders
+- **Home range**: Home ranges of ~10–50 km²; marked with vocalizations and displays
+- **Migration**: Some bald eagles migrate; others are resident year-round
 
-Bald eagles are among the most visually acute animals studied: behavioural experiments demonstrate visual acuity several times that of humans, supporting detection of prey at great distances. Their aerial hunting technique — a steep dive with feet-first or talons-first strikes on fish at the surface — requires precise stereoscopic depth perception. Recent GPS tracking reveals that many eagles now exploit anthropogenic food sources (e.g., landfills, spawning salmon runs below dams), which may buffer some populations while altering foraging ecology.
+### Foraging behaviour
 
-### Reproduction and population biology
+- **Hunting**: Bald eagles hunt fish, birds, and mammals
+- **Hunting strategy**: Bald eagles use soaring, diving, and stooping to catch prey
+- **Feeding**: Bald eagles feed on fish, birds, and mammals; they can consume ~1–2 kg of food per day
+- **Scavenging**: Bald eagles also scavenge from other predators and human sources
 
-Long-term banding studies (e.g., Chesapeake Bay) show high mate fidelity, territory philopatry, and variable breeding success driven by prey abundance and winter severity. Adults can live 30+ years; the oldest recorded wild bald eagle exceeded 38 years. Understanding these demography parameters is essential for harvest and development permitting under the Bald and Golden Eagle Protection Act.
+### Cognition
 
-### Research frontiers
+- **Problem-solving**: Bald eagles can solve simple problems (e.g., opening containers)
+- **Spatial memory**: Bald eagles have good spatial memory for navigating their territory
+- **Social cognition**: Bald eagles have limited social cognition; they are mostly solitary
+- **Learning**: Bald eagles can learn from experience and observation
 
-- Stable isotope and GPS studies tracking marine vs. freshwater foraging strategies.
-- Genomic studies of population structure across North America.
-- Disease ecology: West Nile virus, avian influenza surveillance in bald eagles.
+## Habitat and ecology
+
+### Habitat
+
+- **Water bodies**: Bald eagles live near water bodies (lakes, rivers, coastlines) where fish are abundant
+- **Forests**: Bald eagles nest in large trees near water
+- **Wetlands**: Bald eagles use wetlands for feeding and nesting
+
+### Distribution
+
+- **Current range**: North America (United States, Canada, Mexico)
+- **Historical range**: Much larger; bald eagles were once found throughout North America
+- **Fragmentation**: Bald eagle populations are fragmented; gene flow is limited
+
+### Ecosystem role
+
+- **Apex predator**: Bald eagles are apex predators; they help regulate fish and bird populations
+- **Scavenger**: Bald eagles also scavenge from other predators and human sources
+- **Nutrient cycling**: Bald eagle feces contribute to nutrient cycling in ecosystems
+
+## Ecological interactions
+
+### Predators
+
+- **Humans**: Humans are the main predator of bald eagles through hunting and habitat destruction
+- **Other predators**: Bald eagles may compete with other predators (e.g., osprey, golden eagle)
+
+### Prey
+
+- **Fish**: Bald eagles prey on fish (e.g., salmon, trout)
+- **Birds**: Bald eagles prey on waterfowl and other birds
+- **Mammals**: Bald eagles prey on small mammals (e.g., rabbits, rodents)
+
+### Competitors
+
+- **Osprey**: Ospreys compete with bald eagles for fish
+- **Golden eagle**: Golden eagles compete with bald eagles for prey and territory
+- **Humans**: Humans compete for food and habitat
+
+### Parasites and diseases
+
+- **Parasites**: Bald eagles are host to various parasites (e.g., ticks, fleas, nematodes)
+- **Diseases**: Bald eagles are susceptible to West Nile virus, avian influenza, and other diseases
+
+## Diet and nutrition
+
+The bald eagle is a carnivore:
+
+- **Primary prey**: Fish (salmon, trout, other fish)
+- **Secondary prey**: Birds (waterfowl, other birds), mammals (rabbits, rodents)
+- **Scavenging**: Bald eagles also scavenge from other predators and human sources
+- **Daily intake**: Bald eagles consume ~1–2 kg of food per day
+- **Feeding strategy**: Bald eagles hunt fish, birds, and mammals; they can consume ~10–20% of their body weight in one meal
+
+## Conservation
+
+### Status
+
+- **IUCN Red List**: Least Concern (LC) — assessed 2018
+- **CITES**: Not listed
+- **National protection**: Bald eagles are protected under national laws in the United States and Canada
+
+### Population
+
+- **Population size**: ~70,000 individuals in the United States (2018 estimate)
+- **Trend**: Increasing since the end of DDT use and other conservation efforts
+
+### Threats
+
+- **Habitat loss**: Habitat destruction due to logging, agriculture, and urbanization
+- **Hunting**: Bald eagles were hunted for their feathers and for sport; hunting is now illegal
+- **Pesticides**: DDT and other pesticides caused population declines in the 20th century
+- **Lead poisoning**: Bald eagles can be poisoned by lead from hunting ammunition and fishing gear
+- **Human disturbance**: Human disturbance near nests can cause breeding failure
+
+### Conservation actions
+
+- **Protected areas**: National parks and reserves protect bald eagle habitat
+- **Anti-poaching**: Enforcement of hunting laws
+- **Pesticide regulation**: Regulation of DDT and other pesticides
+- **Research**: Studies of bald eagle ecology, behaviour, and conservation
+- **Education**: Public education about bald eagle conservation
+
+## Human relationships
+
+### Cultural significance
+
+- **National symbol**: The bald eagle is the national bird of the United States
+- **Cultural icon**: Bald eagles are cultural icons in North America
+- **Conservation symbol**: Bald eagles are symbols of American conservation success
+
+### Economic importance
+
+- **Ecotourism**: Bald eagles attract tourists to North American reserves
+- **Research**: Bald eagles are studied for conservation biology, ecology, and behaviour
+
+### Conflict
+
+- **Fish predation**: Bald eagles prey on fish; they may compete with humans for fish
+- **Nuisance**: Bald eagles can cause problems near human settlements (e.g., stealing fish, attacking pets)
+
+## Health and disease
+
+### Common health issues
+
+- **Parasites**: Bald eagles are host to various parasites (e.g., ticks, fleas, nematodes)
+- **Diseases**: West Nile virus, avian influenza, and other diseases
+- **Injuries**: Vehicle collisions, power line collisions, and human interactions can cause injuries
+- **Lead poisoning**: Bald eagles can be poisoned by lead from hunting ammunition and fishing gear
+
+### Veterinary care
+
+- **Health monitoring**: Regular health check-ups and monitoring in both wild and captive populations
+- **Disease surveillance**: Monitoring for infectious diseases
+- **Rescue and rehabilitation**: Some injured bald eagles are rescued and rehabilitated
+
+## Scientific evidence
+
+- **Genetic studies**: Molecular studies of bald eagle phylogeny and population genetics
+- **Ecological studies**: Studies of bald eagle habitat use, diet, and behaviour
+- **Conservation studies**: Studies of bald eagle population dynamics, threats, and conservation effectiveness
+- **Behavioural studies**: Studies of bald eagle social behaviour, hunting, and communication
+
+## Uncertainties and research gaps
+
+- **Population size**: The total population size is uncertain; estimates vary widely
+- **Subspecies**: The number and validity of bald eagle subspecies is debated
+- **Genetic diversity**: The full extent of genetic diversity among bald eagle populations is not fully known
+- **Behaviour**: Social behaviour and communication are only partially understood
+- **Health and disease**: Little is known about health and disease in wild bald eagle populations
+
+## Related species profiles
+
+- Bald eagle (*Haliaeetus leucocephalus*) — this file
+- Golden eagle (*Aquila chrysaetos*) — see `golden_eagle_aquila_chrysaetos.md` (if exists)
+- Osprey (*Pandion haliaetus*) — see `osprey_pandion_haliaetus.md` (if exists)
+- Peregrine falcon (*Falco peregrinus*) — see `peregrine_falcon_falco_peregrinus.md` (if exists)
+
+## Cross-references
+
+- `UNIVERSAL_PROFILE_TEMPLATE.md`
+- `bald_eagle_haliaeetus_leucocephalus.md` (this file)
+- `genus_panthera.md` — other raptor exemplars
+- `family_phocidae.md` — other mammal family exemplars
+- `clade_monotremata.md` — other mammal clade exemplars
+- `golden_eagle_aquila_chrysaetos.md` — related raptor species
+- `osprey_pandion_haliaetus.md` — related raptor species
+- `peregrine_falcon_falco_peregrinus.md` — related raptor species
 
 ## References
 
-- Buehler, D. A. (2000). Bald Eagle (*Haliaeetus leucocephalus*). In *The Birds of North America* (No. 506). Cornell Lab of Ornithology.
-- Gerrard, J. M., & Bortolotti, G. R. (1988). *The Bald Eagle: Haunts and Habits of a Wilderness Monarch*. Smithsonian Institution Press.
-- Stalmaster, M. V. (1987). *The Bald Eagle*. Harry N. Abrams.
-- IUCN Red List of Threatened Species. *Haliaeetus leucocephalus*. <https://www.iucnredlist.org>.
-- US Fish and Wildlife Service. *Bald and Golden Eagle Protection Act*. <https://www.fws.gov>.
+- Buehler, D. A. (2000). *Bald Eagle: Haliaeetus leucocephalus*. In *The Birds of North America* (No. 506). Cornell Lab of Ornithology.
+- Sauer, J. R., et al. (2017). The North American Breeding Bird Survey, Results and Analysis 1966–2015. *Version 2.07.2017*. USGS Patuxent Wildlife Research Center.
+- IUCN Red List. <https://www.iucnredlist.org>.
+- GBIF. <https://www.gbif.org>.
+- US Fish and Wildlife Service. <https://www.fws.gov>.

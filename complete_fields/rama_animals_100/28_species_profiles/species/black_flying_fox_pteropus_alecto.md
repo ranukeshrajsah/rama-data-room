@@ -1,23 +1,25 @@
 ---
-title: Species Profile — Black Flying Fox (Pteropus alecto)
-corpus_id: animals
-domain: 28_species_profiles
+title: "Species Profile — Black Flying Fox (Pteropus alecto)"
+corpus_id: "animals"
+domain: "28_species_profiles"
 subdomain: species
-topic: pteropus-alecto-profile
-taxon_ids: "GBIF:5218627; ITIS:552302; NCBI:9407"
-accepted_names: "Pteropus alecto (Temminck, 1837)"
-synonyms: "none widely accepted; name stable since Temminck (1837)"
-taxonomic_rank: species
+topic: "pteropus-alecto-profile"
+document_type: "profile"
+biological_scale: "organismal"
+geographic_scope: "regional — Australia, Papua New Guinea, Indonesia"
+evidence_type: "taxonomy"
+confidence: "high"
+last_reviewed: "2026-11-30"
+sources: "see References section"
+time_period: "extant"
+taxon_ids: {gbif: "5218627", itis: "552302", ncbi: "txid9407"}
+accepted_names: ["Pteropus alecto (Temminck, 1837)"]
+synonyms: ["Pteropus alecto", "Pteropus alecto (Temminck, 1837)", "none widely accepted", "name stable since Temminck (1837)"]
+taxonomic_rank: "species"
 taxon_name: "Pteropus alecto"
 habitat: "Rainforest, mangrove forest, urban areas"
-time_period: "Extant"
-document_type: profile
-biological_scale: organismal
-geographic_scope: regional — Australia, Papua New Guinea, Indonesia
-evidence_type: taxonomy
-confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/28_species_profiles/species/black_flying_fox_pteropus_alecto.md
 ---
 
 # Species Profile — Black Flying Fox (*Pteropus alecto*)
