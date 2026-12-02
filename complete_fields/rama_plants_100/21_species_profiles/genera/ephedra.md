@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/ephedra.md
 ---
 
 *Ephedra* L. is a genus of gymnosperms in the family Ephedraceae, containing roughly 50–70 species distributed worldwide. Jointfirs are unusual gymnosperms that resemble angiosperms, with narrow, jointed stems and unisexual cones that resemble angiosperm flowers.

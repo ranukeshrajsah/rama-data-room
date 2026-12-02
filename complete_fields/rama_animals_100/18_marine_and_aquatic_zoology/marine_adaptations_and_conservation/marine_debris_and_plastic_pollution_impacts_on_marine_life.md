@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_debris_and_plastic_pollution_impacts_on_marine_life.md
 ---
 
 Marine debris—human-made waste that enters the ocean—has become one of the most pervasive and damaging threats to marine ecosystems. Plastic debris in particular has become a global concern, with plastic found throughout the ocean, from surface waters to deep-sea sediments. This document describes marine debris, its impacts on marine life, and the management strategies used to address it.

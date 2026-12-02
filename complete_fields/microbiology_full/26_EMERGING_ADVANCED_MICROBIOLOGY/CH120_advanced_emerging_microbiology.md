@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [phage therapy, bacteriophage, microbiome therapeutics, fecal microbiota transplantation, community engineering, synthetic consortia, microbial nanotechnology, artificial ecosystems, directed evolution, climate microbiology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/26_EMERGING_ADVANCED_MICROBIOLOGY/CH120_advanced_emerging_microbiology.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Advanced and Emerging Microbiology: Phage Therapy, Microbiome Therapeutics, and Engineered Ecosystems

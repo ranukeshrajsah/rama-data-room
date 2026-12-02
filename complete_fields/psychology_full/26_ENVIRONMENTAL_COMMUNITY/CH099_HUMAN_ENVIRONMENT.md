@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-099
 keywords: [environmental-psychology, place-attachment, place-identity, environmental-stress, restorative-environments]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH099_HUMAN_ENVIRONMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Human-Environment Interaction and Place

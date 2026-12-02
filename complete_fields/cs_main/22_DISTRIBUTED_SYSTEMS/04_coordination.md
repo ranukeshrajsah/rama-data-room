@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [ds-05-consensus, ds-09-replication, ds-12-fault-tolerance]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/04_coordination.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Coordination Services: ZooKeeper, etcd, and Consul

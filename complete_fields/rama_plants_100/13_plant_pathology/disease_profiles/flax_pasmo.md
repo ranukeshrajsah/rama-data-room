@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; Canadian flax pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/flax_pasmo.md
 ---
 
 **Flax pasmo** is a foliar and stem disease of flax (*Linum usitatissimum*) caused by the ascomycete *Septoria linicola* (syn. *Mycosphaerella linicola*). It was historically one of the most damaging diseases of flax in North America, particularly in the Canadian prairie provinces and the northern United States, where it caused severe epidemics before resistant cultivars were developed. Pasmo produces characteristic black spots on leaves, stems, and seed bolls and can cause significant yield and fibre-quality losses.

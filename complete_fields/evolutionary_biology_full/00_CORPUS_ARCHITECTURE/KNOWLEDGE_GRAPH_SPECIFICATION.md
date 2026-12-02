@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-arch
 keywords: [knowledge graph, semantic network, evolutionary biology, nodes, edges, provenance, causal chains]
 evidence_labels: [ESTABLISHED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/00_CORPUS_ARCHITECTURE/KNOWLEDGE_GRAPH_SPECIFICATION.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Knowledge Graph Specification — Integrated Evolutionary Knowledge Graph

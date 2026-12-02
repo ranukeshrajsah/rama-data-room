@@ -1,3 +1,10 @@
+---
+title: Artemisia Gentileschi
+corpus_id: figures
+corpus_path: figures/artemisia_gentileschi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Artemisia Gentileschi
 
 Artemisia Gentileschi (1593–1654) was an Italian Baroque painter, one of the first women to achieve international fame as an artist and a defining figure in the development of seventeenth-century Italian painting. Her dramatic compositions, powerful depictions of female figures, and unflinching treatment of violence and psychological struggle established her as a master of her craft in a field dominated by men.

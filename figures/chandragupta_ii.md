@@ -1,3 +1,10 @@
+---
+title: Chandragupta ii
+corpus_id: figures
+corpus_path: figures/chandragupta_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      CHANDRAGUPTA II
               A TREATISE ON THE LIFE, REIGN, AND

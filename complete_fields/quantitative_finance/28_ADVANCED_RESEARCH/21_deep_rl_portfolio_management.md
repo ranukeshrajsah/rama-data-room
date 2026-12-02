@@ -1,3 +1,11 @@
+---
+title: "21 — Deep Reinforcement Learning for Portfolio Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/21_deep_rl_portfolio_management.md
+document_type: document
+last_reviewed: 2026-11-30
+reinforce_ppo_a2c: "parameterize policy $\\pi_\\theta(w|s)$ as Gaussian or Dirichlet; maximize expected return via policy gradient."
+---
 # 21 — Deep Reinforcement Learning for Portfolio Management
 
 ## 21.1 RL Beyond Market Making

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 44 — ATOMIC, MOLECULAR AND OPTICAL EXPERIMENTAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/installments/PHYS-D44-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D44
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 44
+domain_title: "Atomic, Molecular and Optical Experimental Physics"
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,071 (this installment; cumulative count maintained in 00_metadata.json — wc -w)"
+completion_status: "IN PROGRESS — Installment 4 of 12 planned"
+academic_level: Postgraduate / research monograph
+prerequisite_knowledge: "Upper-division quantum mechanics, electromagnetism, optics, atomic physics,"
+---
 # PHYSICS DOMAIN 44 — ATOMIC, MOLECULAR AND OPTICAL EXPERIMENTAL PHYSICS
 
 ```

@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["idc-005", "idc-006", "idc-010"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/40_INTERDISCIPLINARY_COMPUTING/08_computational_social_science.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Computational Social Science and Agent-Based Modeling

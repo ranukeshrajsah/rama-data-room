@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p22-24
 keywords: [statistical visualization, visual encoding, perceptual accuracy, data-ink ratio, graphical integrity, visual grammar, chartjunk, accessibility]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/22_STATISTICAL_VISUALIZATION/CH089_STATISTICAL_VISUALIZATION_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Visualization Foundations and Visual Encoding
 

@@ -1,3 +1,10 @@
+---
+title: "19.02 — C and C++ for Latency-Critical Quantitative Systems"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/02_cpp_latancy_systems.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.02 — C and C++ for Latency-Critical Quantitative Systems
 
 ## 1. Why C++ Remains Indispensable

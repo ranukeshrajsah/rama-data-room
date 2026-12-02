@@ -14,6 +14,10 @@ abstract: "Abstract algebraic structures: groups, rings, fields, homomorphisms, 
 keywords: [abstract algebra, groups, rings, fields, homomorphism, isomorphism, cryptography, coding theory]
 sources: [Dummit & Foote "Abstract Algebra", Artin "Algebra", Gallian "Contemporary Abstract Algebra"]
 related: [dm-modular-arithmetic, dm-number-theory-basics, mf-abstract-algebra]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/15_algebraic_structures.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Algebraic Structures: Groups, Rings, and Fields

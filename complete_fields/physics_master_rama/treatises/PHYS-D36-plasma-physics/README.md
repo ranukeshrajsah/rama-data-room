@@ -1,3 +1,10 @@
+---
+title: PHYS-D36-plasma-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D36-plasma-physics
 
 PHYS-D36-plasma-physics — part of the Rama platform.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/temperate_rainforest_ecology_and_coastal_forest_ecosystems.md
 ---
 
 Temperate rainforests—forests in temperate regions with high precipitation and mild temperatures—are among the most productive and diverse forest ecosystems on Earth. They support unique communities of plants and animals that are adapted to the cool, wet conditions of the temperate rainforest. This document describes temperate rainforest ecology, its animal communities, and its conservation challenges.

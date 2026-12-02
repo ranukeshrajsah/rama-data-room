@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/biogeographic_regions/neotropical_region.md
 ---
 
 The **Neotropical region** covers Central America (south of Mexico), the Caribbean, and South America — the most species-rich biogeographic region on Earth, home to the Amazon rainforest and the Andes, with ~250,000+ vascular plant species (estimates vary).

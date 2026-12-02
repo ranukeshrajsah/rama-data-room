@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/passiflora.md
 ---
 
 *Passiflora* L. is a genus of flowering plants in the family Passifloraceae, comprising roughly 500–600 species of vines and shrubs native to tropical and subtropical Americas and Asia. The genus is best known for its large, showy flowers and its importance as an ornamental plant and fruit crop.

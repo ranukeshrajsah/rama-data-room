@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Alexopoulos et al. 1996; McDonald & Linde 2002; Dean et al. 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/fungal_diseases/fungal_disease_life_cycles.md
 ---
 
 Fungal plant pathogens have diverse life cycles that determine their epidemiology, evolution, and management. Understanding these life cycles is essential for predicting disease outbreaks and developing effective control strategies.

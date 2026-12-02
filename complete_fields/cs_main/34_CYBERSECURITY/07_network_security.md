@@ -13,6 +13,10 @@ sources: ["NIST SP 800-41 firewall guidance", "RFC 8446 TLS 1.3", "RFC 1035 DNS"
 evidence_class: officially_specified
 related: [cs-001, cs-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/07_network_security.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Network Security

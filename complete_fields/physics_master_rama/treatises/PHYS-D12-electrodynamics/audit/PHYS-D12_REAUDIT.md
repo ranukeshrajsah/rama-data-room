@@ -1,3 +1,12 @@
+---
+title: "PHYS-D12 ELECTRODYNAMICS — ERRATA RE-AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/audit/PHYS-D12_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Scope:** `installments/PHYS-D12-ERRATA-01.md` (ERR-01–ERR-17) against `audit/PHYS-D12_AUDIT.md` findings F-1–F-17 / A-1–A-23 / C-1–C-5 · **Method:** independent recomputation of every corrected value, algebraic verification of every corrected formula, spot-check of affected installment sections and `plan/BIBLIOGRAPHY.md` B55–B60, and metadata cross-check."
+convention_note: "installments Inst-01–10 are intentionally unedited; the errata is authoritative where they conflict (standards S4). Their original wrong values were confirmed still present in place (e.g., Inst-04 §5.3.2 swapped bracket, Inst-02 §2.4.2 ρ = 1.671×10⁻² m, Inst-08 §10.3.1 P = 1.3×10⁻⁴ W) — this is correct behavior, not a defect."
+---
 # PHYS-D12 ELECTRODYNAMICS — ERRATA RE-AUDIT
 
 **Re-audit date:** 2026-11-24 · **Scope:** `installments/PHYS-D12-ERRATA-01.md` (ERR-01–ERR-17) against `audit/PHYS-D12_AUDIT.md` findings F-1–F-17 / A-1–A-23 / C-1–C-5 · **Method:** independent recomputation of every corrected value, algebraic verification of every corrected formula, spot-check of affected installment sections and `plan/BIBLIOGRAPHY.md` B55–B60, and metadata cross-check.

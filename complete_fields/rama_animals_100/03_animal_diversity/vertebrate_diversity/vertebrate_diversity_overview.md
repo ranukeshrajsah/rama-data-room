@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/vertebrate_diversity_overview.md
 ---
 
 Vertebrates (subphylum Vertebrata, phylum Chordata) are chordates with a vertebral column — a series of vertebrae that surround and protect the spinal cord. With roughly 66,000 described species found worldwide in virtually every habitat on Earth, vertebrates include fish, amphibians, reptiles, birds, and mammals. Vertebrates are among the most diverse and successful animals, having colonized virtually every habitat on Earth — from the deepest ocean trenches to the highest mountains, from the Arctic to the Antarctic. This document provides an overview of vertebrate diversity, their major groups, and their evolutionary history.

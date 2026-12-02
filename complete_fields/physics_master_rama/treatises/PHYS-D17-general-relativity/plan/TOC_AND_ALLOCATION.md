@@ -1,3 +1,12 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words (Blueprint elevated allocation for D17) | **Installments planned:** 9 | **Research cutoff:** 2026-11-24"
+status: "Installments complete (2026-11-25); all 15 parts covered; audit pending."
+---
 # PHYS-D17 GENERAL RELATIVITY — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words (Blueprint elevated allocation for D17) | **Installments planned:** 9 | **Research cutoff:** 2026-11-24

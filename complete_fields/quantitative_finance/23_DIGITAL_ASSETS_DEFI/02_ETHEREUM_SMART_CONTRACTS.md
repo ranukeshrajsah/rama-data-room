@@ -1,3 +1,10 @@
+---
+title: 23.2 Ethereum and Smart Contracts
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/02_ETHEREUM_SMART_CONTRACTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.2 Ethereum and Smart Contracts
 
 ## 1. The Ethereum Execution Model

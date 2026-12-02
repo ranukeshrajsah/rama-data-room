@@ -3,6 +3,10 @@ title: "Protocol: Soil Sampling and Analysis"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: soil_sampling_analysis
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/20_soil_sampling_analysis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Soil Sampling and Analysis

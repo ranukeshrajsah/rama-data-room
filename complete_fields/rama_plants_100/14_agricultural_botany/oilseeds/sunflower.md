@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/oilseeds/sunflower.md
 ---
 
 **Sunflower** (*Helianthus annuus* L.) is a major oilseed crop grown on about 27 million hectares worldwide, primarily in Eastern Europe, North America, and South America. It is also an important ornamental and confectionery crop.

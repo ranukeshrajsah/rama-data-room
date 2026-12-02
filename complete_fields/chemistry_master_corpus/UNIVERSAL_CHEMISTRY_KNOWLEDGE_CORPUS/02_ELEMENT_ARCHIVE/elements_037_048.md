@@ -1,3 +1,10 @@
+---
+title: "Element Archive — Elements Z = 37–48 (Rb through Cd)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/elements_037_048.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Element Archive — Elements Z = 37–48 (Rb through Cd)
 - Archive: Element archive (U1)
 - Range: Z = 37–48 (Rubidium through Cadmium)

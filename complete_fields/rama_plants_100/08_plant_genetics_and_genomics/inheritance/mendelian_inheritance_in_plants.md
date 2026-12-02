@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/inheritance/mendelian_inheritance_in_plants.md
 ---
 
 Mendelian inheritance describes the transmission of traits controlled by discrete loci carried on chromosomes, where alleles segregate and assort independently according to the laws of segregation and independent assortment. These laws, derived by Gregor Mendel from crosses of the garden pea (*Pisum sativum*) in the 1860s, remain the logical foundation of eukaryotic genetics, including plants. Modern plant genetics has refined Mendel's rules — linkage, sex linkage, polyploidy, and cytoplasmic inheritance modify their predictions — but the core mechanism, that homologous chromosomes separate in meiosis and alleles at different loci assort independently, is unchanged (Griffiths et al., *Introduction to Genetic Analysis*).

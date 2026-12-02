@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/gymnosperm_wood_and_resin.md
 ---
 
 Gymnosperms produce **wood** — secondary xylem that provides structural support and conducts water — and **resin** — a sticky, protective substance produced by specialized cells. These features are key adaptations that allow gymnosperms to grow tall and compete in forest ecosystems. Understanding gymnosperm wood and resin is essential for understanding gymnosperm ecology, evolution, and economic importance.

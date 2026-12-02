@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, centres in the Neotropics, Mediterran
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Solanales, Solanaceae); POWO; World Checklist of Solanaceae; Knapp et al. 2004; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/solanaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Solanaceae (Nightshade/Potato/Tomato Family) — Major Genera Catalogue

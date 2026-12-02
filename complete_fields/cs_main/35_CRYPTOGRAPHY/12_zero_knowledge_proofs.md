@@ -13,6 +13,10 @@ sources: ["Goldwasser-Micali-Rackoff 1985", "Groth16 paper", "Ben-Sasson et al. 
 evidence_class: mathematically_proven
 related: [cr-009, cr-013]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/12_zero_knowledge_proofs.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Zero-Knowledge Proofs

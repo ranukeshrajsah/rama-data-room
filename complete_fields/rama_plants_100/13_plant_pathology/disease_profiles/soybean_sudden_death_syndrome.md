@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Tylka et al. 2013; Hartman et al. 2015
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/soybean_sudden_death_syndrome.md
 ---
 
 **Sudden death syndrome** (SDS) of soybean (*Glycine max`) is caused by the soil-borne fungus *Fusarium virguliforme* (Sacc.) Nirenberg (syn. *Fusarium solani` f. sp. *glycines`). It is a major disease of soybean in North and South America, causing root rot and leaf symptoms that can reduce yield by up to 100% in severe cases.

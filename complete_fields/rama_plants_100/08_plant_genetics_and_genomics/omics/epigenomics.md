@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/omics/epigenomics.md
 ---
 
 Plant epigenomics is the genome-wide study of epigenetic marks — DNA methylation, histone modifications, chromatin accessibility, and small RNAs — and their relationship to gene expression, development, and evolution. Epigenomic technologies map these marks across entire genomes, revealing how chromatin states regulate gene activity and how epigenetic variation contributes to phenotypic diversity (Pikaard & Mittelsten Scheid 2014; see `dna_methylation_in_plants.md`, `histone_modifications.md`).

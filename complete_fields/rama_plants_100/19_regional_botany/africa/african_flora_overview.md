@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/african_flora_overview.md
 ---
 
 **Africa's flora** encompasses ~40,000–45,000 vascular plant species (estimates vary) distributed across tropical rainforests, savannas, deserts, montane forests, and the unique Cape Floristic Region. The continent's flora reflects both ancient Gondwanan heritage and recent diversification, with Madagascar, the Cape, and the Eastern Arc mountains as major centers of endemism.

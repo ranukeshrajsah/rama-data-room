@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.4
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~5,000 (this installment)"
+completion_status: "IN PROGRESS — Installment 5 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–6 complete"
+primary_subjects: "Superconducting-state phenomena, gap and pairing phenomena, vortex phenomena"
+related_domains: As Installment 01
+mathematical_requirements: "As Parts 4–5"
+experimental_requirements: None assumed
+secondary_sources: "Tinkham; Schrieffer; de Gennes; Orlando et al.; Brandt–Indenbom; Vinen & Donnelly"
+known_limitations: "Installments 6–10 pending; Parts 7b–15 incomplete"
+next_installment: "PHYS-D29-Inst-06.md (Part 7 Part B: unconventional superconductors, Josephson/proximity phenomena, superfluid ⁴He)"
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

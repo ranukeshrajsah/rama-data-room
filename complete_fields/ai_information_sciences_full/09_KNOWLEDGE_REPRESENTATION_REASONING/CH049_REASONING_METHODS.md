@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div09-11
 keywords: [reasoning, deduction, induction, abduction, probabilistic reasoning, causal reasoning, temporal reasoning, non-monotonic reasoning, default logic, counterfactual reasoning, commonsense reasoning]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/09_KNOWLEDGE_REPRESENTATION_REASONING/CH049_REASONING_METHODS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Reasoning Methods — Deductive, Probabilistic, Temporal, and Non-Monotonic

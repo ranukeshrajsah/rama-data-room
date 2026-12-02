@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_architecture/organelles_and_intracellular_transport.md
 ---
 
 **Organelles** are specialized membrane-bound or non-membrane-bound structures within animal cells that perform distinct functions — energy production, protein synthesis, degradation, transport, signaling. This document covers the major organelles beyond those detailed elsewhere (nucleus, mitochondria, lysosomes) and the intracellular transport systems that move molecules between them.

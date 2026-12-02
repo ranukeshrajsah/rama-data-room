@@ -1,3 +1,10 @@
+---
+title: 21. Microstructure of Other Asset Classes
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/21_Other_Asset_Classes.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21. Microstructure of Other Asset Classes
 
 ## 21.1 Futures Markets

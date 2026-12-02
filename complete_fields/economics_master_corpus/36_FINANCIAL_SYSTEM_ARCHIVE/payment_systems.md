@@ -1,3 +1,11 @@
+---
+title: Payment Systems
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/payment_systems.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for payment systems — structure, key institutions, economic drivers, regulation, trends, and data sources."
+---
 # Payment Systems
 
 **Purpose:** Sector reference for payment systems — structure, key institutions, economic drivers, regulation, trends, and data sources.

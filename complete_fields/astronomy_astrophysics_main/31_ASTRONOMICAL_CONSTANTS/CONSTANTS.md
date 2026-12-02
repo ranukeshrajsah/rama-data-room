@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-constants
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, CONTESTED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/31_ASTRONOMICAL_CONSTANTS/CONSTANTS.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Astronomical and Physical Constants — Definitions, History, Values, and Use

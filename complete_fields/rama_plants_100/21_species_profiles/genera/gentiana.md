@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/gentiana.md
 ---
 
 *Gentiana* L. is one of the largest genera of flowering herbs in the family Gentianaceae, containing roughly 300–400 species distributed worldwide. Gentians are among the most popular of all alpine flowers and are prized for their showy, trumpet-shaped flowers.

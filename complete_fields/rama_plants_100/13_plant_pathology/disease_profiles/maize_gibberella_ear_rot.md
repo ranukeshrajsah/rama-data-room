@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Sutton 1982; Reid et al. 1999
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/maize_gibberella_ear_rot.md
 ---
 
 **Gibberella ear rot** (also called **red ear rot**) of maize (*Zea mays*) is caused by the ascomycete *Fusarium graminearum* (teleomorph *Gibberella zeae*) and related *Fusarium* species. It is one of the most important ear and grain diseases of maize worldwide, causing yield loss and mycotoxin contamination — deoxynivalenol (DON), zearalenone, and nivalenol — that threaten human and animal health.

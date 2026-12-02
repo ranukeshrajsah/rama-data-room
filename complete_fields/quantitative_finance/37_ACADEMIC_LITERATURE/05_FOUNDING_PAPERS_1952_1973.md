@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Founding Papers, 1952–1973"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/05_FOUNDING_PAPERS_1952_1973.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The canonical papers that created modern portfolio theory, capital-market equilibrium theory, option pricing, and stochastic financial mathematics. Each annotation gives the citation, core contribution, methodology, empirical or theoretical findings, influence on later work, and the corpus modules it should be cross-referenced against."
+---
 # Annotated Bibliography — Founding Papers, 1952–1973
 
 **Status:** Deep  

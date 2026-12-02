@@ -12,6 +12,7 @@ authority_note: systems review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/traditional_medicinal_systems.md
 ---
 
 **Traditional medicine systems** are codified or orally transmitted bodies of medical knowledge developed within specific cultures. They differ from folk medicine (individual or household remedies) in having systematic theory, trained practitioners, and often institutional structures. This document surveys the major systems; specific plant uses are documented in species profiles with evidence tags.

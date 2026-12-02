@@ -1,3 +1,10 @@
+---
+title: "10. Accounting and Provisioning: IFRS 9, CECL, and the EL/UL Boundary"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/10_ifrs9_cecl_and_provisioning_frameworks.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10. Accounting and Provisioning: IFRS 9, CECL, and the EL/UL Boundary
 
 ## 10.1 Introduction

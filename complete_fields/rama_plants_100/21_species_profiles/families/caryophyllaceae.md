@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/caryophyllaceae.md
 ---
 
 **Caryophyllaceae** (the pink or carnation family) is a large cosmopolitan family with roughly **2,000–2,200 species** in ~80–90 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs) characterized by **opposite leaves**, **cymose inflorescences**, **5-merous flowers** with **free petals** (often with **clawed bases**), and **capsules** that dehisce by teeth or pores. The family includes many important ornamental plants, medicinal plants, and weeds.

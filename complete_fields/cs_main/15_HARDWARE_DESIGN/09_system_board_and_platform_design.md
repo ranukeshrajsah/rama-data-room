@@ -1,4 +1,4 @@
-\---
+---
 id: "15-09"
 title: "System Board and Platform Design: Motherboards, Chipsets, and Integration"
 domain: "Hardware Design"
@@ -15,7 +15,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["15-04", "15-08"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/09_system_board_and_platform_design.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # System Board and Platform Design
 

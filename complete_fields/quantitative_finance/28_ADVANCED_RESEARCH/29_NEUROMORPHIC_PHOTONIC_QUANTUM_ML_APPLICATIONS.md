@@ -1,3 +1,10 @@
+---
+title: "28.29 Neuromorphic Computing, Photonic Computing, and Quantum ML Applications for Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/29_NEUROMORPHIC_PHOTONIC_QUANTUM_ML_APPLICATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 28.29 Neuromorphic Computing, Photonic Computing, and Quantum ML Applications for Finance
 
 ## 1. Introduction

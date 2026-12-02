@@ -5,6 +5,10 @@ department: "05_GEOMORPHOLOGY"
 authoring_agent: "AG-09"
 date: 2026-11-24
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/05_GEOMORPHOLOGY/fluvial/fluvial_geomorphology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Fluvial Geomorphology — Rivers, Drainage Basins, and Sediment Systems

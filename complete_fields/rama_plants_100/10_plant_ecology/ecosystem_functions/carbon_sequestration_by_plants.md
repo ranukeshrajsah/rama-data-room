@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/ecosystem_functions/carbon_sequestration_by_plants.md
 ---
 
 **Carbon sequestration by plants** is the process by which plants capture atmospheric CO₂ through photosynthesis and store it in biomass (leaves, stems, roots) and soil organic matter. This biotic carbon storage is a major component of the global carbon cycle and a key mechanism for mitigating climate change. Plants sequester carbon for years to millennia — in living biomass, dead organic matter, and soil — making them essential for long-term carbon storage (see `primary_productivity.md`, `nutrient_cycling.md`, `soil_stabilization_and_water_regulation.md`).

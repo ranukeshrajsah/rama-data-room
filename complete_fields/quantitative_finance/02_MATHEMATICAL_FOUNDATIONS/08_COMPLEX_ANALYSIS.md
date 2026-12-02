@@ -1,3 +1,10 @@
+---
+title: Complex Analysis in Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/08_COMPLEX_ANALYSIS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Complex Analysis in Quantitative Finance
 
 ## Definition

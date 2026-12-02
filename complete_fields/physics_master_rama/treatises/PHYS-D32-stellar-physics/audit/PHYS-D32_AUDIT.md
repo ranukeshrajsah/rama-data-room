@@ -1,3 +1,12 @@
+---
+title: "PHYS-D32 STELLAR PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/audit/PHYS-D32_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md · **Scope:** installments/PHYS-D32-Inst-01.md through PHYS-D32-Inst-11.md (10 planned + 1 supplementary), plan/, 00_metadata.json."
+overall_assessment: "The treatise covers all 15 TOC parts with correct physics at working level and disciplined citation practice (all keys verified against plan/BIBLIOGRAPHY.md; no fabricated references found). The principal finding is a **word-count deficit**: total ~33.4k words vs 84k target (~40% of allocation). Coverage is complete but depth per section is thin relative to plan. Several MODERATE issues exist (VERIFY-flagged bibliography entries, a few imprecise formula statements, thin Part 13 archive). No CRIT"
+---
 # PHYS-D32 STELLAR PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md · **Scope:** installments/PHYS-D32-Inst-01.md through PHYS-D32-Inst-11.md (10 planned + 1 supplementary), plan/, 00_metadata.json.

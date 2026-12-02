@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [fungal genetics, fungal genomics, mating-type, heterokaryosis, parasexual cycle, transposons, gene clusters, secondary metabolism, stress physiology, antifungal resistance, nutrient sensing, TOR, cAMP-PKA, MAP kinase, heat shock, oxidative stress, osmoregulation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/06_MYCALOGY/CH040_fungal_genetics_molecular_biology_and_stress_physiology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Fungal Genetics, Molecular Biology, and Stress Physiology

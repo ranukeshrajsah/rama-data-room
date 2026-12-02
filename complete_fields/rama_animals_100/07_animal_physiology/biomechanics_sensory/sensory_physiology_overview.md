@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/sensory_physiology_overview.md
 ---
 
 **Sensory physiology** is the study of how animals detect, transduce, and respond to environmental stimuli — light, sound, chemicals, touch, temperature, and more. Sensory systems are the animal's interface with its environment, providing the information needed for survival: finding food, avoiding predators, navigating, communicating, and regulating physiology. This document covers sensory modalities, receptor mechanisms, sensory processing, and the extraordinary diversity of sensory adaptations across animals.

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/eucalyptus.md
 ---
 
 *Eucalyptus* L'Hér. is the eucalypt genus of the myrtle family (Myrtaceae), comprising the dominant trees of Australian forests. With well over 700 described species (exact counts vary by treatment), it is one of the most species-rich genera of flowering plants in the world and the cornerstone of Australian botany, forestry, and ecology.

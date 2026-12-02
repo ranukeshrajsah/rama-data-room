@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p1-3
 keywords: [history of probability, history of statistics, Pascal, Fermat, Bernoulli, Bayes, Laplace, Quetelet, Galton, Pearson, Fisher, Neyman, Kolmogorov, Bayesian statistics, frequentist statistics]
 evidence_labels: [HISTORICAL, ESTABLISHED, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/01_FOUNDATIONS/CH004_A_HISTORY_OF_PROBABILITY_AND_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # A History of Probability and Statistics
 

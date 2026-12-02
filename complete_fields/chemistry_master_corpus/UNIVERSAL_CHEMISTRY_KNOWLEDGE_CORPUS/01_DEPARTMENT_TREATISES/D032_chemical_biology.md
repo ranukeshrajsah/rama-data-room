@@ -1,3 +1,10 @@
+---
+title: "D032 — Chemical Biology"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D032_chemical_biology.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D032 — Chemical Biology
 - Domain ID: D032
 - Department: VII — Biological, Medical and Pharmaceutical Chemistry

@@ -12,6 +12,10 @@ evidence_notes: |
   are approximate and depend on temperature, pressure, and ionic strength;
   they are provided as teaching-level reference values. No fabricated
   citations are used; Further Reading lists canonical published works.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/04_GEOCHEMISTRY/aqueous_geochemistry/aqueous_and_environmental_geochemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Aqueous and Environmental Geochemistry

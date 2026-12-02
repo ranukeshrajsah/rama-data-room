@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [dsci-03-cleaning, dsci-07-pipelines, dsci-13-feature-engineering]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/24_DATA_SCIENCE/01_foundations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Foundations of Data Science

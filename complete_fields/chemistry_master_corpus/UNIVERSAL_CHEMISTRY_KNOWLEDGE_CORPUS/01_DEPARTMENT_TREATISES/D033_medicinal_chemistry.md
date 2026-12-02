@@ -1,3 +1,10 @@
+---
+title: "D033 — Medicinal Chemistry and Drug Design"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D033_medicinal_chemistry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D033 — Medicinal Chemistry and Drug Design
 - Domain ID: D033
 - Department: VII — Biological, Medical and Pharmaceutical Chemistry

@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [cl-04-kubernetes, cl-01-service-models, cl-07-security]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/23_CLOUD_COMPUTING/03_containers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Containers and Container Orchestration

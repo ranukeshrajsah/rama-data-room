@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/mycorrhizal_diversity_review.md
 ---
 
 Mycorrhizal symbioses are mutualistic associations between plant roots and fungi that are among the most widespread and ecologically important interactions in terrestrial ecosystems. Mycorrhizal fungi extend the plant root system, enhancing the uptake of water and nutrients (especially phosphorus and nitrogen) in exchange for carbon (photosynthate). Mycorrhizal symbioses are found in ~80% of plant species and involve ~10,000 fungal species, making them one of the most diverse and functionally important symbioses in nature. This review synthesizes the types of mycorrhizal symbioses, their evolutionary origins, their ecological and functional significance, and their role in plant–soil interactions.

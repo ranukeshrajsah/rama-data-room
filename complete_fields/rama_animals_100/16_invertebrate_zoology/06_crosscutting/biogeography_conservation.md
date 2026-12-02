@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/biogeography_conservation.md
 ---
 
 Invertebrates are distributed across every habitat on Earth, from deep-sea trenches to mountain peaks, and their distributions are shaped by continental drift, climate, habitat availability, and dispersal ability. Understanding invertebrate biogeography is essential for conservation, biogeography, and understanding global biodiversity patterns.

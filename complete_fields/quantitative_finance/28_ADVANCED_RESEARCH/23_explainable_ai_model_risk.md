@@ -1,3 +1,11 @@
+---
+title: "23 — Explainable AI and Model Risk Management in Quant Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/23_explainable_ai_model_risk.md
+document_type: document
+last_reviewed: 2026-11-30
+adverse_action_notice: "\"Denied due to: credit score below 620, high credit utilization, high debt-to-income ratio.\" — compliant and specific."
+---
 # 23 — Explainable AI and Model Risk Management in Quant Finance
 
 ## 23.1 Why Explainability Matters

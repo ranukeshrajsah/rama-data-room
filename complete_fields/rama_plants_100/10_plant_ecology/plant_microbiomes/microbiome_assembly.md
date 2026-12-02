@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_microbiomes/microbiome_assembly.md
 ---
 
 **Microbiome assembly** is the process by which plant-associated microbial communities form, develop, and stabilize over time. It involves dispersal of microbes to plant surfaces and tissues, selection by plant hosts and environmental conditions, and ecological interactions among microbes. Understanding microbiome assembly is essential for predicting plant health, managing beneficial microbes, and engineering microbiomes for agricultural and conservation applications (see `rhizosphere_and_phyllosphere.md`, `mycorrhizal_symbioses.md`, `nitrogen_fixing_symbioses.md`, `endophytes.md`, `plant_growth_promoting_bacteria.md`).

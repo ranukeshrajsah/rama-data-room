@@ -1,3 +1,10 @@
+---
+title: "AUDIT — RXN R2: machine verification of reaction equations (round-2 archive files)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/20_QUALITY_AUDITS_AND_VERSION_LOGS/AUDIT_RXN_R2.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # AUDIT — RXN R2: machine verification of reaction equations (round-2 archive files)
 
 - Audit ID: AUDIT-RXN-R2

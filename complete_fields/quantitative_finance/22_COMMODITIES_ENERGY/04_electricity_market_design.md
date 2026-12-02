@@ -1,3 +1,10 @@
+---
+title: "22.04 — Electricity Market Design: Merit Order, Capacity Markets, and Scarcity Pricing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/04_electricity_market_design.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.04 — Electricity Market Design: Merit Order, Capacity Markets, and Scarcity Pricing
 
 ## 1. The Economics of Electricity Markets

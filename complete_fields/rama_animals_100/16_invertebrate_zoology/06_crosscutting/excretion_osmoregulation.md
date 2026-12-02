@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: excretory, integumentary
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/excretion_osmoregulation.md
 ---
 
 Excretion and osmoregulation—the removal of nitrogenous waste and maintenance of water and ion balance—are essential physiological functions. Invertebrates use diverse strategies depending on their habitat and body plan.

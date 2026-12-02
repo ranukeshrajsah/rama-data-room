@@ -1,3 +1,11 @@
+---
+title: "Exotic Options I: Barrier, Asian, Lookback, and Digital Options"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/07_EXOTICS_BARRIER_ASIAN_LOOKBACK_DIGITAL.md
+document_type: document
+last_reviewed: 2026-11-30
+parity_relations: "knock-in and knock-out options on the same underlying, strike, barrier, and maturity satisfy"
+---
 # Exotic Options I: Barrier, Asian, Lookback, and Digital Options
 
 ## 7.1 The Exotic Option Landscape

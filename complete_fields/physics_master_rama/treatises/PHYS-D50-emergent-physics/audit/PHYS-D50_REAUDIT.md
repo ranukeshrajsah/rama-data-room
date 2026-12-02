@@ -1,3 +1,12 @@
+---
+title: "PHYS-D50 EMERGENT PHYSICS — RE-AUDIT (post-errata)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D50-emergent-physics/audit/PHYS-D50_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Protocol:** `standards/AUDIT_PROMPT.md` (S4) + re-audit checklist in `installments/PHYS-D50-ERRATA-01.md`"
+inputs: "`audit/PHYS-D50_AUDIT.md` (E1–E12), `installments/PHYS-D50-ERRATA-01.md`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` (second pass), `plan/BIBLIOGRAPHY.md` (B01–B152), affected installment sections (Inst-01 §2.4.1/§2.7.1, Inst-02 §2.5.1, Inst-03 §4.3.2/§4.4.3/WS paragraph, Inst-04 §4.5.1, Inst-05 §5.3.3/§5.7.5, Inst-09 §10.1.2, Inst-10 §11.2.3, Inst-11 §15.4), `00_metadata.json`."
+---
 # PHYS-D50 EMERGENT PHYSICS — RE-AUDIT (post-errata)
 
 **Re-audit date:** 2026-11-24 · **Protocol:** `standards/AUDIT_PROMPT.md` (S4) + re-audit checklist in `installments/PHYS-D50-ERRATA-01.md`

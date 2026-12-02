@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Chase & Leibold 2003; MacArthur 1972; Schoener 1974; Pianka 1973
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/species_coexistence_mechanisms.md
+document_type: document
 ---
 
 If two species use exactly the same resources in exactly the same way, competition should drive one to extinction — yet diverse communities persist. How do similar species coexist? This document examines the mechanisms that allow coexistence — resource partitioning, spatial and temporal segregation, niche differentiation, and the limits of these explanations.

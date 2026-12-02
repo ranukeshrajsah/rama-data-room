@@ -10,6 +10,10 @@ evidence_notes: |
   glaciology, sedimentology/geomorphology, soil physics, sea-level science,
   biogeochemistry, and climate dynamics. Each entry gives the mathematical
   form, assumptions, applications, and evidence status.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/laws_and_theories/earth_process_laws.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Process Laws in Earth Science

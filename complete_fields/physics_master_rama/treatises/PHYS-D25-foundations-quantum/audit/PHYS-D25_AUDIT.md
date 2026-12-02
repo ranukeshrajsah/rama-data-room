@@ -1,3 +1,13 @@
+---
+title: "PHYS-D25 FOUNDATIONS OF QUANTUM THEORY — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D25-foundations-quantum/audit/PHYS-D25_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not write the installments)"
+inputs_audited: "`installments/PHYS-D25-Inst-01.md` … `Inst-011.md` (11 files, 75,998 words); `plan/TOC_AND_ALLOCATION.md`; `plan/BIBLIOGRAPHY.md`; `plan/RECONNAISSANCE.md`; `00_metadata.json`; `MASTER_DIRECTIVE.md`; `BLUEPRINT.md`; `standards/STANDARDS_ADDENDUM.md`."
+method: "full read of Parts 11–15 installment (Inst-011) and `00_metadata.json`; section-level read of all worked examples across Inst-01..Inst-10; independent recomputation of every numeric worked example; exhaustive `[D25-Bnn]` key census vs `plan/BIBLIOGRAPHY.md`; TOC coverage diff; external verification of pending-key citations via publisher/journal records."
+---
 # PHYS-D25 FOUNDATIONS OF QUANTUM THEORY — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not write the installments)

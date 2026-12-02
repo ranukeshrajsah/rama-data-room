@@ -1,3 +1,10 @@
+---
+title: "22. Connectivity, Protocols, and Exchange Infrastructure"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/22_Connectivity_Protocols.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22. Connectivity, Protocols, and Exchange Infrastructure
 
 ## 22.1 The FIX Protocol

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 19 — MOLECULAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/installments/PHYS-D19-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D19
+department: "IV — Modern Physics and Relativity"
+domain_number: 19
+domain_title: Molecular Physics
+version: 1.5
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); this installment ~4,500"
+actual_word_count: "6,179 (wc -w, includes markdown/metadata tokens)"
+completion_status: "IN PROGRESS — Installment 6 of 10 planned"
+academic_level: Graduate / research monograph
+prerequisite_knowledge: "Quantum mechanics (operators, eigenstates, perturbation theory),"
+---
 # PHYSICS DOMAIN 19 — MOLECULAR PHYSICS
 
 ```

@@ -1,3 +1,11 @@
+---
+title: "RQFI Design Philosophy — Deep Dive"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/RQFI_DESIGN_PHILOSOPHY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Foundational document; elaborates `MASTER_BLUEPRINT.md` §\"Architectural Principles.\""
+---
 # RQFI Design Philosophy — Deep Dive
 
 **RQFI — Corpus Architecture**

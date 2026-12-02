@@ -1,3 +1,11 @@
+---
+title: "Worked Example 11 — Portfolio Optimization: MVO with Constraints, Black–Litterman, Risk Parity, and Kelly"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/11_PORTFOLIO_OPTIMIZATION_MVO_BL_RISKPARITY_KELLY.md
+document_type: document
+last_reviewed: 2026-11-30
+the_point: "unconstrained MVO produces extreme, unstable weights — the"
+---
 # Worked Example 11 — Portfolio Optimization: MVO with Constraints, Black–Litterman, Risk Parity, and Kelly
 
 ## Part A — Mean–variance optimization with 5 assets

@@ -1,3 +1,13 @@
+---
+title: "Case Study — Flash Crash of May 6, 2010"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/03_FLASH_CRASH_2010.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+date: "May 6, 2010, 14:32–14:45 ET (~13 minutes)"
+theme: "High-frequency trading, liquidity withdrawal, stub quotes, and market structure fragility."
+---
 # Case Study — Flash Crash of May 6, 2010
 
 **Status:** Deep

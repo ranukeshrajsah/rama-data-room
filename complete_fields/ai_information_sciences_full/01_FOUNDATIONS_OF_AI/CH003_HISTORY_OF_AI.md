@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [history of AI, Dartmouth, symbolic AI, expert systems, machine learning history, neural networks, deep learning, AI winters, foundation models]
 evidence_labels: [HISTORICAL, ESTABLISHED, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/01_FOUNDATIONS_OF_AI/CH003_HISTORY_OF_AI.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # History of Artificial Intelligence

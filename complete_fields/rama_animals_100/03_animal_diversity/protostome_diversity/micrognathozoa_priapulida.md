@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/micrognathozoa_priapulida.md
 ---
 
 Micrognathozoans (phylum Micrognathozoa) and priapulids (phylum Priapulida) are small marine animals with debated phylogenetic positions. Micrognathozoans — discovered in 2000 — are microscopic, worm-like animals with a complex jaw apparatus, found in freshwater habitats in Greenland. Priapulids — commonly called priapulid worms or penis worms — are marine worms with an eversible introvert bearing scalids (spines), found in marine sediments worldwide. Both are ecdysozoans — animals with a cuticle shed during molting — and both are important for understanding early animal evolution. This document profiles both phyla.

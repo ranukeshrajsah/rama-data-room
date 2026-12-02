@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/forage_crops/pasture_and_rangeland_species.md
 ---
 
 **Pasture and rangeland species** are the plants that form the vegetation of grazed landscapes. Pastures are managed grasslands for livestock production; rangelands are extensive semi-arid or arid grasslands used for grazing. Together they cover about 40% of Earth's land surface and support the majority of the world's ruminant livestock.

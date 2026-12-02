@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/prasinophytes.md
 ---
 
 **Prasinophytes** are a polyphyletic assemblage of early-diverging unicellular green algae, including the smallest free-living eukaryotes (*Ostreococcus*, *Micromonas*), the flagellated *Pyramimonas*, and several other lineages. They are characterized by scales on their cell surfaces, flagella with specific structures, and a position near the base of the green plant phylogeny. Prasinophytes are ecologically important as marine phytoplankton, particularly in oligotrophic oceans, and they provide insights into the early evolution of green plants. This document describes the classification, morphology, ecology, and evolutionary significance of prasinophytes; see `chlorophyte_overview.md`, `chlorophycean_algae.md`, `ulvophycean_algae.md`, and `green_algal_ecology.md`.

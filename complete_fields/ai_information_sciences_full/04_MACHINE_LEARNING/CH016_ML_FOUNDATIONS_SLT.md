@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04-05-12
 keywords: [machine learning, empirical risk minimization, generalization, statistical learning theory, VC dimension, regularization, model selection, distribution shift]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/04_MACHINE_LEARNING/CH016_ML_FOUNDATIONS_SLT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Foundations of Machine Learning and Statistical Learning Theory

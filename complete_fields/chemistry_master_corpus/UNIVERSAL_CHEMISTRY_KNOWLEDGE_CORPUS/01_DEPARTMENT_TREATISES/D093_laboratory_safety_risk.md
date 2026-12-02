@@ -1,3 +1,10 @@
+---
+title: "D093 — Laboratory Safety and Risk Management"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D093_laboratory_safety_risk.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D093 — Laboratory Safety and Risk Management
 - Domain ID: D093
 - Department: XIX — Chemical History, Science and Professional Practice

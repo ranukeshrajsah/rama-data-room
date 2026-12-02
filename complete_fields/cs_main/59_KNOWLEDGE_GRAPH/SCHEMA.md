@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["entities.jsonl", "relationships.jsonl", "gen_kg.py"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/59_KNOWLEDGE_GRAPH/SCHEMA.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Knowledge Graph Schema

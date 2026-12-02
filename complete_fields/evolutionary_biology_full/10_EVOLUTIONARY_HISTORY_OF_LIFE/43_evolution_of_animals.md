@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-histc
 keywords: [animal origin, Urmetazoa, choanoflagellates, Ediacaran biota, Cambrian explosion, body plans, nervous system evolution, sensory evolution, bilaterian radiation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/10_EVOLUTIONARY_HISTORY_OF_LIFE/43_evolution_of_animals.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Evolution of Animals

@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schmidt-Nielsen 1964; Degen 1997; Geiser 2013; Sabat & González-Tokolyi 2005
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/desert_adaptations.md
+document_type: document
 ---
 
 Deserts are defined by aridity — annual precipitation below ~250 mm — rather than by temperature. They include hot deserts (Sahara, Arabian, Australian, Sonoran), cold deserts (Gobi, Patagonian), and coastal deserts (Atacama, Namib). The defining challenge is water scarcity, compounded by extreme temperatures, high solar radiation, and sparse, unpredictable food. This document covers the physiological, behavioural, and morphological adaptations animals use to survive desert conditions.

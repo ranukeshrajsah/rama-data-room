@@ -1,3 +1,10 @@
+---
+title: "D074 — Hydrogen, Solar Fuels, and Electrocatalytic Water Splitting"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D074_hydrogen_solar_fuels.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D074 — Hydrogen, Solar Fuels, and Electrocatalytic Water Splitting
 
 - Domain ID: D074

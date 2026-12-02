@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/specialized_secretory_and_transfer_cells.md
 ---
 
 **Secretory cells** and **transfer cells** are specialized cell types that produce, store, and transport substances across plant tissues. Secretory cells produce and release chemicals — essential oils, resins, nectar, latex — for defense, attraction, or storage; transfer cells develop wall ingrowths that dramatically increase surface area for nutrient exchange. Together they exemplify how plant cells can be specialized for chemical and transport functions beyond the basic ground tissue roles.

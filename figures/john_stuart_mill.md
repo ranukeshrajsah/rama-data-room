@@ -1,3 +1,10 @@
+---
+title: John stuart mill
+corpus_id: figures
+corpus_path: figures/john_stuart_mill.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     JOHN STUART MILL
                     A Comprehensive Philosophical Biography

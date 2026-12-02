@@ -1,3 +1,24 @@
+---
+title: "PHYSICS DOMAIN 43 — APPLIED PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/installments/PHYS-D43-Inst-09.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D43
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 43
+domain_title: Applied Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,483 (this installment; cumulative 69,729/75,000)"
+completion_status: "IN PROGRESS — Installment 9 (of 12 planned; see continuity record)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 3–7 vocabulary/equations/frameworks/phenomena; Part 8 Part A §§8.1–8.6 testing practice (Inst-08)"
+related_domains: "PHYS-D41 (experimental methods), D42 (computation), D45 (reliability), D08 (vibration), D26–D28 (materials)"
+---
 # PHYSICS DOMAIN 43 — APPLIED PHYSICS
 
 ```

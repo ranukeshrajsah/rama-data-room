@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/molecular_biology/gene_regulation_and_transcription_factors.md
 ---
 
 Gene regulation in plants is the multilayered control of when, where, and how much each gene is expressed — from chromatin accessibility and transcription factor binding to RNA processing, translation, and protein degradation. Because plants are sessile, their regulatory networks are unusually plastic: they must integrate developmental programs with environmental signals (light, temperature, water, nutrients, pathogens) throughout the organism's lifetime. The regulatory logic is dominated by **transcription factors (TFs)** — DNA-binding proteins that activate or repress target genes — organized into large families that specify cell identity, developmental transitions, and stress responses (Buchanan et al.; Rhoads & Fedoroff; see `transcription_and_rna_processing.md`).

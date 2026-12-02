@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [clinical microbiology, diagnostics, pathogens, diseases, immunity, antimicrobial resistance, laboratory tests]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/33_GLOSSARIES_DICTIONARIES/CH148_clinical_and_diagnostic_terminology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical and Diagnostic Terminology Glossary

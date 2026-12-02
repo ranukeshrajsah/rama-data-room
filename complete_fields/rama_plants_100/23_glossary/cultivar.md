@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/cultivar.md
 ---
 
 A **cultivar** (cultivated variety) is a plant variety selected and maintained for specific desirable traits — it is a clone or seed-propagated line with consistent characteristics. Cultivar names are written in single quotes (e.g., *Rosa* 'Peace').

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References Section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/nematode_ecology_soils_most_abundant_animals.md
 ---
 
 Nematodes—roundworms of the phylum Nematoda—are among the most abundant and diverse animals on Earth. They are found in virtually every habitat, from deep-sea sediments to tropical soils, and they play critical roles in nutrient cycling, decomposition, and ecosystem function. This document describes nematode ecology, their diversity, and their importance.

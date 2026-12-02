@@ -13,6 +13,10 @@ sources: ["Pierce — Types and Programming Languages", "Xi & Pfenning refinemen
 evidence_class: mathematically_proven
 related: [fm-004, fm-002]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/05_type_based_verification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Type-Based Verification

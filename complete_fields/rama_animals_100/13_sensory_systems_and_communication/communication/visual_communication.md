@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Endler 1993; Bradbury & Vehrencamp 2011; Rosenthal 2000; Cuthill et al. 2017
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/visual_communication.md
+document_type: document
 ---
 
 Visual communication is the use of light and colour for signalling — animals producing and detecting visual signals for communication, camouflage, mate attraction, and predator avoidance. Visual signals include colouration, patterns, movements, displays — exploiting the physics of light and the physiology of vision. This document examines visual communication in depth.

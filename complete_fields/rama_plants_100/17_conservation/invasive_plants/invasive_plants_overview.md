@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/invasive_plants/invasive_plants_overview.md
 ---
 
 **Invasive plants** are non-native species that establish self-sustaining populations, spread into natural or semi-natural ecosystems, and cause ecological or economic harm. They are a major driver of plant biodiversity loss, particularly on islands and in disturbed habitats. This document provides an overview of invasion biology, pathways, impacts, and management; detailed treatment of processes appears in the linked files.

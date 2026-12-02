@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-casec
 keywords: [Darwin, Wallace, Mendel, Weismann, Fisher, Haldane, Wright, Dobzhansky, Mayr, Simpson, Stebbins, Kimura, Margulis, Gould, Eldredge, Hamilton, Maynard Smith, evo-devo]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/90_landmark_discoveries_and_researchers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Landmark Discoveries and Researchers — The Figures Who Built Evolutionary Biology

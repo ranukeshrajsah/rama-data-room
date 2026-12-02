@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/pigments/pigment_biosynthesis_and_regulation.md
 ---
 
 **Pigment biosynthesis and regulation** encompasses the pathways that produce and control plant pigments — chlorophylls, carotenoids, flavonoids (anthocyanins), betalains, and others. Pigments serve functions in photosynthesis (light harvesting, photoprotection), coloration (pollinator and seed disperser attraction), UV protection, and defense. This document provides an overview of pigment biosynthesis and regulation; specific pigment classes are covered in `12_plant_biochemistry/pigments/`.

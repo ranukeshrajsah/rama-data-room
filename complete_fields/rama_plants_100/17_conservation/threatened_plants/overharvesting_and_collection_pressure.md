@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/overharvesting_and_collection_pressure.md
 ---
 
 **Overharvesting** — the removal of plants or plant parts at rates exceeding their ability to regenerate — is a direct threat to many species, particularly slow-growing trees, medicinal plants, and ornamentals. Unlike habitat loss, overharvesting can eliminate species even in intact habitat, making it a unique conservation challenge.

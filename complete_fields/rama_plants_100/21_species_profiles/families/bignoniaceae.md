@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/bignoniaceae.md
 ---
 
 **Bignoniaceae** (the bignonia family) is a large pantropical family with roughly **800–850 species** in ~65–70 genera (POWO estimates). Members are predominantly woody vines (lianas), trees, and some herbs characterized by **opposite or whorled leaves** (often compound), **showy, tubular flowers** (often zygomorphic — bilaterally symmetric), **superior ovaries**, and often **capsules** or **berries** as fruits. The family includes many important ornamental plants, timber species, and medicinal plants.

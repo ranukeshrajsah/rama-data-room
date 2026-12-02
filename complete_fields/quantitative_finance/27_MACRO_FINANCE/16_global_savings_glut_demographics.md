@@ -1,3 +1,10 @@
+---
+title: "16 — The Global Savings Glut, Demographics, and Long-Run Capital Flows"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/16_global_savings_glut_demographics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16 — The Global Savings Glut, Demographics, and Long-Run Capital Flows
 
 ## 16.1 The Savings Glut Hypothesis

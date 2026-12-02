@@ -1,3 +1,11 @@
+---
+title: 03 descartes meditations on first philosophy
+corpus_id: main
+corpus_path: main/04_philosophical_treatises/03_descartes_meditations_on_first_philosophy.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE WORK AND ITS CONTEXT
+---
 ================================================================================
 DESCARTES' MEDITATIONS ON FIRST PHILOSOPHY
 A Research Treatment of the Work's Content, Context, and Significance

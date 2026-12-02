@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/lophotrochozoan_minor_phyla.md
 ---
 
 Lophotrochozoa is a major protostome clade that includes molluscs, annelids, brachiopods, bryozoans, entoprocts, phoronids, nemerteans, and several smaller phyla. While molluscs and annelids are well known, many lophotrochozoan phyla are small, obscure, and poorly studied — yet they are crucial for understanding the early evolution of protostomes and the origin of the lophophore and trochophore. This document profiles the major "minor" lophotrochozoan phyla, their biology, ecology, and evolutionary significance.

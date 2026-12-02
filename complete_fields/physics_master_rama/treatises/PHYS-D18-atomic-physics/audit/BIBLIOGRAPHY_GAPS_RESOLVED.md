@@ -1,3 +1,10 @@
+---
+title: "PHYS-D18 Bibliography Gap Audit — 2026-11-24"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-30
+---
 # PHYS-D18 Bibliography Gap Audit — 2026-11-24
 
 Scope: named-but-uncited works flagged in SESSION CONTINUITY RECORDs

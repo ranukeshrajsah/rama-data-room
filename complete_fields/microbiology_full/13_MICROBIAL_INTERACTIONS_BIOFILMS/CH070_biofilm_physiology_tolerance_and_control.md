@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [biofilm physiology, tolerance, resistance, persister cells, multispecies, consortia, control, dispersal, gradients, heterogeneity]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/13_MICROBIAL_INTERACTIONS_BIOFILMS/CH070_biofilm_physiology_tolerance_and_control.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Biofilm Physiology, Tolerance, Multispecies Communities, and Control

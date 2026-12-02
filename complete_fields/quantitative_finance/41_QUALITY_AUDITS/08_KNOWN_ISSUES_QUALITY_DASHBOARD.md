@@ -1,3 +1,11 @@
+---
+title: Known-Issues Register and Quality Metrics Dashboard
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/08_KNOWN_ISSUES_QUALITY_DASHBOARD.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** track known defects and monitor corpus quality · **Applies to:** all divisions"
+---
 # Known-Issues Register and Quality Metrics Dashboard
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** track known defects and monitor corpus quality · **Applies to:** all divisions

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/invasive_plants/invasion_process_establishment_spread_impact.md
 ---
 
 Once an alien plant establishes a self-sustaining population, it may **spread** across the landscape and eventually cause **impact** — ecological or economic harm. The transition from establishment to invasion is governed by population dynamics, dispersal mechanisms, and interactions with the resident community.

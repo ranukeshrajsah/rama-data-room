@@ -1,17 +1,18 @@
 ---
-title: Ethology: Methods, Classical Concepts, and the Scientific Study of Animal Behaviour
+title: "Ethology: Methods, Classical Concepts, and the Scientific Study of Animal Behaviour"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/ethology_methods/ethology_methods_and_classical_concepts.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 10_animal_behaviour_and_cognition
 subdomain: ethology_methods
 topic: ethology-methods-classical-concepts
 accepted_names: Metazoa
 taxonomic_rank: clade
-anatomical_system: nervous system; behaviour
-document_type: foundations
+anatomical_system: "nervous system; behaviour"
 biological_scale: organismal
-geographic_scope: global — all animal lineages
+geographic_scope: "global — all animal lineages"
 confidence: high
-last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section

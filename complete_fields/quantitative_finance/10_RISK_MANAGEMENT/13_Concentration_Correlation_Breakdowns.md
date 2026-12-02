@@ -1,3 +1,10 @@
+---
+title: "13 — Risk Concentration, Correlation Breakdowns, and Wrong-Way Exposure"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/13_Concentration_Correlation_Breakdowns.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13 — Risk Concentration, Correlation Breakdowns, and Wrong-Way Exposure
 
 ## 13.1 Concentration Risk

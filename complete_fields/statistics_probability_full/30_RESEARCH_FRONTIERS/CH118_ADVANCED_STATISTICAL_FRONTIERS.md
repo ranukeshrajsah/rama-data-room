@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [high-dimensional inference, nonregular models, robust estimation, causal inference, distribution shift, scalable Bayesian, uncertainty quantification, sequential analysis, networked data]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/30_RESEARCH_FRONTIERS/CH118_ADVANCED_STATISTICAL_FRONTIERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Advanced Statistical Research Frontiers — High-Dimensional Inference, Robustness, Causality, Sequential Methods, and Scalable Bayesian Computation
 

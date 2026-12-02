@@ -1,3 +1,10 @@
+---
+title: "25 — Factor Investing in Fixed Income and Credit"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/25_Fixed_Income_Factor_Investing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 25 — Factor Investing in Fixed Income and Credit
 
 ## 25.1 Fixed Income Factors

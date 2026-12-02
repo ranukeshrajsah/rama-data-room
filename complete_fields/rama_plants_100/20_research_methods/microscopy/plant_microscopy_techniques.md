@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Ruzin 1999; O'Brien et al. 2000; Barrett & Schroeder 1999; Hawes 2002
+corpus_path: complete_fields/rama_plants_100/20_research_methods/microscopy/plant_microscopy_techniques.md
 ---
 
 **Plant microscopy techniques** are the methods used to visualize plant cells, tissues, and organs at various magnifications. They are essential for understanding plant structure, development, and physiology.

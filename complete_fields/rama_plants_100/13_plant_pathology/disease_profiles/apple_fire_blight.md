@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Norelli et al. 2003; van der Zwet & Beer 1995
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/apple_fire_blight.md
 ---
 
 **Fire blight** is a devastating bacterial disease of apple (*Malus domestica*), pear (*Pyrus communis`), and other rosaceous plants, caused by the bacterium *Erwinia amylovora` (Burrill) Winslow et al. It is named for the characteristic "scorched" appearance of infected blossoms and shoots, which look as if burned by fire. It is one of the most important bacterial diseases of fruit trees worldwide.

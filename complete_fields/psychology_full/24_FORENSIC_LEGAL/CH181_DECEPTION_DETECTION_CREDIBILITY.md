@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-181
 keywords: [deception-detection, credibility-assessment, interrogation, statement-analysis, interview]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/24_FORENSIC_LEGAL/CH181_DECEPTION_DETECTION_CREDIBILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Deception Detection, Credibility Assessment, and Interrogation Psychology

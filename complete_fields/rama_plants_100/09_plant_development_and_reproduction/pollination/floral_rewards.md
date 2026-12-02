@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/floral_rewards.md
 ---
 
 **Floral rewards** are the resources plants offer to pollinators in exchange for pollen transfer — primarily **nectar** and **pollen**, but also oils, resins, waxes, warmth, and sometimes oviposition sites or brood-rearing materials. Rewards are the currency of the plant-pollinator mutualism: plants invest significant energy and resources in producing them, and pollinators forage specifically to obtain them. The composition, quantity, and accessibility of rewards are key traits shaping pollinator attraction, foraging behavior, and the evolution of floral morphology (see `pollination_overview.md`, `pollination_syndromes.md`).

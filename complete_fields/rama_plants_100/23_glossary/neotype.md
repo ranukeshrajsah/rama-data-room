@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/neotype.md
 ---
 
 A **neotype** is a specimen designated as the nomenclatural type when all original material is lost or insufficient to fix the application of a name. Neotypes are chosen to replace lost original material and fix the name.

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/paleobotanical_methods.md
 ---
 
 **Paleobotanical methods** are the techniques and approaches used to study fossil plants — the preserved remains of ancient plants. These methods allow paleobotanists to reconstruct ancient vegetation, understand plant evolution, and interpret past climates and environments. This document summarizes the main methods of paleobotany.

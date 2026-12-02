@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Boucher et al. 1982; Bronstein 2009; Herre et al. 1999; Oh et al. 2005
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/mutualism_cooperation.md
+document_type: document
 ---
 
 Mutualism is a beneficial interaction between species — both partners benefit. Mutualisms include pollination, seed dispersal, mycorrhizae, cleaner fish, gut microbes — essential for ecosystem function. This document examines mutualism and cooperation in depth.

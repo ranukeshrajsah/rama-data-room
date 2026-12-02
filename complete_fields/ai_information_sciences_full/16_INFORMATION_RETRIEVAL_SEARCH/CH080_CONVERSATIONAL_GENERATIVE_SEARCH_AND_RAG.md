@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [conversational search, question answering, retrieval-augmented generation, RAG, grounding, citations, multi-hop retrieval, agentic retrieval, hallucination, context engineering]
 evidence_labels: [EMERGING, ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/16_INFORMATION_RETRIEVAL_SEARCH/CH080_CONVERSATIONAL_GENERATIVE_SEARCH_AND_RAG.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Conversational Search, Question Answering, and Retrieval-Augmented Generation

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04-05-12
 keywords: [supervised learning, classification, regression, multiclass, ordinal regression, ranking, calibration, cost-sensitive learning, structured prediction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/04_MACHINE_LEARNING/CH017_SUPERVISED_LEARNING_CLASSICAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Supervised Learning: Classification, Regression, and Structured Prediction

@@ -1,3 +1,10 @@
+---
+title: "09 — Hedge Funds, CTA Strategies, and Alternative Investment Structures"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/09_Hedge_Funds_CTA_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09 — Hedge Funds, CTA Strategies, and Alternative Investment Structures
 
 ## 9.1 The Hedge Fund Landscape

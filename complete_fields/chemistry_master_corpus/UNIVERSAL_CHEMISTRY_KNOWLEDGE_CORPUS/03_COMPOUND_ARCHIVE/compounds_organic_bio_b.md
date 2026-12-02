@@ -1,3 +1,10 @@
+---
+title: "Compound Archive — Organic, Biomolecular, Pharmaceutical & Industrial Compounds (Part B)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/03_COMPOUND_ARCHIVE/compounds_organic_bio_b.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Compound Archive — Organic, Biomolecular, Pharmaceutical & Industrial Compounds (Part B)
 - Archive ID: CMP-O (organic/bio prefix)
 - Authoring agent: V2

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/parasitic_plant_evolution_review.md
 ---
 
 Parasitic plants are angiosperms that obtain nutrients and water from other plants (hosts) rather than from the soil, representing one of the most dramatic evolutionary transitions in the plant kingdom. Parasitism has evolved independently at least 12 times in angiosperms, involving ~4,000 species across 20 families and 270 genera. Parasitic plants range from hemiparasites (which photosynthesize and supplement their nutrition from hosts) to holoparasites (which lack chlorophyll and are entirely dependent on hosts). This review synthesizes the evolutionary origins of parasitism, the morphological and physiological adaptations that define it, the ecological contexts that favor its evolution, and the molecular mechanisms underlying host recognition and nutrient acquisition.

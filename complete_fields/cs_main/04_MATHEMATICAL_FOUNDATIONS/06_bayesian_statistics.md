@@ -14,6 +14,10 @@ abstract: "Bayesian statistics: prior and posterior distributions, Bayes' theore
 keywords: [Bayesian statistics, Bayes theorem, prior, posterior, conjugate priors, MCMC, machine learning]
 sources: [Gelman "Bayesian Data Analysis", Murphy "Machine Learning: A Probabilistic Perspective", Bishop "Pattern Recognition and Machine Learning"]
 related: [mf-probability-theory, mf-information-theory, mf-optimization-convex]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/06_bayesian_statistics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Bayesian Statistics: Inference and Learning

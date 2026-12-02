@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Aho, Sethi, and Ullman", "Aho, Lam, Sethi, and Ullman, Compilers", "Hopcroft and Ullman"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/06_deterministic_context_free.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Deterministic Context-Free Languages and Parsing

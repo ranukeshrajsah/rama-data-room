@@ -14,6 +14,10 @@ sources: [Conneau et al. 2020 XLM-R, Devlin et al. 2019 mBERT, Artetxe et al. 20
 evidence_class: widely_accepted_practice
 related: [nlp-02, nlp-05, nlp-06]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/14_multilingual_cross_lingual_nlp.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Multilingual and Cross-Lingual NLP

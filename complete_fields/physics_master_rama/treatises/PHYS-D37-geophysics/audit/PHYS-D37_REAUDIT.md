@@ -1,3 +1,11 @@
+---
+title: "PHYS-D37 GEOPHYSICS — RE-AUDIT (post-ERRATA-01 verification)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/audit/PHYS-D37_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+date: "2026-11-25 · **Basis:** `audit/PHYS-D37_AUDIT.md` (second pass) + `installments/PHYS-D37-ERRATA-01.md`"
+---
 # PHYS-D37 GEOPHYSICS — RE-AUDIT (post-ERRATA-01 verification)
 
 **Date:** 2026-11-25 · **Basis:** `audit/PHYS-D37_AUDIT.md` (second pass) + `installments/PHYS-D37-ERRATA-01.md`

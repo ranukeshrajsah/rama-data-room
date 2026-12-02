@@ -1,3 +1,10 @@
+---
+title: "08 — Gaussian Processes and Kernel Methods"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/08_GAUSSIAN_PROCESSES_KERNELS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08 — Gaussian Processes and Kernel Methods
 
 ## 8.1 From parametric to nonparametric regression

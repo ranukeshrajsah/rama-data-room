@@ -11,6 +11,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/anatomical_adaptations.md
 ---
 
 **Anatomical adaptations** are structural modifications that enable plants to survive in specific environments — arid deserts, waterlogged soils, saline habitats, high altitudes, tree canopies, and as climbers. This document covers the major categories of anatomical adaptations.

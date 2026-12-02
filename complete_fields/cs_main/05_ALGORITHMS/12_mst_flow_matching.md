@@ -13,6 +13,10 @@ sources: [Cormen et al. ch. 23, 26; Ahuja, Magnanti & Orlin; Schrijver, Combinat
 evidence_class: mathematically_proven
 related: [alg.graph_traversal, alg.shortest_paths, alg.greedy_dp]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/12_mst_flow_matching.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Minimum Spanning Trees, Maximum Flow, and Matching

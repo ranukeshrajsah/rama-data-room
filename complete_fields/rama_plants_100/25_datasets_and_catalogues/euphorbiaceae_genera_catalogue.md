@@ -9,6 +9,8 @@ geographic_scope: global — pantropical with temperate centres in Africa, the A
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Malpighiales, Euphorbiaceae s.l.); POWO; Webster 1994; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/euphorbiaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Euphorbiaceae s.l. (Spurge Family) — Major Genera Catalogue

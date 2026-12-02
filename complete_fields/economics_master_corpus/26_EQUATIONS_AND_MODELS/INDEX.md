@@ -1,3 +1,10 @@
+---
+title: "26 — Equations & Models Archive — INDEX"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/26_EQUATIONS_AND_MODELS/INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 26 — Equations & Models Archive — INDEX
 
 A searchable archive of the major equations, models, and theorems used in economics. Each entry gives the formula, variable definitions, units, assumptions, theoretical origin, economic interpretation, applications, limitations, extensions, and a numerical example. **No model is presented as a universal law — assumptions are always stated.**

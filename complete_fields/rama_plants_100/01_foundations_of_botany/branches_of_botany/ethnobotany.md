@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/ethnobotany.md
 ---
 
 Ethnobotany is the study of the relationships between people and plants — how different cultures use, classify, manage, and perceive plants. It documents traditional knowledge of food, medicine, materials, and spiritual significance across human societies, from hunter-gatherers to industrial farmers. Ethnobotany is both a science (systematic documentation and analysis) and a discipline with ethical complexities (indigenous knowledge, intellectual property, benefit sharing). For the medicinal applications see `medicinal_plants.md` and `traditional_medicine.md`; for plant uses in general see `economic_botany.md`.

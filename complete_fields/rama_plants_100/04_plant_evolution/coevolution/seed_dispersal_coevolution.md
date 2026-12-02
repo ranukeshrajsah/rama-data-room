@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/coevolution/seed_dispersal_coevolution.md
 ---
 
 **Seed dispersal coevolution** is the reciprocal evolutionary relationship between plants and the animals (or abiotic agents) that disperse their seeds. This relationship has driven the evolution of fruit and seed traits that attract dispersers, and disperser traits that access seeds. This document explains how seed dispersal coevolution works and its evolutionary significance.

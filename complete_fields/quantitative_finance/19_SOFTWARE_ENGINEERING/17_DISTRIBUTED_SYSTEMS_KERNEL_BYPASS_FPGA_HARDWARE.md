@@ -1,3 +1,10 @@
+---
+title: "19.17 Distributed Systems, Kernel Bypass, FPGA Acceleration, and Hardware-Software Co-Design for Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/17_DISTRIBUTED_SYSTEMS_KERNEL_BYPASS_FPGA_HARDWARE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.17 Distributed Systems, Kernel Bypass, FPGA Acceleration, and Hardware-Software Co-Design for Finance
 
 ## 1. Introduction

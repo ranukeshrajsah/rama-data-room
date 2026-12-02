@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; small grain pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/triticale_rusts.md
 ---
 
 **Triticale rusts** are a group of foliar diseases of triticale (a hybrid of wheat *Triticum* and rye *Secale*) caused by several rust fungi. Because triticale is a hybrid of wheat and rye, it is susceptible to rusts of both parents: **leaf rust** (*Puccinia triticina*, formerly *P. recondita* f.sp. *tritici*), **stem rust** (*Puccinia graminis* f.sp. *tritici*), **stripe rust** (*Puccinia striiformis* f.sp. *tritici*), and possibly **rye rusts** (*P. recondita* f.sp. *secalis*, *P. graminis* f.sp. *secalis*, *P. striiformis* f.sp. *secalis*). Triticale rusts are important wherever triticale is grown and are a major constraint to triticale production.

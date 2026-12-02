@@ -1,3 +1,10 @@
+---
+title: Liu hui
+corpus_id: figures
+corpus_path: figures/liu_hui.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    LIU HUI
                     A Comprehensive Scientific Biography

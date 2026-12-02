@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-144
 keywords: [digital-health, mhealth, telehealth, health-apps, wearables, digital-therapeutics, remote-monitoring, ehealth]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/21_HEALTH_PSYCHOLOGY/CH144_DIGITAL_HEALTH_INTERVENTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Digital Health Interventions and mHealth

@@ -1,3 +1,10 @@
+---
+title: "Rough Volatility: Fractional Brownian Motion, Rough Heston, and the Rough Bergomi Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/06_ROUGH_VOLATILITY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Rough Volatility: Fractional Brownian Motion, Rough Heston, and the Rough Bergomi Model
 
 ## 1. Introduction

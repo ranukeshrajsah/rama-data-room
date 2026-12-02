@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-macrob
 keywords: [convergent evolution, parallel evolution, divergent evolution, homology, analogy, comparative anatomy]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/07_MACROEVOLUTION_AND_LARGE_SCALE_PATTERNS/27_convergent_and_divergent_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Convergent and Divergent Evolution — Homology, Analogy, and Repeated Evolutionary Solutions

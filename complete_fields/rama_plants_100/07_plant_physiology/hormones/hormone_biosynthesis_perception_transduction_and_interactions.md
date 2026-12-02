@@ -1,14 +1,15 @@
 ---
-title: Plant Hormone Biosynthesis, Perception, and Signal Transduction: General Principles
+title: "Plant Hormone Biosynthesis, Perception, and Signal Transduction: General Principles"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/hormones/hormone_biosynthesis_perception_transduction_and_interactions.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_plant_physiology
 subdomain: hormones
 topic: hormone_biosynthesis_perception_transduction
-document_type: mechanism
-biological_scale: molecular — organismal
+biological_scale: "molecular — organismal"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

@@ -1,3 +1,10 @@
+---
+title: "D065 — Polymerization Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D065_polymerization_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D065 — Polymerization Chemistry
 - Domain ID: D065
 - Department: XIII — Advanced Organic and Synthetic Science

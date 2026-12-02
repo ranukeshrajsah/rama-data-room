@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-040
 keywords: [language-acquisition, babbling, first-words, overextension, telegraphic-speech, critical-period, language-deprivation, bilingualism, child-language]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH040_LANGUAGE_ACQUISITION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Language Acquisition and Development

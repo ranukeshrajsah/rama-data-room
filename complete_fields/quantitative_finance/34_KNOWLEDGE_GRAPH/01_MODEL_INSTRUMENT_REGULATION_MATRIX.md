@@ -1,3 +1,12 @@
+---
+title: "Knowledge Graph — Models, Instruments, Regulations, and Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/01_MODEL_INSTRUMENT_REGULATION_MATRIX.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Cross-domain relationship matrices: which models apply to which instruments, which regulations govern which models, and which datasets support which analyses."
+---
 # Knowledge Graph — Models, Instruments, Regulations, and Data
 
 **Status:** Deep

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/marine_phytoplankton_ecology_and_primary_production.md
 ---
 
 Marine phytoplankton—microscopic, drifting photosynthetic organisms that live in the ocean—are among the most important and diverse organisms on Earth. Phytoplankton are the base of most marine food webs, and they are responsible for approximately half of the world's primary production. This document describes marine phytoplankton ecology, their diversity, and their role in marine ecosystems.

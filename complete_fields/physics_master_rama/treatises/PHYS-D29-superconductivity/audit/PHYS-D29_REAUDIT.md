@@ -1,3 +1,11 @@
+---
+title: "PHYS-D29 REAUDIT — Post-Expansion Verification"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/audit/PHYS-D29_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+reaudit_date: "2026-11-25 · **Auditor:** autonomous pipeline · **Scope:** expansion installments PHYS-D29-Inst-11-EXPANSION.md and PHYS-D29-Inst-12-EXPANSION.md; verification of resolution of audit finding A3 (R1) and recommendations R2/R3 from `audit/PHYS-D29_AUDIT.md` · **Standards:** standards/AUDIT_PROMPT.md (S1–S4 protocol)"
+---
 # PHYS-D29 REAUDIT — Post-Expansion Verification
 
 **Reaudit date:** 2026-11-25 · **Auditor:** autonomous pipeline · **Scope:** expansion installments PHYS-D29-Inst-11-EXPANSION.md and PHYS-D29-Inst-12-EXPANSION.md; verification of resolution of audit finding A3 (R1) and recommendations R2/R3 from `audit/PHYS-D29_AUDIT.md` · **Standards:** standards/AUDIT_PROMPT.md (S1–S4 protocol)

@@ -1,3 +1,14 @@
+---
+title: "07 — Interpolation: Polynomial, Spline, and Meshfree Methods"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/07_INTERPOLATION_METHODS.md
+document_type: document
+last_reviewed: 2026-11-30
+existence_and_uniqueness: "for distinct nodes there is exactly one polynomial of degree $\\le n$ interpolating $n+1$ points."
+error_formula: "if $f \\in C^{n+1}$,"
+runge_phenomenon: "for equispaced nodes on $[-1,1]$, interpolation of smooth functions (e.g., $f(x) = 1/(1+25x^2)$) diverges near the endpoints as $n \\to \\infty$ — the polynomial oscillates wildly. This is why polynomial interpolation on equispaced grids is forbidden in practice; **Chebyshev nodes** (below) cure it."
+computational_note: "evaluating all Lagrange basis polynomials naively costs $O(n^2)$ per point; barycentric interpolation reduces evaluation to $O(n)$:"
+---
 # 07 — Interpolation: Polynomial, Spline, and Meshfree Methods
 
 ## 7.1 The interpolation problem

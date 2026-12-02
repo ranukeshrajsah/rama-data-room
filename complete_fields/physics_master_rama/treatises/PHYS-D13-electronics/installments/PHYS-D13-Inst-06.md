@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 13 — ELECTRONICS AND CIRCUIT PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D13-electronics/installments/PHYS-D13-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D13
+department: "III — Electromagnetism and Optics"
+domain_number: 13
+domain_title: Electronics and Circuit Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "pending wc -w (recorded in metadata after write)"
+completion_status: "IN PROGRESS — Installment 6 of 9 planned"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Complex numbers and phasors; ODEs and Laplace transforms;"
+---
 # PHYSICS DOMAIN 13 — ELECTRONICS AND CIRCUIT PHYSICS
 
 ```

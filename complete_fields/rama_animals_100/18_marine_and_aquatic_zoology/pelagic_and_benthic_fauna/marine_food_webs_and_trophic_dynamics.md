@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/marine_food_webs_and_trophic_dynamics.md
 ---
 
 Marine food webs—the complex networks of feeding relationships among organisms in the ocean—are among the most complex and important ecological systems on Earth. They are based on primary production by phytoplankton and extend through multiple trophic levels to top predators. This document describes marine food webs, their structure and function, and their importance.

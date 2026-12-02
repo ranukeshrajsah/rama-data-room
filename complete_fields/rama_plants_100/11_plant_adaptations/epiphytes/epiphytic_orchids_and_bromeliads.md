@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Benzing 1990; Zotz 2013; Dressler 1981; Givnish et al. 2015
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/epiphytes/epiphytic_orchids_and_bromeliads.md
 ---
 
 **Orchids** (Orchidaceae) and **bromeliads** (Bromeliaceae) are the two most diverse families of vascular epiphytes. Together they dominate epiphyte communities in tropical and subtropical forests, and their divergent evolutionary histories have produced strikingly different solutions to the challenges of epiphytic life.

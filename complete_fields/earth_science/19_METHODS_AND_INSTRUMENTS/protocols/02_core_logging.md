@@ -3,6 +3,10 @@ title: "Protocol: Core Logging and Description"
 authoring_agent: AG-W2D
 date: 2026-11-24
 method: core logging
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/02_core_logging.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Protocol: Core Logging and Description

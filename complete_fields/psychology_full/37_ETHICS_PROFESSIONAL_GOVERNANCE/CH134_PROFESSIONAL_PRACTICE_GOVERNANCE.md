@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-134
 keywords: [professional-practice, licensure, governance, standards-of-practice, supervision, continuing-education, professional-organization, accountability]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH134_PROFESSIONAL_PRACTICE_GOVERNANCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Professional Practice and Governance

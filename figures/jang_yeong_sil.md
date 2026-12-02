@@ -1,3 +1,10 @@
+---
+title: Jang Yeong-sil
+corpus_id: figures
+corpus_path: figures/jang_yeong_sil.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Jang Yeong-sil
 
 Jang Yeong-sil (c. 1390–c. 1474) was a Korean inventor, engineer, and scientist of the early Joseon dynasty. Born into a family of artisans and engineers, he rose to prominence through his mechanical genius and eventually served under King Sejong the Great, one of Korea's most celebrated rulers. He is remembered as one of the most accomplished engineers in Korean history and a central figure in the scientific achievements of the Sejong era.

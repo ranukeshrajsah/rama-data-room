@@ -1,3 +1,10 @@
+---
+title: 07. Vector Autoregression and Structural VAR
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/07_VAR_and_Structural_VAR.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. Vector Autoregression and Structural VAR
 
 ## 7.1 The VAR Model

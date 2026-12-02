@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [3D perception, depth estimation, stereo vision, point clouds, 3D reconstruction, NeRF, Gaussian splatting, SLAM, scene graphs]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/08_COMPUTER_VISION_PERCEPTION/CH043_3D_PERCEPTION_AND_SCENE_RECONSTRUCTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # 3D Perception — Depth Estimation, Reconstruction, NeRF, and Gaussian Splatting

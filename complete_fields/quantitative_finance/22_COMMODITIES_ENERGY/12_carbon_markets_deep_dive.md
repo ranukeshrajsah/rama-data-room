@@ -1,3 +1,10 @@
+---
+title: "22.12 — Carbon Markets in Depth: EU ETS, Compliance, and Price Dynamics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/12_carbon_markets_deep_dive.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.12 — Carbon Markets in Depth: EU ETS, Compliance, and Price Dynamics
 
 ## 1. Emissions Trading as a Commodity Market

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-145
 keywords: [systems-neuroscience, neural-circuits, connectivity, neuromodulation, behavior]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/06_BIOLOGICAL_PSYCHOLOGY/CH145_SYSTEMS_NEUROSCIENCE_BEHAVIOR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Systems Neuroscience of Human Behavior

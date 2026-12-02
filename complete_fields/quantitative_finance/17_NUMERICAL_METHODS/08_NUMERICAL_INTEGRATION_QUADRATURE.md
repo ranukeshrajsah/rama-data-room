@@ -1,3 +1,10 @@
+---
+title: "08 — Numerical Integration and Quadrature"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/08_NUMERICAL_INTEGRATION_QUADRATURE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08 — Numerical Integration and Quadrature
 
 ## 8.1 Problem formulation

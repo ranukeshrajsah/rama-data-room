@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/ocean_acidification_and_marine_ecosystem_impacts.md
 ---
 
 Ocean acidification—the decrease in ocean pH caused by the absorption of atmospheric CO2—is a major threat to marine ecosystems. Acidification affects organisms that build calcium carbonate shells and skeletons (e.g., corals, molluscs, some plankton), and it can also affect other organisms through changes in physiology and behavior. This document describes ocean acidification, its impacts on marine ecosystems, and its implications for marine biodiversity and fisheries.

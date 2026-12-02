@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/senescence/flower_and_fruit_senescence.md
 ---
 
 **Flower and fruit senescence** refers to the programmed aging and death of floral organs after pollination and fertilization, and the subsequent changes in fruits as they mature, ripen, and senesce. Floral senescence begins soon after pollination and involves wilting, color changes, and abscission of petals; fruit senescence involves ripening, over-ripening, and eventual decay or dispersal. These processes are hormonally regulated and ecologically important — they determine reproductive success, seed dispersal timing, and plant resource allocation (see `leaf_senescence.md`, `seed_development.md`, `organ_abscission.md`).

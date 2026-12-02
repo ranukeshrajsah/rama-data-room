@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-163
 keywords: [projective-techniques, rorschach, tati, thematic-apperception, assessment-validity, performance-based-assessment]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH163_PROJECTIVE_TECHNIQUES_EVIDENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Projective Techniques and Their Evidence Base

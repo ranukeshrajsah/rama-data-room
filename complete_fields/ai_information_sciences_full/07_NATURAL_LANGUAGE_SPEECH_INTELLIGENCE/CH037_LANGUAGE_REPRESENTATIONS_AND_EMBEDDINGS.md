@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [word embeddings, subword embeddings, contextual embeddings, sentence embeddings, document embeddings, cross-lingual representations, distributional semantics, representation geometry]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/07_NATURAL_LANGUAGE_SPEECH_INTELLIGENCE/CH037_LANGUAGE_REPRESENTATIONS_AND_EMBEDDINGS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Language Representations — Word, Subword, Contextual, and Document Embeddings

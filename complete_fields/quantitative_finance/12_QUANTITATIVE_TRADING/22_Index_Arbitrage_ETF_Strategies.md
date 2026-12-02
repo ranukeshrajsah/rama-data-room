@@ -1,3 +1,10 @@
+---
+title: "22 — Index Arbitrage and ETF Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/22_Index_Arbitrage_ETF_Strategies.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 22 — Index Arbitrage and ETF Strategies
 
 ## 22.1 Index Arbitrage

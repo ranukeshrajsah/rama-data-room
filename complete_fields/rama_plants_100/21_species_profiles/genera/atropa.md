@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/atropa.md
 ---
 
 *Atropa` L. is the belladonna genus of the nightshade family Solanaceae, containing the famous deadly nightshade (*A. belladonna`) — a highly toxic plant that has been used in medicine, witchcraft, and poison for centuries. The genus contains only one or two species.

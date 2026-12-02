@@ -1,3 +1,10 @@
+---
+title: "03 — Interview Preparation: Coding, System Design, and Market-Making Games"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/03_interview_prep_coding_system_design.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03 — Interview Preparation: Coding, System Design, and Market-Making Games
 
 ## 3.1 Coding Interviews

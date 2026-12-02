@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Cook (1971)", "Karp (1972)", "Sipser", "Garey and Johnson"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/04_np_completeness.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # NP-Completeness: The Theory of Hard Search Problems

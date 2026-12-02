@@ -13,6 +13,10 @@ sources: [Cormen et al., Introduction to Algorithms; Kleinberg & Tardos, Algorit
 evidence_class: mathematically_proven
 related: [alg.divide_conquer, alg.backtracking, alg.approximation]
 status: COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/02_greedy_and_dynamic_programming.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Greedy Algorithms and Dynamic Programming

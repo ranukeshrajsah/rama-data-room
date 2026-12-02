@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-foundations
 evidence_labels: [DIRECTLY OBSERVED, THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/02_FOUNDATIONS_OF_ASTRONOMY/celestial_sphere_apparent_sky.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Celestial Sphere and the Apparent Sky

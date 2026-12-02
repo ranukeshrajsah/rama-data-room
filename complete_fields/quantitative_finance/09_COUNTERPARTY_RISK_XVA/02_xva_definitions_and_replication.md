@@ -1,3 +1,10 @@
+---
+title: "02. The XVA Family: CVA, DVA, FVA, MVA, and KVA — Definitions and Replication"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/02_xva_definitions_and_replication.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. The XVA Family: CVA, DVA, FVA, MVA, and KVA — Definitions and Replication
 
 ## 2.1 Introduction

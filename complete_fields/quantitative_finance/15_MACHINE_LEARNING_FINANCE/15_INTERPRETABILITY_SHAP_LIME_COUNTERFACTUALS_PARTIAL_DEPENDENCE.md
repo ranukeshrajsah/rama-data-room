@@ -1,3 +1,10 @@
+---
+title: "15.15 Interpretability and Explainable AI for Financial Machine Learning: SHAP, LIME, Counterfactuals, and Partial Dependence"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/15_INTERPRETABILITY_SHAP_LIME_COUNTERFACTUALS_PARTIAL_DEPENDENCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.15 Interpretability and Explainable AI for Financial Machine Learning: SHAP, LIME, Counterfactuals, and Partial Dependence
 
 ## 15.15.1 Overview

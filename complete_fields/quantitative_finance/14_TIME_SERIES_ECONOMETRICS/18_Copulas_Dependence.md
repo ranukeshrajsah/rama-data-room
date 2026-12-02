@@ -1,3 +1,10 @@
+---
+title: 18. Copulas and Dependence Modeling for Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/18_Copulas_Dependence.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18. Copulas and Dependence Modeling for Financial Time Series
 
 ## 18.1 Beyond Correlation: Modeling Dependence

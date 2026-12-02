@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/xylem_vs_phloem.md
 ---
 
 **Xylem** and **phloem** are the two conducting tissues of vascular plants, specialized for opposite transport tasks: xylem moves water and dissolved minerals **upward** from roots to shoots driven by transpiration pull; phloem moves photosynthates and other solutes **bidirectionally** from sources to sinks driven by osmotic pressure gradients. They are functionally complementary but anatomically and physiologically distinct, and their coordination is essential to plant function.

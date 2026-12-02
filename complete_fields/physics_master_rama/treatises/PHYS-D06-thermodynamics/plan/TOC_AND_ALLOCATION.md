@@ -1,3 +1,12 @@
+---
+title: "PHYS-D06 THERMODYNAMICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24"
+part_percentages: "standard BLUEPRINT §13 allocation; minor adjustments noted below."
+---
 # PHYS-D06 THERMODYNAMICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24

@@ -1,0 +1,73 @@
+path	record_id	title	document_type	corpus_id	bytes
+01_important_events/01_french_revolution.md		01 french revolution	document	main	74300
+01_important_events/02_american_revolution.md		02 american revolution	document	main	69052
+01_important_events/03_russian_revolution.md		03 russian revolution	document	main	67563
+01_important_events/04_world_war_i.md		04 world war i	document	main	64957
+01_important_events/05_world_war_ii.md		05 world war ii	document	main	64464
+01_important_events/06_industrial_revolution.md		06 industrial revolution	document	main	72073
+01_important_events/07_cuban_missile_crisis.md		07 cuban missile crisis	document	main	68092
+01_important_events/08_fall_of_berlin_wall.md		08 fall of berlin wall	document	main	66310
+01_important_events/09_september_11_attacks.md		09 september 11 attacks	document	main	67023
+01_important_events/10_rwandan_genocide.md		10 rwandan genocide	document	main	71099
+02_autobiographies/01_the_autobiography_of_malcolm_x.md		01 the autobiography of malcolm x	document	main	67838
+02_autobiographies/02_long_walk_to_freedom.md		02 long walk to freedom	document	main	68481
+02_autobiographies/03_the_diary_of_anne_frank.md		03 the diary of anne frank	document	main	67662
+02_autobiographies/04_narrative_of_the_life_of_frederick_douglass.md		04 narrative of the life of frederick douglass	document	main	70409
+02_autobiographies/05_gandhi_an_autobiography.md		05 gandhi an autobiography	document	main	72818
+02_autobiographies/06_autobiography_of_benjamin_franklin.md		06 autobiography of benjamin franklin	document	main	74017
+02_autobiographies/07_dreams_from_my_father.md		07 dreams from my father	document	main	73128
+02_autobiographies/08_up_from_slavery.md		08 up from slavery	document	main	77364
+02_autobiographies/09_the_color_of_water.md		09 the color of water	document	main	74027
+02_autobiographies/10_my_life_on_the_road.md		10 my life on the road	document	main	78407
+03_research_papers/01_watson_and_crick_1953_double_helix.md		01 watson and crick 1953 double helix	document	main	81178
+03_research_papers/02_milgram_1963_obedience_to_authority.md		02 milgram 1963 obedience to authority	document	main	89192
+03_research_papers/03_asch_1951_conformity_experiments.md		03 asch 1951 conformity experiments	document	main	87541
+03_research_papers/04_loftus_and_palmer_1974_reconstruction_of_automobile_destruction.md		04 loftus and palmer 1974 reconstruction of automobile destruction	document	main	73432
+03_research_papers/05_festinger_1959_theory_of_cognitive_dissonance.md		05 festinger 1959 theory of cognitive dissonance	document	main	71825
+03_research_papers/06_bandura_1961_bobo_doll_experiment.md		06 bandura 1961 bobo doll experiment	document	main	71440
+03_research_papers/07_zimbardo_1971_stanford_prison_experiment.md		07 zimbardo 1971 stanford prison experiment	document	main	70529
+03_research_papers/08_mischel_1972_marshmallow_test.md		08 mischel 1972 marshmallow test	document	main	73243
+03_research_papers/09_seligman_1967_learned_helplessness.md		09 seligman 1967 learned helplessness	document	main	70802
+03_research_papers/10_kahneman_and_tversky_1979_prospect_theory.md		10 kahneman and tversky 1979 prospect theory	document	main	30171
+04_philosophical_treatises/01_plato_the_republic.md		01 plato the republic	document	main	70430
+04_philosophical_treatises/02_aristotle_nicomachean_ethics.md		02 aristotle nicomachean ethics	document	main	70916
+04_philosophical_treatises/03_descartes_meditations_on_first_philosophy.md		03 descartes meditations on first philosophy	document	main	70217
+04_philosophical_treatises/04_kant_critique_of_pure_reason.md		04 kant critique of pure reason	document	main	73198
+04_philosophical_treatises/05_nietzsche_on_the_genealogy_of_morals.md		05 nietzsche on the genealogy of morals	document	main	70518
+04_philosophical_treatises/06_wittgenstein_philosophical_investigations.md		06 wittgenstein philosophical investigations	document	main	72648
+04_philosophical_treatises/07_heidegger_being_and_time.md		07 heidegger being and time	document	main	71754
+05_documentaries/01_an_inconvenient_truth.md		01 an inconvenient truth	document	main	71445
+05_documentaries/02_free_solo.md		02 free solo	document	main	69162
+05_documentaries/03_13th.md		03 13th	document	main	68966
+05_documentaries/04_the_fog_of_war.md		04 the fog of war	document	main	67561
+05_documentaries/05_food_inc.md		05 food inc	document	main	58784
+05_documentaries/08_grizzly_man.md		08 grizzly man	document	main	70029
+06_history_and_civilizations/01_the_roman_empire.md		01 the roman empire	document	main	37487
+06_history_and_civilizations/05_the_han_dynasty.md		05 the han dynasty	document	main	64524
+07_biographies_and_memoirs/01_walter_isaacson_albert_einstein.md		01 walter isaacson albert einstein	document	main	39497
+07_biographies_and_memoirs/05_robin_lane_fox_alexander_the_great.md		05 robin lane fox alexander the great	document	main	41086
+07_biographies_and_memoirs/08_taylor_branch_parting_the_waters.md		08 taylor branch parting the waters	document	main	37020
+08_scientific_reports/01_ipcc_ar6_working_group_i.md		01 ipcc ar6 working group i	document	main	62736
+08_scientific_reports/08_who_world_malaria_report.md		08 who world malaria report	document	main	60747
+09_essays_and_articles/01_orwell_politics_and_the_english_language.md		01 orwell politics and the english language	document	main	35758
+09_essays_and_articles/05_mill_on_liberty.md		05 mill on liberty	document	main	66194
+09_essays_and_articles/08_swift_a_modest_proposal.md		08 swift a modest proposal	document	main	44273
+10_briefings_and_policy/01_un_sdg_report_2023.md		01 un sdg report 2023	document	main	74143
+10_briefings_and_policy/05_imf_world_economic_outlook.md		05 imf world economic outlook	document	main	38165
+10_briefings_and_policy/08_who_universal_health_coverage_report.md		08 who universal health coverage report	document	main	73069
+11_literary_works/01_to_kill_a_mockingbird.md		01 to kill a mockingbird	document	main	41666
+11_literary_works/05_moby_dick.md		05 moby dick	document	main	30276
+11_literary_works/08_frankenstein.md		08 frankenstein	document	main	57695
+12_religious_and_spiritual_texts/01_the_bible.md		01 the bible	document	main	54821
+14_psychology_and_behavioral_science/08_wilson_the_moral_animal.md		08 wilson the moral animal	document	main	17209
+28_archives_and_primary_sources/01_the_federalist_papers.md		01 the federalist papers	document	main	75339
+28_archives_and_primary_sources/02_declaration_of_independence.md		02 declaration of independence	document	main	71565
+28_archives_and_primary_sources/03_us_constitution.md		03 us constitution	document	main	73412
+28_archives_and_primary_sources/04_magna_carta.md		04 magna carta	document	main	68435
+28_archives_and_primary_sources/05_code_of_hammurabi.md		05 code of hammurabi	document	main	64383
+28_archives_and_primary_sources/06_the_twelve_tables.md		06 the twelve tables	document	main	70417
+28_archives_and_primary_sources/07_napoleonic_code.md		07 napoleonic code	document	main	71972
+28_archives_and_primary_sources/08_engels_the_condition_of_the_working_class_in_england.md		08 engels the condition of the working class in england	document	main	72438
+28_archives_and_primary_sources/09_treaty_of_tordesillas.md		09 treaty of tordesillas	document	main	72725
+28_archives_and_primary_sources/10_treaty_of_westphalia.md		10 treaty of westphalia	document	main	80455
+_PROGRESS.md		Corpus build plan — 28 categories x 10 entries (280 total)	meta	main	12841

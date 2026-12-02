@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/excretion_and_osmoregulation.md
 ---
 
 **Excretion** — the elimination of metabolic wastes (nitrogenous compounds, CO₂) — and **osmoregulation** — the maintenance of water and ion balance — are coupled problems that animals solve through diverse mechanisms. Because animals live in environments ranging from freshwater to seawater to desert air, their excretory and osmoregulatory systems must match environmental conditions. This document covers nitrogen excretion strategies, water and ion balance, and the excretory organs that have evolved across animal diversity.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p19-21
 keywords: [missing data, MCAR, MAR, MNAR, ignorability, missing at random, nonignorable missingness, likelihood-based inference, IPW, complete-case analysis, selection models]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/19_MISSING_DATA_MEASUREMENT_QUALITY/CH073_MISSING_DATA_MECHANISMS_LIKELIHOOD_INFERENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Missing Data Mechanisms and Likelihood-Based Inference

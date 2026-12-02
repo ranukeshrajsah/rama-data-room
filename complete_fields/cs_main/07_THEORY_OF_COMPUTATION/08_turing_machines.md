@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Turing, 'On computable numbers, with an application to the Entscheidungsproblem' (1936)", "Sipser", "Cutland, Computability"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/08_turing_machines.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Turing Machines: The Canonical Model of Computation

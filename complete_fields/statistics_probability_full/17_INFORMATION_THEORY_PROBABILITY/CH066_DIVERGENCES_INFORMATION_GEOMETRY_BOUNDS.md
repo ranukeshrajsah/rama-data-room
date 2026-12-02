@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p16-18-v2
 keywords: [KL divergence, information geometry, Fisher-Rao metric, exponential family, Fano inequality, Le Cam method, minimax bounds, mutual information bounds, two-sample testing, data processing inequality]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/17_INFORMATION_THEORY_PROBABILITY/CH066_DIVERGENCES_INFORMATION_GEOMETRY_BOUNDS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Divergences, Information Geometry, and Information-Theoretic Lower Bounds — Fano, Le Cam, and the Limits of Inference
 

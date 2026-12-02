@@ -1,3 +1,10 @@
+---
+title: Peter abelard
+corpus_id: figures
+corpus_path: figures/peter_abelard.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         PETER ABELARD
             A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

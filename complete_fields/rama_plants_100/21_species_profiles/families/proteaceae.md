@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Southern Hemisphere
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/proteaceae.md
 ---
 
 **Proteaceae** (the protea family) is a family of roughly **1,700–1,800 species** in ~80–90 genera (POWO estimates; counts vary). Members are predominantly **woody trees or shrubs**, characterized by **simple, often leathery leaves** (frequently with entire margins), **actinomorphic flowers** with **4 sepals and 0 petals** (petaloid tepals), **superior ovaries**, and **follicle or nut fruits**. The family includes *Protea* (protea), *Banksia* (banksias), *Grevillea*, *Hakea*, and *Macadamia*.

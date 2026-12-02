@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/muscle_types_and_musculoskeletal_architecture.md
 ---
 
 **Muscle** is the animal's engine of movement — specialized contractile tissue that converts chemical energy into mechanical force. Animal muscles come in several fundamentally different types — striated, smooth, and cardiac in vertebrates; obliquely striated and smooth in invertebrates — each adapted to different functional demands. The **musculoskeletal system** integrates muscle with skeleton and connective tissue to produce locomotion, posture, feeding, and manipulation. This document covers muscle types, their cellular architecture, and how muscles are organized into functional systems.

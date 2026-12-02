@@ -1,3 +1,11 @@
+---
+title: 02 long walk to freedom
+corpus_id: main
+corpus_path: main/02_autobiographies/02_long_walk_to_freedom.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE BOOK AND ITS MAKING
+---
 ================================================================================
 LONG WALK TO FREEDOM
 An Autobiography by Nelson Mandela

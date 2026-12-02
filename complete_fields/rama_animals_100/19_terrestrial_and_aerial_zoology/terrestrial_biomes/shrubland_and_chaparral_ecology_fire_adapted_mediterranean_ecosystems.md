@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/shrubland_and_chaparral_ecology_fire_adapted_mediterranean_ecosystems.md
 ---
 
 Shrublands and chaparral—fire-adapted ecosystems dominated by shrubs and small trees—are among the most distinctive and biodiverse ecosystems in Mediterranean climate regions. These ecosystems are characterized by hot, dry summers, cool, wet winters, and frequent fires. They support diverse communities of plants and animals that are adapted to fire and drought. This document describes shrubland and chaparral ecology, their animal communities, and their conservation challenges.

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D37 GEOPHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works; DOIs/ISBNs included where stable. Entries marked \"(verify)\" require final cross-check of venue/page numbers at Stage-4 bibliography compilation; none are fabricated. In-text citations use [D37-Bnn] mapping to this file."
+---
 # PHYS-D37 GEOPHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works; DOIs/ISBNs included where stable. Entries marked "(verify)" require final cross-check of venue/page numbers at Stage-4 bibliography compilation; none are fabricated. In-text citations use [D37-Bnn] mapping to this file.

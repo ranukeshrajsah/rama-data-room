@@ -1,3 +1,14 @@
+---
+title: "Microbiology Master Corpus (MMC) — Design Specification"
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/00_CORPUS_CHARTER/SPECIFICATION.md
+document_type: document
+last_reviewed: 2026-11-29
+part_i_foundations_01_div_1_3: "d1 Foundations of microbiology (scope, diversity, habitats, branches, microbe–macrobe relations); d2 History (Leeuwenhoek→spontaneous generation→germ theory→pure culture→virology→antibiotics→molecular→genomics); d3 Fundamental concepts (cell theory, growth, inheritance, metabolism, adaptation, evolution, host relations, communities, biotech)."
+part_iii_bacteriology_03_div_6_8: "d6 Bacterial diversity (domains, Gram+/-, Proteobacteria, Firmicutes/Bacillota, Actinomycetota, Cyanobacteria, Spirochaetes, Chlamydiae, Bacteroidota, Mycoplasmas, uncultured); d7 Bacterial structure/physiology (cell wall, membrane, nucleoid, ribosomes, capsule, flagella, pili, endospores, division, growth); d8 Bacterial genetics (chromosome, plasmids, operons, regulation, replication, mutation/repair, transformation/transduction/conjugation, MGEs, CRISPR)."
+part_iv_archaea_04_div_9_10: "d9 Archaeal diversity (Euryarchaeota, Thermoproteota, Asgard, methanogens, halophiles, thermophiles); d10 Archaeal cell biology (ether lipids, S-layer, chromosomes, transcription/translation, methanogenesis, extremophile adaptations)."
+part_v_virology_05_div_11_13: "d11 General virology (architecture, capsids/envelopes, genomes, classification, replication, entry/release, host interactions, evolution, ecology); d12 Viral diversity (DNA/RNA, retro, phages, plant/animal/human, giant viruses, satellites, viroids, prions); d13 Viral genetics/evolution/pathogenesis (quasispecies, reassortment, immune evasion, latency, oncoge"
+---
 # Microbiology Master Corpus (MMC) — Design Specification
 
 Canonical name: `Microbiology_Master_Corpus`. Covers all microorganisms: bacteria, archaea, viruses, fungi, protozoa, microalgae, microbial eukaryotes, communities/microbiomes — molecular mechanisms to planetary ecology.

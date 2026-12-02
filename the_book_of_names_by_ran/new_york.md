@@ -780,6 +780,10 @@ source_note: >
   Converted from an externally-supplied treatise; intended as the parent topic
   record for New York. Sub-topics (boroughs, neighbourhoods, economy, transport,
   culture, environment, politics) should become independent records.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/new_york.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # New York
 

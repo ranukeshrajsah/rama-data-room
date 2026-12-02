@@ -13,6 +13,10 @@ sources: ["Herlihy & Shavit — The Art of Multiprocessor Programming", "OpenMP 
 evidence_class: widely_accepted_practice
 related: ["conc-001", "conc-005", "conc-010", "os-003"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/03_shared_memory_parallelism.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Shared Memory Parallelism

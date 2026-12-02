@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Whiley et al. 1988; Menge et al. 1997
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/avocado_root_rot.md
 ---
 
 **Phytophthora root rot** of avocado (*Persea americana` Mill.) is caused by the oomycete *Phytophthora cinnamomi` Rands. It is the most important root disease of avocado worldwide, causing root rot, canopy decline, and tree death in poorly drained or infested soils; it has no known cure once established.

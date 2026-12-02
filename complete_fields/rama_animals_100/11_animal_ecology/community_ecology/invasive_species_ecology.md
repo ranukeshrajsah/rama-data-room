@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Sax et al. 2005; Simberloff et al. 2013; Liebhold et al. 1995; Mack et al. 2000
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/invasive_species_ecology.md
 ---
 
 Invasive species — non-native organisms that spread and cause ecological or economic harm — are among the most significant drivers of global biodiversity change. Unlike introduced species that remain benign, invasive species establish, spread, and alter ecosystems, often with severe consequences for native species and ecosystem function. This document covers the ecology of invasive animals, the mechanisms by which they succeed, their impacts, and the challenges of management.

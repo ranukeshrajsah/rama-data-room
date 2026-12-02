@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Fahrig 2003; Harrison & Bruna 1999; Wilson et al. 2016; Haddad et al. 2015
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/disturbance/habitat_fragmentation.md
+document_type: document
 ---
 
 Habitat fragmentation is the breaking of continuous habitat into smaller, isolated patches — by roads, agriculture, development, resource extraction. Fragmentation reduces habitat area, increases isolation, creates edge effects — threatening biodiversity. This document examines habitat fragmentation and its ecological consequences.

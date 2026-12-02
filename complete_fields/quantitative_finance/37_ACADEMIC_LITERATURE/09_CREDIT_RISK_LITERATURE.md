@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Credit Risk Literature"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/09_CREDIT_RISK_LITERATURE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Structural and reduced-form credit-risk models, intensity-based default models, credit spreads, recovery risk, portfolio credit risk, and regulatory credit capital. The annotations emphasize the mathematical foundations and empirical relevance of credit derivatives and structured credit."
+---
 # Annotated Bibliography — Credit Risk Literature
 
 **Status:** Deep  

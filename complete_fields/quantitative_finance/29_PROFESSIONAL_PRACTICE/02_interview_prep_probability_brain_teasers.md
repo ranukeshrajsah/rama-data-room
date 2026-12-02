@@ -1,3 +1,13 @@
+---
+title: "02 — Interview Preparation: Probability Puzzles and Brain Teasers"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/02_interview_prep_probability_brain_teasers.md
+document_type: document
+last_reviewed: 2026-11-30
+problem: "You pick one of three doors. Behind one is a car; behind the other two are goats. The host, who knows what's behind each door, opens one of the other doors revealing a goat. Should you switch to the remaining door?"
+solution: "Yes — switching doubles your win probability from 1/3 to 2/3. The host's action provides information: the opened door was guaranteed to be a goat, so the remaining door has a 2/3 chance."
+interview_lesson: conditional probability and updating beliefs.
+---
 # 02 — Interview Preparation: Probability Puzzles and Brain Teasers
 
 ## 2.1 Why Puzzles Matter

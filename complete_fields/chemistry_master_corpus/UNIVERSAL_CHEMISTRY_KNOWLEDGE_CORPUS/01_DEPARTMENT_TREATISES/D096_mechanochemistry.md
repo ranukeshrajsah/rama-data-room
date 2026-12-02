@@ -1,3 +1,10 @@
+---
+title: "D096 — Mechanochemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D096_mechanochemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D096 — Mechanochemistry
 - Domain ID: D096
 - Department: XX — Frontier and Integrative Chemistry

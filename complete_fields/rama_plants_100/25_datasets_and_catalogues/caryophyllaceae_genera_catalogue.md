@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, centres in Mediterranean, western Asi
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Caryophyllales, Caryophyllaceae); POWO; World Checklist of Caryophyllaceae; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/caryophyllaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Caryophyllaceae (Pink/Chickweed Family) — Major Genera Catalogue

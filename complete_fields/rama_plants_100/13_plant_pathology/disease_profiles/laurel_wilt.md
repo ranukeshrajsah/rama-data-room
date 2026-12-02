@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Hughes et al. 2013; Harrington et al. 2008
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/laurel_wilt.md
 ---
 
 **Laurel wilt** is a devastating vascular wilt disease of laurel trees (*Persea` spp.) caused by the ascomycete *Raffaelea lauricola` T.C. Harr., Fraedrich & Aghayeva. It is transmitted by the redbay ambrosia beetle (*Xyleborus glabratus` Eichhoff) and has caused widespread death of redbay (*Persea borbonia`), sassafras (*Sassafras albidum`), and other laurel species in the southeastern United States.

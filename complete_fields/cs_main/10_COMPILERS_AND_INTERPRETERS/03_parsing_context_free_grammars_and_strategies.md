@@ -18,6 +18,10 @@ sources:
 evidence_class: mathematically_proven
 related: [comp-lexical-analysis, comp-abstract-syntax-trees, comp-semantic-analysis]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/03_parsing_context_free_grammars_and_strategies.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Parsing and Context-Free Grammars: LL, LR, and Practical Parsing Strategies

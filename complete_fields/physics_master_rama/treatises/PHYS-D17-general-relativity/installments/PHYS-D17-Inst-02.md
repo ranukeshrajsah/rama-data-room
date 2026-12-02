@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 17 — GENERAL RELATIVITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/installments/PHYS-D17-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D17
+department: "IV — Modern Physics and Relativity"
+domain_number: 17
+domain_title: General Relativity
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "5,514 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 2 of 9 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Special relativity (PHYS-D16), vector and tensor calculus, differential equations, Lagrangian mechanics (PHYS-D01/D02), elementary differential geometry"
+primary_subjects: "Spacetime geometry, curvature, field equations, exact solutions, experimental tests, black-hole geometry, gravitational waves at geometric level"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D09, PHYS-D16, PHYS-D20, PHYS-D21, PHYS-D31, PHYS-D33, PHYS-D34, PHYS-D35, PHYS-D41, PHYS-D42, PHYS-D44, PHYS-D46, PHYS-D47, PHYS-D48"
+mathematical_requirements: "Differentiable manifolds, tensors, affine connections, Riemannian/Lorentzian geometry, differential forms (introductory), variational calculus"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Einstein 1907/1911/1913-15/1916/1917; Schwarzschild 1916; Hilbert 1915; Weyl 1918; Friedmann 1922/24; Penrose 1965; Hawking 1967; Kerr 1963; Oppenheimer–Snyder 1939; Hulse–Taylor 1975"
+secondary_sources: "MTW; Wald; Carroll; Weinberg; Landau–Lifshitz; Straumann; Hawking–Ellis; Will; Stachel; Corry–Renn–Stachel; Norton; Kennefick"
+known_limitations: "Installments 3–9 pending; Parts 2–15 incomplete; Part 3 opened through §3.6; Parts 4–15 unwritten"
+next_installment: "PHYS-D17-Inst-03.md (Part 3 §3.7–3.13; Part 4 §4.1–4.5)"
+---
 # PHYSICS DOMAIN 17 — GENERAL RELATIVITY
 
 ```

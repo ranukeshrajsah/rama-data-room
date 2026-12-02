@@ -1,3 +1,10 @@
+---
+title: "08 — Strategy Capacity, Crowding, and the Lifecycle of Quantitative Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/08_Capacity_Crowding_Strategy_Lifecycle.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08 — Strategy Capacity, Crowding, and the Lifecycle of Quantitative Strategies
 
 ## 8.1 Capacity: The Limit of Scalability

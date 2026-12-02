@@ -10,6 +10,7 @@ geographic_scope: global — freshwater habitats worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/lycophytes/quillworts_isoetes.md
 ---
 
 **Isoetes** (quillworts) is a genus of lycophytes comprising roughly 150 species of small, aquatic or semi-aquatic plants. They are the only lycophyte genus that is fully aquatic, growing submerged or emergent in freshwater habitats ranging from oligotrophic lakes to ephemeral pools. Isoetes is notable for its unusual morphology — a rosette of long, hollow, quill-like leaves — and for its heterospory, which is a key step toward the evolution of the seed habit.

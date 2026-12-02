@@ -1,3 +1,14 @@
+---
+title: "PHYS-D32 STELLAR PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D32-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "84,000 words (within Blueprint 75k–100k band; elevated above the 75k index default for the breadth of stellar structure, nucleosynthesis, atmospheres, evolution, and multiplicity — see TOC §allocation)"
+research_cutoff: 2026-11-24
+---
 # PHYS-D32 STELLAR PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D32-RECON

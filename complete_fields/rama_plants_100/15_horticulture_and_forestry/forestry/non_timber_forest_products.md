@@ -10,6 +10,7 @@ geographic_scope: global — all forest ecosystems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/non_timber_forest_products.md
 ---
 
 **Non-timber forest products (NTFPs)** are all forest products other than timber — including food (fruits, nuts, mushrooms, berries), medicinal plants, fibers, resins, gums, essential oils, and other plant-derived materials. NTFPs are important for subsistence and income for millions of people worldwide, particularly in developing countries. They are also increasingly important for niche markets in developed countries.

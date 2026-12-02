@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [HIV, hepatitis B, hepatitis C, herpesviruses, cytomegalovirus, Epstein-Barr, varicella-zoster, Ebola, Marburg, Zika, West Nile, dengue, chikungunya, rabies, arboviruses, emerging viruses, viral latency]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH080_MEDICAL_VIROLOGY_BLOOD_BORNE_LATENT_AND_EMERGING_VIRUSES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Medical Virology II: Blood-Borne, Hepatitis, Persistent/Latent, and Emerging Viruses

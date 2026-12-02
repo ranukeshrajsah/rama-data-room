@@ -1,3 +1,10 @@
+---
+title: "15 — Real-Time Analytics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/15_REAL_TIME_ANALYTICS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15 — Real-Time Analytics
 
 ## 15.1 Real-time vs. batch analytics

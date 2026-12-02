@@ -1,3 +1,10 @@
+---
+title: "02 — Iterative Linear Solvers, Sparse Matrices, and Preconditioning"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/02_ITERATIVE_SOLVERS_SPARSE_PRECONDITIONING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02 — Iterative Linear Solvers, Sparse Matrices, and Preconditioning
 
 ## 2.1 When iteration beats factorization

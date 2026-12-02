@@ -10,6 +10,7 @@ geographic_scope: global — all seed-producing plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/propagation/seed_propagation.md
 ---
 
 **Seed propagation** is the production of plants from seeds — the most common and widely used method of plant propagation. Seeds are the plant's natural means of reproduction and dispersal; they contain the genetic information and stored nutrients necessary for germination and early growth. Seed propagation is used for most annual and biennial crops, many perennials, and a wide range of trees and shrubs. It is also essential for breeding, conservation, and the production of genetically diverse planting stock.

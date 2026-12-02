@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/bract.md
 ---
 
 A **bract** is a modified leaf associated with a flower or inflorescence — it may be small and scale-like or large and showy. Bracts protect developing flowers, attract pollinators, or support the inflorescence. They are distinct from sepals (which are part of the flower) — bracts are associated with the flower but not part of it.

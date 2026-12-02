@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Lagrange theorem, group theory, subgroup order, cosets]
 sources: [Dummit & Foote "Abstract Algebra", Artin "Algebra"]
 related: [eq-rank-nullity, dm-algebraic-structures, mf-abstract-algebra]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_lagrange_theorem_group.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Lagrange's Theorem (Group Theory)

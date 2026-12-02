@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/barley.md
 ---
 
 **Barley** (*Hordeum vulgare* L.) is a temperate annual cereal grain grown on about 49 million hectares worldwide, mainly for animal feed, brewing, and food. It is one of the oldest domesticated crops and remains important in many temperate and Mediterranean regions.

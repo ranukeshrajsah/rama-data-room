@@ -1,3 +1,10 @@
+---
+title: Karl marx
+corpus_id: figures
+corpus_path: figures/karl_marx.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    KARL MARX, 1818–1883 CE
      A TREATISE ON THE LIFE, THINKING, AND ENDURING

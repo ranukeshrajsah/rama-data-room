@@ -1,3 +1,11 @@
+---
+title: The origin of life
+corpus_id: the_origin_of_life_md
+corpus_path: the_origin_of_life.md
+document_type: document
+last_reviewed: 2026-11-30
+chapter_1: "INTRODUCTION — THE GREATEST QUESTION IN SCIENCE"
+---
 HOW DID LIFE ORIGINATE AND EVOLVE ON EARTH?
 A Comprehensive Scientific Examination of the Origin of Life, Biological Evolution, Natural Selection, Genetic Inheritance, the Emergence of Complex Organisms, Mass Extinctions, Human Evolution, and the Unresolved Questions Surrounding Life's History
 

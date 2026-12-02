@@ -1,3 +1,10 @@
+---
+title: "Division 3: Financial Economics and Asset Pricing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 3: Financial Economics and Asset Pricing
 
 ## Overview

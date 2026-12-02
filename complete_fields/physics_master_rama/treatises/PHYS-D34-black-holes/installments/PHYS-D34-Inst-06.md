@@ -1,3 +1,26 @@
+---
+title: "PHYSICS DOMAIN 34 — BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/installments/PHYS-D34-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D34
+department: "VII — Astrophysics and Cosmology"
+domain_number: 34
+domain_title: "Black Hole Physics & Relativistic Astrophysics"
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~7,800 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 6 of 9 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "General relativity at geometric level (PHYS-D17), special relativity (PHYS-D16), differential geometry, hydrodynamics (PHYS-D08), statistical mechanics (PHYS-D07), basic astrophysics (PHYS-D31/D32)"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D23, PHYS-D31, PHYS-D32, PHYS-D33, PHYS-D35, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D48"
+mathematical_requirements: "Lorentzian geometry (quoted from D17), geodesic equation, effective potentials, ODE/PDE solution techniques, perturbation theory (introductory), special functions"
+experimental_requirements: "None assumed; observational foundations documented in Part 8"
+---
 # PHYSICS DOMAIN 34 — BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS
 
 ```

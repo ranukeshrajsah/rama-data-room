@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Begon, Townsend & Harper 2006; Ricklefs & Miller 2014; Thompson 2005
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/biological_interactions.md
 ---
 
 Biological interactions — the ways individuals and species affect each other's fitness — are the engine of community ecology and a major driver of animal evolution. This document surveys the four major interaction types (predation, herbivory, parasitism, mutualism), their ecological consequences, and the coevolutionary dynamics they generate. For mechanism-level detail on specific adaptations (venom, camouflage, parasitic specialisation), see `12_animal_adaptations`.

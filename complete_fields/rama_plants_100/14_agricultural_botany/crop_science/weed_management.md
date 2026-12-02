@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/weed_management.md
 ---
 
 **Weed management** is the practice of controlling unwanted plants (weeds) in crop production. Weeds are the most important biotic constraint in many crop systems, competing with crops for water, nutrients, light, and space.

@@ -10,6 +10,7 @@ geographic_scope: global — seed plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/seeds/seed_coat_and_dormancy.md
 ---
 
 The **seed coat** is the protective outer layer of the seed, derived from the integuments of the ovule. It serves multiple functions: protection, dispersal, and regulation of germination. **Dormancy** is the state of arrested development that prevents germination until conditions are favorable.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Jones & Dangl 2006; Jones et al. 2016; Dangl et al. 2013; Cevik et al. 2019
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/effector_triggered_immunity.md
 ---
 
 **Effector-triggered immunity (ETI)** is the second layer of plant defense, triggered by recognition of specific pathogen effectors by nucleotide-binding leucine-rich repeat (NLR) proteins. It provides specific resistance to pathogens with recognized effectors and often involves a strong hypersensitive response (HR).

@@ -13,6 +13,10 @@ sources: ["Botsch et al. — Polygon Mesh Processing", "Piegl & Tiller — The N
 evidence_class: widely_accepted_practice
 related: [cg-001, cg-007, cg-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/03_geometric_modeling.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Geometric Modeling: Representation, Construction, and Analysis

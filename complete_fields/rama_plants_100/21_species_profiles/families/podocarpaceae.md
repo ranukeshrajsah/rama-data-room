@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Southern Hemisphere
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/podocarpaceae.md
 ---
 
 **Podocarpaceae** (the podocarp family) is a family of roughly **240–280 species** in ~17–20 genera (POWO estimates; counts vary). Members are predominantly **woody conifers** (trees or shrubs), characterized by **evergreen leaves** (often scale-like or needle-like), **unisexual cones** (reduced strobili), **naked seeds** often partially enclosed by a **fleshy aril** (modified cone scale), and **dioecious or monoecious** reproduction. The family includes *Podocarpus*, *Phyllocladus*, and *Nageia*.

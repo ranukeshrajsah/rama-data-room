@@ -1,3 +1,10 @@
+---
+title: "57 — Quantitative Strategies for Inflation and Rates (Deep Dive)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/57_Macro_Strategies_Inflation_Rates.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 57 — Quantitative Strategies for Inflation and Rates (Deep Dive)
 
 ## 57.1 Inflation Trading Deep Dive

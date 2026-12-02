@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/reticulate_vs_parallel_venation.md
 ---
 
 **Reticulate venation** is a net-like pattern of veins that repeatedly branch and rejoin, forming closed areolae (network loops); it is the dominant pattern in eudicots and most "dicot" leaves. **Parallel venation** has veins running roughly parallel from base to margin, typically without forming closed networks; it is the dominant pattern in monocots (grasses, palms, lilies) though some monocots show reticulate patterns and some eudicots show parallel patterns. The distinction is diagnostic for monocot vs. eudicot identification but not absolute.

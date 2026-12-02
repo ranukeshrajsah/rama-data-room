@@ -1,3 +1,10 @@
+---
+title: "Element Archive — Batch 105–118 (Dubnium → Oganesson)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/elements_105_118.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Element Archive — Batch 105–118 (Dubnium → Oganesson)
 - Agent: U2 · Corpus: UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS · Archive: 02_ELEMENT_ARCHIVE
 - Version: 0.1 · Created: 2026-11-24 · Status: draft

@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Cohen et al. 1990; Martinez 1991; Dunne et al. 2002; Montoya et al. 2006
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/food_web_structure.md
+document_type: document
 ---
 
 Food webs describe the feeding relationships among species in an ecosystem — who eats whom. Food web structure — the number of species, links, and their arrangement — determines ecosystem stability, resilience, and function. This document examines food web structure and its ecological significance.

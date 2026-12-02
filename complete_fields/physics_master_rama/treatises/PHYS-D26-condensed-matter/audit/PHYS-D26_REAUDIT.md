@@ -1,3 +1,11 @@
+---
+title: "PHYS-D26 RE-AUDIT — post-errata verification"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/audit/PHYS-D26_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** verification that all audit findings in `audit/PHYS-D26_AUDIT.md` are dispositioned."
+---
 # PHYS-D26 RE-AUDIT — post-errata verification
 
 **Date:** 2026-11-24 · **Scope:** verification that all audit findings in `audit/PHYS-D26_AUDIT.md` are dispositioned.

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/patagonian_flora.md
 ---
 
 **Patagonian flora** covers Patagonia — the southern cone of South America from ~37°S to Cape Horn — a region of temperate grassland, southern beech forest, and desert, with ~3,000–4,000 vascular plant species (estimates vary). The flora is characterized by Gondwanan relicts, extreme wind and drought adaptation, and high endemism in the Andean forests.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/chloroplasts.md
 ---
 
 The **chloroplast** is the double-membrane-bound organelle in which oxygenic photosynthesis occurs, converting light energy into chemical energy stored as carbohydrate and fixed carbon. Beyond photosynthesis, chloroplasts synthesize amino acids, fatty acids, isoprenoids, and many secondary metabolites, store starch transiently or permanently, and act as a signaling hub coordinating nuclear and cytoplasmic responses to light, stress, and development. Chloroplasts descend from an ancient cyanobacterial endosymbiont and retain their own genome, ribosomes, and division machinery — evidence of their origin that persists in every photosynthetic plant cell.

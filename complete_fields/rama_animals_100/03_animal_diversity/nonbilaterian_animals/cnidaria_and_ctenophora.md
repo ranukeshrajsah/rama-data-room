@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/nonbilaterian_animals/cnidaria_and_ctenophora.md
 ---
 
 Cnidaria (jellyfish, corals, anemones, hydras) and Ctenophora (comb jellies) are the two major lineages of non-bilaterian, radially symmetric animals. They share a basic body plan — a sac-like body with a single opening, radial symmetry, and a nerve net — but they differ fundamentally in their nervous systems, feeding structures, and evolutionary relationships. Their phylogenetic position relative to each other and to the rest of the animal tree is one of the most debated questions in animal systematics, with implications for understanding the origins of nervous systems, muscles, and the animal body plan itself.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [Boolean retrieval, vector space model, TF-IDF, BM25, probabilistic retrieval, language models, relevance feedback, query expansion, Rocchio, divergence from randomness]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/16_INFORMATION_RETRIEVAL_SEARCH/CH077_CLASSICAL_IR_MODELS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Classical Information Retrieval Models

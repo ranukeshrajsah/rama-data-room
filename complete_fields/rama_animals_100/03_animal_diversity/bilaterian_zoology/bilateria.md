@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/bilaterian_zoology/bilateria.md
 ---
 
 Bilateria is the clade of animals that are bilaterally symmetric — that is, their bodies can be divided into mirror-image halves by a single sagittal plane. Bilaterians represent the overwhelming majority of animal diversity: with the possible exception of a few derived exceptions, every animal species from flatworms to humans belongs to Bilateria. Bilaterians are characterized by three germ layers (ectoderm, endoderm, mesoderm), a through-gut with a mouth and anus, and a body cavity (coelom or pseudocoelom) in most lineages. They are divided into two major clades: Protostomia and Deuterostomia.

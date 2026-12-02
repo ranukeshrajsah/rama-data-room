@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/guild.md
 ---
 
 A **guild** is a group of species that use the same resources in a similar way — they share the same ecological niche functionally, regardless of taxonomic relatedness. Guilds are used to analyze community structure — species within a guild compete for the same resources.

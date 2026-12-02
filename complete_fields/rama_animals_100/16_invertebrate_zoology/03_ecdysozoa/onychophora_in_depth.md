@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, locomotory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/onychophora_in_depth.md
 ---
 
 This document expands on the onychophoran overview in `onychophora.md`, focusing on anatomical detail, the biology of slime secretion, and the mechanics of locomotion.

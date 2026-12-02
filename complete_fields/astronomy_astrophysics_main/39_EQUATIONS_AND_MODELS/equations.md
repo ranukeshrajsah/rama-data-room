@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: equations_models_specialist
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, EXPERIMENTALLY ESTABLISHED, PRELIMINARY]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/39_EQUATIONS_AND_MODELS/equations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Master Astronomical Equations and Models Archive

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-118
 keywords: [decision-science, risk-perception, probability-judgment, uncertainty, heuristics, decision-analysis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH118_DECISION_SIENCE_RISK.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Decision Science and Risk Perception

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/nucleus_and_nucleolus.md
 ---
 
 The nucleus is the membrane-bound compartment that houses the plant genome, organizes its transcription, and exports the RNA and ribosomal subunits that sustain cytoplasmic protein synthesis. The **nucleolus** is a subcompartment within the nucleus where ribosomal RNA is transcribed and ribosomal subunits are assembled. In most differentiated plant cells the nucleus is large and centrally located, but its size, shape, number, and ploidy vary dramatically during development and in specialized cells.

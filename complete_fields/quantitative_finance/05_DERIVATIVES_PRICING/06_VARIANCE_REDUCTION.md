@@ -1,3 +1,10 @@
+---
+title: Variance Reduction in Monte Carlo Option Pricing
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/06_VARIANCE_REDUCTION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Variance Reduction in Monte Carlo Option Pricing
 
 ## 6.1 The Variance Problem

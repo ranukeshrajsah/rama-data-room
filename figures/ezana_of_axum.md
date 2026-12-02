@@ -1,3 +1,10 @@
+---
+title: Ezana of axum
+corpus_id: figures
+corpus_path: figures/ezana_of_axum.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    EZANA OF AXUM
          A Comprehensive Biographical Study

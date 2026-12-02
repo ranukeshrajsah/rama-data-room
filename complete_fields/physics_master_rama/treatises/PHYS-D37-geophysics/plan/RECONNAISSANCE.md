@@ -1,3 +1,13 @@
+---
+title: "PHYS-D37 GEOPHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D37-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "85,000 words (~12 installments; elevated above the 75k standard because the domain spans ten distinct subfields — seismology, Earth interior, geomagnetism, gravity, tectonics/geodynamics, atmospheric physics, ocean physics, hydrology, rotation, and computational geophysics — see TOC_AND_ALLOCATION.md §deviation note)"
+---
 # PHYS-D37 GEOPHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D37-RECON

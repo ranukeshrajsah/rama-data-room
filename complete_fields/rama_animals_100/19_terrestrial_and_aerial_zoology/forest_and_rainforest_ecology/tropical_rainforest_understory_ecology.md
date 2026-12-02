@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_understory_ecology.md
 ---
 
 The tropical rainforest understory—the layer of vegetation and animals below the canopy—supports some of the most diverse and specialized animal communities on Earth. The understory is home to a huge proportion of rainforest biodiversity, and it plays critical roles in ecosystem function. This document describes understory ecology, the animals that live in the understory, and the conservation challenges they face.

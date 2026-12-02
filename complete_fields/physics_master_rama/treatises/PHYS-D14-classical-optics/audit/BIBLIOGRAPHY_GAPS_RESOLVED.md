@@ -1,3 +1,11 @@
+---
+title: "PHYS-D14 CLASSICAL OPTICS — BIBLIOGRAPHY GAP RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D14-classical-optics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24. **Scope:** named-but-uncited works flagged in"
+---
 # PHYS-D14 CLASSICAL OPTICS — BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 **Date:** 2026-11-24. **Scope:** named-but-uncited works flagged in

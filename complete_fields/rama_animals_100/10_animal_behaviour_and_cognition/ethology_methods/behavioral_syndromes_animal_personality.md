@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/ethology_methods/behavioral_syndromes_animal_personality.md
 ---
 
 # Behavioral Syndromes and Animal Personality — Consistent Individual Differences

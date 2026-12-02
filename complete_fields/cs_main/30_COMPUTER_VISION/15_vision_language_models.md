@@ -14,6 +14,10 @@ sources: [Radford et al. 2021 CLIP, Li et al. 2023 LLaVA, Alayrac et al. 2022 Fl
 evidence_class: widely_accepted_practice
 related: [cv-12, cv-14, cv-05]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/15_vision_language_models.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Vision-Language Models: Multimodal Understanding and Generation

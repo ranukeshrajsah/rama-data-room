@@ -9,6 +9,7 @@ evidence_type: comparative
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/domestication_sweet_potato.md
 ---
 
 # Sweet Potato Domestication in the Americas

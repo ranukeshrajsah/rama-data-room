@@ -1,3 +1,10 @@
+---
+title: "10 — Alternative Assets in Portfolio Construction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/10_Alternative_Assets_Portfolio.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10 — Alternative Assets in Portfolio Construction
 
 ## 10.1 The Case for Alternatives

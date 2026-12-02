@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-151
 keywords: [place-attachment, environmental-stress, place-identity, restorative-environments, nature-deficit, environmental-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH151_PLACE_ATTACHMENT_ENVIRONMENTAL_STRESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Place Attachment and Environmental Stress

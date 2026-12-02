@@ -1,3 +1,10 @@
+---
+title: Louis pasteur
+corpus_id: figures
+corpus_path: figures/louis_pasteur.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  LOUIS PASTEUR, 1822–1895 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

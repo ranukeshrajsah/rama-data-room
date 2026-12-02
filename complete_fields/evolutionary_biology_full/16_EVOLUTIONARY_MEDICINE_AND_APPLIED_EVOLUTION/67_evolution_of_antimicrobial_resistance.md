@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-med
 keywords: [antimicrobial resistance, antibiotic selection, horizontal gene transfer, fitness cost, multidrug resistance, stewardship, resistance surveillance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/16_EVOLUTIONARY_MEDICINE_AND_APPLIED_EVOLUTION/67_evolution_of_antimicrobial_resistance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolution of Antimicrobial Resistance

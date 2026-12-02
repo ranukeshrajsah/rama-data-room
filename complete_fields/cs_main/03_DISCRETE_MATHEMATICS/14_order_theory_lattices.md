@@ -14,6 +14,10 @@ abstract: "Order theory: partial orders, total orders, lattices, Boolean algebra
 keywords: [order theory, partial order, total order, lattice, Hasse diagram, Boolean algebra, database theory]
 sources: [Davey & Priestley "Introduction to Lattices and Order", Rosen "Discrete Mathematics", Codd "A Relational Model of Data"]
 related: [dm-relations-functions, dm-boolean-algebra, dm-set-theory-basics]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/14_order_theory_lattices.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Order Theory and Lattices

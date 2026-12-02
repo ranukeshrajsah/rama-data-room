@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Durrant & Dong 2004; Ryals et al. 1996; Klessig et al. 2018; Vlot et al. 2009
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/systemic_acquired_resistance.md
 ---
 
 **Systemic acquired resistance (SAR)** is a plant defense response that provides broad-spectrum resistance to subsequent infections throughout the plant. It is triggered by local infection and mediated by salicylic acid (SA), and it is one of the most important mechanisms of plant immunity.

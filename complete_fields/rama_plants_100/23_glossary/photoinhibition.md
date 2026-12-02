@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/photoinhibition.md
 ---
 
 **Photoinhibition** is the reduction in photosynthetic efficiency caused by excessive light — when light intensity exceeds the capacity of the photosynthetic machinery to use it. It involves damage to photosystem II (PSII) and reduced quantum yield. Photoinhibition is a major stress in plants exposed to high light, especially under cold or drought conditions.

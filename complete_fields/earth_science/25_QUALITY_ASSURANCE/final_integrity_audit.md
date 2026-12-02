@@ -3,6 +3,10 @@ title: "Final Integrity Audit — Earth Sciences Corpus (First Edition)"
 authoring_agent: "QA/integration agent"
 date: 2026-11-25
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/25_QUALITY_ASSURANCE/final_integrity_audit.md
+document_type: meta
+last_reviewed: 2026-11-25
 ---
 
 # Final Integrity Audit — Earth Sciences Corpus

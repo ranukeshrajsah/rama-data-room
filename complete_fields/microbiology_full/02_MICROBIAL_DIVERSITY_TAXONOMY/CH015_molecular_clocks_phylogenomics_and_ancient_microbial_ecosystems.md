@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [molecular clocks, phylogenomics, ancient life, stromatolites, banded iron formations, coevolution, paleogenomics, microbial evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/02_MICROBIAL_DIVERSITY_TAXONOMY/CH015_molecular_clocks_phylogenomics_and_ancient_microbial_ecosystems.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Molecular Clocks, Phylogenomics, and Ancient Microbial Ecosystems

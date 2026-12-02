@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/central_america/central_american_flora.md
 ---
 
 **Central American flora** covers the isthmus from southern Mexico to Panama — a narrow land bridge between North and South America with ~8,000–12,000 vascular plant species (estimates vary). It is a transition zone between the Nearctic and Neotropical regions, harboring elements of both floras plus high endemism in mountains and cloud forests.

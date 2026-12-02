@@ -5,6 +5,11 @@ school: Monetarism
 country: United States
 status: DRAFT COMPLETE
 agent: archive-expansion
+title: "Milton Friedman (1912–2006)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/friedman.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Milton Friedman (1912–2006)

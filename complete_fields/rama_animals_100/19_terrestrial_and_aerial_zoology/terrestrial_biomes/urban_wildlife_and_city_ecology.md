@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/urban_wildlife_and_city_ecology.md
 ---
 
 Urban wildlife—animals that live in and around cities—are an increasingly important component of biodiversity. Urban ecosystems are highly modified environments, but they support diverse communities of plants and animals that are adapted to urban conditions. This document describes urban wildlife ecology, the animals that live in cities, and the challenges they face.

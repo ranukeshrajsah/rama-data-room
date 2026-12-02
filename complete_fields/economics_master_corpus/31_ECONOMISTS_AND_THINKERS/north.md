@@ -8,6 +8,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Douglass North (1920–2015)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/north.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Douglass North (1920–2015)

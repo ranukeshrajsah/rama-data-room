@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Hölldobler & Wilson 1990; Seeley 1995; Czaczkes et al. 2015; Dornhaus et al. 2006
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/recruitment_communication.md
+document_type: document
 ---
 
 Recruitment communication is the use of signals to summon conspecifics — to food, danger, nest sites, or other resources. Recruitment signals are used by social insects (ants, bees), some vertebrates, and other social animals — enabling coordinated group responses to opportunities and threats. This document examines recruitment communication in depth.

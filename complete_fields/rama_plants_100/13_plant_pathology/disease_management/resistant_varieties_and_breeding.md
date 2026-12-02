@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Johnson 1981; Parlevliet 2002; Michelmore et al. 2013
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_management/resistant_varieties_and_breeding.md
 ---
 
 **Resistant varieties** are plant cultivars that have genetic resistance to specific pathogens. Breeding for resistance is the most effective and sustainable long-term strategy for managing plant diseases.

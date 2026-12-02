@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-139
 keywords: [replication-crisis, open-science, p-hacking, publication-bias, preregistration, registered-reports]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/04_RESEARCH_METHODS/CH139_REPLICATION_CRISIS_OPEN_SCIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Replication Crisis and Open Science in Psychology

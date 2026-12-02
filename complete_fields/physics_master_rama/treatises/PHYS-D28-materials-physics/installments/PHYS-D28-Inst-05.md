@@ -1,3 +1,20 @@
+---
+title: "PHYSICS DOMAIN 28 — MATERIALS PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D28-materials-physics/installments/PHYS-D28-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D28
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 28
+domain_title: Materials Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "6,197 (this installment; cumulative"
+---
 # PHYSICS DOMAIN 28 — MATERIALS PHYSICS
 
 ```

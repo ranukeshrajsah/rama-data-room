@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_pollution_and_plastic_in_the_ocean.md
 ---
 
 Marine pollution—including plastic pollution, chemical pollution, and noise pollution—is a major threat to marine ecosystems. Plastic pollution in particular has become a global concern, with plastic debris found throughout the ocean, from surface waters to deep-sea sediments. This document describes marine pollution, its impacts on marine ecosystems, and the management strategies used to address it.

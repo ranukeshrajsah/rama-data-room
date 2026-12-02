@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/seed_dormancy.md
 ---
 
 **Seed dormancy** is the state in which a viable seed does not germinate despite favorable conditions — it is a survival strategy that prevents germination during unfavorable periods. Dormancy can be **exogenous** (imposed by the seed coat or environment) or **endogenous** (imposed by the embryo).

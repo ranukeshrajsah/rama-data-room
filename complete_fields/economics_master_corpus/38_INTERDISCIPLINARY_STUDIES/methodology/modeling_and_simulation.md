@@ -1,3 +1,10 @@
+---
+title: Modeling and Simulation in Economics
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/methodology/modeling_and_simulation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Modeling and Simulation in Economics
 
 *Methodology note — Economics Master Corpus, section 38_INTERDISCIPLINARY_STUDIES/methodology*

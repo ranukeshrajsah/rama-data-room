@@ -1,3 +1,13 @@
+---
+title: "PHYS-D05 — ERRATA 01 (post-audit corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/installments/PHYS-D05-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Authority:** `audit/PHYS-D05_AUDIT.md` §F (ERRATA F-1–F-10)"
+protocol: "`standards/STANDARDS_ADDENDUM.md` S4 — corrections applied as dated"
+scope_of_this_pass: "all ten errata items. Items F-1–F-3 (MODERATE) are"
+---
 # PHYS-D05 — ERRATA 01 (post-audit corrections)
 
 **Date:** 2026-11-24 · **Authority:** `audit/PHYS-D05_AUDIT.md` §F (ERRATA F-1–F-10)

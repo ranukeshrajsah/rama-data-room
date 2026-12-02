@@ -1,3 +1,11 @@
+---
+title: 04 kant critique of pure reason
+corpus_id: main
+corpus_path: main/04_philosophical_treatises/04_kant_critique_of_pure_reason.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE WORK AND ITS CONTEXT
+---
 ================================================================================
 KANT'S CRITIQUE OF PURE REASON
 A Research Treatment of the Work's Content, Context, and Significance

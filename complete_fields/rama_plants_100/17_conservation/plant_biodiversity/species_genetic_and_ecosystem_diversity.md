@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/plant_biodiversity/species_genetic_and_ecosystem_diversity.md
 ---
 
 Biodiversity is a nested hierarchy. **Species diversity** concerns the variety of species; **genetic diversity** concerns variation within species; **ecosystem diversity** concerns the variety of habitats, biomes, and landscape configurations. In plants these levels interact strongly: species are not interchangeable units, and protecting species counts alone can miss the evolutionary and functional variation that sustains ecosystems.

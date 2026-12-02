@@ -1,3 +1,28 @@
+---
+title: "PHYSICS DOMAIN 31 — ASTROPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D31-astrophysics/installments/PHYS-D31-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D31
+department: "VII — Astrophysics and Cosmology"
+domain_number: 31
+domain_title: Astrophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "<this installment; cumulative updated in 00_metadata.json and continuity record>"
+completion_status: "IN PROGRESS — Installment 12 (of 30 planned)"
+academic_level: "Postgraduate / research monograph; assumes classical mechanics, electromagnetism, thermodynamics, and introductory GR at statement level"
+related_domains: "PHYS-D01, PHYS-D16, PHYS-D17, PHYS-D22, PHYS-D23, PHYS-D32, PHYS-D33, PHYS-D34, PHYS-D35, PHYS-D36, PHYS-D37, PHYS-D41, PHYS-D42, PHYS-D44, PHYS-D45, PHYS-D48, PHYS-D49"
+experimental_requirements: "None assumed; astronomical instrumentation documented at survey level in Part 8"
+primary_sources: "Historical anchors verified in plan/RECONNAISSANCE.md §2; foundational texts and primary papers keyed in plan/BIBLIOGRAPHY.md"
+secondary_sources: "Karttunen et al. [D31-B12]; Roy & Clarke [D31-B13]; Taylor, Carilli & Perley [D31-B480]; Thompson, Moran & Swenson [D31-B479]; Condon & Ransom [D31-B481]; Wilson, Rohlfs & Hüttemeister [D31-B482]"
+known_limitations: "Installments 13–30 pending; Parts 9–15 incomplete"
+next_installment: "PHYS-D31-Inst-13.md (Part 9 §§9.1–9.13: applications and technological implementations)"
+---
 # PHYSICS DOMAIN 31 — ASTROPHYSICS
 
 ```

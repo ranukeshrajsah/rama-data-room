@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [db-07-transactions, db-08-isolation-levels, db-09-recovery]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/10_mvcc.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Multiversion Concurrency Control

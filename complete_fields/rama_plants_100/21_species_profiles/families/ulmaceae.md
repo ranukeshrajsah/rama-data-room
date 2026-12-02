@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/ulmaceae.md
 ---
 
 **Ulmaceae** (the elm family) is a family of roughly **200–220 species** in ~16–18 genera (POWO estimates; counts vary). Members are predominantly **woody trees or shrubs**, characterized by **alternate, simple leaves** (often with serrate margins and asymmetrical bases), **small, unisexual or bisexual flowers** often in **clusters or spikes**, **superior ovaries**, and **samaras** (winged fruits). The family includes *Ulmus* (elms), *Zelkova* (zelkovas), and *Planera* (water elms).

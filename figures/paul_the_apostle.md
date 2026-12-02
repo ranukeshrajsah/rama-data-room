@@ -1,3 +1,10 @@
+---
+title: Paul the apostle
+corpus_id: figures
+corpus_path: figures/paul_the_apostle.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     PAUL THE APOSTLE, c. 5–67 CE
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

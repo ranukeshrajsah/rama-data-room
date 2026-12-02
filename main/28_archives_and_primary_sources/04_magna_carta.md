@@ -1,3 +1,11 @@
+---
+title: 04 magna carta
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/04_magna_carta.md
+document_type: document
+last_reviewed: 2026-11-30
+the_magna_carta: THE GREAT CHARTER OF LIBERTIES
+---
 ================================================================================
 THE MAGNA CARTA: THE GREAT CHARTER OF LIBERTIES
 A Comprehensive Treatise on the Document That Laid the Foundation

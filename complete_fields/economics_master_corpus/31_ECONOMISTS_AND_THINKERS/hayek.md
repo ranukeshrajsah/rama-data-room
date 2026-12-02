@@ -6,6 +6,11 @@ country: Austria/United Kingdom
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Friedrich Hayek (1899–1992)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/hayek.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Friedrich Hayek (1899–1992)

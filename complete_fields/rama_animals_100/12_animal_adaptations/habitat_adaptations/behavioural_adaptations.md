@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Alcock 2013; Bradbury & Vehrencamp 2011; Dawkins 1976; Tinbergen 1963
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/behavioural_adaptations.md
+document_type: document
 ---
 
 Behavioural adaptations are behaviours that enhance survival and reproduction — foraging strategies, anti-predator behaviours, social behaviours, mating behaviours. Behaviour is shaped by natural selection — animals behaving in ways that increase fitness. This document examines behavioural adaptations in depth.

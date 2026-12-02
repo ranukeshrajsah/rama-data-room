@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/regional_floras/major_flora_projects_overview.md
 ---
 
 **Major flora projects** are large-scale botanical initiatives that aim to inventory, describe, and map the plant species of defined geographic regions. These projects represent decades of collaborative work by hundreds of botanists and are the backbone of plant taxonomy, conservation, and biogeography.

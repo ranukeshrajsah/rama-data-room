@@ -1,4 +1,4 @@
-\---
+---
 id: "14-02"
 title: "Combinational Circuits: Adders, Multiplexers, and Two-Level Logic"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "mathematically_proven"
 related: ["14-01", "14-05", "14-06"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/02_combinational_circuits.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Combinational Circuits
 

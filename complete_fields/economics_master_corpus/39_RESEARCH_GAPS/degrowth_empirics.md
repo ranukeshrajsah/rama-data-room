@@ -1,3 +1,11 @@
+---
+title: "Degrowth Economics: What the Evidence Actually Shows"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/degrowth_empirics.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — the least empirically settled of the dossiers here. Much of the literature is normative or model-based; direct empirical tests are rare and recent."
+---
 # Degrowth Economics: What the Evidence Actually Shows
 
 **Status:** Frontier dossier — the least empirically settled of the dossiers here. Much of the literature is normative or model-based; direct empirical tests are rare and recent.

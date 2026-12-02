@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Daily 1997; Costanza et al. 1997; Millennium Ecosystem Assessment 2005; Cardinale et al. 2012
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/ecosystem_ecology/ecosystem_services.md
+document_type: document
 ---
 
 Ecosystem services are benefits humans obtain from ecosystems — provisioning, regulating, cultural, supporting services. Animals contribute to ecosystem services — pollination, pest control, seed dispersal, nutrient cycling, fisheries — essential for human well-being. This document examines ecosystem services provided by animals.

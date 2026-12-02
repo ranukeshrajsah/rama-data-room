@@ -1,3 +1,10 @@
+---
+title: Queen amina of zazzau
+corpus_id: figures
+corpus_path: figures/queen_amina_of_zazzau.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       QUEEN AMINA OF ZAZZAU
               A Comprehensive Historical Biography

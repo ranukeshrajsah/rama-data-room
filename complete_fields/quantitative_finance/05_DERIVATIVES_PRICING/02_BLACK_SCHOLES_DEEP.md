@@ -1,3 +1,10 @@
+---
+title: "Black-Scholes-Merton: Derivation, Extensions, and Limitations"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/02_BLACK_SCHOLES_DEEP.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Black-Scholes-Merton: Derivation, Extensions, and Limitations
 
 ## 2.1 The Continuous-Time Framework

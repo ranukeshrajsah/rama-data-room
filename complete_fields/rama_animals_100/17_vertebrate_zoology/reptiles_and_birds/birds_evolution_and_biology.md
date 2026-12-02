@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/birds_evolution_and_biology.md
 ---
 
 Birds (class Aves) are the most diverse group of vertebrates after fishes, comprising roughly 10,000–11,000 species found worldwide. They are characterized by feathers, a beak, a lightweight skeleton, and the ability to fly (in most species). Birds are nested within Reptilia (specifically within Archosauria) and are the only living descendants of the dinosaurs. This document reviews the evolution, anatomy, physiology, ecology, and diversity of birds.

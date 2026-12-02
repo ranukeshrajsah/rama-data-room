@@ -1,3 +1,10 @@
+---
+title: "02. Basel III and Basel IV: Capital, Liquidity, and Trading Book Reform"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/02_basel_iii_iv.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. Basel III and Basel IV: Capital, Liquidity, and Trading Book Reform
 
 ## 2.1 Introduction

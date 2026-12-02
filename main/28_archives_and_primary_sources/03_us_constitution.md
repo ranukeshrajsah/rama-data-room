@@ -1,3 +1,11 @@
+---
+title: 03 us constitution
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/03_us_constitution.md
+document_type: document
+last_reviewed: 2026-11-30
+the_united_states_constitution: "STRUCTURE, HISTORY, AND INTERPRETATION"
+---
 ================================================================================
 THE UNITED STATES CONSTITUTION: STRUCTURE, HISTORY, AND INTERPRETATION
 A Comprehensive Treatise on America's Founding Framework of Government

@@ -6,6 +6,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: information-economics specialist
 date: 2026-11-24
+title: "George Akerlof (1940–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/akerlof.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # George Akerlof (1940–present)

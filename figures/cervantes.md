@@ -1,3 +1,10 @@
+---
+title: Cervantes
+corpus_id: figures
+corpus_path: figures/cervantes.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MIGUEL DE CERVANTES SAAVEDRA
           A Comprehensive Literary Biography

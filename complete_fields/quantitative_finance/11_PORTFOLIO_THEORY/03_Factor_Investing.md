@@ -1,3 +1,10 @@
+---
+title: "03 — Factor Investing: Theory, Construction, and Implementation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/03_Factor_Investing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03 — Factor Investing: Theory, Construction, and Implementation
 
 ## 3.1 From Assets to Factors

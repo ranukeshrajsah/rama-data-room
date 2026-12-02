@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/regional_floras/checklist_and_annotated_flora_types.md
 ---
 
 **Checklists** and **annotated floras** occupy a middle ground between bare species lists and fully described floras. They are faster to produce, easier to update, and often the first available inventory for a region — but their scientific value depends heavily on the quality of annotations and documentation.

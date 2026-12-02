@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/00_overview/invertebrate_diversity_taxonomy.md
 ---
 
 Invertebrates—animals without a vertebral column—comprise the vast majority of animal species and functional diversity on Earth. This document provides a taxonomic overview of the major invertebrate phyla, their relationships, and the principles of animal classification.

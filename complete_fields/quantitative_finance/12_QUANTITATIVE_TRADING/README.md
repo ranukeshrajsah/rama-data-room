@@ -1,3 +1,10 @@
+---
+title: 12_QUANTITATIVE_TRADING
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 12_QUANTITATIVE_TRADING
 
 12_QUANTITATIVE_TRADING — part of the Rama platform.

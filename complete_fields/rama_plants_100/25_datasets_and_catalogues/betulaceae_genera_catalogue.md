@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, overwhelmingly N. hemisphere boreal a
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Fagales, Betulaceae); POWO; World Checklist of Betulaceae; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/betulaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Betulaceae (Birch/Alder Family) — Major Genera Catalogue

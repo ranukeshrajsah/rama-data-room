@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-146
 keywords: [clinical-neurophysiology, biomarkers, eeg, psychophysiology, prognosis]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/06_BIOLOGICAL_PSYCHOLOGY/CH146_CLINICAL_NEUROPHYSIOLOGY_BIOMARKERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical Neurophysiology and Behavioral Biomarkers

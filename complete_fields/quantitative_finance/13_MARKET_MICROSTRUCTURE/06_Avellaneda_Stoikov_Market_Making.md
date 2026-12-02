@@ -1,3 +1,10 @@
+---
+title: "06. The Avellaneda–Stoikov Market-Making Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/06_Avellaneda_Stoikov_Market_Making.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. The Avellaneda–Stoikov Market-Making Model
 
 ## 6.1 Problem Statement

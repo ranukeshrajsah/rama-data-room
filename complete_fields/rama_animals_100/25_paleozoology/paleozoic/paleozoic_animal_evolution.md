@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Cambrian through Permian, approximately 541–252 million years ago
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/paleozoic/paleozoic_animal_evolution.md
 ---
 
 The Paleozoic Era spans the Cambrian, Ordovician, Silurian, Devonian, Carboniferous and Permian periods. It witnessed the diversification of most major animal phyla, the evolution of complex ecosystems, the rise of vertebrates and the greatest mass extinction in Earth’s history at the end of the Permian. Paleozoic animals include trilobites, brachiopods, mollusks, echinoderms, fishes, amphibians and early reptiles.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_growth_and_development.md
 ---
 
 **Crop growth and development** is the study of how cultivated plants grow from germination or planting through maturity and harvest. Understanding growth and development is essential for crop management, breeding, and yield prediction.

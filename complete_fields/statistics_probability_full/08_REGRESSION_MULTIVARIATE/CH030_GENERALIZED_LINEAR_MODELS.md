@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [GLM, generalized linear model, logistic regression, Poisson regression, exponential family, link function, iteratively reweighted least squares, deviance, dispersion]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/08_REGRESSION_MULTIVARIATE/CH030_GENERALIZED_LINEAR_MODELS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Generalized Linear Models
 

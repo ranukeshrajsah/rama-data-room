@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/immune_defense/invertebrate_immune_systems.md
 ---
 
 **Invertebrate immune systems** lack adaptive immunity (T cells, B cells, antibodies) but possess sophisticated innate defenses — physical barriers, cellular immunity, humoral factors, and behavioral responses — that protect against pathogens. This document covers immune strategies across invertebrate phyla, the mechanisms of defense, and the evolutionary origins of immunity.

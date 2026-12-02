@@ -1,3 +1,11 @@
+---
+title: 04 world war i
+corpus_id: main
+corpus_path: main/01_important_events/04_world_war_i.md
+document_type: document
+last_reviewed: 2026-11-30
+world_war_i: "CAUSES, COURSE, AND CONSEQUENCES"
+---
 ================================================================================
 WORLD WAR I: CAUSES, COURSE, AND CONSEQUENCES
 A Comprehensive Treatise on the Great War That Remade the Modern World

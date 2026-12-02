@@ -1,3 +1,26 @@
+---
+title: "PHYSICS DOMAIN 32 — STELLAR PHYSICS — EXPANSION INSTALLMENT 15"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/installments/PHYS-D32-Inst-15-EXPANSION.md
+document_type: treatise
+last_reviewed: 2026-11-25
+document_id: PHYS-D32
+department: "VII — Astrophysics and Cosmology"
+domain_number: 32
+domain_title: Stellar Physics
+version: 2.1
+date_created: 2026-11-25
+last_revised: 2026-11-25
+research_cutoff_date: 2026-11-24
+target_word_count: "84,000"
+actual_word_count: "~6,000 (this installment; cumulative updated in continuity record)"
+completion_status: "EXPANSION — depth expansion of Parts 3, 11, 13"
+academic_level: Postgraduate / research monograph
+prerequisite_knowledge: "Installments 01–14"
+primary_subjects: "extended glossary, key data tables (burning timescales, mass-loss prescriptions, asteroseismic constants, opacity regimes), misconception resolution, synthesis depth"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D06, PHYS-D07, PHYS-D08, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D23, PHYS-D31, PHYS-D33, PHYS-D34, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D48, PHYS-D49"
+primary_sources: "As previous installments; keys per plan/BIBLIOGRAPHY.md (B01–B546)"
+---
 # PHYSICS DOMAIN 32 — STELLAR PHYSICS — EXPANSION INSTALLMENT 15
 
 ```

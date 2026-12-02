@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Endler 1993; Boughman 2002; Seehausen et al. 2008; Uy & Borgia 2000
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/sensory_drive.md
+document_type: document
 ---
 
 Sensory drive is the process by which environmental conditions shape the evolution of sensory systems and signals — the environment determines what signals are detectable, and signals evolve to match receiver sensory systems. Sensory drive can drive speciation — divergent environments producing divergent signals and senses. This document examines sensory drive in depth.

@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/vertebrate_auditory_physiology.md
 ---
 
 **Auditory physiology** — the detection and interpretation of sound — and **vestibular physiology** — the detection of balance, acceleration, and head position — are intimately linked systems housed in the vertebrate inner ear. Sound waves are transduced into neural signals by hair cells in the cochlea; gravity and acceleration are detected by hair cells in the vestibular organs. Together they enable hearing, balance, spatial orientation, and (in some species) echolocation. This document covers ear anatomy, mechanotransduction, frequency analysis, auditory processing, vestibular function, and the extraordinary diversity of vertebrate hearing.

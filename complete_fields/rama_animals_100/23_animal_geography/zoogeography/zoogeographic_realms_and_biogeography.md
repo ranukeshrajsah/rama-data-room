@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: deep-time and contemporary distributions
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/zoogeography/zoogeographic_realms_and_biogeography.md
 ---
 
 Zoogeography is the study of why animals live where they do, how distributions changed through time and how geographic barriers, climate and evolution have produced regional faunas. Its central concept is the **zoogeographic realm**: a large region with a distinctive assemblage of animal families shaped by continental history, isolation, climate and dispersal. Realms are useful for organizing distribution patterns, but they are not fixed natural laws. Boundaries are transitional, taxa have different histories and modern human-mediated movement is rapidly blurring older patterns.

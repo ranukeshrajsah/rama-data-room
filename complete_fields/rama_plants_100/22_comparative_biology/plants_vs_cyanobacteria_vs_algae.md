@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/plants_vs_cyanobacteria_vs_algae.md
 ---
 
 Three groups are routinely conflated as "plants" or "algae" in everyday language but are evolutionarily and biologically distinct: **green plants** (Viridiplantae — green algae + land plants), **cyanobacteria** (oxygenic photosynthetic bacteria), and **other algae** (brown, red, and other eukaryotic photosynthetic organisms outside Viridiplantae). The charter explicitly requires distinguishing these groups; this document compares them systematically.

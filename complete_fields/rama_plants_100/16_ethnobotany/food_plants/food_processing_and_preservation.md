@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/food_processing_and_preservation.md
 ---
 
 **Food processing** is the transformation of raw plant materials into edible, storable, or palatable products. **Food preservation** extends shelf life by inhibiting microbial growth, enzymatic spoilage, and chemical deterioration. Traditional processing methods — fermentation, drying, salting, smoking, pickling — developed over millennia and remain central to food security worldwide.

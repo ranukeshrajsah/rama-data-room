@@ -1,3 +1,12 @@
+---
+title: "Implementation Code — Credit, Execution, and Advanced Topics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/01_CREDIT_EXECUTION_ADVANCED.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "CDS pricing, copula models, pairs trading, order book analysis, and numerical methods — annotated code with pitfalls."
+---
 # Implementation Code — Credit, Execution, and Advanced Topics
 
 **Status:** Deep (first pass)

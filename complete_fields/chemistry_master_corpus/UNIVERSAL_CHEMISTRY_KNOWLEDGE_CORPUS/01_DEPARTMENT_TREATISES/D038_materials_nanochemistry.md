@@ -1,3 +1,10 @@
+---
+title: "D038 — Materials and Nanochemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D038_materials_nanochemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D038 — Materials and Nanochemistry
 - Domain ID: D038
 - Department: VIII — Industrial and Materials Chemistry

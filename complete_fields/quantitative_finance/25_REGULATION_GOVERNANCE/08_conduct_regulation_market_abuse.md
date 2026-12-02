@@ -1,3 +1,10 @@
+---
+title: "08. Conduct Regulation and Market Abuse: MAR, Insider Dealing, and Manipulation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/08_conduct_regulation_market_abuse.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08. Conduct Regulation and Market Abuse: MAR, Insider Dealing, and Manipulation
 
 ## 8.1 Introduction

@@ -13,6 +13,10 @@ sources: ["Miller, 'Software Factories' (2018)", "Bazel documentation", "CMake d
 evidence_class: widely_accepted_practice
 related: [se-002, se-007, se-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-006_dev_tools_toolchain.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Developer Tools, Build Systems, and the Software Toolchain

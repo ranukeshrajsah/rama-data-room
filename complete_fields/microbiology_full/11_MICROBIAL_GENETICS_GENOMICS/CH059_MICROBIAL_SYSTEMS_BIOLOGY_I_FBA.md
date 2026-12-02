@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [systems biology, genome-scale metabolic model, GSMM, flux balance analysis, FBA, constraint-based modeling, stoichiometric matrix, metabolic network, COBRA, elementary flux modes, flux variability analysis, gene essentiality]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/11_MICROBIAL_GENETICS_GENOMICS/CH059_MICROBIAL_SYSTEMS_BIOLOGY_I_FBA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Systems Biology I — Genome-Scale Metabolic Models and Flux Balance Analysis

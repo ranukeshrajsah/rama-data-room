@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Factor Model Shootout: APT vs Fama–French vs PCA Factors"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/08_FACTOR_MODEL_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of asset pricing factor models: theoretical (APT), empirical (Fama–French 3/5-factor), and statistical (PCA) approaches for explaining cross-sectional returns and building factor portfolios."
+---
 # Comparative Analysis — Factor Model Shootout: APT vs Fama–French vs PCA Factors
 
 **Status:** Deep (expanded)

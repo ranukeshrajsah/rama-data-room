@@ -16,6 +16,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-01", "st-12-14", "se-11-16"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/15_qa_and_testing_process.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quality Assurance and the Testing Process

@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [uncultured microorganisms, microbial dark matter, candidate phyla radiation, single-cell genomics, fluorescence-activated cell sorting, metagenome-assembled genomes, novel lineages, minimal genomes, symbionts]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/26_EMERGING_ADVANCED_MICROBIOLOGY/CH119_uncultured_microbiology_dark_matter_and_single_cell_approaches.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Uncultured Microbiology, Dark Matter, and Single-Cell Approaches

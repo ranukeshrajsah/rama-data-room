@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_reptile_and_amphibian_ecology.md
 ---
 
 Tropical rainforest reptiles and amphibians—lizards, snakes, turtles, frogs, salamanders, and other reptiles and amphibians that live in tropical rainforests—are among the most diverse and specialized animals on Earth. Tropical rainforests support the highest diversity of reptile and amphibian species of any terrestrial ecosystem, and these animals play important roles in rainforest ecosystems. This document describes tropical rainforest reptile and amphibian ecology, the animals that live in rainforests, and the conservation challenges they face.

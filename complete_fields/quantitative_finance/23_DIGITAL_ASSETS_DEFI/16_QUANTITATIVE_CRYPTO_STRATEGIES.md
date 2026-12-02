@@ -1,3 +1,10 @@
+---
+title: "23.16 Quantitative Crypto Strategies: On-Chain Analytics, Basis Trades, and Systematic Signals"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/16_QUANTITATIVE_CRYPTO_STRATEGIES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.16 Quantitative Crypto Strategies: On-Chain Analytics, Basis Trades, and Systematic Signals
 
 ## 1. Introduction and Notation

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/fiber_and_starch_crops.md
 ---
 
 This document covers **fiber crops** (jute, kenaf, flax, hemp) and **starch crops** (cassava, arrowroot, sago) that are important industrial crops worldwide.

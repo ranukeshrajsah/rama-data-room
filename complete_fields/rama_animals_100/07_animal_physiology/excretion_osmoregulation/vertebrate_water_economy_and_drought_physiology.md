@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/vertebrate_water_economy_and_drought_physiology.md
 ---
 
 **Water economy** is the ability to conserve water and maintain hydration in environments where water is scarce. **Drought physiology** is the suite of adaptations that allow animals to survive periods of water deprivation. This document covers how vertebrates conserve water, produce concentrated urine, reduce evaporative losses, and survive drought conditions — from desert mammals to marine mammals that must conserve freshwater.

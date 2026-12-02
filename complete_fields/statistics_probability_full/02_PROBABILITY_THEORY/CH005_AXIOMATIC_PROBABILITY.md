@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p1-3
 keywords: [probability axioms, Kolmogorov, sample space, sigma-algebra, events, independence, conditional probability, Bayes theorem, total probability]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/02_PROBABILITY_THEORY/CH005_AXIOMATIC_PROBABILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Axiomatic Probability
 

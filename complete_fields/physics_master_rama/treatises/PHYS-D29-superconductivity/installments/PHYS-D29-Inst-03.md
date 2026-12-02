@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-03.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.2
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~7,000 (this installment)"
+completion_status: "IN PROGRESS — Installment 3 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–3 complete; PHYS-D03 (PDEs/complex analysis), PHYS-D20 (QM), PHYS-D26 (many-body), PHYS-D07 (thermodynamics)"
+primary_subjects: "Mathematical foundations of superconductivity and superfluidity; fundamental equations and data standards"
+related_domains: As Installment 01
+mathematical_requirements: "Complex order parameters, Green's functions, GL PDEs, topology, BKT RG"
+experimental_requirements: None assumed
+primary_sources: "London 1935/1938; Ginzburg–Landau 1950; BCS 1957; Gor'kov 1959; Nambu 1960; Eliashberg 1960; Josephson 1962/1964; Landau & Lifshitz; Vinen & Donnelly; Leggett 1975; Nelson–Kosterlitz 1977"
+secondary_sources: "Tinkham; Schrieffer; de Gennes; Orlando et al.; Leggett; Vollhardt & Wölfle; Rickayzen; Fetter & Walecka"
+known_limitations: "Installments 4–10 pending; Parts 6–15 incomplete"
+next_installment: "PHYS-D29-Inst-04.md (Part 6 Theoretical Frameworks)"
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

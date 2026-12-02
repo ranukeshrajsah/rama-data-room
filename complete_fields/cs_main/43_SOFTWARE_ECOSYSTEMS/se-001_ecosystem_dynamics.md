@@ -13,6 +13,10 @@ sources: ["Iansiti & Levien, 'The Keystone Advantage' (2004)", "Tiwana, 'Platfor
 evidence_class: strongly_supported
 related: [se-db-001, se-002, se-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-001_ecosystem_dynamics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Software Ecosystems: Structure, Dynamics, and Economics

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/podocarpus.md
 ---
 
 *Podocarpus* L'Hér. ex Pers. is a genus of coniferous trees and shrubs in the family Podocarpaceae, containing roughly 100–150 species distributed worldwide. Podocarps are diverse conifers that range from small shrubs to large trees and are important components of forests in the Southern Hemisphere and parts of the Northern Hemisphere.

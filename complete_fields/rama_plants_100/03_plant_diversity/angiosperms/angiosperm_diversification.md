@@ -10,6 +10,7 @@ geographic_scope: global — fossil record from Cretaceous to present
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/angiosperm_diversification.md
 ---
 
 Angiosperms are the most diverse group of land plants, comprising ~300,000–350,000 species — by far the most diverse group of plants on Earth. Their diversification is one of the most remarkable events in the history of life, and understanding it is essential for understanding plant evolution, ecology, and biogeography.

@@ -13,6 +13,10 @@ sources: ["Hennessy & Patterson, Computer Architecture", "Sorin, Campbell, Hill 
 evidence_class: widely_accepted_practice
 related: ["memstor-001", "memstor-002", "memstor-005"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/03_cache_architecture.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Cache Memory Systems

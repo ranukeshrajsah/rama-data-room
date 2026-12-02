@@ -1,3 +1,10 @@
+---
+title: Igor sikorsky
+corpus_id: figures
+corpus_path: figures/igor_sikorsky.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         IGOR SIKORSKY
         A Comprehensive Aviation Biographical Study

@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Impagliazzo and Paturi (2001)", "Williams, 'Algorithms for CVP and Subset Sum'", "Goldreich"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/11_fine_grained_average_case.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Fine-Grained Complexity and Average-Case Analysis"

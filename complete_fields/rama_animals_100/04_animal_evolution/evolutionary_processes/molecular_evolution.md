@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/molecular_evolution.md
 ---
 
 Molecular evolution is the study of how DNA, RNA, and protein sequences change over time. It emerged in the 1960s–1970s with the development of protein sequencing and later DNA sequencing, and it has transformed our understanding of evolution by providing a direct record of evolutionary change at the molecular level. This document reviews the principles of molecular evolution, the methods used to study it, and its implications for understanding animal evolution.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; rubber pathology literature; International Rubber Research and Development Board
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/rubber_fusarium_wilt.md
 ---
 
 **Rubber Fusarium wilt** is a vascular wilt disease of rubber tree (*Hevea brasiliensis*) caused by the soil-borne ascomycete *Fusarium solani* (in its broad sense, often treated as *F. solani* f.sp. *heveae* or related species). It is one of the most important diseases of rubber, causing severe losses in young plantations, particularly in Southeast Asia. The disease is characterized by wilting and death of young trees and is a major constraint to rubber replanting.

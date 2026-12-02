@@ -3,6 +3,10 @@ title: "Protocol: InSAR (Interferometric Synthetic Aperture Radar) Processing"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: insar_processing
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/18_insar_processing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: InSAR (Interferometric Synthetic Aperture Radar) Processing

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-evodevo
 keywords: [Hox genes, homeobox, morphogen gradients, Wnt, Hedgehog, BMP, Notch, FGF, gene regulatory networks, cis-regulatory evolution, heterochrony]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/30_developmental_genetics_and_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Developmental Genetics and Evolution

@@ -1,3 +1,10 @@
+---
+title: Gerolamo cardano
+corpus_id: figures
+corpus_path: figures/gerolamo_cardano.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               GEROLAMO CARDANO, 1501–1576
     A TREATISE ON THE LIFE AND WORK OF THE

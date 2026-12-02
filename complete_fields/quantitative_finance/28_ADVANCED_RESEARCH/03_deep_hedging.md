@@ -1,3 +1,13 @@
+---
+title: "03 — Deep Hedging and Deep Learning for Derivatives"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/03_deep_hedging.md
+document_type: document
+last_reviewed: 2026-11-30
+setup: "European call, $S_0 = 100$, $K = 100$, $T = 1$, $r = 0$, $\\sigma = 0.2$. Transaction cost $c = 0.001$ per unit of underlying traded."
+baseline: "Black–Scholes delta hedge with daily rebalancing. Expected hedging error ~$0.5–1.0$ per option (due to discrete rebalancing and transaction costs)."
+deep_hedge: "train a 2-layer LSTM or feedforward network on GBM paths with $n = 52$ weekly rebalancing dates. Objective: minimize CVaR at $\\alpha = 0.95$ of the hedging P&L."
+---
 # 03 — Deep Hedging and Deep Learning for Derivatives
 
 ## 3.1 From Delta Hedging to Deep Hedging

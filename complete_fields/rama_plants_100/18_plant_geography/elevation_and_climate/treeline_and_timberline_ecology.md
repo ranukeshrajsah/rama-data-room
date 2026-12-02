@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/elevation_and_climate/treeline_and_timberline_ecology.md
 ---
 
 **Treeline** (or timberline) is the upper limit of tree growth on mountains — one of the most dramatic and ecologically significant boundaries in plant geography. Above treeline, conditions become too harsh for upright tree growth; below it, forests dominate. Treeline position varies globally and is sensitive to climate, making it a key indicator of climate change.

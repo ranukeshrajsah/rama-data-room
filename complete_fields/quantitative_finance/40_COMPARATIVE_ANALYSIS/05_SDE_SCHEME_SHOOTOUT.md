@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — SDE Discretization Shootout: Euler vs Milstein vs Quadratic-Exponential (QE) Schemes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/05_SDE_SCHEME_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of numerical schemes for simulating SDEs in quantitative finance: strong/weak convergence, positivity preservation, computational cost, and when each scheme is appropriate."
+---
 # Comparative Analysis — SDE Discretization Shootout: Euler vs Milstein vs Quadratic-Exponential (QE) Schemes
 
 **Status:** Deep (expanded)

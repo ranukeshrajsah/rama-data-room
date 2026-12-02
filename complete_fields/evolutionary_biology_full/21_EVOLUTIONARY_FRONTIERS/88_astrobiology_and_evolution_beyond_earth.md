@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-frontb
 keywords: [astrobiology, extraterrestrial life, habitability, extremophiles, biosignatures, alternative biochemistry, evolutionary convergence]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/21_EVOLUTIONARY_FRONTIERS/88_astrobiology_and_evolution_beyond_earth.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Astrobiology and Evolution Beyond Earth

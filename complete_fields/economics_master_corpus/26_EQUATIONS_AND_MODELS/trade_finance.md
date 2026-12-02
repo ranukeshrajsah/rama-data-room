@@ -1,3 +1,20 @@
+---
+title: "Trade & Finance — Equations & Models Archive"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/26_EQUATIONS_AND_MODELS/trade_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+formula: "P = E·P* (absolute PPP) or %ΔE = π − π* (relative PPP), where P = domestic price level, E = exchange rate (domestic per foreign currency), P* = foreign price level, π = domestic inflation, π* = foreign inflation."
+variables: "P = domestic price level; P* = foreign price level; E = nominal exchange rate; π, π* = inflation rates."
+units: "P, P* in index or currency/unit; E in domestic currency per foreign currency; π in percent."
+assumptions: "Law of one price holds for all goods; no transport costs, tariffs, or non-traded goods; goods are homogeneous; markets integrated."
+origin: "Cassel (1918) formalized; earlier by Wheatley (1779), Ricardo."
+interpretation: "Exchange rates adjust to equalize price levels across countries. If domestic inflation exceeds foreign, domestic currency depreciates (E rises). Absolute PPP rarely holds exactly; relative PPP holds better in long run."
+applications: "Exchange-rate forecasting, currency crisis analysis, international price comparisons (Big Mac index), trade policy."
+limitations: "Law of one price fails for non-traded goods, services, differentiated products; transport costs and tariffs create persistent deviations; Balassa–Samuelson effect (productivity differences)."
+extensions: "Balassa–Samuelson model (productivity-driven real appreciation); Penn effect (price level differences correlate with income); purchasing power parity puzzles (persistent deviations)."
+numerical_example: "US price level P_US = 1.0, Eurozone P_EU = 1.2. Absolute PPP exchange rate: E = P_US/P_EU = 1/1.2 = 0.833 USD per EUR. If actual E = 1.10 USD per EUR, euro is overvalued by 32% — eurozone goods expensive. Relative PPP: if US inflation π_US = 3%, EU inflation π_EU = 1%: %ΔE = 3 − 1 = 2% — dollar depreciates 2% per year to maintain PPP."
+---
 # Trade & Finance — Equations & Models Archive
 
 Scope: international trade theory, exchange rates, and asset-pricing foundations. All formulas assume standard neoclassical or finance conventions. **Every model is conditional on its assumptions; none is a universal law.**

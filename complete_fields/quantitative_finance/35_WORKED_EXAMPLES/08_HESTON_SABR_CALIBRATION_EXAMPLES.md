@@ -1,3 +1,10 @@
+---
+title: "Worked Example 08 — Heston Calibration to a Synthetic Surface and SABR Smile Fitting"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/08_HESTON_SABR_CALIBRATION_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Worked Example 08 — Heston Calibration to a Synthetic Surface and SABR Smile Fitting
 
 ## Part A — Heston model: setup and a worked calibration

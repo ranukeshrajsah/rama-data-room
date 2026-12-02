@@ -1,3 +1,10 @@
+---
+title: "20.10 — Archival and Citation of Research Artifacts"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/10_archival_citation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.10 — Archival and Citation of Research Artifacts
 
 ## 1. The Problem of Research Artifact Preservation

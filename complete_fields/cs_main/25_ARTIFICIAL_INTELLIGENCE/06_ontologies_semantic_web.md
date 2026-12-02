@@ -17,6 +17,10 @@ sources:
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/25_ARTIFICIAL_INTELLIGENCE/06_ontologies_semantic_web.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Ontologies, Knowledge Graphs, and the Semantic Web

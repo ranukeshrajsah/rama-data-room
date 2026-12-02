@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_speciation_and_polyploidy_review.md
 ---
 
 Plants speciate through mechanisms that are both similar to and distinct from those of animals. Two features dominate the plant speciation literature: the extraordinary prevalence of **polyploidy** (whole-genome duplication) and the importance of **mating-system evolution**, **hybridization**, and **apomixis** in generating and maintaining species boundaries. This review synthesizes current understanding of plant speciation: the mechanisms that generate species, the role of polyploidy and hybridization, the evidence from molecular phylogenetics and genomics, and the ongoing debates about species concepts and the tempo of diversification.

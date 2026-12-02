@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/fynbos_and_succulent_karoo.md
 ---
 
 **Fynbos** and **Succulent Karoo** are the two major vegetation types of the Cape Floristic Region (CFR) in southwestern South Africa — the richest temperate flora on Earth, with ~9,000 plant species in ~90,000 km² (estimates vary), ~70% of which are endemic. The CFR is one of only six plant biodiversity hotspots globally.

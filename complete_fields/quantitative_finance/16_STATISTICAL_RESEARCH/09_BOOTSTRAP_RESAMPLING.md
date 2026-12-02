@@ -1,3 +1,10 @@
+---
+title: "09 — Bootstrap and Resampling Theory"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/09_BOOTSTRAP_RESAMPLING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09 — Bootstrap and Resampling Theory
 
 ## 9.1 The resampling principle

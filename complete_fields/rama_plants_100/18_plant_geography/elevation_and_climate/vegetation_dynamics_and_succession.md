@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/elevation_and_climate/vegetation_dynamics_and_succession.md
 ---
 
 **Vegetation dynamics** is the study of how plant communities change through time — through succession (directional change following disturbance), seasonal cycles, long-term climate-driven shifts, and disturbance regimes. Understanding dynamics is essential for interpreting present vegetation patterns and predicting responses to climate change and human disturbance.

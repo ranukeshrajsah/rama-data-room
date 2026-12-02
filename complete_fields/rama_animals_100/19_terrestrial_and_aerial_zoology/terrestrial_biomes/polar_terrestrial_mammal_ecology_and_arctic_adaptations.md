@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/polar_terrestrial_mammal_ecology_and_arctic_adaptations.md
 ---
 
 Polar terrestrial mammals—mammals that live in Arctic terrestrial ecosystems—are among the most specialized and interesting animals on Earth. Arctic ecosystems are characterized by cold temperatures, permafrost, and short growing seasons, and the mammals that live there have evolved remarkable adaptations to survive. This document describes polar terrestrial mammal ecology, their adaptations, and the conservation challenges they face.

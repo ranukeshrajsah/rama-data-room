@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Carnivorous Plants: Cephalotus and Roridula
+title: "Relationship Records — Carnivorous Plants: Cephalotus and Roridula"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/carnivorous_cephalotus_roridula.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: carnivorous_cephalotus_roridula
-document_type: dataset
 evidence_type: direct-experimental
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

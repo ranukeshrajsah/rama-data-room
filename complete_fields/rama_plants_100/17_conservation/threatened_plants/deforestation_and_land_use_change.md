@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/deforestation_and_land_use_change.md
 ---
 
 **Deforestation** — the permanent removal of forest cover — and **land-use change** more broadly are the largest direct drivers of plant species decline. Forests harbor a disproportionate share of plant species, and their conversion to agriculture, pasture, plantations, and urban land eliminates both habitat and the ecological processes that sustain it.

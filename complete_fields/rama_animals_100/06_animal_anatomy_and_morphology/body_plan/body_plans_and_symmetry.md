@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/body_plan/body_plans_and_symmetry.md
 ---
 
 A **body plan** is the fundamental architectural organization of an animal — the arrangement of body axes, symmetry, germ layers, and organ systems that defines its developmental and evolutionary identity. Body plans are not arbitrary; they are constrained by development, physics, and evolutionary history, and they organize the staggering diversity of animal form into a comprehensible framework. Understanding body plans is the entry point to comparative anatomy and to the logic of animal evolution.

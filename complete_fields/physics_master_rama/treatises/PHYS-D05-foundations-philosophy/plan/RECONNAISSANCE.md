@@ -1,3 +1,13 @@
+---
+title: "PHYS-D05 FOUNDATIONS AND PHILOSOPHY OF PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D05-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (8 installments planned; see TOC_AND_ALLOCATION.md)"
+---
 # PHYS-D05 FOUNDATIONS AND PHILOSOPHY OF PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D05-RECON

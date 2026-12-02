@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/conceptual_foundations/animal_body_plans_and_symmetry.md
 ---
 
 Animal biology rests on a small number of core conceptual frameworks that recur across the diversity of animal life: symmetry, tissues and germ layers, body cavities, and body plans. These concepts are not merely descriptive categories; they reflect developmental programs and evolutionary histories. Understanding them provides the vocabulary and conceptual scaffolding for every other topic in zoology.

@@ -1,3 +1,14 @@
+---
+title: "10 — Reinforcement Learning for Market Making and Optimal Execution"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/10_rl_market_making.md
+document_type: document
+last_reviewed: 2026-11-30
+state: "market state $s_t$ — price, volume, order book imbalance, volatility, inventory, time to close."
+action: "quote parameters — bid price, ask price, bid size, ask size."
+reward: "P&L — spread earned minus inventory cost minus adverse selection cost."
+policy: "neural network $\\pi(s_t)$ that maps state to action."
+---
 # 10 — Reinforcement Learning for Market Making and Optimal Execution
 
 ## 10.1 Market Making as a Sequential Decision Problem

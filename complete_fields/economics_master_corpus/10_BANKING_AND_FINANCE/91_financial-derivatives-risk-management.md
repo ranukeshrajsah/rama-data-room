@@ -5,6 +5,10 @@ department: Banking & Financial Economics
 status: DRAFT COMPLETE
 agent: agent-monetary-finance
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/10_BANKING_AND_FINANCE/91_financial-derivatives-risk-management.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 91. Financial Derivatives and Risk Management

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/fossil_plant_record_overview.md
 ---
 
 The **fossil plant record** is the collection of preserved plant remains — fossils — that document the evolution of plants over billions of years. It provides direct evidence for the origin and diversification of land plants, the evolution of key innovations, and the response of plants to environmental change. This document provides an overview of the fossil plant record and its significance.

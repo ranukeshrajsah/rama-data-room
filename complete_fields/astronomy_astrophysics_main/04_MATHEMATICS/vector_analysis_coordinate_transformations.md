@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [vector analysis, coordinate transformations, rotation matrices, spherical coordinates, differential operators, flux, curl, divergence, astrometry, frames]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/vector_analysis_coordinate_transformations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Vector Analysis and Coordinate Transformations

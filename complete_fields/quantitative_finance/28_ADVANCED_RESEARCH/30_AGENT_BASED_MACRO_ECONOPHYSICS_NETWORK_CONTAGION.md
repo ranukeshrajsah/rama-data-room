@@ -1,3 +1,10 @@
+---
+title: "28.30 Agent-Based Macro Models, Econophysics Deep Dive, and Network Contagion"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/30_AGENT_BASED_MACRO_ECONOPHYSICS_NETWORK_CONTAGION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 28.30 Agent-Based Macro Models, Econophysics Deep Dive, and Network Contagion
 
 ## 1. Introduction

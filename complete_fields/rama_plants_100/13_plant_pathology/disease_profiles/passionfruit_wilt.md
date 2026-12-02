@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; passionfruit pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/passionfruit_wilt.md
 ---
 
 **Passionfruit wilt** is a complex of diseases of passionfruit (*Passiflora edulis* and related species) caused by several pathogens, including the fungus *Fusarium solani*, the oomycete *Phytophthora nicotianae*, and various viruses. It is one of the most important disease complexes of passionfruit, causing severe yield losses and plant death, particularly in tropical and subtropical regions where passionfruit is a major crop. The disease is characterized by wilting, dieback, and plant death.

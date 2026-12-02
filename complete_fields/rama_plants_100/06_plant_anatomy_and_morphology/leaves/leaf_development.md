@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/leaves/leaf_development.md
 ---
 
 Leaf development is the process by which leaf primordia emerge from the shoot apical meristem (SAM) and differentiate into functional photosynthetic organs. It involves precise spatial and temporal patterning of cell fates, tissue layers, and vascular architecture.

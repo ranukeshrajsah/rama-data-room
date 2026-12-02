@@ -1,3 +1,10 @@
+---
+title: 33_ASTRONOMICAL_CATALOGUES
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/33_ASTRONOMICAL_CATALOGUES/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 33_ASTRONOMICAL_CATALOGUES
 
 Catalogue and survey reference archive: treatises documenting major

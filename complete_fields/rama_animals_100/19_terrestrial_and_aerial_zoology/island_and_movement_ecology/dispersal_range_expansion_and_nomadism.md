@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/dispersal_range_expansion_and_nomadism.md
 ---
 
 Dispersal—the movement of individuals away from their natal area—is a fundamental process in animal ecology. It determines population structure, gene flow, and species distributions. Dispersal can be active (the animal moves itself) or passive (the animal is carried by wind, water, or other means). Some animals are nomadic, moving over large areas in response to resource availability. This document describes dispersal strategies, range expansion, and nomadism, and their ecological and evolutionary significance.

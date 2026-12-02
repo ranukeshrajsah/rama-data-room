@@ -1,3 +1,10 @@
+---
+title: "04. MiFID II: Markets in Financial Instruments Directive — Trading Regulation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/04_mifid_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04. MiFID II: Markets in Financial Instruments Directive — Trading Regulation
 
 ## 4.1 Introduction

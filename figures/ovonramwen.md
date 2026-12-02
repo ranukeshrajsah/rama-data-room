@@ -1,3 +1,10 @@
+---
+title: "Ovonramwen (Oba Obomwan)"
+corpus_id: figures
+corpus_path: figures/ovonramwen.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ovonramwen (Oba Obomwan)
 
 Ovonramwen, also rendered Obomwan or Oba Obomwan, was the last independent Oba (king) of the Kingdom of Benin in what is now Nigeria. He ruled from 1888 until his overthrow in 1897, and his reign ended in the catastrophic Benin Expedition of 1897, in which British forces sacked Benin City and exiled the king, marking the effective end of Benin's independence.

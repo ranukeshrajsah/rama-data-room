@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_systematics.md
 ---
 
 Plant systematics is the study of the diversity of plants and their evolutionary relationships — the discipline that asks not just *what* plants exist and what they are called (taxonomy) but *how they are related* and *how that diversity arose*. Systematics integrates taxonomy, phylogenetics, morphology, anatomy, and increasingly genomics to reconstruct the tree of life for Viridiplantae. Taxonomy provides the naming framework; systematics provides the evolutionary interpretation. For the naming rules see `botanical_description_and_nomenclature_basics.md`; for the historical development of classification see `history_of_botany/`; for the contemporary classification products see `plant_taxonomy.md`.

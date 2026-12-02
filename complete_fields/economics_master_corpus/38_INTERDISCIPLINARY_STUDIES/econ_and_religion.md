@@ -1,3 +1,11 @@
+---
+title: "Economics × Religion — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_religion.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Economics of religion and religion's economic effects — religious institutions as economic actors, religious participation as economic behavior, and the economic consequences of religious belief and practice."
+---
 # Economics × Religion — Method Transfer Notes
 
 **Scope:** Economics of religion and religion's economic effects — religious institutions as economic actors, religious participation as economic behavior, and the economic consequences of religious belief and practice.

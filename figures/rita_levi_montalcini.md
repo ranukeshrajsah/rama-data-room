@@ -1,3 +1,10 @@
+---
+title: Rita levi montalcini
+corpus_id: figures
+corpus_path: figures/rita_levi_montalcini.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
         RITA LEVI-MONTALCINI, 1909–2012 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND ENDURING

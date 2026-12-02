@@ -1,3 +1,10 @@
+---
+title: "Catherine de' Medici"
+corpus_id: figures
+corpus_path: figures/catherine_de_medici.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Catherine de' Medici
 
 Catherine de' Medici (1519–1589) was a Florentine noblewoman who became Queen of France through her marriage to Henry II and later served as regent for her sons. She was one of the most powerful and controversial figures of the French Wars of Religion, and her political maneuvers shaped the course of French history for decades.

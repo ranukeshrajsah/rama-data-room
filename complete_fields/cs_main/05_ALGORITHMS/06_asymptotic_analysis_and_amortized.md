@@ -13,6 +13,10 @@ sources: [Cormen et al., Introduction to Algorithms ch. 3; Sedgewick & Wayne, Al
 evidence_class: mathematically_proven
 related: [alg.master_theorem, alg.divide_conquer, alg.randomized_approximation]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/06_asymptotic_analysis_and_amortized.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Asymptotic Analysis, Amortized Analysis, and Lower Bounds

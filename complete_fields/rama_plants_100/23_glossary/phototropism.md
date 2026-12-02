@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/phototropism.md
 ---
 
 **Phototropism** is the directional growth response of plants to light — shoots grow toward light (positive phototropism) and roots grow away from light (negative phototropism). It is mediated by auxin redistribution — auxin accumulates on the shaded side, promoting cell elongation and bending toward light.

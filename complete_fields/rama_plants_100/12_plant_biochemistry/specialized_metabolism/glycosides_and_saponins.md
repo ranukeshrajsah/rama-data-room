@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/glycosides_and_saponins.md
 ---
 
 **Glycosides** are compounds in which a sugar (glycone) is linked to a non-sugar moiety (aglycone) via a glycosidic bond. They are ubiquitous in plants — over 5,000 identified structures — and include cardiac glycosides, cyanogenic glycosides, flavonoid glycosides, saponins, and many others. Glycosides serve functions in defense, transport, and storage; many are pharmacologically important.

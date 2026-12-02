@@ -1,3 +1,13 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — POST-ERRATA RE-AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/audit/PHYS-D43_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Auditor role:** independent reviewer (did not write installments or ERRATA-01)"
+scope: "`installments/PHYS-D43-ERRATA-01.md`, `audit/PHYS-D43_AUDIT.md`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` second pass, `plan/BIBLIOGRAPHY.md` B166–B190, `00_metadata.json`, and spot-checks of affected installment sections."
+method: "re-derived the disputed calculations independently; applied the ASTM E1049 rainflow procedure to the 5-point history; re-verified the corrected Diesel and Hamrock–Dowson expressions numerically; spot-checked the requested B166–B190 additions against publisher/DOI/catalog records; checked metadata consistency (`wc -w` recount = 91,261 for the 12 prose installments; ERRATA-01 = 2,667 words)."
+---
 # PHYS-D43 APPLIED PHYSICS — POST-ERRATA RE-AUDIT
 
 **Re-audit date:** 2026-11-24 · **Auditor role:** independent reviewer (did not write installments or ERRATA-01)

@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: subphylum
 anatomical_system: integumentary, digestive, nervous, reproductive, respiratory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/crustaceans.md
 ---
 
 Crustacea is a subphylum of arthropods containing crabs, lobsters, shrimp, barnacles, copepods, amphipods, isopods, and related groups. With over 70,000 described species, crustaceans are predominantly aquatic—marine, freshwater, and a few terrestrial species—and occupy every trophic level in aquatic ecosystems.

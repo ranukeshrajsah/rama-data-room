@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_phenotyping_and_digital_agriculture_review.md
 ---
 
 **Plant phenotyping** — the measurement of plant traits — and **digital agriculture** — the use of digital technologies in farming — are transforming plant science and agriculture. High-throughput phenotyping (HTP), remote sensing, machine learning, and precision agriculture are enabling unprecedented data collection and analysis. This review synthesizes current understanding of these technologies: their capabilities, applications, limitations, and the ongoing debates about their role in plant research and agriculture.

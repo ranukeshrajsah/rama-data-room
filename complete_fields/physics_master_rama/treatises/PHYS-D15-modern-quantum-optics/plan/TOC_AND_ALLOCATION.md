@@ -1,3 +1,12 @@
+---
+title: "PHYS-D15 MODERN AND QUANTUM OPTICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24"
+allocation_note: "deviates from the Blueprint §13 template with documented justification — Parts 4–5 (math/laws) receive +4,000 total and Part 9 (applications) −2,500 total because D15 is a mathematically dense domain (wave equations, Maxwell in media, susceptibility tensors, quantized field) whose formalism load exceeds the template; Parts 11–15 still deliver reference/verification duties. Sum verified = 75,000 exactly."
+---
 # PHYS-D15 MODERN AND QUANTUM OPTICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24

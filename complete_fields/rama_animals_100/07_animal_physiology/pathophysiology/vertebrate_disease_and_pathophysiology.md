@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/pathophysiology/vertebrate_disease_and_pathophysiology.md
 ---
 
 **Pathophysiology** is the study of how diseases disrupt normal physiological function. This document covers major categories of vertebrate disease — infectious, metabolic, cardiovascular, respiratory, renal, neurological, and neoplastic — and the physiological mechanisms by which they produce pathology. It emphasizes comparative and mechanistic understanding rather than clinical diagnosis; specific veterinary protocols are outside this corpus's scope.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [mathematical notation, symbols, conventions, LaTeX, probability, linear algebra, optimization]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/29_GLOSSARIES_DICTIONARIES/CH147_MATHEMATICAL_NOTATION_GUIDE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Mathematical Notation Guide — Symbols and Conventions Used Across the AIIS Corpus

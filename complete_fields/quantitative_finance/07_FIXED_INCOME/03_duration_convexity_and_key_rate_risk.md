@@ -1,3 +1,11 @@
+---
+title: "03. Duration, Convexity, DV01, and Key-Rate Duration"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/03_duration_convexity_and_key_rate_risk.md
+document_type: document
+last_reviewed: 2026-11-30
+sign_convention: "long bond positions have positive DV01; receive-fixed swaps have positive DV01 (gain when rates fall); pay-fixed swaps negative."
+---
 # 03. Duration, Convexity, DV01, and Key-Rate Duration
 
 ## 3.1 Introduction

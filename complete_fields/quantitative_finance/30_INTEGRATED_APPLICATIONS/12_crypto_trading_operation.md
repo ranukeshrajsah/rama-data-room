@@ -1,3 +1,11 @@
+---
+title: "12 — Launching a Crypto Trading Operation: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/12_crypto_trading_operation.md
+document_type: document
+last_reviewed: 2026-11-30
+regulatory_environment: "the firm is registered as a commodity pool operator (CPO) with the CFTC; clients are qualified purchasers; no retail clients."
+---
 # 12 — Launching a Crypto Trading Operation: End-to-End Case Study
 
 ## 12.1 Situation and Mandate

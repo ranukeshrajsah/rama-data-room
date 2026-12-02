@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-011
 keywords: [correlational-research, longitudinal-research, correlation-coefficient, cross-sectional, cohort-effects, attrition]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/04_RESEARCH_METHODS/CH011_CORRELATIONAL_LONGITUDINAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Correlational and Longitudinal Research

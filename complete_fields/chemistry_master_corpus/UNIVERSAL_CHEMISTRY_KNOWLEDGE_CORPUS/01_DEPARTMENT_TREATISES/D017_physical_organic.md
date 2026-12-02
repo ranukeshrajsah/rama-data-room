@@ -1,3 +1,10 @@
+---
+title: "D017 — Physical Organic Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D017_physical_organic.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D017 — Physical Organic Chemistry
 - Domain ID: D017
 - Department: IV — Organic Chemistry

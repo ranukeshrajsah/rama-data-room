@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/nomenclatural_type.md
 ---
 
 A **nomenclatural type** (or simply **type**) is a specimen or illustration that serves as the objective reference for a taxon name — it fixes the application of the name. Every validly published name has a type, which may be a holotype, lectotype, neotype, or other category.

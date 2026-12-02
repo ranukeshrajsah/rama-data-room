@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — IFRS 9/13, CECL, XVA, and Accounting Standards for Derivatives"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/11_IFRS_XVA_ACCOUNTING.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The accounting standards that govern financial instruments, fair value measurement, expected credit losses, hedge accounting, and valuation adjustments. The analysis emphasizes quantitative implications for pricing, risk, and reporting."
+---
 # Regulatory Analysis — IFRS 9/13, CECL, XVA, and Accounting Standards for Derivatives
 
 **Status:** Deep  

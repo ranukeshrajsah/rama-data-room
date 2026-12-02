@@ -6,6 +6,10 @@ date: 2026-11-24
 status: first_pass
 status_note: Treatise on polar Earth systems covering oceanography, glaciology, permafrost, ecosystems, exploration, and governance. Real polar science only; no fabricated citations.
 evidence_notes: Figures drawn from standard polar science literature (IPCC, AMAP, SCAR, NOAA, NASA, PAGES, and peer-reviewed polar research). Numerical values are order-of-magnitude accurate; verify against primary sources before formal publication.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/09_CRYOSPHERE/polar_regions/arctic_and_antarctic_earth_systems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Arctic and Antarctic Earth Systems

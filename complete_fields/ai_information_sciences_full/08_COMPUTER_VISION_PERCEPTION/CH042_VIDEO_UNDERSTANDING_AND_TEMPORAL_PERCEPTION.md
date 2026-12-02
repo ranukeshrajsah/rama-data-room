@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [video understanding, action recognition, temporal reasoning, object tracking, video classification, event detection, video summarization, video generation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/08_COMPUTER_VISION_PERCEPTION/CH042_VIDEO_UNDERSTANDING_AND_TEMPORAL_PERCEPTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Video Understanding — Action Recognition, Temporal Reasoning, Tracking, and Video Generation

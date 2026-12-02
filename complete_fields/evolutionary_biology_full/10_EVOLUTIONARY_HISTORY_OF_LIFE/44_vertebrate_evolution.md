@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-histc
 keywords: [vertebrate evolution, chordates, jawless fishes, jaw evolution, gnathostomes, osteichthyes, sarcopterygians, tetrapods, amniotes, mammals, dinosaurs, birds, sensory evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/10_EVOLUTIONARY_HISTORY_OF_LIFE/44_vertebrate_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Vertebrate Evolution

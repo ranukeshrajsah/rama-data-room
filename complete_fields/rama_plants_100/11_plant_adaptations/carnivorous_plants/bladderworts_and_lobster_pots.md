@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Juniper et al. 1989; Barthlott et al. 2008; Lambers et al. 2014; Ellison & Gotelli 2001
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/carnivorous_plants/bladderworts_and_lobster_pots.md
 ---
 
 **Bladderworts** (*Utricularia*) and **lobster-pot plants** (*Genlisea*) are carnivorous plants with specialized traps that capture small organisms through suction or one-way funnels. They represent two of the most unusual carnivorous plant mechanisms.

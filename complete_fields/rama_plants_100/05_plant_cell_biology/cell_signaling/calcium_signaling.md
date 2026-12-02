@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_signaling/calcium_signaling.md
 ---
 
 **Calcium signaling** is the dominant mechanism for rapid, local intercellular and intracellular communication in plants. Cytosolic Ca²⁺ concentration is kept low (~100 nM) but can transiently rise to micromolar levels in response to stimuli — light, hormones, touch, wounding, pathogen attack — generating **calcium signatures** (spatiotemporal patterns of Ca²⁺ elevation) that encode information about the stimulus. These signatures are decoded by Ca²⁺-binding proteins that activate downstream responses.

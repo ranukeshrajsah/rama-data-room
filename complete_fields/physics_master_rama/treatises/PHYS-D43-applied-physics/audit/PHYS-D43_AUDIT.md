@@ -1,3 +1,13 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/audit/PHYS-D43_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor role:** independent reviewer (did not write the installments)"
+scope: "all 12 installments (Parts 1–15, §1.1–§15.4), plan/ files, `00_metadata.json`, `standards/AUDIT_PROMPT.md`, `MASTER_DIRECTIVE.md`, `BLUEPRINT.md`, `standards/STANDARDS_ADDENDUM.md`"
+method: "full read of Inst-07–Inst-12 (phenomena, applications, advanced topics, archive/bibliography); targeted reads of Inst-01–Inst-06 focusing on all worked examples, equation catalogs, and continuity records; independent re-computation of every worked example and numeric claim; citation cross-check of every B-key against `plan/BIBLIOGRAPHY.md`."
+---
 # PHYS-D43 APPLIED PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor role:** independent reviewer (did not write the installments)

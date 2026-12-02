@@ -1,3 +1,12 @@
+---
+title: "PHYS-D44 — RE-AUDIT (post-ERRATA-01)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/audit/PHYS-D44_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Auditor:** independent re-audit pass per `standards/AUDIT_PROMPT.md` · **Scope:** `installments/PHYS-D44-ERRATA-01.md` disposition of audit ERRATA E1–E11 + AO-1–AO-3, against `audit/PHYS-D44_AUDIT.md`, all affected installment locations, and `00_metadata.json`."
+method: "(i) verified every flagged original claim exists at the cited location in the installments (prose intentionally unedited per S4 — the errata document is authoritative); (ii) independently recomputed every corrected number in ERRATA-01; (iii) checked the errata's own internal consistency (derivations, unit checks, cross-references); (iv) spot-verified the one item the errata itself flags for primary-source confirmation (CSAC/B41); (v) confirmed coverage observations AO-2/AO-3."
+---
 # PHYS-D44 — RE-AUDIT (post-ERRATA-01)
 
 **Date:** 2026-11-24 · **Auditor:** independent re-audit pass per `standards/AUDIT_PROMPT.md` · **Scope:** `installments/PHYS-D44-ERRATA-01.md` disposition of audit ERRATA E1–E11 + AO-1–AO-3, against `audit/PHYS-D44_AUDIT.md`, all affected installment locations, and `00_metadata.json`.

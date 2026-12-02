@@ -1,3 +1,10 @@
+---
+title: "Interest-Rate Derivatives II: Exotics, CMS, and the LIBOR Market Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/10_IR_EXOTICS_CMS_LMM.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Interest-Rate Derivatives II: Exotics, CMS, and the LIBOR Market Model
 
 ## 10.1 Exotic Interest-Rate Derivatives

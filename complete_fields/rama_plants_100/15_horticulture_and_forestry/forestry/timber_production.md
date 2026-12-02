@@ -10,6 +10,7 @@ geographic_scope: global — all timber-producing forests
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/timber_production.md
 ---
 
 **Timber production** is the cultivation and harvest of trees for wood products — sawtimber, veneer, plywood, pulpwood, and other wood products. Timber is one of the world's most important renewable resources, used for construction, furniture, paper, energy, and countless other applications. Timber production is a major component of forestry, requiring knowledge of tree growth, wood quality, harvesting techniques, and sustainable management.

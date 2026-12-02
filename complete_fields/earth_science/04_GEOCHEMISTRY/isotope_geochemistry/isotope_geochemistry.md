@@ -11,6 +11,10 @@ evidence_notes: |
   vary by reservoir and analytical scale, so examples are approximate unless
   a defined reference material is stated. No fabricated citations are used;
   Further Reading lists canonical published works.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/04_GEOCHEMISTRY/isotope_geochemistry/isotope_geochemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Isotope Geochemistry

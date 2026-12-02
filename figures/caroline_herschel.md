@@ -1,3 +1,10 @@
+---
+title: Caroline Herschel
+corpus_id: figures
+corpus_path: figures/caroline_herschel.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Caroline Herschel
 
 ## Early life and arrival in England

@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/installments/PHYS-D21-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D21
+department: "V — Quantum and Fundamental Physics"
+domain_number: 21
+domain_title: Quantum Field Theory
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000 (treatise); ~6,500 this installment (under target — compressed coverage of Part 6a/7a; flagged for audit)"
+actual_word_count: "4,333 (this installment; wc -w verified 2026-11-24; cumulative updated in continuity record and 00_metadata.json)"
+completion_status: "IN PROGRESS — Installment 6 (of 12 planned)"
+academic_level: "Postgraduate / research monograph; assumes D16, D20, D11, D02, D03, D07 at statement level"
+prerequisite_knowledge: "Relativistic kinematics, single-particle QM, classical field theory, statistical mechanics, group theory at introductory level"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D22, PHYS-D25, PHYS-D26–D30, PHYS-D33, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D50"
+mathematical_requirements: "Covariant tensor/spinor notation, functional integrals, Green's functions, loop integrals, RG flow equations, group theory (SU(2), SU(3))"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Schwinger 1948–49; Feynman 1949; Dyson 1949; Bardeen–Cooper–Schrieffer 1957; Yang–Mills 1954; Glashow–Weinberg–Salam 1961/67/68; Gross–Wilczek/Politzer 1973; Bjorken 1969; Callan–Gross 1969"
+secondary_sources: "Peskin–Schroeder; Weinberg QTF I–III; Itzykson–Zuber; Srednicki; Zinn-Justin; Coleman, Aspects of Symmetry; Aitchison–Hey; Cardy; Di Francesco; Wen QFT many-body"
+known_limitations: "Installments 7–12 pending; Parts 6b–15 incomplete; EFT frameworks (6.3) deferred to Installment 7"
+---
 # PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY
 
 ```

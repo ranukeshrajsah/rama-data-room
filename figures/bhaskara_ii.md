@@ -1,3 +1,10 @@
+---
+title: Bhaskara ii
+corpus_id: figures
+corpus_path: figures/bhaskara_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          BHASKARA II
           A Comprehensive Scientific Biography

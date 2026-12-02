@@ -1,3 +1,13 @@
+---
+title: "Version History — Economics Master Corpus"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/42_VERSION_HISTORY/VERSION_HISTORY.md
+document_type: document
+last_reviewed: 2026-11-30
+corpus_root: "`north/economics_master_corpus/`"
+coverage: "245 domain treatises (domains 1–245), 20 reference/archive directories (26–39), plus master index, architecture protocols, quality audits, progress registry, and this file."
+note_on_dating: "all build activity was compressed into a single working day, **2026-11-24**; \"waves\" below are logical phases of one continuous build session, ordered by dependency and audit reports rather than calendar time. File-level timestamps and git history are not available for this corpus."
+---
 # Version History — Economics Master Corpus
 
 **Corpus root:** `north/economics_master_corpus/`

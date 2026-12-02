@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/green_algal_reproduction_and_life_cycles.md
 ---
 
 **Green algal reproduction and life cycles** encompass the diverse modes of asexual and sexual reproduction, the alternation of generations, and the ploidy cycles that characterize green algae. From simple mitotic division in unicellular forms to complex alternation of generations in multicellular seaweeds, green algae exhibit a remarkable range of reproductive strategies that reflect their evolutionary history and ecological adaptations. This document describes the major life cycles, reproductive modes, and their evolutionary significance; see `chlorophycean_algae.md`, `ulvophycean_algae.md`, `trebouxiophycean_algae.md`, `prasinophytes.md`, and `colonial_and_multicellular_green_algae.md`.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/edible_fruits.md
 ---
 
 **Edible fruits** are the ripened ovaries of flowering plants (or associated structures) consumed as food. Botanically, "fruit" includes structures that culinary usage classifies as vegetables (tomato, cucumber, pepper), nuts, and seeds. This document covers fruits consumed as fruits or fruit vegetables.

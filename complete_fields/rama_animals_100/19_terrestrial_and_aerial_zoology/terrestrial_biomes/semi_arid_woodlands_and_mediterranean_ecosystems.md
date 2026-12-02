@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/semi_arid_woodlands_and_mediterranean_ecosystems.md
 ---
 
 Semi-arid woodlands and Mediterranean ecosystems are found in regions with Mediterranean climates—hot, dry summers and cool, wet winters. They are characterized by evergreen sclerophyllous vegetation (hard, leathery leaves adapted to drought) and support diverse communities of plants and animals. These ecosystems are among the most biodiverse on Earth, with high endemism, but they are also highly threatened by human activities. This document describes semi-arid woodland and Mediterranean ecosystem ecology, their animal communities, and their conservation significance.

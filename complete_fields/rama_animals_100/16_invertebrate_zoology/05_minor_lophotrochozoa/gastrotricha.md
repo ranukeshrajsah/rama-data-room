@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/gastrotricha.md
 ---
 
 Gastrotrichs are microscopic, unsegmented, pseudocoelomate animals, typically 0.05–3 mm long, that inhabit marine and freshwater sediments, soils, and leaf litter. They are among the most abundant meiofauna (animals between 0.045 and 1 mm) and play important roles in microbial food webs and nutrient cycling.

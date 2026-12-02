@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/tulipa.md
 ---
 
 *Tulipa` L. is the tulip genus of the lily family Liliaceae, containing ~75 species of perennial herbs native to Europe and western Asia. Tulips are among the most popular ornamental plants in the world and include many species of cultural and economic importance.

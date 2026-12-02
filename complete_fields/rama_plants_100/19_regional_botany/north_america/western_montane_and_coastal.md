@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/western_montane_and_coastal.md
 ---
 
 **Western montane and coastal flora** covers the mountains and Pacific coast of North America — from Alaska to California, including the Rocky Mountains, Sierra Nevada, Cascade Range, Coast Range, and coastal areas — a region of extraordinary plant diversity (~8,000–10,000 species, estimates vary) characterized by conifer forests, Mediterranean chaparral, alpine meadows, and coastal ecosystems.

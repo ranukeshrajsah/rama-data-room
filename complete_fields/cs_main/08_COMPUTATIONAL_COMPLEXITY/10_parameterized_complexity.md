@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Downey and Fellows", "Cygan et al., Parameterized Algorithms", "Flum and Grohe"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/10_parameterized_complexity.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Parameterized Complexity: FPT, W-Hierarchy, and Kernelization"

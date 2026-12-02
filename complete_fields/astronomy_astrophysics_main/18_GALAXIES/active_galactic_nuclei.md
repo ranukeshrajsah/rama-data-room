@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [active galactic nuclei, AGN, supermassive black hole, accretion disk, unified model, Seyfert, quasar, radio galaxy, jet, M87, M-sigma]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/active_galactic_nuclei.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Active Galactic Nuclei

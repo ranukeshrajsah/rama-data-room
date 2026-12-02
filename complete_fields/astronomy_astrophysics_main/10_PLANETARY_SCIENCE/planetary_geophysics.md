@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-planetscience
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED, SPECULATIVE, UNKNOWN]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/10_PLANETARY_SCIENCE/planetary_geophysics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Planetary Geophysics

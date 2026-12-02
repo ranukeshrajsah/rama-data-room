@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Turing (1936)", "Church (1936)", "Sipser", "Cutland"]
 evidence_class: "widely_accepted_practice"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/09_universal_turing_church.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Universal Turing Machines and the Church-Turing Thesis

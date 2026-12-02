@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [agentic AI, autonomous agents, tool use, function calling, LLM agents, multi-agent orchestration, ReAct, planning, computer use]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/agentic_ai/CH128_AGENTIC_AI_AUTONOMOUS_EXECUTION_TOOL_USE_ORCHESTRATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Agentic AI — Autonomous Execution, Tool Use, Planning and Orchestration

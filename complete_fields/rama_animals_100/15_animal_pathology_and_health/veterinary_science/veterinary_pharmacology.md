@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/veterinary_science/veterinary_pharmacology.md
 ---
 
 Veterinary pharmacology is the study of drugs used in animals—how they are absorbed, distributed, metabolized, and excreted, and how they produce therapeutic effects. This document covers the principles of veterinary pharmacology and major drug classes at an educational level. It does not provide treatment protocols.

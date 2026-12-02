@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-16", "se-11-02", "se-11-10"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/18_product_engineering.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Product Engineering

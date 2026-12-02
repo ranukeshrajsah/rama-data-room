@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/ray_finned_fishes/actinopterygian_overview.md
 ---
 
 Ray-finned fishes (class Actinopterygii) are the most diverse and species-rich group of vertebrates, comprising roughly 30,000–35,000 living species—more than all other vertebrate groups combined. They are characterized by fins supported by bony rays (lepidotrichia) and a bony skeleton. Actinopterygii includes everything from sturgeons and gars to the hyperdiverse teleosts.

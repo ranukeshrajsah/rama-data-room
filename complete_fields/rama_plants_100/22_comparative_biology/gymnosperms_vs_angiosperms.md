@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/gymnosperms_vs_angiosperms.md
 ---
 
 **Gymnosperms** — conifers, cycads, Ginkgo, and gnetophytes — are seed plants whose ovules are exposed (Greek *gymnos* "naked" + *sperma* "seed"), lacking the carpel-enclosed ovary that defines angiosperms. **Angiosperms** (flowering plants) enclose ovules in carpels, produce flowers with perianth, and develop fruits from the ovary wall after fertilization. Gymnosperms and angiosperms are sister lineages; their contrast is the deepest living division within seed plants and frames most of modern plant biology.

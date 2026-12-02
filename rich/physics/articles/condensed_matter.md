@@ -1,3 +1,10 @@
+---
+title: "Condensed Matter Physics — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/condensed_matter.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Condensed Matter Physics — Corpus Notes
 
 > **record_id:** PHYS-ART-CM-001

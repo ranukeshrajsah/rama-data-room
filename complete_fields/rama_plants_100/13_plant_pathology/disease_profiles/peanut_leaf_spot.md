@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Peanut Diseases
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/peanut_leaf_spot.md
 ---
 
 **Peanut leaf spot** is a complex of foliar diseases of peanut (*Arachis hypogaea*) caused by the ascomycete fungi *Passalora arachidicola* (late leaf spot, syn. *Cercospora arachidicola*) and *Cercospora arachidicicola* (early leaf spot). These are among the most important foliar diseases of peanut, causing severe defoliation and yield loss under favourable conditions. Late leaf spot is generally more damaging than early leaf spot because it occurs later in the season when pods are developing.

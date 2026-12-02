@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p24
 keywords: [research integrity, data fabrication, data falsification, p-hacking, HARKing, publication bias, selective reporting, conflicts of interest, human subjects ethics, informed consent, responsible reporting, p-curve]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/24_ETHICS_GOVERNANCE/CH093_ETHICS_OF_STATISTICAL_RESEARCH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Ethics of Statistical Research — Integrity, Selective Reporting, and Responsible Uncertainty
 

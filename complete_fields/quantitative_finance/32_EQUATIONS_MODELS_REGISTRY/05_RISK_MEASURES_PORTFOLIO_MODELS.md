@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Risk Measures and Portfolio Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/05_RISK_MEASURES_PORTFOLIO_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "VaR, expected shortfall, mean–variance, factor models, risk parity, Kelly criterion, execution models."
+---
 # Equations and Models Registry — Risk Measures and Portfolio Models
 
 **Status:** Deep

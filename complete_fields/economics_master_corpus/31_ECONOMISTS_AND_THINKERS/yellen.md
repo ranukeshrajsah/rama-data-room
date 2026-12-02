@@ -6,6 +6,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: monetary-economics specialist
 date: 2026-11-24
+title: "Janet Yellen (1946–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/yellen.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Janet Yellen (1946–present)

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/tardigrada.md
 ---
 
 Tardigrades (phylum Tardigrada) are microscopic animals — commonly called water bears or moss piglets — famous for their ability to survive conditions that would kill almost any other organism, including the vacuum of space, extreme radiation, temperatures near absolute zero and above boiling, and complete desiccation for decades. With roughly 1,500 described species found in nearly every habitat on Earth, tardigrades are ecdysozoans — relatives of arthropods and nematodes — and they are among the most studied extremophile animals. This document profiles tardigrade biology, their cryptobiosis abilities, ecology, and evolutionary significance.

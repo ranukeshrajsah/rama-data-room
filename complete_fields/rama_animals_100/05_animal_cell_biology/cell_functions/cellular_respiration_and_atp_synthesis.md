@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/cellular_respiration_and_atp_synthesis.md
 ---
 
 **Cellular respiration** is the process by which cells extract energy from nutrients — primarily glucose and fatty acids — to synthesize ATP, the universal energy currency. This document covers the biochemical pathways of cellular respiration — glycolysis, pyruvate oxidation, citric acid cycle, oxidative phosphorylation — and how mitochondria convert nutrient energy into usable ATP for animal cell function.

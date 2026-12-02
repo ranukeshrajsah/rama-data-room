@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [galaxy groups, Local Group, compact groups, Hickson groups, pre-processing, groups, satellite galaxies, dynamics, scaling relations]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/galaxy_groups.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galaxy Groups

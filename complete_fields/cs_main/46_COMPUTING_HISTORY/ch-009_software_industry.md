@@ -1,17 +1,21 @@
 ---
-id: ch-009
 title: "The Software Industry: From Custom Software to Platforms"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-009_software_industry.md
+document_type: document
+last_reviewed: 2026-11-25
+id: ch-009
 domain: computing_history
 subdomain: software_industry
 abstract: "The software industry evolved from custom programming services to packaged software and platforms. This treatise covers the history of the software industry: early software development, the packaged software revolution (VisiCalc, Lotus, Microsoft), the rise of platforms (Windows, iOS, Android), open source software, SaaS, and the current platform economy."
-keywords: [software industry, packaged software, platforms, SaaS, open source, Microsoft, Apple, software business models]
+keywords: "[software industry, packaged software, platforms, SaaS, open source, Microsoft, Apple, software business models]"
 agent: agent_society_history
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: ["Campbell-Kelly, 'From Airlines to Atomics' (2003)", "Gies, 'The Real Story of IT' (2018)", "Cusumano, 'The Business of Software" (2004)", "Gawer & Cusumano, 'Platform Leadership' (2002)"]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[\"Campbell-Kelly, 'From Airlines to Atomics' (2003)\", \"Gies, 'The Real Story of IT' (2018)\", \"Cusumano, 'The Business of Software\" (2004)\", \"Gawer & Cusumano, 'Platform Leadership' (2002)\"]"
 evidence_class: historically_documented
-related: [ch-004, ch-008]
+related: "[ch-004, ch-008]"
 status: DRAFT COMPLETE
 ---
 

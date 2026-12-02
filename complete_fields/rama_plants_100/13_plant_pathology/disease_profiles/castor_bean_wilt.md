@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; castor pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/castor_bean_wilt.md
 ---
 
 **Castor bean wilt** is a vascular wilt disease of castor bean (*Ricinus communis*) caused by the soil-borne ascomycete *Fusarium oxysporum* f.sp. *ricini*. It is one of the most important diseases of castor bean, causing severe yield losses and sometimes complete crop failure, particularly in India, Brazil, and other castor-growing regions. The disease is characterized by wilting and death of plants and is a major constraint to castor production.

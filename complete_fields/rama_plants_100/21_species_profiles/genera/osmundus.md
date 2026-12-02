@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/osmundus.md
 ---
 
 *Osmunda* L. is the royal fern genus of the family Osmundaceae, containing roughly 15–30 species distributed worldwide. Royal ferns are large, showy ferns of wet habitats, with a distinctive dichotomous venation and a combination of sterile and fertile fronds.

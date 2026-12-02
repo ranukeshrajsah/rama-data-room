@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/cell_signaling_and_second_messengers.md
 ---
 
 A solitary cell in a multicellular animal must constantly interpret its environment: Which signals are present? How strong? From which direction? How long? Should it divide, differentiate, migrate, secrete, or die? **Cell signaling** is the set of mechanisms by which cells receive, integrate, amplify, and respond to information — and it is the logical glue that makes multicellularity possible. This document covers the major signaling modalities, the second-messenger systems that relay signals inside the cell, and the spatial and temporal logic that gives signaling its specificity.

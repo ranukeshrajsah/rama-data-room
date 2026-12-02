@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan, concentrated in arid and Mediterranea
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/crassulaceae.md
 ---
 
 **Crassulaceae** (the stonecrop family) is a family of roughly **1,400–1,500 species** in ~35–40 genera (POWO estimates; counts vary). Members are predominantly **succulent herbs or subshrubs**, characterized by **fleshy leaves** (often in rosettes), **5-merous flowers** (often star-shaped), **superior ovaries**, and **follicle fruits**. The family is cosmopolitan but concentrated in **arid and Mediterranean regions**, and includes many popular succulent ornamentals such as *Echeveria*, *Sedum*, and *Crassula*.

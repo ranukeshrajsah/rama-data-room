@@ -1,3 +1,12 @@
+---
+title: "PHYS-D10 ACOUSTICS & WAVE MECHANICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D10-acoustics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 8 | **Research cutoff:** 2026-11-24"
+hierarchy_depth: "domain → part → chapter → section → subtopic (S1 compliant)"
+---
 # PHYS-D10 ACOUSTICS & WAVE MECHANICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 8 | **Research cutoff:** 2026-11-24

@@ -1,3 +1,10 @@
+---
+title: "35 — Regime Detection and Market State Classification"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/29_Regime_Detection_Market_States.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 35 — Regime Detection and Market State Classification
 
 ## 35.1 Regime Detection Methods

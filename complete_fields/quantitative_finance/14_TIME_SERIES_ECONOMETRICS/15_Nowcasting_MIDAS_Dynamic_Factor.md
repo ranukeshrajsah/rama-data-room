@@ -1,3 +1,10 @@
+---
+title: "15. Nowcasting and Mixed-Frequency Data: MIDAS and Dynamic Factor Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/15_Nowcasting_MIDAS_Dynamic_Factor.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15. Nowcasting and Mixed-Frequency Data: MIDAS and Dynamic Factor Models
 
 ## 15.1 The Nowcasting Problem

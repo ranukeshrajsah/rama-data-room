@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-167
 keywords: [sexual-orientation, gender-diversity, lgbtq, minority-stress, coming-out, gender-identity, sexual-minorities]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/34_IDENTITY_DIVERSITY/CH167_SEXUAL_ORIENTATION_GENDER_DIVERSITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Sexual Orientation and Gender Diversity

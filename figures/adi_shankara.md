@@ -1,3 +1,10 @@
+---
+title: Adi shankara
+corpus_id: figures
+corpus_path: figures/adi_shankara.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  ADI SHANKARA, c. 788–820 CE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

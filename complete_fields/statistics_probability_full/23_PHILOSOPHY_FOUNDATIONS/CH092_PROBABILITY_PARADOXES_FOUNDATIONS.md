@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p23
 keywords: [probability paradoxes, Monty Hall problem, birthday paradox, Bertrand paradox, Simpson's paradox, base-rate fallacy, prosecutor's fallacy, ecological fallacy, regression to the mean, St. Petersburg paradox, Borel-Kolmogorov paradox, Dutch book, nonmeasurable sets, infinite hotel]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/23_PHILOSOPHY_FOUNDATIONS/CH092_PROBABILITY_PARADOXES_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Probability Paradoxes and Foundations — Puzzles, Resolutions, and Lessons
 

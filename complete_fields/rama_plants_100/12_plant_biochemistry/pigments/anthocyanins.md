@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/pigments/anthocyanins.md
 ---
 
 **Anthocyanins** are water-soluble flavonoid pigments responsible for the red, purple, and blue colors of flowers, fruits, and leaves — over 600 identified structures. They are synthesized from dihydroflavonols via the flavonoid pathway and stored in vacuoles as glycosides. Anthocyanins serve functions in pollinator attraction, seed disperser attraction, UV protection, and defense; they are also important dietary antioxidants.

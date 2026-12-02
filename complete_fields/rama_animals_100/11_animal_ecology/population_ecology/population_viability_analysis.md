@@ -10,6 +10,8 @@ evidence_type: methodology
 confidence: high
 last_reviewed: 2026-11-30
 sources: Shaffer 1981; Mace & Lande 1991; Beissinger & Westphal 1998; Brook et al. 2000
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/population_viability_analysis.md
+document_type: document
 ---
 
 Population viability analysis (PVA) assesses the risk of extinction for populations — estimating persistence probabilities under current and future conditions. PVA is used for conservation planning — identifying populations at risk, evaluating management options, and prioritizing conservation efforts. This document examines PVA methods and applications.

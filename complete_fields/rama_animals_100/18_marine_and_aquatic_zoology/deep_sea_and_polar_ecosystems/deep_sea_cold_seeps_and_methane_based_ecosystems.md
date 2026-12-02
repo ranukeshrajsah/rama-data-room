@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_cold_seeps_and_methane_based_ecosystems.md
 ---
 
 Deep-sea cold seeps—areas where methane and other hydrocarbons seep from the seafloor—are among the most unique and fascinating ecosystems on Earth. They support communities of organisms that rely on chemosynthesis rather than photosynthesis for energy, similar to hydrothermal vents but with different chemistry and conditions. This document describes cold seep ecology, their animal communities, and their ecological significance.

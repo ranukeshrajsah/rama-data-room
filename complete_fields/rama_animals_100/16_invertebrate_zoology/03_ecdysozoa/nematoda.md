@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/nematoda.md
 ---
 
 Nematoda (roundworms) are unsegmented, cylindrical, pseudocoelomate worms encased in a tough collagenous cuticle that is shed (molted) at each growth stage. They are arguably the most abundant and diverse animal phylum, occupying every conceivable habitat from deep-sea sediments to the tissues of plants and animals, and include major parasites of humans, livestock, and crops.

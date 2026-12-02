@@ -14,6 +14,10 @@ sources: [Goodrich & Schultz 2007 HRI taxonomy, Breazeal Social Robots, Haddadin
 evidence_class: widely_accepted_practice
 related: [rob-01, rob-04, rob-13]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/12_hri.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Human-Robot Interaction and Collaborative Robotics

@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Caterina et al. 1997; Patapoutian & Julius 2001; Scholz et al. 2019; Julius & Basbaum 2001
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/thermoreception_and_pain.md
+document_type: document
 ---
 
 Thermoreception — the sense of temperature — and pain — the sense of tissue damage — are related somatosensory modalities mediated by specialized nerve endings and ion channels. They protect animals from thermal extremes and tissue injury. This document covers the molecular basis, diversity, and ecological functions of thermoreception and pain.

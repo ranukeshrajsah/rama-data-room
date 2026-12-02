@@ -1,3 +1,11 @@
+---
+title: Monte Carlo Simulation with Variance Reduction
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/04_MONTE_CARLO_VARIANCE_REDUCTION.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, GBM/Heston dynamics"
+---
 # Monte Carlo Simulation with Variance Reduction
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, GBM/Heston dynamics

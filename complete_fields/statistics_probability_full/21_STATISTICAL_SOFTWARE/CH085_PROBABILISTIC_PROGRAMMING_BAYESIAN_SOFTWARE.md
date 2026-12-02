@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [probabilistic programming, Stan, PyMC, NumPyro, Turing.jl, TensorFlow Probability, PyTorch, Hamiltonian Monte Carlo, NUTS, variational inference, Bayesian inference software]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/21_STATISTICAL_SOFTWARE/CH085_PROBABILISTIC_PROGRAMMING_BAYESIAN_SOFTWARE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Probabilistic Programming and Bayesian Software — Stan, PyMC, NumPyro, Turing.jl, TensorFlow Probability, and PyTorch

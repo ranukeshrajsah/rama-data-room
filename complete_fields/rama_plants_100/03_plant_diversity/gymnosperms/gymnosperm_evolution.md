@@ -10,6 +10,7 @@ geographic_scope: global — fossil record from Carboniferous to present
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/gymnosperm_evolution.md
 ---
 
 Gymnosperms are a paraphyletic assemblage of seed plants that were the dominant land plants during the Mesozoic era (~252–66 million years ago). They evolved from fern-like ancestors in the Carboniferous period and diversified to produce the four living lineages: cycads, Ginkgo, conifers, and gnetophytes. Understanding gymnosperm evolution is essential for understanding the origin of seed plants and the evolution of flowering plants.

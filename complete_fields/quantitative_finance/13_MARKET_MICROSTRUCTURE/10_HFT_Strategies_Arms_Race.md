@@ -1,3 +1,10 @@
+---
+title: 10. HFT Strategies and the Arms Race
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/10_HFT_Strategies_Arms_Race.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10. HFT Strategies and the Arms Race
 
 ## 10.1 What Counts as High-Frequency Trading?

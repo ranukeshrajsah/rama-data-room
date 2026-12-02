@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/liverworts.md
 ---
 
 **Liverworts** are a phylum (Marchantiophyta) of non-vascular land plants comprising roughly 7,000–9,000 species, depending on taxonomic revision. They are the earliest-diverging lineage of extant bryophytes in most molecular phylogenies, and they exhibit two fundamentally different body plans: **thalloid** liverworts, with a flattened, lobed body, and **leafy** liverworts, with stems and small, overlapping leaves arranged in two or three rows. Liverworts are found on every continent and in virtually every terrestrial habitat where moisture permits, from arctic tundra to tropical rainforest canopies.

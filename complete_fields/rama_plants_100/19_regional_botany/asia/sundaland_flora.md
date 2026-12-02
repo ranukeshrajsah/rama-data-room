@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/sundaland_flora.md
 ---
 
 **Sundaland** is the floristically coherent region comprising mainland Southeast Asia south of the Isthmus of Kra, the Malay Peninsula, Sumatra, Java, Borneo, and the smaller islands of the Sunda Shelf (including Bali, Lombok, and the Riau Archipelago). Its flora is one of the richest in the world — the combined vascular flora of Borneo, Sumatra, Java, and Peninsular Malaysia alone exceeds **40,000 species**, with exceptionally high endemism on the larger islands. Sundaland is the western half of the **Sunda Shelf**, a tectonically stable shelf that was repeatedly exposed and flooded during Pleistocene sea-level cycles — see *malesian_flora.md* for the broader Malesian region and *island_flora_biogeography.md* for the island dynamics.

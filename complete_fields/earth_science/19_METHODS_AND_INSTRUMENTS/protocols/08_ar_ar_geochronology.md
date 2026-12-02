@@ -3,6 +3,10 @@ title: "Protocol: \u2074\u2070Ar/\u00b3\u2079Ar Geochronology"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: ar_ar_geochronology
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/08_ar_ar_geochronology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: ⁴⁰Ar/³⁹Ar Geochronology

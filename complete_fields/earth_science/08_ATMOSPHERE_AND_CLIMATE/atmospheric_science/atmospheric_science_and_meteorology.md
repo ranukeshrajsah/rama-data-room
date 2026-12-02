@@ -1,3 +1,10 @@
+---
+title: Atmospheric Science and Meteorology
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/08_ATMOSPHERE_AND_CLIMATE/atmospheric_science/atmospheric_science_and_meteorology.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Atmospheric Science and Meteorology
 
 ```yaml

@@ -10,6 +10,7 @@ geographic_scope: global — peatlands of northern hemisphere and mountains
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/sphagnum_and_peat_mosses.md
 ---
 
 **Sphagnum** is a genus of mosses (family Sphagnaceae) comprising roughly 300 species of peat mosses that dominate the vegetation of peatlands — acidic, waterlogged bogs and fens — across the Northern Hemisphere and in high-altitude tropical mountains. Sphagnum is the most ecologically significant bryophyte genus: it creates and maintains peatlands, which are among the largest terrestrial carbon sinks on Earth. Peatlands store more carbon per unit area than any other vegetation type, and Sphagnum is the primary agent of peat formation.

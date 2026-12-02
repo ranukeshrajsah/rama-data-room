@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Lipps & Mills 1997; Ullstrup 1972
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/maize_gray_leaf_spot.md
 ---
 
 **Gray leaf spot** of maize (*Zea mays`) is caused by the ascomycete *Cercospora zeae-maydis* Tehon & E. Y. Daniels (syn. *Cercospora zeae*). It is one of the most important foliar diseases of maize in humid regions, causing yield losses through reduced photosynthetic area and premature senescence; it has become the dominant maize foliar disease in the US Corn Belt since the 1990s.

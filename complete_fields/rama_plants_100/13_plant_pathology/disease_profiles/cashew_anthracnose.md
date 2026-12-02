@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; cashew pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cashew_anthracnose.md
 ---
 
 **Cashew anthracnose** is a serious disease of cashew (*Anacardium occidentale*) caused by the ascomycete fungus *Colletotrichum gloeosporioides*. It is one of the most important diseases of cashew, causing severe losses in susceptible cultivars, particularly in humid conditions. The disease is characterized by dark, sunken lesions on leaves, stems, and nuts and is a major constraint to cashew production in many regions.

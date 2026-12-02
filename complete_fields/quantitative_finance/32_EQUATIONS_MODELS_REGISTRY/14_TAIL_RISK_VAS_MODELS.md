@@ -1,3 +1,12 @@
+---
+title: "Tail-Risk and VaR Models — EVT, Filtered Historical Simulation, and Copula-GARCH"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/14_TAIL_RISK_VAS_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Extreme-value-theory-based VaR (GEV, POT/GPD), filtered historical simulation (FHS), copula-GARCH dependence modeling, and related tail-risk estimators. Extends `05_RISK_MEASURES_PORTFOLIO_MODELS.md`."
+---
 # Tail-Risk and VaR Models — EVT, Filtered Historical Simulation, and Copula-GARCH
 
 **Status:** Deep (expanded)

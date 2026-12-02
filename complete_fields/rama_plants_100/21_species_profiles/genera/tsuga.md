@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/tsuga.md
 ---
 
 *Tsuga` Carrière is the hemlock genus of the pine family Pinaceae, containing ~14 species of evergreen conifers of temperate and montane forests across the Northern Hemisphere. Hemlocks are among the most ecologically important conifers of cool, moist forests.

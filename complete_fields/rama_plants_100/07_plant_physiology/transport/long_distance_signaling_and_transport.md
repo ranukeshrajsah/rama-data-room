@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/transport/long_distance_signaling_and_transport.md
 ---
 
 **Long-distance signaling** in plants refers to the systemic communication of information — developmental cues, stress signals, and resource status — between spatially separated organs via the vascular system (primarily phloem and xylem) and via airborne volatile compounds. Unlike animals, plants lack a central nervous system; instead, they use the phloem as a broadcast network for hormones, proteins, RNAs, and metabolites, and the xylem for root-to-shoot signals. This systemic signaling enables plants to coordinate responses to environmental changes, integrate local and global information, and regulate development across the whole organism.

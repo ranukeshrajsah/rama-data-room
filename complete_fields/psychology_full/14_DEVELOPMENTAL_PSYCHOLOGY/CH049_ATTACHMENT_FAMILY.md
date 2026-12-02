@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-049
 keywords: [attachment, bonding, secure-attachment, avoidant-attachment, ambivalent-attachment, disorganized-attachment, parenting-styles, family-dynamics]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/14_DEVELOPMENTAL_PSYCHOLOGY/CH049_ATTACHMENT_FAMILY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Attachment and Family Relationships

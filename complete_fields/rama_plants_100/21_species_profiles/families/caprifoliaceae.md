@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/caprifoliaceae.md
 ---
 
 **Caprifoliaceae** (the honeysuckle family; including former Dipsacaceae and Valerianaceae) is a moderate-size cosmopolitan family with roughly **800–900 species** in ~35–40 genera (POWO estimates). Members are predominantly woody shrubs, herbs, and some lianas characterized by **opposite leaves**, **5-merous flowers** with a **fused corolla** (often tubular or funnel-shaped), **superior ovaries**, and often **berries**, **drupes**, or **achenes** as fruits. The family includes many important ornamental plants, medicinal plants, and aromatic herbs.

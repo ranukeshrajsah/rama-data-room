@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/introduction_to_plant_biology/plant_cell_biology_overview.md
 ---
 
 The plant cell is a eukaryotic cell with three compartments that define the plant condition: a **cell wall** that fixes cell shape and enables structural support without locomotion, a **central vacuole** that occupies most of the cell's volume and functions as a hydrostatic skeleton and storage organ, and **plastids** — organelles descended from an engulfed cyanobacterium — that perform photosynthesis. Understanding plant biology begins with understanding how these compartments interact at the level of membranes, cytoskeleton, and intercellular communication.

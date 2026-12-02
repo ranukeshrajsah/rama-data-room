@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/photosynthetic_metabolism.md
 ---
 
 **Photosynthesis** is the process by which plants convert light energy into chemical energy stored as carbohydrates — the foundation of nearly all life on Earth. It occurs in chloroplasts through two coupled stages: **light-dependent reactions** that generate ATP and NADPH using light energy, and the **Calvin cycle** (light-independent reactions) that uses these energy carriers to fix CO₂ into organic carbon. This document describes the metabolic pathways of photosynthesis; the organelle structure is covered in `cellular_architecture/chloroplasts.md`.

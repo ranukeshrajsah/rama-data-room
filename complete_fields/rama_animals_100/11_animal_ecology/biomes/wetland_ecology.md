@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Mitsch & Gosselink 2007; Keddy 2010; Zedler 2000; Davidson 2014
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/wetland_ecology.md
+document_type: document
 ---
 
 Wetlands are ecosystems where water covers the soil or is present near the surface — marshes, swamps, bogs, fens. Wetlands are among the most productive ecosystems — supporting high biodiversity and providing critical ecosystem services. This document examines wetland ecology and animal communities.

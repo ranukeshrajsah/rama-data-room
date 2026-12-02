@@ -1,3 +1,10 @@
+---
+title: "D062 — Organophosphorus, Organosulfur, and Organohalogen Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D062_organophosphorus_sulfur_halogen.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D062 — Organophosphorus, Organosulfur, and Organohalogen Chemistry
 - Domain ID: D062
 - Department: XIII — Advanced Organic and Synthetic Science

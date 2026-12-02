@@ -1,12 +1,16 @@
 ---
+title: "Case Study — AlphaGo and AlphaZero: Reinforcement Learning at Superhuman Level"
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/31_CASE_STUDIES_APPLICATIONS/alphago_alphazero.md
+document_type: document
+last_reviewed: 2026-11-29
 domain_id: AIIS-31-CASE-03
-title: Case Study — AlphaGo and AlphaZero: Reinforcement Learning at Superhuman Level
 author_agent: agent-support-collections
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
-keywords: [AlphaGo, AlphaZero, reinforcement learning, deep RL, game playing]
-evidence_labels: [ESTABLISHED]
+keywords: "[AlphaGo, AlphaZero, reinforcement learning, deep RL, game playing]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Case Study — AlphaGo and AlphaZero: Reinforcement Learning at Superhuman Level

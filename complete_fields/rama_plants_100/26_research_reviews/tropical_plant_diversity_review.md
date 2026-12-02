@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/tropical_plant_diversity_review.md
 ---
 
 Tropical regions — roughly the latitudes between the tropics of Cancer and Capricorn — harbor the majority of Earth's plant species and the most structurally complex terrestrial ecosystems. This review synthesizes current understanding of tropical plant diversity: its patterns, causes, ecological significance, threats, and the ongoing debates about its origins and future.

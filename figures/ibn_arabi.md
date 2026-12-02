@@ -1,3 +1,10 @@
+---
+title: Ibn arabi
+corpus_id: figures
+corpus_path: figures/ibn_arabi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       IBN ARABI
                     A Comprehensive Religious Biography

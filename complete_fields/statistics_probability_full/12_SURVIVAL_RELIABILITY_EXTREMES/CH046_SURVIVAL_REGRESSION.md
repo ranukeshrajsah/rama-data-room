@@ -1,13 +1,17 @@
 ---
+title: "Survival Analysis II: Regression Models, Competing Risks, and Advanced Extensions"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/12_SURVIVAL_RELIABILITY_EXTREMES/CH046_SURVIVAL_REGRESSION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-12-046
-title: Survival Analysis II: Regression Models, Competing Risks, and Advanced Extensions
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p12
-keywords: [survival analysis, Cox proportional hazards, partial likelihood, accelerated failure time, competing risks, Fine-Gray, multi-state models, frailty, cure models, Bayesian survival, dynamic prediction, C-index]
-evidence_labels: [ESTABLISHED, EMERGING]
+keywords: "[survival analysis, Cox proportional hazards, partial likelihood, accelerated failure time, competing risks, Fine-Gray, multi-state models, frailty, cure models, Bayesian survival, dynamic prediction, C-index]"
+evidence_labels: "[ESTABLISHED, EMERGING]"
 ---
 
 # Survival Analysis II: Regression Models, Competing Risks, and Advanced Extensions

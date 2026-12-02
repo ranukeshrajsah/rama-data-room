@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/actinomorphic_flower.md
 ---
 
 An **actinomorphic flower** (or **radially symmetric** flower) has radial symmetry — it can be divided into two equal halves by any vertical plane through the center. Examples include roses, buttercups, and most "regular" flowers. Actinomorphy is the ancestral condition for most angiosperms.

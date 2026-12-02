@@ -1,3 +1,10 @@
+---
+title: "23 — Insurance-Linked Securities and Catastrophe Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/25_Insurance_Linked_Securities.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23 — Insurance-Linked Securities and Catastrophe Risk
 
 ## 23.1 Insurance-Linked Securities

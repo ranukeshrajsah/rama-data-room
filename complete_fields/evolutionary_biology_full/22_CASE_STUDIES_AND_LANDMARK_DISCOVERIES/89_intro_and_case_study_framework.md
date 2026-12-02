@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-casea
 keywords: [case studies, evidence classification, Darwin's finches, Geospiza, beak morphology, Peter and Rosemary Grant, drought selection, hybridization, genomic evolution, peppered moth, Biston betularia, industrial melanism, Kettlewell, natural selection]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/89_intro_and_case_study_framework.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Case-Study Library — Framework, Evidence Classification, and the Darwin's Finches and Peppered Moth Studies

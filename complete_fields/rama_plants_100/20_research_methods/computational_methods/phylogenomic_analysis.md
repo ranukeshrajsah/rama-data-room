@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/phylogenomic_analysis.md
 ---
 
 Phylogenomic analysis uses genome-scale data to reconstruct evolutionary relationships among plant species, resolving deep divergences, identifying whole-genome duplications, and tracing gene family evolution. It has transformed plant systematics, resolving relationships that morphology and single-gene phylogenetics could not, and providing the backbone for comparative genomics (see `plant_bioinformatics.md`, `plant_genomics.md`).

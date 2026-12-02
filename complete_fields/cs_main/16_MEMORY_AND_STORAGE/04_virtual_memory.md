@@ -13,6 +13,10 @@ sources: ["Silberschatz, Galvin & Gagne, Operating System Concepts", "Intel SDM 
 evidence_class: widely_accepted_practice
 related: ["memstor-005", "memstor-006", "memstor-012", "memstor-013"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/04_virtual_memory.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Virtual Memory

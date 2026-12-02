@@ -5,6 +5,10 @@ authoring_agent: AG-W3G
 date: 2026-11-24
 status: first_pass
 scope: Earth-science corpus; 09_CRYOSPHERE/ice_core_science
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/09_CRYOSPHERE/ice_core_science/ice_core_science.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ice Core Science

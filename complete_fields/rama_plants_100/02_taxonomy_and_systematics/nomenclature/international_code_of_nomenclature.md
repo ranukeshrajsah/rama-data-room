@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/international_code_of_nomenclature.md
 ---
 
 The **International Code of Nomenclature for algae, fungi, and plants** (ICN; formerly the *International Code of Botanical Nomenclature*, ICBN) is the single set of rules governing the scientific names of algae, fungi, and plants. Adopted at successive International Botanical Congresses and revised every six years, it ensures that names are unique, stable, and traceable to published descriptions and types. This document summarizes the Code's structure, scope, key principles, and major revisions; see `binomial_nomenclature.md`, `valid_publication_and_legitimacy.md`, `typification_and_type_specimens.md`, and `nomenclatural_change_management.md`.

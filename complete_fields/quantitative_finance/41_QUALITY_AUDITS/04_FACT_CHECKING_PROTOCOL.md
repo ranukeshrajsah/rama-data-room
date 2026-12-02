@@ -1,3 +1,11 @@
+---
+title: Fact-Checking Protocol for Technical Content
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/04_FACT_CHECKING_PROTOCOL.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** systematic verification of factual claims, formulas, and numerical examples · **Applies to:** all divisions"
+---
 # Fact-Checking Protocol for Technical Content
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** systematic verification of factual claims, formulas, and numerical examples · **Applies to:** all divisions

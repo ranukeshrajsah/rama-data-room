@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/citrus.md
 ---
 
 **Citrus** refers to a group of fruit crops in the family Rutaceae, genus *Citrus*, including orange, lemon, lime, grapefruit, mandarin, and other related species. They are grown on about 9 million hectares worldwide and are valued for their vitamin C content and economic importance.

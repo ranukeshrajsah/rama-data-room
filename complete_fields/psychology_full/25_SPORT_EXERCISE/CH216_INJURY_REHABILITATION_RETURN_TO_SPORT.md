@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-216
 keywords: [sport-injury, rehabilitation, return-to-sport, psychological-recovery, injury-anxiety, adherence, athletic-identity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/25_SPORT_EXERCISE/CH216_INJURY_REHABILITATION_RETURN_TO_SPORT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Injury Rehabilitation and Return-to-Sport Psychology

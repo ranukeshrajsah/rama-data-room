@@ -1,3 +1,10 @@
+---
+title: "16.20 Bayesian Model Comparison, Model Averaging, and Decision Theory for Financial Research"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/20_BAYESIAN_MODEL_COMPARISON_MODEL_AVERAGING_DECISION_THEORY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.20 Bayesian Model Comparison, Model Averaging, and Decision Theory for Financial Research
 
 ## 16.20.1 Overview

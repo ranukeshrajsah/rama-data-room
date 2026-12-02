@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-paradigms-functional, pl-paradigms-constraint, pl-type-systems]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/07_paradigms_logic_programming.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Logic Programming Paradigm: Declarative Specifications and Automated Reasoning

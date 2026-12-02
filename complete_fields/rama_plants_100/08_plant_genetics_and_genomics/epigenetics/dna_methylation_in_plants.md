@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/epigenetics/dna_methylation_in_plants.md
 ---
 
 DNA methylation in plants is the covalent addition of a methyl group to cytosine (forming 5-methylcytosine, 5mC), catalyzed by DNA methyltransferases. It is the dominant epigenetic mark in plant genomes — present in CG, CHG, and CHH contexts (H = A, T, or C) — and serves two major functions: silencing transposable elements and repeats (genome defense), and regulating gene expression during development and in response to environment (Buchanan et al.; Finnegan & Dennis 1993; see `epigenetic_inheritance.md`).

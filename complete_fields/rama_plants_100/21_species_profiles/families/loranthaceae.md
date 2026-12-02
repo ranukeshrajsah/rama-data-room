@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/loranthaceae.md
 ---
 
 **Loranthaceae** (the mistletoe family) is a family of roughly **950–1,000 species** in ~70–75 genera (POWO estimates; counts vary). Members are predominantly **woody hemiparasitic shrubs or small trees**, characterized by **opposite or whorled leaves** (often leathery), **actinomorphic flowers** with **4–6 sepals and petals**, **inferior ovaries**, and **berries or drupes**. The family includes *Viscum* (European mistletoe), *Phoradendron* (American mistletoes), and *Dendrophthoe*.

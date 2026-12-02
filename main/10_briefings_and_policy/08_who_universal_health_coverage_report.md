@@ -1,3 +1,11 @@
+---
+title: 08 who universal health coverage report
+corpus_id: main
+corpus_path: main/10_briefings_and_policy/08_who_universal_health_coverage_report.md
+document_type: document
+last_reviewed: 2026-11-30
+who_reports_on_universal_health_coverage: MEASURING FINANCIAL
+---
 ================================================================================
 WHO REPORTS ON UNIVERSAL HEALTH COVERAGE: MEASURING FINANCIAL
 PROTECTION AND SERVICE ACCESS FOR THE WORLD'S POPULATION

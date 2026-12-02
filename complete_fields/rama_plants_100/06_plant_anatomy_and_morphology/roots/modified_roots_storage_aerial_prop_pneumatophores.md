@@ -10,6 +10,7 @@ geographic_scope: global — diverse plant groups
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/modified_roots_storage_aerial_prop_pneumatophores.md
 ---
 
 Roots are modified in many ways to perform functions beyond absorption: storage, aerial support, gas exchange in waterlogged soils, parasitism, and photosynthesis. This document covers the major categories; root symbioses are treated in `root_nodules_and_symbioses.md` and rhizosphere chemistry in `root_exudates_and_rhizosphere.md`.

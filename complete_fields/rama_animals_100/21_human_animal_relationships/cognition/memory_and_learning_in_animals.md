@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/cognition/memory_and_learning_in_animals.md
 ---
 
 Memory and learning are fundamental cognitive abilities that allow animals to acquire knowledge, skills, and behaviours. This document covers the types of memory and learning found in animals, the mechanisms underlying them, and their ecological significance.

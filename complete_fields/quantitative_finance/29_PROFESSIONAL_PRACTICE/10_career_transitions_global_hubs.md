@@ -1,3 +1,10 @@
+---
+title: "10 — Career Transitions and the Global Quant Finance Landscape"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/10_career_transitions_global_hubs.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10 — Career Transitions and the Global Quant Finance Landscape
 
 ## 10.1 Common Career Transitions

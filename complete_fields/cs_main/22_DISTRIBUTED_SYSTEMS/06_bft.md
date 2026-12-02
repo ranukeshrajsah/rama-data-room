@@ -19,6 +19,10 @@ evidence_class: mathematically_proven
 related: [ds-05-consensus, ds-01-foundations]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/06_bft.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Byzantine Fault Tolerance

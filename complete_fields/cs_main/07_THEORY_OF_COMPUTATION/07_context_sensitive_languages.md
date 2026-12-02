@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Kuroda, 'Classes of languages and linear-bounded automata' (1964)", "Hopcroft and Ullman", "Sipser"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/07_context_sensitive_languages.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Context-Sensitive Languages and Linear-Bounded Automata

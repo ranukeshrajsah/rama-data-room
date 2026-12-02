@@ -1,3 +1,13 @@
+---
+title: "PHYS-D19 — ERRATA INSTALLMENT 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/installments/PHYS-D19-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: "PHYS-D19-ERRATA-01 · **Date:** 2026-11-24 · **Status:** corrections applied per STANDARDS_ADDENDUM §S4 (dated correction notes; no silent edits to audited installments)"
+source: "`audit/PHYS-D19_AUDIT.md` (verdict `audited_with_flags`, 2026-11-24), errata list ERR-01…ERR-09."
+companion_file: "`installments/PHYS-D19-GLOSSARY-ADD-01.md` (ERR-06 glossary supplement)."
+---
 # PHYS-D19 — ERRATA INSTALLMENT 01
 
 **Document ID:** PHYS-D19-ERRATA-01 · **Date:** 2026-11-24 · **Status:** corrections applied per STANDARDS_ADDENDUM §S4 (dated correction notes; no silent edits to audited installments)

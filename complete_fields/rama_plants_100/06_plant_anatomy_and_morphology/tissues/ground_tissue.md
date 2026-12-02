@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/tissues/ground_tissue.md
 ---
 
 **Ground tissue** comprises all plant tissues that are neither dermal nor vascular. It is built from three principal cell types — **parenchyma**, **collenchyma**, and **sclerenchyma** — which differ in wall structure, plasticity, and function. Ground tissue performs photosynthesis, storage, secretion, wound healing, mechanical support, and (in woody plants) the formation of vascular cambium and phellogen.

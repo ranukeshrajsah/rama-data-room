@@ -9,6 +9,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: POWO; Chase & Reveal 2009; Ma et al. 2023 (PWR); gymnosperm systematics literature
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/gymnosperm_species_catalogue.md
 ---
 
 # Gymnosperm Genera and Species Catalogue

@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/phytolaccaceae.md
 ---
 
 **Phytolaccaceae** (the pokeweed family) is a family of roughly **50–60 species** in ~14–17 genera (POWO estimates; counts vary). Members are predominantly **herbs or subshrubs**, characterized by **alternate leaves** (often with entire margins), **unisexual or bisexual flowers** with **5 sepals and 0 petals**, **superior ovaries**, and **berry fruits** (often with poisonous berries). The family includes *Phytolacca* (pokeweeds), *Rivina* (pigeonberries), and *Petiveria*.

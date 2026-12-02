@@ -1,3 +1,10 @@
+---
+title: "20.16 Cloud Economics, Data Platforms, and ML Infrastructure for Quantitative Research"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/16_CLOUD_ECONOMICS_DATA_PLATFORMS_ML_INFRASTRUCTURE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.16 Cloud Economics, Data Platforms, and ML Infrastructure for Quantitative Research
 
 ## 1. Introduction

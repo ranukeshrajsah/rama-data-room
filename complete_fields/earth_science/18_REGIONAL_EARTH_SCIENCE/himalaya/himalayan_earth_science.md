@@ -1,4 +1,4 @@
-```yaml
+---
 id: REG-HIMALAYA-001
 title: "Himalaya–Tibetan Orogenic System: Regional Earth Science Treatise"
 department: "18_REGIONAL_EARTH_SCIENCE / 32_REGIONAL_EARTH_SCIENCE"
@@ -8,7 +8,11 @@ date: 2026-11-24
 word_count: 5726
 status: in_progress
 evidence_notes: "Numbers are reported at the precision published in the literature; where sources differ (e.g., earthquake magnitudes, glacial mass estimates) values are given as ranges or flagged. No fabricated citations."
-```
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/himalaya/himalayan_earth_science.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 
 # The Himalaya–Tibetan Orogenic System
 

@@ -1,3 +1,10 @@
+---
+title: "D087 — Nuclear Magnetic Resonance Spectroscopy"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D087_nmr_magnetic_resonance.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D087 — Nuclear Magnetic Resonance Spectroscopy
 - Domain ID: D087
 - Department: XVIII — Analytical, Instrumental and Research Technologies

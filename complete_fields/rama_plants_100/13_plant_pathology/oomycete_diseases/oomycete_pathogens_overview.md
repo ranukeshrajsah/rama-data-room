@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Kamoun et al. 2015; Judelson & Blanco-Pérez 2005; Birch et al. 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/oomycete_diseases/oomycete_pathogens_overview.md
 ---
 
 **Oomycetes** are fungus-like organisms that cause some of the most devastating plant diseases in history. They are not true fungi — they belong to the Stramenopiles (also called Heterokonts), a group that includes brown algae and diatoms — but they are traditionally studied by plant pathologists because they cause fungal-like diseases. The most famous oomycete pathogen is ***Phytophthora infestans***, the causal agent of potato late blight, which caused the Irish potato famine in the 1840s.

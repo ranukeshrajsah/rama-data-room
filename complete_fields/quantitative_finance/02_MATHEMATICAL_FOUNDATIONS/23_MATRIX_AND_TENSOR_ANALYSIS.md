@@ -1,3 +1,10 @@
+---
+title: Matrix and Tensor Analysis for Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/23_MATRIX_AND_TENSOR_ANALYSIS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Matrix and Tensor Analysis for Quantitative Finance
 
 ## 1. Introduction

@@ -1,3 +1,10 @@
+---
+title: "19 — Deep Learning and Neural Networks for Financial Prediction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/19_Deep_Learning_Risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19 — Deep Learning and Neural Networks for Financial Prediction
 
 ## 19.1 The Deep Learning Revolution

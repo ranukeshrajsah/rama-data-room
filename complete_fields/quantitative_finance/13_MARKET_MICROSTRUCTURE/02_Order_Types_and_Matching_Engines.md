@@ -1,3 +1,10 @@
+---
+title: 02. Order Types and Matching Engines
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/02_Order_Types_and_Matching_Engines.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. Order Types and Matching Engines
 
 ## 2.1 The Order as a Message

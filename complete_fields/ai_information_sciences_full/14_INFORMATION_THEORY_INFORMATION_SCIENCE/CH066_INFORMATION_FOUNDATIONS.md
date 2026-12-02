@@ -1,13 +1,17 @@
 ---
+title: "Foundations of Information: Definitions, Meaning, and Perspectives"
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/14_INFORMATION_THEORY_INFORMATION_SCIENCE/CH066_INFORMATION_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: AIIS-14-066
-title: Foundations of Information: Definitions, Meaning, and Perspectives
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-div13-15
-keywords: [information, entropy, information theory, Shannon, meaning, semantics, pragmatics, information as physical, Landauer, quantum information, algorithmic information]
-evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+keywords: "[information, entropy, information theory, Shannon, meaning, semantics, pragmatics, information as physical, Landauer, quantum information, algorithmic information]"
+evidence_labels: "[ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]"
 ---
 
 # Foundations of Information: Definitions, Meaning, and Perspectives

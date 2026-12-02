@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; oat pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/oat_crown_rust.md
 ---
 
 **Oat crown rust** is a foliar disease of oat (*Avena sativa*) caused by the basidiomycete rust fungus *Puccinia coronata* f.sp. *avenae*. It is the most important disease of oat in many regions and can cause severe yield losses, particularly in cool, humid conditions. Crown rust is named for the crown-like arrangement of its urediniospores on infected leaves and is part of the broader "crown rust complex" that includes related rusts on other grasses.

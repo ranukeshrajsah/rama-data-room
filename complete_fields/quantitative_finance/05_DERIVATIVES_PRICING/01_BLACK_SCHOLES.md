@@ -1,3 +1,10 @@
+---
+title: Black-Scholes-Merton Model
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/01_BLACK_SCHOLES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Black-Scholes-Merton Model
 
 ## Definition

@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Wilson 1971; Seeley 1995; Page & Zusmann 2006; Dugatkin 1997
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/sociality_and_cooperative_adaptations.md
+document_type: document
 ---
 
 Sociality — living in groups — is one of the most successful animal strategies. From eusocial insects with sterile workers to cooperative breeding birds to whale pods and elephant herds, social animals gain benefits in predator avoidance, resource acquisition, thermoregulation, and reproduction — at the cost of competition, disease transmission, and reproductive conflict. This document covers the adaptive significance of sociality and the mechanisms that maintain cooperation.

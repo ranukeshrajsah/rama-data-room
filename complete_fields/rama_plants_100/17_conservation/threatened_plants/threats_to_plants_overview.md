@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/threats_to_plants_overview.md
 ---
 
 Plants face a suite of interacting threats that collectively drive the majority of species toward extinction. The principal threats are **habitat loss and fragmentation**, **overharvesting**, **invasive species**, **climate change**, and **disease and pests** — often acting in combination. Understanding how these threats operate, and how they interact, is essential for effective conservation.

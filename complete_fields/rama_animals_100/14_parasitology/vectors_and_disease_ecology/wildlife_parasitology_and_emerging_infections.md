@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/vectors_and_disease_ecology/wildlife_parasitology_and_emerging_infections.md
 ---
 
 Wildlife parasitology studies parasites of free-living animals and the roles they play in ecosystem function, disease dynamics, and conservation. Most parasite diversity is found in wildlife, not domestic animals, yet wildlife parasites are less studied because of the difficulty of sampling and the lower economic incentive. This document covers key concepts in wildlife parasitology, major disease systems, and emerging threats.

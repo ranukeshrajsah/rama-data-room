@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/lactuca.md
 ---
 
 *Lactuca` L. is the lettuce genus of the aster family Asteraceae, containing the cultivated lettuce (*L. sativa`) and its wild relatives — one of the most important vegetable crops in the world. Lactuca is native to the Mediterranean and western Asia and is cultivated worldwide.

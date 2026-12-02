@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/rheum.md
 ---
 
 *Rheum* L. is a genus of flowering plants in the family Polygonaceae, comprising roughly 50–60 species of herbaceous perennials native to Asia. The genus is best known for *Rheum rhabarbarum* — rhubarb — one of the world's most important vegetable crops, and *Rheum palmatum* — Chinese rhubarb — a major medicinal plant.

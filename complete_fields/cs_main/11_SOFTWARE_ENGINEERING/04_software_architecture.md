@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-05", "se-11-06", "se-11-07", "se-11-08"]
 status: "IN PROGRESS"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/04_software_architecture.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Software Architecture

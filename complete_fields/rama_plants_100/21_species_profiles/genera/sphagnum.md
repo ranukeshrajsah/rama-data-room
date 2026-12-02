@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/sphagnum.md
 ---
 
 *Sphagnum* L. is the peat moss genus of the family Sphagnaceae, containing roughly 150–300 species of bryophytes distributed worldwide. Sphagnum is the dominant genus of peat bogs and is responsible for the formation of peat, one of the largest terrestrial carbon stores.

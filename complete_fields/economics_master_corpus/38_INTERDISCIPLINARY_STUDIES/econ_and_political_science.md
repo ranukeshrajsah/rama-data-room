@@ -1,3 +1,11 @@
+---
+title: "Economics × Political Science — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_political_science.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Public choice, political economy, and institutional analysis — where political science and economics share formal tools and where they diverge on power, legitimacy, and collective action."
+---
 # Economics × Political Science — Method Transfer Notes
 
 **Scope:** Public choice, political economy, and institutional analysis — where political science and economics share formal tools and where they diverge on power, legitimacy, and collective action.

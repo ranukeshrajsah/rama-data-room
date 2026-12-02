@@ -1,3 +1,10 @@
+---
+title: J j thomson
+corpus_id: figures
+corpus_path: figures/j_j_thomson.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               J. J. THOMSON, 1856–1940
      A COMPREHENSIVE BIOGRAPHY OF THE PHYSICIST WHO

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D40 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D40-medical-physics/audit/PHYS-D40_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+verdict_up_front: "The treatise is scientifically strong — physically correct formalism throughout, consistent Level A–E evidence tagging, and worked examples that are overwhelmingly arithmetically correct. **No CRITICAL errors found.** Three MAJOR issues (a wrong TG-43 geometry-function formula in a flagship worked example, a TG-51 depth-protocol error in a flagship worked example, and a ~2.7× arithmetic error in the effective-dose comparison example) plus one cluster of MODERATE issues require correction before "
+---
 # PHYS-D40 — INDEPENDENT SCIENTIFIC AUDIT
 
 *Audit date: 2026-11-25 · Auditor: independent pass per `standards/AUDIT_PROMPT.md` (S4) · Scope: all 14 installments (108,063 words), `plan/` files, `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`, and `plan/BIBLIOGRAPHY.md` B01–B141.*

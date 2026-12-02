@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nutrition_metabolism/comparative_digestion_and_nutrition.md
 ---
 
 **Digestion** — the mechanical and chemical breakdown of food into absorbable nutrients — is the defining heterotrophic function of animals. Because animals cannot synthesize their own organic carbon, they must ingest, digest, and absorb nutrients from other organisms. The digestive system varies enormously across animals, reflecting diet, body size, environment, and evolutionary history. This document covers digestive diversity, nutritional strategies, and the physiological mechanisms that enable animals to extract energy and materials from food.

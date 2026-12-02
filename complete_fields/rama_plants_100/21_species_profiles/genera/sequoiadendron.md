@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/sequoiadendron.md
 ---
 
 *Sequoiadendron* J.Buchholz is a monotypic genus of the cypress family (Cupressaceae) containing a single species, the giant sequoia (*S. giganteum*), the largest tree on Earth by volume. It is restricted to a narrow belt of the western Sierra Nevada in California, USA.

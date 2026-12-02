@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Interest Rate Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/02_INTEREST_RATE_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Short-rate, forward-rate, market, and quasi-Gaussian models for the term structure of interest rates, plus inflation and credit-linked hybrids."
+---
 # Equations and Models Registry — Interest Rate Models
 
 **Status:** Deep

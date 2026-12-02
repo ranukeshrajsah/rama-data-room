@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/classification_and_nomenclature/higher_level_classification.md
 ---
 
 The classification of animals at the level of phylum, class, order, and other high ranks is one of the most consequential and contested areas of zoology. Higher-level classification determines which groups are recognized as natural units, how the tree of life is organized, and how scientific knowledge is organized and communicated. This document reviews the major clades of animals, the principles underlying higher-level classification, and the ongoing debates about how the animal tree of life should be organized.

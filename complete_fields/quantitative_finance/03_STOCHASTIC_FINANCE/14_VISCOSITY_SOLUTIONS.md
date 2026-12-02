@@ -1,3 +1,10 @@
+---
+title: Viscosity Solutions and Weak Solutions for Financial PDEs
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/14_VISCOSITY_SOLUTIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Viscosity Solutions and Weak Solutions for Financial PDEs
 
 ## 1. Introduction

@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-milkyway
 keywords: ["Milky Way", "Galactic structure", "spiral arms", "Galactic center", "Sagittarius A*", "dark matter halo", "Gaia", "Local Group"]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, CONTESTED, PRELIMINARY, SPECULATIVE, UNKNOWN]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/37_MILKY_WAY_ARCHIVE/milky_way.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Milky Way Galaxy: A Comprehensive Research Dossier

@@ -1,3 +1,12 @@
+---
+title: "PHYS-D19 — GLOSSARY SUPPLEMENT (ERR-06)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/installments/PHYS-D19-GLOSSARY-ADD-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: "PHYS-D19-GLOSSARY-ADD-01 · **Date:** 2026-11-24 · **Status:** supplement to `PHYS-D19-Inst-10.md` §13.2 per audit erratum ERR-06."
+scope: "~120 additional defined terms extending the Part-13 glossary from ~60–75 to ~180 terms. Terms owned by neighboring domains are marked (→Dnn). Definitions are retrieval aids; derivations/phenomenology are in the cited sections. Groups: A = bonding/structure; B = spectroscopy/dynamics; C = methods/experiments; D = kinetics/statistical mechanics; E = systems/units/conventions."
+---
 # PHYS-D19 — GLOSSARY SUPPLEMENT (ERR-06)
 
 **Document ID:** PHYS-D19-GLOSSARY-ADD-01 · **Date:** 2026-11-24 · **Status:** supplement to `PHYS-D19-Inst-10.md` §13.2 per audit erratum ERR-06.

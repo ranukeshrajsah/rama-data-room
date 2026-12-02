@@ -1,3 +1,10 @@
+---
+title: "04 — Market Making Models: Avellaneda-Stoikov and Beyond"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/04_Market_Making_Avellaneda_Stoikov.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04 — Market Making Models: Avellaneda-Stoikov and Beyond
 
 ## 4.1 The Market Maker's Problem

@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary and historical island faunas
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/habitat_and_landscape_geography/island_biogeography_and_oceanic_distribution.md
 ---
 
 Islands are natural laboratories for animal distribution because their isolation produces distinctive faunas and strong extinction risks. Island biogeography studies how island area, distance from mainland, habitat diversity and isolation influence species richness and composition. Oceanic islands—those that have never been connected to a continent—are especially important because their faunas evolved largely independently, producing high endemism and unique ecological communities.

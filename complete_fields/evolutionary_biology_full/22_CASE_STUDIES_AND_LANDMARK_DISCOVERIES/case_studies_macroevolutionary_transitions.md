@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-caseb
 keywords: [whale evolution, cetaceans, bird origins, theropod dinosaurs, Archaeopteryx, flight origins, horse evolution, Hyracotherium, Equus, macroevolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/case_studies_macroevolutionary_transitions.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Case Studies — Macroevolutionary Transitions

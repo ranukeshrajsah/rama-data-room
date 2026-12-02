@@ -13,6 +13,10 @@ sources: ["Shor (1995) 'Scheme for reducing decoherence'", "Fowler et al., 'Surf
 evidence_class: experimentally_demonstrated
 related: [rf-006, rf-008]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-007_fault_tolerant_quantum.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Fault-Tolerant Quantum Computing

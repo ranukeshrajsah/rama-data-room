@@ -1,3 +1,10 @@
+---
+title: Diego Rivera
+corpus_id: figures
+corpus_path: figures/diego_rivera.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Diego Rivera
 
 ## Early Life and European Training

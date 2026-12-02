@@ -1,3 +1,10 @@
+---
+title: 36_CASE_STUDIES
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 36_CASE_STUDIES
 
 36_CASE_STUDIES — part of the Rama platform.

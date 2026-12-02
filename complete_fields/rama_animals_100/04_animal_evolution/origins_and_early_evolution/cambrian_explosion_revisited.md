@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/origins_and_early_evolution/cambrian_explosion_revisited.md
 ---
 
 The Cambrian explosion — the rapid diversification of animal life during the early Cambrian Period (ca. 541–485 million years ago) — remains one of the most debated and studied events in evolutionary biology. New fossil discoveries, molecular data, and analytical methods have refined our understanding of this event, but its causes and timing remain contested. This document reviews the current state of knowledge about the Cambrian explosion, the competing hypotheses, and the implications for understanding animal evolution.

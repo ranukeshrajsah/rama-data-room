@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: von Frisch 1967; Seeley 1995; Dyer & Seeley 1991; Couvillon et al. 2012
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/colony_communication_and_the_waggle_dance.md
+document_type: document
 ---
 
 Social insects — ants, bees, wasps, termites — live in colonies of thousands to millions of individuals and must coordinate complex tasks without central control. They achieve this through sophisticated communication systems, the most famous being the honeybee waggle dance. This document covers colony communication systems, with emphasis on the waggle dance and other collective decision-making mechanisms.

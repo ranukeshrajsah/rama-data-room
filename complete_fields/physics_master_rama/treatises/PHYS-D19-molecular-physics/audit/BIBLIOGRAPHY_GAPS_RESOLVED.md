@@ -1,3 +1,11 @@
+---
+title: "PHYS-D19 — BIBLIOGRAPHY GAP RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** `treatises/PHYS-D19-molecular-physics/plan/BIBLIOGRAPHY.md` · **Method:** gap list collected from SESSION CONTINUITY RECORD (end of `installments/PHYS-D19-Inst-01.md`) and `00_metadata.json` `known_limitations`; every candidate verified via web_search against catalog/DOI records. No entry was fabricated; unverifiable items are marked as such below."
+---
 # PHYS-D19 — BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 **Date:** 2026-11-24 · **Scope:** `treatises/PHYS-D19-molecular-physics/plan/BIBLIOGRAPHY.md` · **Method:** gap list collected from SESSION CONTINUITY RECORD (end of `installments/PHYS-D19-Inst-01.md`) and `00_metadata.json` `known_limitations`; every candidate verified via web_search against catalog/DOI records. No entry was fabricated; unverifiable items are marked as such below.

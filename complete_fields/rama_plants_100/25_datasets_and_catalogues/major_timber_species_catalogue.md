@@ -9,6 +9,8 @@ geographic_scope: global — tropical forests (mahogany, teak, meranti), tempera
 confidence: high
 last_reviewed: 2026-11-30
 sources: Global Timber Tracking Database; FAO Global Forest Resources Assessment; USDA Wood Handbook
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_timber_species_catalogue.md
+document_type: document
 ---
 
 # Major Timber Species Catalogue

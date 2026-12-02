@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/principles/principles_of_animal_pathology.md
 ---
 
 Animal pathology is the study of disease in animals—its causes, mechanisms, manifestations, and consequences. It underpins veterinary medicine, wildlife health, food safety, and public health. Understanding pathology requires distinguishing disease from health, recognizing how organisms respond to injury, and appreciating that "disease" is not a single entity but a spectrum of abnormal states. This document covers foundational concepts in animal pathology.

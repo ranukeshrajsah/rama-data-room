@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: knowledge-graph-specialist
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED, SPECULATIVE, UNKNOWN]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/46_KNOWLEDGE_GRAPH/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # 46_KNOWLEDGE_GRAPH — Astronomy & Astrophysics Master Corpus

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/population_ecology/recruitment_and_mortality.md
 ---
 
 **Recruitment** is the process by which new individuals join a plant population — from seed production through dispersal, germination, establishment, and survival to reproductive maturity. **Mortality** is the loss of individuals through death. Together, recruitment and mortality determine population growth and are the most critical processes in plant population dynamics. Recruitment is often the bottleneck: most seeds and seedlings die before reaching adulthood, making the seedling stage the most vulnerable in a plant's life cycle (see `plant_population_dynamics.md`, `seed_dispersal_ecology.md`).

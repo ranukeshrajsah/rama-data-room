@@ -1,3 +1,11 @@
+---
+title: "Financial System Archive — Financial Institutions"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/financial_institutions_archive.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Reference archive of financial institution types, their functions, balance-sheet structures, and systemic roles. Factual/institutional reference complementing treatises on banking (10) and financial networks (241)."
+---
 # Financial System Archive — Financial Institutions
 
 **Purpose:** Reference archive of financial institution types, their functions, balance-sheet structures, and systemic roles. Factual/institutional reference complementing treatises on banking (10) and financial networks (241).

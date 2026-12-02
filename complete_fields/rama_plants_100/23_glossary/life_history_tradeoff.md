@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/life_history_tradeoff.md
 ---
 
 **Life history trade-off** is the fundamental constraint that investment in one life-history trait reduces investment in another — e.g., reproduction vs. survival, current reproduction vs. future reproduction, seed number vs. seed size. Life history trade-offs shape plant strategies and explain the diversity of life cycles.

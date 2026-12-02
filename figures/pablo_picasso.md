@@ -1,3 +1,10 @@
+---
+title: Pablo picasso
+corpus_id: figures
+corpus_path: figures/pablo_picasso.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    PABLO PICASSO, 1881–1973 CE
      A TREATISE ON THE LIFE, ART, AND ENDURING

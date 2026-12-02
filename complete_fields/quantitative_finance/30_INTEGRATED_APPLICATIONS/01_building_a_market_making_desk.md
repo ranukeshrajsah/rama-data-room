@@ -1,3 +1,11 @@
+---
+title: "01 — Building a Market-Making Desk: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/01_building_a_market_making_desk.md
+document_type: document
+last_reviewed: 2026-11-30
+business_model: "earn the bid–ask spread minus adverse-selection costs, inventory costs, and technology costs. Target gross margin: 2–4 bp of notional traded; net margin after costs: 0.5–1.5 bp."
+---
 # 01 — Building a Market-Making Desk: End-to-End Case Study
 
 ## 1.1 Situation and Mandate

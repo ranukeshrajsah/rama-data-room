@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [PAHs, polycyclic aromatic hydrocarbons, aromatic molecules, C60, fullerene, dust, IR emission, PDRs, astrochemistry, interstellar medium]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/polycyclic_aromatic_hydrocarbons.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Polycyclic Aromatic Hydrocarbons in Space

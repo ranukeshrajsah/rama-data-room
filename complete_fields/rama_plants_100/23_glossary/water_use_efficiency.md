@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/water_use_efficiency.md
 ---
 
 **Water use efficiency (WUE)** is the ratio of carbon gained through photosynthesis to water lost through transpiration — typically expressed as mol CO₂ fixed per mol H₂O lost. It measures how efficiently plants use water for carbon fixation. C3 plants have the lowest WUE; C4 plants have intermediate WUE; CAM plants have the highest WUE.

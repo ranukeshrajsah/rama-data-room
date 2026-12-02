@@ -1,3 +1,10 @@
+---
+title: "16 — Credit Risk Modeling: Merton, Reduced-Form, and Portfolio Credit VaR"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/16_Credit_Risk_Portfolio_Credit_VaR.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16 — Credit Risk Modeling: Merton, Reduced-Form, and Portfolio Credit VaR
 
 ## 16.1 The Credit Risk Framework

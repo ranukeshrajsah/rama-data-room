@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/atlantic_islands_flora.md
 ---
 
 **The Atlantic Islands flora** comprises the vascular plants of the **Azores, Madeira, and Canary Islands** — three archipelagos in the northeastern Atlantic Ocean that are among the world's premier examples of oceanic island floras. These islands have high endemism, distinctive vegetation types (including the famous **laurisilva** laurel forests and **Canarian pine forests**), and a flora shaped by their volcanic origin, isolation, and proximity to both Europe and Africa — see *oceanic_vs_continental_flora_patterns.md* for the oceanic island context and *island_flora_biogeography.md* for the general island biogeography.

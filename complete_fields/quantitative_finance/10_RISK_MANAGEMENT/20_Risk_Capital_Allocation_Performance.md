@@ -1,3 +1,10 @@
+---
+title: "20 — Risk-Based Capital Allocation and Performance Measurement"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/20_Risk_Capital_Allocation_Performance.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20 — Risk-Based Capital Allocation and Performance Measurement
 
 ## 20.1 The Capital Allocation Problem

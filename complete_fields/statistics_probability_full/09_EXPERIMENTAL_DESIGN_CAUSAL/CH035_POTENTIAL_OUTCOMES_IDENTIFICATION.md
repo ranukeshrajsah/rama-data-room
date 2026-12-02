@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [potential outcomes, Rubin causal model, counterfactual, ATE, CATE, confounding, DAG, backdoor criterion, instrumental variable, regression discontinuity]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/09_EXPERIMENTAL_DESIGN_CAUSAL/CH035_POTENTIAL_OUTCOMES_IDENTIFICATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Potential Outcomes and Causal Identification
 

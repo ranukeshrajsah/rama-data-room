@@ -1,3 +1,10 @@
+---
+title: Johann sebastian bach
+corpus_id: figures
+corpus_path: figures/johann_sebastian_bach.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             JOHANN SEBASTIAN BACH
              A Comprehensive Biography

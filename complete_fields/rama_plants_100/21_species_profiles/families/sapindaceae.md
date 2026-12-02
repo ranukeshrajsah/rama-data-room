@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/sapindaceae.md
 ---
 
 **Sapindaceae** (the soapberry family) is a large pantropical family with roughly **1,800–2,000 species** in ~140–160 genera (POWO estimates). Members are predominantly trees and shrubs (rarely herbs) characterized by **alternate or opposite leaves** (often compound), **variable flowers** (often 4–5 merous), **superior ovaries**, and often **capsules**, **berries**, or **drupes**. The family includes many important fruit crops, timber species, and medicinal plants.

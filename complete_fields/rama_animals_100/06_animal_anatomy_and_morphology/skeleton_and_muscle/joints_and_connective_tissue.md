@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/joints_and_connective_tissue.md
 ---
 
 **Joints** are the sites where bones meet, enabling movement, support, and flexibility. **Connective tissue** — ligaments, tendons, cartilage, fascia — connects and supports bones, muscles, and organs. This document covers joint types, structure, function, and connective tissue organization across vertebrates.

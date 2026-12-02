@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/nepal_flora.md
 ---
 
 **Nepal flora** comprises the vascular plants of Nepal — a small, mountainous country (~147,000 km²) between India and China that spans an extraordinary elevation gradient from ~70 m in the Terai lowlands to 8,849 m at Mount Everest. Despite its small size, Nepal harbors a remarkably diverse flora of roughly **6,000–7,000 vascular plant species**, with high endemism in the alpine and subalpine zones and a flora shaped by its position at the junction of the Indo-Himalayan, Sino-Himalayan, and Tibetan Plateau regions.

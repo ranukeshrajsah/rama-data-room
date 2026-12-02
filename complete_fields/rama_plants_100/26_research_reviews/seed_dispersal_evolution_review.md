@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/seed_dispersal_evolution_review.md
 ---
 
 Seed dispersal is the movement of plant propagules — seeds, fruits, spores, and vegetative fragments — away from the parent plant to new locations where they can germinate and establish. Dispersal is a fundamental process in plant ecology and evolution, shaping population dynamics, community structure, and the geographic distribution of species. Plants have evolved a remarkable diversity of dispersal mechanisms, from wind and water to animals and explosive dehiscence, each adapted to specific ecological contexts. This review synthesizes the evolutionary origins of dispersal mechanisms, the morphological and physiological adaptations that define them, the ecological contexts that favor each mechanism, and the molecular mechanisms underlying dispersal timing and distance.

@@ -1,3 +1,10 @@
+---
+title: "27.19 Fiscal Dominance, CBDC Design, and Climate Macro-Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/19_FISCAL_DOMINANCE_CBDC_CLIMATE_MACRO_FINANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 27.19 Fiscal Dominance, CBDC Design, and Climate Macro-Finance
 
 ## 1. Introduction

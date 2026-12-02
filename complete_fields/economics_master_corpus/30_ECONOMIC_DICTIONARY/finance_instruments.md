@@ -1,3 +1,10 @@
+---
+title: "Finance Instruments — Thematic Note"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/30_ECONOMIC_DICTIONARY/finance_instruments.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Finance Instruments — Thematic Note
 
 This note organizes the financial instruments now catalogued in `dictionary.csv` (category `financial_instruments` plus related entries) into a coherent map of the modern financial system. It complements `institutional_financial_concepts.md` (which covers concepts and institutions) by focusing on the instruments themselves: what they are, how they are structured, and where they sit in the risk/return landscape.

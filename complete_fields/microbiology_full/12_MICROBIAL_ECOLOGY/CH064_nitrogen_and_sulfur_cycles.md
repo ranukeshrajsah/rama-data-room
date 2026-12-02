@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [nitrogen cycle, sulfur cycle, nitrification, denitrification, nitrogen fixation, sulfate reduction, sulfur oxidation, anammox, nitrous oxide]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/12_MICROBIAL_ECOLOGY/CH064_nitrogen_and_sulfur_cycles.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Nitrogen and Sulfur Biogeochemical Cycles

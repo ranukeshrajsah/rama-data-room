@@ -1,3 +1,10 @@
+---
+title: John von neumann
+corpus_id: figures
+corpus_path: figures/john_von_neumann.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 JOHN VON NEUMANN, 1903–1957 CE
      A TREATISE ON THE LIFE, MATHEMATICAL AND COMPUTER

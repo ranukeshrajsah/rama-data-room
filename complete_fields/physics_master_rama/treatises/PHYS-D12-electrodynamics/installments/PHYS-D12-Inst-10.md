@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 12 — ELECTRODYNAMICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/installments/PHYS-D12-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D12
+department: "III — Electromagnetism and Optics"
+domain_number: 12
+domain_title: Electrodynamics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); this installment ~3,500"
+actual_word_count: "3,775 (this installment, wc -w; cumulative 71,779)"
+completion_status: "PROSE-COMPLETE — Installment 10 (final); audit pending"
+academic_level: "Postgraduate/research monograph; synthesis and archival register"
+prerequisite_knowledge: "All of Parts 1–13 of this treatise; this installment presumes the full arc — field theory, phenomena, applications, frontiers, and the reference archive"
+---
 # PHYSICS DOMAIN 12 — ELECTRODYNAMICS
 
 ```

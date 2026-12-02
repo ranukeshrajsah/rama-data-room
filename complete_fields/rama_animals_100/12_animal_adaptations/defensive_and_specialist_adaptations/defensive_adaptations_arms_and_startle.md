@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Cott 1940; Edmunds 1974; Ruxton et al. 2004; Caro & Hauser 1992
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/defensive_adaptations_arms_and_startle.md
+document_type: document
 ---
 
 Defences are adaptations that reduce an animal's probability of being killed or injured by predators. They range from passive armour (shells, spines) to active weapons (fangs, horns) to behavioural strategies (startle displays, group defence). This document covers the major types of defensive adaptations, complementing `camouflage_and_mimicry.md` (which covers crypsis and mimicry) and `venom_and_poison_adaptations.md` (which covers chemical defences).

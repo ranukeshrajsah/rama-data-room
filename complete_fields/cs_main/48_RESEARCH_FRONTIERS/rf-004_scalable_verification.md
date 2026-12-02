@@ -13,6 +13,10 @@ sources: ["Klein et al., 'seL4: Formal Verification of an OS Kernel' (2009)", "L
 evidence_class: formally_verified
 related: [rf-005, rf-010]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-004_scalable_verification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Scalable Formal Verification and Proof Assistants

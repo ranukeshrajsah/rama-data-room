@@ -11,6 +11,9 @@ status: draft
 last_reviewed: null
 source_mix: "established hydrology/geomorphology + documented disasters; no fabricated citations"
 notes: "Covers flood typology, landslide mechanics, triggers, GLOF, multi-hazard/cascading frameworks, risk equation, EWS, DRR, and case studies (2010 Pakistan floods, 2008 Wenchuan, 2017 Sierra Leone, 2023 Derna)."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/13_NATURAL_HAZARDS/compound_hazards/floods_landslides_compound_hazards.md
+document_type: document
 ---
 
 # Floods, Landslides, and Compound Hazards

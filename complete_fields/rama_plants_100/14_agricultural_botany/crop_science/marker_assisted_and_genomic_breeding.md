@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/marker_assisted_and_genomic_breeding.md
 ---
 
 **Marker-assisted selection (MAS)** and **genomic breeding** use molecular markers and genomic information to improve the efficiency and precision of crop breeding. These methods complement conventional breeding by enabling selection for traits that are difficult or expensive to measure phenotypically.

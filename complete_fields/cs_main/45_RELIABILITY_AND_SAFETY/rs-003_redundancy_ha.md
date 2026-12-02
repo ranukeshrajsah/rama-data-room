@@ -13,6 +13,10 @@ sources: ["Avizienis et al., 'Basic Concepts' (2004)", "Tanenbaum & Van Steen, '
 evidence_class: widely_accepted_practice
 related: [rs-001, rs-002, rs-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-003_redundancy_ha.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Redundancy, High Availability, and Fault-Tolerant Design

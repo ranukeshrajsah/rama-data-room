@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-humana
 keywords: [primates, plesiadapiformes, prosimians, anthropoid, orbital convergence, trichromacy, euarchonta]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/14_HUMAN_EVOLUTION/57_origins_of_primates.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Origins of Primates

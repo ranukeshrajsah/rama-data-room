@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-150
 keywords: [jury-decision-making, trial-psychology, voir-dire, expert-testimony, jury-selection, trial-consulting, litigation-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/24_FORENSIC_LEGAL/CH150_JURY_DECISION_MAKING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Jury Decision-Making and Trial Psychology

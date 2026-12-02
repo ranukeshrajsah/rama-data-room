@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/submarine_canyon_ecology_and_deep_sea_channels.md
 ---
 
 Submarine canyons—deep, V-shaped valleys carved into the continental slope and rise—are among the most dramatic and biologically productive features of the deep ocean. They channel sediment and nutrients from the continental shelf to the deep sea, creating unique habitats that support diverse communities of organisms. This document describes submarine canyon ecology, their animal communities, and their importance.

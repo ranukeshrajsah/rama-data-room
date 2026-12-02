@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/biogeographic_regions/holarctic_region.md
 ---
 
 The **Holarctic region** (or Holarctic kingdom) is the northern biogeographic region comprising North America north of Mexico, Europe, and temperate/boreal Asia. It is the largest floristic region by area and the most thoroughly studied, home to ~150,000+ vascular plant species (estimates vary) — dominated by temperate forests, boreal taiga, grasslands, and tundra.

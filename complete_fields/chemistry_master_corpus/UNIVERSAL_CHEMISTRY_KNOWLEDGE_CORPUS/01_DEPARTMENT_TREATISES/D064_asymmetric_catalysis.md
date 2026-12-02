@@ -1,3 +1,10 @@
+---
+title: "D064 — Asymmetric Catalysis"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D064_asymmetric_catalysis.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D064 — Asymmetric Catalysis
 - Domain ID: D064
 - Department: XIII — Advanced Organic and Synthetic Science

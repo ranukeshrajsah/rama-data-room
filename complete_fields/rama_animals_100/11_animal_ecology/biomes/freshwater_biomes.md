@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Allan & Castillo 2007; Wetzel 2001; Steinman et al. 2017
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/freshwater_biomes.md
+document_type: document
 ---
 
 Freshwater systems — rivers, streams, lakes, ponds, wetlands, and groundwater — cover less than 1% of Earth's surface but support roughly a disproportionate share of animal diversity, including about 10% of all described animal species (though exact proportions are uncertain). They are among the most threatened ecosystems globally. This document covers the major freshwater biomes and their animal communities.

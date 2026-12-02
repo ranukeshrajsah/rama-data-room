@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/fertilization/double_fertilization.md
 ---
 
 **Double fertilization** is the defining reproductive event of angiosperms: a single pollen tube delivers two sperm cells to the embryo sac, one fusing with the egg cell to form the diploid zygote, the other fusing with the central cell (containing two polar nuclei) to form the triploid endosperm. This process produces both the embryo (the next sporophyte generation) and the endosperm (nutritive tissue for the embryo), and it is unique to flowering plants — gymnosperms have single fertilization producing only the embryo.

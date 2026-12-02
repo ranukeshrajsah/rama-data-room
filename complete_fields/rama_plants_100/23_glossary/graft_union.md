@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/graft_union.md
 ---
 
 The **graft union** is the junction where the scion and rootstock are joined in a grafted plant — it is the site where the two tissues fuse and form a continuous vascular connection. The graft union must heal successfully for the graft to succeed.

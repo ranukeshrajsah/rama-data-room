@@ -13,6 +13,10 @@ sources: ["O'Neil, 'Weapons of Math Destruction' (2016)", "Barocas, Hardt & Nara
 evidence_class: empirically_measured
 related: [ce-004, ce-005]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-003_algorithmic_bias.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Algorithmic Discrimination, Bias, and Fairness

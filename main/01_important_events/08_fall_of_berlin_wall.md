@@ -1,3 +1,11 @@
+---
+title: 08 fall of berlin wall
+corpus_id: main
+corpus_path: main/01_important_events/08_fall_of_berlin_wall.md
+document_type: document
+last_reviewed: 2026-11-30
+the_fall_of_the_berlin_wall: THE END OF THE COLD WAR
+---
 ================================================================================
 THE FALL OF THE BERLIN WALL: THE END OF THE COLD WAR
 A Comprehensive Treatise on the Event That Ended the Cold War

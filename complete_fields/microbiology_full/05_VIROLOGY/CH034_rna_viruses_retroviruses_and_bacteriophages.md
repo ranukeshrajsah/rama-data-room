@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [RNA viruses, retroviruses, HIV, influenza, coronavirus, picornaviruses, flaviviruses, paramyxoviruses, rhabdoviruses, filoviruses, arenaviruses, reoviruses, rotaviruses, hepatitis C, bacteriophage, Caudoviricetes, lysogeny, phage therapy]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/CH034_rna_viruses_retroviruses_and_bacteriophages.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # RNA Viruses, Retroviruses, and Bacteriophages: Diversity, Replication Strategies, and Host Interactions

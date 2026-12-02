@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bridson & Forman 1998; Funk 2004; Thiers 2024; Index Herbariorum 2024
+corpus_path: complete_fields/rama_plants_100/20_research_methods/herbarium_science/herbarium_science_and_vouchers.md
 ---
 
 **Herbarium science** is the study of preserved plant specimens and the institutions that house them. Herbaria are essential for plant taxonomy, biodiversity research, and conservation.

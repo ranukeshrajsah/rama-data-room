@@ -1,3 +1,10 @@
+---
+title: "D035 — Bioanalytical and Clinical Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D035_bioanalytical_clinical.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D035 — Bioanalytical and Clinical Chemistry
 - Domain ID: D035
 - Department: VII — Biological, Medical and Pharmaceutical Chemistry

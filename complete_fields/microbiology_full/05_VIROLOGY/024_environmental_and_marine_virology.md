@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-24
 keywords: [marine viruses, viral shunt, viral ecology, environmental virology, viral metagenomics, giant viruses, nutrient cycling, aquatic virology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/024_environmental_and_marine_virology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Environmental and Marine Virology

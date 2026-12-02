@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/picea.md
 ---
 
 *Picea* A.Dietr. is the spruce genus of the pine family (Pinaceae), comprising the iconic evergreen conifers of boreal and montane forests across the Northern Hemisphere. Spruces are major components of taiga and subalpine ecosystems and among the most important commercial softwoods.

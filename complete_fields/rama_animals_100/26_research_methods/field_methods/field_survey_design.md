@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/26_research_methods/field_methods/field_survey_design.md
 ---
 
 # Field Survey Design and Sampling Methods in Zoology

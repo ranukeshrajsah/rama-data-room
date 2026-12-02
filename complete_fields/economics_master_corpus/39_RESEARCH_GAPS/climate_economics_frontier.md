@@ -1,3 +1,11 @@
+---
+title: "Climate Economics: The Frontier of Damages, Tipping Points, and Discounting"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/climate_economics_frontier.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — the most consequential and least settled area in applied economics. Heavy reliance on models; empirical grounding is thin precisely where stakes are highest."
+---
 # Climate Economics: The Frontier of Damages, Tipping Points, and Discounting
 
 **Status:** Frontier dossier — the most consequential and least settled area in applied economics. Heavy reliance on models; empirical grounding is thin precisely where stakes are highest.

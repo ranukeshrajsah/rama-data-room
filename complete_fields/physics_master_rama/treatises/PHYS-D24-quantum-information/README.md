@@ -1,3 +1,10 @@
+---
+title: PHYS-D24-quantum-information
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D24-quantum-information
 
 PHYS-D24-quantum-information — part of the Rama platform.

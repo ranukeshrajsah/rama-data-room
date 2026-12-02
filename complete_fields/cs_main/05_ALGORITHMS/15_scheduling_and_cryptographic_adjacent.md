@@ -13,6 +13,10 @@ sources: [Pinedo, Scheduling; Cormen et al.; Galbraith, Mathematics of Public Ke
 evidence_class: mathematically_proven
 related: [alg.randomized_approximation, alg.greedy_dp]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/15_scheduling_and_cryptographic_adjacent.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Scheduling Algorithms and Cryptographic-Adjacent Algorithms

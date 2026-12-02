@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Jones & Dangl 2006; Boller & Felix 2009; Ausubel 2005; Jones et al. 2016
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/plant_immune_system_overview.md
 ---
 
 The **plant immune system** is a multilayered defense system that protects plants against pathogens, pests, and environmental stresses. Unlike animals, plants lack adaptive immunity — they do not have antibodies or memory cells — but they have evolved sophisticated innate immune mechanisms that provide broad-spectrum and specific defense responses.

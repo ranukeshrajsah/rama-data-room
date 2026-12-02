@@ -1,3 +1,12 @@
+---
+title: "PHYS-D24 QUANTUM INFORMATION PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "85,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24"
+target_justification: "Blueprint §13 assigns D24 the standard 75k band. This treatise is elevated to 85,000 (documented deviation) because its in-scope surface is unusually wide for a \"standard\" domain: it must cover five co-equal pillars — (i) quantum states & entanglement, (ii) gates/circuits/algorithms at the physical layer, (iii) quantum error correction & fault tolerance, (iv) quantum communication & networks, and (v) quantum metrology — *plus* quantum Shannon theory, quantum complexity theory, quantum machine le"
+---
 # PHYS-D24 QUANTUM INFORMATION PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 85,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24

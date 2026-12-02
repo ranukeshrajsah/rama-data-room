@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/ethology_methods/ethical_and_legal_considerations_animal_research.md
 ---
 
 # Ethical and Legal Considerations in Animal Research

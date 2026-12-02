@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/acacia.md
 ---
 
 *Acacia* Mill. is the wattle/mimosa genus of the legume family Fabaceae, containing ~1,000 species of trees, shrubs, and herbs distributed primarily in Australia and Africa, with centres of diversity in both continents. Acacias are among the most ecologically and economically important genera of the Fabaceae.

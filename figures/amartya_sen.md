@@ -1,3 +1,10 @@
+---
+title: Amartya sen
+corpus_id: figures
+corpus_path: figures/amartya_sen.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 AMARTYA SEN, b. 1933 CE
      A TREATISE ON THE LIFE, ECONOMICS, AND ENDURING

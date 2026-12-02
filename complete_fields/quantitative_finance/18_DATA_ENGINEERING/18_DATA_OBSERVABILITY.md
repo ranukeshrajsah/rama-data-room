@@ -1,3 +1,10 @@
+---
+title: "18 — Data Observability"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/18_DATA_OBSERVABILITY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18 — Data Observability
 
 ## 18.1 What is data observability?

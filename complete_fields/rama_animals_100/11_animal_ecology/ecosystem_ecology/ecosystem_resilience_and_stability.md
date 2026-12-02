@@ -10,6 +10,8 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Holling 1973; Levin 1999; Scheffer et al. 2001; Folke 2006
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/ecosystem_ecology/ecosystem_resilience_and_stability.md
+document_type: document
 ---
 
 Ecosystem stability — the ability to resist change and return to equilibrium after disturbance — and resilience — the ability to recover — are central concepts in ecosystem ecology. As human pressures increase, understanding how ecosystems respond to perturbations becomes critical. This document covers stability concepts, feedbacks, tipping points, and regime shifts.

@@ -1,3 +1,14 @@
+---
+title: "Quantitative Finance Master Corpus — Master Index"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+corpus: "Rama Quantitative Finance Intelligence (RQFI)"
+edition: "First Edition (in progress)"
+target: "~600,000 words across 30 knowledge divisions + 12 infrastructure divisions"
+status: "Infrastructure layer built; core divisions 1–31 at overview-to-partial depth"
+---
 # Quantitative Finance Master Corpus — Master Index
 
 **Corpus:** Rama Quantitative Finance Intelligence (RQFI)

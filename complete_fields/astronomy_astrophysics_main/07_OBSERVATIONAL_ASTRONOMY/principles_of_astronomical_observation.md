@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-07
 keywords: [astronomical observation, photons, signal-to-noise, seeing, diffraction, atmospheric transmission, detectors, photon statistics, calibration, absolute photometry, astrometry, telescope throughput]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/07_OBSERVATIONAL_ASTRONOMY/principles_of_astronomical_observation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Principles of Astronomical Observation

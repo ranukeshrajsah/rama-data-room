@@ -13,6 +13,10 @@ sources: ["DAMA-DMBOK2", "COBIT 2019", "ISO/IEC 38500", "ARMA International reco
 evidence_class: widely_accepted_practice
 related: [is-011, is-004, is-001]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_information_governance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Information Governance, Data Governance, and Information Architecture

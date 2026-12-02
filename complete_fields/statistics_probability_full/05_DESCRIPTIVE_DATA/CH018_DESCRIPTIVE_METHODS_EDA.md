@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [descriptive statistics, exploratory data analysis, quantiles, ECDF, robustness, skewness, kurtosis, boxplot, data visualization]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/05_DESCRIPTIVE_DATA/CH018_DESCRIPTIVE_METHODS_EDA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Descriptive Methods and Exploratory Data Analysis
 

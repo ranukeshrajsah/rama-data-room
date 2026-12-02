@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/platyhelminthes.md
 ---
 
 Platyhelminthes (flatworms) are dorsoventrally flattened, unsegmented worms without a coelom (acoelomate) or a through-gut, found in marine, freshwater, and terrestrial habitats and—critically—as parasites of vertebrates and invertebrates. The phylum includes free-living planarians and hundreds of parasitic species (trematodes and cestodes) of enormous medical and veterinary importance.

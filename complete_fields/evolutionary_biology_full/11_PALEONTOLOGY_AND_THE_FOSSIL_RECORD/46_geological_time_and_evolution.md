@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-paleo
 keywords: [geological time scale, radiometric dating, stratigraphy, biostratigraphy, paleomagnetism, geochronology, molecular clock, plate tectonics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/11_PALEONTOLOGY_AND_THE_FOSSIL_RECORD/46_geological_time_and_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Geological Time and Evolution

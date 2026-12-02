@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/subterranean_mammal_ecology_and_cave_adapted_mammals.md
 ---
 
 Subterranean mammals—mammals that live in or depend on underground habitats—are among the most specialized and fascinating animals on Earth. They include cave-dwelling species (e.g., blind cavefish, cave salamanders), burrowing species (e.g., moles, gophers, ground squirrels), and species that use underground habitats for shelter, breeding, or food storage. This document describes subterranean mammal ecology, their adaptations, and their conservation challenges.

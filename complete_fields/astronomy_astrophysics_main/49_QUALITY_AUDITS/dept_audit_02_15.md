@@ -1,3 +1,14 @@
+---
+title: "DEPARTMENT QUALITY AUDIT — Departments 02–15"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/dept_audit_02_15.md
+document_type: document
+last_reviewed: 2026-11-25
+audit_date: 2026-11-25
+auditor: "independent quality auditor (subagent)"
+scope: "all treatise `.md` files in departments `02_FOUNDATIONS_OF_ASTRONOMY` through `15_COMPACT_OBJECTS` (14 departments, 236 treatise files + 14 department `README.md` indexes; READMEs audited as indexes only, not scored as treatises)"
+standards_basis: "`01_CORPUS_ARCHITECTURE/STANDARDS.md` v1.0 — metadata block (§1), treatise structure (§2), evidence labels (§4), data integrity (§5), citations/bibliography (§6), naming/organization (§7), depth guidance (§9)"
+---
 # DEPARTMENT QUALITY AUDIT — Departments 02–15
 
 **Audit date:** 2026-11-25

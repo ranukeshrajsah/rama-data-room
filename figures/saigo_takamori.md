@@ -1,3 +1,10 @@
+---
+title: Saigo Takamori
+corpus_id: figures
+corpus_path: figures/saigo_takamori.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Saigo Takamori
 
 Saigo Takamori (西郷隆盛, 1828–1877) was a samurai and one of the most prominent figures of the Meiji Restoration, Japan's revolution that ended the Tokugawa shogunate and restored imperial rule. Born in the Satsuma Domain (modern Kagoshima Prefecture), Saigo became a symbol of the samurai spirit and traditional values during Japan's rapid modernization.

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 3411–3418, SNMPv3 Framework", "RFC 3954, Cisco Systems NetFlow Services Export Version 9", "RFC 7011, IP Flow Information Export (IPFIX)", "RFC 3176, sFlow Version 5", "RFC 5424, The Syslog Protocol"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/17_network_monitoring.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Network Monitoring and Observability

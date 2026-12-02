@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/iberian_peninsula_flora.md
 ---
 
 **The Iberian Peninsula flora** comprises the vascular plants of Spain, Portugal, Andorra, and the British territory of Gibraltar — a region of ~580,000 km² at the southwestern corner of Europe that harbors a remarkably diverse flora of roughly **7,500–8,000 vascular plant species**, with high endemism in the Mediterranean and montane zones and a flora shaped by its position at the junction of Europe, Africa, and the Atlantic.

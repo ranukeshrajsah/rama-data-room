@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/vertebrate_muscle_development_and_growth.md
 ---
 
 **Muscle development** is the process by which muscle tissue forms from embryonic mesoderm and matures into functional contractile tissue. It involves specification of muscle progenitors, differentiation of myoblasts, formation of muscle fibers, innervation, and growth to adult size. This document covers the developmental mechanisms of vertebrate muscle, from embryonic specification to adult muscle maintenance and regeneration.

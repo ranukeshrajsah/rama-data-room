@@ -1,3 +1,10 @@
+---
+title: "Archive Audit — Archives 02–10 (+14, 15 safety/environmental scope)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/20_QUALITY_AUDITS_AND_VERSION_LOGS/AUDIT_ARCHIVES.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # Archive Audit — Archives 02–10 (+14, 15 safety/environmental scope)
 
 - Auditor: data-archive verification agent (Devin subagent)

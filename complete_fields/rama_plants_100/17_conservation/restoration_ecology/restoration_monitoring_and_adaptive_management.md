@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/restoration_ecology/restoration_monitoring_and_adaptive_management.md
 ---
 
 **Restoration monitoring** — the systematic measurement of restoration outcomes — and **adaptive management** — adjusting strategies based on monitoring results — are essential for successful restoration. Without monitoring, restoration may fail silently; without adaptive management, restoration may continue down ineffective paths.

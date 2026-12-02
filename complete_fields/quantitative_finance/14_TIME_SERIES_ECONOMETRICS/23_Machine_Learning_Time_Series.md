@@ -1,3 +1,10 @@
+---
+title: 23. Machine Learning for Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/23_Machine_Learning_Time_Series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23. Machine Learning for Financial Time Series
 
 ## 23.1 ML vs. Traditional Econometrics

@@ -9,6 +9,8 @@ geographic_scope: global — all continents; invasive plants are a leading drive
 confidence: high
 last_reviewed: 2026-11-30
 sources: Global Invasive Species Database; CABI Invasive Species Compendium; Pyšek et al. 2017; Richardson & Rejmánek 2011
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_invasive_plants_catalogue.md
+document_type: document
 ---
 
 # Major Invasive Plants Catalogue

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-fronta
 keywords: [major_transitions, maynard_smith_szathmary, individuality, multicellularity, eusociality, cooperation, levels_of_selection, inclusive_fitness]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/21_EVOLUTIONARY_FRONTIERS/84_major_transitions_in_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Major Transitions in Evolution — From Molecules to Societies

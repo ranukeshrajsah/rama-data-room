@@ -14,6 +14,10 @@ abstract: "Linear algebra essentials for computer science: vectors, matrices, li
 keywords: [linear algebra, vectors, matrices, eigenvalues, SVD, machine learning, graphics, numerical computing]
 sources: [Strang "Introduction to Linear Algebra", Axler "Linear Algebra Done Right", Horn & Johnson "Matrix Analysis"]
 related: [mf-abstract-algebra, mf-numerical-analysis, mf-computational-geometry]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/01_linear_algebra.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Linear Algebra: Foundations for Computing

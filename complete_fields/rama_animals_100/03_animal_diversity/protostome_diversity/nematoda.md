@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/nematoda.md
 ---
 
 Nematodes (phylum Nematoda), commonly called roundworms, are unsegmented, cylindrical worms — typically 0.1–3 mm long — that are among the most abundant and diverse animals on Earth, with estimates of 1–2 million described species and possibly tens of millions of undescribed species. They are ecdysozoans — animals with a cuticle shed during molting — and include many important parasites of humans, animals, and plants, as well as free-living species that are crucial in soil and marine ecosystems. This document profiles nematode diversity, anatomy, ecology, and evolutionary significance.

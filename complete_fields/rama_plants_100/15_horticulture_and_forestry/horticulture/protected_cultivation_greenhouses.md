@@ -10,6 +10,7 @@ geographic_scope: global — temperate and subtropical regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/protected_cultivation_greenhouses.md
 ---
 
 **Protected cultivation** is the production of plants under structures that modify the natural environment — glasshouses, polytunnels, shade houses, and fully enclosed controlled-environment systems. It extends the growing season, enables year-round production, protects crops from adverse weather and pests, and allows precise control of the plant environment. Greenhouse horticulture is the most intensive form of plant production, with yields per unit area far exceeding open-field systems.

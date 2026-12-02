@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/mangrove_restoration_and_coastal_recovery.md
 ---
 
 Mangrove restoration—the active restoration of mangrove forests that have been cleared or degraded—is an important tool for coastal conservation. Mangroves provide critical ecosystem services, including coastal protection, fisheries support, and carbon sequestration, and their restoration can help recover these services. This document describes mangrove restoration methods, their effectiveness, and their challenges.

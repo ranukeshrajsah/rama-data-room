@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-147
 keywords: [multisensory-perception, crossmodal-integration, sensory-binding, attention, perception]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/07_SENSATION_PERCEPTION/CH147_MULTISENSORY_PERCEPTION_CROSSMODAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Multisensory Perception and Crossmodal Integration

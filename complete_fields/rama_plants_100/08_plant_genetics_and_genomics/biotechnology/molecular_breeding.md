@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/molecular_breeding.md
 ---
 
 Molecular breeding is the use of molecular markers and genomic tools to improve plant varieties more efficiently than conventional phenotype-based selection. It encompasses marker-assisted selection (MAS), marker-assisted backcrossing (MABC), genomic selection (GS), and genome editing — tools that accelerate breeding by selecting on genotype rather than (or in addition to) phenotype. Molecular breeding has transformed modern crop improvement (Collard & Mackill 2008; see `marker_assisted_selection.md`, `genomic_selection.md`).

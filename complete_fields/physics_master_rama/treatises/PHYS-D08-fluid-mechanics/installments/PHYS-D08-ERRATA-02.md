@@ -1,3 +1,11 @@
+---
+title: "PHYS-D08 — ERRATA 02: §7.14.3 Boiling and Condensation Preview (dated supplement)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/installments/PHYS-D08-ERRATA-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** `audit/PHYS-D08_AUDIT.md` item E5 and `installments/PHYS-D08-ERRATA-01.md` §E5 · **Authority:** per `standards/STANDARDS_ADDENDUM.md` §S4 this is a dated supplement, **not** a silent edit to audited prose; it is authoritative for §7.14.3 \"Boiling and condensation preview\" until a revision pass inserts it into `installments/PHYS-D08-Inst-08.md` §7.14. `plan/TOC_AND_ALLOCATION.md` (~lines 139, 680) specifies the leaf under \"7.14 Cavitation and phase change.\""
+---
 # PHYS-D08 — ERRATA 02: §7.14.3 Boiling and Condensation Preview (dated supplement)
 
 **Date:** 2026-11-24 · **Basis:** `audit/PHYS-D08_AUDIT.md` item E5 and `installments/PHYS-D08-ERRATA-01.md` §E5 · **Authority:** per `standards/STANDARDS_ADDENDUM.md` §S4 this is a dated supplement, **not** a silent edit to audited prose; it is authoritative for §7.14.3 "Boiling and condensation preview" until a revision pass inserts it into `installments/PHYS-D08-Inst-08.md` §7.14. `plan/TOC_AND_ALLOCATION.md` (~lines 139, 680) specifies the leaf under "7.14 Cavitation and phase change."

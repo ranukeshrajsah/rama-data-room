@@ -1,3 +1,11 @@
+---
+title: "02 — Launching an ETF: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/02_launching_an_etf.md
+document_type: document
+last_reviewed: 2026-11-30
+worked_example: "compute composite score for AAPL:"
+---
 # 02 — Launching an ETF: End-to-End Case Study
 
 ## 2.1 Situation and Mandate

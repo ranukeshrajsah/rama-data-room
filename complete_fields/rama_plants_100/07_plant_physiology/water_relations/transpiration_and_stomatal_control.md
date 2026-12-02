@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/water_relations/transpiration_and_stomatal_control.md
 ---
 
 **Transpiration** is the evaporation of water from the aerial surfaces of a plant — predominantly through stomata, with a minor fraction through the cuticle — and it is the dominant water flux of the plant body, typically exceeding total water uptake needs for growth by two orders of magnitude. Although transpiration is a cost of doing business in CO₂ uptake, it also drives the cohesion–tension ascent of sap through xylem and cools leaves. **Stomatal control** is the regulation of this water loss by guard cells, which open and close the stomatal pore to balance CO₂ acquisition against water conservation.

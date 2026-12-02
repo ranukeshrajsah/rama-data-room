@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [architectures catalog, neural architectures, transformer, CNN, RNN, diffusion, GNN, agent architectures, hybrid architectures, system architectures]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/26_REFERENCE_COLLECTIONS/CH138_ARCHITECTURES_CATALOG.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Architectures Catalog — Neural, Symbolic, Agentic and Hybrid System Architectures

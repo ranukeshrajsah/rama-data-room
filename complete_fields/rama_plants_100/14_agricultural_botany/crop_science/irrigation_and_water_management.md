@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/irrigation_and_water_management.md
 ---
 
 **Irrigation** is the artificial application of water to crops. **Water management** encompasses all practices that optimize water use for crop production, including irrigation, rainwater harvesting, and conservation agriculture.

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D18 ATOMIC PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D18 ATOMIC PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

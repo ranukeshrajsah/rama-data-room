@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [quality assurance, maintenance, version control, changelog, peer review, error correction, corpus governance]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/99_CORPUS_GOVERNANCE/CH145_quality_assurance_and_maintenance.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Quality Assurance and Maintenance of the Microbiology Master Corpus

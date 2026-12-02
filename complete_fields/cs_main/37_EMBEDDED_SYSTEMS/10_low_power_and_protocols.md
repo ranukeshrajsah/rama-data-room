@@ -18,6 +18,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["emb-007", "emb-008", "emb-009", "emb-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/37_EMBEDDED_SYSTEMS/10_low_power_and_protocols.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Low-Power Design and Communication Protocols

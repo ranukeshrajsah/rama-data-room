@@ -1,3 +1,10 @@
+---
+title: "17 — Endowment Model and Institutional Portfolio Construction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/18_Endowment_Model_Institutional.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 17 — Endowment Model and Institutional Portfolio Construction
 
 ## 17.1 The Endowment Model

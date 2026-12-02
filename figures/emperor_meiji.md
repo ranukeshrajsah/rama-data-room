@@ -1,3 +1,10 @@
+---
+title: Emperor Meiji
+corpus_id: figures
+corpus_path: figures/emperor_meiji.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Emperor Meiji
 
 Emperor Meiji (明治天皇, 1852–1912), born Mutsuhito, was the 122nd emperor of Japan, reigning from 1867 to 1912. His reign, known as the Meiji period, marked Japan's transformation from a feudal, isolated nation into a modern industrial power, and it remains one of the most significant periods in Japanese history.

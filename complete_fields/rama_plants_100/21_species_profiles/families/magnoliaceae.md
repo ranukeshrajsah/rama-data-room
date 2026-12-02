@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/magnoliaceae.md
 ---
 
 **Magnoliaceae** (the magnolia family) is a family of roughly **300–350 species** in ~27–30 genera (POWO estimates; counts vary). Members are predominantly **woody trees or shrubs**, characterized by **alternate, simple leaves** (often with entire margins), **large, showy flowers** with **numerous spirally arranged stamens and carpels**, **superior ovaries**, and **aggregate fruits** (follicles or berries). The family includes the genus *Magnolia* (magnolias), one of the most iconic flowering plant genera, and *Liriodendron* (tulip trees).

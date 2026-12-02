@@ -1,3 +1,10 @@
+---
+title: "Stochastic Volatility Models: Heston, SABR, Local Vol, SLV, Bergomi, and the 3/2 Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/05_STOCHASTIC_VOLATILITY_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Stochastic Volatility Models: Heston, SABR, Local Vol, SLV, Bergomi, and the 3/2 Model
 
 ## 1. Introduction

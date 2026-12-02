@@ -1,3 +1,11 @@
+---
+title: Universe origin cosmology
+corpus_id: universe_origin_cosmology_md
+corpus_path: universe_origin_cosmology.md
+document_type: document
+last_reviewed: 2026-11-30
+chapter_1: "INTRODUCTION — THE BIGGEST QUESTION THERE IS"
+---
 HOW DID THE UNIVERSE BEGIN, AND HOW DO SCIENTISTS KNOW?
 A Comprehensive Scientific Examination of the Origin, Evolution, Structure, Observational Evidence, Historical Development, Competing Theories, and Unresolved Questions of Modern Cosmology
 

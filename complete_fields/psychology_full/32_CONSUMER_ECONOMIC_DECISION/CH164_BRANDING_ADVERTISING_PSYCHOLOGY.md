@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-164
 keywords: [branding, advertising, consumer-identity, brand-personality, self-brand, symbolic-consumption, advertising-effects]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH164_BRANDING_ADVERTISING_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Branding, Advertising, and Consumer Identity

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/veterinary_science/animal_epidemiology.md
 ---
 
 Epidemiology is the study of the distribution and determinants of disease in populations. Animal epidemiology applies these principles to domestic animals, wildlife, and the interactions between them and humans. It is essential for disease surveillance, outbreak investigation, control program design, and policy. This document covers the principles and applications of animal epidemiology.

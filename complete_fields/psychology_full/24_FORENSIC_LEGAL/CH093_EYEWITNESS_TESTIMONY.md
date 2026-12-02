@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-093
 keywords: [eyewitness-testimony, memory-distortion, mistaken-identification, lineup-procedures, confidence-accuracy]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/24_FORENSIC_LEGAL/CH093_EYEWITNESS_TESTIMONY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Eyewitness Testimony and Memory

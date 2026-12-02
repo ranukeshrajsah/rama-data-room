@@ -1,3 +1,10 @@
+---
+title: 20_RESEARCH_INFRASTRUCTURE
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 20_RESEARCH_INFRASTRUCTURE
 
 20_RESEARCH_INFRASTRUCTURE — part of the Rama platform.

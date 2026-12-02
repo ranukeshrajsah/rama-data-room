@@ -1,3 +1,10 @@
+---
+title: "Department 24 — Gravitational Waves"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/24_GRAVITATIONAL_WAVES/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 24 — Gravitational Waves
 
 Master-corpus treatises on gravitational-wave physics, detection,

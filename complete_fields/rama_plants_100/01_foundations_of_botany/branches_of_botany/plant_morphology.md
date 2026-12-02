@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_morphology.md
 ---
 
 Plant morphology is the study of plant form — the external structure of plants and how it develops. It is the oldest observational science in botany: Theophrastus described plant forms in the 4th century BCE, and morphology remains the primary language of plant identification, classification, and description. Morphology bridges the organismal and developmental scales: it describes what a plant looks like (organismal) and how that form arises from growth and differentiation (developmental — see `plant_developmental_biology.md`). For internal structure see `plant_anatomy.md`; for the genetic basis of form see `plant_genetics.md` and `plant_molecular_biology.md`.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/arctic_terrestrial_ecosystems_and_tundra_fauna.md
 ---
 
 Arctic terrestrial ecosystems—tundra and other cold-adapted ecosystems in the Arctic—are among the most extreme and specialized environments on Earth. They are characterized by cold temperatures, permafrost, and short growing seasons, and they support unique communities of plants and animals that are adapted to these conditions. This document describes Arctic terrestrial ecosystem ecology, its animal communities, and its conservation challenges.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/grain_legumes_overview.md
 ---
 
 **Grain legumes** (also called **pulses** when referring to the dried seeds) are crops in the family Fabaceae that produce protein-rich seeds. They are critical for human nutrition, animal feed, and soil fertility through biological nitrogen fixation.

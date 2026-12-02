@@ -1,3 +1,11 @@
+---
+title: "PHYS-D31 ASTROPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D31-astrophysics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words (within the 75,000–90,000 mandate) | **Installments planned:** 30 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D31 ASTROPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words (within the 75,000–90,000 mandate) | **Installments planned:** 30 | **Research cutoff:** 2026-11-24

@@ -1,3 +1,10 @@
+---
+title: Faraday
+corpus_id: figures
+corpus_path: figures/faraday.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  MICHAEL FARADAY, 1791–1867 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

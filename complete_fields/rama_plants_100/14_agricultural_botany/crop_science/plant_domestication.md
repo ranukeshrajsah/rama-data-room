@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/plant_domestication.md
 ---
 
 **Domestication** is the evolutionary process by which wild plants are transformed into cultivated crops through sustained human intervention — deliberate and unconscious selection under conditions of planting, harvesting, and processing. It is both a biological and a cultural process, and it produced nearly all the world's food crops over roughly the past 12,000 years.

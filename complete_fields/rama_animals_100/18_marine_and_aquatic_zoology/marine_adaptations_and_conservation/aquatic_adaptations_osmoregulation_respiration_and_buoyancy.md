@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/aquatic_adaptations_osmoregulation_respiration_and_buoyancy.md
 ---
 
 Life in water presents a set of physical and chemical challenges that differ fundamentally from those faced on land. Water is dense (about 800 times denser than air), viscous, and—crucially—dissolves and conducts heat, salts, and gases differently than air. Animals living in aquatic environments must solve problems of osmoregulation (maintaining the right internal salt balance), respiration (extracting oxygen from water, which holds far less oxygen than air), buoyancy (not sinking or floating uncontrollably), and pressure (which increases dramatically with depth). This document describes the major physiological adaptations that enable aquatic life across the vast diversity of marine and freshwater habitats.

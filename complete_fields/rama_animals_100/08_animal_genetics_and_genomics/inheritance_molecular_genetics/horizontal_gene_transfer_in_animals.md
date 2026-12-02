@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/inheritance_molecular_genetics/horizontal_gene_transfer_in_animals.md
 ---
 
 # Horizontal Gene Transfer in Animals

@@ -1,3 +1,13 @@
+---
+title: Finite-Difference and PDE Methods for Option Pricing
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/04_FINITE_DIFFERENCE_PDE.md
+document_type: document
+last_reviewed: 2026-11-30
+forward_difference_in_space: "$\\partial V/\\partial X \\approx (V_{i+1,j} - V_{i,j})/\\Delta X$ — first-order accurate, unstable for convection-dominated problems."
+backward_difference: "$\\partial V/\\partial X \\approx (V_{i,j} - V_{i-1,j})/\\Delta X$ — first-order, more stable but biased."
+central_difference: "$\\partial V/\\partial X \\approx (V_{i+1,j} - V_{i-1,j})/(2\\Delta X)$ — second-order accurate but can produce oscillations when the grid Péclet number is large."
+---
 # Finite-Difference and PDE Methods for Option Pricing
 
 ## 4.1 The PDE Framework

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["web.dev Core Web Vitals", "Google Chrome performance documentation", "WebPageTest", "Lighthouse documentation", "MDN performance"]
 evidence_class: empirically_measured
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/19_web_performance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Web Performance

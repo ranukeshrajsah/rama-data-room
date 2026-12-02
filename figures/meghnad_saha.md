@@ -1,3 +1,10 @@
+---
+title: Meghnad Saha
+corpus_id: figures
+corpus_path: figures/meghnad_saha.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Meghnad Saha
 
 ## Early life and education

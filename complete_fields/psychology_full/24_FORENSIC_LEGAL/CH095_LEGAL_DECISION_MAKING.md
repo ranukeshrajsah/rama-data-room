@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-095
 keywords: [legal-decision-making, jury-decision-making, expert-testimony, cognitive-biases, forensic-psychology]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/24_FORENSIC_LEGAL/CH095_LEGAL_DECISION_MAKING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Legal Decision-Making and Expert Testimony

@@ -1,3 +1,10 @@
+---
+title: Ramanuja
+corpus_id: figures
+corpus_path: figures/ramanuja.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          RAMANUJA
               A Comprehensive Philosophical Biography

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-031
 keywords: [behavior-modification, applied-behavior-analysis, aba, token-economy, contingency-management, behavior-therapy, operant-conditioning, clinical-applications]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/09_LEARNING_BEHAVIOURAL/CH031_BEHAVIOR_MODIFICATION_ABA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavior Modification and Applied Behavior Analysis

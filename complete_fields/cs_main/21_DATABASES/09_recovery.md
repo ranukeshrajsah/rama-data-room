@@ -19,6 +19,10 @@ evidence_class: mathematically_proven
 related: [db-07-transactions, db-10-mvcc, db-08-isolation-levels]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/09_recovery.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Crash Recovery and Write-Ahead Logging

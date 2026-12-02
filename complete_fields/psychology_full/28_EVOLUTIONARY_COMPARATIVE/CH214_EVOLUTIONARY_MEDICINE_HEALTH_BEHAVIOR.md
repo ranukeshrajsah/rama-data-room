@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-214
 keywords: [evolutionary-medicine, mismatch, health-behavior, chronic-disease, adaptation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH214_EVOLUTIONARY_MEDICINE_HEALTH_BEHAVIOR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evolutionary Medicine, Mismatch, and Health Behavior

@@ -1,3 +1,10 @@
+---
+title: Nikola tesla
+corpus_id: figures
+corpus_path: figures/nikola_tesla.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   NIKOLA TESLA, 1856–1943 CE
      A TREATISE ON THE LIFE, ENGINEERING, AND ENDURING

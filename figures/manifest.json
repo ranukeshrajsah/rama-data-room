@@ -1,0 +1,4833 @@
+{
+ "record_id": "RAMA-FIGURES-MANIFEST-001",
+ "record_type": "corpus.manifest",
+ "corpus": "figures",
+ "section_root": "figures",
+ "files": 536,
+ "entries": [
+  {
+   "path": "abdus_salam.md",
+   "bytes": 65924,
+   "record_id": null,
+   "title": "Abdus salam",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10035
+  },
+  {
+   "path": "abel_tasman.md",
+   "bytes": 51727,
+   "record_id": null,
+   "title": "Abel tasman",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7738
+  },
+  {
+   "path": "abhinavagupta.md",
+   "bytes": 3992,
+   "record_id": null,
+   "title": "Abhinavagupta",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 573
+  },
+  {
+   "path": "abraham.md",
+   "bytes": 64699,
+   "record_id": null,
+   "title": "Abraham",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10574
+  },
+  {
+   "path": "abraham_lincoln.md",
+   "bytes": 46246,
+   "record_id": null,
+   "title": "Abraham lincoln",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7160
+  },
+  {
+   "path": "ada_lovelace.md",
+   "bytes": 63094,
+   "record_id": null,
+   "title": "Ada lovelace",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10099
+  },
+  {
+   "path": "adam_smith.md",
+   "bytes": 51939,
+   "record_id": null,
+   "title": "Adam smith",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8116
+  },
+  {
+   "path": "adi_shankara.md",
+   "bytes": 53750,
+   "record_id": null,
+   "title": "Adi shankara",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8173
+  },
+  {
+   "path": "ahmad_ibn_fadlan.md",
+   "bytes": 54716,
+   "record_id": null,
+   "title": "Ahmad ibn fadlan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8460
+  },
+  {
+   "path": "akhenaten.md",
+   "bytes": 3823,
+   "record_id": null,
+   "title": "Akhenaten",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 592
+  },
+  {
+   "path": "al_biruni.md",
+   "bytes": 63276,
+   "record_id": null,
+   "title": "Al biruni",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9884
+  },
+  {
+   "path": "al_farabi.md",
+   "bytes": 34529,
+   "record_id": null,
+   "title": "Al farabi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5277
+  },
+  {
+   "path": "al_ghazali.md",
+   "bytes": 63970,
+   "record_id": null,
+   "title": "Al ghazali",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10034
+  },
+  {
+   "path": "al_idrisi.md",
+   "bytes": 33195,
+   "record_id": null,
+   "title": "Al idrisi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5048
+  },
+  {
+   "path": "al_jazari.md",
+   "bytes": 63716,
+   "record_id": null,
+   "title": "Al jazari",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10035
+  },
+  {
+   "path": "al_karaji.md",
+   "bytes": 33365,
+   "record_id": null,
+   "title": "Al karaji",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4909
+  },
+  {
+   "path": "al_khwarizmi.md",
+   "bytes": 53301,
+   "record_id": null,
+   "title": "Al khwarizmi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7955
+  },
+  {
+   "path": "al_kindi.md",
+   "bytes": 49139,
+   "record_id": null,
+   "title": "Al kindi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7528
+  },
+  {
+   "path": "al_masudi.md",
+   "bytes": 67476,
+   "record_id": null,
+   "title": "Al masudi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10520
+  },
+  {
+   "path": "al_mawardi.md",
+   "bytes": 33063,
+   "record_id": null,
+   "title": "Al mawardi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5101
+  },
+  {
+   "path": "al_razi.md",
+   "bytes": 52069,
+   "record_id": null,
+   "title": "Al razi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8036
+  },
+  {
+   "path": "al_tabari.md",
+   "bytes": 32210,
+   "record_id": null,
+   "title": "Al tabari",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4958
+  },
+  {
+   "path": "al_zahrawi.md",
+   "bytes": 33433,
+   "record_id": null,
+   "title": "Al zahrawi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5114
+  },
+  {
+   "path": "alan_turing.md",
+   "bytes": 47263,
+   "record_id": null,
+   "title": "Alan turing",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7186
+  },
+  {
+   "path": "albrecht_durer.md",
+   "bytes": 53325,
+   "record_id": null,
+   "title": "Albrecht durer",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8174
+  },
+  {
+   "path": "alexander_fleming.md",
+   "bytes": 52538,
+   "record_id": null,
+   "title": "Alexander fleming",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8164
+  },
+  {
+   "path": "alexander_graham_bell.md",
+   "bytes": 62678,
+   "record_id": null,
+   "title": "Alexander graham bell",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9621
+  },
+  {
+   "path": "alexander_pushkin.md",
+   "bytes": 3459,
+   "record_id": null,
+   "title": "Alexander Pushkin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 540
+  },
+  {
+   "path": "alexander_the_great.md",
+   "bytes": 46855,
+   "record_id": null,
+   "title": "Alexander the great",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7279
+  },
+  {
+   "path": "alexander_von_humboldt.md",
+   "bytes": 61646,
+   "record_id": null,
+   "title": "Alexander von humboldt",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10088
+  },
+  {
+   "path": "alexis_de_tocqueville.md",
+   "bytes": 63994,
+   "record_id": null,
+   "title": "Alexis de tocqueville",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9792
+  },
+  {
+   "path": "alfred_russel_wallace.md",
+   "bytes": 63082,
+   "record_id": null,
+   "title": "Alfred russel wallace",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9813
+  },
+  {
+   "path": "amartya_sen.md",
+   "bytes": 51513,
+   "record_id": null,
+   "title": "Amartya sen",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7927
+  },
+  {
+   "path": "amilcar_cabral.md",
+   "bytes": 3821,
+   "record_id": null,
+   "title": "Am\u00edlcar Cabral",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 543
+  },
+  {
+   "path": "ampere.md",
+   "bytes": 65181,
+   "record_id": null,
+   "title": "Ampere",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9713
+  },
+  {
+   "path": "amrita_sher_gil.md",
+   "bytes": 3481,
+   "record_id": null,
+   "title": "Amrita Sher-Gil",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 534
+  },
+  {
+   "path": "anaxagoras.md",
+   "bytes": 37414,
+   "record_id": null,
+   "title": "Anaxagoras",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5714
+  },
+  {
+   "path": "annie_jump_cannon.md",
+   "bytes": 3575,
+   "record_id": null,
+   "title": "Annie Jump Cannon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 547
+  },
+  {
+   "path": "antonio_gramsci.md",
+   "bytes": 3415,
+   "record_id": null,
+   "title": "Antonio Gramsci",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 514
+  },
+  {
+   "path": "archimedes.md",
+   "bytes": 52806,
+   "record_id": null,
+   "title": "Archimedes",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8231
+  },
+  {
+   "path": "ardashir_i.md",
+   "bytes": 3498,
+   "record_id": null,
+   "title": "Ardashir I",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 524
+  },
+  {
+   "path": "aristotle.md",
+   "bytes": 49295,
+   "record_id": null,
+   "title": "Aristotle",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7428
+  },
+  {
+   "path": "artaxerxes_i.md",
+   "bytes": 3501,
+   "record_id": null,
+   "title": "Artaxerxes I",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 542
+  },
+  {
+   "path": "artemisia_gentileschi.md",
+   "bytes": 3736,
+   "record_id": null,
+   "title": "Artemisia Gentileschi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 580
+  },
+  {
+   "path": "aryabhata.md",
+   "bytes": 53649,
+   "record_id": null,
+   "title": "Aryabhata",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8047
+  },
+  {
+   "path": "ashikaga_yoshimitsu.md",
+   "bytes": 3990,
+   "record_id": null,
+   "title": "Ashikaga Yoshimitsu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 557
+  },
+  {
+   "path": "ashoka.md",
+   "bytes": 46389,
+   "record_id": null,
+   "title": "Ashoka",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7198
+  },
+  {
+   "path": "ashurbanipal.md",
+   "bytes": 4011,
+   "record_id": null,
+   "title": "Ashurbanipal",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 600
+  },
+  {
+   "path": "ashvaghosha.md",
+   "bytes": 4087,
+   "record_id": null,
+   "title": "Ashvaghosha",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 601
+  },
+  {
+   "path": "askia_dawud.md",
+   "bytes": 3897,
+   "record_id": null,
+   "title": "Askia Dawud",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 591
+  },
+  {
+   "path": "askia_muhammad_i.md",
+   "bytes": 65604,
+   "record_id": null,
+   "title": "Askia muhammad i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10274
+  },
+  {
+   "path": "atahualpa.md",
+   "bytes": 3264,
+   "record_id": null,
+   "title": "Atahualpa",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 534
+  },
+  {
+   "path": "attar_of_nishapur.md",
+   "bytes": 4729,
+   "record_id": null,
+   "title": "Attar of Nishapur",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 756
+  },
+  {
+   "path": "auguste_comte.md",
+   "bytes": 67643,
+   "record_id": null,
+   "title": "Auguste comte",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10500
+  },
+  {
+   "path": "augustine_of_hippo.md",
+   "bytes": 63639,
+   "record_id": null,
+   "title": "Augustine of hippo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10252
+  },
+  {
+   "path": "augustus.md",
+   "bytes": 46013,
+   "record_id": null,
+   "title": "Augustus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7178
+  },
+  {
+   "path": "b_r_ambedkar.md",
+   "bytes": 63038,
+   "record_id": null,
+   "title": "B r ambedkar",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9863
+  },
+  {
+   "path": "bahai_ullah.md",
+   "bytes": 66390,
+   "record_id": null,
+   "title": "Bahai ullah",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10437
+  },
+  {
+   "path": "ban_zhao.md",
+   "bytes": 3802,
+   "record_id": null,
+   "title": "Ban Zhao",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 606
+  },
+  {
+   "path": "banu_musa.md",
+   "bytes": 65061,
+   "record_id": null,
+   "title": "Banu musa",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9902
+  },
+  {
+   "path": "barbara_mcclintock.md",
+   "bytes": 66828,
+   "record_id": null,
+   "title": "Barbara mcclintock",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10077
+  },
+  {
+   "path": "baruch_spinoza.md",
+   "bytes": 34086,
+   "record_id": null,
+   "title": "Baruch spinoza",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5266
+  },
+  {
+   "path": "basava.md",
+   "bytes": 69050,
+   "record_id": null,
+   "title": "Basava",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10243
+  },
+  {
+   "path": "belisarius.md",
+   "bytes": 68576,
+   "record_id": null,
+   "title": "Belisarius",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10645
+  },
+  {
+   "path": "bhartrihari.md",
+   "bytes": 64993,
+   "record_id": null,
+   "title": "Bhartrihari",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9946
+  },
+  {
+   "path": "bhaskara_i.md",
+   "bytes": 4949,
+   "record_id": null,
+   "title": "Bhaskara I",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 728
+  },
+  {
+   "path": "bhaskara_ii.md",
+   "bytes": 67330,
+   "record_id": null,
+   "title": "Bhaskara ii",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10058
+  },
+  {
+   "path": "bismarck.md",
+   "bytes": 5162,
+   "record_id": null,
+   "title": "Otto von Bismarck",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 774
+  },
+  {
+   "path": "blaise_pascal.md",
+   "bytes": 28734,
+   "record_id": null,
+   "title": "Blaise pascal",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4277
+  },
+  {
+   "path": "boethius.md",
+   "bytes": 33929,
+   "record_id": null,
+   "title": "Boethius",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5210
+  },
+  {
+   "path": "bohr.md",
+   "bytes": 47529,
+   "record_id": null,
+   "title": "Bohr",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7354
+  },
+  {
+   "path": "boudica.md",
+   "bytes": 3337,
+   "record_id": null,
+   "title": "Boudica",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 541
+  },
+  {
+   "path": "brahmagupta.md",
+   "bytes": 54255,
+   "record_id": null,
+   "title": "Brahmagupta",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8059
+  },
+  {
+   "path": "buddha.md",
+   "bytes": 50414,
+   "record_id": null,
+   "title": "Buddha",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7791
+  },
+  {
+   "path": "caesar.md",
+   "bytes": 46044,
+   "record_id": null,
+   "title": "Caesar",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7260
+  },
+  {
+   "path": "cai_lun.md",
+   "bytes": 4610,
+   "record_id": null,
+   "title": "Cai Lun",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 730
+  },
+  {
+   "path": "cambyses_ii.md",
+   "bytes": 3544,
+   "record_id": null,
+   "title": "Cambyses II",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 543
+  },
+  {
+   "path": "carl_jung.md",
+   "bytes": 66530,
+   "record_id": null,
+   "title": "Carl jung",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9968
+  },
+  {
+   "path": "caroline_herschel.md",
+   "bytes": 3444,
+   "record_id": null,
+   "title": "Caroline Herschel",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 534
+  },
+  {
+   "path": "catherine_de_medici.md",
+   "bytes": 4696,
+   "record_id": null,
+   "title": "Catherine de' Medici",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 742
+  },
+  {
+   "path": "cato_the_younger.md",
+   "bytes": 4333,
+   "record_id": null,
+   "title": "Cato the Younger",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 704
+  },
+  {
+   "path": "cavour.md",
+   "bytes": 3650,
+   "record_id": null,
+   "title": "Camillo Benso, Count of Cavour",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 542
+  },
+  {
+   "path": "cecilia_payne_gaposchkin.md",
+   "bytes": 3666,
+   "record_id": null,
+   "title": "Cecilia Payne-Gaposchkin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 562
+  },
+  {
+   "path": "cervantes.md",
+   "bytes": 61863,
+   "record_id": null,
+   "title": "Cervantes",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9980
+  },
+  {
+   "path": "chanakya.md",
+   "bytes": 65798,
+   "record_id": null,
+   "title": "Chanakya",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9944
+  },
+  {
+   "path": "chandragupta_ii.md",
+   "bytes": 44382,
+   "record_id": null,
+   "title": "Chandragupta ii",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6909
+  },
+  {
+   "path": "chandragupta_maurya.md",
+   "bytes": 43259,
+   "record_id": null,
+   "title": "Chandragupta maurya",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6723
+  },
+  {
+   "path": "chandrasekhar.md",
+   "bytes": 58893,
+   "record_id": null,
+   "title": "Chandrasekhar",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8785
+  },
+  {
+   "path": "charaka.md",
+   "bytes": 38898,
+   "record_id": null,
+   "title": "Charaka",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6176
+  },
+  {
+   "path": "charlemagne.md",
+   "bytes": 61504,
+   "record_id": null,
+   "title": "Charlemagne",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9703
+  },
+  {
+   "path": "charles_babbage.md",
+   "bytes": 47845,
+   "record_id": null,
+   "title": "Charles babbage",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6838
+  },
+  {
+   "path": "charles_v.md",
+   "bytes": 4630,
+   "record_id": null,
+   "title": "Charles V, Holy Roman Emperor",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 745
+  },
+  {
+   "path": "chaucer.md",
+   "bytes": 63346,
+   "record_id": null,
+   "title": "Chaucer",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10393
+  },
+  {
+   "path": "chhatrapati_shivaji_maharaj.md",
+   "bytes": 48607,
+   "record_id": null,
+   "title": "Chhatrapati shivaji maharaj",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7740
+  },
+  {
+   "path": "chien_shiung_wu.md",
+   "bytes": 46574,
+   "record_id": null,
+   "title": "Chien shiung wu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7340
+  },
+  {
+   "path": "chinua_achebe.md",
+   "bytes": 61110,
+   "record_id": null,
+   "title": "Chinua achebe",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9700
+  },
+  {
+   "path": "christiaan_huygens.md",
+   "bytes": 44262,
+   "record_id": null,
+   "title": "Christiaan huygens",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6961
+  },
+  {
+   "path": "christine_de_pizan.md",
+   "bytes": 4926,
+   "record_id": null,
+   "title": "Christine de Pizan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 791
+  },
+  {
+   "path": "christopher_columbus.md",
+   "bytes": 51169,
+   "record_id": null,
+   "title": "Christopher columbus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7798
+  },
+  {
+   "path": "cicero.md",
+   "bytes": 61961,
+   "record_id": null,
+   "title": "Cicero",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9987
+  },
+  {
+   "path": "clara_zetkin.md",
+   "bytes": 3553,
+   "record_id": null,
+   "title": "Clara Zetkin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 520
+  },
+  {
+   "path": "cleisthenes.md",
+   "bytes": 3424,
+   "record_id": null,
+   "title": "Cleisthenes",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 519
+  },
+  {
+   "path": "confucius.md",
+   "bytes": 47860,
+   "record_id": null,
+   "title": "Confucius",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7437
+  },
+  {
+   "path": "copernicus.md",
+   "bytes": 46252,
+   "record_id": null,
+   "title": "Copernicus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7129
+  },
+  {
+   "path": "crazy_horse.md",
+   "bytes": 3646,
+   "record_id": null,
+   "title": "Crazy Horse",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 561
+  },
+  {
+   "path": "cyrus_the_great.md",
+   "bytes": 46892,
+   "record_id": null,
+   "title": "Cyrus the great",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7390
+  },
+  {
+   "path": "d_t_suzuki.md",
+   "bytes": 3631,
+   "record_id": null,
+   "title": "D. T. Suzuki",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 568
+  },
+  {
+   "path": "dag_hammarskjold.md",
+   "bytes": 34231,
+   "record_id": null,
+   "title": "Dag hammarskjold",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5014
+  },
+  {
+   "path": "dalai_lama_xiv.md",
+   "bytes": 52038,
+   "record_id": null,
+   "title": "Dalai lama xiv",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8098
+  },
+  {
+   "path": "dante.md",
+   "bytes": 51215,
+   "record_id": null,
+   "title": "Dante",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8117
+  },
+  {
+   "path": "darius_i.md",
+   "bytes": 44868,
+   "record_id": null,
+   "title": "Darius i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7129
+  },
+  {
+   "path": "darwin.md",
+   "bytes": 48259,
+   "record_id": null,
+   "title": "Darwin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7545
+  },
+  {
+   "path": "david_ricardo.md",
+   "bytes": 60872,
+   "record_id": null,
+   "title": "David ricardo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9863
+  },
+  {
+   "path": "democritus.md",
+   "bytes": 66964,
+   "record_id": null,
+   "title": "Democritus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10076
+  },
+  {
+   "path": "dennis_ritchie.md",
+   "bytes": 45692,
+   "record_id": null,
+   "title": "Dennis ritchie",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6830
+  },
+  {
+   "path": "dharmakirti.md",
+   "bytes": 4166,
+   "record_id": null,
+   "title": "Dharmakirti",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 579
+  },
+  {
+   "path": "diego_rivera.md",
+   "bytes": 3697,
+   "record_id": null,
+   "title": "Diego Rivera",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 573
+  },
+  {
+   "path": "diego_velazquez.md",
+   "bytes": 4226,
+   "record_id": null,
+   "title": "Diego Vel\u00e1zquez",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 664
+  },
+  {
+   "path": "dignaga.md",
+   "bytes": 4169,
+   "record_id": null,
+   "title": "Dignaga",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 596
+  },
+  {
+   "path": "diophantus.md",
+   "bytes": 44619,
+   "record_id": null,
+   "title": "Diophantus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6634
+  },
+  {
+   "path": "dostoevsky.md",
+   "bytes": 62931,
+   "record_id": null,
+   "title": "Dostoevsky",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9917
+  },
+  {
+   "path": "du_fu.md",
+   "bytes": 57783,
+   "record_id": null,
+   "title": "Du fu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9817
+  },
+  {
+   "path": "durkheim.md",
+   "bytes": 65557,
+   "record_id": null,
+   "title": "Durkheim",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10013
+  },
+  {
+   "path": "edward_jenner.md",
+   "bytes": 52691,
+   "record_id": null,
+   "title": "Edward jenner",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8234
+  },
+  {
+   "path": "edward_said.md",
+   "bytes": 4001,
+   "record_id": null,
+   "title": "Edward Said",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 580
+  },
+  {
+   "path": "edwin_land.md",
+   "bytes": 47163,
+   "record_id": null,
+   "title": "Edwin land",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6910
+  },
+  {
+   "path": "einstein.md",
+   "bytes": 48011,
+   "record_id": null,
+   "title": "Einstein",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7535
+  },
+  {
+   "path": "eleanor_of_aquitaine.md",
+   "bytes": 4748,
+   "record_id": null,
+   "title": "Eleanor of Aquitaine",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 775
+  },
+  {
+   "path": "eleanor_roosevelt.md",
+   "bytes": 47108,
+   "record_id": null,
+   "title": "Eleanor roosevelt",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7322
+  },
+  {
+   "path": "elizabeth_i.md",
+   "bytes": 45625,
+   "record_id": null,
+   "title": "Elizabeth i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7112
+  },
+  {
+   "path": "ellen_johnson_sirleaf.md",
+   "bytes": 3535,
+   "record_id": null,
+   "title": "Ellen Johnson Sirleaf",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 549
+  },
+  {
+   "path": "emiliano_zapata.md",
+   "bytes": 66183,
+   "record_id": null,
+   "title": "Emiliano zapata",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10180
+  },
+  {
+   "path": "emmeline_pankhurst.md",
+   "bytes": 62338,
+   "record_id": null,
+   "title": "Emmeline pankhurst",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9911
+  },
+  {
+   "path": "emperor_meiji.md",
+   "bytes": 3729,
+   "record_id": null,
+   "title": "Emperor Meiji",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 547
+  },
+  {
+   "path": "emperor_wu_of_han.md",
+   "bytes": 64079,
+   "record_id": null,
+   "title": "Emperor wu of han",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10072
+  },
+  {
+   "path": "empress_dowager_cixi.md",
+   "bytes": 3653,
+   "record_id": null,
+   "title": "Empress Dowager Cixi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 546
+  },
+  {
+   "path": "enheduanna.md",
+   "bytes": 60074,
+   "record_id": null,
+   "title": "Enheduanna",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9420
+  },
+  {
+   "path": "epictetus.md",
+   "bytes": 35954,
+   "record_id": null,
+   "title": "Epictetus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5678
+  },
+  {
+   "path": "epicurus.md",
+   "bytes": 66875,
+   "record_id": null,
+   "title": "Epicurus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10190
+  },
+  {
+   "path": "esarhaddon.md",
+   "bytes": 3634,
+   "record_id": null,
+   "title": "Esarhaddon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 540
+  },
+  {
+   "path": "euclid.md",
+   "bytes": 50276,
+   "record_id": null,
+   "title": "Euclid",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7577
+  },
+  {
+   "path": "euler.md",
+   "bytes": 52953,
+   "record_id": null,
+   "title": "Euler",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8064
+  },
+  {
+   "path": "ewuae_eweka.md",
+   "bytes": 3847,
+   "record_id": null,
+   "title": "Ewuare the Great (Ewuare I of Benin)",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 576
+  },
+  {
+   "path": "ezana_of_axum.md",
+   "bytes": 64042,
+   "record_id": null,
+   "title": "Ezana of axum",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10113
+  },
+  {
+   "path": "faraday.md",
+   "bytes": 46808,
+   "record_id": null,
+   "title": "Faraday",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7119
+  },
+  {
+   "path": "ferdinand_magellan.md",
+   "bytes": 51372,
+   "record_id": null,
+   "title": "Ferdinand magellan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7847
+  },
+  {
+   "path": "ferdowsi.md",
+   "bytes": 61900,
+   "record_id": null,
+   "title": "Ferdowsi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10022
+  },
+  {
+   "path": "filippo_brunelleschi.md",
+   "bytes": 64846,
+   "record_id": null,
+   "title": "Filippo brunelleschi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9958
+  },
+  {
+   "path": "florence_nightingale.md",
+   "bytes": 64749,
+   "record_id": null,
+   "title": "Florence nightingale",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9968
+  },
+  {
+   "path": "frances_perkins.md",
+   "bytes": 3973,
+   "record_id": null,
+   "title": "Frances Perkins",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 615
+  },
+  {
+   "path": "francois_quesnay.md",
+   "bytes": 66140,
+   "record_id": null,
+   "title": "Francois quesnay",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10385
+  },
+  {
+   "path": "frantz_fanon.md",
+   "bytes": 60832,
+   "record_id": null,
+   "title": "Frantz fanon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9451
+  },
+  {
+   "path": "frederick_banting.md",
+   "bytes": 28398,
+   "record_id": null,
+   "title": "Frederick banting",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4461
+  },
+  {
+   "path": "frederick_douglass.md",
+   "bytes": 52945,
+   "record_id": null,
+   "title": "Frederick douglass",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8178
+  },
+  {
+   "path": "frederick_ii_hre.md",
+   "bytes": 5187,
+   "record_id": null,
+   "title": "Frederick II, Holy Roman Emperor",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 819
+  },
+  {
+   "path": "frederick_ii_prussia.md",
+   "bytes": 4807,
+   "record_id": null,
+   "title": "Frederick II of Prussia",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 714
+  },
+  {
+   "path": "frida_kahlo.md",
+   "bytes": 63048,
+   "record_id": null,
+   "title": "Frida kahlo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9979
+  },
+  {
+   "path": "fukuzawa_yukichi.md",
+   "bytes": 63941,
+   "record_id": null,
+   "title": "Fukuzawa yukichi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9840
+  },
+  {
+   "path": "gabriel_garcia_marquez.md",
+   "bytes": 62039,
+   "record_id": null,
+   "title": "Gabriel garcia marquez",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9712
+  },
+  {
+   "path": "galen.md",
+   "bytes": 45864,
+   "record_id": null,
+   "title": "Galen",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7238
+  },
+  {
+   "path": "galileo.md",
+   "bytes": 48159,
+   "record_id": null,
+   "title": "Galileo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7522
+  },
+  {
+   "path": "gandhi.md",
+   "bytes": 46107,
+   "record_id": null,
+   "title": "Gandhi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7118
+  },
+  {
+   "path": "garibaldi.md",
+   "bytes": 5098,
+   "record_id": null,
+   "title": "Giuseppe Garibaldi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 802
+  },
+  {
+   "path": "gauss.md",
+   "bytes": 61424,
+   "record_id": null,
+   "title": "Gauss",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9672
+  },
+  {
+   "path": "genghis_khan.md",
+   "bytes": 46727,
+   "record_id": null,
+   "title": "Genghis khan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7339
+  },
+  {
+   "path": "georg_simmel.md",
+   "bytes": 67504,
+   "record_id": null,
+   "title": "Georg simmel",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10381
+  },
+  {
+   "path": "george_boole.md",
+   "bytes": 33077,
+   "record_id": null,
+   "title": "George boole",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5023
+  },
+  {
+   "path": "george_stephenson.md",
+   "bytes": 62297,
+   "record_id": null,
+   "title": "George stephenson",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9836
+  },
+  {
+   "path": "george_washington.md",
+   "bytes": 52940,
+   "record_id": null,
+   "title": "George washington",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8171
+  },
+  {
+   "path": "gerardus_mercator.md",
+   "bytes": 55429,
+   "record_id": null,
+   "title": "Gerardus mercator",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8353
+  },
+  {
+   "path": "gerolamo_cardano.md",
+   "bytes": 32164,
+   "record_id": null,
+   "title": "Gerolamo cardano",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4903
+  },
+  {
+   "path": "geronimo.md",
+   "bytes": 3805,
+   "record_id": null,
+   "title": "Geronimo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 578
+  },
+  {
+   "path": "gian_lorenzo_bernini.md",
+   "bytes": 51848,
+   "record_id": null,
+   "title": "Gian lorenzo bernini",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7949
+  },
+  {
+   "path": "gilgamesh.md",
+   "bytes": 42695,
+   "record_id": null,
+   "title": "Gilgamesh",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6948
+  },
+  {
+   "path": "giotto_di_bondone.md",
+   "bytes": 56930,
+   "record_id": null,
+   "title": "Giotto di bondone",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8666
+  },
+  {
+   "path": "goethe.md",
+   "bytes": 60653,
+   "record_id": null,
+   "title": "Goethe",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9597
+  },
+  {
+   "path": "gottfried_wilhelm_leibniz.md",
+   "bytes": 34665,
+   "record_id": null,
+   "title": "Gottfried wilhelm leibniz",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5236
+  },
+  {
+   "path": "grace_hopper.md",
+   "bytes": 66213,
+   "record_id": null,
+   "title": "Grace hopper",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9901
+  },
+  {
+   "path": "guglielmo_marconi.md",
+   "bytes": 68975,
+   "record_id": null,
+   "title": "Guglielmo marconi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10629
+  },
+  {
+   "path": "guru_nanak.md",
+   "bytes": 48826,
+   "record_id": null,
+   "title": "Guru nanak",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7831
+  },
+  {
+   "path": "hadrian.md",
+   "bytes": 43361,
+   "record_id": null,
+   "title": "Hadrian",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6962
+  },
+  {
+   "path": "hafez.md",
+   "bytes": 61329,
+   "record_id": null,
+   "title": "Hafez",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10155
+  },
+  {
+   "path": "haile_selassie.md",
+   "bytes": 3748,
+   "record_id": null,
+   "title": "Haile Selassie I",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 585
+  },
+  {
+   "path": "hammurabi.md",
+   "bytes": 63645,
+   "record_id": null,
+   "title": "Hammurabi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9913
+  },
+  {
+   "path": "han_fei.md",
+   "bytes": 63565,
+   "record_id": null,
+   "title": "Han fei",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10331
+  },
+  {
+   "path": "hannah_arendt.md",
+   "bytes": 63911,
+   "record_id": null,
+   "title": "Hannah arendt",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9983
+  },
+  {
+   "path": "hannah_hoch.md",
+   "bytes": 3586,
+   "record_id": null,
+   "title": "Hannah H\u00f6ch",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 557
+  },
+  {
+   "path": "hannibal_barca.md",
+   "bytes": 62799,
+   "record_id": null,
+   "title": "Hannibal barca",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9972
+  },
+  {
+   "path": "hans_christian_orsted.md",
+   "bytes": 42766,
+   "record_id": null,
+   "title": "Hans christian orsted",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6583
+  },
+  {
+   "path": "harriet_tubman.md",
+   "bytes": 51407,
+   "record_id": null,
+   "title": "Harriet tubman",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8003
+  },
+  {
+   "path": "harsha.md",
+   "bytes": 46180,
+   "record_id": null,
+   "title": "Harsha",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7212
+  },
+  {
+   "path": "hatshepsut.md",
+   "bytes": 57782,
+   "record_id": null,
+   "title": "Hatshepsut",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9260
+  },
+  {
+   "path": "hayek.md",
+   "bytes": 63352,
+   "record_id": null,
+   "title": "Hayek",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9950
+  },
+  {
+   "path": "hedy_lamarr.md",
+   "bytes": 62076,
+   "record_id": null,
+   "title": "Hedy lamarr",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9927
+  },
+  {
+   "path": "heisenberg.md",
+   "bytes": 67468,
+   "record_id": null,
+   "title": "Heisenberg",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9999
+  },
+  {
+   "path": "henry_ford.md",
+   "bytes": 68960,
+   "record_id": null,
+   "title": "Henry ford",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10846
+  },
+  {
+   "path": "heraclitus.md",
+   "bytes": 54284,
+   "record_id": null,
+   "title": "Heraclitus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8326
+  },
+  {
+   "path": "heron_of_alexandria.md",
+   "bytes": 63493,
+   "record_id": null,
+   "title": "Heron of alexandria",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9488
+  },
+  {
+   "path": "hildegard_of_bingen.md",
+   "bytes": 3830,
+   "record_id": null,
+   "title": "Hildegard of Bingen",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 547
+  },
+  {
+   "path": "hippocrates.md",
+   "bytes": 52456,
+   "record_id": null,
+   "title": "Hippocrates",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8142
+  },
+  {
+   "path": "hokusai.md",
+   "bytes": 4407,
+   "record_id": null,
+   "title": "Hokusai",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 671
+  },
+  {
+   "path": "homer.md",
+   "bytes": 50035,
+   "record_id": null,
+   "title": "Homer",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8005
+  },
+  {
+   "path": "honor_de_balzac.md",
+   "bytes": 3861,
+   "record_id": null,
+   "title": "Honor\u00e9 de Balzac",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 599
+  },
+  {
+   "path": "huayna_capac.md",
+   "bytes": 65475,
+   "record_id": null,
+   "title": "Huayna capac",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9938
+  },
+  {
+   "path": "hubble.md",
+   "bytes": 65949,
+   "record_id": null,
+   "title": "Hubble",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10280
+  },
+  {
+   "path": "hugo_grotius.md",
+   "bytes": 67584,
+   "record_id": null,
+   "title": "Hugo grotius",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10539
+  },
+  {
+   "path": "hypatia_of_alexandria.md",
+   "bytes": 71651,
+   "record_id": null,
+   "title": "Hypatia of alexandria",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10998
+  },
+  {
+   "path": "ibn_al_banna_al_marrakushi.md",
+   "bytes": 33829,
+   "record_id": null,
+   "title": "Ibn al banna al marrakushi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5004
+  },
+  {
+   "path": "ibn_al_haytham.md",
+   "bytes": 67680,
+   "record_id": null,
+   "title": "Ibn al haytham",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10239
+  },
+  {
+   "path": "ibn_al_jazzar.md",
+   "bytes": 3545,
+   "record_id": null,
+   "title": "Ibn al-Jazzar",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 531
+  },
+  {
+   "path": "ibn_al_nafis.md",
+   "bytes": 47102,
+   "record_id": null,
+   "title": "Ibn al nafis",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7345
+  },
+  {
+   "path": "ibn_arabi.md",
+   "bytes": 65090,
+   "record_id": null,
+   "title": "Ibn arabi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10701
+  },
+  {
+   "path": "ibn_battuta.md",
+   "bytes": 51772,
+   "record_id": null,
+   "title": "Ibn battuta",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8129
+  },
+  {
+   "path": "ibn_khaldun.md",
+   "bytes": 51189,
+   "record_id": null,
+   "title": "Ibn khaldun",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7904
+  },
+  {
+   "path": "ibn_muqla.md",
+   "bytes": 3598,
+   "record_id": null,
+   "title": "Ibn Muqla",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 559
+  },
+  {
+   "path": "ibn_rushd.md",
+   "bytes": 46872,
+   "record_id": null,
+   "title": "Ibn rushd",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7186
+  },
+  {
+   "path": "ibn_sina.md",
+   "bytes": 46467,
+   "record_id": null,
+   "title": "Ibn sina",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7252
+  },
+  {
+   "path": "ibn_zuhr.md",
+   "bytes": 32911,
+   "record_id": null,
+   "title": "Ibn zuhr",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5076
+  },
+  {
+   "path": "ida_b_wells.md",
+   "bytes": 3758,
+   "record_id": null,
+   "title": "Ida B. Wells",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 587
+  },
+  {
+   "path": "idris_alooma.md",
+   "bytes": 4017,
+   "record_id": null,
+   "title": "Idris Alooma",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 604
+  },
+  {
+   "path": "igor_sikorsky.md",
+   "bytes": 64462,
+   "record_id": null,
+   "title": "Igor sikorsky",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10012
+  },
+  {
+   "path": "igor_stravinsky.md",
+   "bytes": 39020,
+   "record_id": null,
+   "title": "Igor stravinsky",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5857
+  },
+  {
+   "path": "imhotep.md",
+   "bytes": 65528,
+   "record_id": null,
+   "title": "Imhotep",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9849
+  },
+  {
+   "path": "irene_joliot_curie.md",
+   "bytes": 67132,
+   "record_id": null,
+   "title": "Irene joliot curie",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10037
+  },
+  {
+   "path": "itzcoatl.md",
+   "bytes": 3889,
+   "record_id": null,
+   "title": "Itzcoatl",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 593
+  },
+  {
+   "path": "j_j_thomson.md",
+   "bytes": 42763,
+   "record_id": null,
+   "title": "J j thomson",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6725
+  },
+  {
+   "path": "jacques_cousteau.md",
+   "bytes": 63714,
+   "record_id": null,
+   "title": "Jacques cousteau",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9861
+  },
+  {
+   "path": "james_chadwick.md",
+   "bytes": 41866,
+   "record_id": null,
+   "title": "James chadwick",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6663
+  },
+  {
+   "path": "james_cook.md",
+   "bytes": 63557,
+   "record_id": null,
+   "title": "James cook",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9991
+  },
+  {
+   "path": "james_lind.md",
+   "bytes": 3348,
+   "record_id": null,
+   "title": "James Lind",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 531
+  },
+  {
+   "path": "james_madison.md",
+   "bytes": 34228,
+   "record_id": null,
+   "title": "James madison",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5014
+  },
+  {
+   "path": "james_watt.md",
+   "bytes": 64825,
+   "record_id": null,
+   "title": "James watt",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10175
+  },
+  {
+   "path": "jan_hus.md",
+   "bytes": 4150,
+   "record_id": null,
+   "title": "Jan Hus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 630
+  },
+  {
+   "path": "jan_van_eyck.md",
+   "bytes": 55523,
+   "record_id": null,
+   "title": "Jan van eyck",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8664
+  },
+  {
+   "path": "jane_austen.md",
+   "bytes": 64944,
+   "record_id": null,
+   "title": "Jane austen",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10406
+  },
+  {
+   "path": "jane_goodall.md",
+   "bytes": 65485,
+   "record_id": null,
+   "title": "Jane goodall",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9991
+  },
+  {
+   "path": "jang_yeong_sil.md",
+   "bytes": 4375,
+   "record_id": null,
+   "title": "Jang Yeong-sil",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 652
+  },
+  {
+   "path": "jayavarman_vii.md",
+   "bytes": 4189,
+   "record_id": null,
+   "title": "Jayavarman VII",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 640
+  },
+  {
+   "path": "jennifer_doudna.md",
+   "bytes": 71762,
+   "record_id": null,
+   "title": "Jennifer doudna",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10900
+  },
+  {
+   "path": "jeremy_bentham.md",
+   "bytes": 65590,
+   "record_id": null,
+   "title": "Jeremy bentham",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9825
+  },
+  {
+   "path": "jesus.md",
+   "bytes": 45424,
+   "record_id": null,
+   "title": "Jesus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7241
+  },
+  {
+   "path": "jia_xian.md",
+   "bytes": 5042,
+   "record_id": null,
+   "title": "Jia Xian",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 774
+  },
+  {
+   "path": "joan_of_arc.md",
+   "bytes": 63061,
+   "record_id": null,
+   "title": "Joan of arc",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10416
+  },
+  {
+   "path": "jocelyn_bell_burnell.md",
+   "bytes": 3530,
+   "record_id": null,
+   "title": "Jocelyn Bell Burnell",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 552
+  },
+  {
+   "path": "johann_sebastian_bach.md",
+   "bytes": 49650,
+   "record_id": null,
+   "title": "Johann sebastian bach",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7618
+  },
+  {
+   "path": "johannes_gutenberg.md",
+   "bytes": 64026,
+   "record_id": null,
+   "title": "Johannes gutenberg",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9981
+  },
+  {
+   "path": "john_calvin.md",
+   "bytes": 50743,
+   "record_id": null,
+   "title": "John calvin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7881
+  },
+  {
+   "path": "john_dewey.md",
+   "bytes": 63757,
+   "record_id": null,
+   "title": "John dewey",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9950
+  },
+  {
+   "path": "john_locke.md",
+   "bytes": 76110,
+   "record_id": null,
+   "title": "John locke",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 12031
+  },
+  {
+   "path": "john_logie_baird.md",
+   "bytes": 48906,
+   "record_id": null,
+   "title": "John logie baird",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7054
+  },
+  {
+   "path": "john_marshall.md",
+   "bytes": 33741,
+   "record_id": null,
+   "title": "John marshall",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5077
+  },
+  {
+   "path": "john_maynard_keynes.md",
+   "bytes": 45215,
+   "record_id": null,
+   "title": "John maynard keynes",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6950
+  },
+  {
+   "path": "john_milton.md",
+   "bytes": 3587,
+   "record_id": null,
+   "title": "John Milton",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 536
+  },
+  {
+   "path": "john_rawls.md",
+   "bytes": 3761,
+   "record_id": null,
+   "title": "John Rawls",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 569
+  },
+  {
+   "path": "john_stuart_mill.md",
+   "bytes": 62606,
+   "record_id": null,
+   "title": "John stuart mill",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9647
+  },
+  {
+   "path": "john_von_neumann.md",
+   "bytes": 48988,
+   "record_id": null,
+   "title": "John von neumann",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7392
+  },
+  {
+   "path": "jonas_salk.md",
+   "bytes": 64219,
+   "record_id": null,
+   "title": "Jonas salk",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9959
+  },
+  {
+   "path": "jose_de_san_martin.md",
+   "bytes": 62616,
+   "record_id": null,
+   "title": "Jose de san martin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9969
+  },
+  {
+   "path": "joseph_haydn.md",
+   "bytes": 40263,
+   "record_id": null,
+   "title": "Joseph haydn",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6150
+  },
+  {
+   "path": "joseph_louis_lagrange.md",
+   "bytes": 29170,
+   "record_id": null,
+   "title": "Joseph louis lagrange",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4330
+  },
+  {
+   "path": "joseph_priestley.md",
+   "bytes": 42065,
+   "record_id": null,
+   "title": "Joseph priestley",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6456
+  },
+  {
+   "path": "joseph_smith.md",
+   "bytes": 65097,
+   "record_id": null,
+   "title": "Joseph smith",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10074
+  },
+  {
+   "path": "justinian_i.md",
+   "bytes": 44560,
+   "record_id": null,
+   "title": "Justinian i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7111
+  },
+  {
+   "path": "kabir.md",
+   "bytes": 61344,
+   "record_id": null,
+   "title": "Kabir",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9885
+  },
+  {
+   "path": "kailash_satyarthi.md",
+   "bytes": 65379,
+   "record_id": null,
+   "title": "Kailash satyarthi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9940
+  },
+  {
+   "path": "kalidasa.md",
+   "bytes": 64389,
+   "record_id": null,
+   "title": "Kalidasa",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10107
+  },
+  {
+   "path": "karl_benz.md",
+   "bytes": 68723,
+   "record_id": null,
+   "title": "Karl benz",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10656
+  },
+  {
+   "path": "karl_landsteiner.md",
+   "bytes": 28472,
+   "record_id": null,
+   "title": "Karl landsteiner",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4490
+  },
+  {
+   "path": "karl_marx.md",
+   "bytes": 52207,
+   "record_id": null,
+   "title": "Karl marx",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8051
+  },
+  {
+   "path": "katherine_johnson.md",
+   "bytes": 49259,
+   "record_id": null,
+   "title": "Katherine johnson",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7429
+  },
+  {
+   "path": "kazi_nazrul_islam.md",
+   "bytes": 65891,
+   "record_id": null,
+   "title": "Kazi nazrul islam",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10967
+  },
+  {
+   "path": "kepler.md",
+   "bytes": 68002,
+   "record_id": null,
+   "title": "Kepler",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10898
+  },
+  {
+   "path": "king_david.md",
+   "bytes": 60479,
+   "record_id": null,
+   "title": "King david",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10064
+  },
+  {
+   "path": "kinich_janaab_pakal.md",
+   "bytes": 65948,
+   "record_id": null,
+   "title": "Kinich janaab pakal",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9897
+  },
+  {
+   "path": "kofi_annan.md",
+   "bytes": 3490,
+   "record_id": null,
+   "title": "Kofi Annan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 554
+  },
+  {
+   "path": "krishnadevaraya.md",
+   "bytes": 49351,
+   "record_id": null,
+   "title": "Krishnadevaraya",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7604
+  },
+  {
+   "path": "kurt_godel.md",
+   "bytes": 32829,
+   "record_id": null,
+   "title": "Kurt godel",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5038
+  },
+  {
+   "path": "lady_six_sky.md",
+   "bytes": 64605,
+   "record_id": null,
+   "title": "Lady six sky",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10314
+  },
+  {
+   "path": "laozi.md",
+   "bytes": 47466,
+   "record_id": null,
+   "title": "Laozi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7469
+  },
+  {
+   "path": "lavoisier.md",
+   "bytes": 65409,
+   "record_id": null,
+   "title": "Lavoisier",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10119
+  },
+  {
+   "path": "leonardo_da_vinci.md",
+   "bytes": 51128,
+   "record_id": null,
+   "title": "Leonardo da vinci",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7989
+  },
+  {
+   "path": "leonardo_fibonacci.md",
+   "bytes": 52835,
+   "record_id": null,
+   "title": "Leonardo fibonacci",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7921
+  },
+  {
+   "path": "leonidas_i.md",
+   "bytes": 43592,
+   "record_id": null,
+   "title": "Leonidas i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7114
+  },
+  {
+   "path": "li_bai.md",
+   "bytes": 61656,
+   "record_id": null,
+   "title": "Li bai",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10375
+  },
+  {
+   "path": "liliuokalani.md",
+   "bytes": 3465,
+   "record_id": null,
+   "title": "Lili\u02bbuokalani",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 522
+  },
+  {
+   "path": "linus_torvalds.md",
+   "bytes": 47669,
+   "record_id": null,
+   "title": "Linus torvalds",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7091
+  },
+  {
+   "path": "lise_meitner.md",
+   "bytes": 75503,
+   "record_id": null,
+   "title": "Lise meitner",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 11700
+  },
+  {
+   "path": "liu_hui.md",
+   "bytes": 61581,
+   "record_id": null,
+   "title": "Liu hui",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9684
+  },
+  {
+   "path": "louis_pasteur.md",
+   "bytes": 46984,
+   "record_id": null,
+   "title": "Louis pasteur",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7219
+  },
+  {
+   "path": "ludwig_van_beethoven.md",
+   "bytes": 51205,
+   "record_id": null,
+   "title": "Ludwig van beethoven",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8053
+  },
+  {
+   "path": "lycurgus_of_sparta.md",
+   "bytes": 52001,
+   "record_id": null,
+   "title": "Lycurgus of sparta",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7947
+  },
+  {
+   "path": "madhava_of_sangamagrama.md",
+   "bytes": 4402,
+   "record_id": null,
+   "title": "Madhava of Sangamagrama",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 646
+  },
+  {
+   "path": "mahavira.md",
+   "bytes": 49021,
+   "record_id": null,
+   "title": "Mahavira",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7649
+  },
+  {
+   "path": "malala_yousafzai.md",
+   "bytes": 53321,
+   "record_id": null,
+   "title": "Malala yousafzai",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8286
+  },
+  {
+   "path": "malthus.md",
+   "bytes": 62686,
+   "record_id": null,
+   "title": "Malthus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10006
+  },
+  {
+   "path": "mangburni.md",
+   "bytes": 4451,
+   "record_id": null,
+   "title": "Jalal al-Din Mangburni",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 708
+  },
+  {
+   "path": "mani.md",
+   "bytes": 5577,
+   "record_id": null,
+   "title": "Mani",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 843
+  },
+  {
+   "path": "mansa_musa.md",
+   "bytes": 45900,
+   "record_id": null,
+   "title": "Mansa musa",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7320
+  },
+  {
+   "path": "mao_zedong.md",
+   "bytes": 46311,
+   "record_id": null,
+   "title": "Mao zedong",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7197
+  },
+  {
+   "path": "marco_polo.md",
+   "bytes": 59569,
+   "record_id": null,
+   "title": "Marco polo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9728
+  },
+  {
+   "path": "marcus_aurelius.md",
+   "bytes": 35697,
+   "record_id": null,
+   "title": "Marcus aurelius",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5590
+  },
+  {
+   "path": "maria_gaetana_agnesi.md",
+   "bytes": 64045,
+   "record_id": null,
+   "title": "Maria gaetana agnesi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9965
+  },
+  {
+   "path": "maria_goeppert_mayer.md",
+   "bytes": 62153,
+   "record_id": null,
+   "title": "Maria goeppert mayer",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9685
+  },
+  {
+   "path": "maria_montessori.md",
+   "bytes": 66938,
+   "record_id": null,
+   "title": "Maria montessori",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10033
+  },
+  {
+   "path": "maria_theresa.md",
+   "bytes": 4296,
+   "record_id": null,
+   "title": "Maria Theresa",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 664
+  },
+  {
+   "path": "marie_curie.md",
+   "bytes": 45569,
+   "record_id": null,
+   "title": "Marie curie",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7151
+  },
+  {
+   "path": "marsilius_of_padua.md",
+   "bytes": 5262,
+   "record_id": null,
+   "title": "Marsilius of Padua",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 812
+  },
+  {
+   "path": "martin_luther.md",
+   "bytes": 51432,
+   "record_id": null,
+   "title": "Martin luther",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8060
+  },
+  {
+   "path": "martin_luther_king_jr.md",
+   "bytes": 45567,
+   "record_id": null,
+   "title": "Martin luther king jr",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7168
+  },
+  {
+   "path": "mary_anning.md",
+   "bytes": 50181,
+   "record_id": null,
+   "title": "Mary anning",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7436
+  },
+  {
+   "path": "mary_seacole.md",
+   "bytes": 3713,
+   "record_id": null,
+   "title": "Mary Seacole",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 575
+  },
+  {
+   "path": "mary_shelley.md",
+   "bytes": 3858,
+   "record_id": null,
+   "title": "Mary Shelley",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 597
+  },
+  {
+   "path": "mary_somerville.md",
+   "bytes": 3675,
+   "record_id": null,
+   "title": "Mary Somerville",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 573
+  },
+  {
+   "path": "mary_wollstonecraft.md",
+   "bytes": 53046,
+   "record_id": null,
+   "title": "Mary wollstonecraft",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8057
+  },
+  {
+   "path": "matsuo_basho.md",
+   "bytes": 61153,
+   "record_id": null,
+   "title": "Matsuo basho",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9986
+  },
+  {
+   "path": "max_horkheimer.md",
+   "bytes": 4103,
+   "record_id": null,
+   "title": "Max Horkheimer",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 596
+  },
+  {
+   "path": "max_weber.md",
+   "bytes": 65735,
+   "record_id": null,
+   "title": "Max weber",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9948
+  },
+  {
+   "path": "maxwell.md",
+   "bytes": 53631,
+   "record_id": null,
+   "title": "Maxwell",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8224
+  },
+  {
+   "path": "mazdak.md",
+   "bytes": 5170,
+   "record_id": null,
+   "title": "Mazdak",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 799
+  },
+  {
+   "path": "meghnad_saha.md",
+   "bytes": 3360,
+   "record_id": null,
+   "title": "Meghnad Saha",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 525
+  },
+  {
+   "path": "mehmed_ii.md",
+   "bytes": 65395,
+   "record_id": null,
+   "title": "Mehmed ii",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10461
+  },
+  {
+   "path": "mencius.md",
+   "bytes": 62765,
+   "record_id": null,
+   "title": "Mencius",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9926
+  },
+  {
+   "path": "mendel.md",
+   "bytes": 66273,
+   "record_id": null,
+   "title": "Mendel",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9853
+  },
+  {
+   "path": "mendeleev.md",
+   "bytes": 65976,
+   "record_id": null,
+   "title": "Mendeleev",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10035
+  },
+  {
+   "path": "menelik_ii.md",
+   "bytes": 3635,
+   "record_id": null,
+   "title": "Menelik II",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 545
+  },
+  {
+   "path": "metternich.md",
+   "bytes": 4852,
+   "record_id": null,
+   "title": "Klemens von Metternich",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 734
+  },
+  {
+   "path": "michel_foucault.md",
+   "bytes": 3853,
+   "record_id": null,
+   "title": "Michel Foucault",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 547
+  },
+  {
+   "path": "michelangelo.md",
+   "bytes": 51702,
+   "record_id": null,
+   "title": "Michelangelo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8137
+  },
+  {
+   "path": "milton_friedman.md",
+   "bytes": 65140,
+   "record_id": null,
+   "title": "Milton friedman",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9943
+  },
+  {
+   "path": "mirabai.md",
+   "bytes": 62157,
+   "record_id": null,
+   "title": "Mirabai",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9960
+  },
+  {
+   "path": "mithridates_vi.md",
+   "bytes": 3530,
+   "record_id": null,
+   "title": "Mithridates VI Eupator",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 542
+  },
+  {
+   "path": "moctezuma_i.md",
+   "bytes": 71513,
+   "record_id": null,
+   "title": "Moctezuma i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10810
+  },
+  {
+   "path": "moctezuma_ii.md",
+   "bytes": 62454,
+   "record_id": null,
+   "title": "Moctezuma ii",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9445
+  },
+  {
+   "path": "monet.md",
+   "bytes": 65979,
+   "record_id": null,
+   "title": "Monet",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10069
+  },
+  {
+   "path": "montesquieu.md",
+   "bytes": 59055,
+   "record_id": null,
+   "title": "Montesquieu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9470
+  },
+  {
+   "path": "moses.md",
+   "bytes": 50742,
+   "record_id": null,
+   "title": "Moses",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8132
+  },
+  {
+   "path": "mozi.md",
+   "bytes": 65489,
+   "record_id": null,
+   "title": "Mozi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10454
+  },
+  {
+   "path": "muhammad.md",
+   "bytes": 51846,
+   "record_id": null,
+   "title": "Muhammad",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8240
+  },
+  {
+   "path": "muhammad_yunus.md",
+   "bytes": 65043,
+   "record_id": null,
+   "title": "Muhammad yunus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9979
+  },
+  {
+   "path": "murasaki_shikibu.md",
+   "bytes": 49923,
+   "record_id": null,
+   "title": "Murasaki shikibu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7838
+  },
+  {
+   "path": "mustafa_kemal_ataturk.md",
+   "bytes": 65123,
+   "record_id": null,
+   "title": "Mustafa kemal ataturk",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9966
+  },
+  {
+   "path": "mutesa_i.md",
+   "bytes": 3671,
+   "record_id": null,
+   "title": "Mutesa I of Buganda",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 545
+  },
+  {
+   "path": "nabonidus.md",
+   "bytes": 3550,
+   "record_id": null,
+   "title": "Nabonidus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 564
+  },
+  {
+   "path": "nagarjuna.md",
+   "bytes": 68123,
+   "record_id": null,
+   "title": "Nagarjuna",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9931
+  },
+  {
+   "path": "nanny_of_the_maroons.md",
+   "bytes": 3643,
+   "record_id": null,
+   "title": "Nanny of the Maroons",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 553
+  },
+  {
+   "path": "napoleon.md",
+   "bytes": 45491,
+   "record_id": null,
+   "title": "Napoleon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7127
+  },
+  {
+   "path": "nasir_al_din_al_tusi.md",
+   "bytes": 32324,
+   "record_id": null,
+   "title": "Nasir al din al tusi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4789
+  },
+  {
+   "path": "nebuchadnezzar_ii.md",
+   "bytes": 43288,
+   "record_id": null,
+   "title": "Nebuchadnezzar ii",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6539
+  },
+  {
+   "path": "nelson_mandela.md",
+   "bytes": 47209,
+   "record_id": null,
+   "title": "Nelson mandela",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7231
+  },
+  {
+   "path": "nezahualcoyotl.md",
+   "bytes": 67020,
+   "record_id": null,
+   "title": "Nezahualcoyotl",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10298
+  },
+  {
+   "path": "nezahualpilli.md",
+   "bytes": 3714,
+   "record_id": null,
+   "title": "Nezahualcoyotl",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 536
+  },
+  {
+   "path": "nicole_oresme.md",
+   "bytes": 35067,
+   "record_id": null,
+   "title": "Nicole oresme",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5282
+  },
+  {
+   "path": "nikola_tesla.md",
+   "bytes": 52576,
+   "record_id": null,
+   "title": "Nikola tesla",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8007
+  },
+  {
+   "path": "nizam_al_mulk.md",
+   "bytes": 5132,
+   "record_id": null,
+   "title": "Nizam al-Mulk",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 797
+  },
+  {
+   "path": "noether.md",
+   "bytes": 62920,
+   "record_id": null,
+   "title": "Noether",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10010
+  },
+  {
+   "path": "norbert_wiener.md",
+   "bytes": 3882,
+   "record_id": null,
+   "title": "Norbert Wiener",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 578
+  },
+  {
+   "path": "norman_borlaug.md",
+   "bytes": 66615,
+   "record_id": null,
+   "title": "Norman borlaug",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10039
+  },
+  {
+   "path": "nzinga.md",
+   "bytes": 3663,
+   "record_id": null,
+   "title": "Nzinga of Ndongo and Matamba",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 553
+  },
+  {
+   "path": "oda_nobunaga.md",
+   "bytes": 3568,
+   "record_id": null,
+   "title": "Oda Nobunaga",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 517
+  },
+  {
+   "path": "olympe_de_gouges.md",
+   "bytes": 63494,
+   "record_id": null,
+   "title": "Olympe de gouges",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10289
+  },
+  {
+   "path": "omar_khayyam.md",
+   "bytes": 64770,
+   "record_id": null,
+   "title": "Omar khayyam",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9932
+  },
+  {
+   "path": "origen.md",
+   "bytes": 61886,
+   "record_id": null,
+   "title": "Origen",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9956
+  },
+  {
+   "path": "oswald_avery.md",
+   "bytes": 28893,
+   "record_id": null,
+   "title": "Oswald avery",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4463
+  },
+  {
+   "path": "ovid.md",
+   "bytes": 4041,
+   "record_id": null,
+   "title": "Ovid",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 647
+  },
+  {
+   "path": "ovonramwen.md",
+   "bytes": 3702,
+   "record_id": null,
+   "title": "Ovonramwen (Oba Obomwan)",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 573
+  },
+  {
+   "path": "pablo_picasso.md",
+   "bytes": 50455,
+   "record_id": null,
+   "title": "Pablo picasso",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8078
+  },
+  {
+   "path": "pachacamac.md",
+   "bytes": 3940,
+   "record_id": null,
+   "title": "Pachacamac",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 570
+  },
+  {
+   "path": "pachacuti.md",
+   "bytes": 62019,
+   "record_id": null,
+   "title": "Pachacuti",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9591
+  },
+  {
+   "path": "panini.md",
+   "bytes": 67063,
+   "record_id": null,
+   "title": "Panini",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10255
+  },
+  {
+   "path": "paracelsus.md",
+   "bytes": 31948,
+   "record_id": null,
+   "title": "Paracelsus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4957
+  },
+  {
+   "path": "parmenides.md",
+   "bytes": 45134,
+   "record_id": null,
+   "title": "Parmenides",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7025
+  },
+  {
+   "path": "patanjali.md",
+   "bytes": 67389,
+   "record_id": null,
+   "title": "Patanjali",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9960
+  },
+  {
+   "path": "paul_dirac.md",
+   "bytes": 41572,
+   "record_id": null,
+   "title": "Paul dirac",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6509
+  },
+  {
+   "path": "paul_ehrlich.md",
+   "bytes": 28270,
+   "record_id": null,
+   "title": "Paul ehrlich",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4388
+  },
+  {
+   "path": "paul_the_apostle.md",
+   "bytes": 50614,
+   "record_id": null,
+   "title": "Paul the apostle",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7940
+  },
+  {
+   "path": "paulo_freire.md",
+   "bytes": 62863,
+   "record_id": null,
+   "title": "Paulo freire",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10013
+  },
+  {
+   "path": "pericles.md",
+   "bytes": 61253,
+   "record_id": null,
+   "title": "Pericles",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9800
+  },
+  {
+   "path": "peter_abelard.md",
+   "bytes": 34513,
+   "record_id": null,
+   "title": "Peter abelard",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5391
+  },
+  {
+   "path": "peter_the_great.md",
+   "bytes": 45453,
+   "record_id": null,
+   "title": "Peter the great",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7169
+  },
+  {
+   "path": "philip_ii_of_macedon.md",
+   "bytes": 42099,
+   "record_id": null,
+   "title": "Philip ii of macedon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6658
+  },
+  {
+   "path": "pierre_bourdieu.md",
+   "bytes": 67785,
+   "record_id": null,
+   "title": "Pierre bourdieu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10574
+  },
+  {
+   "path": "pierre_de_fermat.md",
+   "bytes": 35014,
+   "record_id": null,
+   "title": "Pierre de fermat",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5477
+  },
+  {
+   "path": "pierre_simon_laplace.md",
+   "bytes": 33917,
+   "record_id": null,
+   "title": "Pierre simon laplace",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5078
+  },
+  {
+   "path": "piye.md",
+   "bytes": 58114,
+   "record_id": null,
+   "title": "Piye",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9733
+  },
+  {
+   "path": "planck.md",
+   "bytes": 65177,
+   "record_id": null,
+   "title": "Planck",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10002
+  },
+  {
+   "path": "plato.md",
+   "bytes": 50058,
+   "record_id": null,
+   "title": "Plato",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7799
+  },
+  {
+   "path": "plotinus.md",
+   "bytes": 63120,
+   "record_id": null,
+   "title": "Plotinus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9911
+  },
+  {
+   "path": "plutarch.md",
+   "bytes": 63596,
+   "record_id": null,
+   "title": "Plutarch",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9995
+  },
+  {
+   "path": "pocahontas.md",
+   "bytes": 62997,
+   "record_id": null,
+   "title": "Pocahontas",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9830
+  },
+  {
+   "path": "pontiac.md",
+   "bytes": 3933,
+   "record_id": null,
+   "title": "Pontiac",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 570
+  },
+  {
+   "path": "prithviraj_chauhan.md",
+   "bytes": 44635,
+   "record_id": null,
+   "title": "Prithviraj chauhan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7108
+  },
+  {
+   "path": "protagoras.md",
+   "bytes": 40269,
+   "record_id": null,
+   "title": "Protagoras",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6202
+  },
+  {
+   "path": "pyotr_ilyich_tchaikovsky.md",
+   "bytes": 43337,
+   "record_id": null,
+   "title": "Pyotr ilyich tchaikovsky",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6564
+  },
+  {
+   "path": "pythagoras.md",
+   "bytes": 68571,
+   "record_id": null,
+   "title": "Pythagoras",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10328
+  },
+  {
+   "path": "qin_shi_huang.md",
+   "bytes": 64345,
+   "record_id": null,
+   "title": "Qin shi huang",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10298
+  },
+  {
+   "path": "queen_amina_of_zazzau.md",
+   "bytes": 61751,
+   "record_id": null,
+   "title": "Queen amina of zazzau",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9907
+  },
+  {
+   "path": "qutb_al_din_al_shirazi.md",
+   "bytes": 33802,
+   "record_id": null,
+   "title": "Qutb al din al shirazi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5119
+  },
+  {
+   "path": "rachel_carson.md",
+   "bytes": 67438,
+   "record_id": null,
+   "title": "Rachel carson",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10639
+  },
+  {
+   "path": "raden_wijaya.md",
+   "bytes": 4173,
+   "record_id": null,
+   "title": "Raden Wijaya",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 633
+  },
+  {
+   "path": "raja_ram_mohan_roy.md",
+   "bytes": 67444,
+   "record_id": null,
+   "title": "Raja ram mohan roy",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10210
+  },
+  {
+   "path": "rajaraja_chola_i.md",
+   "bytes": 45983,
+   "record_id": null,
+   "title": "Rajaraja chola i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7300
+  },
+  {
+   "path": "rajendra_chola_i.md",
+   "bytes": 48442,
+   "record_id": null,
+   "title": "Rajendra chola i",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7698
+  },
+  {
+   "path": "ralph_bunche.md",
+   "bytes": 33264,
+   "record_id": null,
+   "title": "Ralph bunche",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5015
+  },
+  {
+   "path": "ramanuja.md",
+   "bytes": 67026,
+   "record_id": null,
+   "title": "Ramanuja",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9976
+  },
+  {
+   "path": "ramanujan.md",
+   "bytes": 60197,
+   "record_id": null,
+   "title": "Ramanujan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9241
+  },
+  {
+   "path": "ramesses_ii.md",
+   "bytes": 62734,
+   "record_id": null,
+   "title": "Ramesses ii",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10140
+  },
+  {
+   "path": "raphael.md",
+   "bytes": 53310,
+   "record_id": null,
+   "title": "Raphael",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8193
+  },
+  {
+   "path": "razia_sultan.md",
+   "bytes": 43910,
+   "record_id": null,
+   "title": "Razia sultan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7021
+  },
+  {
+   "path": "red_cloud.md",
+   "bytes": 3663,
+   "record_id": null,
+   "title": "Red Cloud",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 554
+  },
+  {
+   "path": "regiomontanus.md",
+   "bytes": 5485,
+   "record_id": null,
+   "title": "Regiomontanus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 801
+  },
+  {
+   "path": "rhazes.md",
+   "bytes": 3621,
+   "record_id": null,
+   "title": "Rhazes",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 555
+  },
+  {
+   "path": "richard_feynman.md",
+   "bytes": 42114,
+   "record_id": null,
+   "title": "Richard feynman",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6589
+  },
+  {
+   "path": "riemann.md",
+   "bytes": 65558,
+   "record_id": null,
+   "title": "Riemann",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10095
+  },
+  {
+   "path": "rita_levi_montalcini.md",
+   "bytes": 28099,
+   "record_id": null,
+   "title": "Rita levi montalcini",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4279
+  },
+  {
+   "path": "robert_boyle.md",
+   "bytes": 44356,
+   "record_id": null,
+   "title": "Robert boyle",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7013
+  },
+  {
+   "path": "robert_hooke.md",
+   "bytes": 42272,
+   "record_id": null,
+   "title": "Robert hooke",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6665
+  },
+  {
+   "path": "robert_koch.md",
+   "bytes": 48176,
+   "record_id": null,
+   "title": "Robert koch",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7427
+  },
+  {
+   "path": "rosa_luxemburg.md",
+   "bytes": 5012,
+   "record_id": null,
+   "title": "Rosa Luxemburg",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 722
+  },
+  {
+   "path": "rosalind_franklin.md",
+   "bytes": 47158,
+   "record_id": null,
+   "title": "Rosalind franklin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7242
+  },
+  {
+   "path": "rousseau.md",
+   "bytes": 63942,
+   "record_id": null,
+   "title": "Rousseau",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10041
+  },
+  {
+   "path": "rudaki.md",
+   "bytes": 4554,
+   "record_id": null,
+   "title": "Rudaki",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 746
+  },
+  {
+   "path": "rudolf_virchow.md",
+   "bytes": 3445,
+   "record_id": null,
+   "title": "Rudolf Virchow",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 526
+  },
+  {
+   "path": "rumi.md",
+   "bytes": 49815,
+   "record_id": null,
+   "title": "Rumi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7944
+  },
+  {
+   "path": "rutherford.md",
+   "bytes": 68594,
+   "record_id": null,
+   "title": "Rutherford",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10551
+  },
+  {
+   "path": "saadi_shirazi.md",
+   "bytes": 4823,
+   "record_id": null,
+   "title": "Saadi Shirazi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 774
+  },
+  {
+   "path": "saigo_takamori.md",
+   "bytes": 3777,
+   "record_id": null,
+   "title": "Saigo Takamori",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 577
+  },
+  {
+   "path": "saladin.md",
+   "bytes": 62298,
+   "record_id": null,
+   "title": "Saladin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9746
+  },
+  {
+   "path": "samori_ture.md",
+   "bytes": 3715,
+   "record_id": null,
+   "title": "Samori Tour\u00e9",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 565
+  },
+  {
+   "path": "samudragupta.md",
+   "bytes": 48272,
+   "record_id": null,
+   "title": "Samudragupta",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7495
+  },
+  {
+   "path": "samuel_morse.md",
+   "bytes": 65775,
+   "record_id": null,
+   "title": "Samuel morse",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10195
+  },
+  {
+   "path": "samuel_von_pufendorf.md",
+   "bytes": 56933,
+   "record_id": null,
+   "title": "Samuel von pufendorf",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8936
+  },
+  {
+   "path": "santiago_ramon_y_cajal.md",
+   "bytes": 69671,
+   "record_id": null,
+   "title": "Santiago ramon y cajal",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10515
+  },
+  {
+   "path": "sappho.md",
+   "bytes": 4601,
+   "record_id": null,
+   "title": "Sappho",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 730
+  },
+  {
+   "path": "sargon_of_akkad.md",
+   "bytes": 48180,
+   "record_id": null,
+   "title": "Sargon of akkad",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7583
+  },
+  {
+   "path": "satyendra_nath_bose.md",
+   "bytes": 3599,
+   "record_id": null,
+   "title": "Satyendra Nath Bose",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 542
+  },
+  {
+   "path": "schrodinger.md",
+   "bytes": 64487,
+   "record_id": null,
+   "title": "Schrodinger",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9920
+  },
+  {
+   "path": "scipio_africanus.md",
+   "bytes": 60191,
+   "record_id": null,
+   "title": "Scipio africanus",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9749
+  },
+  {
+   "path": "sei_shonagon.md",
+   "bytes": 61547,
+   "record_id": null,
+   "title": "Sei shonagon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9935
+  },
+  {
+   "path": "sejong_great.md",
+   "bytes": 3813,
+   "record_id": null,
+   "title": "Sejong the Great",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 556
+  },
+  {
+   "path": "semmelweis.md",
+   "bytes": 64060,
+   "record_id": null,
+   "title": "Semmelweis",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10081
+  },
+  {
+   "path": "senghor.md",
+   "bytes": 3502,
+   "record_id": null,
+   "title": "L\u00e9opold S\u00e9dar Senghor",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 515
+  },
+  {
+   "path": "sennacherib.md",
+   "bytes": 3799,
+   "record_id": null,
+   "title": "Sennacherib",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 572
+  },
+  {
+   "path": "shaka_zulu.md",
+   "bytes": 63172,
+   "record_id": null,
+   "title": "Shaka zulu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9878
+  },
+  {
+   "path": "shams_tabrizi.md",
+   "bytes": 62367,
+   "record_id": null,
+   "title": "Shams tabrizi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10075
+  },
+  {
+   "path": "shannon.md",
+   "bytes": 64701,
+   "record_id": null,
+   "title": "Shannon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9624
+  },
+  {
+   "path": "shapur_i.md",
+   "bytes": 3623,
+   "record_id": null,
+   "title": "Shapur I",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 557
+  },
+  {
+   "path": "shen_kuo.md",
+   "bytes": 5648,
+   "record_id": null,
+   "title": "Shen Kuo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 856
+  },
+  {
+   "path": "sigmund_freud.md",
+   "bytes": 65491,
+   "record_id": null,
+   "title": "Sigmund freud",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10004
+  },
+  {
+   "path": "sima_qian.md",
+   "bytes": 63501,
+   "record_id": null,
+   "title": "Sima qian",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10321
+  },
+  {
+   "path": "simon_bolivar.md",
+   "bytes": 46638,
+   "record_id": null,
+   "title": "Simon bolivar",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7291
+  },
+  {
+   "path": "simone_de_beauvoir.md",
+   "bytes": 3504,
+   "record_id": null,
+   "title": "Simone de Beauvoir",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 535
+  },
+  {
+   "path": "sir_issac_newton.md",
+   "bytes": 261788,
+   "record_id": null,
+   "title": "Sir issac newton",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 39973
+  },
+  {
+   "path": "sitting_bull.md",
+   "bytes": 63599,
+   "record_id": null,
+   "title": "Sitting bull",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10368
+  },
+  {
+   "path": "socrates.md",
+   "bytes": 63776,
+   "record_id": null,
+   "title": "Socrates",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9937
+  },
+  {
+   "path": "sofya_kovalevskaya.md",
+   "bytes": 64263,
+   "record_id": null,
+   "title": "Sofya kovalevskaya",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9920
+  },
+  {
+   "path": "sojourner_truth.md",
+   "bytes": 3543,
+   "record_id": null,
+   "title": "Sojourner Truth",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 535
+  },
+  {
+   "path": "solon.md",
+   "bytes": 55669,
+   "record_id": null,
+   "title": "Solon",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8612
+  },
+  {
+   "path": "sophie_germain.md",
+   "bytes": 65667,
+   "record_id": null,
+   "title": "Sophie germain",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10120
+  },
+  {
+   "path": "sophocles.md",
+   "bytes": 61900,
+   "record_id": null,
+   "title": "Sophocles",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10105
+  },
+  {
+   "path": "sor_juana.md",
+   "bytes": 3879,
+   "record_id": null,
+   "title": "Sor Juana In\u00e9s de la Cruz",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 604
+  },
+  {
+   "path": "steve_jobs.md",
+   "bytes": 51407,
+   "record_id": null,
+   "title": "Steve jobs",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8062
+  },
+  {
+   "path": "suleiman_the_magnificent.md",
+   "bytes": 45945,
+   "record_id": null,
+   "title": "Suleiman the magnificent",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7190
+  },
+  {
+   "path": "sulla.md",
+   "bytes": 4540,
+   "record_id": null,
+   "title": "Sulla",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 742
+  },
+  {
+   "path": "sun_tzu.md",
+   "bytes": 60216,
+   "record_id": null,
+   "title": "Sun tzu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9946
+  },
+  {
+   "path": "sundiata_keita.md",
+   "bytes": 62168,
+   "record_id": null,
+   "title": "Sundiata keita",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9883
+  },
+  {
+   "path": "sunni_ali.md",
+   "bytes": 66114,
+   "record_id": null,
+   "title": "Sunni ali",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10228
+  },
+  {
+   "path": "susan_b_anthony.md",
+   "bytes": 64940,
+   "record_id": null,
+   "title": "Susan b anthony",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9883
+  },
+  {
+   "path": "sushruta.md",
+   "bytes": 42494,
+   "record_id": null,
+   "title": "Sushruta",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6676
+  },
+  {
+   "path": "tagore.md",
+   "bytes": 51238,
+   "record_id": null,
+   "title": "Tagore",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7953
+  },
+  {
+   "path": "taharqa.md",
+   "bytes": 64470,
+   "record_id": null,
+   "title": "Taharqa",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10058
+  },
+  {
+   "path": "tecumseh.md",
+   "bytes": 64877,
+   "record_id": null,
+   "title": "Tecumseh",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10088
+  },
+  {
+   "path": "teresa_of_avila.md",
+   "bytes": 4028,
+   "record_id": null,
+   "title": "Teresa of \u00c1vila",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 611
+  },
+  {
+   "path": "theano_of_croton.md",
+   "bytes": 64982,
+   "record_id": null,
+   "title": "Theano of croton",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9958
+  },
+  {
+   "path": "theodor_adorno.md",
+   "bytes": 3678,
+   "record_id": null,
+   "title": "Theodor Adorno",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 566
+  },
+  {
+   "path": "theodora.md",
+   "bytes": 4595,
+   "record_id": null,
+   "title": "Theodora",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 724
+  },
+  {
+   "path": "thomas_aquinas.md",
+   "bytes": 52464,
+   "record_id": null,
+   "title": "Thomas aquinas",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8159
+  },
+  {
+   "path": "thomas_edison.md",
+   "bytes": 51706,
+   "record_id": null,
+   "title": "Thomas edison",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7954
+  },
+  {
+   "path": "thomas_hunt_morgan.md",
+   "bytes": 29011,
+   "record_id": null,
+   "title": "Thomas hunt morgan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4542
+  },
+  {
+   "path": "thomas_jefferson.md",
+   "bytes": 46645,
+   "record_id": null,
+   "title": "Thomas jefferson",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7131
+  },
+  {
+   "path": "thomas_paine.md",
+   "bytes": 65112,
+   "record_id": null,
+   "title": "Thomas paine",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10177
+  },
+  {
+   "path": "thomas_sankara.md",
+   "bytes": 67664,
+   "record_id": null,
+   "title": "Thomas sankara",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9942
+  },
+  {
+   "path": "thorstein_veblen.md",
+   "bytes": 3987,
+   "record_id": null,
+   "title": "Thorstein Veblen",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 585
+  },
+  {
+   "path": "tiglath_pileser_iii.md",
+   "bytes": 3821,
+   "record_id": null,
+   "title": "Tiglath-Pileser III",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 552
+  },
+  {
+   "path": "tim_berners_lee.md",
+   "bytes": 52171,
+   "record_id": null,
+   "title": "Tim berners lee",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7966
+  },
+  {
+   "path": "tlacaelel.md",
+   "bytes": 4147,
+   "record_id": null,
+   "title": "Tlacaelel",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 630
+  },
+  {
+   "path": "tokugawa_ieyasu.md",
+   "bytes": 66796,
+   "record_id": null,
+   "title": "Tokugawa ieyasu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10099
+  },
+  {
+   "path": "tolstoy.md",
+   "bytes": 65837,
+   "record_id": null,
+   "title": "Tolstoy",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10287
+  },
+  {
+   "path": "toni_morrison.md",
+   "bytes": 62829,
+   "record_id": null,
+   "title": "Toni morrison",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9736
+  },
+  {
+   "path": "torricelli.md",
+   "bytes": 3460,
+   "record_id": null,
+   "title": "Evangelista Torricelli",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 537
+  },
+  {
+   "path": "toussaint_louverture.md",
+   "bytes": 67030,
+   "record_id": null,
+   "title": "Toussaint louverture",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10160
+  },
+  {
+   "path": "toyotomi_hideyoshi.md",
+   "bytes": 3887,
+   "record_id": null,
+   "title": "Toyotomi Hideyoshi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 561
+  },
+  {
+   "path": "trajan.md",
+   "bytes": 44574,
+   "record_id": null,
+   "title": "Trajan",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7201
+  },
+  {
+   "path": "tribonian.md",
+   "bytes": 62014,
+   "record_id": null,
+   "title": "Tribonian",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9555
+  },
+  {
+   "path": "tu_youyou.md",
+   "bytes": 47036,
+   "record_id": null,
+   "title": "Tu youyou",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7229
+  },
+  {
+   "path": "tupac_amaru_ii.md",
+   "bytes": 4361,
+   "record_id": null,
+   "title": "T\u00fapac Amaru II",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 661
+  },
+  {
+   "path": "tycho_brahe.md",
+   "bytes": 48196,
+   "record_id": null,
+   "title": "Tycho brahe",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7425
+  },
+  {
+   "path": "ulugh_beg.md",
+   "bytes": 4490,
+   "record_id": null,
+   "title": "Ulugh Beg",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 702
+  },
+  {
+   "path": "ur_nammu.md",
+   "bytes": 41824,
+   "record_id": null,
+   "title": "Ur nammu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 6728
+  },
+  {
+   "path": "vaclav_havel.md",
+   "bytes": 65866,
+   "record_id": null,
+   "title": "Vaclav havel",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10017
+  },
+  {
+   "path": "vannevar_bush.md",
+   "bytes": 3606,
+   "record_id": null,
+   "title": "Vannevar Bush",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 550
+  },
+  {
+   "path": "vasco_da_gama.md",
+   "bytes": 62496,
+   "record_id": null,
+   "title": "Vasco da gama",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10093
+  },
+  {
+   "path": "vasubandhu.md",
+   "bytes": 4314,
+   "record_id": null,
+   "title": "Vasubandhu",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 607
+  },
+  {
+   "path": "vera_rubin.md",
+   "bytes": 62994,
+   "record_id": null,
+   "title": "Vera rubin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9699
+  },
+  {
+   "path": "vesalius.md",
+   "bytes": 63365,
+   "record_id": null,
+   "title": "Vesalius",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10153
+  },
+  {
+   "path": "victor_hugo.md",
+   "bytes": 3504,
+   "record_id": null,
+   "title": "Victor Hugo",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 544
+  },
+  {
+   "path": "vint_cerf.md",
+   "bytes": 64210,
+   "record_id": null,
+   "title": "Vint cerf",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10087
+  },
+  {
+   "path": "virgil.md",
+   "bytes": 48115,
+   "record_id": null,
+   "title": "Virgil",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8051
+  },
+  {
+   "path": "voltaire.md",
+   "bytes": 61899,
+   "record_id": null,
+   "title": "Voltaire",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9843
+  },
+  {
+   "path": "wang_yangming.md",
+   "bytes": 62593,
+   "record_id": null,
+   "title": "Wang yangming",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9728
+  },
+  {
+   "path": "wangari_maathai.md",
+   "bytes": 64787,
+   "record_id": null,
+   "title": "Wangari maathai",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9463
+  },
+  {
+   "path": "web_du_bois.md",
+   "bytes": 65154,
+   "record_id": null,
+   "title": "Web du bois",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10112
+  },
+  {
+   "path": "william_blackstone.md",
+   "bytes": 34369,
+   "record_id": null,
+   "title": "William blackstone",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5280
+  },
+  {
+   "path": "william_blake.md",
+   "bytes": 3926,
+   "record_id": null,
+   "title": "William Blake",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 598
+  },
+  {
+   "path": "william_gilbert.md",
+   "bytes": 3355,
+   "record_id": null,
+   "title": "William Gilbert",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 521
+  },
+  {
+   "path": "william_harvey.md",
+   "bytes": 62819,
+   "record_id": null,
+   "title": "William harvey",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9785
+  },
+  {
+   "path": "william_of_ockham.md",
+   "bytes": 32823,
+   "record_id": null,
+   "title": "William of ockham",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 5021
+  },
+  {
+   "path": "william_osler.md",
+   "bytes": 27169,
+   "record_id": null,
+   "title": "William osler",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 4264
+  },
+  {
+   "path": "william_rowan_hamilton.md",
+   "bytes": 3773,
+   "record_id": null,
+   "title": "William Rowan Hamilton",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 573
+  },
+  {
+   "path": "william_shakespeare.md",
+   "bytes": 50814,
+   "record_id": null,
+   "title": "William shakespeare",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7780
+  },
+  {
+   "path": "william_the_conqueror.md",
+   "bytes": 66275,
+   "record_id": null,
+   "title": "William the conqueror",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10617
+  },
+  {
+   "path": "winston_churchill.md",
+   "bytes": 46002,
+   "record_id": null,
+   "title": "Winston churchill",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7156
+  },
+  {
+   "path": "wolfgang_amadeus_mozart.md",
+   "bytes": 46710,
+   "record_id": null,
+   "title": "Wolfgang amadeus mozart",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7212
+  },
+  {
+   "path": "wright_brothers.md",
+   "bytes": 53706,
+   "record_id": null,
+   "title": "Wright brothers",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8185
+  },
+  {
+   "path": "xerxes_i.md",
+   "bytes": 3711,
+   "record_id": null,
+   "title": "Xerxes I",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 582
+  },
+  {
+   "path": "xuanzang.md",
+   "bytes": 55474,
+   "record_id": null,
+   "title": "Xuanzang",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 8246
+  },
+  {
+   "path": "xunzi.md",
+   "bytes": 61484,
+   "record_id": null,
+   "title": "Xunzi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 9903
+  },
+  {
+   "path": "yaa_asantewaa.md",
+   "bytes": 62095,
+   "record_id": null,
+   "title": "Yaa asantewaa",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10157
+  },
+  {
+   "path": "yi_sun_sin.md",
+   "bytes": 4676,
+   "record_id": null,
+   "title": "Yi Sun-sin",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 729
+  },
+  {
+   "path": "zeno_of_citium.md",
+   "bytes": 68271,
+   "record_id": null,
+   "title": "Zeno of citium",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10586
+  },
+  {
+   "path": "zenobia.md",
+   "bytes": 4755,
+   "record_id": null,
+   "title": "Zenobia",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 748
+  },
+  {
+   "path": "zhang_heng.md",
+   "bytes": 5778,
+   "record_id": null,
+   "title": "Zhang Heng",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 895
+  },
+  {
+   "path": "zheng_he.md",
+   "bytes": 50857,
+   "record_id": null,
+   "title": "Zheng he",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 7858
+  },
+  {
+   "path": "zhu_shijie.md",
+   "bytes": 4328,
+   "record_id": null,
+   "title": "Zhu Shijie",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 645
+  },
+  {
+   "path": "zhu_xi.md",
+   "bytes": 64245,
+   "record_id": null,
+   "title": "Zhu xi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10050
+  },
+  {
+   "path": "zhuangzi.md",
+   "bytes": 62889,
+   "record_id": null,
+   "title": "Zhuangzi",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10044
+  },
+  {
+   "path": "zoroaster.md",
+   "bytes": 63140,
+   "record_id": null,
+   "title": "Zoroaster",
+   "document_type": "document",
+   "corpus_id": "figures",
+   "word_count": 10048
+  }
+ ]
+}

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/alkaloids.md
 ---
 
 **Alkaloids** are nitrogen-containing, basic compounds found in ~20% of plant species — over 20,000 identified structures. They are synthesized primarily from amino acids (lysine, ornithine, phenylalanine, tyrosine, tryptophan) and serve diverse functions in defense against herbivores and pathogens, allelopathy, and—importantly for humans—many are potent pharmacological agents (morphine, quinine, atropine, vinblastine, caffeine). This document covers the major alkaloid classes, biosynthesis, and ecological functions.

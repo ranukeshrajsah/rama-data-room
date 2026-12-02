@@ -1,3 +1,10 @@
+---
+title: 03 Genetic Foundations
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/03_GENETIC_FOUNDATIONS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 03 Genetic Foundations
 
 Part II — Molecular foundations of heredity, genetic variation and mutation, recombination and inheritance, population genetics, quantitative genetics, coalescent theory.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [peptidoglycan, murein, NAM, NAG, DAP, Gram stain, outer membrane, LPS, lipoprotein, porin, Braun lipoprotein, capsule, S-layer, teichoic acid, mycolic acid, pseudomurein]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH019_BACTERIAL_CELL_ENVELOPE_PEPTIDOGLYCAN_OUTER_MEMBRANE_CAPSULE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Cell Envelope — Peptidoglycan, Outer Membrane, Capsule, and Surface Layers

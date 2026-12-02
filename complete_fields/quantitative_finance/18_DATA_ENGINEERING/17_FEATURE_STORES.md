@@ -1,3 +1,10 @@
+---
+title: "17 — Feature Stores"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/17_FEATURE_STORES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 17 — Feature Stores
 
 ## 17.1 What is a feature store?

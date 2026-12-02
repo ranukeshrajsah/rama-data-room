@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/polar_ocean_circulation_and_climate_regulation.md
 ---
 
 Polar ocean circulation—the movement of water in the Arctic and Antarctic oceans—plays critical roles in global climate regulation, ocean circulation, and marine ecosystem function. Polar oceans are characterized by sea ice, cold temperatures, and strong seasonality, and their circulation patterns influence global climate and marine ecosystems. This document describes polar ocean circulation, its effects on marine ecosystems, and its importance for climate regulation.

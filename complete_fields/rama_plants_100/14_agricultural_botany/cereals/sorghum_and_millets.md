@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/sorghum_and_millets.md
 ---
 
 This document covers **sorghum** (*Sorghum bicolor* (L.) Moench) and the major **millets** — small-seeded cereals of the Poaceae family that are important in semi-arid and tropical regions worldwide.

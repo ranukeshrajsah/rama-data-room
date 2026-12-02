@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-spec
 keywords: [species concept, biological species concept, phylogenetic species concept, species delimitation, cryptic species, ring species]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/06_SPECIATION_AND_ORIGIN_OF_SPECIES/20_species_concepts.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Species Concepts

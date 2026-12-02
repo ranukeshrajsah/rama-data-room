@@ -7,6 +7,10 @@ created: 2026-11-29
 last_updated: 2026-11-29
 keywords: [RAG, retrieval-augmented generation, enterprise AI, vector search]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/31_CASE_STUDIES_APPLICATIONS/rag_in_production.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Case Study — Retrieval-Augmented Generation in Production

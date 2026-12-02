@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_signaling/hormonal_signaling_overview.md
 ---
 
 **Plant hormones** — small molecules produced in one part of the plant and acting at a distance to regulate growth, development, and responses to the environment — are the primary long-distance signaling system in plants. Unlike animals, plants lack a nervous system; instead, they use a diverse array of hormones, peptides, and other signals to coordinate responses across tissues and over long distances. This document provides an overview of the major hormone classes and their signaling mechanisms; specific hormone pathways are covered in `07_plant_physiology/` and `09_plant_development_and_reproduction/`.

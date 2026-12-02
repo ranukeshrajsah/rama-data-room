@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/brackish_water_ecology_estuarine_and_coastal_transition_zones.md
 ---
 
 Brackish water is water with salinity intermediate between freshwater and seawater (typically 0.5–30 parts per thousand). Brackish waters occur in estuaries, coastal lagoons, mangrove creeks, and other transition zones where freshwater and saltwater mix. These environments are among the most dynamic and productive ecosystems on Earth, supporting diverse communities of organisms adapted to variable salinity. This document describes brackish water ecology, the organisms that live there, and the conservation challenges these ecosystems face.

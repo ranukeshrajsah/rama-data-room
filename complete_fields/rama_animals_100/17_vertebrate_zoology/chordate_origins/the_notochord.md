@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/the_notochord.md
 ---
 
 The notochord is a flexible, rod-like axial structure composed of large vacuolated cells surrounded by a collagenous sheath, found in the embryos of all chordates and retained in the adults of amphioxus and some agnathans and fish lineages. It is the defining chordate character and the developmental scaffold around which the vertebrate body plan is organized.

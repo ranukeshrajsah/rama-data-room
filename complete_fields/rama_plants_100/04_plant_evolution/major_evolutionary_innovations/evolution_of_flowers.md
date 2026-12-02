@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/major_evolutionary_innovations/evolution_of_flowers.md
 ---
 
 **Flowers** are the defining innovation of **angiosperms** (flowering plants) — the most diverse and ecologically dominant group of land plants. Flowers are specialized reproductive structures that attract pollinators, protect developing seeds, and facilitate fertilization. Their evolution was one of the most important events in plant evolution, enabling angiosperms to diversify rapidly and dominate terrestrial ecosystems. This document traces the structure, function, and evolutionary history of flowers.

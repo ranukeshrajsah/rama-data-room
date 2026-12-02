@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [zero-inflated Poisson, zero-inflated negative binomial, hurdle model, two-part model, excess zeros, truncated count, spatial count, recurrent event]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/14_CATEGORICAL_COUNT_DATA/CH056_ZERO_INFLATED_ADVANCED.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Zero-Inflated, Hurdle, and Advanced Count Models
 

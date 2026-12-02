@@ -15,6 +15,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/communication_social_reproductive/animal_sensory_systems_and_perception.md
 ---
 
 # Animal Symbiosis and Inter-Specific Interactions

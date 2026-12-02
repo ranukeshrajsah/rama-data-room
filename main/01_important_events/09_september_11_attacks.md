@@ -1,3 +1,11 @@
+---
+title: 09 september 11 attacks
+corpus_id: main
+corpus_path: main/01_important_events/09_september_11_attacks.md
+document_type: document
+last_reviewed: 2026-11-30
+the_september_11_attacks: THE DAY THAT CHANGED THE WORLD
+---
 ================================================================================
 THE SEPTEMBER 11 ATTACKS: THE DAY THAT CHANGED THE WORLD
 A Comprehensive Treatise on the Terrorist Attacks That Transformed American Policy

@@ -1,4 +1,4 @@
-\---
+---
 id: "14-13"
 title: "ASIC and Full-Custom Design: When FPGAs Aren't Enough"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["14-08", "14-09", "14-11", "15-06"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/13_asic_and_full_custom_design.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # ASIC and Full-Custom Design
 

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/inflorescence.md
 ---
 
 An **inflorescence** is a cluster of flowers arranged on a stem or axis — the flowering structure of a plant. Inflorescences range from simple (single flowers) to complex (compound clusters with multiple branching patterns). The arrangement of flowers within an inflorescence affects pollination, seed dispersal, and plant identification.

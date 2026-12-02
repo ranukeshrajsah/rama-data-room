@@ -1,3 +1,10 @@
+---
+title: "Universal Chemistry Knowledge Corpus — Shared Conventions"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/00_MASTER_CONTROL/CONVENTIONS.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Universal Chemistry Knowledge Corpus — Shared Conventions
 
 All agents MUST follow these conventions so outputs integrate cleanly.

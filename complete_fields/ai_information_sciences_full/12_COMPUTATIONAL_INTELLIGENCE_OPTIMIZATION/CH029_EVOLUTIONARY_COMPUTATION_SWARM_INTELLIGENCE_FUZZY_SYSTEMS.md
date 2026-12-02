@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div12-15
 keywords: [evolutionary computation, genetic algorithms, genetic programming, evolution strategies, differential evolution, particle swarm optimization, ant colony optimization, artificial bee colony, fuzzy sets, fuzzy inference, neuro-fuzzy]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/12_COMPUTATIONAL_INTELLIGENCE_OPTIMIZATION/CH029_EVOLUTIONARY_COMPUTATION_SWARM_INTELLIGENCE_FUZZY_SYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evolutionary Computation, Swarm Intelligence, and Fuzzy Systems

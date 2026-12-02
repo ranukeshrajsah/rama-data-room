@@ -1,3 +1,10 @@
+---
+title: Cyrus the great
+corpus_id: figures
+corpus_path: figures/cyrus_the_great.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  CYRUS THE GREAT, c. 600–530 BCE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

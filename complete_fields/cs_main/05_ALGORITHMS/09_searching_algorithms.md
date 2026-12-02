@@ -13,6 +13,10 @@ sources: [Cormen et al.; Sedgewick & Wayne]
 evidence_class: mathematically_proven
 related: [alg.sorting, alg.graph_traversal]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/09_searching_algorithms.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Searching Algorithms

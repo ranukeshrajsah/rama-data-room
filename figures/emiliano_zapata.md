@@ -1,3 +1,10 @@
+---
+title: Emiliano zapata
+corpus_id: figures
+corpus_path: figures/emiliano_zapata.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    EMILIANO ZAPATA
        A Comprehensive Biography of the Agrarian Revolution

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_signaling/electrical_signaling_in_plants.md
 ---
 
 **Electrical signaling** in plants — rapid changes in membrane potential and ion fluxes — provides a fast, long-distance communication system that operates in parallel with chemical signaling (hormones, peptides). Plant cells generate **action potentials** (APs) and **variation potentials** (VPs) in response to stimuli such as wounding, touch, and pathogen attack, propagating signals at speeds of centimeters to meters per second — much faster than chemical diffusion. Electrical signaling is best characterized in excitable plants (e.g., *Mimosa pudica*, *Venus flytrap*, *Dionaea muscipula*) but occurs in all plants to varying degrees.

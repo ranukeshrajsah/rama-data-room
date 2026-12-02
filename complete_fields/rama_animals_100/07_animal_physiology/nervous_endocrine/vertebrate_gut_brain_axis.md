@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/vertebrate_gut_brain_axis.md
 ---
 
 The **gut–brain axis** is the bidirectional communication system linking the gastrointestinal tract to the central nervous system. It integrates digestion, nutrient sensing, energy homeostasis, immune signaling, and behavior — the animal equivalent of a distributed metabolic control network. This document covers the anatomical and physiological basis of gut–brain communication, the hormones and neural pathways involved, and how gut signals shape feeding behavior, appetite, and energy balance across vertebrates.

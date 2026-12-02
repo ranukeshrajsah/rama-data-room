@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/marine_invertebrate_community_ecology_and_benthic_diversity.md
 ---
 
 Marine invertebrate community ecology—the study of communities of invertebrates in marine environments—is among the most diverse and important ecological topics on Earth. Marine invertebrates—insects, crustaceans, molluscs, echinoderms, and other invertebrates—are among the most diverse and important animals in marine ecosystems. This document describes marine invertebrate community ecology, the communities that exist in different marine habitats, and the conservation challenges they face.

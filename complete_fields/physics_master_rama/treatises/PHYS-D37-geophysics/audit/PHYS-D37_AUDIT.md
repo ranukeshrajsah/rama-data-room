@@ -1,3 +1,14 @@
+---
+title: "PHYS-D37 GEOPHYSICS — INDEPENDENT SCIENTIFIC AUDIT (second pass, authoritative)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/audit/PHYS-D37_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+date: "2026-11-25 · **Auditor:** independent audit pass per `standards/AUDIT_PROMPT.md` (all 20 investigation items) and `standards/STANDARDS_ADDENDUM.md` S4"
+scope: "`installments/PHYS-D37-Inst-01.md` … `Inst-17.md` + `PHYS-D37-ERRATA-01.md`, `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md` (148 entries), `00_metadata.json`."
+relationship_to_prior_audit: "this document **supersedes** `audit/PHYS-D37_AUDIT.md` dated 2026-11-24 (first pass). The first pass's structural findings (coverage, citation-key integrity, historical spot-checks, fixes E1–E6) were re-verified and remain valid; however, its worked-example \"re-derivation\" missed several genuine numerical errors, including one it explicitly marked verified (Ex. 6.G). This second pass independently recomputed **every** worked example in the corpus and web-verified all five \"(verify)\"-flagged bibl"
+method: "full structural read; 445 `###` subsections counted vs 440 TOC leaf topics; every `[D37-Bnn]` key extracted (131 unique keys cited, all ⊂ B01–B148 — zero out-of-range); all 30 worked examples re-derived numerically (Python/numpy); dimensional analysis on each; five flagged bibliography entries verified against publisher/Crossref records."
+---
 # PHYS-D37 GEOPHYSICS — INDEPENDENT SCIENTIFIC AUDIT (second pass, authoritative)
 
 **Date:** 2026-11-25 · **Auditor:** independent audit pass per `standards/AUDIT_PROMPT.md` (all 20 investigation items) and `standards/STANDARDS_ADDENDUM.md` S4

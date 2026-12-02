@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 evidence_type: review
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/population_evolutionary_genetics/molecular_evolution_and_phylogenetics.md
 ---
 
 # Molecular Evolution and Phylogenetics in Animals

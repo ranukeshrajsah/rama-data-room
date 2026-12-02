@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/cover_crops_and_green_manures.md
 ---
 
 **Cover crops** are plants grown primarily to protect and improve soil rather than for harvest. **Green manures** are cover crops that are incorporated into the soil to improve fertility, particularly through nitrogen fixation.

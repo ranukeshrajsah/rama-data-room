@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [plant pathology, bacterial plant disease, Xanthomonas, Pseudomonas syringae, Ralstonia solanacearum, plant immunity, PAMP-triggered immunity, effector-triggered immunity, systemic acquired resistance, hypersensitive response]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/18_AGRICULTURAL_PLANT_MICROBIOLOGY/CH093_bacterial_plant_diseases_and_plant_immunity.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 ![Antibody titer after vaccination + booster](assets/antibody_titer.png) <!-- asset:microbiology_full-antibody_titer.png -->

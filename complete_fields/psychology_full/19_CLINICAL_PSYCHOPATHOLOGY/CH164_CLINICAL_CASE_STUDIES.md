@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-164
 keywords: [case-studies, clinical-formulation, differential-diagnosis, treatment-planning, applied-psychology, clinical-decision-making]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH164_CLINICAL_CASE_STUDIES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical Case Studies and Applied Scenarios

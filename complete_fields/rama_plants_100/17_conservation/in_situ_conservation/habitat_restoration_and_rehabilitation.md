@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/in_situ_conservation/habitat_restoration_and_rehabilitation.md
 ---
 
 **Habitat restoration** is the process of assisting the recovery of degraded ecosystems toward a natural or historical state. **Rehabilitation** aims to restore ecosystem function even if the original state cannot be fully recovered. For plants, restoration involves reestablishing vegetation, soil processes, and ecological interactions — often a multi-decade process requiring adaptive management.

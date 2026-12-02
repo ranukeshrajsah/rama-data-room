@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-type-systems, pl-runtime-systems, comp-garbage-collection]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/10_memory_models_and_resource_management.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Memory Models and Resource Management: Ownership, Garbage Collection, and Manual Control

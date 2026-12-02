@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/taxonomic_databases/powo_wfo_ipni_overview.md
 ---
 
 Three databases form the backbone of global botanical nomenclature: **Plants of the World Online** (POWO, maintained by Kew), the **World Flora Online** (WFO), and the **International Plant Names Index** (IPNI). POWO and WFO provide accepted names and synonymies; IPNI provides the comprehensive index of all published names. Together they resolve the enormous synonymy of plant nomenclature and provide the authoritative backbone for this corpus. This document describes each database's scope, content, and relationship; see `gbif_and_occurrence_data.md`, `plant_trait_databases.md`, and `taxonomic_database_integration.md`.

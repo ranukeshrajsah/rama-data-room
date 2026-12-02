@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [survey weights, calibration, raking, nonresponse adjustment, domain estimation, Fay-Herriot, EBLUP, small area estimation]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/05_DESCRIPTIVE_DATA/CH020_COMPLEX_SURVEYS_SMALL_AREA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Complex Surveys and Small-Area Estimation
 

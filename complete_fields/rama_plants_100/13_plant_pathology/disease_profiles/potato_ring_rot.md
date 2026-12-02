@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Manzer & Genetelli 1970; De Boer et al. 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/potato_ring_rot.md
 ---
 
 **Ring rot** of potato (*Solanum tuberosum`) is caused by the bacterium *Clavibacter michiganensis` subsp. *sepedonicus`. It is a serious bacterial disease of potato, causing vascular wilt and tuber rot that can reduce yield and quality; it is a quarantine disease in many countries.

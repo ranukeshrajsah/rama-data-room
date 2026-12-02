@@ -8,6 +8,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Kenneth Arrow (1921–2017)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/arrow.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Kenneth Arrow (1921–2017)

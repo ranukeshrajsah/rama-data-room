@@ -1,3 +1,10 @@
+---
+title: "The GARCH Family: ARCH, GARCH, EGARCH, GJR-GARCH, APARCH, IGARCH, FIGARCH"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/03_GARCH_FAMILY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # The GARCH Family: ARCH, GARCH, EGARCH, GJR-GARCH, APARCH, IGARCH, FIGARCH
 
 ## 1. Introduction

@@ -1,11 +1,15 @@
 ---
+title: "Coastal and Marine Geology — Deep Treatise: Coastal Stratigraphy, Sequence Stratigraphy, Marine Cores, and Margin Evolution"
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/07_OCEANOGRAPHY/coastal/coastal_marine_geology_deep.md
+document_type: document
+last_reviewed: 2026-11-24
 id: OCEAN-GEO-002
-title: Coastal and Marine Geology — Deep Treatise: Coastal Stratigraphy, Sequence Stratigraphy, Marine Cores, and Margin Evolution
 authoring_agent: AG-W3P
 date: 2026-11-24
 status: first_pass
-status_note: Geological deep-dive companion to coastal_marine_geology.md; focuses on coastal stratigraphy, sequence stratigraphy, marine sediment cores, and geological timescales. Real coastal/marine science only; no fabricated citations.
-evidence_notes: Concepts and figures drawn from standard marine and coastal geology literature (sequence stratigraphy textbooks, IODP and IODP-related core descriptions, Quaternary sea-level literature, coastal sedimentology). Numerical values are order-of-magnitude accurate; verify against primary sources before formal publication.
+status_note: "Geological deep-dive companion to coastal_marine_geology.md; focuses on coastal stratigraphy, sequence stratigraphy, marine sediment cores, and geological timescales. Real coastal/marine science only; no fabricated citations."
+evidence_notes: "Concepts and figures drawn from standard marine and coastal geology literature (sequence stratigraphy textbooks, IODP and IODP-related core descriptions, Quaternary sea-level literature, coastal sedimentology). Numerical values are order-of-magnitude accurate; verify against primary sources before formal publication."
 ---
 
 > **See also:** [../geological/coastal_marine_geology.md](../geological/coastal_marine_geology.md) — the parent survey treatise this volume deepens; [coastal_oceanography.md](coastal_oceanography.md) — the oceanographic counterpart covering coastal dynamics, estuaries, and upwelling.

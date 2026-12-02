@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gena
 keywords: [mutation, genetic variation, mutation rates, mutational bias, deleterious mutations, mutation-selection balance, mutation accumulation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/03_GENETIC_FOUNDATIONS/05_genetic_variation_and_mutation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Genetic Variation and Mutation

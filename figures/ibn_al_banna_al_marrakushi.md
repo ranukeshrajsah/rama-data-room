@@ -1,3 +1,10 @@
+---
+title: Ibn al banna al marrakushi
+corpus_id: figures
+corpus_path: figures/ibn_al_banna_al_marrakushi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               IBN AL-BANNA AL-MARRAKUSHI
             A TREATISE ON THE LIFE, WORK, AND ENDURING

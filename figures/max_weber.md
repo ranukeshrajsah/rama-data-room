@@ -1,3 +1,10 @@
+---
+title: Max weber
+corpus_id: figures
+corpus_path: figures/max_weber.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                           MAX WEBER
               A Comprehensive Biographical and Intellectual Biography

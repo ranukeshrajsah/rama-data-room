@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [antimicrobial resistance, AMR, antibiotic resistance, resistance mechanisms, horizontal gene transfer, MDR, stewardship, surveillance, HAIs, One Health, global health]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/24_MICROBIAL_EPIDEMIOLOGY_PUBLIC_HEALTH/CH115_antimicrobial_resistance_and_public_health.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Antimicrobial Resistance and Public Health

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [high-dimensional inference, multiple testing, false discovery rate, FDR, FDP, debiased lasso, desparsified estimator, random matrix theory, sample covariance, Marchenko-Pastur, HD testing, model-X knockoffs]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/20_HIGH_DIMENSIONAL_MODERN/CH078_HIGH_DIMENSIONAL_INFERENCE_TESTING_RMT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # High-Dimensional Inference — Testing, False Discovery Control, Debiased Estimation, and Random Matrix Theory

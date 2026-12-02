@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [statistical software testing, unit testing, numerical verification, property-based testing, benchmarking, regression testing, statistical validation, software quality assurance]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/21_STATISTICAL_SOFTWARE/CH087_TESTING_VERIFICATION_BENCHMARKING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Testing, Verification, and Benchmarking Statistical Software — Unit Tests, Numerical Validation, and Performance Measurement

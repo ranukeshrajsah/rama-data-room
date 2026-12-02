@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/chromoplasts_and_leucoplasts.md
 ---
 
 **Chromoplasts** and **leucoplasts** are differentiated plastids that have lost photosynthetic capacity: chromoplasts accumulate carotenoid pigments and give fruits and flowers their yellow-to-red colors, while leucoplasts are colorless plastids specialized for storage (starch, oils, proteins) or other biosynthetic tasks. Both descend from chloroplasts or proplastids and exemplify the developmental plasticity of the plastid lineage — a capability inherited from their cyanobacterial ancestors. This document describes their structure, formation, and metabolic roles; the pigments themselves are covered in `12_plant_biochemistry/pigments/`.

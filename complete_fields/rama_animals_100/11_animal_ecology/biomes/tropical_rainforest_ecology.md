@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Richards 1952; Whitmore 1998; ter Steege et al. 2013; Laurance et al. 2011
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/tropical_rainforest_ecology.md
+document_type: document
 ---
 
 Tropical rainforests are Earth's most diverse ecosystems — warm, wet, and stable conditions supporting an estimated half or more of all terrestrial species on ~6-7% of land area. Rainforests have complex vertical structure, rapid nutrient cycling, and intricate species interactions. This document examines tropical rainforest ecology and its animal communities.

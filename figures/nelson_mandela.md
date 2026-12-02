@@ -1,3 +1,10 @@
+---
+title: Nelson mandela
+corpus_id: figures
+corpus_path: figures/nelson_mandela.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  NELSON MANDELA, 1918–2013 CE
      A TREATISE ON THE LIFE, REVOLUTION, AND ENDURING

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/synonym.md
 ---
 
 A **synonym** is a name that has been applied to a taxon but is no longer the correct name — it has been superseded by another name. Synonyms arise when taxa are reclassified, when names are found to be invalid, or when priority rules apply.

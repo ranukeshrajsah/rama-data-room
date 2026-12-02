@@ -1,3 +1,11 @@
+---
+title: Curation Workflow
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/CURATION_WORKFLOW.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Operational document; the pipeline by which content enters, matures, and retires."
+---
 # Curation Workflow
 
 **RQFI — Corpus Architecture**

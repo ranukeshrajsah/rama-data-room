@@ -1,3 +1,13 @@
+---
+title: "Case Study — Taper Tantrum (2013) and Swiss Franc Depeg (2015)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/09_TAPER_TANTRUM_2013_SWISS_FRANC_DEPEG_2015.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+periods: "May–June 2013; Jan 15, 2015"
+theme: "Central bank communication, forward guidance, currency pegs, and quant models of policy risk."
+---
 # Case Study — Taper Tantrum (2013) and Swiss Franc Depeg (2015)
 
 **Status:** Deep

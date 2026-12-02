@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-05", "se-11-06", "se-11-07", "se-11-02"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/09_domain_driven_design.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Domain-Driven Design

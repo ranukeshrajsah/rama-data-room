@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/european_flora_overview.md
 ---
 
 **Europe's flora** covers the European continent and Mediterranean Basin — ~12,000–15,000 vascular plant species (estimates vary), part of the Holarctic region. It is characterized by temperate forests, Mediterranean vegetation, boreal taiga, and alpine meadows, with high endemism in the Mediterranean Basin, Alps, and Pyrenees.

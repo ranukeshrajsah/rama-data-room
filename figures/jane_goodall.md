@@ -1,3 +1,10 @@
+---
+title: Jane goodall
+corpus_id: figures
+corpus_path: figures/jane_goodall.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      JANE GOODALL
           A Comprehensive Scientific Biography

@@ -13,6 +13,10 @@ sources: ["Jumper et al., 'Highly accurate protein structure prediction with Alp
 evidence_class: experimentally_demonstrated
 related: [rf-017, rf-018, rf-020]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-019_automated_discovery.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Automated Scientific Discovery and AI for Research

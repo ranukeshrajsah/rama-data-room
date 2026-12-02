@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [Bacteria, phylogeny, Pseudomonadota, Proteobacteria, Actinomycetota, Bacillota, Firmicutes, 16S rRNA, GTDB, LPSN, pangenome]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH016_BACTERIAL_PHYLOGENETIC_FRAMEWORK_MAJOR_PHYLA_PART1.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Phylogenetic Framework and Major Lineages I — Proteobacteria, Actinomycetota, and Bacillota

@@ -14,6 +14,10 @@ abstract: "Game theory essentials: strategic games, Nash equilibrium, dominant s
 keywords: [game theory, Nash equilibrium, dominant strategy, zero-sum, mechanism design, multi-agent systems, economics]
 sources: [Osborne "An Introduction to Game Theory", Myerson "Game Theory", Shoham & Leyton-Brown "Multiagent Systems"]
 related: [mf-optimization-convex, mf-stochastic-processes, mf-probability-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/11_game_theory.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Game Theory: Strategic Decision Making

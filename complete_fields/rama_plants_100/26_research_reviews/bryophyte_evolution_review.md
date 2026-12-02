@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/bryophyte_evolution_review.md
 ---
 
 Bryophytes — the three green-plant lineages traditionally grouped as mosses (Bryophyta, now Bryopsida in strict usage), liverworts (Marchantiophyta), and hornworts (Anthocerotophyta) — represent the earliest-diverging living land plants. They are paraphyletic in the strict sense: each lineage diverged sequentially from the lineage leading to vascular plants (tracheophytes), and together they retain many features reconstructed as ancestral for embryophytes. This review summarizes the phylogenetic position of bryophytes, the evolutionary sequence from aquatic charophyte algae to land plants, and the morphological innovations that accompanied each transition.

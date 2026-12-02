@@ -10,6 +10,7 @@ geographic_scope: global — temperate and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/juglandaceae.md
 ---
 
 **Juglandaceae** (the walnut family) is a family of roughly **50–60 species** in ~10–12 genera (POWO estimates; counts vary). Members are predominantly **woody trees or shrubs**, characterized by **alternate, pinnately compound leaves**, **unisexual flowers** (monoecious or dioecious), **inferior ovaries**, and **nuts** (often with husks). The family includes *Juglans* (walnuts), *Carya* (hickories), and *Pterocarya*.

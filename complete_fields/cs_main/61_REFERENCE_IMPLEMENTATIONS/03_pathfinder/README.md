@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["pathfinder.py", "tests/test_pathfinder.py"]
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/61_REFERENCE_IMPLEMENTATIONS/03_pathfinder/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # pathfinder — graph algorithm reference

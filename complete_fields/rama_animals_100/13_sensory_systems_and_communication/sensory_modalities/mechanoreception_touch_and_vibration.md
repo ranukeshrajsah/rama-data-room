@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lumpkin & Caterina 2007; Friedman & Nicolson 2005; Kwarta et al. 2012; Bleckmann 2007
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/mechanoreception_touch_and_vibration.md
+document_type: document
 ---
 
 Touch and mechanoreception — the sense of mechanical stimulation — is one of the most fundamental sensory modalities. It detects pressure, vibration, stretch, and texture through direct contact or proximity. This document covers the diversity of mechanosensory systems, their anatomy and physiology, and their ecological functions.

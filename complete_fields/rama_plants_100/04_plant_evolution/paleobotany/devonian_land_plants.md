@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/devonian_land_plants.md
 ---
 
 The **Devonian** (~419–359 million years ago) was a critical period in plant evolution — the "Age of Plants" when land plants diversified rapidly, evolved key innovations, and formed the first forests. This document summarizes the vegetation of the Devonian and its significance.

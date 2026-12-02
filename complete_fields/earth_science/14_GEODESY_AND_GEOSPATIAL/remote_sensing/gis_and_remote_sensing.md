@@ -4,6 +4,10 @@ authoring_agent: AG-16
 date: 2026-11-24
 kind: treatise
 department: 22 — Geodesy, Cartography & Geospatial Science
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/14_GEODESY_AND_GEOSPATIAL/remote_sensing/gis_and_remote_sensing.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # GIS and Remote Sensing

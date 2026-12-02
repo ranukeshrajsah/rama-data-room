@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/climate_change_vegetation_review.md
 ---
 
 Climate change is altering the conditions under which plants grow, reproduce, and interact — with consequences for vegetation composition, ecosystem function, biodiversity, and human well-being. This review synthesizes current understanding of climate change and vegetation: observed impacts, projected changes, mechanisms of plant response, and the genuine uncertainties that limit prediction.

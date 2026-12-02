@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-40
 keywords: [membrane composition, lipid diversity, membrane fluidity, membrane proteins, transport, ion channels, membrane potential, proton motive force, membrane permeability, membrane adaptation, membrane biogenesis, energy systems]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/040_microbial_membrane_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Microbial Membrane Biology

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["OWASP Top 10", "OWASP Cheat Sheet Series", "MDN Web Security", "RFC 6454 Origin", "W3C CSP specification"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/16_web_security.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Web Security

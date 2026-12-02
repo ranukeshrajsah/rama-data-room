@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/omics/proteomics.md
 ---
 
 Plant proteomics is the large-scale study of the proteome — all proteins present in a cell, tissue, or organism at a given time — using mass spectrometry (MS), protein separation, and bioinformatics. It complements genomics and transcriptomics by measuring the functional molecules themselves: protein abundance, post-translational modifications (PTMs), protein–protein interactions, and subcellular localization (Buchanan et al.; see `transcriptomics.md`, `multi_omics_integration.md`).

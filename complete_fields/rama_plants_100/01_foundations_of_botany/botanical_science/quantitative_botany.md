@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/botanical_science/quantitative_botany.md
 ---
 
 Quantitative botany is the application of mathematical, statistical, and computational methods to plant biology: measuring diversity, testing hypotheses, modeling processes, and extracting patterns from large datasets. It spans every branch of the discipline — species richness estimation in ecology, morphometric analysis in taxonomy, demographic modeling in conservation, and machine learning in image-based identification. This document covers the conceptual toolkit; specific applications are developed in the branch documents (`plant_ecology.md`, `plant_taxonomy.md`, `conservation_botany.md`).

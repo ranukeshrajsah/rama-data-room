@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/deceptive_pollination.md
 ---
 
 **Deceptive pollination** is a strategy in which plants attract pollinators without providing the expected reward — nectar, pollen, or other resources. Deceptive plants exploit pollinator sensory biases or mating behaviors to achieve pollination while saving the energetic cost of rewards. Deceptive pollination is found in diverse plant groups, especially orchids, and represents a remarkable example of plant-animal coevolution (see `pollination_overview.md`, `pollination_syndromes.md`, `floral_rewards.md`).

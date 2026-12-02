@@ -1,3 +1,12 @@
+---
+title: "Worked Examples — Portfolio Theory and Optimization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/04_PORTFOLIO_OPTIMIZATION_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Two-asset mean–variance optimization, efficient frontier, Black–Litterman intuition, risk parity, Kelly criterion, and volatility targeting."
+---
 # Worked Examples — Portfolio Theory and Optimization
 
 **Status:** Deep

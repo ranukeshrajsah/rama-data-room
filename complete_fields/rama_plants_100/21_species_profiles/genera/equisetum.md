@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/equisetum.md
 ---
 
 *Equisetum* L. is the horsetail genus of the family Equisetaceae, containing roughly 15–25 species of primitive vascular plants distributed worldwide. Horsetails are the sole living representatives of a once-diverse lineage of giant, tree-like plants that dominated Carboniferous forests.

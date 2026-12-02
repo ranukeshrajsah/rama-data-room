@@ -1,3 +1,10 @@
+---
+title: "01 — Real Business Cycle and New Keynesian Models of the Business Cycle"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/01_business_cycle_models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01 — Real Business Cycle and New Keynesian Models of the Business Cycle
 
 ## 1.1 What a Business Cycle Model Must Do

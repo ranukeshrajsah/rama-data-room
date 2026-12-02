@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/veterinary_science/veterinary_diagnostics_and_laboratory_medicine.md
 ---
 
 Diagnosis is the process of identifying disease in animals. It combines clinical examination, laboratory testing, imaging, and sometimes biopsy and necropsy. Accurate diagnosis is essential for appropriate treatment, prognosis, disease surveillance, and food safety. This document covers the principles and methods of veterinary diagnostics.

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/species_concepts/speciation.md
 ---
 
 Speciation is the process by which new species arise from existing ones. It is the engine of biological diversity: without speciation, there would be only one species. Understanding how speciation occurs — the mechanisms that drive it, the conditions that favor it, and the patterns it produces — is one of the central goals of evolutionary biology. This document reviews the major modes of speciation, the mechanisms that drive them, and the evidence for speciation in nature.

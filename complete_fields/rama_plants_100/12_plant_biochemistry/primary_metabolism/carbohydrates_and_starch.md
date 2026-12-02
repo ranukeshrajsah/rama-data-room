@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/primary_metabolism/carbohydrates_and_starch.md
 ---
 
 **Carbohydrates** are the most abundant organic compounds in plants — sugars (monosaccharides, disaccharides, oligosaccharides) and polysaccharides (starch, cellulose, hemicellulose, pectin). They serve as energy sources, structural components, signaling molecules, and storage reserves. **Starch** — a glucose polymer — is the primary storage carbohydrate in plants, accumulated in plastids as granules. This document covers the chemistry, biosynthesis, and metabolism of carbohydrates and starch; photosynthesis is detailed in `05_plant_cell_biology/cellular_metabolism/photosynthetic_metabolism.md`.

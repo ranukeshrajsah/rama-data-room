@@ -13,6 +13,10 @@ sources: ["Clarke, Grumberg, Peled — Model Checking", "Baier & Katoen — Prin
 evidence_class: mathematically_proven
 related: [fm-001, fm-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/03_model_checking.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Model Checking

@@ -1,3 +1,12 @@
+---
+title: "PHYS-D16 — ERRATA 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D16-special-relativity/installments/PHYS-D16-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Issued against:** Installments 01–09 (audit PHYS-D16_AUDIT.md)"
+protocol: "S4 — corrections are issued here as dated errata; installment prose is NOT silently rewritten. Readers should treat the corrections below as authoritative over the cited passages."
+---
 # PHYS-D16 — ERRATA 01
 
 **Date:** 2026-11-24 · **Issued against:** Installments 01–09 (audit PHYS-D16_AUDIT.md)

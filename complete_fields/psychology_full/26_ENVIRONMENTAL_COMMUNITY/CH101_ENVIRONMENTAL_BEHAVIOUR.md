@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-101
 keywords: [environmental-behavior, sustainability, pro-environmental-behavior, environmental-values, climate-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH101_ENVIRONMENTAL_BEHAVIOUR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Environmental Behaviour and Sustainability

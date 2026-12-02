@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/extracellular_matrix_and_cell_adhesion.md
 ---
 
 Animal cells do not float in isolation: they are embedded in and attached to an **extracellular matrix (ECM)** — a complex mixture of secreted proteins and polysaccharides that provides structural support, biochemical signaling, and a substrate for cell migration. The ECM is the defining feature distinguishing animal tissue organization from that of most other eukaryotes (plants have cell walls; fungi have walls; protists have varied coverings). Understanding the ECM requires understanding both its molecular composition and the adhesion systems that connect cells to it and to each other.

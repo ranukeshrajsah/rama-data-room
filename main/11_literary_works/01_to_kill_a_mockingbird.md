@@ -1,3 +1,11 @@
+---
+title: 01 to kill a mockingbird
+corpus_id: main
+corpus_path: main/11_literary_works/01_to_kill_a_mockingbird.md
+document_type: document
+last_reviewed: 2026-11-30
+to_kill_a_mockingbird: "RACE, MORALITY, AND THE LOSS OF INNOCENCE IN THE"
+---
 ================================================================================
 TO KILL A MOCKINGBIRD: RACE, MORALITY, AND THE LOSS OF INNOCENCE IN THE
 DEEP SOUTH

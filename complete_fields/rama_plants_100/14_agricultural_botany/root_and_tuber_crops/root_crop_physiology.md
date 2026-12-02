@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/root_and_tuber_crops/root_crop_physiology.md
 ---
 
 **Root crop physiology** is the study of the physiological processes that determine growth, development, and yield in crops that produce edible underground storage organs. Root crops include potatoes, sweet potatoes, cassava, yams, and taro.

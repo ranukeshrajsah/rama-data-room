@@ -1,3 +1,10 @@
+---
+title: Pyotr ilyich tchaikovsky
+corpus_id: figures
+corpus_path: figures/pyotr_ilyich_tchaikovsky.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
            PETER ILYICH TCHAIKOVSKY
              A Comprehensive Biography

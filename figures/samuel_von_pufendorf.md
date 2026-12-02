@@ -1,3 +1,10 @@
+---
+title: Samuel von pufendorf
+corpus_id: figures
+corpus_path: figures/samuel_von_pufendorf.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      SAMUEL VON PUFENDORF
         GERMAN JURIST, POLITICIAN, AND THEORIST

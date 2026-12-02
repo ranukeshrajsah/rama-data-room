@@ -1,3 +1,10 @@
+---
+title: 12 Animal Adaptations
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 12 Animal Adaptations
 
 This domain covers animal adaptations — heritable or plastic traits that improve fitness in particular environments or lifestyles. Documents here address adaptations to major habitat types (desert, polar, deep-sea, aquatic, high-altitude, arboreal, burrowing, aerial) and to ecological challenges (parasitism, venom and poison, camouflage and mimicry, extreme survival).

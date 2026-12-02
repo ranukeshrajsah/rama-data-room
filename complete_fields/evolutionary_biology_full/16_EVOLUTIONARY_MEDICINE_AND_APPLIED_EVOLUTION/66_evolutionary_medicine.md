@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-med
 keywords: [evolutionary medicine, mismatch hypothesis, pleiotropy, disease evolution, life history, trade-offs]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/16_EVOLUTIONARY_MEDICINE_AND_APPLIED_EVOLUTION/66_evolutionary_medicine.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Foundations of Evolutionary Medicine

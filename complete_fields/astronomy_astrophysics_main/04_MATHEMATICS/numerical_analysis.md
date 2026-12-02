@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [numerical analysis, numerical integration, root finding, linear algebra, FFT, N-body, hydrodynamics, computational astronomy, algorithms]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/numerical_analysis.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Numerical Analysis in Astronomy

@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Rosenzweig 1991; Morris 2003; Pulliam 1988; Fretwell & Lucas 1969
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/habitat_selection.md
+document_type: document
 ---
 
 Habitat selection is the process by which animals choose where to live — matching physiological needs, resource requirements, and environmental conditions to available habitats. Habitat selection determines distributions — which animals live where — and is shaped by fitness consequences. This document examines habitat selection in depth.

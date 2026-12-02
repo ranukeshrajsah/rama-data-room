@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/ocean_circulation_and_upwelling.md
 ---
 
 Ocean circulation is the physical engine that distributes heat, nutrients, and dissolved gases around the planet, and it therefore sets the template on which marine animal communities are arranged. Two circulation systems operate simultaneously: the **wind-driven surface circulation**, which moves the upper few hundred metres, and the **thermohaline (density-driven) deep circulation**, often called the global conveyor or meridional overturning circulation, which moves cold, dense water at depth. Both shape where animals can live, where they feed, and where they migrate.

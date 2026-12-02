@@ -1,3 +1,10 @@
+---
+title: "Jump-Diffusion and Exponential Lévy Models: Merton, Kou, and Applications"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/10_JUMP_DIFFUSION_MERTON.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Jump-Diffusion and Exponential Lévy Models: Merton, Kou, and Applications
 
 ## 1. Introduction

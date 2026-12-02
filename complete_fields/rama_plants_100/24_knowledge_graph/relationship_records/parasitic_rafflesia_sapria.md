@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Parasitic Plants: Rafflesia and Sapria
+title: "Relationship Records — Parasitic Plants: Rafflesia and Sapria"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/parasitic_rafflesia_sapria.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: parasitic_rafflesia_sapria
-document_type: dataset
 evidence_type: direct-experimental
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

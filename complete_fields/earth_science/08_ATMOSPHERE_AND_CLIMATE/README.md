@@ -1,3 +1,10 @@
+---
+title: 08_ATMOSPHERE_AND_CLIMATE
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/08_ATMOSPHERE_AND_CLIMATE/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # 08_ATMOSPHERE_AND_CLIMATE
 
 08 ATMOSPHERE AND CLIMATE — part of the Rama platform.

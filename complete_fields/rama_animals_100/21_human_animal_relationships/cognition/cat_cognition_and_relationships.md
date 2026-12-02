@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/cognition/cat_cognition_and_relationships.md
 ---
 
 Cats are the second most common companion animal after dogs. They have been domesticated for thousands of years but retain more of their wild behavior than dogs. Cat cognition and human-cat relationships are less studied than dog cognition but are increasingly recognized as important. This document covers cat cognition, their relationship with humans, and the factors influencing their behavior.

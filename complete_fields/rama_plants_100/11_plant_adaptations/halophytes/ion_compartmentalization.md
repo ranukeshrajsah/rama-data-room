@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Apse & Blumwald 2007; Munns & Tester 2008; Flowers & Colmer 2008; Blumwald & Mittler 2015
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/halophytes/ion_compartmentalization.md
 ---
 
 **Ion compartmentalization** is the process by which plant cells sequester toxic ions — primarily Na⁺ and Cl⁻ — into compartments where they cannot interfere with metabolism. In halophytes and salt-tolerant crops, this usually means pumping ions into the **vacuole**, but it can also involve sequestration in apoplastic spaces, cell walls, or specialized tissues.

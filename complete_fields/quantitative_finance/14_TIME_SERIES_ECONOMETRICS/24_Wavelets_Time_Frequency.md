@@ -1,3 +1,10 @@
+---
+title: 24. Wavelets and Time-Frequency Analysis for Financial Data
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/24_Wavelets_Time_Frequency.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 24. Wavelets and Time-Frequency Analysis for Financial Data
 
 ## 24.1 Why Time-Frequency Analysis?

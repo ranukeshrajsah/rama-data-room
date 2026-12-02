@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-20
 keywords: [viral mutation, genetic drift, reassortment, antigenic drift, antigenic shift, quasispecies, phylogenetics, molecular epidemiology, viral emergence, cross-species transmission, surveillance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/020_viral_genetics_and_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Viral Genetics and Evolution

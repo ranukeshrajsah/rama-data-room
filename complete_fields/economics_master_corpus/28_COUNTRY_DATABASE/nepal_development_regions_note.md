@@ -1,6 +1,10 @@
 ---
+title: "Nepal — Former Development Regions (pre-2015): Structural Note"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/28_COUNTRY_DATABASE/nepal_development_regions_note.md
+document_type: document
+last_reviewed: 2026-11-24
 domain_id: COUNTRY_REGION
-title: Nepal — Former Development Regions (pre-2015): Structural Note
 status: DRAFT COMPLETE
 agent: regional-economics-agent
 date: 2026-11-24

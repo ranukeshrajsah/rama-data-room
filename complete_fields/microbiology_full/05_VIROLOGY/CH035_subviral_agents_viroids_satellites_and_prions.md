@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [viroids, satellites, satellite RNA, satellite virus, virophage, prions, protein-only hypothesis, infectious proteins, subviral agents, classification]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/CH035_subviral_agents_viroids_satellites_and_prions.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Subviral Agents: Viroids, Satellite Nucleic Acids, and Prions — Infectious Entities Beyond the Virion

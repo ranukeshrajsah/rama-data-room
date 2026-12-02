@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/chaetognatha.md
 ---
 
 Chaetognaths (arrow worms) are marine, planktonic, unsegmented, pseudocoelomate animals, typically 2–120 mm long, that are major predators of zooplankton. They are among the most abundant animals in the world's oceans and are important members of pelagic food webs.

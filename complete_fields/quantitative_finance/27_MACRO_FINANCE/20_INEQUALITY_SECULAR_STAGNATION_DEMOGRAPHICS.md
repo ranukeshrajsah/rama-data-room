@@ -1,3 +1,10 @@
+---
+title: "27.20 Inequality, Secular Stagnation, and Demographic Transition in Macro-Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/20_INEQUALITY_SECULAR_STAGNATION_DEMOGRAPHICS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 27.20 Inequality, Secular Stagnation, and Demographic Transition in Macro-Finance
 
 ## 1. Introduction

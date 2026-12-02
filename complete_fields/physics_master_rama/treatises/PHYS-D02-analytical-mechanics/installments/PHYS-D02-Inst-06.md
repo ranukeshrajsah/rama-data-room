@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.5
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "3,594 (this installment, wc -w; cumulative ~29,227)"
+completion_status: "IN PROGRESS — Installment 6 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01; Part 4 toolkit; Part 5 §§5.1–5.7 (Inst-04–05)"
+primary_subjects: "Action–angle variables, Liouville–Arnold theorem, equation catalog, theoretical frameworks (Lagrangian/Hamiltonian/Routhian)"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D49"
+mathematical_requirements: "Torus topology (introductory), action integrals over cycles, canonical perturbation awareness"
+experimental_requirements: None assumed
+primary_sources: "Liouville (1849/1855); Jacobi (1866); Hamilton (1833–35); Arnold; Lagrange (1788); Routh (1860–77)"
+known_limitations: "Installments 7+ pending; Part 5 now complete; Parts 6–15 incomplete"
+next_installment: "PHYS-D02-Inst-07.md (Part 6 §§6.4–6.8 + Part 7 opening)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

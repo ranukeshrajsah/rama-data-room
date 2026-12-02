@@ -1,3 +1,11 @@
+---
+title: "14 — Parallel and High-Performance Computing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/14_PARALLEL_COMPUTING.md
+document_type: document
+last_reviewed: 2026-11-30
+amdahl_s_law: "speedup $S = 1/(f + (1-f)/p)$ where $f$ is the serial fraction and $p$ is the number of processors. For $f = 0.1$ and $p = 100$, max speedup is 10x — the serial 10% dominates. **Gustafson's law** (for scaled problems): speedup $S = p - f(p-1)$ — if the problem size grows with $p$, near-linear speedup is achievable. Most finance workloads (MC paths, portfolio positions) scale with problem size — Gustafson applies."
+---
 # 14 — Parallel and High-Performance Computing
 
 ## 14.1 Why parallel computing matters in finance

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/mass_extinctions.md
 ---
 
 Mass extinctions are events in which a large proportion of Earth's species — typically more than 75% of marine genera — disappear in a geologically short interval. They are among the most consequential events in the history of life, reshaping ecosystems, driving evolutionary innovations, and determining which lineages survive to the present. Animals have experienced at least five major mass extinctions since the Cambrian, plus several smaller extinction events. This document reviews the major mass extinctions, their causes, and their consequences for animal evolution.

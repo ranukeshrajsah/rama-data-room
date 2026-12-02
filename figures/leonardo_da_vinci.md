@@ -1,3 +1,10 @@
+---
+title: Leonardo da vinci
+corpus_id: figures
+corpus_path: figures/leonardo_da_vinci.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    LEONARDO DA VINCI, 1452–1519 CE
      A TREATISE ON THE LIFE, INNOVATION, AND ENDURING

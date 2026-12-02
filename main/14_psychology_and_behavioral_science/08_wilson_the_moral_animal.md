@@ -1,3 +1,11 @@
+---
+title: 08 wilson the moral animal
+corpus_id: main
+corpus_path: main/14_psychology_and_behavioral_science/08_wilson_the_moral_animal.md
+document_type: document
+last_reviewed: 2026-11-30
+the_moral_animal: THE NEW SCIENCE OF EVOLUTIONARY PSYCHOLOGY
+---
 ================================================================================
 THE MORAL ANIMAL: THE NEW SCIENCE OF EVOLUTIONARY PSYCHOLOGY
 A Treatise on David Sloan Wilson's Synthesis of Sociobiology,

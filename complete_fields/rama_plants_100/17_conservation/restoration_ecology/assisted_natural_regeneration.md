@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/restoration_ecology/assisted_natural_regeneration.md
 ---
 
 **Assisted Natural Regeneration (ANR)** is a restoration approach that combines natural regeneration with targeted interventions to accelerate recovery. It is particularly effective in tropical forest restoration, where natural seed sources may remain but require assistance to recolonize degraded sites.

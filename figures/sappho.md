@@ -1,3 +1,10 @@
+---
+title: Sappho
+corpus_id: figures
+corpus_path: figures/sappho.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Sappho
 
 Sappho (c. 630–c. 570 BCE) was an ancient Greek lyric poet from the island of Lesbos, generally regarded as the greatest lyric poet of antiquity and one of the most important poets of the Greek literary tradition. Though only fragments of her work survive, she exerted an enormous influence on the development of lyric poetry and remains a central figure in discussions of gender, desire, and literary authority in the ancient world.

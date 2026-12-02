@@ -1,3 +1,11 @@
+---
+title: "Cross-Reference Index — Concept to Division"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/CROSS_REFERENCE_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+purpose: "answer \"where does the corpus cover concept X?\" without a full-text search. Each row maps a concept cluster to its *primary* division and *secondary* locations. Update whenever a file introduces a concept that lives outside its home division."
+---
 # Cross-Reference Index — Concept to Division
 
 **RQFI Corpus — Master Index Supplement**

@@ -6,6 +6,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: macroeconomics specialist
 date: 2026-11-24
+title: "Robert Lucas Jr. (1937–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/lucas.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Robert Lucas Jr. (1937–present)

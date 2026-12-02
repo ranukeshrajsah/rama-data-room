@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Trading, Microstructure, and Execution Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/06_TRADING_MICROSTRUCTURE_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Market microstructure models, optimal execution, market making, statistical arbitrage, and systematic strategy models."
+---
 # Equations and Models Registry — Trading, Microstructure, and Execution Models
 
 **Status:** Deep

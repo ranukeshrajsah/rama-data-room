@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Jones et al. 1994; Jones et al. 1997; Wright et al. 2002; Hastings et al. 2007
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/ecosystem_ecology/ecosystem_engineers.md
+document_type: document
 ---
 
 Ecosystem engineers are species that modify, maintain, or create habitats — affecting the availability of resources for other species. Beavers build dams, earthworms mix soil, corals build reefs, and gophers create burrows. Engineers can have effects disproportionate to their abundance. This document examines ecosystem engineers and their ecological significance.

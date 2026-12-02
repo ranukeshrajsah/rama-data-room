@@ -5,6 +5,10 @@ department: Monetary Economics
 status: DRAFT COMPLETE
 agent: agent-monetary-finance
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/09_MONETARY_ECONOMICS/85_cryptocurrency-stablecoins-defi.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 85. Cryptocurrency, Stablecoins, and DeFi

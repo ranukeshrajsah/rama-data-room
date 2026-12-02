@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 39 — CHEMICAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D39-chemical-physics/installments/PHYS-D39-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D39
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 39
+domain_title: Chemical Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000"
+actual_word_count: "6,511 (this installment; measured by wc -w 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 12 of 13 planned"
+academic_level: "Postgraduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics (D20), molecular physics (D19), statistical mechanics (D07), classical and analytical mechanics (D01–D02), thermodynamics (D06)"
+primary_subjects: "Reaction dynamics, spectroscopy, statistical mechanics of reactions, solvation dynamics, catalysis physics, atmospheric chemistry physics, combustion physics"
+related_domains: "PHYS-D07, PHYS-D19, PHYS-D20, PHYS-D21, PHYS-D26–D28, PHYS-D36–D38, PHYS-D40, PHYS-D42–D44, PHYS-D49–D50"
+mathematical_requirements: "Quantum dynamics, scattering theory, Fokker–Planck/Langevin stochastic theory, partition functions, group theory, nonlinear dynamics"
+experimental_requirements: "None assumed; instruments documented in Part 8"
+primary_sources: "All primary sources cited throughout Parts 1–10"
+secondary_sources: "All secondary sources cited throughout Parts 1–10"
+known_limitations: "Installment 13 pending; Parts 11–13 complete, Parts 14–15 pending"
+next_installment: "PHYS-D39-Inst-13.md (Parts 14–15: Critical Scientific Synthesis; Research Bibliography & Source Archive)"
+---
 # PHYSICS DOMAIN 39 — CHEMICAL PHYSICS
 
 ```

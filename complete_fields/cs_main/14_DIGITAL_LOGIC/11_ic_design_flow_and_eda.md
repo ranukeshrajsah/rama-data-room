@@ -1,4 +1,4 @@
-\---
+---
 id: "14-11"
 title: "IC Design Flow and EDA Tools: From Specification to Silicon"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["14-08", "14-09", "14-12"]
 status: "IN PROGRESS"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/11_ic_design_flow_and_eda.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # IC Design Flow and EDA Tools
 

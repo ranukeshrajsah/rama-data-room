@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 17 — GENERAL RELATIVITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/installments/PHYS-D17-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D17
+department: "IV — Modern Physics and Relativity"
+domain_number: 17
+domain_title: General Relativity
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "7,202 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 4 of 9 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Differentiable manifolds, tensors, affine connections, Riemann/Lorentzian geometry (Parts 2–4 through §4.8); Special relativity (PHYS-D16); classical mechanics and field theory"
+primary_subjects: "Newtonian limit, exact-solution techniques, numerical methods, equivalence principle, geodesic motion, Einstein field equations, energy–momentum tensor, Bianchi identity"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D16, PHYS-D35, PHYS-D42, PHYS-D46, PHYS-D48"
+mathematical_requirements: "Tensor calculus, variational principles, perturbation theory, ODE/BVP numerical methods"
+experimental_requirements: None assumed
+primary_sources: "Einstein 1907/1915/1916/1917; Schwarzschild 1916; Hilbert 1915; Weyl 1918; Bianchi (Ricci identity); Noether 1918"
+secondary_sources: "MTW; Wald; Carroll; Weinberg; Landau–Lifshitz; Straumann; Hawking–Ellis; Stephani et al.; Poisson–Will; Will"
+known_limitations: "Installments 5–9 pending; Parts 5–15 incomplete; Part 4 complete through §4.8; Part 5 opened through §5.5"
+next_installment: "PHYS-D17-Inst-05.md (Part 5 §5.6–5.8; Part 6 §6.1–6.x per TOC_AND_ALLOCATION.md)"
+---
 # PHYSICS DOMAIN 17 — GENERAL RELATIVITY
 
 ```

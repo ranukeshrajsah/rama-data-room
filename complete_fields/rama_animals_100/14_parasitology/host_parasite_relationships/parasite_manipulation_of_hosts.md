@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/host_parasite_relationships/parasite_manipulation_of_hosts.md
 ---
 
 Some parasites alter the behaviour of their hosts in ways that increase the probability of transmission to the next host. This phenomenon—sometimes called the "extended phenotype" because the parasite's genes influence traits expressed in the host—is one of the most striking examples of natural selection shaping behaviour. Evidence ranges from well-documented experimental cases to suggestive field observations. This document summarizes major examples, proposed mechanisms, and the ongoing debate about the extent and adaptive significance of host manipulation.

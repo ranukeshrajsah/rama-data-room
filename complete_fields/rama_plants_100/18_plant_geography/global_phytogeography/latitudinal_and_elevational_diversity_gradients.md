@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/latitudinal_and_elevational_diversity_gradients.md
 ---
 
 **Diversity gradients** are systematic changes in species richness across space. The two most studied are the **latitudinal diversity gradient** (richness declining from equator to poles) and its elevational analogue (richness declining with altitude on mountains). Together they account for most of the global variation in plant species richness and are central questions in macroecology.

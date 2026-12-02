@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-138
 keywords: [culture-mental-health, cultural-formulation, culture-bound-syndromes, explanatory-models, idioms-of-distress, globalization-mental-health, stigma]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH138_CULTURE_MENTAL_HEALTH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Culture and Mental Health

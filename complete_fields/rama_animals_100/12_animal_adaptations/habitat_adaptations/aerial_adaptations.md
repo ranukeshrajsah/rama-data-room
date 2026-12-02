@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Norberg 1990; Pennycuick 2008; Alexander 2002; Dvorak & Wipff 2010
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/aerial_adaptations.md
+document_type: document
 ---
 
 Aerial adaptations enable animals to fly — birds, bats, insects, and some gliding mammals and reptiles. Flight requires specialized morphology, physiology, and behaviour — lightweight bodies, wings, efficient metabolism, and navigational abilities. This document examines aerial adaptations and their mechanisms.

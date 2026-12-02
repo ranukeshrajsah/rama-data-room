@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/phytochrome.md
 ---
 
 **Phytochrome** is a photoreceptor protein that senses red and far-red light — it exists in two interconvertible forms: Pr (inactive, absorbs red light) and Pfr (active, absorbs far-red light). Phytochrome controls photomorphogenesis, photoperiodism, and shade avoidance in plants.

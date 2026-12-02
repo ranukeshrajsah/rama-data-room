@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Raven et al. 2013; Graham et al. 2006 (Plant Development); Floyd 2002
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/embryogenesis/cotyledons_and_embryo_types.md
 ---
 
 **Cotyledons** are the first leaves of the embryo, also called **seed leaves**. They are not true leaves — they develop during embryogenesis, have a different gene expression program, and serve specialized functions in seed germination and early seedling growth. The number and type of cotyledons define the major seed-plant groups: **dicotyledons** (two cotyledons) and **monocotyledons** (one cotyledon), with gymnosperms typically having multiple cotyledons. The cotyledon number is one of the oldest and most fundamental divisions in plant taxonomy.

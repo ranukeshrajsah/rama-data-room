@@ -1,3 +1,11 @@
+---
+title: 04 the fog of war
+corpus_id: main
+corpus_path: main/05_documentaries/04_the_fog_of_war.md
+document_type: document
+last_reviewed: 2026-11-30
+the_fog_of_war: ELEVEN LESSONS FROM THE LIFE OF ROBERT S. MCNAMARA
+---
 ================================================================================
 THE FOG OF WAR: ELEVEN LESSONS FROM THE LIFE OF ROBERT S. MCNAMARA
 A Comprehensive Treatise on the 2003 Documentary

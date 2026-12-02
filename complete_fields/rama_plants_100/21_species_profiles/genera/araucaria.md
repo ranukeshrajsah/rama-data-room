@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/araucaria.md
 ---
 
 *Araucaria* Juss. is a genus of coniferous trees in the family Araucariaceae, containing roughly 19 species distributed in the Southern Hemisphere and parts of the Northern Hemisphere. Araucarias are large, distinctive conifers with spiral, often prickly leaves and are important components of Southern Hemisphere forests.

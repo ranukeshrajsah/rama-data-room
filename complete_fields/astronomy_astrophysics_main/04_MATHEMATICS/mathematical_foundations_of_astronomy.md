@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [astronomical mathematics, Euclidean geometry, spherical astronomy, coordinate systems, celestial sphere, spherical trigonometry, vectors, mathematics history]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/mathematical_foundations_of_astronomy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Mathematical Foundations of Astronomy

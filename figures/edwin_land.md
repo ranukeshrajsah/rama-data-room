@@ -1,3 +1,10 @@
+---
+title: Edwin land
+corpus_id: figures
+corpus_path: figures/edwin_land.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        EDWIN LAND
      A Comprehensive Biographical and Historical Study

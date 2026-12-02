@@ -10,6 +10,7 @@ geographic_scope: global — arid and semiarid regions including deserts and sea
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lambers et al. 2014; Evert & Bar, Plant Anatomy; Nobel 2009
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/desert_plants/desert_plant_adaptations.md
 ---
 
 Desert plant adaptations are a coordinated suite of traits that reduce water loss, increase water acquisition, or allow plants to escape unfavorable periods as seeds or bulbs. A **desert** here is defined ecologically as a region where potential evapotranspiration greatly exceeds precipitation; plants in **seasonally dry tropical regions** share many traits and are discussed alongside true deserts.

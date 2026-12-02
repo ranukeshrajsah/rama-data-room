@@ -1,3 +1,10 @@
+---
+title: Oda Nobunaga
+corpus_id: figures
+corpus_path: figures/oda_nobunaga.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Oda Nobunaga
 
 Oda Nobunaga (織田信長, 1534–1582) was a Japanese daimyo who rose from a minor lordship to become one of the most powerful figures in Japanese history. His military innovations, political ruthlessness, and ambition to unify Japan under his rule transformed the country's political landscape and paved the way for the unification achieved by his successors.

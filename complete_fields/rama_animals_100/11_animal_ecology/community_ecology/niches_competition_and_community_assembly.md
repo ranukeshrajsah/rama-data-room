@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: Chase & Leibold 2003; Begon, Townsend & Harper 2006; MacArthur & Levins 1967
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/niches_competition_and_community_assembly.md
 ---
 
 Community ecology asks how species coexist, what determines which species occur together, and why communities differ among locations. This document covers the niche concept, mechanisms of competition, guilds and functional groups, and theories of community assembly — including the long-running debate over whether communities are structured by deterministic rules or assembled stochastically.

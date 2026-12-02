@@ -16,6 +16,10 @@ sources:
 evidence_class: mathematically_proven
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/25_ARTIFICIAL_INTELLIGENCE/07_logic_ai_automated_reasoning.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Logic-Based AI and Automated Reasoning

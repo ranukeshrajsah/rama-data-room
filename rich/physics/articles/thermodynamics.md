@@ -1,3 +1,10 @@
+---
+title: "Thermodynamics — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/thermodynamics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Thermodynamics — Corpus Notes
 
 > **record_id:** PHYS-ART-THERMO-001

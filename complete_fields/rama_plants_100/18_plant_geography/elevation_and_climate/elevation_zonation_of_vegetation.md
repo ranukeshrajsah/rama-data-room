@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/elevation_and_climate/elevation_zonation_of_vegetation.md
 ---
 
 **Elevation zonation** is the systematic change in vegetation composition, structure, and function with altitude on mountains. Because temperature decreases roughly 0.6°C per 100 m (the **lapse rate**), mountains compress climate zones — going up a mountain approximates traveling toward the poles. Zonation is one of the most consistent patterns in plant geography and ecology.

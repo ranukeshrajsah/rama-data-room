@@ -1,3 +1,10 @@
+---
+title: Huayna capac
+corpus_id: figures
+corpus_path: figures/huayna_capac.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          HUAYNA CAPAC
           A Comprehensive Biography of the Last Great

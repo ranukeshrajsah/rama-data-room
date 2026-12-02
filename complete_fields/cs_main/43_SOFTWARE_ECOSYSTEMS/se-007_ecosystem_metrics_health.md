@@ -13,6 +13,10 @@ sources: ["CHAOSS project metrics", "OpenSSF Scorecard", "GitHub Octoverse", "Av
 evidence_class: empirically_measured
 related: [se-001, se-003, se-002]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-007_ecosystem_metrics_health.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Ecosystem Metrics, Health, and Governance

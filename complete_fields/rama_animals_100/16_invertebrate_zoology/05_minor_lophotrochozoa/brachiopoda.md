@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/brachiopoda.md
 ---
 
 Brachiopods (lamp shells) are marine, sessile, bivalved animals with a lophophore for feeding and a shell of two valves. They were among the most abundant marine invertebrates of the Paleozoic and remain a small but significant component of modern marine benthos.

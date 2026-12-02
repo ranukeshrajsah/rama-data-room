@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/commelinaceae.md
 ---
 
 **Commelinaceae** (the spiderwort family) is a family of roughly **600–800 species** in ~40–45 genera (POWO estimates; counts vary). Members are predominantly **herbaceous perennials or annuals**, often with **succulent or fleshy stems**, **alternate leaves** with **sheathing bases**, **actinomorphic flowers** with **3 sepals, 3 petals, and 6 stamens** (often in two whorls), **superior ovaries**, and **capsule fruits**. The family includes the common garden flower *Commelina* (dayflowers) and the widely cultivated *Tradescantia* (spiderworts).

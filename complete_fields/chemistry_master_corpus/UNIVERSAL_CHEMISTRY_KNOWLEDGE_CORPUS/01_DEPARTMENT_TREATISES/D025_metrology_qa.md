@@ -1,3 +1,10 @@
+---
+title: "D025 — Chemical Metrology and Quality Assurance"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D025_metrology_qa.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D025 — Chemical Metrology and Quality Assurance
 - Domain ID: D025
 - Department: V — Analytical and Measurement Chemistry

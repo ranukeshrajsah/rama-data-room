@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/paleozoology_methods.md
 ---
 
 Paleozoology — the study of fossil animals — is the primary source of direct evidence for animal evolution over the past 600 million years. Because evolution operates over timescales far longer than human observation, the fossil record is the only direct archive of how animals evolved, diversified, and went extinct. This document describes the methods of paleozoology, the types of fossil evidence, the major fossil deposits, and the limitations and biases of the fossil record.

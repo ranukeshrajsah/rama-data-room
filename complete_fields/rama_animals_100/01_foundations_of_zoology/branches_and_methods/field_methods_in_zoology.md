@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/branches_and_methods/field_methods_in_zoology.md
 ---
 
 Field zoology is the practice of studying animals in their natural habitats rather than in laboratories or collections. It is the oldest form of zoological research — Aristotle observed animals in the wild — and remains essential for understanding animal ecology, behaviour, and distribution. Modern field methods range from simple observation to sophisticated telemetry, molecular techniques, and citizen science. This document describes the principal methods used by field zoologists, their strengths and limitations, and the ethical and practical considerations that govern their use.

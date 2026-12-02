@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-lss
 keywords: ["cosmic flows", "peculiar velocities", "bulk flow", "velocity field", "large-scale structure", "dark matter"]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/19_LARGE_SCALE_STRUCTURE/cosmic_flows.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Cosmic Flows

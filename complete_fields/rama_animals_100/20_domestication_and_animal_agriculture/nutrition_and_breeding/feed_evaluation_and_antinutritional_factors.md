@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/nutrition_and_breeding/feed_evaluation_and_antinutritional_factors.md
 ---
 
 Feed evaluation is the process of assessing the nutritional value and safety of feedstuffs. Anti-nutritional factors are compounds in feed that reduce nutrient utilization or cause adverse effects. This document covers feed evaluation methods and major anti-nutritional factors in animal feeds.

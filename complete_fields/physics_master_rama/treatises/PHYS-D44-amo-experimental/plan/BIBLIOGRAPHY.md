@@ -1,3 +1,11 @@
+---
+title: "PHYS-D44 AMO EXPERIMENTAL PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are verified real works (author/title/journal/year); DOIs/ISBNs omitted where unsure rather than risk fabrication."
+---
 # PHYS-D44 AMO EXPERIMENTAL PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are verified real works (author/title/journal/year); DOIs/ISBNs omitted where unsure rather than risk fabrication.

@@ -1,3 +1,10 @@
+---
+title: Johannes gutenberg
+corpus_id: figures
+corpus_path: figures/johannes_gutenberg.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JOHANNES GUTENBERG
                     A Comprehensive Biography

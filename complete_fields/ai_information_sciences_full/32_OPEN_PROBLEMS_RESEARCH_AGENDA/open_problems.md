@@ -7,6 +7,10 @@ created: 2026-11-29
 last_updated: 2026-11-29
 keywords: [open problems, research agenda, limitations, future directions]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/32_OPEN_PROBLEMS_RESEARCH_AGENDA/open_problems.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Open Problems and Research Agenda

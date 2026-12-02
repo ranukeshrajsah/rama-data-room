@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/parental_care.md
 ---
 
 Parental care—investment in offspring beyond egg production—is common in many invertebrates and reflects life-history trade-offs between current reproduction and future survival. This document examines the forms, evolution, and ecological significance of parental care in invertebrates.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p17b
 keywords: [Akaike information criterion, BIC, minimum message length, Takeuchi information criterion, cross-validation, Fano inequality, Le Cam deficiency, statistical experiments, local asymptotic normality, minimax lower bounds, statistical distinguishability]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/17_INFORMATION_THEORY_PROBABILITY/CH068_INFORMATION_CRITERIA_FANO_LE_CAM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Information Criteria, Fano's Inequality, and Le Cam's Theory — AIC, BIC, MML, and Information-Theoretic Lower Bounds on Inference
 

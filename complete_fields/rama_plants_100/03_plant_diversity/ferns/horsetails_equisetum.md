@@ -10,6 +10,7 @@ geographic_scope: global — temperate and tropical regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/horsetails_equisetum.md
 ---
 
 **Horsetails** (*Equisetum*) are a genus of primitive vascular plants in the class Equisetopsida, comprising ~15 species of herbaceous plants. They are the sole survivors of a once-diverse lineage that dominated terrestrial ecosystems during the Devonian and Carboniferous periods. Horsetails are characterized by jointed, hollow stems with whorled leaves and distinctive cone-like structures (strobili) that bear spores. They are found worldwide in moist habitats, from temperate forests to tropical wetlands.

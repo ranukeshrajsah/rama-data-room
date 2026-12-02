@@ -1,3 +1,12 @@
+---
+title: "PHYS-D26 CONDENSED MATTER PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words (achieved 65,565 — within the 50k–100k band; see Actual word counts below) | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+target_justification: "Blueprint §13 assigns D26 the elevated 80k band (condensed-matter breadth). Allocation raises Parts 2 (history spans 1900–2023), 3 (conceptual density), 6 (frameworks), 7 (phenomena), and 10 (advanced topics) relative to the blueprint percent table; the blueprint percent table sums to 95% and is used here as absolute word targets instead (consistent with D01/D23 practice)."
+---
 # PHYS-D26 CONDENSED MATTER PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words (achieved 65,565 — within the 50k–100k band; see Actual word counts below) | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

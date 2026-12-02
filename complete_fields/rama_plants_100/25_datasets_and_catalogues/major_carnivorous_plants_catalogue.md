@@ -1,14 +1,16 @@
 ---
 title: Carnivorous Plants Catalogue
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_carnivorous_plants_catalogue.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 25_datasets_and_catalogues
 subdomain: thematic_catalogues
 topic: carnivorous_plants
 biological_scale: organismal
-geographic_scope: global — concentrated in nutrient-poor habitats: bogs, tepuis, quartz sands, serpentine soils
+geographic_scope: "global — concentrated in nutrient-poor habitats: bogs, tepuis, quartz sands, serpentine soils"
 confidence: high
-last_reviewed: 2026-11-30
-sources: Givnish et al. 2015; Ellison & Gotelli 2009; Chase et al. 2009; APG IV 2016
+sources: "Givnish et al. 2015; Ellison & Gotelli 2009; Chase et al. 2009; APG IV 2016"
 ---
 
 # Carnivorous Plants Catalogue

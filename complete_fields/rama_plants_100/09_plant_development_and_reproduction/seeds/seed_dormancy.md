@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/seeds/seed_dormancy.md
 ---
 
 **Seed dormancy** is a physiological state in which a viable seed fails to germinate even under favorable environmental conditions. It is a survival strategy that prevents germination during unfavorable seasons, ensures seedling establishment during optimal windows, and maintains persistent seed banks. Dormancy is not a single mechanism but a suite of overlapping blocks — physical, chemical, physiological, and morphological — that can be broken by specific environmental cues. Understanding dormancy is critical for agriculture (crop uniformity, weed management), ecological restoration, and seed banking (see `dormancy_breaking.md`, `germination_physiology.md`).

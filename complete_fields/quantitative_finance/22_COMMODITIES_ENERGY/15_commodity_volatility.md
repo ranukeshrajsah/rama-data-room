@@ -1,3 +1,10 @@
+---
+title: "22.15 — Commodity Volatility, Options, and Tail Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/15_commodity_volatility.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.15 — Commodity Volatility, Options, and Tail Risk
 
 ## 1. Commodity Volatility Dynamics

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/vegetables/vegetable_crops_overview.md
 ---
 
 **Vegetable crops** are plants cultivated for their edible leaves, stems, roots, bulbs, fruits, or seeds. They are important for human nutrition, economic value, and food security.

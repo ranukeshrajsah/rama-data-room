@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-143
 keywords: [psychometrics, item-response-theory, structural-equation-modeling, latent-variables, reliability]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/05_STATISTICS_PSYCHOMETRICS/CH143_ADVANCED_PSYCHOMETRIC_MODELING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Advanced Psychometric Modeling and Latent Variable Analysis

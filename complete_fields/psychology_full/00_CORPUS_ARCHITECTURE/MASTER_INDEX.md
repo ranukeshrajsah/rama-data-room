@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-architect
 keywords: [master-index, chapter-mapping, category-mapping, corpus-structure, navigation]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/00_CORPUS_ARCHITECTURE/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-29
 ---
 
 # Master Index — Complete Chapter and Category Mapping

@@ -1,3 +1,10 @@
+---
+title: "Quantum Mechanics — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/quantum_mechanics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Quantum Mechanics — Corpus Notes
 
 > **record_id:** PHYS-ART-QM-001

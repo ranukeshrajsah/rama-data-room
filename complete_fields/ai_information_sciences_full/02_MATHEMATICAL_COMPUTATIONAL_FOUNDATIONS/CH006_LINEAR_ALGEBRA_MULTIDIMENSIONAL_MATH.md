@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [linear algebra, vectors, matrices, tensors, eigenvalues, SVD, orthogonality, projections, norms, matrix calculus]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/02_MATHEMATICAL_COMPUTATIONAL_FOUNDATIONS/CH006_LINEAR_ALGEBRA_MULTIDIMENSIONAL_MATH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Linear Algebra and Multidimensional Mathematics for AI

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-106
 keywords: [comparative-psychology, animal-cognition, learning, memory, consciousness]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH106_COMPARATIVE_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Comparative Psychology and Animal Cognition

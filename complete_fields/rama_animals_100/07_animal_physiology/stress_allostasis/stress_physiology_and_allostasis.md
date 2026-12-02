@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/stress_allostasis/stress_physiology_and_allostasis.md
 ---
 
 **Stress physiology** is the study of how animals respond to challenges that threaten homeostasis — predators, resource scarcity, extreme weather, social conflict, disease, and human disturbance. The concept of **allostasis** — maintaining stability through change — reframed stress research away from simple "stress is bad" toward understanding predictive, adaptive responses that adjust physiology to anticipated demands. This document covers stress-response systems, the physiological cost of chronic stress, and how stress physiology varies across animals and contexts.

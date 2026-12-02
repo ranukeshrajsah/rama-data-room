@@ -1,3 +1,10 @@
+---
+title: William osler
+corpus_id: figures
+corpus_path: figures/william_osler.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             WILLIAM OSLER, 1849–1919 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

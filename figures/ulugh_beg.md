@@ -1,3 +1,10 @@
+---
+title: Ulugh Beg
+corpus_id: figures
+corpus_path: figures/ulugh_beg.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ulugh Beg
 
 Ulugh Beg (1394–1449) was a Timurid ruler and astronomer who governed Samarkand in the early fifteenth century and produced one of the most precise star catalogues of the pre-telescopic era. His name, meaning "Great Prince" in Turkic, reflected his status as grandson of the conqueror Timur (Tamerlane) and son of Shah Rukh. Though he reigned as a Timurid prince rather than an independent sovereign, his intellectual achievements at the court of Samarkand made him one of the most celebrated astronomers of the Islamic world and a key figure in the transmission of astronomical knowledge between East and West.

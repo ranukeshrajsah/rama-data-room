@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/heat_stress.md
 ---
 
 **Heat stress** in plants is the physiological response to temperatures above the optimal range for growth and metabolism, typically exceeding ~35–40 °C for most crops. Heat stress damages proteins, membranes, and photosynthetic machinery, disrupts reproductive development (particularly pollen viability and fertilization), and reduces yield — often more severely than drought because heat damage is rapid and can be irreversible. With global temperatures rising, heat stress is becoming an increasingly critical constraint on crop productivity.

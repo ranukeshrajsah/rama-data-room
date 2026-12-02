@@ -1,3 +1,10 @@
+---
+title: Paul dirac
+corpus_id: figures
+corpus_path: figures/paul_dirac.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 PAUL DIRAC, 1902–1984
      A COMPREHENSIVE BIOGRAPHY OF THE THEORETICAL

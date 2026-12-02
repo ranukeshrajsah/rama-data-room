@@ -1,3 +1,13 @@
+---
+title: "PHYS-D16 SPECIAL RELATIVITY — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D16-special-relativity/audit/PHYS-D16_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md"
+scope: "all 9 installments (62,097 words), plan/ files, 00_metadata.json"
+method: "full read of Installments 5–9 (authored this session); consistency cross-check of all installments; independent recomputation of every worked example in Inst-05–09 and spot-checks of Inst-01–04 examples via continuity records."
+---
 # PHYS-D16 SPECIAL RELATIVITY — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md

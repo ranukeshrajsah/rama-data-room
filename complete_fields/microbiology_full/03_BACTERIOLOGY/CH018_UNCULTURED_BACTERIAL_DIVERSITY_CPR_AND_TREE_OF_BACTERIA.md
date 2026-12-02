@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [uncultured bacteria, candidate phyla, CPR, Patescibacteria, Saccharibacteria, TM7, Parcubacteria, Gracilibacteria, Absconditabacteria, microbial dark matter, MAG, metagenomics, single-cell genomics, episymbiosis, Candidatus]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH018_UNCULTURED_BACTERIAL_DIVERSITY_CPR_AND_TREE_OF_BACTERIA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Uncultured Bacterial Diversity, Candidate Phyla Radiation, and the Tree of Bacteria

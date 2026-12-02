@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/terrestrialization/aquatic_to_terrestrial_transition.md
 ---
 
 The **aquatic-to-terrestrial transition** describes the suite of physiological, anatomical, and reproductive changes that allowed a freshwater algal ancestor to survive and reproduce on land. It was not a single event but a sequence of innovations, each solving a specific problem posed by leaving water. This document summarizes the challenges and the solutions that evolved; detailed treatment of individual traits appears in `challenges_of_life_on_land.md`, `cuticle_and_stomata_evolution.md`, `embryo_protection_and_sporopollenin.md`, and the vascular innovations in `../major_evolutionary_innovutions/`.

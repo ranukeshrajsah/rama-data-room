@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch090
 keywords: [motivation, leadership, team-dynamics, self-determination-theory, transformational-leadership, job-characteristics, group-processes]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH090_MOTIVATION_LEADERSHIP_TEAM_DYNAMICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Motivation, Leadership, and Team Dynamics

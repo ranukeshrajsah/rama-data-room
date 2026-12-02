@@ -1,3 +1,10 @@
+---
+title: "14. Advanced XVA Topics: Product-Level XVAs, Wrong-Way Adjustments, FRTB-CVA, and XVA Allocation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/14_advanced_xva_topics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14. Advanced XVA Topics: Product-Level XVAs, Wrong-Way Adjustments, FRTB-CVA, and XVA Allocation
 
 ## 14.1 Introduction

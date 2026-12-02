@@ -1,3 +1,10 @@
+---
+title: "Department 20 — Cosmology"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/20_COSMOLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 20 — Cosmology
 
 Master-corpus treatises on modern cosmology — the FLRW framework,

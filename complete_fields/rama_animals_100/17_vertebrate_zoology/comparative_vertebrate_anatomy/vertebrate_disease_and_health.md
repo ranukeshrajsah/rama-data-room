@@ -11,6 +11,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_disease_and_health.md
 ---
 
 Vertebrates are susceptible to a wide range of infectious and non-infectious diseases, and they host a diverse community of parasites. Understanding vertebrate disease and health is essential for conservation, agriculture, and public health. This document reviews the major categories of vertebrate disease, the vertebrate immune system, and the parasites that affect vertebrates, with emphasis on mechanisms, diversity, and conservation implications.

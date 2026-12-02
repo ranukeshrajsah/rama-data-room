@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/vertebrate_blood_vessels_and_microcirculation.md
 ---
 
 **Blood vessels** form the transport network of the vertebrate circulatory system — arteries, arterioles, capillaries, venules, and veins — that distribute blood, exchange nutrients and gases, and return blood to the heart. **Microcirculation** is the finest-scale vascular network where exchange with tissues occurs. This document covers vascular structure, hemodynamics, and microcirculatory function across vertebrates.

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/coffea.md
 ---
 
 *Coffea* L. is the coffee genus of the madder family Rubiaceae, containing the world's two most important coffee species (*C. arabica* and *C. canephora*) and dozens of wild relatives native to Africa and the Indian Ocean region. Coffee is one of the world's most valuable traded commodities.

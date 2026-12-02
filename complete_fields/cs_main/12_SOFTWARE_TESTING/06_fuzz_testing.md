@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-05", "st-12-08", "st-12-12", "st-12-09"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/06_fuzz_testing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Fuzz Testing

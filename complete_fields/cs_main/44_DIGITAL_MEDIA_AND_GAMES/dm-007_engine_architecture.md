@@ -13,6 +13,10 @@ sources: ["Gregory, 'Game Engine Architecture' (2018)", "Eberly, '3D Game Engine
 evidence_class: widely_accepted_practice
 related: [dm-005, dm-006, dm-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-007_engine_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Game Engine Architecture: Rendering, Physics, and Systems

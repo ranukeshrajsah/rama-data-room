@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/endodermis.md
 ---
 
 The **endodermis** is the innermost layer of the root cortex — a single layer of cells surrounding the vascular cylinder (stele). It is characterized by the **Casparian strip** — a band of suberin in the radial walls that regulates water and solute entry into the vascular tissue.

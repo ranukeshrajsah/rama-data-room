@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/tundra_and_alpine_vegetation.md
 ---
 
 **Tundra** is a cold, treeless biome in high latitudes (Arctic tundra) and **alpine vegetation** is the equivalent in high mountains. Both are characterized by low temperatures, short growing seasons, permafrost (in Arctic tundra), and cold-adapted vegetation dominated by low-growing plants, grasses, sedges, and lichens. Tundra and alpine vegetation support unique biodiversity and are particularly vulnerable to climate change (see `boreal_forests.md`, `deserts.md`, `temperate_forests.md`).

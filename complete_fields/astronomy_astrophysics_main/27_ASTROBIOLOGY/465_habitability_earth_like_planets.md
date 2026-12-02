@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [habitability, Earth-like planets, habitable zone, exoplanets, atmospheric retention, biosignatures, stellar activity]
 evidence_labels: [OBSERVATIONALLY INFERRED, THEORETICALLY DERIVED, CONTESTED, DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/465_habitability_earth_like_planets.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Habitability of Earth-Like Planets

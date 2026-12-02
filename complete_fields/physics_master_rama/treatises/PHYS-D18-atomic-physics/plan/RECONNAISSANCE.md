@@ -1,3 +1,13 @@
+---
+title: "PHYS-D18 ATOMIC PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D18-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (10 installments)"
+---
 # PHYS-D18 ATOMIC PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D18-RECON

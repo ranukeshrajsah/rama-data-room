@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-176
 keywords: [health-disparities, equity, social-determinants, behavior-change, community-intervention]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/21_HEALTH_PSYCHOLOGY/CH176_HEALTH_DISPARITIES_BEHAVIOR_CHANGE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Health Disparities, Equity, and Behavior Change

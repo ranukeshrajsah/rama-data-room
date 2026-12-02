@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/euphorbiaceae.md
 ---
 
 **Euphorbiaceae** (the spurge family; sensu lato) is one of the largest and most diverse angiosperm families, with roughly **6,000–6,300 species** in ~300–350 genera (POWO estimates, including former Phyllanthaceae and Putranjivaceae). Members are herbs, shrubs, trees, and lianas characterized by **milky latex**, **unisexual flowers**, and often **cyathia** (specialized inflorescences). The family is defined by its **laticifers** (latex-producing cells) and diverse growth forms ranging from tiny herbs to massive trees.

@@ -1,3 +1,10 @@
+---
+title: Thomas sankara
+corpus_id: figures
+corpus_path: figures/thomas_sankara.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     THOMAS SANKARA
           A Comprehensive Political Biography

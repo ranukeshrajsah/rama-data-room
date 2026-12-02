@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/plant_extracts_and_standardization.md
 ---
 
 Medicinal plant preparations range from whole plant materials to highly purified isolated compounds. The choice of preparation affects chemical composition, bioavailability, safety, and regulatory status. This document describes extraction methods, preparation types, and standardization approaches.

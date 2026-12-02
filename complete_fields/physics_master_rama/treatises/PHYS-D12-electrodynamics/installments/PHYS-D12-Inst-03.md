@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 12 — ELECTRODYNAMICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/installments/PHYS-D12-Inst-03.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D12
+department: "III — Electromagnetism and Optics"
+domain_number: 12
+domain_title: Electrodynamics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); this installment ~8,000"
+actual_word_count: "7,276 (this installment, wc -w; cumulative 22,238 in continuity record)"
+completion_status: "IN PROGRESS — Installment 3"
+academic_level: "Postgraduate/research monograph; prerequisites stated per section"
+primary_subjects: "Scattering cross sections, radiation mechanisms, terminology, vector/tensor calculus, Green functions, Fourier methods, multipole mathematics, guided-wave mathematics"
+related_domains: "PHYS-D11 (Electromagnetism), PHYS-D13, PHYS-D14, PHYS-D15, PHYS-D16, PHYS-D20, PHYS-D21, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D44, PHYS-D45, PHYS-D49"
+mathematical_requirements: "Vector/tensor calculus, Green functions, Fourier analysis, spherical harmonics, separation of variables (developed in Parts 4–5)"
+experimental_requirements: "None assumed for Parts 3–4; experimental methods documented in Part 8"
+primary_sources: "Larmor 1897; Liénard 1898; Wiechert 1900; Schwinger 1949; Čerenkov 1937; Frank–Tamm 1937; Ginzburg–Frank 1945/46; Koch–Motz 1959"
+secondary_sources: "plan/BIBLIOGRAPHY.md (54 verified entries, keys [D12-B01]–[D12-B54])"
+known_limitations: "Installments 4–10 pending; Parts 4–15 incomplete (Part 4 through §4.5); concepts presented at statement level, derivations deferred to Parts 5–10"
+---
 # PHYSICS DOMAIN 12 — ELECTRODYNAMICS
 
 ```

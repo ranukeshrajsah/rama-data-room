@@ -1,3 +1,10 @@
+---
+title: Nabonidus
+corpus_id: figures
+corpus_path: figures/nabonidus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Nabonidus
 
 ## Early Life and Rise to the Throne

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/zea.md
 ---
 
 *Zea* L. is the maize genus of the grass family Poaceae, containing the world's most important cereal crop (*Z. mays*) and its wild relatives (teosinte). It is native to Mexico and Central America and is cultivated worldwide.

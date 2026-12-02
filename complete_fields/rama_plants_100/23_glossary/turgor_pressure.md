@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/turgor_pressure.md
 ---
 
 **Turgor pressure** is the pressure exerted by the protoplast against the cell wall — it results from the osmotic influx of water into cells. Turgor is essential for cell expansion, mechanical support (especially in herbaceous plants), and stomatal function.

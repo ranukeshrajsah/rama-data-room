@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/ecological_and_vegetation_modeling.md
 ---
 
 Ecological and vegetation modeling simulates plant community dynamics, ecosystem processes, and vegetation patterns across spatial and temporal scales — predicting how communities respond to environmental change, disturbance, and management. Models range from individual-based simulations to global vegetation models used in climate projections (see `species_distribution_modeling.md`, `remote_sensing_and_vegetation_monitoring.md`).

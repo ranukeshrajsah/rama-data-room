@@ -13,6 +13,10 @@ sources: ["Silberschatz, Galvin & Gagne, Operating System Concepts", "Linux kern
 evidence_class: widely_accepted_practice
 related: ["memstor-008", "memstor-011", "memstor-012", "memstor-015"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/10_filesystems.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Filesystems

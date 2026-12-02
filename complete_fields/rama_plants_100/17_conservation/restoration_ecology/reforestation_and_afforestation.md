@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/restoration_ecology/reforestation_and_afforestation.md
 ---
 
 **Reforestation** — planting trees on land that was previously forested — and **afforestation** — planting trees on land that was not recently forested — are the most common large-scale vegetation restoration practices. They are essential for carbon sequestration, biodiversity recovery, and ecosystem services, but their ecological value depends critically on how they are done.

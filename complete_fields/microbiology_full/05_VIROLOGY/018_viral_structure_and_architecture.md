@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-18
 keywords: [virion, capsid, capsomere, icosahedral symmetry, helical symmetry, viral envelope, glycoprotein, matrix protein, tegument, nucleocapsid, genome packaging, viral entry, virion assembly, maturation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/018_viral_structure_and_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Viral Structure and Architecture

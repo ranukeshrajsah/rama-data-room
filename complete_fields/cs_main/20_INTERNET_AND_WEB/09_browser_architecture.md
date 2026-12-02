@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Chromium documentation", "MDN browser internals", "V8 blog", "WebKit blog", "Firefox source documentation"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/09_browser_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Browser Architecture

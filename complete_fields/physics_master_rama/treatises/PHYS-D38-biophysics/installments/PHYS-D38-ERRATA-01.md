@@ -1,3 +1,13 @@
+---
+title: "PHYS-D38 ERRATA-01 — corrections to audit findings ERR-1–ERR-8"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D38-biophysics/installments/PHYS-D38-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-25
+date: "2026-11-25 · **Source:** `audit/PHYS-D38_AUDIT.md` §F (ERRATA table)"
+standard_applied: "`standards/STANDARDS_ADDENDUM.md` S4 — corrections are recorded here as dated errata; no installment prose has been silently rewritten. Where a correction is a pure bibliographic/formatting repair (not prose), the original file is edited with a note in this document."
+status_effect: "with ERR-1–ERR-8 resolved or formally waived below, the treatise is ready for a **re-audit**; metadata status remains `audited_with_flags` pending that re-audit."
+---
 # PHYS-D38 ERRATA-01 — corrections to audit findings ERR-1–ERR-8
 
 **Date:** 2026-11-25 · **Source:** `audit/PHYS-D38_AUDIT.md` §F (ERRATA table)

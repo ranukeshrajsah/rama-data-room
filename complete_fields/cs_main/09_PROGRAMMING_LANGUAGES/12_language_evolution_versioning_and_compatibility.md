@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-design-principles, pl-introduction-syntax-semantics, pl-runtime-systems]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/12_language_evolution_versioning_and_compatibility.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Language Evolution: Versioning, Compatibility, and the Lifecycle of Programming Languages

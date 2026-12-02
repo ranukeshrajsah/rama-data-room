@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/sahel_and_savanna_flora.md
 ---
 
 **Sahel** and **savanna** floras dominate the semi-arid and seasonal tropics of Africa — a belt stretching from Senegal to Somalia and southward through East and southern Africa. These ecosystems cover ~40% of the continent and support ~70% of Africa's human population, making their plant resources critical for food, fodder, medicine, and livelihoods.

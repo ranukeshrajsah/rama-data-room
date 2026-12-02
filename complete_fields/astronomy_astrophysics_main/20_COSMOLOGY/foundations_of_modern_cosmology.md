@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent
 keywords: [cosmology, Hubble expansion, FLRW metric, Big Bang, Lambda-CDM, cosmic history, observational cosmology]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/20_COSMOLOGY/foundations_of_modern_cosmology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 337. Foundations of Modern Cosmology

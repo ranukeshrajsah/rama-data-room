@@ -1,3 +1,10 @@
+---
+title: William Rowan Hamilton
+corpus_id: figures
+corpus_path: figures/william_rowan_hamilton.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # William Rowan Hamilton
 
 ## Early life and education

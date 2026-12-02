@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-macroa
 keywords: [evolutionary trends, constraints, Cope's rule, Dollo's law, directionality]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/07_MACROEVOLUTION_AND_LARGE_SCALE_PATTERNS/26_evolutionary_trends_and_constraints.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Trends and Constraints

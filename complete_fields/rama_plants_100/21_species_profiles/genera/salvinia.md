@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/salvinia.md
 ---
 
 *Salvinia` Molin. is the water fern genus of the fern family Salviniaceae, containing ~10 species of tiny aquatic ferns distributed worldwide. Salvinia species are famous for their rapid growth and use in rice paddies and as ornamental plants.

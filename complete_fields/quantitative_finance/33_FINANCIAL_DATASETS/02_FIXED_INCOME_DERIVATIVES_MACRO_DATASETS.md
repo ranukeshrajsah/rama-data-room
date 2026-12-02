@@ -1,3 +1,12 @@
+---
+title: "Financial Datasets — Fixed Income, Derivatives, and Macro"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/02_FIXED_INCOME_DERIVATIVES_MACRO_DATASETS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Bond data, interest rate derivatives, FX, commodities, macro/official statistics, and central bank data."
+---
 # Financial Datasets — Fixed Income, Derivatives, and Macro
 
 **Status:** Deep

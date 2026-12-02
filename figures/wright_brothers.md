@@ -1,3 +1,10 @@
+---
+title: Wright brothers
+corpus_id: figures
+corpus_path: figures/wright_brothers.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
           WRIGHT BROTHERS, 1867–1948 CE
      A TREATISE ON THE LIFE, AVIATION, AND ENDURING

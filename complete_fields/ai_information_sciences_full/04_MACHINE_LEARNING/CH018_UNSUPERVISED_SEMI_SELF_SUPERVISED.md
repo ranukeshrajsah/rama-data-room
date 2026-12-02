@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04-05-12
 keywords: [unsupervised learning, clustering, density estimation, dimensionality reduction, anomaly detection, semi-supervised learning, weak supervision, self-supervised learning, contrastive learning, masked prediction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/04_MACHINE_LEARNING/CH018_UNSUPERVISED_SEMI_SELF_SUPERVISED.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Unsupervised, Semi-Supervised, Weakly-Supervised, and Self-Supervised Learning

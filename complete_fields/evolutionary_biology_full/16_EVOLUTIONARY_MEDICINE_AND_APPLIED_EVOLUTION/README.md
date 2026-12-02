@@ -1,3 +1,10 @@
+---
+title: 16 Evolutionary Medicine And Applied Evolution
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/16_EVOLUTIONARY_MEDICINE_AND_APPLIED_EVOLUTION/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 16 Evolutionary Medicine And Applied Evolution
 
 Part XV — Evolutionary medicine, antimicrobial resistance, cancer evolution, agriculture and conservation applications.

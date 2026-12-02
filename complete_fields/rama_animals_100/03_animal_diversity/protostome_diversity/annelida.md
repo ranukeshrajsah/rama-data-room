@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/annelida.md
 ---
 
 Annelids (phylum Annelida) are segmented worms — animals with bodies divided into repeating segments — comprising over 20,000 described species found in virtually every habitat on Earth, from deep-sea vents to Antarctic ice, from tropical forests to your garden. They include earthworms, leeches, polychaetes, and their relatives. Annelids are among the most important animals in terrestrial and aquatic ecosystems, serving as decomposers, predators, parasites, and ecosystem engineers. They are lophotrochozoans — protostomes with spiral cleavage and a trochophore larva in many species — and their segmented body plan is a key evolutionary innovation. This document profiles annelid diversity, anatomy, ecology, and evolutionary significance.

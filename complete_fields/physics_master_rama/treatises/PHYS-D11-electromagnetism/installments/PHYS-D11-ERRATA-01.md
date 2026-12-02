@@ -1,3 +1,14 @@
+---
+title: "PHYSICS DOMAIN 11 — ELECTROMAGNETISM — ERRATA 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D11-electromagnetism/installments/PHYS-D11-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D11
+version: 2.1-ERRATA-01
+date: 2026-11-24
+applies_to: "PHYS-D11-Inst-02.md, PHYS-D11-Inst-09.md, PHYS-D11-Inst-10.md,"
+---
 # PHYSICS DOMAIN 11 — ELECTROMAGNETISM — ERRATA 01
 
 ```

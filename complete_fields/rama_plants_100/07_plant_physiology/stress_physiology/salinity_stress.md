@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/salinity_stress.md
 ---
 
 **Salinity stress** is the physiological response to high concentrations of soluble salts — primarily NaCl — in soil or water. Salinity affects ~20% of irrigated land and ~1 billion hectares globally (estimates vary), making it one of the most widespread abiotic stresses. Salt stress damages plants through three mechanisms: osmotic stress (reduced water availability), ion toxicity (Na⁺ and Cl⁻ accumulation), and oxidative stress (ROS production). Plants respond through osmotic adjustment, ion compartmentalization and exclusion, antioxidant systems, and stress-responsive gene expression — but salt tolerance varies enormously among species.

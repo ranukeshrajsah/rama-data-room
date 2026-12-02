@@ -1,3 +1,10 @@
+---
+title: "Municipal and Agency Debt Instruments: Munis, GOs, Revenue Bonds, Agencies, and Supranational Debt"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/15_MUNICIPAL_AGENCY_DEBT.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Municipal and Agency Debt Instruments: Munis, GOs, Revenue Bonds, Agencies, and Supranational Debt
 
 ## 1. Overview

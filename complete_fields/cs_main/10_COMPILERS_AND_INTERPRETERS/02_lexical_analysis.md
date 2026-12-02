@@ -17,6 +17,10 @@ sources:
 evidence_class: mathematically_proven
 related: [comp-parsing, comp-compiler-architecture, comp-abstract-syntax-trees]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/02_lexical_analysis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Lexical Analysis: From Characters to Tokens

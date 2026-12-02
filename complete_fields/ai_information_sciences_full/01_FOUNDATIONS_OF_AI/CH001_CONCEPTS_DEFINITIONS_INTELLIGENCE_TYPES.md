@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [artificial intelligence, definitions of AI, natural intelligence, biological intelligence, collective intelligence, machine intelligence, intelligence taxonomy]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/01_FOUNDATIONS_OF_AI/CH001_CONCEPTS_DEFINITIONS_INTELLIGENCE_TYPES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Concepts and Definitions of Artificial Intelligence; Natural, Artificial, Biological, and Collective Intelligence

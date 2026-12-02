@@ -1,3 +1,11 @@
+---
+title: "Economics × Computer Science — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_computer_science.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "The deepest two-way methodological relationship in the corpus: algorithms, complexity, cryptography, and computation shaping economic theory and practice."
+---
 # Economics × Computer Science — Method Transfer Notes
 
 **Scope:** The deepest two-way methodological relationship in the corpus: algorithms, complexity, cryptography, and computation shaping economic theory and practice.

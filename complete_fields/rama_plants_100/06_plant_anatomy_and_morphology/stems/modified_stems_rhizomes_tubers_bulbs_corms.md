@@ -10,6 +10,7 @@ geographic_scope: global — diverse plant groups
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/stems/modified_stems_rhizomes_tubers_bulbs_corms.md
 ---
 
 Stems are modified in many ways to perform functions beyond support and transport: storage, vegetative reproduction, and survival through unfavorable conditions. This document covers the major categories of modified stems; root modifications are treated in `modified_roots_storage_aerial_prop_pneumatophores.md`.

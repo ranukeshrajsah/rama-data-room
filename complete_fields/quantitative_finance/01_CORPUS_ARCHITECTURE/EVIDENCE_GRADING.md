@@ -1,3 +1,11 @@
+---
+title: Evidence Grading Scheme
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/EVIDENCE_GRADING.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Normative; applies to every file making an empirical, mathematical, or regulatory claim."
+---
 # Evidence Grading Scheme
 
 **RQFI — Corpus Architecture**

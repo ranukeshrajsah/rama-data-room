@@ -1,3 +1,10 @@
+---
+title: Monet
+corpus_id: figures
+corpus_path: figures/monet.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    CLAUDE MONET
               A Comprehensive Biographical Study

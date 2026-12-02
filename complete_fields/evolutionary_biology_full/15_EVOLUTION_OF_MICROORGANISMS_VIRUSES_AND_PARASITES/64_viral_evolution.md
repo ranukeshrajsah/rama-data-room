@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-microbe
 keywords: [viral evolution, virus origins, RNA viruses, quasispecies, influenza, host shift, bacteriophage, endogenous viral elements]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/15_EVOLUTION_OF_MICROORGANISMS_VIRUSES_AND_PARASITES/64_viral_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Viral Evolution

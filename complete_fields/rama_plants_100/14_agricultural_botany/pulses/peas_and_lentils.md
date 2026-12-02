@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/peas_and_lentils.md
 ---
 
 This document covers **pea** (*Pisum sativum* L.) and **lentil** (*Lens culinaris* Medikus), two important pulses with distinct origins, uses, and breeding programmes.

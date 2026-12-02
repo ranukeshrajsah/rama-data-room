@@ -1,3 +1,10 @@
+---
+title: Tycho brahe
+corpus_id: figures
+corpus_path: figures/tycho_brahe.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   TYCHO BRAHE, 1546–1601
      A COMPREHENSIVE BIOGRAPHY OF THE DANISH NOBLEMAN

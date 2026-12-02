@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, nervous, locomotory, digestive, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/arthropoda_overview.md
 ---
 
 Arthropoda is the largest and most diverse animal phylum, containing over 1.2 million described species—more than 80% of all known animal species—including insects, arachnids, crustaceans, and myriapods. Arthropods have colonized every habitat on Earth and dominate terrestrial, freshwater, and marine ecosystems in abundance, diversity, and ecological function.

@@ -1,3 +1,10 @@
+---
+title: PHYS-D47-string-theory
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D47-string-theory
 
 PHYS-D47-string-theory — part of the Rama platform.

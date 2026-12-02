@@ -1,3 +1,11 @@
+---
+title: "Economics × Archaeology & Anthropology — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_archaeology.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Deep history of economic behavior — gift economies, reciprocity, origins of markets, money, and trade — and the limits of projecting modern economic concepts onto pre-modern or small-scale societies."
+---
 # Economics × Archaeology & Anthropology — Method Transfer Notes
 
 **Scope:** Deep history of economic behavior — gift economies, reciprocity, origins of markets, money, and trade — and the limits of projecting modern economic concepts onto pre-modern or small-scale societies.

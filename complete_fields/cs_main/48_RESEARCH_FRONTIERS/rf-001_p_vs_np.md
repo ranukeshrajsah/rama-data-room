@@ -13,6 +13,10 @@ sources: ["Cook (1971) 'The complexity of theorem-proving procedures'", "Levin (
 evidence_class: mathematically_proven
 related: [rf-002, rf-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-001_p_vs_np.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # P vs NP and the Limits of Efficient Computation

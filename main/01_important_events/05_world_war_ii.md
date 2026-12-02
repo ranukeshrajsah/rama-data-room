@@ -1,3 +1,11 @@
+---
+title: 05 world war ii
+corpus_id: main
+corpus_path: main/01_important_events/05_world_war_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+world_war_ii: "CAUSES, COURSE, AND CONSEQUENCES"
+---
 ================================================================================
 WORLD WAR II: CAUSES, COURSE, AND CONSEQUENCES
 A Comprehensive Treatise on the War That Remade the World

@@ -4,6 +4,10 @@ authoring_agent: AG-16
 date: 2026-11-24
 kind: treatise
 department: 22 — Geodesy, Cartography & Geospatial Science
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/14_GEODESY_AND_GEOSPATIAL/geodesy/geodesy_and_reference_frames.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geodesy and Reference Frames

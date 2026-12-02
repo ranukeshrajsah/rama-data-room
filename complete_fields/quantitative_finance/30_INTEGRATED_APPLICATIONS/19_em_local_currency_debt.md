@@ -1,3 +1,11 @@
+---
+title: "19 — Emerging Market Local Currency Debt Strategy"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/19_em_local_currency_debt.md
+document_type: document
+last_reviewed: 2026-11-30
+universe: "~20 EM countries with investable local bond markets. **Target:** 10–12% USD return with ~12% volatility; Sharpe > 0.7."
+---
 # 19 — Emerging Market Local Currency Debt Strategy
 
 ## 19.1 Situation and Mandate

@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/symbiosis.md
 ---
 
 Symbiosis—close, long-term interactions between different species—is pervasive among invertebrates. Mutualisms, where both partners benefit, are especially important: coral–algae symbioses build reefs, tube worm–bacteria symbioses support deep-sea communities, and many other associations drive nutrient cycling and ecosystem function.

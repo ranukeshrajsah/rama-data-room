@@ -1,3 +1,10 @@
+---
+title: PHYS-D40-medical-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D40-medical-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D40-medical-physics
 
 PHYS-D40-medical-physics — part of the Rama platform.

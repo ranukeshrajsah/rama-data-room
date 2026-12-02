@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Hartman et al. 2015; Kim et al. 2016
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/soybean_frogeye_leaf_spot.md
 ---
 
 **Frogeye leaf spot** is a fungal disease of soybean (*Glycine max`) caused by the ascomycete *Cercospora sojina* Hara. It is an important disease of soybean in warm, humid regions, causing leaf spots, pod lesions, and stem cankers that reduce yield and seed quality.

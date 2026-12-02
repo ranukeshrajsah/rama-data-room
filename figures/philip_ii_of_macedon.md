@@ -1,3 +1,10 @@
+---
+title: Philip ii of macedon
+corpus_id: figures
+corpus_path: figures/philip_ii_of_macedon.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    PHILIP II OF MACEDON, 382–336 BCE
      A TREATISE ON THE LIFE, MILITARY REFORMS, AND

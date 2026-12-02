@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/angiosperm_paleoecology_review.md
 ---
 
 Angiosperms — flowering plants — are the dominant component of modern terrestrial vegetation, comprising roughly 300,000 described species and forming the basis of nearly all terrestrial ecosystems. Their origin and early diversification in the Cretaceous (~140–100 Ma) represent one of the most profound ecological transitions in Earth history. This review synthesizes the fossil record, molecular clock estimates, and paleoecological evidence for the rise of angiosperms, their impact on global climate, coevolution with pollinators and herbivores, and the ecological transformations they catalyzed.

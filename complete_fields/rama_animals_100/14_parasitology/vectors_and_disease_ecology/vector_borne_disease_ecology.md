@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/vectors_and_disease_ecology/vector_borne_disease_ecology.md
 ---
 
 Vector-borne diseases are infections transmitted by arthropods (mosquitoes, ticks, sandflies, tsetse flies, black flies, biting midges, reduviid bugs) that acquire pathogens from infected hosts and transmit them to new hosts. They include a large fraction of emerging infectious diseases and impose a heavy burden on human and animal health worldwide. Vector-borne disease ecology studies how vectors, pathogens, reservoir hosts, and susceptible hosts interact in space and time to determine transmission patterns and disease risk.

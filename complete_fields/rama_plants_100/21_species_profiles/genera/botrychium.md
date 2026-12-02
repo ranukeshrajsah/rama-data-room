@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/botrychium.md
 ---
 
 *Botrychium* Sw. is the moonwort genus of the family Ophioglossaceae, containing roughly 30–50 species of small, inconspicuous ferns distributed worldwide. Moonworts are easily overlooked, with a single fleshy leaf divided into a sterile and a fertile segment.

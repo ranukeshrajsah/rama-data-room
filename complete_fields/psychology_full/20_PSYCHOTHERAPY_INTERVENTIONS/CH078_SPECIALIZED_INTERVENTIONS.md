@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-078
 keywords: [dialectical-behavior-therapy, acceptance-commitment-therapy, emdr, mindfulness, third-wave-cbt]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH078_SPECIALIZED_INTERVENTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Specialized Interventions (DBT, ACT, EMDR)

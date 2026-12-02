@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/leaves/compound_vs_simple_leaves.md
 ---
 
 Leaves are classified as **simple** or **compound** based on whether the blade is undivided or divided into leaflets. This distinction is fundamental to plant morphology and reflects developmental and evolutionary patterns.

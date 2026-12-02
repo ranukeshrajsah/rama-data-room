@@ -1,3 +1,10 @@
+---
+title: 13 Sensory Systems and Communication
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 13 Sensory Systems and Communication
 
 This domain covers animal sensory systems and communication — how animals detect and respond to their environment and how they exchange information with conspecifics and other species. Documents here address the major sensory modalities (vision, hearing, olfaction, taste, touch, electroreception, magnetoreception, thermoreception, vestibular systems) and communication systems (general communication, pheromones).

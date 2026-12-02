@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [computer vision robustness, domain shift, adversarial attacks, occlusion, low light, blur, sensor fusion, uncertainty estimation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/08_COMPUTER_VISION_PERCEPTION/CH045_HARD_CONDITIONS_AND_ROBUSTNESS_IN_VISION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Hard Conditions in Computer Vision — Robustness, Domain Shift, and Uncertainty

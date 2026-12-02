@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/floristic_kingdoms_and_regions.md
 ---
 
 **Floristic kingdom** (or floral kingdom) is the highest rank in hierarchical schemes that partition Earth's land plants into regions of shared evolutionary and distributional history. Below kingdoms sit realms, regions (subkingdoms), and provinces. Schemes differ in their number of kingdoms — from three to six or more — reflecting different weights given to Laurasian/Gondwanan history versus present-day climate and endemism. All are working frameworks, not natural kinds; boundaries are gradients and several overlap zones.

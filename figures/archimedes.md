@@ -1,3 +1,10 @@
+---
+title: Archimedes
+corpus_id: figures
+corpus_path: figures/archimedes.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  ARCHIMEDES, c. 287–212 BCE
      A TREATISE ON THE LIFE, MATHEMATICAL AND ENGINEERING

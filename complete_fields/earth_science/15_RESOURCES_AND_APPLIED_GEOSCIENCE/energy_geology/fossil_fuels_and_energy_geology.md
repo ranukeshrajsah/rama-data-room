@@ -8,6 +8,10 @@ date: "2026-11-24"
 word_count: ~6500
 status: "completed"
 evidence_notes: "Established petroleum-system concepts and published resource assessments (USGS, IEA, IPCC). Capacity estimates and recovery factors are model-dependent and will evolve with technology; specific numbers reflect published assessments circa 2020–2025."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/15_RESOURCES_AND_APPLIED_GEOSCIENCE/energy_geology/fossil_fuels_and_energy_geology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Fossil Fuels and Energy Geology

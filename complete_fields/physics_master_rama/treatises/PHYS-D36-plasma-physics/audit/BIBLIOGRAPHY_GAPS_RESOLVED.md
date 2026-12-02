@@ -1,3 +1,11 @@
+---
+title: "PHYS-D36 — BIBLIOGRAPHY GAP RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` · **Inputs:** `00_metadata.json` known_limitations; SESSION CONTINUITY RECORDs of `installments/PHYS-D36-Inst-01.md` through `PHYS-D36-Inst-05.md`."
+---
 # PHYS-D36 — BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 **Date:** 2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` · **Inputs:** `00_metadata.json` known_limitations; SESSION CONTINUITY RECORDs of `installments/PHYS-D36-Inst-01.md` through `PHYS-D36-Inst-05.md`.

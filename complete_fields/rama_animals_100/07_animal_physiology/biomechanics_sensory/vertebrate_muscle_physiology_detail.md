@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/vertebrate_muscle_physiology_detail.md
 ---
 
 **Muscle physiology** is the study of how muscle tissue generates force, produces movement, and consumes energy. This document provides detailed mechanistic coverage of vertebrate muscle physiology — contraction mechanics, excitation-contraction coupling, muscle energetics, and muscle types — complementing `muscle_contraction_physiology.md` and `vertebrate_locomotor_physiology.md`.

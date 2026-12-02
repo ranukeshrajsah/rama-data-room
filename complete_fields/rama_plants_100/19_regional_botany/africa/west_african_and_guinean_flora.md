@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/west_african_and_guinean_flora.md
 ---
 
 **West African flora** covers the region from Senegal to Nigeria — the Guinean forest belt, Sudanian savanna, and Sahel — with ~8,000–10,000 vascular plant species (estimates vary). The Guinean forests are the westernmost block of African rainforest, separated from the Congo forests by the Dahomey Gap, and harbor distinctive flora including many timber and cash-crop species.

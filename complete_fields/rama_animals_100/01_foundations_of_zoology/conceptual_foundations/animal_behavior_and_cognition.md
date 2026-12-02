@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/conceptual_foundations/animal_behavior_and_cognition.md
 ---
 
 Animal behaviour is the way animals act — how they move, feed, reproduce, communicate, learn, and interact with each other and their environment. Behaviour is the phenotype through which natural selection acts: it determines survival, reproduction, and ultimately evolutionary success. This document provides an overview of the major categories of animal behaviour, the evolutionary and ecological frameworks used to study them, and the evidence for cognition and sentience in different animal groups.

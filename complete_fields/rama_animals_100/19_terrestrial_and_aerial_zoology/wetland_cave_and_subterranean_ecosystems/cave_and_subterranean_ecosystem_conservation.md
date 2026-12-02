@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/cave_and_subterranean_ecosystem_conservation.md
 ---
 
 Caves and subterranean ecosystems—underground environments that are dark, cool, and often nutrient-poor—support unique communities of animals that are adapted to life in darkness. These ecosystems are among the least explored and least understood on Earth, and they are also among the most threatened by human activities. This document describes cave and subterranean ecosystem conservation, the threats these ecosystems face, and the conservation strategies used to protect them.

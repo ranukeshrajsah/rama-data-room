@@ -11,6 +11,7 @@ evidence_type: methodology
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/27_evaluation/quality_metrics.md
 ---
 
 This document defines the quantitative metrics used to evaluate the Rama Plants corpus, organized into four families: knowledge quality, retrieval quality, answer quality, and failure measures. Each metric has an operational definition and a measurement procedure; targets are set conservatively and should be tightened as the corpus matures.

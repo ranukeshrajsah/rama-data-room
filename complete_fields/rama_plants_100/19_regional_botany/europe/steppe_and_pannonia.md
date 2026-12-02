@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/steppe_and_pannonia.md
 ---
 
 **The Steppe and Pannonian flora** comprises the vascular plants of the temperate grasslands and forest-steppe ecotones of **central and eastern Europe** — including the **Pannonian Plain** (Hungary, Austria, Serbia, Croatia, Slovenia), the **Ukrainian and Russian steppes**, and the **Carpathian foothills**. These regions form the westernmost extension of the great **Eurasian steppe belt** that stretches from Hungary to Manchuria, harboring a distinctive flora of **grassland and dryland species** that differs markedly from the forest-dominated flora of western Europe — see *balkan_and_eastern_european_flora.md* for the broader eastern European context and *central_asian_flora.md* for the Asian steppe continuation.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Holb & Schnabel 2007; Tsai et al. 2009
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cherry_brown_rot.md
 ---
 
 **Brown rot** of cherry (*Prunus avium`, *P. cerasus`) is caused primarily by the ascomycete *Monilinia fructicola* (G. Winter) Honey and *M. laxa` (Aderh. & Ruhl.) Honey. It is one of the most important diseases of stone fruits, causing blossom blight, twig blight, and fruit rot that can destroy entire crops in humid regions.

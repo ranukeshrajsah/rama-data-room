@@ -1,3 +1,10 @@
+---
+title: "D094 — Chemical Regulation and Governance"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D094_chemical_regulation_governance.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D094 — Chemical Regulation and Governance
 - Domain ID: D094
 - Department: XIX — Chemical History, Science and Professional Practice

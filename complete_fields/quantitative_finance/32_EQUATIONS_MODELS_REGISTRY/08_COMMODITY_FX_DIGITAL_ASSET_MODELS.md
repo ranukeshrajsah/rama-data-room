@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Commodities, FX, and Digital Assets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/08_COMMODITY_FX_DIGITAL_ASSET_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Commodity pricing models, FX models, crypto/DeFi quantitative models."
+---
 # Equations and Models Registry — Commodities, FX, and Digital Assets
 
 **Status:** Deep

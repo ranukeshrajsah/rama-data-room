@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [encyclopedia, probability distributions, exponential family, limit theorems, Kolmogorov, Berry-Esseen, concentration inequalities, distribution relationships]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/28_REFERENCE_ENCYCLOPEDIAS/ENCYC_A_DISTRIBUTIONS_THEOREMS/CH109_ENCYCLOPEDIA_DISTRIBUTIONS_THEOREMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Reference Encyclopedia A — Probability Distributions and Probability Theorems
 

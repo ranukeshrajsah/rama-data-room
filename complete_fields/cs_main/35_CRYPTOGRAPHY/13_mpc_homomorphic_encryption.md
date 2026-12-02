@@ -13,6 +13,10 @@ sources: ["Yao 1986 garbled circuits", "BGW 1988, GMW 1987 MPC", "Gentry 2009 FH
 evidence_class: mathematically_proven
 related: [cr-010, cr-012]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/13_mpc_homomorphic_encryption.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Secure Multiparty Computation and Homomorphic Encryption

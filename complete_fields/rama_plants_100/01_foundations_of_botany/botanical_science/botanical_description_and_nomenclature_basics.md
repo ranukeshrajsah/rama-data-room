@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/botanical_science/botanical_description_and_nomenclature_basics.md
 ---
 
 Botanical description and nomenclature is the formal system by which plant taxa are named, described, and stabilized. It rests on two pillars: the **International Code of Nomenclature for algae, fungi, and plants** (ICN — the "botanical Code," most recently the Shenzhen Code of 2018 with subsequent proposals) and the **International Code of Nomenclature for Cultivated Plants** (ICNCP) for garden cultivars. Understanding nomenclature is essential for reading the literature and for writing the species and family profiles that make up the bulk of this corpus. For the scientific discipline of classifying plants, see `plant_taxonomy.md`; for the phylogenetic framework behind modern names, see `plant_systematics.md`.

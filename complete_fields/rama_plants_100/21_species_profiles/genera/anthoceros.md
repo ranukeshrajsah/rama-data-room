@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/anthoceros.md
 ---
 
 *Anthoceros* L. is the hornwort genus of the family Anthocerotaceae, containing roughly 50–100 species distributed worldwide. Hornworts are the most primitive of the bryophytes and are characterised by a thalloid body that resembles a horn.

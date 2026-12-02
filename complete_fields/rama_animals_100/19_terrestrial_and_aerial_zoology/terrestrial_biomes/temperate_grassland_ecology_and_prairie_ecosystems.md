@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/temperate_grassland_ecology_and_prairie_ecosystems.md
 ---
 
 Temperate grasslands—prairies, steppes, and other grass-dominated ecosystems in temperate regions—are among the most productive and biodiverse terrestrial ecosystems on Earth. Temperate grasslands support diverse communities of plants and animals, and they play important roles in global carbon cycling and climate regulation. This document describes temperate grassland ecology, its animal communities, and its conservation challenges.

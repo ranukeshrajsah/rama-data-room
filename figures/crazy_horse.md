@@ -1,3 +1,10 @@
+---
+title: Crazy Horse
+corpus_id: figures
+corpus_path: figures/crazy_horse.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Crazy Horse
 
 Crazy Horse (Tȟašúŋke Witkó, "His-Horse-Is-Crazy") was a Lakota war leader born around 1840 in the Black Hills region of present-day South Dakota. Though he never sought the position of chief and refused to be photographed, Crazy Horse became one of the most revered military leaders in Lakota history, known for his tactical brilliance and his fierce defense of Lakota lands and way of life.

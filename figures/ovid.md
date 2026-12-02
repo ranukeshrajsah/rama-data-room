@@ -1,3 +1,10 @@
+---
+title: Ovid
+corpus_id: figures
+corpus_path: figures/ovid.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ovid
 
 Publius Ovidius Naso, known as Ovid (43 BCE–17 or 18 CE), was a Roman poet of the Augustan age, author of the Metamorphoses, the Art of Love, and the Tristia. He is generally regarded as one of the most influential poets of the Latin tradition, celebrated for his mastery of narrative verse and his vivid, playful engagement with myth and desire. His life ended in exile, a fate that remains one of the great mysteries of Roman literary history.

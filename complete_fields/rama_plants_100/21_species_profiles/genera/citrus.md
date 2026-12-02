@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/citrus.md
 ---
 
 *Citrus* L. is the citrus genus of the rue family Rutaceae, containing oranges, lemons, limes, grapefruits, and their wild relatives. It is one of the most economically important fruit genera in the world and a key model for understanding apomixis and domestication.

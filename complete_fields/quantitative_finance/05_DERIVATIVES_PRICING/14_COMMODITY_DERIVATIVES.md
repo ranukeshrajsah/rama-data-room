@@ -1,3 +1,10 @@
+---
+title: Commodity Derivatives
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/14_COMMODITY_DERIVATIVES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Commodity Derivatives
 
 ## 14.1 The Commodity Derivative Landscape

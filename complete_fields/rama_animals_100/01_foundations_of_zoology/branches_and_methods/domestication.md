@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/branches_and_methods/domestication.md
 ---
 
 Domestication is the process by which humans have shaped the evolution of animals and plants for their own use. Over the past 15,000 years, humans have domesticated dozens of animal species — from dogs and cats to cattle, pigs, sheep, goats, horses, chickens, and many others — transforming wild species into forms adapted to human needs. Domestication is one of the most consequential human innovations, enabling agriculture, pastoralism, and the rise of civilization. This document provides an overview of animal domestication, the major domesticated species, and the biological and cultural processes involved.

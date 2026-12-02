@@ -1,3 +1,10 @@
+---
+title: "QUALITY AUDIT — ASTRONOMY & ASTROPHYSICS MASTER CORPUS"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/audits.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # QUALITY AUDIT — ASTRONOMY & ASTROPHYSICS MASTER CORPUS
 
 Audit ID: QA-001

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [modern Bayesian statistics, hierarchical models, Gaussian processes, Dirichlet process, BART, Bayesian model averaging, Bayesian neural networks, probabilistic programming, variational inference, scalable inference, posterior predictive checking]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/20_HIGH_DIMENSIONAL_MODERN/CH079_MODERN_BAYESIAN_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Modern Bayesian Statistics — Hierarchical Models, Nonparametrics, Gaussian Processes, Probabilistic Programming, and Scalable Inference

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-139
 keywords: [critical-thinking, misconceptions, pseudoscience, evidence-based-reasoning, psychology-myths, scientific-literacy]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH139_MISCONCEPTIONS_CRITICAL_THINKING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Misconceptions and Critical Thinking in Psychology

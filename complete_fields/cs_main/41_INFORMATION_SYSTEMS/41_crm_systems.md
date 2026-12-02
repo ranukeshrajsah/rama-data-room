@@ -13,6 +13,10 @@ sources: ["Peppers & Rogers, 'The One to One Future' (1993/1999)", "Salesforce p
 evidence_class: widely_accepted_practice
 related: [is-002, is-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_crm_systems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Customer Relationship Management (CRM): Systems, Architecture, and Analytics

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/nicotiana.md
 ---
 
 *Nicotiana` L. is the tobacco genus of the nightshade family Solanaceae, best known as the source of tobacco (*N. tabacum`) and containing more than a dozen wild species native to the Americas and Australasia. The genus is also a premier model for plant–pollinator coevolution and for viral pathosystems.

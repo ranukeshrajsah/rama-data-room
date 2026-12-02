@@ -1,3 +1,24 @@
+---
+title: "PHYSICS DOMAIN 34 — BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/installments/PHYS-D34-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D34
+department: "VII — Astrophysics and Cosmology"
+domain_number: 34
+domain_title: "Black Hole Physics & Relativistic Astrophysics"
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~11,000 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 8 of 9 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D23, PHYS-D31, PHYS-D32, PHYS-D33, PHYS-D35, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D48"
+experimental_requirements: "X-ray astronomy (RXTE, MAXI, Swift, NICER, Chandra, XMM), radio interferometry (VLBI, EHT, ALMA), optical/IR astrometry (Keck, VLT/GRAVITY), gravitational-wave interferometry (LIGO/Virgo/KAGRA)"
+---
 # PHYSICS DOMAIN 34 — BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS
 
 ```

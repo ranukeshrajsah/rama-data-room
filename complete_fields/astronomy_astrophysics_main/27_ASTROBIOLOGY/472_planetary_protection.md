@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [planetary protection, forward contamination, back contamination, COSPAR, sterilization, Mars protection, icy moon protection]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/472_planetary_protection.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Planetary Protection

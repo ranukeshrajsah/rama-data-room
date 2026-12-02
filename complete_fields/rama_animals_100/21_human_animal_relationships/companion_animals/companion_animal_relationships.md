@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/companion_animals/companion_animal_relationships.md
 ---
 
 Companion animals are animals kept for companionship rather than primarily for production. Dogs, cats, horses, rabbits, birds, and small mammals are the most common companion animals. This document covers the history, diversity, and significance of companion animal relationships.

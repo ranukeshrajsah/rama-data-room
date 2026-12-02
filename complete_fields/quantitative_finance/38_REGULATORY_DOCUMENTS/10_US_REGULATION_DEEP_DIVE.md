@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — US Financial Regulation: Dodd-Frank, Volcker, Reg NMS, Reg SHO, and Resolution"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/10_US_REGULATION_DEEP_DIVE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "A deeper analysis of US financial regulation, including Dodd-Frank derivatives reform, the Volcker Rule, Reg NMS, Reg SHO, resolution authority, and the interaction between regulation and quantitative trading strategies."
+---
 # Regulatory Analysis — US Financial Regulation: Dodd-Frank, Volcker, Reg NMS, Reg SHO, and Resolution
 
 **Status:** Deep  

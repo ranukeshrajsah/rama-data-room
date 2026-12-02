@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [taxonomy, nomenclature, unified taxonomy, phylogeny, species concepts, databases, nomenclatural codes]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/30_KNOWLEDGE_GRAPH/CH142_unified_taxonomy_and_nomenclature_layer.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Unified Taxonomy and Nomenclature Knowledge Layer

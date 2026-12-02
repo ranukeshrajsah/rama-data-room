@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan with centres in western North America,
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Asteraceae); POWO; Asteraceae phylogeny revisions (Jansen & Rieseberg 2001; Funk et al. 2009); Angiosperm Phylogeny Group IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/asteraceae_genera_catalogue.md
 ---
 
 # Asteraceae (Compositae) — Major Genera Catalogue

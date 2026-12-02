@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [animal microbiome, plant microbiome, rumen, rhizosphere, phyllosphere, endophytes, mycorrhizae, symbiosis, host-microbe interactions]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/14_MICROBIOMES/CH074_animal_and_plant_microbiomes.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Animal and Plant Microbiomes: Rumen, Rhizosphere, and Symbioses

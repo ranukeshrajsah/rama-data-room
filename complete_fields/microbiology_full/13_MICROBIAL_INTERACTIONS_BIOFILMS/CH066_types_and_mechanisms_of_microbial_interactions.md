@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [microbial interactions, mutualism, commensalism, parasitism, predation, competition, amensalism, symbiosis, antagonism, cooperation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/13_MICROBIAL_INTERACTIONS_BIOFILMS/CH066_types_and_mechanisms_of_microbial_interactions.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Types and Mechanisms of Microbial Interactions

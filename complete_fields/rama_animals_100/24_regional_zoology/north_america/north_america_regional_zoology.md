@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: forest, grassland, desert, wetland, tundra, alpine and coastal ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/north_america/north_america_regional_zoology.md
 ---
 
 North America contains a wide range of animal communities shaped by continental history, Pleistocene climate cycles, mountain building, glaciation and human activity. Its fauna includes large mammals such as bison, bears, wolves and elk; diverse birds; reptiles and amphibians; and rich freshwater and marine ecosystems. North American zoogeography reflects the Nearctic realm, with connections to South America through the Isthmus of Panama and to Asia through Beringia.

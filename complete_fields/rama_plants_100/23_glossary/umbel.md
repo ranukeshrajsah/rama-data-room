@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/umbel.md
 ---
 
 An **umbel** is an inflorescence where flowers radiate from a single point at the top of the peduncle, like spokes on an umbrella. Each flower has its own pedicel (or pedicel-like branch) of roughly equal length, creating a flat or rounded cluster. Umbels are characteristic of the carrot family (Apiaceae) and some other families.

@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/tardigrada_in_depth.md
 ---
 
 This document expands on the tardigrade overview in `tardigrada.md`, focusing on anatomical detail, the molecular mechanisms of cryptobiosis, and the ecology of extreme environments.

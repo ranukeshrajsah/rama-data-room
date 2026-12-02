@@ -1,3 +1,10 @@
+---
+title: Monte Carlo Methods and Quasi-Monte Carlo for Derivative Pricing
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/05_MONTE_CARLO_QMC.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Monte Carlo Methods and Quasi-Monte Carlo for Derivative Pricing
 
 ## 5.1 The Monte Carlo Estimator

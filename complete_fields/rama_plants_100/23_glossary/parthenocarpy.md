@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/parthenocarpy.md
 ---
 
 **Parthenocarpy** is the production of fruit without fertilization — fruits develop without pollination or fertilization, producing seedless fruits. It can occur naturally (e.g., bananas, grapes) or be induced by hormones or environmental conditions.

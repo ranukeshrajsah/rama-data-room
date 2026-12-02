@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/diversity_and_classification/parasitism_and_symbiosis.md
 ---
 
 Parasitism is one point on a broad continuum of interactions between organisms that live in close association. Defining "parasite" precisely matters because the category shapes which organisms parasitologists study, which health interventions are justified, and which ethical questions arise. This document examines the boundaries between parasitism, commensalism, mutualism, predation, and pathogenesis, and shows why the boundaries are often fuzzy.

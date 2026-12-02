@@ -1,3 +1,11 @@
+---
+title: "PHYS-D35 — REAUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/audit/PHYS-D35_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Following:** `audit/PHYS-D35_AUDIT.md` and `installments/PHYS-D35-ERRATA-01.md`."
+---
 # PHYS-D35 — REAUDIT
 
 **Date:** 2026-11-24 · **Following:** `audit/PHYS-D35_AUDIT.md` and `installments/PHYS-D35-ERRATA-01.md`.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [industrial AI, predictive maintenance, digital twins, computer vision manufacturing, generative art, AI music, computational creativity, media AI, synthetic media]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/23_APPLIED_AI_DOMAIN_INTELLIGENCE/CH113_AI_FOR_INDUSTRY_MANUFACTURING_MEDIA_AND_ARTS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Industry, Manufacturing, Media, and Arts — Automation, Creativity, and Cultural Production

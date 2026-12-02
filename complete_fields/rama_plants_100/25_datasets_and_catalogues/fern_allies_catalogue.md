@@ -9,6 +9,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: PPG I 2016; POWO; fern systematics literature
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/fern_allies_catalogue.md
 ---
 
 # Fern Allies and Non-Seed Vascular Plants Catalogue

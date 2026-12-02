@@ -626,6 +626,10 @@ source_note: >
   This is intended as the parent topic record for Christianity; sub-topics
   (Jesus Christ, Bible, specific traditions, theology, history) should become
   independent knowledge.topic records linked via related_topics.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/christianity.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Christianity
 

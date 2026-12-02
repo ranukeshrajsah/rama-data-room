@@ -5,6 +5,11 @@ school: Development / experimental economics
 country: France / United States
 status: DRAFT COMPLETE
 agent: archive-expansion
+title: "Esther Duflo (1972– )"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/duflo.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Esther Duflo (1972– )

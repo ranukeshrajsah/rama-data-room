@@ -1,3 +1,11 @@
+---
+title: "SESSION CONTINUITY RECORD — MASTER LOG"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/SESSION_CONTINUITY_RECORD.md
+document_type: document
+last_reviewed: 2026-11-30
+status: ALL 50 DOMAINS PROSE-COMPLETE AND complete_audited.
+---
 # SESSION CONTINUITY RECORD — MASTER LOG
 
 *Append a new dated block at the TOP after every working session. Per-domain records also live inside each treatise's installment files.*

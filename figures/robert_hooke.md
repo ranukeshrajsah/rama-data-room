@@ -1,3 +1,10 @@
+---
+title: Robert hooke
+corpus_id: figures
+corpus_path: figures/robert_hooke.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ROBERT HOOKE, 1635–1703
      A COMPREHENSIVE BIOGRAPHY OF THE SCIENTIST WHO

@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: solar-physics-agent
 keywords: [p-p chain, CNO cycle, solar neutrinos, Gamow window, nuclear reaction rates, solar luminosity]
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/09_SOLAR_PHYSICS/solar_nuclear_fusion.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Solar Nuclear Fusion

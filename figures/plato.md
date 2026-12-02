@@ -1,3 +1,10 @@
+---
+title: Plato
+corpus_id: figures
+corpus_path: figures/plato.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        PLATO, c. 428–348 BCE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-168
 keywords: [media-effects, political-communication, persuasion, misinformation, polarization]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/17_SOCIAL_PSYCHOLOGY/CH168_MEDIA_EFFECTS_POLITICAL_COMMUNICATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Media Effects and Political Communication Psychology

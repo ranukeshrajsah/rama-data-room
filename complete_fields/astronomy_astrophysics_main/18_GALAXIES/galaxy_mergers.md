@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [galaxy mergers, major mergers, minor mergers, merger rate, hierarchical assembly, ULIRGs, elliptical formation, dynamical friction, N-body simulations]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/galaxy_mergers.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galaxy Mergers

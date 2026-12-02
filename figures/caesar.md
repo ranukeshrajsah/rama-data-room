@@ -1,3 +1,10 @@
+---
+title: Caesar
+corpus_id: figures
+corpus_path: figures/caesar.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  JULIUS CAESAR, 100–44 BCE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

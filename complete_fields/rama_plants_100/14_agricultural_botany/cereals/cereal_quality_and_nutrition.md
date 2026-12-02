@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/cereal_quality_and_nutrition.md
 ---
 
 **Cereal quality** encompasses the traits that determine the suitability of cereal grains for food, feed, and industrial uses. **Cereal nutrition** concerns the nutritional composition of grains, which is critical for human and animal nutrition worldwide.

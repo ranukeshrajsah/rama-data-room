@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial and aquatic habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/basal_angiosperms.md
 ---
 
 **Basal angiosperms** are the earliest-diverging lineages of flowering plants, comprising a paraphyletic assemblage of ~200 species in three orders: Amborellales, Nymphaeales, and Austrobaileyales. They are the most ancient living angiosperms, retaining many ancestral traits that provide insights into the origin and early evolution of flowering plants. Basal angiosperms are found worldwide, especially in tropical and subtropical regions.

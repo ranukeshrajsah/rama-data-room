@@ -1,3 +1,10 @@
+---
+title: Corpus Governance
+corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/00_corpus_governance/CORPUS_CHARTER.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Corpus Governance
 
 ## Mission

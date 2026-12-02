@@ -1,3 +1,12 @@
+---
+title: "PHYS-D38 BIOPHYSICS — RE-AUDIT OF ERRATA DISPOSITIONS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D38-biophysics/audit/PHYS-D38_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+re_audit_date: "2026-11-25 · **Re-auditor:** independent pass over `installments/PHYS-D38-ERRATA-01.md` dispositions"
+inputs: "`audit/PHYS-D38_AUDIT.md` (§F ERRATA table, §G readiness), `installments/PHYS-D38-ERRATA-01.md`, `standards/AUDIT_PROMPT.md`, `standards/STANDARDS_ADDENDUM.md` S4, `00_metadata.json`, `plan/BIBLIOGRAPHY.md` B123, and spot-checks of the affected installment sections."
+---
 # PHYS-D38 BIOPHYSICS — RE-AUDIT OF ERRATA DISPOSITIONS
 
 **Re-audit date:** 2026-11-25 · **Re-auditor:** independent pass over `installments/PHYS-D38-ERRATA-01.md` dispositions

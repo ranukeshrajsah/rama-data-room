@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/endoplasmic_reticulum_and_golgi.md
 ---
 
 The **endoplasmic reticulum (ER)** and the **Golgi apparatus** form the core of the plant secretory pathway: the ER synthesizes and folds proteins and lipids destined for membranes, the apoplast, and organelles; the Golgi modifies, sorts, and packages them for delivery. Together with the plasma membrane, vacuole, and endosomes, they constitute the **endomembrane system**, which in plants is especially important because of the massive flux of wall polysaccharides, hydrolytic enzymes, and defense proteins that must be secreted across the cell wall.

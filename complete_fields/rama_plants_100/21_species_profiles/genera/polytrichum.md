@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/polytrichum.md
 ---
 
 *Polytrichum* Hedw. is the haircap moss genus of the family Polytrichaceae, containing roughly 40–60 species distributed worldwide. Haircap mosses are the largest and most conspicuous mosses, with erect stems that can reach several centimetres in height and bear leaf-like structures that resemble fern fronds.

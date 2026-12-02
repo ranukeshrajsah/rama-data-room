@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schwenk 2000; Wainwright 2007; Denny & Helmuth 2009; Kingsolver et al. 2013
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/habitat_adaptations_overview.md
+document_type: document
 ---
 
 Habitat adaptations are traits that enable animals to survive, reproduce, and thrive in specific environments — from deserts to deep sea, from mountains to caves. Adaptations include morphological, physiological, behavioural, and life-history traits — shaped by natural selection for survival in particular habitats. This document provides an overview of habitat adaptations and their mechanisms.

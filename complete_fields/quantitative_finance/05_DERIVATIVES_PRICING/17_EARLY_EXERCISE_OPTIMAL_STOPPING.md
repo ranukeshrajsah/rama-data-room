@@ -1,3 +1,10 @@
+---
+title: "Early Exercise and Optimal Stopping: Snell Envelope, Longstaff–Schwartz, and American Options"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/17_EARLY_EXERCISE_OPTIMAL_STOPPING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Early Exercise and Optimal Stopping: Snell Envelope, Longstaff–Schwartz, and American Options
 
 ## 17.1 Optimal Stopping Theory

@@ -1,3 +1,10 @@
+---
+title: "Experimental Methods Archive — General Laboratory Practice and QA/QC (Part 5)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/09_EXPERIMENTAL_METHODS/methods_general_practice_qa.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Experimental Methods Archive — General Laboratory Practice and QA/QC (Part 5)
 - Archive ID: METHOD-
 - Authoring agent: Z

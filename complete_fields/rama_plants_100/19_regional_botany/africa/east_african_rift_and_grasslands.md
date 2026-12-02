@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/east_african_rift_and_grasslands.md
 ---
 
 **East African Rift Valley** flora spans the Great Rift Valley system — from Ethiopia through Kenya, Tanzania, and Malawi — a geologically active region of volcanoes, lakes, and escarpments with extraordinary plant diversity (~10,000+ species regionally, estimates vary). The surrounding savannas and montane forests support iconic megafauna and endemic plant radiations.

@@ -13,6 +13,10 @@ sources: ["Silberschatz, Galvin & Gagne, Operating System Concepts", "Linux kern
 evidence_class: widely_accepted_practice
 related: ["os-001", "os-009", "memstor-010", "memstor-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/17_OPERATING_SYSTEMS/10_filesystems_vfs.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # File Systems in Operating Systems

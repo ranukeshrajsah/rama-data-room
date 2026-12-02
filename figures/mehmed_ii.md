@@ -1,3 +1,10 @@
+---
+title: Mehmed ii
+corpus_id: figures
+corpus_path: figures/mehmed_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     MEHMED II
              "THE CONQUEROR" — A Comprehensive Biography

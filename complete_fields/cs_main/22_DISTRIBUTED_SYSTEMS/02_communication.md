@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [ds-01-foundations, ds-03-message-queues, ds-13-observability]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/02_communication.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Communication in Distributed Systems

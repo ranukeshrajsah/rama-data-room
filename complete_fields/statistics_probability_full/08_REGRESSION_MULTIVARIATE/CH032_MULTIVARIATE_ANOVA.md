@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [multivariate analysis, MANOVA, Hotelling T-squared, PCA, factor analysis, discriminant analysis, ANOVA, factorial design, post-hoc tests, variance components]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/08_REGRESSION_MULTIVARIATE/CH032_MULTIVARIATE_ANOVA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Multivariate Analysis and ANOVA
 

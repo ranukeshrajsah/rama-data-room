@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-05", "st-12-06", "st-12-09", "st-12-07"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/08_model_based_and_symbolic_testing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Model-Based and Symbolic Testing

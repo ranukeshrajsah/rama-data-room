@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5128
 status: completed
 evidence_notes: "Synthesized from established micropaleontology, palynology, paleobotany, and paleoclimate methods. Proxy interpretations are discussed with caveats; no fabricated citations."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/11_PALEONTOLOGY/micropaleontology_paleobotany/micropaleontology_and_paleobotany.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Micropaleontology and Paleobotany: Microfossils, Plant Evolution, and Proxy Records

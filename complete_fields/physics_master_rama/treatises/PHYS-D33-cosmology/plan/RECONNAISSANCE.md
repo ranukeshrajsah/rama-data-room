@@ -1,3 +1,14 @@
+---
+title: "PHYS-D33 COSMOLOGY — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D33-cosmology/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D33-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "85,000 words (~10 installments)"
+blueprint_slot: "Domain 33, Department VII — Astrophysics and Cosmology"
+---
 # PHYS-D33 COSMOLOGY — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D33-RECON

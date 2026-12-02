@@ -1,3 +1,10 @@
+---
+title: James cook
+corpus_id: figures
+corpus_path: figures/james_cook.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         JAMES COOK
               A Comprehensive Biography

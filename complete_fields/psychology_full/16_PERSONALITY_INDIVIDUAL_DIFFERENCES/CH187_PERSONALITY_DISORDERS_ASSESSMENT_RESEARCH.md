@@ -1,13 +1,17 @@
 ---
+title: "Personality Disorders: Assessment and Dimensional Models"
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/16_PERSONALITY_INDIVIDUAL_DIFFERENCES/CH187_PERSONALITY_DISORDERS_ASSESSMENT_RESEARCH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: PSY-16-187
-title: Personality Disorders: Assessment and Dimensional Models
 version: 0.1
 status: DRAFT
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: psych-agent-187
-keywords: [personality-disorders, dimensional-models, ICD-11, DSM-5, trait-models, personality-pathology, maladaptive-traits]
-evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+keywords: "[personality-disorders, dimensional-models, ICD-11, DSM-5, trait-models, personality-pathology, maladaptive-traits]"
+evidence_labels: "[ESTABLISHED, EMERGING, CONTESTED]"
 ---
 
 # Personality Disorders: Assessment and Dimensional Models

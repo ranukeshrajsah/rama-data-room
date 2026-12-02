@@ -1,3 +1,10 @@
+---
+title: "20.15 Quantum Computing for Finance: Quantum Algorithms for Optimization, Monte Carlo Speedup, and QAOA"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/15_QUANTUM_COMPUTING_FINANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.15 Quantum Computing for Finance: Quantum Algorithms for Optimization, Monte Carlo Speedup, and QAOA
 
 ## 1. Introduction

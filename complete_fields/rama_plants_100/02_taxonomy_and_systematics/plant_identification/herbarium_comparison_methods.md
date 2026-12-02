@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/herbarium_comparison_methods.md
 ---
 
 **Herbarium comparison** is the process of identifying a plant specimen by comparing it with authenticated herbarium specimens — the physical reference collection that anchors botanical names to real organisms. Herbarium specimens are the gold standard for identification because they are tied to names through typification, preserve morphological characters, and provide geographic and temporal context. This document describes how to use herbarium collections for identification, including specimen examination, comparison methods, and digital resources; see `morphological_identification.md`, `typification_and_type_specimens.md`, `identification_uncertainty.md`, and `taxonomic_database_integration.md`.

@@ -1,3 +1,10 @@
+---
+title: Sigmund freud
+corpus_id: figures
+corpus_path: figures/sigmund_freud.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      SIGMUND FREUD
           A Comprehensive Biographical Study

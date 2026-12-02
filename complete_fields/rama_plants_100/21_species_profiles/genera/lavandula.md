@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/lavandula.md
 ---
 
 *Lavandula` L. is the lavender genus of the mint family Lamiaceae, containing ~40 species of aromatic herbs and shrubs distributed through the Mediterranean, western Asia, and Africa. Lavenders are among the most popular ornamental and aromatic plants in the world.

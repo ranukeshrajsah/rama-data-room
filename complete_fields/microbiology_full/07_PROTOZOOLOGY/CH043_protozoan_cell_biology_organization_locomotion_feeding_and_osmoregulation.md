@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [protozoan cell biology, pseudopodia, flagella, cilia, cytoskeleton, locomotion, phagocytosis, pinocytosis, osmoregulation, contractile vacuole, food vacuole, cell cortex, nuclear dimorphism, endosymbiosis, mitochondria, hydrogenosomes, mitosomes]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/07_PROTOZOOLOGY/CH043_protozoan_cell_biology_organization_locomotion_feeding_and_osmoregulation.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Protozoan Cell Biology: Organization, Locomotion, Feeding, and Osmoregulation

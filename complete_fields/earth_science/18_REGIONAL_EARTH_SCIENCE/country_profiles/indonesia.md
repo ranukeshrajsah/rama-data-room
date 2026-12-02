@@ -5,6 +5,10 @@ date: 2026-11-25
 status: first_pass
 country: indonesia
 region: Southeast Asia
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/country_profiles/indonesia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Indonesia — Regional Earth Science Profile

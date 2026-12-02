@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Goldreich, Foundations of Cryptography", "Impagliazzo and Luby", "Arora and Barak"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/15_cryptographic_complexity.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cryptographic Complexity: One-Way Functions, Hardness Assumptions, and Average-Case Hardness"

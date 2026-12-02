@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [relational model, SQL, relational algebra, normalization, transactions, ACID, isolation levels, indexing, query optimization, integrity constraints]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/17_DATABASES_DATA_ENGINEERING_INFORMATION_SYSTEMS/CH081_DATABASE_FOUNDATIONS_AND_ACID.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Database Foundations: Models, SQL, Normalization, Transactions, and ACID

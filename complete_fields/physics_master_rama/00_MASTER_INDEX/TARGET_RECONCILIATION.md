@@ -1,3 +1,11 @@
+---
+title: "TARGET RECONCILIATION — word-target discrepancies"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/00_MASTER_INDEX/TARGET_RECONCILIATION.md
+document_type: document
+last_reviewed: 2026-11-30
+headline: "In every case where a plan and metadata both exist they agree with each other; all cross-source discrepancies are `DOMAIN_INDEX` vs (plan = metadata). **11 domains disagree.** Recommended default resolution: update DOMAIN_INDEX to the plan/metadata value (the plan is the operative artifact; metadata already matches it). No treatise files were modified."
+---
 # TARGET RECONCILIATION — word-target discrepancies
 
 *Generated 2026-11-24 (audit pass). Sources compared:*

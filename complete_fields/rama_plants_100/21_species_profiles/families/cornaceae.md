@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Northern Hemisphere and montane tropi
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/cornaceae.md
 ---
 
 **Cornaceae** (the dogwood family) is a small family of roughly **60–85 species** in ~8–14 genera (POWO estimates; counts vary). Members are predominantly **woody trees, shrubs, or herbs**, characterized by **opposite or alternate leaves** (often with prominent venation), **small, actinomorphic flowers** often in **umbels or cymes**, **inferior or superior ovaries**, and **drupes or berries**. The family includes the familiar North American *Cornus* (dogwoods), famous for their showy bracts and colorful autumn foliage.

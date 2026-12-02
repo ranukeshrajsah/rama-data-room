@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-elements38
 keywords: [nucleosynthesis, BBN, stellar burning, s-process, r-process, p-process, rp-process, cosmic-ray spallation, kilonova, supernova, chemical evolution, isotopic abundances, dust, radioactive nuclei]
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, CONTESTED, PRELIMINARY, UNKNOWN]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/38_ELEMENTAL_AND_ISOTOPIC_ORIGINS/nucleosynthesis.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Nucleosynthesis — The Origin of the Elements and Isotopes

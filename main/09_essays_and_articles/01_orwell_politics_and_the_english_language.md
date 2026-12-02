@@ -1,3 +1,11 @@
+---
+title: 01 orwell politics and the english language
+corpus_id: main
+corpus_path: main/09_essays_and_articles/01_orwell_politics_and_the_english_language.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: "THE ESSAY AND ITS MOMENT — LONDON, 1946"
+---
 ================================================================================
 POLITICS AND THE ENGLISH LANGUAGE
 An Essay by George Orwell on the Decay of Language and the Decay of Thought

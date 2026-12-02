@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/ray_finned_fishes/fish_reproduction_and_life_history.md
 ---
 
 Fishes exhibit the greatest diversity of reproductive strategies and life histories of any vertebrate group. This document reviews fish reproduction—including spawning, fertilization, parental care, and reproductive modes—fish life histories—including growth, aging, and senescence—and fish migrations, including anadromous, catadromous, and oceanic migrations.

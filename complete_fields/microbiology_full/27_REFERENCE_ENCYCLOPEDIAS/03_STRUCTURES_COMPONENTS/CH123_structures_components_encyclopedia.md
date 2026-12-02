@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [cell envelope, peptidoglycan, lipopolysaccharide, teichoic acid, S-layer, capsule, flagellum, pilus, fimbriae, endospore, magnetosome, gas vesicle, carboxysome, thylakoid, viral capsid, ether lipid, inclusion body]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/03_STRUCTURES_COMPONENTS/CH123_structures_components_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Structures and Components Encyclopedia: Cell Envelopes, Appendages, and Internal Organelles of Microbes

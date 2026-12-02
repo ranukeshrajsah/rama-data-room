@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: tropical forest, montane forest, grassland, wetland, desert and coastal ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/south_asia/south_asia_regional_zoology.md
 ---
 
 South Asia—comprising India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives and parts of Afghanistan—supports exceptionally high biodiversity despite intense human pressure. The region includes the southern slopes of the Himalaya, the Indo-Gangetic Plain, the Western Ghats, the Eastern Ghats, the Deccan Plateau, coastal mangroves, islands and arid zones. Its faunas combine Palearctic, Indomalayan and Gondwanan influences, producing high endemism and many threatened species.

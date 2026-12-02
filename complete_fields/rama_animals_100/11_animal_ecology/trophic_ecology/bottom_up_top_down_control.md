@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Hairston et al. 1960; Fretwell 1987; Polis et al. 2000; Power 1992
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/bottom_up_top_down_control.md
+document_type: document
 ---
 
 Bottom-up control refers to regulation of populations by resources — food, nutrients, habitat. Top-down control refers to regulation by predators — consumers limiting prey populations. The relative importance of bottom-up vs top-down control is a central question in ecology. This document examines both mechanisms and their interactions.

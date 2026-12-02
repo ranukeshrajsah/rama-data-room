@@ -7,6 +7,10 @@ authoring_agent: AG-W3D
 date: 2026-11-24
 status: first_pass
 word_count: ~5100
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/12_ENVIRONMENTAL_EARTH_SCIENCE/contaminant_transport/contaminant_transport_and_remediation_deep.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Contaminant Transport and Remediation: A Deep Treatise

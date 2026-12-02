@@ -1,3 +1,11 @@
+---
+title: "04 — Stress-Testing a Bank Balance Sheet: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/04_bank_balance_sheet_stress_test.md
+document_type: document
+last_reviewed: 2026-11-30
+mandate: "ensure the bank passes the stress test with a comfortable margin; identify vulnerabilities; develop mitigation strategies."
+---
 # 04 — Stress-Testing a Bank Balance Sheet: End-to-End Case Study
 
 ## 4.1 Situation and Mandate

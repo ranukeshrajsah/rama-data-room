@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-210
 keywords: [discourse, pragmatics, social-communication, conversation, meaning]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH210_DISCOURSE_PRAGMATICS_SOCIAL_COMMUNICATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Discourse, Pragmatics, and Social Communication

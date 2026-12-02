@@ -1,3 +1,10 @@
+---
+title: Release Cadence and Process
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/43_VERSION_HISTORY/06_RELEASE_CADENCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Release Cadence and Process
 
 **Document type:** Process guide · **Applies to:** all corpus versions · **Effective:** v0.2.0 onwards

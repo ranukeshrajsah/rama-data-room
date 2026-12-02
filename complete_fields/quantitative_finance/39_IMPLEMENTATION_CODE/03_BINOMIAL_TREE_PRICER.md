@@ -1,3 +1,11 @@
+---
+title: Binomial Tree Option Pricer
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/03_BINOMIAL_TREE_PRICER.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** intermediate · **Prerequisites:** `numpy`, `scipy.stats`"
+---
 # Binomial Tree Option Pricer
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** intermediate · **Prerequisites:** `numpy`, `scipy.stats`

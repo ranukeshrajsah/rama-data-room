@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/leaf_apex.md
 ---
 
 **Leaf apex** describes the upper tip of the leaf blade — its shape and termination. Standard terms include **acute** (pointed, angle <90°), **acuminate** (long-tapering to a point), **obtuse** (rounded, angle >90°), **rounded** (smoothly curved), **emarginate** (with a shallow notch), **truncate** (appearing cut off), **mucronate** (with a small pointed tip), and **cuspidate** (with a sharp point). The leaf apex is a diagnostic character in plant identification.

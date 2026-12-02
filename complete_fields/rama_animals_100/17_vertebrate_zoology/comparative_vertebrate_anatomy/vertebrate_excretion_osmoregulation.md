@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_excretion_osmoregulation.md
 ---
 
 Vertebrates must maintain internal osmotic balance while excreting nitrogenous waste. This document reviews the mechanisms of osmoregulation and nitrogenous waste excretion across vertebrate groups, emphasizing the evolutionary transitions from aquatic to terrestrial life.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Parker & Riches 1993; Westwood et al. 2010; Rodenburg et al. 2010; Butler & Moseley 1997
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/parasitic_plants/striga_and_agricultural_parasites.md
 ---
 
 Parasitic plants are major agricultural pests. Among them, ***Striga*** species (witchweeds) are the most devastating, causing billions of dollars in losses to cereal crops in sub-Saharan Africa.

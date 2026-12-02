@@ -1,3 +1,10 @@
+---
+title: Zhuangzi
+corpus_id: figures
+corpus_path: figures/zhuangzi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       ZHUANGZI OF CHINA
                     A Comprehensive Intellectual Biography

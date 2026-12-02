@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-190
 keywords: [animal-models, translational-research, psychopathology, stress, validity]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH190_ANIMAL_MODELS_PSYCHOPATHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Animal Models of Psychopathology and Translational Research

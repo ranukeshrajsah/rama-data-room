@@ -1,3 +1,10 @@
+---
+title: "27 — Quantitative Strategies for Fixed Income Relative Value"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/27_Fixed_Income_Relative_Value.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 27 — Quantitative Strategies for Fixed Income Relative Value
 
 ## 27.1 Fixed Income Relative Value

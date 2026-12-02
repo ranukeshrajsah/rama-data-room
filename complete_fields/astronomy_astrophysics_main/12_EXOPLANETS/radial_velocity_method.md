@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [radial velocity, Doppler spectroscopy, stellar wobble, exoplanet mass, HARPS, ESPRESSO, spectrograph, reflex motion]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/radial_velocity_method.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Radial Velocity Method — Measuring Stellar Wobble to Detect Exoplanets

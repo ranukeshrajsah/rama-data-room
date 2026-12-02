@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/seeds/seed_banks.md
 ---
 
 **Seed banks** are reservoirs of viable seeds that persist in the environment or in storage, providing a buffer against unfavorable conditions and a source of regeneration after disturbance. There are two major types: **soil seed banks** — natural accumulations of seeds in soil — and **genebanks** — curated collections maintained for conservation and research. Both are critical for plant population persistence, ecological restoration, and crop diversity conservation (see `seed_dormancy.md`, `seed_viability_and_longevity.md`).

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/root_and_tuber_crops/taro_and_other_aroids.md
 ---
 
 This document covers **taro** (*Colocasia esculenta* (L.) Schott) and other **aroids** — a diverse group of tuber-bearing plants in the family Araceae that are important crops in tropical and subtropical regions.

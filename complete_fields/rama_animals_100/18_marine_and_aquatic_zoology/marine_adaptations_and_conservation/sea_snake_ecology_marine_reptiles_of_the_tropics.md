@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/sea_snake_ecology_marine_reptiles_of_the_tropics.md
 ---
 
 Sea snakes—snakes that live in the ocean—are among the most specialized and fascinating reptiles on Earth. They are found in tropical and subtropical waters of the Indo-Pacific and are highly adapted to marine life. This document describes sea snake ecology, their adaptations, and their conservation status.

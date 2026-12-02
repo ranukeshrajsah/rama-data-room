@@ -1,3 +1,10 @@
+---
+title: "Division 2: Stochastic Finance - Detailed Topics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/08_GEOMETRIC_BROWNIAN_MOTION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 2: Stochastic Finance - Detailed Topics
 
 ## Topic: Geometric Brownian Motion

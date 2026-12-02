@@ -11,6 +11,10 @@ evidence_notes: |
   hazard communication, geoscience education, and planetary stewardship.
   No fabricated citations; Further Reading lists only canonical works and
   real instruments/events.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/societal_earth_sciences/geoheritage_policy_ethics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geoheritage, Policy & Ethics

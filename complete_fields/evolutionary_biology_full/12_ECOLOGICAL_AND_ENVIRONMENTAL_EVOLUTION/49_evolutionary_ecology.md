@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-eco
 keywords: [evolutionary ecology, selection pressures, niche, competition, coexistence, community evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/12_ECOLOGICAL_AND_ENVIRONMENTAL_EVOLUTION/49_evolutionary_ecology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Ecology

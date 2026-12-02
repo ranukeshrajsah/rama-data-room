@@ -14,6 +14,10 @@ abstract: "Combinatorial optimization: problem classes (NP-hard, approximation),
 keywords: [combinatorial optimization, NP-hard, approximation algorithms, dynamic programming, branch and bound, heuristics, local search]
 sources: [Vazirani "Approximation Algorithms", Papadimitriou "Computational Complexity", Cormen "Introduction to Algorithms"]
 related: [dm-graph-theory, dm-recurrence-relations, dm-combinatorics-counting]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/16_combinatorial_optimization.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Combinatorial Optimization: Problems and Techniques

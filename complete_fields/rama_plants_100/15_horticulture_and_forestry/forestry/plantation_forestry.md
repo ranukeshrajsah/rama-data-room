@@ -10,6 +10,7 @@ geographic_scope: global — tropical and subtropical regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/plantation_forestry.md
 ---
 
 **Plantation forestry** is the establishment and management of artificial forests — typically even-aged, single-species or few-species stands grown intensively for timber, pulpwood, biomass, or other products. Plantations are the dominant form of forest production in many tropical and subtropical regions, and are increasingly important in temperate regions for wood fiber production. Plantation forestry is distinguished by intensive management: site preparation, planting, weed control, fertilization, thinning, and protection from pests and diseases.

@@ -1,3 +1,11 @@
+---
+title: 10 treaty of westphalia
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/10_treaty_of_westphalia.md
+document_type: document
+last_reviewed: 2026-11-30
+the_treaty_of_westphalia: THE BIRTH OF THE MODERN STATE SYSTEM
+---
 ================================================================================
 THE TREATY OF WESTPHALIA: THE BIRTH OF THE MODERN STATE SYSTEM
 A Comprehensive Treatise on the 1648 Peace That Transformed

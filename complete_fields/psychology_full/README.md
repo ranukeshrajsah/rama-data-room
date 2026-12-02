@@ -1,3 +1,15 @@
+---
+title: Psychology Knowledge Corpus
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+target_word_count: "~1,000,000 words"
+categories: "36 (A-AJ)"
+chapters: "270+ generated chapters across the category directories"
+knowledge_levels: "L1 (Foundational) through L5 (Research)"
+evidence_system: "Five-category evidence classification (ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL)"
+---
 # Psychology Knowledge Corpus
 
 Psychology Knowledge Corpus — part of the Rama platform.

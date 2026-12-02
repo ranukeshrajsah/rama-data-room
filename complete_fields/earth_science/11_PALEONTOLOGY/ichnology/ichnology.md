@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 6458
 status: first_pass
 evidence_notes: "Synthesized from established ichnological, sedimentological, paleoecological, and evolutionary principles. Producer assignments and behavioral interpretations remain interpretive; uncertain cases are marked as such. No fabricated citations."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/11_PALEONTOLOGY/ichnology/ichnology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ichnology: Trace Fossils, Behavior, Paleoenvironmental Reconstruction, and the Deep-Time Record of Activity

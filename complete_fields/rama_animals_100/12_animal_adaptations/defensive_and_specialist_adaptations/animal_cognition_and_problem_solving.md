@@ -11,6 +11,8 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Shettleworth 2010; Griffin 1984; Heyes & Huber 2000; Seed & Byrne 2000
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/animal_cognition_and_problem_solving.md
+document_type: document
 ---
 
 Animal cognition — the study of mental processes in animals — examines how animals perceive, learn, remember, and solve problems. Cognition ranges from simple learning to complex problem-solving, tool use, and social cognition. This document provides an overview of animal cognition as it relates to adaptation — how cognitive abilities evolve in response to ecological pressures.

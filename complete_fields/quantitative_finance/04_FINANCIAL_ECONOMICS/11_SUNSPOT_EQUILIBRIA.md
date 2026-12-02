@@ -1,3 +1,10 @@
+---
+title: "Sunspot Equilibria: Extrinsic Uncertainty and Self-Fulfilling Prophesies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/11_SUNSPOT_EQUILIBRIA.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Sunspot Equilibria: Extrinsic Uncertainty and Self-Fulfilling Prophesies
 
 ## 1. The Sunspot Hypothesis

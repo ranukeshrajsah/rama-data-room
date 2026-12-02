@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Ediacaran through Cambrian, approximately 635–485 million years ago
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/precambrian_and_cambrian/precambrian_and_cambrian_animal_origins.md
 ---
 
 The origin of animals is one of the deepest questions in evolutionary biology. The Precambrian fossil record contains possible early animals, microbial mats and other enigmatic organisms, but the first unambiguous animal fossils appear in the Ediacaran and diversify explosively during the Cambrian. This transition marks the beginning of the Phanerozoic and the rise of complex body plans, predation, skeletons and ecosystems.

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/guiana_shield_flora.md
 ---
 
 **The Guiana Shield flora** comprises the vascular plants of the **Guiana Shield** — a Precambrian geological province covering ~1.7 million km² of northeastern South America, including **Guyana, Suriname, French Guiana, and parts of Venezuela, Brazil, and Colombia**. It is one of the most botanically diverse and least-studied regions in the world, with an estimated **9,000–12,000 vascular plant species**, exceptionally high endemism in the uplands and tepuis, and a flora shaped by its ancient geology, nutrient-poor soils, and isolation from the rest of the Amazon basin — see *amazonian_flora.md* for the broader Amazonian context and *tepui_flora.md* for the unique tepui vegetation.

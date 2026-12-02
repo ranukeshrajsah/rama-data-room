@@ -1,3 +1,10 @@
+---
+title: Chandragupta maurya
+corpus_id: figures
+corpus_path: figures/chandragupta_maurya.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     CHANDRAGUPTA MAURYA
               A TREATISE ON THE LIFE, CONQUESTS, AND

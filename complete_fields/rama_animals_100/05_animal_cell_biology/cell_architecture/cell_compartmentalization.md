@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_architecture/cell_compartmentalization.md
 ---
 
 Animal cells are defined not by any single organelle but by a fundamental architectural strategy: **compartmentalization** — the partitioning of one cell into chemically and functionally distinct zones. This strategy is shared with most eukaryotes, yet its specific realization in animals — membrane-bound nucleus, polarized plasma membrane, extensive endomembrane system, extracellular matrix, and contractile cytoskeleton — has been shaped by roughly a billion years of multicellularity. Understanding compartments is the prerequisite for understanding how animal cells specialize, signal, metabolize, and cooperate.

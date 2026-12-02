@@ -1,3 +1,12 @@
+---
+title: "Worked Examples — Option Pricing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/01_OPTION_PRICING_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Fully-worked numerical examples of option pricing: Black–Scholes, put–call parity, implied volatility, Black-76, and a Heston sanity check."
+---
 # Worked Examples — Option Pricing
 
 **Status:** Deep

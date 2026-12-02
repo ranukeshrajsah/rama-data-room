@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/papaver.md
 ---
 
 *Papaver` L. is the poppy genus of the poppy family Papaveraceae, containing the opium poppy (*P. somniferum`) — source of morphine and other narcotic alkaloids — and hundreds of wild relatives. It is one of the most economically and culturally important genera of flowering plants.

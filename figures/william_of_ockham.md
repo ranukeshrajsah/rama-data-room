@@ -1,3 +1,10 @@
+---
+title: William of ockham
+corpus_id: figures
+corpus_path: figures/william_of_ockham.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         WILLIAM OF OCKHAM
             A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

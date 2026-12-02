@@ -12,6 +12,10 @@ evidence_notes: |
   Numerical values are representative modern estimates; observational
   uncertainties remain, especially for clouds, aerosols, ocean heat uptake,
   and Earth-system feedbacks.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/earth_system_cycles/earths_energy_budget_and_climate_engine.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Earth's Energy Budget and the Climate Engine

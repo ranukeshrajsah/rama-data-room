@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-182
 keywords: [discourse-analysis, conversation-analysis, pragmatics, speech-acts, politeness, narrative, interaction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH182_DISCOURSE_CONVERSATION_ANALYSIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Discourse and Conversation Analysis

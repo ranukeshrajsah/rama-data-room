@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-063
 keywords: [prejudice, stereotypes, discrimination, implicit-bias, social-psychology, intergroup-relations, stereotype-threat, prejudice-reduction]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/17_SOCIAL_PSYCHOLOGY/CH063_PREJUDICE_STEREOTYPES_DISCRIMINATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Prejudice, Stereotypes, and Discrimination

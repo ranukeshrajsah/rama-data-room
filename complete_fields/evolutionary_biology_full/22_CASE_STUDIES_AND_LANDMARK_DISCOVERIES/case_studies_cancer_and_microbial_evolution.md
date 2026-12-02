@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-casec
 keywords: [cancer evolution, clonal evolution, adaptive therapy, Lenski LTEE, Escherichia coli, experimental evolution, parallelism]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/case_studies_cancer_and_microbial_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Case Studies — Cancer Evolution and Experimental Evolution in Microorganisms

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/veterinary_science/veterinary_nutrition.md
 ---
 
 Veterinary nutrition is the application of nutritional science to animal health. It covers nutrient requirements, dietary management, and nutritional diseases across species. This document provides an overview of veterinary nutrition at an educational level.

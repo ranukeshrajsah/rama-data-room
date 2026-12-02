@@ -1,13 +1,17 @@
 ---
+title: "Knowledge Organization Systems: Foundations and Classification Systems"
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/15_INFORMATION_ORGANIZATION_KNOWLEDGE_STRUCTURES/CH071_KOS_FOUNDATIONS_AND_CLASSIFICATION_SYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: AIIS-15-071
-title: Knowledge Organization Systems: Foundations and Classification Systems
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-div12-15
-keywords: [knowledge organization systems, classification theory, enumerative classification, faceted classification, analytico-synthetic classification, DDC, UDC, LCC, subject analysis, taxonomies]
-evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+keywords: "[knowledge organization systems, classification theory, enumerative classification, faceted classification, analytico-synthetic classification, DDC, UDC, LCC, subject analysis, taxonomies]"
+evidence_labels: "[ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]"
 ---
 
 # Knowledge Organization Systems: Foundations and Classification Systems

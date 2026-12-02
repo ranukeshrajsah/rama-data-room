@@ -4,6 +4,10 @@ subtitle: A comprehensive treatise on biogeochemistry, element cycling, redox pr
 authoring_agent: AG-13
 date: 2026-11-24
 scope: Earth-science corpus; 10_SOIL_AND_BIOGEOCHEMISTRY/biogeochemical_cycles
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/10_SOIL_AND_BIOGEOCHEMISTRY/biogeochemical_cycles/biogeochemistry_and_element_cycles.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Biogeochemistry and Element Cycles

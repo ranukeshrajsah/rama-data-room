@@ -7,6 +7,10 @@ agent: dept6-math-econ
 date: 2026-11-24
 written: 2026-11-24
 language: en
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/06_MATHEMATICAL_ECONOMICS/55_stochastic-processes-dynamic-systems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 55. Stochastic Processes and Dynamic Systems in Economics

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/soil_fertility_and_crop_nutrition.md
 ---
 
 **Soil fertility and crop nutrition** concerns the availability and management of nutrients for crop growth. Nutrient supply is a primary determinant of yield, alongside water, light, and genetic potential.

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.9
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~36,500 cumulative (this installment 5,662 by wc -w)"
+completion_status: "IN PROGRESS — Installment 10 (of variable count; see continuity record)"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–9 of this treatise; variational calculus (introductory);"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

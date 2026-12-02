@@ -14,6 +14,10 @@ sources: [Craig Introduction to Robotics, Siciliano & Khatib Handbook of Robotic
 evidence_class: mathematically_proven
 related: [rob-01, rob-03, rob-04]
 status: IN PROGRESS
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/02_kinematics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Robot Kinematics: Forward and Inverse Kinematics

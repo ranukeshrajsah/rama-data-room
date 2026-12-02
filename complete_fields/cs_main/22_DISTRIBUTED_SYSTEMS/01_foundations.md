@@ -19,6 +19,10 @@ evidence_class: mathematically_proven
 related: [ds-02-communication, ds-05-consensus, ds-10-consistency-models]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/01_foundations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Foundations of Distributed Systems

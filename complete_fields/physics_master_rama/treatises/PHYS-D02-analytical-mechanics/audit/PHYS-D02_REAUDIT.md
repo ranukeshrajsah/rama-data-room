@@ -1,3 +1,11 @@
+---
+title: "PHYS-D02 ANALYTICAL MECHANICS — REAUDIT / DISPOSITION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/audit/PHYS-D02_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Following:** audit/PHYS-D02_AUDIT.md · **Standard:** standards/AUDIT_PROMPT.md closure protocol"
+---
 # PHYS-D02 ANALYTICAL MECHANICS — REAUDIT / DISPOSITION
 
 **Date:** 2026-11-24 · **Following:** audit/PHYS-D02_AUDIT.md · **Standard:** standards/AUDIT_PROMPT.md closure protocol

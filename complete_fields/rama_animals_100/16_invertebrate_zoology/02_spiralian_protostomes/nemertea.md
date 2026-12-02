@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: digestive, nervous, integumentary
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/nemertea.md
 ---
 
 Nemerteans (ribbon worms) are unsegmented, elongated worms with a complete through-gut and a unique eversible proboscis armed with a stylet, found in marine, freshwater, and terrestrial habitats. They are among the most important predators of small invertebrates in many ecosystems and include some of the longest animals on Earth.

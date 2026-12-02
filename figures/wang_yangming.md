@@ -1,3 +1,10 @@
+---
+title: Wang yangming
+corpus_id: figures
+corpus_path: figures/wang_yangming.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         WANG YANGMING
         A Comprehensive Philosophical and Historical Biography

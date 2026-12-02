@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-003
 keywords: [scientific-method, research-methods, replication, peer-review, open-science]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH003_PSYCHOLOGY_AS_A_SCIENTIFIC_DISCIPLINE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Psychology as a Scientific Discipline

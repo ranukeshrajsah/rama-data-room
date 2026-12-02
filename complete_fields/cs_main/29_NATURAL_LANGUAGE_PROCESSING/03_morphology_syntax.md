@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP 3rd ed. ch. 12-18, Manning & Schutze ch. 9-11, N
 evidence_class: widely_accepted_practice
 related: [nlp-01, nlp-02, nlp-05]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/03_morphology_syntax.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Morphology and Syntax: The Structure of Words and Sentences

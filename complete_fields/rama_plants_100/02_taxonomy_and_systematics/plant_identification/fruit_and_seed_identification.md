@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/fruit_and_seed_identification.md
 ---
 
 **Fruit and seed identification** uses the structure, morphology, and dispersal adaptations of fruits and seeds to name plants — often the most reliable identification material when flowers are absent. Fruits persist longer than flowers and are frequently encountered outside the flowering season; seeds are durable, widely dispersed, and often the only material available in herbarium collections, seed banks, and forensic or archaeological contexts. This document describes fruit types, seed characters, and identification strategies; see `morphological_identification.md`, `vegetative_vs_floral_identification.md`, `microscopic_identification.md`, and `identification_uncertainty.md`.

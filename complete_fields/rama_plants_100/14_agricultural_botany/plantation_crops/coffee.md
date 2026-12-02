@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/coffee.md
 ---
 
 **Coffee** (*Coffea* spp.) is a major beverage crop grown on about 10 million hectares worldwide, primarily in Brazil, Vietnam, Colombia, Indonesia, and Ethiopia. It is valued for its stimulant properties (caffeine) and economic importance.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/underutilized_and_orphan_crops.md
 ---
 
 **Underutilized crops** are plant species that are cultivated or have potential for cultivation but are not widely grown or traded globally. **Orphan crops** are crops of local or regional importance that receive little research, development, or market attention. Together, they represent a vast reservoir of biodiversity and potential food security solutions.

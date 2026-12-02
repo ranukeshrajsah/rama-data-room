@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mola
 keywords: [phylogenomics, gene_tree_species_tree, incomplete_lineage_sorting, horizontal_gene_transfer, multispecies_coalescent, phylogenetic_networks, phylogenetic_inference]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/09_MOLECULAR_AND_GENOMIC_EVOLUTION/35_phylogenomics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Phylogenomics — Genome-Scale Phylogenetic Inference and the Challenge of Discordance

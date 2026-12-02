@@ -1,3 +1,10 @@
+---
+title: PHYS-D29-superconductivity
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D29-superconductivity
 
 PHYS-D29-superconductivity — part of the Rama platform.

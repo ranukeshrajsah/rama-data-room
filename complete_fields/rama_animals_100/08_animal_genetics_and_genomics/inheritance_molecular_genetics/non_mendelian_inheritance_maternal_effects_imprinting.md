@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/inheritance_molecular_genetics/non_mendelian_inheritance_maternal_effects_imprinting.md
 ---
 
 # Non-Mendelian Inheritance — Maternal Effects, Genomic Imprinting, and Cytoplasmic Inheritance

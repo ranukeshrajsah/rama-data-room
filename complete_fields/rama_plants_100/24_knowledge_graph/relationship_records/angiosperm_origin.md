@@ -10,6 +10,7 @@ evidence_type: comparative
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/angiosperm_origin.md
 ---
 
 # Angiosperm Origins and Early Diversification

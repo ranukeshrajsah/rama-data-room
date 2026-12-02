@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/raceme.md
 ---
 
 A **raceme** is an indeterminate inflorescence where flowers are borne on pedicels (stalks) along a central axis (rachis), with the youngest flowers at the apex and the oldest at the base. The axis continues to grow, producing new flowers until it terminates — making it indeterminate.

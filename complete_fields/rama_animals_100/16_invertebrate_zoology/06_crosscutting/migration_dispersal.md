@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/migration_dispersal.md
 ---
 
 Invertebrate migration and dispersal are essential for gene flow, colonization of new habitats, and population persistence. Invertebrates disperse through diverse mechanisms: active movement, passive transport, and human-mediated transport.

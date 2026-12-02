@@ -11,6 +11,9 @@ status: first_pass
 last_reviewed: null
 source_mix: "established landslide science (Varnes/Cruden/Hungr classification, USGS, peer-reviewed literature) + documented disasters; no fabricated citations"
 notes: "Companion treatise covering classification schemes (Varnes 1978, Cruden & Varnes 1996, Hungr et al. update), mechanics of slides/debris flows/rockfalls/earthflows/spreads/creep, triggers, susceptibility mapping, runout modeling, monitoring (InSAR, inclinometers), early warning, case studies (Freetown 2017, Oso 2014, Wenchuan 2008, Zhouqu 2010, Hiroshima 2014, Kerala 2021), and DRR."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/13_NATURAL_HAZARDS/landslides/landslide_science.md
+document_type: document
 ---
 
 # Landslide Science: Classification, Mechanics, Triggers, Monitoring, and Risk Reduction

@@ -1,3 +1,10 @@
+---
+title: Chinua achebe
+corpus_id: figures
+corpus_path: figures/chinua_achebe.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         CHINUA ACHEBE
             A Comprehensive Literary Biography

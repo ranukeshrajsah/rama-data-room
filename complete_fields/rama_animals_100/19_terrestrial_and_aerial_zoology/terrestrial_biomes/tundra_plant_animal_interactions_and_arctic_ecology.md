@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/tundra_plant_animal_interactions_and_arctic_ecology.md
 ---
 
 Tundra plant-animal interactions—the relationships between plants and animals in tundra ecosystems—are among the most complex and important ecological relationships on Earth. Tundra ecosystems support diverse communities of plants and animals that interact in various ways, including pollination, herbivory, seed dispersal, and predation. This document describes tundra plant-animal interactions, the trophic ecology of tundra ecosystems, and the conservation challenges they face.

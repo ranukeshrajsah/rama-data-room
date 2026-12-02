@@ -1,3 +1,10 @@
+---
+title: Otto von Bismarck
+corpus_id: figures
+corpus_path: figures/bismarck.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Otto von Bismarck
 
 Otto von Bismarck (1815–1898) was a Prussian statesman who unified Germany and served as the first Chancellor of the German Empire from 1871 to 1890. He is widely regarded as one of the most important political figures of the nineteenth century and the chief architect of German unification.

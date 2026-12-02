@@ -1,3 +1,10 @@
+---
+title: "07. CDO Structures, Tranche Valuation, and Base Correlation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/07_cdo_tranches_and_base_correlation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. CDO Structures, Tranche Valuation, and Base Correlation
 
 ## 7.1 Introduction

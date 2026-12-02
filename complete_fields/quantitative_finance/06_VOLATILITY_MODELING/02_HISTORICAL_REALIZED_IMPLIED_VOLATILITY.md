@@ -1,3 +1,10 @@
+---
+title: "Historical, Realized, and Implied Volatility Estimation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/02_HISTORICAL_REALIZED_IMPLIED_VOLATILITY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Historical, Realized, and Implied Volatility Estimation
 
 ## 1. Introduction

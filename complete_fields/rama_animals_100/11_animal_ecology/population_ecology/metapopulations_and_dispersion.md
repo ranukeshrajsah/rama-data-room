@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Hanski 1999; Begon, Townsend & Harper 2006; Clobert et al. 2012
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/metapopulations_and_dispersion.md
 ---
 
 Most animal populations are not single, uniformly mixed units but are spatially subdivided: a network of local populations occupying patches of suitable habitat, separated by less suitable or hostile matrix. The **metapopulation** framework describes how local extinctions and recolonizations interact to determine regional persistence. This document covers metapopulation theory, source–sink dynamics, and the dispersal biology that links them.

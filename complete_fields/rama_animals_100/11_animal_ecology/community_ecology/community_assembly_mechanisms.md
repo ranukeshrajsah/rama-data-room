@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Diamond 1975; Roughgarden 1989; Weiher & Keddy 1995; Vellend 2010
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/community_assembly_mechanisms.md
+document_type: document
 ---
 
 Community assembly is the process by which species colonize a habitat and form a community. It involves a sequence of filters — dispersal, environmental conditions, and species interactions — that determine which species can persist. This document examines the mechanisms of community assembly.

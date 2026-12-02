@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [open problems, probability theory, stochastic processes, stochastic analysis, infinite-dimensional probability, random structures, inference foundations, unsolved problems]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/30_RESEARCH_FRONTIERS/CH117_FOUNDATIONAL_OPEN_PROBLEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Foundational Open Problems in Probability and Statistics
 

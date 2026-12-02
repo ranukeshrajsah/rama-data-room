@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_rotations_and_cropping_systems.md
 ---
 
 **Crop rotation** is the practice of growing different crops in sequence on the same land. **Cropping systems** are the broader set of practices that determine what is grown, where, and how. Together they are fundamental to sustainable agriculture.

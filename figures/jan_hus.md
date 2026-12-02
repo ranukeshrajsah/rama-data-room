@@ -1,3 +1,10 @@
+---
+title: Jan Hus
+corpus_id: figures
+corpus_path: figures/jan_hus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Jan Hus
 
 ## Origins and Early Career

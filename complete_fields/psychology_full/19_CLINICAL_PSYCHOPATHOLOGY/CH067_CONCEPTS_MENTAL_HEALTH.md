@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-067
 keywords: [mental-health, psychopathology, diagnosis, biopsychosocial, epidemiology, well-being]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH067_CONCEPTS_MENTAL_HEALTH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Concepts of Mental Health and Psychopathology

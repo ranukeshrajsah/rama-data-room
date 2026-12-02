@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/classification/major_plant_lineages_overview.md
 ---
 
 Viridiplantae — the green plants — comprises two major lineages: **Chlorophyta** (green algae) and **Streptophyta** (streptophyte algae plus land plants, Embryophyta). Together they contain roughly 300,000–400,000 described species, the overwhelming majority of which are land plants. This document provides a phylogenetic map of the major lineages within Viridiplantae, their approximate divergence times, and the key innovations associated with each, serving as an orienting overview for the lineage profiles in `../../03_plant_diversity/`.

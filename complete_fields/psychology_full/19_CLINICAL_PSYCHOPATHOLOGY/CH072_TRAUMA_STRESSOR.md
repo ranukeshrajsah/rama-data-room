@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-072
 keywords: [ptsd, trauma, acute-stress-disorder, complex-ptsd, dissociation, trauma-focused-therapy, emdr]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH072_TRAUMA_STRESSOR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Trauma- and Stressor-Related Disorders

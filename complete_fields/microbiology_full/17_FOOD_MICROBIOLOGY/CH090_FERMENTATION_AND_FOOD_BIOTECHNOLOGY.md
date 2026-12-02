@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-restore-ch089-090
 keywords: [food fermentation, lactic acid bacteria, homofermentative, heterofermentative, Saccharomyces, koji, Acetobacter, vinegar, dairy fermentation, cheese, yogurt, kefir, sourdough, kimchi, sauerkraut, natto, fish sauce, beer, wine, kombucha, probiotics, starter cultures, bacteriophage, process control]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/17_FOOD_MICROBIOLOGY/CH090_FERMENTATION_AND_FOOD_BIOTECHNOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 ![Bacterial growth curve: lag→log→stationary→death](assets/growth_curve.png) <!-- asset:microbiology_full-growth_curve.png -->

@@ -6,6 +6,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Irving Fisher (1867–1947)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/irving_fisher.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Irving Fisher (1867–1947)

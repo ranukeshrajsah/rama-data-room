@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-164
 keywords: [motivation, achievement, health-behavior, self-regulation, persistence]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH164_MOTIVATION_ACHIEVEMENT_HEALTH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Motivation in Achievement, Health, and Everyday Behavior

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/parenchyma_cells.md
 ---
 
 **Parenchyma** is the fundamental plant cell type — the "default" cell that fills the ground tissue of leaves, stems, roots, and fruits. Parenchyma cells are thin-walled, living at maturity, and metabolically versatile: they perform photosynthesis, store starch and water, transport nutrients, and provide mechanical support through turgor. They are the most abundant cell type in most plant organs and serve as the developmental precursor for more specialized cell types.

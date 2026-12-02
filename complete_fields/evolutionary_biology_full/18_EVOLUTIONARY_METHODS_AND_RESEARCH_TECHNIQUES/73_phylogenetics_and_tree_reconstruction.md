@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-metha
 keywords: [phylogenetics, cladistics, parsimony, maximum likelihood, Bayesian inference, species tree]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/73_phylogenetics_and_tree_reconstruction.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 # Phylogenetics and Tree Reconstruction
 

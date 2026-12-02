@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-149
 keywords: [police-psychology, investigative-interviewing, cognitive-interview, interrogation, offender-profiling, stress-management, police-selection]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/24_FORENSIC_LEGAL/CH149_POLICE_PSYCHOLOGY_INVESTIGATIVE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Police Psychology and Investigative Interviewing

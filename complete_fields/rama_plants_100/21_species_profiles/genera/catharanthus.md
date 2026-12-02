@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/catharanthus.md
 ---
 
 *Catharanthus* G.Don is a small genus of the dogbane family Apocynaceae, containing the Madagascar periwinkle (*C. roseus*) — a major source of anticancer alkaloids — and a few related species. The genus was formerly included in *Vinca*.

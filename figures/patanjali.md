@@ -1,3 +1,10 @@
+---
+title: Patanjali
+corpus_id: figures
+corpus_path: figures/patanjali.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    PATANJALI
         A Comprehensive Philosophical Biography

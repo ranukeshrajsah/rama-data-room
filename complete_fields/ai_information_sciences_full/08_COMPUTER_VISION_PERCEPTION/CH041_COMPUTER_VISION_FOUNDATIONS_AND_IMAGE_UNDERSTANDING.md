@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [computer vision, image formation, pixel representation, color, filtering, transforms, feature detection, classification, detection, segmentation, VQA]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/08_COMPUTER_VISION_PERCEPTION/CH041_COMPUTER_VISION_FOUNDATIONS_AND_IMAGE_UNDERSTANDING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Computer Vision Foundations and Image Understanding

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/amphibians_and_reptiles.md
 ---
 
 Amphibians and reptiles are the two major groups of non-avian, non-mammalian tetrapods — the "cold-blooded" vertebrates. Together they represent over 17,000 described species found in a wide range of habitats worldwide, from tropical rainforests to arid deserts to alpine meadows. Amphibians are characterized by a dual life cycle (aquatic larval stage and terrestrial adult stage) and permeable skin; reptiles are characterized by scaly skin, amniotic eggs, and (in most) fully terrestrial life cycles. This document provides an overview of amphibian and reptilian diversity, anatomy, physiology, ecology, and evolution.

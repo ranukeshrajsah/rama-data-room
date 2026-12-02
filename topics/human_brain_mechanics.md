@@ -1,3 +1,11 @@
+---
+title: Human brain mechanics
+corpus_id: human_brain_mechanics_md
+corpus_path: human_brain_mechanics.md
+document_type: document
+last_reviewed: 2026-11-30
+chapter_1: "INTRODUCTION — THE THREE-POUND UNIVERSE"
+---
 HOW DOES THE HUMAN BRAIN WORK?
 A Comprehensive Examination of the Brain's Structure, Functions, Development, and Role in Producing Human Thought, Behaviour, Memory, Emotions, Consciousness, and Intelligence
 

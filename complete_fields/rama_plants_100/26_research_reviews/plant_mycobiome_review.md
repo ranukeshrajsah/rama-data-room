@@ -11,6 +11,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_mycobiome_review.md
 ---
 
 The **plant mycobiome** — the community of fungi associated with a plant host — is one of the most diverse and functionally important components of plant biology, yet it remains far less characterized than the bacterial microbiome. Fungi colonize every plant surface and internal tissue, forming relationships that range from mutualism to parasitism to commensalism. This review synthesizes current knowledge of the plant mycobiome: its composition, assembly, functions, evolutionary dynamics, and the methodological challenges that limit our understanding.

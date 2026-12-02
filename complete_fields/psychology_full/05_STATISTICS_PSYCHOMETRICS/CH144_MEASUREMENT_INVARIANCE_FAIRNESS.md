@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-144
 keywords: [measurement-invariance, differential-item-functioning, fairness, cross-cultural-assessment, bias]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/05_STATISTICS_PSYCHOMETRICS/CH144_MEASUREMENT_INVARIANCE_FAIRNESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Measurement Invariance, Fairness, and Cross-Cultural Assessment

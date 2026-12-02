@@ -1,3 +1,11 @@
+---
+title: "13 — Numerical Stability, Conditioning, and Error Analysis"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/13_NUMERICAL_STABILITY_CONDITIONING.md
+document_type: document
+last_reviewed: 2026-11-30
+rule_of_thumb: "a problem is well-conditioned if $\\kappa \\lesssim 1/\\varepsilon \\approx 4.5 \\times 10^{15}$ — but for practical accuracy, $\\kappa \\lesssim 10^6$ is desirable. Financial matrices (covariance, correlation, factor loadings) routinely have $\\kappa \\in [10^3, 10^8]$ — borderline."
+---
 # 13 — Numerical Stability, Conditioning, and Error Analysis
 
 ## 13.1 The condition number

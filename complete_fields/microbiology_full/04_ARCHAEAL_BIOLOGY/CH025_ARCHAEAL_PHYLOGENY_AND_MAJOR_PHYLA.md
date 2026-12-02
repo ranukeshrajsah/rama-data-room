@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [Archaea, Euryarchaeota, Thermoproteota, Crenarchaeota, Asgardarchaeota, DPANN, Thaumarchaeota, Nitrososphaerota, Halobacteria, methanogens, phylogeny, GTDB, Woese, ether lipids, S-layer]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/04_ARCHAEAL_BIOLOGY/CH025_ARCHAEAL_PHYLOGENY_AND_MAJOR_PHYLA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Archaeal Phylogeny and Major Phyla — Euryarchaeota, Thermoproteota, Asgardarchaeota, and DPANN

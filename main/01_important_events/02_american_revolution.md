@@ -1,3 +1,11 @@
+---
+title: 02 american revolution
+corpus_id: main
+corpus_path: main/01_important_events/02_american_revolution.md
+document_type: document
+last_reviewed: 2026-11-30
+the_american_revolution: "CAUSES, COURSE, AND CONSEQUENCES"
+---
 ================================================================================
 THE AMERICAN REVOLUTION: CAUSES, COURSE, AND CONSEQUENCES
 A Comprehensive Treatise on the War That Created the United States

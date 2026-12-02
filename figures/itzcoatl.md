@@ -1,3 +1,10 @@
+---
+title: Itzcoatl
+corpus_id: figures
+corpus_path: figures/itzcoatl.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Itzcoatl
 
 Itzcoatl (also spelled Itzcoatl or Itzcoatl), meaning "Obsidian Serpent" in Nahuatl, was the fourth tlatoani (emperor) of the Aztec Empire, ruling from 1428 to 1440. He is credited with completing the transformation of the Mexica (Aztec) people from a tributary state into an independent empire and with laying the foundations of the imperial system that would dominate Mesoamerica for nearly two centuries.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_physiology.md
 ---
 
 Plant physiology is the study of how plants function — how they capture energy, transport water and nutrients, grow, reproduce, and respond to their environment. It is the mechanistic core of botany: morphology describes what plants look like, anatomy how they are built, and physiology how those structures work. The field spans molecular mechanisms (photosynthetic proteins, hormone receptors) to whole-plant processes (growth, reproduction) and ecological performance (adaptation, stress tolerance). For the historical development see `history_of_botany/development_of_plant_physiology.md`; for the underlying cell biology see `plant_cell_biology_overview.md`.

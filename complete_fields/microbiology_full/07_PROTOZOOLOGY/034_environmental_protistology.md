@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-34
 keywords: [protistology, protozoa, freshwater protists, marine protists, soil protists, free-living amoebae, predatory protists, phototrophic protists, nutrient cycling, protist food webs, microbial eukaryote evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/07_PROTOZOOLOGY/034_environmental_protistology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Environmental Protistology

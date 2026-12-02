@@ -1,3 +1,12 @@
+---
+title: Data Construction Methodology
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/11_DATA_CONSTRUCTION_METHODOLOGY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Methods for constructing research-grade datasets: survivorship-bias-free index construction, point-in-time database building, delisting handling, corporate-action adjustment, and data licensing/legal considerations."
+---
 # Data Construction Methodology
 
 **Status:** Deep (first pass)

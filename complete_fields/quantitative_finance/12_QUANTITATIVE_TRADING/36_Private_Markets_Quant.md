@@ -1,3 +1,10 @@
+---
+title: "38 — Quantitative Strategies for Private Markets and Illiquid Assets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/36_Private_Markets_Quant.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 38 — Quantitative Strategies for Private Markets and Illiquid Assets
 
 ## 38.1 Private Markets Overview

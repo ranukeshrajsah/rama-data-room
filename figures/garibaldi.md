@@ -1,3 +1,10 @@
+---
+title: Giuseppe Garibaldi
+corpus_id: figures
+corpus_path: figures/garibaldi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Giuseppe Garibaldi
 
 Giuseppe Garibaldi (1807–1882) was an Italian military leader and nationalist who played a central role in the unification of Italy. He is best known for his military campaigns in southern Italy and Sicily, which led to the overthrow of the Bourbon monarchy and the creation of the Kingdom of Italy.

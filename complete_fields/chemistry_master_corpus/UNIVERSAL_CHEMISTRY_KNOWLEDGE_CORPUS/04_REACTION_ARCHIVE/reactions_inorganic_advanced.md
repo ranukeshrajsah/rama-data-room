@@ -1,3 +1,10 @@
+---
+title: "Reaction Archive — Inorganic/Industrial Reactions (Advanced, Part B)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/04_REACTION_ARCHIVE/reactions_inorganic_advanced.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Reaction Archive — Inorganic/Industrial Reactions (Advanced, Part B)
 - Archive ID: RXN-INORG-ADV
 - Authoring agent: W3 (archive agent, round 2)

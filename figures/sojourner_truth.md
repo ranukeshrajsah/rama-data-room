@@ -1,3 +1,10 @@
+---
+title: Sojourner Truth
+corpus_id: figures
+corpus_path: figures/sojourner_truth.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Sojourner Truth
 
 ## Early Life in Slavery

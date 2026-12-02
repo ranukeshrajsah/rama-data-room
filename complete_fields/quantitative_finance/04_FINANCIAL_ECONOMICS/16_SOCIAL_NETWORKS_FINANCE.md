@@ -1,3 +1,10 @@
+---
+title: Social Interactions and Networks in Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/16_SOCIAL_NETWORKS_FINANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Social Interactions and Networks in Finance
 
 ## 1. Why Networks Matter in Finance

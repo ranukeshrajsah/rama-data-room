@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 15 — MODERN AND QUANTUM OPTICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/installments/PHYS-D15-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D15
+department: "I — Foundations of Physics"
+domain_number: 15
+domain_title: Modern and Quantum Optics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "PENDING (this installment; updated at end of file)"
+completion_status: "IN PROGRESS — Installment 1 (see continuity record)"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Vector calculus, Fourier analysis, quantum mechanics at operator level (PHYS-D20), Maxwell's equations in media (PHYS-D11/D12), classical wave optics (PHYS-D14)"
+primary_subjects: "Laser physics, nonlinear optics, quantum optics formalism, cavity QED, ultrafast/attosecond physics, quantum metrology and imaging"
+related_domains: "PHYS-D11, PHYS-D12, PHYS-D14, PHYS-D18, PHYS-D20, PHYS-D21, PHYS-D24, PHYS-D25, PHYS-D27, PHYS-D44, PHYS-D45, PHYS-D49"
+mathematical_requirements: "Maxwell's equations, coupled-mode theory, ODE/PDE systems, Fourier optics, operator theory, stochastic processes"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Einstein 1905/1917; Planck 1901; Compton 1923; Dirac 1927; Townes 1954; Schawlow–Townes 1958; Maiman 1960; Javan 1960/61 [D15-B01–B15]"
+secondary_sources: "Siegman *Lasers*; Loudon; Fox; Milonni; Boyd; Svelto; Diels & Rudolph; Mandel & Wolf; Glauber"
+known_limitations: "Installments 2–11 pending; Parts 2b–15 incomplete"
+next_installment: "PHYS-D15-Inst-02.md (Part 2b history 1960–present + Part 3)"
+---
 # PHYSICS DOMAIN 15 — MODERN AND QUANTUM OPTICS
 
 ```

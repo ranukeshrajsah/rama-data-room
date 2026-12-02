@@ -1,3 +1,10 @@
+---
+title: PHYS-D02-analytical-mechanics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D02-analytical-mechanics
 
 PHYS-D02-analytical-mechanics — part of the Rama platform.

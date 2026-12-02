@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-final-gapfill
 keywords: [information science terminology, knowledge organization, classification, metadata, cataloging, archives, digital libraries, controlled vocabularies, bibliometrics]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/29_GLOSSARIES_DICTIONARIES/CH149_INFORMATION_SCIENCE_TERMINOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Information Science Terminology — Library, Archives, Metadata, and Knowledge Organization

@@ -1,3 +1,10 @@
+---
+title: Sun tzu
+corpus_id: figures
+corpus_path: figures/sun_tzu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
 SUN TZU A Comprehensive Biography of the Author of The Art of War
 ================================================================================

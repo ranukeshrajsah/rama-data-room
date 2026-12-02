@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/orchidaceae.md
 ---
 
 **Orchidaceae** is the second-largest flowering-plant family, with roughly **28,000–30,000 species** in ~800–900 genera (POWO estimates). Orchids are perennial herbs, rarely shrubs or vines, characterized by highly specialized flowers with a single fertile stamen (the **gynostemium**), a fused column of style and stamens, and often a modified petal — the **labellum** — that functions as a pollinator attractant. The family is renowned for extraordinary floral diversity, obligate or facultative mycorrhizal associations, and immense horticultural and economic value.

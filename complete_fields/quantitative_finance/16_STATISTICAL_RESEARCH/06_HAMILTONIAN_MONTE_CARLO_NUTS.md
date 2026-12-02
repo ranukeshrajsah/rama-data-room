@@ -1,3 +1,10 @@
+---
+title: "06 — Hamiltonian Monte Carlo and the No-U-Turn Sampler"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/06_HAMILTONIAN_MONTE_CARLO_NUTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06 — Hamiltonian Monte Carlo and the No-U-Turn Sampler
 
 ## 6.1 Why gradient-based sampling

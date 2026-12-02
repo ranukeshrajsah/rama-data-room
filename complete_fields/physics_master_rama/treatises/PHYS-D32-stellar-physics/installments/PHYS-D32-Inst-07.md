@@ -1,3 +1,28 @@
+---
+title: "PHYSICS DOMAIN 32 — STELLAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/installments/PHYS-D32-Inst-07.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D32
+department: "VII — Astrophysics and Cosmology"
+domain_number: 32
+domain_title: Stellar Physics
+version: 1.6
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "84,000"
+actual_word_count: "~7,200 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 7 (of 10 planned)"
+academic_level: Postgraduate / research monograph
+prerequisite_knowledge: "Parts 1–6 Part A (Installments 1–6)"
+primary_subjects: "nuclear astrophysics frameworks, atmosphere frameworks, evolutionary frameworks, binary frameworks, structural/transport phenomena, atmospheric/spectroscopic phenomena"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D06, PHYS-D07, PHYS-D08, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D23, PHYS-D31, PHYS-D33, PHYS-D34, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D48, PHYS-D49"
+primary_sources: "As previous installments; keys per plan/BIBLIOGRAPHY.md (B01–B546)"
+known_limitations: "Installments 8–10 pending"
+next_installment: "PHYS-D32-Inst-08.md (Part 7 Part B + Part 8)"
+---
 # PHYSICS DOMAIN 32 — STELLAR PHYSICS
 
 ```

@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [complex organic molecules, COMs, methanol, methyl cyanide, formamide, prebiotic chemistry, hot cores, cold cores, protoplanetary disks, comets]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/complex_organic_molecules.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Complex Organic Molecules in Space

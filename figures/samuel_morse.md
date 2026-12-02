@@ -1,3 +1,10 @@
+---
+title: Samuel morse
+corpus_id: figures
+corpus_path: figures/samuel_morse.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        SAMUEL MORSE
             A Comprehensive Biographical Portrait

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/ecosystem_functions/habitat_provision.md
 ---
 
 **Habitat provision** is the ecosystem function by which plants create and maintain habitats for other organisms. Plants provide food, shelter, nesting sites, and microclimates for animals, fungi, and other organisms, supporting the vast majority of terrestrial biodiversity. Without plants, terrestrial ecosystems would collapse — plants are the foundation of food webs and habitat structure (see `primary_productivity.md`, `nutrient_cycling.md`, `soil_stabilization_and_water_regulation.md`).

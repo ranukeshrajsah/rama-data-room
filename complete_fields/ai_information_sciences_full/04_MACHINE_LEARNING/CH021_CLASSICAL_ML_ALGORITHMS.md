@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04rem-05
 keywords: [decision trees, random forests, gradient boosting, XGBoost, LightGBM, support vector machines, kernel methods, Gaussian processes, hidden Markov models, naive Bayes, k-nearest neighbors]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/04_MACHINE_LEARNING/CH021_CLASSICAL_ML_ALGORITHMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Classical Machine Learning Algorithms: A Deep Dive into Trees, Ensembles, SVMs, Gaussian Processes, and Sequence Models

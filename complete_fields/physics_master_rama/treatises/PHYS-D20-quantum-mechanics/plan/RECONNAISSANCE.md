@@ -1,3 +1,13 @@
+---
+title: "PHYS-D20 QUANTUM MECHANICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D20-quantum-mechanics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D20-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "100,000 words — maximum-tier domain; **multi-volume plan approved** (BLUEPRINT §13: \"D20 Quantum Mechanics (Part 10 enormous)\"). Expected 2 volumes: Volume I (Parts 1–8 + foundations through Part 10 core) and Volume II (advanced material, Parts 9–15), or installments split at a part boundary once the Stage-2 outline is ratified. All 15 parts remain present; volume split is a packaging decision, not a scope reduction."
+---
 # PHYS-D20 QUANTUM MECHANICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D20-RECON

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Kuijt 1969; Nickrent 2004; Press & Phoenix 2005; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/parasitic_plants/hemiparasites_vs_holoparasites.md
 ---
 
 Parasitic plants are divided into two major categories based on their degree of dependence on hosts: **hemiparasites**, which retain photosynthetic capacity and obtain only water and minerals from hosts, and **holoparasites**, which lack chlorophyll and depend entirely on hosts for all nutrients. This distinction reflects fundamentally different evolutionary strategies and ecological roles.

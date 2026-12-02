@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, with centres in the tropics, Africa, 
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Malvales, Malvaceae); POWO; World Checklist of Malvaceae; Bayer et al. 1999; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/malvaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Malvaceae (Mallow/Cotton/Cacao Family) — Major Genera Catalogue

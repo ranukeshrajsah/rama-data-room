@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: McNaughton 1985; Sinclair & Norton-Griffiths 1979; Coughenour 1985; Archibald et al. 2005
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/savanna_grassland_ecology.md
+document_type: document
 ---
 
 Savannas and grasslands are biomes dominated by grasses with scattered trees (savanna) or few trees (grassland). These ecosystems are shaped by grazing, fire, and seasonal rainfall — supporting diverse animal communities including large herbivores and their predators. This document examines savanna and grassland ecology.

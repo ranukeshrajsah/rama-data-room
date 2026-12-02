@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [circumstellar chemistry, AGB stars, C-rich, O-rich, S-type, mass loss, stellar winds, dust formation, molecular envelopes, technetium, PAHs, presolar grains]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/circumstellar_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Circumstellar Chemistry

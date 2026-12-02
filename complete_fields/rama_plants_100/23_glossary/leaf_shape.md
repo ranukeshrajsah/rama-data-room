@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/leaf_shape.md
 ---
 
 **Leaf shape** describes the overall outline of the leaf blade — its length-to-width ratio, tapering, and symmetry. Standard terms include **linear** (long and narrow), **lanceolate** (lance-shaped, widest below middle), **ovate** (egg-shaped, widest below middle), **elliptic** (oval), **oblong** (longer than wide with parallel sides), **cordate** (heart-shaped), **orbicular** (round), **reniform** (kidney-shaped), **sagittate** (arrowhead-shaped), and **hastate** (spearhead-shaped). Leaf shape is a key diagnostic character in plant identification.

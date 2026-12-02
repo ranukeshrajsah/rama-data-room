@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/omics/transcriptomics.md
 ---
 
 Plant transcriptomics is the large-scale study of the transcriptome — all RNA molecules transcribed from the genome at a given time, tissue, and condition — using RNA sequencing (RNA-seq) and related technologies. It reveals which genes are active, how expression changes in response to development, environment, and treatment, and identifies regulatory networks (Buchanan et al.; see `noncoding_rnas_in_plants.md`, `gene_regulation_and_transcription_factors.md`).

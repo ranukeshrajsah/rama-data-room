@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-138
 keywords: [critical-thinking, psychological-myths, pseudoscience, evidence-literacy, misinformation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH138_PSYCHOLOGICAL_MYTHS_CRITICAL_THINKING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Critical Thinking About Psychological Myths and Misinformation

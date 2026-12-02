@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [generative modeling, probability distributions, likelihood, sampling, latent variables, mode collapse, evaluation, generation vs discrimination]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/06_GENERATIVE_AI_FOUNDATION_MODELS/CH031_GENERATIVE_AI_FOUNDATIONS_AND_PROBABILISTIC_MODELING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Generative AI Foundations and Probabilistic Modeling

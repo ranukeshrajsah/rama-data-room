@@ -1,3 +1,10 @@
+---
+title: "15.18 Backtesting Machine Learning Strategies: Frameworks, Pitfalls, and Best Practices"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/18_BACKTESTING_ML_STRATEGIES_FRAMEWORKS_PITFALLS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.18 Backtesting Machine Learning Strategies: Frameworks, Pitfalls, and Best Practices
 
 ## 15.18.1 Overview

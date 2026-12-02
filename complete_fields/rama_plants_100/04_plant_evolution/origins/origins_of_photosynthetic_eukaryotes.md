@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/origins/origins_of_photosynthetic_eukaryotes.md
 ---
 
 The origins of photosynthetic eukaryotes refer to the series of evolutionary events, centered around one billion years ago, that produced cells combining a eukaryotic host with a photosynthetic endosymbiont. All green plants, red algae, glaucophytes, and many secondary photosynthetic eukaryotes trace their plastids to this process. Understanding this origin explains the deep unity of the **Archaeplastida** — the clade of organisms descended from the photosynthetic common ancestor — and clarifies which characteristics of "plants" are ancient versus later acquisitions.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Pappu et al. 2009; Falk & Tsai 1998
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/tomato_spotted_wilt.md
 ---
 
 **Tomato spotted wilt virus** (TSWV) is a devastating viral disease of tomato (*Solanum lycopersicum` L.) and many other crops, caused by a *Tospovirus` transmitted by thrips vectors. It causes characteristic ringspots on leaves and fruit and can destroy entire crops; it is the most important viral disease of tomato and many other crops worldwide.

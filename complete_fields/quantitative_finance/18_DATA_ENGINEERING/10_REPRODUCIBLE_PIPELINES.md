@@ -1,3 +1,11 @@
+---
+title: "10 — Reproducible Data Pipelines"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/10_REPRODUCIBLE_PIPELINES.md
+document_type: document
+last_reviewed: 2026-11-30
+in_finance: containerize pipelines for consistent execution across environments.
+---
 # 10 — Reproducible Data Pipelines
 
 ## 10.1 Reproducibility in data science

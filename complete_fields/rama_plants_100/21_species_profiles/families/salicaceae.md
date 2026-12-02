@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/salicaceae.md
 ---
 
 **Salicaceae** (the willow family; including former Flacourtiaceae) is a large cosmopolitan family with roughly **1,000–1,100 species** in ~55–60 genera (POWO estimates). Members are predominantly deciduous trees and shrubs (rarely herbs) characterized by **alternate leaves** (often with **serrate margins**), **unisexual flowers** (dioecious — separate male and female plants), **catkins** (pendulous inflorescences), and **capsules** or **berries** as fruits. The family includes many important timber species, medicinal plants, and ornamental plants.

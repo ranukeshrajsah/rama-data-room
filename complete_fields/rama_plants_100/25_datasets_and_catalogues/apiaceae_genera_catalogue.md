@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, centres in the Mediterranean, Central
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Apiales, Apiaceae); POWO; World Checklist of Apiaceae; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/apiaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Apiaceae (Umbelliferae/Carrot Family) — Major Genera Catalogue

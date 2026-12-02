@@ -5,6 +5,10 @@ department: Digital and Frontier Economics
 status: DRAFT COMPLETE
 agent: econ-rewrite-agent
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/24_DIGITAL_AND_FRONTIER_ECONOMICS/230_innovation-knowledge-economics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Innovation and Knowledge Economics

@@ -1,3 +1,10 @@
+---
+title: Ramanujan
+corpus_id: figures
+corpus_path: figures/ramanujan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    SRINIVASA RAMANUJAN
           A Comprehensive Mathematical Biography

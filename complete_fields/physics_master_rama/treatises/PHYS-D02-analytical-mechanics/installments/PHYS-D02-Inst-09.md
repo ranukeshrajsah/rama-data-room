@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-09.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.8
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "3,135 (this installment, wc -w; cumulative ~39,245)"
+completion_status: "IN PROGRESS — Installment 9 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01; Part 4 toolkit; Parts 5–7 complete (Inst-04–08)"
+primary_subjects: "Experimental foundations of analytical mechanics; applications (celestial mechanics, molecular physics, engineering, field theory, computation)"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D19, PHYS-D20, PHYS-D21, PHYS-D27, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D44, PHYS-D49"
+mathematical_requirements: "Perturbation methods, action–angle variables, Lagrangian field theory (intro), numerical methods awareness"
+experimental_requirements: "This part discusses experimental evidence — no prior lab experience assumed"
+primary_sources: "Lagrange (1788); Hamilton (1833–35); Jacobi (1866); Noether (1918); Dirac (1950)"
+known_limitations: "Installments 10+ pending; Parts 8–9 now complete; Parts 10–15 incomplete"
+next_installment: "PHYS-D02-Inst-10.md (Part 10 Advanced & Specialized Topics — the domain's largest remaining part)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

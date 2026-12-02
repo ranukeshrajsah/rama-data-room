@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Whittaker 1975; Aber et al. 1998; Franklin & Dyrness 1988; Smith et al. 2009
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/temperate_forest_ecology.md
+document_type: document
 ---
 
 Temperate forests are biomes of moderate climate — warm summers, cold winters, seasonal rainfall. They include deciduous forests (trees shed leaves seasonally) and coniferous forests (evergreen needle-leaves). Temperate forests support diverse animal communities and provide important ecosystem services. This document examines temperate forest ecology.

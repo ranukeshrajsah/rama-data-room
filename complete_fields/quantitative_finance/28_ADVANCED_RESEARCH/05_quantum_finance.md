@@ -1,3 +1,11 @@
+---
+title: "05 — Quantum Finance: Algorithms, Monte Carlo, and Portfolio Optimization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/05_quantum_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+estimate: "a fault-tolerant quantum computer with ~1000 logical qubits could price a basket option 100–1000× faster than classical MC — but such machines are 10–20 years away."
+---
 # 05 — Quantum Finance: Algorithms, Monte Carlo, and Portfolio Optimization
 
 ## 5.1 Why Quantum Computing for Finance?

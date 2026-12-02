@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/gynoecium_carpels_ovules.md
 ---
 
 The **gynoecium** is the collective term for all female reproductive structures in a flower — the carpels. Each carpel consists of an **ovary** (containing ovules), a **style** (connecting stigma to ovary), and a **stigma** (receiving pollen). This document covers carpel structure, ovule development, and the female gametophyte.

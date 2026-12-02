@@ -1,3 +1,11 @@
+---
+title: 10 my life on the road
+corpus_id: main
+corpus_path: main/02_autobiographies/10_my_life_on_the_road.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE MEMOIR AND ITS CONTEXT
+---
 ================================================================================
 MY LIFE ON THE ROAD
 By Studs Terkel

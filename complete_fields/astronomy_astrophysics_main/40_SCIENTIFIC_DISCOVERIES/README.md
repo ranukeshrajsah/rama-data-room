@@ -6,6 +6,10 @@ status: DRAFT COMPLETE
 created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-discoveries40
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/40_SCIENTIFIC_DISCOVERIES/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # 40_SCIENTIFIC_DISCOVERIES — index

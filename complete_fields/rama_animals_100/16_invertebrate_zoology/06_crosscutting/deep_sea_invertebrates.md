@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 habitat: marine deep sea
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/deep_sea_invertebrates.md
 ---
 
 The deep sea—ocean depths below ~200 m—covers the majority of Earth's surface and is the largest habitat on Earth. Despite extreme conditions (darkness, low temperature, high pressure, limited food), deep-sea invertebrates are diverse and ecologically important, including predators, scavengers, deposit feeders, and chemotrophic symbiont hosts.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/coconut.md
 ---
 
 **Coconut** (*Cocos nucifera* L.) is a major tropical crop grown on about 12 million hectares worldwide, primarily in the Philippines, Indonesia, India, Sri Lanka, and Brazil. It is valued for its oil, water, and other products.

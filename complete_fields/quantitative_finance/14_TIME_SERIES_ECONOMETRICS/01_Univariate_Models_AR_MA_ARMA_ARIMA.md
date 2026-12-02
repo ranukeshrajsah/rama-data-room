@@ -1,3 +1,10 @@
+---
+title: "01. Univariate Time-Series Models: AR, MA, ARMA, and ARIMA"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/01_Univariate_Models_AR_MA_ARMA_ARIMA.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01. Univariate Time-Series Models: AR, MA, ARMA, and ARIMA
 
 ## 1.1 Overview

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/domestication/domestication_history_and_archaeology.md
 ---
 
 Domestication is one of the most transformative events in human history, enabling agriculture, sedentism, and civilization. Archaeological evidence—bones, artefacts, genetic data, and iconography—reveals when, where, and how animals were domesticated. This document covers the archaeology of animal domestication.

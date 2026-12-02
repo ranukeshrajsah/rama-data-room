@@ -1,3 +1,10 @@
+---
+title: "02. Securitization Types: RMBS, CMBS, ABS, CLOs, and CDOs"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/02_securitization_types.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. Securitization Types: RMBS, CMBS, ABS, CLOs, and CDOs
 
 ## 2.1 Introduction

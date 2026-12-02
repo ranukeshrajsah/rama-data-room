@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/amphibian_biology_overview.md
 ---
 
 Amphibians (class Amphibia) are a diverse group of vertebrates that includes frogs, toads, salamanders, newts, caecilians, and their allies. They are characterized by a complex life cycle that typically involves an aquatic larval stage and a terrestrial adult stage, although some species are entirely aquatic or entirely terrestrial. Amphibians are among the most sensitive vertebrates to environmental change and are important indicators of ecosystem health.

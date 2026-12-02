@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-arch
 keywords: [evidence classification, scientific reliability, epistemology, evolutionary biology, audit]
 evidence_labels: [ESTABLISHED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/00_CORPUS_ARCHITECTURE/EVIDENCE_AND_SCIENTIFIC_RELIABILITY_SYSTEM.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evidence and Scientific Reliability System

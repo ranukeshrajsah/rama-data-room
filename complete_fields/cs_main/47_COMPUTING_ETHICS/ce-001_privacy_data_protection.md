@@ -13,6 +13,10 @@ sources: ["Westin, 'Privacy and Freedom' (1967)", "Nissenbaum, 'Privacy in Conte
 evidence_class: widely_accepted_practice
 related: [ce-002, ce-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-001_privacy_data_protection.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Privacy, Data Protection, and Surveillance

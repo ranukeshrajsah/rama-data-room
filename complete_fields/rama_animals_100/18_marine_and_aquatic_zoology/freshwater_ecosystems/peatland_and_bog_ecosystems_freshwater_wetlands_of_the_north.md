@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/peatland_and_bog_ecosystems_freshwater_wetlands_of_the_north.md
 ---
 
 Peatlands—wetlands where dead organic matter accumulates as peat—are among the most distinctive and important freshwater ecosystems on Earth. Bogs, fens, and other peatland types support unique communities of plants and animals adapted to acidic, nutrient-poor, waterlogged conditions. Peatlands also play critical roles in carbon storage and climate regulation. This document describes peatland and bog ecology, their animal communities, and their conservation significance.

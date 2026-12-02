@@ -1,3 +1,11 @@
+---
+title: "21.11 — Currency Regimes, Pegs, and Exchange Rate Arrangements in Practice"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/11_exchange_rate_regimes.md
+document_type: document
+last_reviewed: 2026-11-30
+examples: "Hong Kong (HKD/USD 7.75–7.85 band since 1983), Bulgaria"
+---
 # 21.11 — Currency Regimes, Pegs, and Exchange Rate Arrangements in Practice
 
 ## 1. The Spectrum of Exchange Rate Regimes

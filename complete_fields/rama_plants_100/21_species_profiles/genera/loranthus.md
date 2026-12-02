@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/loranthus.md
 ---
 
 *Loranthus* Jacq. is a genus of hemiparasitic plants in the family Loranthaceae, containing roughly 500–600 species distributed worldwide. Mistletoes are hemiparasitic plants that parasitise other plants and are famous for their ability to produce colourful, bird-dispersed berries.

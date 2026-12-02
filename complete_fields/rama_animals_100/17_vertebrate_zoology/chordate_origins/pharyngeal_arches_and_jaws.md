@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/pharyngeal_arches_and_jaws.md
 ---
 
 The pharyngeal (or branchial) arches are a series of paired embryonic structures in the head of vertebrates that pattern the gills of fishes and give rise to the jaws, hyoid, and other head structures in gnathostomes. They are one of the most important innovations in vertebrate evolution, providing both respiratory surfaces and the developmental framework for the vertebrate head.

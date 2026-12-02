@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/disjunct_distributions.md
 ---
 
 A **disjunct distribution** occurs when a taxon (or closely related pair of taxa) occupies two or more areas separated by substantial unsuitable habitat. Disjunctions are among the most informative patterns in historical biogeography because they record ancient connections, dispersal events, and extinction of intermediate populations.

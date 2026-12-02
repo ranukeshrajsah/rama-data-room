@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-paradigms-logic, pl-memory-models, pl-runtime-systems]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/08_concurrent_reactive_and_distributed_paradigms.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Concurrent and Reactive Programming Paradigms: Parallelism, Asynchrony, and Event-Driven Design

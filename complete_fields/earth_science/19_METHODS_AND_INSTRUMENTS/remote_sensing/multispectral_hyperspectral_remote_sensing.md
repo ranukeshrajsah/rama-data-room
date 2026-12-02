@@ -6,6 +6,10 @@ status: first_pass
 kind: treatise
 department: 29 — Earth Science Methods, Instruments & Experimentation
 path: remote_sensing/multispectral_hyperspectral_remote_sensing.md
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/remote_sensing/multispectral_hyperspectral_remote_sensing.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Multispectral and Hyperspectral Remote Sensing for Earth Sciences

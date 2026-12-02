@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/vertebrate_axial_musculature_and_myotomes.md
 ---
 
 The **axial musculature** — muscles of the trunk and tail — is the vertebrate body's engine for locomotion, posture, respiration, and visceral function. Derived from embryonic **myotomes** (segmented muscle blocks), axial muscles retain a segmental organization that reflects the vertebrate body plan and enables the traveling waves of contraction that power swimming, walking, and undulatory locomotion. This document covers myotome development, axial muscle groups, functional organization, and the diversity of axial musculature across vertebrates.

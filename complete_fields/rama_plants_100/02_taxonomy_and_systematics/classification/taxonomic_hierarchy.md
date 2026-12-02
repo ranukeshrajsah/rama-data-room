@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/classification/taxonomic_hierarchy.md
 ---
 
 The **taxonomic hierarchy** is the nested system of named groups used to organize biological diversity, running from broad groupings such as kingdoms down through phyla, classes, orders, families, genera, and species. In plant systematics, the hierarchy is the primary scaffold on which both names and scientific understanding are organized: every plant known to science occupies a position in the hierarchy, and phylogenetic research continually reshapes the hierarchy to better reflect evolutionary relationships. This document describes the standard ranks, the rank of species, the auxiliary ranks used below species, how the hierarchy relates to phylogeny, and its well-known limitations.

@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/primate_profiles.md
 ---
 
 Primates (order Primates) are an order of mammals comprising roughly 500 species of lemurs, lorises, tarsiers, monkeys, apes, and humans. They are characterized by grasping hands and feet, forward-facing eyes with stereoscopic vision, large brains relative to body size, and complex social behavior. This document provides detailed profiles of major primate groups.

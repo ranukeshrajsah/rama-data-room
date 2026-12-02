@@ -13,6 +13,10 @@ sources: ["Gibbs, 'Multimedia: Systems, Life Cycle, and Application' (1995)", "K
 evidence_class: widely_accepted_practice
 related: [dm-002, dm-004, dm-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-001_multimedia_computing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Multimedia Computing: Foundations, Architecture, and Applications

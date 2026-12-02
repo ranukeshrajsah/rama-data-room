@@ -1,3 +1,10 @@
+---
+title: George boole
+corpus_id: figures
+corpus_path: figures/george_boole.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             GEORGE BOOLE, 1815–1864
     A TREATISE ON THE LIFE AND WORK OF THE

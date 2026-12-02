@@ -4,6 +4,10 @@ subtitle: A comprehensive treatise on glacier systems, ice sheets, sea ice, perm
 authoring_agent: AG-13
 date: 2026-11-24
 scope: Earth-science corpus; 09_CRYOSPHERE/glaciology
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/09_CRYOSPHERE/glaciology/glaciology_and_ice_sheets.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Glaciology and Ice Sheets

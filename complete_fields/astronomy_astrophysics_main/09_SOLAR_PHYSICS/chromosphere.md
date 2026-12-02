@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: solar-physics-agent
 keywords: [chromosphere, spicules, H-alpha, Ca II H and K, transition region, chromospheric heating, solar atmosphere]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/09_SOLAR_PHYSICS/chromosphere.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Chromosphere

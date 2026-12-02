@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-169
 keywords: [political-polarization, extremism, radicalization, political-psychology, us-versus-them, authoritarianism, political-identity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH169_POLITICAL_POLARIZATION_EXTREMISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Political Polarization and Extremism

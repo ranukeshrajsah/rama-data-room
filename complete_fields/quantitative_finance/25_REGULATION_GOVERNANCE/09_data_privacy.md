@@ -1,3 +1,10 @@
+---
+title: "09. Data Privacy in Finance: GDPR, CCPA, and the Regulatory Landscape"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/09_data_privacy.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09. Data Privacy in Finance: GDPR, CCPA, and the Regulatory Landscape
 
 ## 9.1 Introduction

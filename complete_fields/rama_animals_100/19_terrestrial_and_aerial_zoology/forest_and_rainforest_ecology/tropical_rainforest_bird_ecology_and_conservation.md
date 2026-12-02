@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_bird_ecology_and_conservation.md
 ---
 
 Tropical rainforest birds—birds that live in tropical rainforests—are among the most diverse and important bird groups on Earth. Tropical rainforests support the highest diversity of bird species of any terrestrial ecosystem, and rainforest birds play important roles in rainforest ecosystems. This document describes tropical rainforest bird ecology, the birds that live in rainforests, and the conservation challenges they face.

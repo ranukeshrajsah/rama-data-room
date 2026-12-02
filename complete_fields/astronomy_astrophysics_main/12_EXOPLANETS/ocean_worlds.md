@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [ocean worlds, water worlds, sub-Neptunes, icy moons, Enceladus analogs, K2-18 b, TOI-1452 b, habitability]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/ocean_worlds.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ocean Worlds — Water-Rich Exoplanets and the Search for Subsurface Oceans

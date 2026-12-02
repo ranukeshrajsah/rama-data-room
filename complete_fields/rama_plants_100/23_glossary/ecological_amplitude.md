@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/ecological_amplitude.md
 ---
 
 **Ecological amplitude** is the range of environmental conditions a species can tolerate — the breadth of its tolerance to temperature, moisture, nutrients, and other factors. Species with wide amplitude are generalists; species with narrow amplitude are specialists.

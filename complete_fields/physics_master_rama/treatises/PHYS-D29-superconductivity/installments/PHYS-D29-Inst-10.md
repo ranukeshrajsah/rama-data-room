@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.9
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~14,000 (this installment)"
+completion_status: "INSTALLMENTS COMPLETE — AUDIT PENDING"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "All Parts 1–10 complete"
+primary_subjects: "Comparative analysis, open problems, reference archive, critical synthesis, bibliography"
+related_domains: "All domains referenced in Parts 1–10"
+mathematical_requirements: "As Parts 4–6"
+experimental_requirements: None assumed
+primary_sources: "As Parts 1–10"
+secondary_sources: "As Parts 1–10"
+known_limitations: "Word count below 80k target (see audit); flagged bibliography entries avoided as evidence; all open problems documented at honest evidence levels"
+next_installment: "NONE — treatise complete pending audit"
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

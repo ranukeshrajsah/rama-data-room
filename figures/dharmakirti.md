@@ -1,3 +1,10 @@
+---
+title: Dharmakirti
+corpus_id: figures
+corpus_path: figures/dharmakirti.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Dharmakirti
 
 Dharmakirti (c. 7th century CE) was a Buddhist philosopher of logic, epistemology, and metaphysics whose work represents the culmination of the Indian Buddhist scholastic tradition. He flourished in the seventh century, possibly in South India, and is traditionally associated with the Yogacara school, though his thought transcends simple school labels. His influence was so profound that he is often described as the greatest of the Buddhist logicians, and his works became the standard curriculum for Tibetan monastic education, shaping philosophical discourse for centuries.

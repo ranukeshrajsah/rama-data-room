@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/ocean_zonation_and_bathymetry.md
 ---
 
 The ocean is conventionally divided into zones defined by depth, light penetration, and distance from shore, and these physical boundaries organize animal communities more than any single taxonomic classification. Understanding where animals live requires understanding these zones, because light, pressure, temperature, food availability, and productivity all change systematically with depth and across the continental margin. This document describes the standard vertical and horizontal zonation of the marine realm, the bathymetric features that create it, and the ecological consequences of each boundary for animal life.

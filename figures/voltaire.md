@@ -1,3 +1,10 @@
+---
+title: Voltaire
+corpus_id: figures
+corpus_path: figures/voltaire.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          VOLTAIRE
               A Comprehensive Philosophical Biography

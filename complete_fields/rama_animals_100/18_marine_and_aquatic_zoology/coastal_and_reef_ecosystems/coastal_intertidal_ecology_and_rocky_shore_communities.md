@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coastal_intertidal_ecology_and_rocky_shore_communities.md
 ---
 
 Coastal intertidal ecology—the study of the zone between high and low tide on rocky coasts—is among the most fascinating and dynamic ecological topics on Earth. The intertidal zone is characterized by extreme environmental conditions, including fluctuating water levels, wave exposure, and temperature extremes, and it supports unique communities of plants and animals that are adapted to these conditions. This document describes coastal intertidal ecology, its animal communities, and its conservation challenges.

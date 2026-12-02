@@ -1,3 +1,10 @@
+---
+title: PHYS-D39-chemical-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D39-chemical-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D39-chemical-physics
 
 PHYS-D39-chemical-physics — part of the Rama platform.

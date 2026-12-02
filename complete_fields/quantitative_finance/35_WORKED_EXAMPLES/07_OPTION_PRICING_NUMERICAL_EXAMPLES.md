@@ -1,3 +1,10 @@
+---
+title: "Worked Example 07 — Black–Scholes with Discrete Dividends and the Early-Exercise Boundary"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/07_OPTION_PRICING_NUMERICAL_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Worked Example 07 — Black–Scholes with Discrete Dividends and the Early-Exercise Boundary
 
 ## 1. Setup and notation

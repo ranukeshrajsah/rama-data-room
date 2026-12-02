@@ -14,6 +14,10 @@ sources: [Shneiderman Designing the User Interface, Nielsen Interaction Paradigm
 evidence_class: widely_accepted_practice
 related: [hci-01, hci-08, hci-09]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/07_interaction_paradigms.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interaction Paradigms and Modalities

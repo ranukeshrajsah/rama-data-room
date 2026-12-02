@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/balkan_and_eastern_european_flora.md
 ---
 
 **Balkan and eastern European flora** covers the Balkans (Greece, Bulgaria, Romania, Serbia, Croatia, Bosnia, Albania, North Macedonia, Montenegro, Slovenia) and eastern Europe (Ukraine, Belarus, Poland, Baltic states, Moldova) — a region of high plant diversity (~6,000–8,000 species across the Balkans alone, estimates vary) characterized by continental climate, diverse habitats, and significant endemism in mountain ranges and steppe zones.

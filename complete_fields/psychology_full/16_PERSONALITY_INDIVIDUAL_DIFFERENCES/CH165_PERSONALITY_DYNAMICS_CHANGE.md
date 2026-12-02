@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-165
 keywords: [personality-dynamics, trait-change, life-events, development, self-regulation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/16_PERSONALITY_INDIVIDUAL_DIFFERENCES/CH165_PERSONALITY_DYNAMICS_CHANGE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Personality Dynamics, Development, and Change

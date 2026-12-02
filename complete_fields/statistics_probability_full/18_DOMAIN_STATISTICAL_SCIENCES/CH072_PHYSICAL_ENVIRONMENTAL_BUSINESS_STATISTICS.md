@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p18b
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
 keywords: [statistical mechanics, quantum probability, astrophysics statistics, climate statistics, hydrological statistics, ecology statistics, remote sensing, inverse problems, data assimilation, uncertainty quantification, business analytics, forecasting, policy evaluation, national accounts, census methodology, poverty and inequality, index numbers, statistical disclosure control]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/18_DOMAIN_STATISTICAL_SCIENCES/CH072_PHYSICAL_ENVIRONMENTAL_BUSINESS_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Physical, Environmental, and Computational Statistics — Statistical Mechanics to Data Assimilation, and Business, Policy, and Official Statistics
 

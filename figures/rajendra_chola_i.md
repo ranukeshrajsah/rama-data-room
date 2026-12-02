@@ -1,3 +1,10 @@
+---
+title: Rajendra chola i
+corpus_id: figures
+corpus_path: figures/rajendra_chola_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      RAJENDRA CHOLA I
               A TREATISE ON THE LIFE, CONQUESTS, AND

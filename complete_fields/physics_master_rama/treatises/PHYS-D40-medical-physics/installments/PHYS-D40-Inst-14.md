@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 40 — MEDICAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D40-medical-physics/installments/PHYS-D40-Inst-14.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D40
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 40
+domain_title: Medical Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-25
+research_cutoff_date: "2026-11-24 (Part-14 bibliography verification run 2026-11-25)"
+target_word_count: "90,000"
+actual_word_count: "(verified by wc -w after writing; see continuity record)"
+completion_status: "COMPLETE — all 14 parts written; independent audit pending"
+academic_level: "Postgraduate / research monograph; assumes university physics"
+prerequisite_knowledge: "All of Parts 1–12 — production physics, transport,"
+---
 # PHYSICS DOMAIN 40 — MEDICAL PHYSICS
 
 ```

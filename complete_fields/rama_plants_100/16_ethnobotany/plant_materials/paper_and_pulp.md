@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/plant_materials/paper_and_pulp.md
 ---
 
 **Paper** is a thin sheet material made from plant fibers, historically from rags and later from wood pulp. **Pulp** is the fibrous material from which paper is made. Paper is one of humanity's most important information and packaging materials, with production exceeding 400 million tonnes annually.

@@ -13,6 +13,10 @@ sources: ["NIST CSF 2.0", "ISO/IEC 27001:2022", "SOC 2 Trust Services Criteria",
 evidence_class: officially_specified
 related: [cs-001, cs-014, cs-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/16_security_operations_compliance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Security Operations, Compliance, and Governance

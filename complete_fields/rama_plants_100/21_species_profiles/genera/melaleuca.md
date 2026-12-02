@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/melaleuca.md
 ---
 
 *Melaleuca* L. is a genus of flowering plants in the family Myrtaceae, comprising roughly 200–300 species of shrubs and trees native to Australasia. The genus is best known for *Melaleuca alternifolia* — tea tree — and *Melaleuca quinquenervia* — paperbark — two of the most important Australian plants.

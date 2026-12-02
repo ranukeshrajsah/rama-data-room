@@ -14,6 +14,10 @@ abstract: "Fundamental counting techniques: permutations, combinations, binomial
 keywords: [combinatorics, permutations, combinations, binomial coefficients, inclusion-exclusion, pigeonhole, counting]
 sources: [Stanley "Enumerative Combinatorics", Rosen "Discrete Mathematics", Graham "Concrete Mathematics"]
 related: [dm-discrete-probability, dm-recurrence-relations, eq-inclusion-exclusion]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/05_combinatorics_counting.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Combinatorics: Counting Principles and Techniques

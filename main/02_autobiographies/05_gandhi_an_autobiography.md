@@ -1,3 +1,11 @@
+---
+title: 05 gandhi an autobiography
+corpus_id: main
+corpus_path: main/02_autobiographies/05_gandhi_an_autobiography.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE AUTOBIOGRAPHY AND ITS CONTEXT
+---
 ================================================================================
 AN AUTOBIOGRAPHY, OR THE STORY OF MY EXPERIMENTS WITH TRUTH
 By Mohandas K. Gandhi

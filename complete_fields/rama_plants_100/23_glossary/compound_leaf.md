@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/compound_leaf.md
 ---
 
 A **compound leaf** has a blade divided into separate leaflets — each leaflet resembling a small leaf but arising from a common petiole. The key test is the axillary bud: a compound leaf has one bud at the base of the petiole, not at the base of each leaflet. Examples include roses, sumacs, walnuts, legumes, and ferns (fronds are compound leaves).

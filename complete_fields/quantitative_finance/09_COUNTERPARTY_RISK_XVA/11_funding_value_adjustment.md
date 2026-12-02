@@ -1,3 +1,10 @@
+---
+title: "11. Funding Value Adjustment (FVA): Mechanics, Curves, and Debate"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/11_funding_value_adjustment.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11. Funding Value Adjustment (FVA): Mechanics, Curves, and Debate
 
 ## 11.1 Introduction

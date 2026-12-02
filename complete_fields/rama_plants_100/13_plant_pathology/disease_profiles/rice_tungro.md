@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Azzam et al. 2000; Hstand et al. 1997
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/rice_tungro.md
 ---
 
 **Rice tungro** is a viral disease of rice (*Oryza sativa` L.) caused by a synergistic co-infection of **rice tungro spherical virus** (RTSV, a *Sequivirus`) and **rice tungro bacilliform virus** (RTBV, a *Badnavirus`). It causes severe stunting ("tungro" means "degenerate growth" in Tagalog) and yield losses up to 100%; it is the most important viral disease of rice in South and Southeast Asia.

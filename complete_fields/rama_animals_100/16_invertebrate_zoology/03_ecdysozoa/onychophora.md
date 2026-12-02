@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, locomotory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/onychophora.md
 ---
 
 Onychophorans (velvet worms) are soft-bodied, unsegmented animals that combine features of annelids and arthropods—fluid-filled body cavity, soft skin, and lobopodous legs—yet belong to neither. They are considered living fossils, retaining traits from the Cambrian that are absent in modern arthropods and annelids.

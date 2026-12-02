@@ -1,3 +1,10 @@
+---
+title: Raja ram mohan roy
+corpus_id: figures
+corpus_path: figures/raja_ram_mohan_roy.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    RAJA RAM MOHAN ROY
                     A Comprehensive Biography

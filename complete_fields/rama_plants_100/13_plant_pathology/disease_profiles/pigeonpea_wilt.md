@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Legume Diseases; ICRISAT pigeonpea pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/pigeonpea_wilt.md
 ---
 
 **Pigeonpea wilt** is a vascular wilt disease of pigeonpea (*Cajanus cajan*) caused by the soil-borne ascomycete *Fusarium udum*. It is the most important disease of pigeonpea, causing severe yield losses and sometimes complete crop failure, particularly in India and other tropical regions where pigeonpea is a staple crop. The pathogen is specific to pigeonpea and closely related *Cajanus* species, making it a model system for studying host-specific wilt diseases.

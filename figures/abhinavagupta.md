@@ -1,3 +1,10 @@
+---
+title: Abhinavagupta
+corpus_id: figures
+corpus_path: figures/abhinavagupta.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Abhinavagupta
 
 Abhinavagupta (c. 950–1016 CE) was a Kashmiri philosopher, mystic, and aesthetician whose work synthesized Shaivism, aesthetics, and Indian philosophy into a coherent and influential system. He was the son of Narasimhagupta and belonged to a family of scholars in Kashmir, where he studied under several teachers including Lakshmanagupta, a disciple of the great Shaivite philosopher Utpaladeva. His life was spent in Kashmir, where he became the leading figure of the Pratyabhijna school of non-dualist Shaivism and made major contributions to Indian aesthetics, producing works that remain central to the study of Indian philosophy and art.

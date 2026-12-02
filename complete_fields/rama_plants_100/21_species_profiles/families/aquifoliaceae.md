@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/aquifoliaceae.md
 ---
 
 **Aquifoliaceae** (the holly family) is a small cosmopolitan family with roughly **400–500 species** in ~3 genera (POWO estimates). Members are predominantly evergreen trees and shrubs characterized by **alternate leaves** (often with **serrate margins** and **spinescent teeth**), **unfused petals** (in many species), **superior ovaries**, and **drupes** as fruits. The family includes many important ornamental plants, medicinal plants, and timber species.

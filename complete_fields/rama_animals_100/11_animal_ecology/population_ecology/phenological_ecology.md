@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Both et al. 2006; Møller et al. 2008; Visser & Both 2005; Parmesan & Yohe 2003
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/phenological_ecology.md
+document_type: document
 ---
 
 Phenology is the timing of biological events — breeding, migration, flowering, insect emergence — in relation to seasonal cues. Phenological timing is critical — animals must time reproduction, migration, and activity to match resource availability and environmental conditions. This document examines phenological ecology in depth.

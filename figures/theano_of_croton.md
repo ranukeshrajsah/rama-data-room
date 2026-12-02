@@ -1,3 +1,10 @@
+---
+title: Theano of croton
+corpus_id: figures
+corpus_path: figures/theano_of_croton.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      THEANO OF CROTON
          A Comprehensive Biography of a Pythagorean

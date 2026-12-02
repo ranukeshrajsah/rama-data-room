@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/appalachian_flora.md
 ---
 
 **The Appalachian flora** comprises the vascular plants of the **Appalachian Mountains** — a 3,000-km chain extending from Newfoundland and Labrador through the northeastern United States (New England, the Mid-Atlantic, and the Southeast) to northern Alabama and Georgia. It is one of the most botanically diverse regions in North America, with an estimated **10,000–14,000 vascular plant species** and high endemism in the southern Appalachians — see *eastern_deciduous_forests.md* for the broader eastern forest context and *boreal_forest_north_america.md* for the northern continuation.

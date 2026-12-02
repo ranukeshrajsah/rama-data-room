@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gov
 keywords: [source hierarchy, primary literature, systematic review, citation standards, database provenance, reliability evaluation, conflicting evidence]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/24_INTEGRATION_GOVERNANCE_AND_QUALITY/102_source_and_reference_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Source and Reference Architecture — Hierarchy, Standards, and Reliability

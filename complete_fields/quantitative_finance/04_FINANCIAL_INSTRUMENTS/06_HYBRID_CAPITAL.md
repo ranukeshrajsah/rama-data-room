@@ -1,3 +1,10 @@
+---
+title: "Hybrid Capital Instruments: CoCos, AT1, Preferred Equity, and Bail-In Debt"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/06_HYBRID_CAPITAL.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Hybrid Capital Instruments: CoCos, AT1, Preferred Equity, and Bail-In Debt
 
 ## 1. Overview

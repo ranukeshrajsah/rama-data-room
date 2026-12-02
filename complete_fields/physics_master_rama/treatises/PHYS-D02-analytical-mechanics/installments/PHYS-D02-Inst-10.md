@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.9
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "3,379 (this installment, wc -w; cumulative ~42,624)"
+completion_status: "IN PROGRESS — Installment 10 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01; Part 4 toolkit; Parts 5–9 complete (Inst-04–09)"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D27, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D49"
+mathematical_requirements: "Lie series, mixed-variable symplectic maps, torus topology, small-divisor analysis, averaging theorems"
+experimental_requirements: None assumed
+primary_sources: "Hori (1966); Deprit (1969); Kolmogorov (1954); Arnold (1963); Moser (1962); Poincaré (1892–99); Liouville (1849/1855); Jacobi (1866)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

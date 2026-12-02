@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/bulbophyllum.md
 ---
 
 *Bulbophyllum* Thouars is one of the largest genera of orchids in the family Orchidaceae, containing roughly 1,500–2,000 species distributed worldwide. Bulbophyllum orchids are among the most diverse and commercially important orchid genera, ranging from tiny epiphytes to large lithophytes and terrestrial species.

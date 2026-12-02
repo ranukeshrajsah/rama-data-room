@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [apicomplexa, Plasmodium, Toxoplasma, Cryptosporidium, Babesia, Entamoeba, Leishmania, Trypanosoma, Giardia, malaria, toxoplasmosis, cryptosporidiosis, cyclosporiasis, coccidiosis, intestinal protozoa, blood protozoa, tissue protozoa]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/07_PROTOZOOLOGY/CH042_protozoan_diversity_apicomplexans_and_parasitic_protozoa.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Protozoan Diversity II: Apicomplexans and Parasitic Protozoa

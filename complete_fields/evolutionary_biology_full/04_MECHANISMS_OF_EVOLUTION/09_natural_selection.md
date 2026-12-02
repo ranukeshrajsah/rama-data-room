@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mecha
 keywords: [natural_selection, fitness, directional_selection, stabilizing_selection, balancing_selection, purifying_selection, McDonald-Kreitman]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/04_MECHANISMS_OF_EVOLUTION/09_natural_selection.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Natural Selection

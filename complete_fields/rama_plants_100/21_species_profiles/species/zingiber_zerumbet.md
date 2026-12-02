@@ -10,6 +10,7 @@ geographic_scope: regional — native to Southeast Asia, now cultivated across t
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/species/zingiber_zerumbet.md
 ---
 
 ## Identification

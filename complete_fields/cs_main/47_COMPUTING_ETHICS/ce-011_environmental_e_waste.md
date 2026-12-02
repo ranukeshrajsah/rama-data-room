@@ -13,6 +13,10 @@ sources: ["IEA Data Centres and Data Transmission Networks report", "Global E-wa
 evidence_class: empirically_measured
 related: [ce-012, ce-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-011_environmental_e_waste.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Environmental Costs of Computing: Energy, E-Waste, and Sustainability

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/thermoregulation_metabolism/thermoregulation_and_energy_budget.md
 ---
 
 **Thermoregulation** — the maintenance of body temperature within a tolerable range — is a fundamental physiological challenge for all animals. Because biochemical reactions are temperature-dependent, animals must manage heat gain and loss to keep enzymes, membranes, and cells functioning. Animals have evolved a spectrum of strategies from ectothermy (relying on environmental heat) to endothermy (generating and conserving metabolic heat) — each with profound consequences for energy budget, activity, and ecological niche. This document covers thermal strategies, mechanisms of heat exchange, and the energetic costs of thermoregulation.

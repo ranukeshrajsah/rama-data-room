@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/great_basin_and_mojave_deserts.md
 ---
 
 **Great Basin and Mojave deserts** are the two major cold and hot deserts of western North America — covering ~50 million hectares across Nevada, Utah, California, Arizona, Idaho, and Oregon — with ~4,000–5,000 native plant species (estimates vary). These are among the most distinctive floras on Earth, dominated by sagebrush, saltbush, and yucca, with extreme drought and temperature adaptations.

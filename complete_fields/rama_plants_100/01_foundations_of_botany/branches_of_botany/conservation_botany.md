@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/conservation_botany.md
 ---
 
 Conservation botany is the application of botanical science to preserving plant diversity — preventing extinction, maintaining genetic diversity, restoring degraded ecosystems, and ensuring that plant resources remain available for future generations. It is the most urgent applied branch of botany: plants are among the most threatened groups of organisms, with recent assessments suggesting roughly one in five plant species faces extinction. This document covers the principles and practice of plant conservation; for the underlying ecology see `plant_ecology.md`, for genetics see `plant_genetics.md`, for geography see `phytogeography.md`.

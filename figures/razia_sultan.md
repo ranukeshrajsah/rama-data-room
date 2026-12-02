@@ -1,3 +1,10 @@
+---
+title: Razia sultan
+corpus_id: figures
+corpus_path: figures/razia_sultan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                           RAZIA SULTAN
               A TREATISE ON THE LIFE, REIGN, AND

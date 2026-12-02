@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [federated learning, distributed learning, privacy-preserving ML, FedAvg, secure aggregation, differential privacy, edge AI, cross-device learning]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/federated_ai/CH124_FEDERATED_AI_DISTRIBUTED_PRIVACY_PRESERVING_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Federated AI — Federated and Privacy-Preserving Distributed Learning

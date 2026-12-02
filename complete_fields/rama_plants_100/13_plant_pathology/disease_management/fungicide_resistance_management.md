@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Brent & Hollomon 2007; FRAC 2024; Ishii & Hollomon 2011
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_management/fungicide_resistance_management.md
 ---
 
 **Fungicide resistance** is the evolution of fungi that can tolerate fungicides that would normally kill them. It is a growing problem in plant pathology that threatens the sustainability of chemical disease control.

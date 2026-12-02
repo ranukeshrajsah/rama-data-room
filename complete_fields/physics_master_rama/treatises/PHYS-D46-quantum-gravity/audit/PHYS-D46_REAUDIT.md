@@ -1,3 +1,11 @@
+---
+title: "PHYS-D46 QUANTUM GRAVITY — REAUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/audit/PHYS-D46_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+date: "2026-11-25 · **Following:** `audit/PHYS-D46_AUDIT.md` + `audit/PHYS-D46_ERRATA_2026-11-25.md`."
+---
 # PHYS-D46 QUANTUM GRAVITY — REAUDIT
 
 **Date:** 2026-11-25 · **Following:** `audit/PHYS-D46_AUDIT.md` + `audit/PHYS-D46_ERRATA_2026-11-25.md`.

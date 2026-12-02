@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cinchona.md
 ---
 
 *Cinchona* L. is the quinine genus of the madder family Rubiaceae, containing the trees that produce quinine — the first effective treatment for malaria — and their wild relatives. It is native to the Andes and was historically one of the most valuable medicinal plants in the world.

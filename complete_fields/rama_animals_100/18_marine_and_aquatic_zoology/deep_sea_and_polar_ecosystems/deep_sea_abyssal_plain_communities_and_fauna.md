@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_abyssal_plain_communities_and_fauna.md
 ---
 
 Deep-sea abyssal plain communities—the communities of organisms that live on the abyssal plain, the vast flat area of the deep ocean floor—are among the most extreme and specialized ecosystems on Earth. The abyssal plain is characterized by high pressure, low temperature, darkness, and food scarcity, and it supports unique communities of organisms that are adapted to these conditions. This document describes abyssal plain communities, their animal fauna, and their ecological significance.

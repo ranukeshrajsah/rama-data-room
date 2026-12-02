@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary wildlife trade
 taxonomic_scope: animals traded legally or illegally
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/threats_and_conflict/illegal_wildlife_trade_and_demand_reduction.md
 ---
 
 Illegal wildlife trade is a major threat to animal conservation. It involves the capture, transport, sale and consumption of wild animals and their products, often across international borders. Trade can be driven by demand for food, medicine, pets, ornaments, trophies and traditional uses. It can lead to population declines, extinction and ecosystem disruption. Effective conservation requires reducing demand, strengthening enforcement and providing alternative livelihoods.

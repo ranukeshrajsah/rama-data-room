@@ -1,3 +1,10 @@
+---
+title: "Optimal Stopping: Snell Envelopes, Free Boundaries, and American Options"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/15_OPTIMAL_STOPPING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Optimal Stopping: Snell Envelopes, Free Boundaries, and American Options
 
 ## 1. Introduction

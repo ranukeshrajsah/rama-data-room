@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/bioenergy_and_nonfood_cereals.md
 ---
 
 **Bioenergy cereals** are cereals grown for energy production rather than food. **Non-food cereal uses** include animal feed, industrial products, and materials. Cereal crops dominate both global food production and bioenergy feedstock supply.

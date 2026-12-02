@@ -1,3 +1,13 @@
+---
+title: "Case Study — GameStop Short Squeeze (2021)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/07_GAMESTOP_SHORT_SQUEEZE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+period: "Jan 13–28, 2021"
+theme: "Retail coordination via Reddit, short interest >100%, gamma squeeze, and market structure abuse."
+---
 # Case Study — GameStop Short Squeeze (2021)
 
 **Status:** Deep

@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Jones et al. 2009; Fuller et al. 2014; Revell et al. 2007; Bobula 2019
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/nocturnal_and_crepuscular_adaptations.md
+document_type: document
 ---
 
 Most animals are active during darkness — either at night (nocturnal) or at dawn and dusk (crepuscular). Night-time activity is a widespread strategy that reduces predation risk, avoids heat and competition, and exploits resources unavailable during the day. This document covers the sensory, morphological, physiological, and behavioural adaptations that enable nocturnal and crepuscular lifestyles.

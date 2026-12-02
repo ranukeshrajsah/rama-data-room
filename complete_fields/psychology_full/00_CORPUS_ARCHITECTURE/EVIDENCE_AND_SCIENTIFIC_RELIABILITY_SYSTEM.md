@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-architect
 keywords: [evidence-classification, scientific-reliability, labeling, research-methods, replication]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/00_CORPUS_ARCHITECTURE/EVIDENCE_AND_SCIENTIFIC_RELIABILITY_SYSTEM.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Evidence and Scientific Reliability System

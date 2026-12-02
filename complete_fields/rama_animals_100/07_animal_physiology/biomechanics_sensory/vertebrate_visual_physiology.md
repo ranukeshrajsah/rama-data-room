@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/vertebrate_visual_physiology.md
 ---
 
 **Vision** — the detection and interpretation of light — is the dominant sensory modality in most vertebrates and one of the most sophisticated sensory systems in biology. The vertebrate eye is a camera-type optical instrument that focuses light onto a retina, where photoreceptors transduce photons into neural signals processed by the brain into perception. This document covers eye anatomy, phototransduction, visual processing, optical adaptations, and the extraordinary diversity of vertebrate vision across species and environments.

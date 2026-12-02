@@ -13,6 +13,10 @@ sources: ["RFC 2104 HMAC", "NIST SP 800-38D GCM", "RFC 8439 ChaCha20-Poly1305", 
 evidence_class: officially_specified
 related: [cr-002, cr-003, cr-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/05_macs_authenticated_encryption.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Message Authentication Codes and Authenticated Encryption

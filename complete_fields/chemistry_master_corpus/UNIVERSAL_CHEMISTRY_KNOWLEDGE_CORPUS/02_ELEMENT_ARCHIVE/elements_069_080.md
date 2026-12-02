@@ -1,3 +1,10 @@
+---
+title: "Element Archive — Batch 069–080 (Thulium → Mercury)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/elements_069_080.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Element Archive — Batch 069–080 (Thulium → Mercury)
 - Agent: U2 · Corpus: UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS · Archive: 02_ELEMENT_ARCHIVE
 - Version: 0.1 · Created: 2026-11-24 · Status: draft

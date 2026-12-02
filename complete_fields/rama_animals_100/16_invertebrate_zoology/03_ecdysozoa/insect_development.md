@@ -13,6 +13,8 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: reproductive, integumentary, nervous
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/insect_development.md
+document_type: document
 ---
 
 Insect development is the most diverse of any animal group, ranging from direct development without metamorphosis to the elaborate complete metamorphosis of holometabolous insects. This document examines the stages, mechanisms, and ecological significance of insect development in detail.

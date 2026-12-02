@@ -1,3 +1,10 @@
+---
+title: Sunni ali
+corpus_id: figures
+corpus_path: figures/sunni_ali.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         SUNNI ALI
               A Comprehensive Biographical Study

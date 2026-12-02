@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/hengduan_mountains.md
 ---
 
 **Hengduan Mountains** are a biodiversity hotspot in southwest China where the eastern Himalaya bends southward — covering parts of Sichuan, Yunnan, and Tibet — with ~10,000–15,000 vascular plant species (estimates vary), among the highest diversity per unit area on Earth. The region is famed for its extreme topographic complexity and as a center of recent plant diversification.

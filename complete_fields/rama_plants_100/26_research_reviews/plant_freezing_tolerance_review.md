@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_freezing_tolerance_review.md
 ---
 
 Freezing tolerance is the ability of plants to survive exposure to sub-zero temperatures without lethal damage, and it is a critical adaptation for plants in temperate and polar regions where winter temperatures regularly fall below freezing. Unlike animals, plants cannot migrate or generate heat, and their cells contain water that expands upon freezing, posing a fundamental threat to cell integrity. Plants have evolved a remarkable diversity of mechanisms to survive freezing, from morphological adaptations (e.g., bud scales, leaf shedding) to physiological and biochemical adaptations (e.g., cold acclimation, antifreeze proteins, compatible solutes). This review synthesizes the mechanisms of freezing tolerance, the role of freezing in plant ecology and evolution, and the adaptations that enable plants to survive extreme cold.

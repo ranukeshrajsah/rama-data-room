@@ -1,3 +1,10 @@
+---
+title: Paleoclimate Science
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/08_ATMOSPHERE_AND_CLIMATE/paleoclimate/paleoclimate_science.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Paleoclimate Science
 
 ```yaml

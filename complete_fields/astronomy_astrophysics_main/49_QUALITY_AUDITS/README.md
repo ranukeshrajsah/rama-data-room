@@ -1,3 +1,10 @@
+---
+title: "49_QUALITY_AUDITS — Quality Audit Archive"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 49_QUALITY_AUDITS — Quality Audit Archive
 
 Quality assurance layer for the Astronomy & Astrophysics Master Corpus.

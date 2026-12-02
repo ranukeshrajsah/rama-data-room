@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/antinutritional_factors_and_food_safety.md
 ---
 
 **Anti-nutritional factors** are naturally occurring plant compounds that reduce the nutritional value of foods or are toxic at high intakes. They evolved as plant defenses against herbivores but can affect human nutrition and health. **Food safety** encompasses all hazards — biological, chemical, physical — in food. This document covers both.

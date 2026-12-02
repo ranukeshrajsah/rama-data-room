@@ -1,3 +1,12 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/audit/PHYS-D17_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+audit_date: "2026-11-25 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (post-installment Stage 3)"
+scope: "all 10 installments (54,375 words), `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `00_metadata.json`"
+---
 # PHYS-D17 GENERAL RELATIVITY — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-25 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (post-installment Stage 3)

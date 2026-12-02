@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/regional_floras/digitization_of_flora_data.md
 ---
 
 **Digitization of flora data** is the conversion of botanical information — herbarium specimens, published floras, field notes, and distribution maps — into digital formats that can be searched, analyzed, and shared. This transformation has revolutionized plant geography, enabling large-scale analyses impossible with paper records.

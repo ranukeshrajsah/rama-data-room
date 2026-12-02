@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [bacterial chromosome, genome organization, replication, oriC, DnaA, replisome, DNA repair, mismatch repair, SOS response, transcription, sigma factor, operon, translation, ribosome, tRNA, genetic code]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/11_MICROBIAL_GENETICS_GENOMICS/CH055_MICROBIAL_MOLECULAR_GENETICS_I.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Molecular Genetics I — Genome Organization, Replication, Repair, Transcription, and Translation

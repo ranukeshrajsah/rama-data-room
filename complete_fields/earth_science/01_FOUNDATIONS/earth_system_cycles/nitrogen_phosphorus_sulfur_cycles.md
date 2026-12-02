@@ -15,6 +15,10 @@ evidence_notes: |
   sulfate forcing). Canonical synthesis reports (IPCC AR6, UNEP Global
   Environment Outlook) are cited by name; no fabricated references.
   Word count: see final line of the file body.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/earth_system_cycles/nitrogen_phosphorus_sulfur_cycles.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Nitrogen, Phosphorus, and Sulfur Cycles: Coupled Biogeochemical Machinery

@@ -1,3 +1,10 @@
+---
+title: Empress Dowager Cixi
+corpus_id: figures
+corpus_path: figures/empress_dowager_cixi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Empress Dowager Cixi
 
 ## Early Life and Rise to Power

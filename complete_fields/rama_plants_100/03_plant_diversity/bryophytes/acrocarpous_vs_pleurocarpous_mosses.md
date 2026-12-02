@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/acrocarpous_vs_pleurocarpous_mosses.md
 ---
 
 **Acrocarpous** and **pleurocarpous** are the two fundamental growth forms of mosses (Bryophyta), distinguished by the position of reproductive structures and branching pattern. This distinction is one of the oldest and most useful morphological characters in bryology, reflecting deep differences in development, ecology, and evolution. Acrocarpous mosses have erect stems with terminal reproductive structures, while pleurocarpous mosses have prostrate stems with lateral reproductive structures. The two groups differ in their evolutionary history, habitat preferences, and physiological strategies.

@@ -3,6 +3,10 @@ title: "Protocol: Water Sampling and Hydrochemical Analysis"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: water_sampling_hydrochemistry
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/19_water_sampling_hydrochemistry.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Water Sampling and Hydrochemical Analysis

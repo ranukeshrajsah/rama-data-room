@@ -13,6 +13,10 @@ sources: ["Akenine-Möller RTR", "Wynn — texture compression surveys", "NVIDIA
 evidence_class: widely_accepted_practice
 related: [cg-003, cg-007, cg-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/08_textures_materials.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Textures, Materials, and Surface Detail

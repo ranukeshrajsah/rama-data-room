@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [prebiotic chemistry, origin of life, amino acids, sugars, nucleobases, Miller-Urey, comets, meteorites, interstellar ices, panspermia]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/prebiotic_chemistry_in_space.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Prebiotic Chemistry in Space

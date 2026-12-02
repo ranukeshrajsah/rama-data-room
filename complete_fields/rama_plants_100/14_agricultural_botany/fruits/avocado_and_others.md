@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/avocado_and_others.md
 ---
 
 This document covers **avocado** (*Persea americana* Mill.) and other **subtropical fruits**, including fig, pomegranate, and date palm.

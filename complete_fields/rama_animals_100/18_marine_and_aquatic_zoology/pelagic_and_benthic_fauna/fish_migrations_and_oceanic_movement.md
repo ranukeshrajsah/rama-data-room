@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/fish_migrations_and_oceanic_movement.md
 ---
 
 Fish are among the most mobile of all vertebrates, and their migrations—periodic, directional movements between habitats or geographic regions—are among the most spectacular phenomena in the animal kingdom. Migrations serve diverse functions: reproduction, feeding, avoiding adverse conditions, and completing life cycles that span multiple habitats. This document describes the principal types of fish migration, the species that exemplify them, the sensory and physiological mechanisms that guide them, and the ecological and conservation implications of these movements.

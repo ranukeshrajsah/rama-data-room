@@ -3,6 +3,10 @@ title: "Key Scientific Reports & Institutional Publications — Earth Sciences"
 authoring_agent: AG-TP4
 date: 2026-11-25
 scope: Landmark reports, series, and institutional publications used across Earth science disciplines
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/24_BIBLIOGRAPHY/scientific_reports/key_reports.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Key Scientific Reports & Institutional Publications

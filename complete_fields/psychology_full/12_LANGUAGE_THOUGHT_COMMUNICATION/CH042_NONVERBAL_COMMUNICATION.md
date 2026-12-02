@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-042
 keywords: [nonverbal-communication, pragmatics, facial-expressions, body-language, proxemics, kinesics, paralinguistics, implicature, speech-acts, conversation-analysis]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH042_NONVERBAL_COMMUNICATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Nonverbal Communication and Pragmatics

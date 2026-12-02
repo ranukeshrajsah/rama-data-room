@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [fungi, systematics, taxonomy, phylogeny, Ascomycota, Basidiomycota, Mucoromycota, Chytridiomycota, Glomeromycota, nomenclature, one fungus one name, polyphasic taxonomy, IndexFungorum]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/06_MYCALOGY/CH037_fungal_systematics_phylogeny_and_nomenclature.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Fungal Systematics: Phylogeny, Nomenclature, and Taxonomic Practice

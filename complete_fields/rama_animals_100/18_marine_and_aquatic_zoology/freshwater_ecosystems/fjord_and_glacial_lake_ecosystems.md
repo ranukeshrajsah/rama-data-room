@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/fjord_and_glacial_lake_ecosystems.md
 ---
 
 Fjords and glacial lakes are among the most distinctive and specialized freshwater ecosystems on Earth. Fjords are deep, narrow inlets carved by glaciers and filled with seawater, while glacial lakes are formed by glacial meltwater and ice dams. Both ecosystems are characterized by cold temperatures, strong stratification, and unique communities of plants and animals adapted to these conditions. This document describes fjord and glacial lake ecology, their animal communities, and their conservation challenges.

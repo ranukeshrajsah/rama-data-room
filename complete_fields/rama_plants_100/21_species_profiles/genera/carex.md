@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/carex.md
 ---
 
 *Carex* L. is the largest genus of sedges in the family Cyperaceae, comprising roughly 2,000 species of grass-like plants distributed worldwide. The genus is best known for its wetland species and its importance as a component of many ecosystems, but it also includes many ornamental and ecologically significant species.

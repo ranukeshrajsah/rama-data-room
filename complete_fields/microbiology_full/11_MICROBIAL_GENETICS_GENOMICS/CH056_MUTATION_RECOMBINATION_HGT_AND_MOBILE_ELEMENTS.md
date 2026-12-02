@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [mutation, recombination, homologous recombination, site-specific recombination, horizontal gene transfer, conjugation, transformation, transduction, plasmid, transposon, insertion sequence, integron, CRISPR, DNA methylation, phase variation, epigenetics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/11_MICROBIAL_GENETICS_GENOMICS/CH056_MUTATION_RECOMBINATION_HGT_AND_MOBILE_ELEMENTS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Molecular Genetics II — Mutation, Recombination, Horizontal Gene Transfer, Mobile Elements, and Epigenetic Regulation

@@ -1,3 +1,10 @@
+---
+title: "Corpus Administration — Coverage Report for Parts 28–30 and Support Collections"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/99_CORPUS_ADMINISTRATION/coverage_report_p28_30.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Corpus Administration — Coverage Report for Parts 28–30 and Support Collections
 
 ## Scope

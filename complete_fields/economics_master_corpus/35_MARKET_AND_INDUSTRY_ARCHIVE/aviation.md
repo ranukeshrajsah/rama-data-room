@@ -1,3 +1,11 @@
+---
+title: "Aviation — Commercial Airlines, Airports & Aerospace"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/aviation.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the aviation industry — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Aviation — Commercial Airlines, Airports & Aerospace
 
 **Purpose:** Sector reference for the aviation industry — structure, key firms, economic drivers, regulation, trends, and data sources.

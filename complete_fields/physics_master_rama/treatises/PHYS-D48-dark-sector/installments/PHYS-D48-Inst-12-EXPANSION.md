@@ -1,3 +1,15 @@
+---
+title: "PHYSICS DOMAIN 48 — DARK MATTER AND DARK ENERGY PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/installments/PHYS-D48-Inst-12-EXPANSION.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D48
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 48
+domain_title: Dark Matter and Dark Energy Physics
+version: "1.2 (series revision; audited prose at VERSION 1.0"
+---
 # PHYSICS DOMAIN 48 — DARK MATTER AND DARK ENERGY PHYSICS
 
 ```

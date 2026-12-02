@@ -1,3 +1,11 @@
+---
+title: "Technology — Pharmaceuticals & Life Sciences"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/pharmaceuticals.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the pharmaceutical industry — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Technology — Pharmaceuticals & Life Sciences
 
 **Purpose:** Sector reference for the pharmaceutical industry — structure, key firms, economic drivers, regulation, trends, and data sources.

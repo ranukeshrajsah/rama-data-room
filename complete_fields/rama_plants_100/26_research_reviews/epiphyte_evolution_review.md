@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/epiphyte_evolution_review.md
 ---
 
 Epiphytes are plants that grow on the surfaces of other plants — typically on tree trunks, branches, and leaves — without contacting the soil. They obtain water and nutrients from rain, mist, dust, and host-derived resources (through stemflow, throughfall, and host leaf litter), rather than from soil roots. Epiphytism has evolved independently in many plant lineages, involving ~30,000 species across all major plant groups, and is particularly prevalent in tropical forests where it contributes significantly to biodiversity and ecosystem function. This review synthesizes the evolutionary origins of epiphytism, the morphological and physiological adaptations that define it, the ecological contexts that favor its evolution, and the molecular mechanisms underlying water and nutrient acquisition.

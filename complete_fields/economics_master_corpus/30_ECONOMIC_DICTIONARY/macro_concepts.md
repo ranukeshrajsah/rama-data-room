@@ -3,6 +3,10 @@ domain_id: 30
 title: Macroeconomic Concepts — Thematic Notes
 status: DRAFT COMPLETE
 agent: economics-specialist
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/30_ECONOMIC_DICTIONARY/macro_concepts.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Macroeconomic Concepts — Thematic Notes

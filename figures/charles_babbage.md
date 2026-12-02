@@ -1,3 +1,10 @@
+---
+title: Charles babbage
+corpus_id: figures
+corpus_path: figures/charles_babbage.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        CHARLES BABBAGE
      A Comprehensive Biographical and Historical Study

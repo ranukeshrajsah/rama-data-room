@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-173
 keywords: [trauma-focused-therapy, emdr, prolonged-exposure, cognitive-processing, stabilization]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH173_TRAUMA_FOCUSED_INTERVENTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Trauma-Focused Interventions and Evidence-Based Care

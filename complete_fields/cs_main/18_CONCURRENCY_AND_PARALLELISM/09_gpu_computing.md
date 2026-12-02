@@ -13,6 +13,10 @@ sources: ["NVIDIA CUDA documentation", "Khronos OpenCL specification", "CUDA C++
 evidence_class: widely_accepted_practice
 related: ["conc-002", "conc-008", "conc-010"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/09_gpu_computing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # GPU Computing

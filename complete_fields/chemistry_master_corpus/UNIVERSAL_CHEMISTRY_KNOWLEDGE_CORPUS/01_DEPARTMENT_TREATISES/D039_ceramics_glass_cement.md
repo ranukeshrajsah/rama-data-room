@@ -1,3 +1,10 @@
+---
+title: "D039 — Ceramics, Glass and Cement"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D039_ceramics_glass_cement.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D039 — Ceramics, Glass and Cement
 - Domain ID: D039
 - Department: VIII — Industrial and Materials Chemistry

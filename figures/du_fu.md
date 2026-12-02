@@ -1,3 +1,10 @@
+---
+title: Du fu
+corpus_id: figures
+corpus_path: figures/du_fu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      DU FU
             A Comprehensive Literary Biography

@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [attention, softmax, transformer, scaled dot-product]
 sources: [Vaswani et al. 2017 "Attention Is All You Need", Goodfellow "Deep Learning"]
 related: [eq-gradient-descent, eq-backpropagation, eq-jensen-inequality]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_attention_softmax.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Attention Mechanism (Scaled Dot-Product)

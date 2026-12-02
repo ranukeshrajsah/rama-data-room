@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/vertebrate_limb_development_and_hox_patterning.md
 ---
 
 **Limb development** is one of the best-understood examples of how genes pattern anatomy: a small bud of cells on the embryo's flank is transformed by signaling gradients into a fully formed limb with bones, joints, muscles, and digits. The **Hox gene code** — the same developmental toolkit that patterns the body axis — specifies limb position, identity, and morphology. This document covers limb-bud formation, the signaling centers that pattern the limb, Hox gene function, and how developmental modifications generate limb diversity.

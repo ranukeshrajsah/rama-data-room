@@ -1,3 +1,10 @@
+---
+title: THE UNIVERSAL PHYSICS KNOWLEDGE CORPUS
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/MASTER_DIRECTIVE.md
+document_type: meta
+last_reviewed: 2026-11-30
+---
 # THE UNIVERSAL PHYSICS KNOWLEDGE CORPUS
 
 ## Master Research, Treatise, Documentation, and Scientific Archive Generation Directive

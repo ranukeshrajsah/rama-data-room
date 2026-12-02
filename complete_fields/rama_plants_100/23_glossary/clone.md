@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/clone.md
 ---
 
 A **clone** is a group of genetically identical individuals produced asexually — all individuals have the same genotype. Clones are common in plants — many cultivars are clones propagated by cuttings, grafting, or tissue culture.

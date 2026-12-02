@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/sea_turtle_ecology_and_marine_reptile_conservation.md
 ---
 
 Sea turtles—turtles that live in the ocean—are among the most charismatic and threatened marine reptiles on Earth. Seven species of sea turtles are recognized, ranging from the tiny Kemp's ridley to the massive leatherback. Sea turtles play important roles in marine ecosystems and are important indicators of ocean health. This document describes sea turtle ecology, their adaptations, and the conservation challenges they face.

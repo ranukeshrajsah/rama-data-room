@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/nutrition_and_breeding/animal_nutrition_and_feeding.md
 ---
 
 Animal nutrition is the study of how animals obtain, digest, absorb, and utilize nutrients from their diet. Proper nutrition is essential for animal health, growth, reproduction, and production. This document covers the principles of animal nutrition, nutrient requirements, and feeding practices for livestock.

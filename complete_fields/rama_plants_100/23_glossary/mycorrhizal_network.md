@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/mycorrhizal_network.md
 ---
 
 A **mycorrhizal network** (or **common mycorrhizal network**, CMN) is a network of fungal hyphae connecting multiple plants — it may facilitate resource sharing, nutrient transfer, and communication between plants. Mycorrhizal networks are common in forests and may play important roles in ecosystem function.

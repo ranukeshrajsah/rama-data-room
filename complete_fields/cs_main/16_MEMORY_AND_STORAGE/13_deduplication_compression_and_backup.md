@@ -13,6 +13,10 @@ sources: ["SNIA Data Protection and Data Deduplication", "ZFS documentation", "V
 evidence_class: widely_accepted_practice
 related: ["memstor-010", "memstor-012", "memstor-014"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/13_deduplication_compression_and_backup.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Deduplication, Compression, and Backup/Recovery

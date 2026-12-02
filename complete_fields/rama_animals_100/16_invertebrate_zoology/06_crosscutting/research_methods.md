@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/research_methods.md
 ---
 
 Studying invertebrates requires specialized methods because of their diversity, small size, and often cryptic habitats. This document surveys the major approaches used in invertebrate zoology: field collection, laboratory rearing, imaging, molecular techniques, and computational methods.

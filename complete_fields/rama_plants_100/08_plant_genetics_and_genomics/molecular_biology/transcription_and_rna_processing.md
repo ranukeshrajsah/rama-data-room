@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/molecular_biology/transcription_and_rna_processing.md
 ---
 
 Transcription in plants converts genomic DNA into RNA through three nuclear RNA polymerases — Pol I (rRNAs), Pol II (mRNAs and most ncRNAs), and Pol III (tRNAs, 5S rRNA, small RNAs) — followed by extensive processing: 5′ capping, splicing, 3′ polyadenylation, and editing. Plant-specific features include alternative splicing, RNA editing in organelles, and regulatory layers involving chromatin state and noncoding RNAs (Buchanan et al.; Rhoads & Fedoroff, *Model Systems in Plant Biology*).

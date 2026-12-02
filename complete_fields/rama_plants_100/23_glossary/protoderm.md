@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/protoderm.md
 ---
 
 The **protoderm** is a primary meristem that produces the **epidermis** — the outermost cell layer of the plant body. It is one of the three primary meristems (along with procambium and ground meristem) derived from the apical meristem. The protoderm differentiates into epidermal cells, guard cells, trichomes, and other epidermal derivatives.

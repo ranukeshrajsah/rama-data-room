@@ -1,3 +1,12 @@
+---
+title: "21 — Multi-Agent Reinforcement Learning for Financial Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/25_multi_agent_rl_trading.md
+document_type: document
+last_reviewed: 2026-11-30
+training: "agents share information (global state) during training."
+execution: agents act independently using only local observations.
+---
 # 21 — Multi-Agent Reinforcement Learning for Financial Markets
 
 ## 21.1 From Single-Agent to Multi-Agent RL

@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Dingle 1996; Berthold 2001; Wikelski & Wilcove 2008; Somveille et al. 2013
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/migratory_adaptations.md
+document_type: document
 ---
 
 Migration — the seasonal movement of animals between breeding and non-breeding areas — is one of the most spectacular animal behaviours. Migrants travel thousands to tens of thousands of kilometres, navigate by sun, stars, magnetic fields, and landmarks, and endure extreme physiological demands. This document covers the adaptations that enable migration across taxa.

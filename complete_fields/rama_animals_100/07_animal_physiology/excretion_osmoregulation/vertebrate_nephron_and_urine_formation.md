@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/vertebrate_nephron_and_urine_formation.md
 ---
 
 The **nephron** is the functional unit of the vertebrate kidney — a microscopic filtration–reabsorption machine repeated millions of times per kidney. Each nephron filters blood plasma, selectively reabsorbs useful substances, secretes wastes, and concentrates or dilutes urine according to the animal's water and electrolyte needs. The nephron is one of the most sophisticated transport epithelia in biology, and its segmental organization explains how vertebrates produce urine ranging from dilute to extremely concentrated. This document covers nephron structure, segment-by-segment function, urine concentration mechanisms, and renal regulation.

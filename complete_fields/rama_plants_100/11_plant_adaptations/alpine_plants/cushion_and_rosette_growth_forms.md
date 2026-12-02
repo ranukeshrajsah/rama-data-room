@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Körner 2003; Larcher 2003; Billings & Mooney 1968; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/alpine_plants/cushion_and_rosette_growth_forms.md
 ---
 
 **Cushion plants** and **rosette plants** are two of the most characteristic growth forms in alpine and arctic environments. Both produce compact, low profiles that exploit the boundary-layer microclimate near the ground, where temperatures are warmer and wind exposure is reduced. They differ in architecture: cushions are densely packed, often woody or semi-woody plants that form mounded, often circular structures; rosettes are herbaceous plants with leaves arranged in a flat or slightly concave disk at ground level.

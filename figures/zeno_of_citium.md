@@ -1,3 +1,10 @@
+---
+title: Zeno of citium
+corpus_id: figures
+corpus_path: figures/zeno_of_citium.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     ZENO OF CITTIUM
                     A Comprehensive Intellectual Biography

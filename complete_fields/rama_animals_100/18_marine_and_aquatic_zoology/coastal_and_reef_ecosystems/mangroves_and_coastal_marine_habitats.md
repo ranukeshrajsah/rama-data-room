@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/mangroves_and_coastal_marine_habitats.md
 ---
 
 Mangrove forests are the only forests that grow in saltwater, occupying the intertidal zones of tropical and subtropical coasts worldwide. They are dominated by trees and shrubs from about 80 species in 20 genera that have evolved remarkable adaptations to tolerate salt, waterlogging, and tidal immersion. Mangroves support diverse animal communities, provide critical ecosystem services (coastal protection, fisheries nurseries, carbon sequestration), and are among the most threatened ecosystems on Earth. This document describes the biology of mangroves, their associated fauna, ecological processes, and conservation challenges.

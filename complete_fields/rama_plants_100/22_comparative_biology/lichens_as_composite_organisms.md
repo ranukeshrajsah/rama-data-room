@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/lichens_as_composite_organisms.md
 ---
 
 **Lichens** are composite organisms formed by a symbiotic association between a **fungus** (the mycobiont) and a **photosynthetic partner** (the photobiont — usually a green alga or cyanobacterium). The fungus provides structure, protection, and water/nutrient retention; the photobiont provides photosynthates. Lichens are not plants, not fungi, not algae — they are a distinct ecological entity that challenges traditional taxonomic categories. This document compares lichens with their component organisms and with other symbiotic associations.

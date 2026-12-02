@@ -14,6 +14,10 @@ sources: [Szeliski Computer Vision, Girshick et al. 2014 R-CNN, Redmon et al. 20
 evidence_class: widely_accepted_practice
 related: [cv-03, cv-05, cv-15]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/04_object_detection.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Object Detection: From Sliding Windows to Real-Time Transformers

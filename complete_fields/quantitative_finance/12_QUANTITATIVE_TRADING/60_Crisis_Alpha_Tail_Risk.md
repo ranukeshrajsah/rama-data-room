@@ -1,3 +1,10 @@
+---
+title: "60 — Quantitative Strategies for Crisis Alpha and Tail Risk (Advanced)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/60_Crisis_Alpha_Tail_Risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 60 — Quantitative Strategies for Crisis Alpha and Tail Risk (Advanced)
 
 ## 60.1 Crisis Alpha Deep Dive

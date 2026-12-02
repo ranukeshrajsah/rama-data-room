@@ -1,3 +1,12 @@
+---
+title: "Quality Audits — Known Gaps and Consolidation Plan"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/01_KNOWN_GAPS_CONSOLIDATION.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: Detailed gap analysis and consolidation plan for the quantitative finance corpus.
+---
 # Quality Audits — Known Gaps and Consolidation Plan
 
 **Status:** Deep

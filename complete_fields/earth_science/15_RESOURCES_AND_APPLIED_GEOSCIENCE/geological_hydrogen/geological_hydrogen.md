@@ -8,6 +8,10 @@ date: "2026-11-24"
 word_count: ~6200
 status: "first_pass"
 evidence_notes: "Based on peer-reviewed literature and industry reports on natural hydrogen systems (Mali, Norway, Australia, New Caledonia, Turkey, US Midwest) and geological hydrogen storage studies circa 2015-2025. Resource estimates for natural hydrogen are highly uncertain; all such figures are labeled."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/15_RESOURCES_AND_APPLIED_GEOSCIENCE/geological_hydrogen/geological_hydrogen.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geological Hydrogen

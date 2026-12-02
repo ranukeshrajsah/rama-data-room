@@ -1,3 +1,11 @@
+---
+title: Crypto Asset Markets
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/crypto_asset_markets.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for crypto asset markets — structure, key assets/platforms, economic drivers, regulation, trends, and data sources."
+---
 # Crypto Asset Markets
 
 **Purpose:** Sector reference for crypto asset markets — structure, key assets/platforms, economic drivers, regulation, trends, and data sources.

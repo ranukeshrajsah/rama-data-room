@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Jacobson, 'Congestion Avoidance and Control', SIGCOMM 1988", "RFC 5681, TCP Congestion Control", "RFC 9438, CUBIC for Fast and Long-Distance Networks", "Cardwell et al., 'BBR: Congestion-Based Congestion Control', ACM Queue 2016", "Gettys & Nichols, 'Bufferbloat: Dark Buffers in the Internet', 2011"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/14_congestion_control.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Congestion Control

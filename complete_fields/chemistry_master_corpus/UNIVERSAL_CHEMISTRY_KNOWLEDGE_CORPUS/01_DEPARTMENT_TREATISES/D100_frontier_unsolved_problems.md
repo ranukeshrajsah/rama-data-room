@@ -1,3 +1,10 @@
+---
+title: "D100 — Frontier Problems and Future Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D100_frontier_unsolved_problems.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D100 — Frontier Problems and Future Chemistry
 - Domain ID: D100
 - Department: XX — Frontier and Integrative Chemistry

@@ -1,3 +1,10 @@
+---
+title: "Advanced Glossary — Universal Chemistry Knowledge Corpus"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/19_GLOSSARIES_AND_INDEXES/glossary_advanced.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Advanced Glossary — Universal Chemistry Knowledge Corpus
 
 - Compiled: 2026-11-25 (agent GLOSS2)

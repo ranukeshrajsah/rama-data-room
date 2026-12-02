@@ -1,3 +1,11 @@
+---
+title: "PHYS-D25 FOUNDATIONS OF QUANTUM THEORY — ANNOTATED BIBLIOGRAPHY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D25-foundations-quantum/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified real works. DOIs/ISBNs included where stable. No fabricated citations — every entry is a known, real publication. Interpretive claims carry Level A–E tags per STANDARDS_ADDENDUM S2."
+---
 # PHYS-D25 FOUNDATIONS OF QUANTUM THEORY — ANNOTATED BIBLIOGRAPHY
 
 **Research cutoff:** 2026-11-24. All entries verified real works. DOIs/ISBNs included where stable. No fabricated citations — every entry is a known, real publication. Interpretive claims carry Level A–E tags per STANDARDS_ADDENDUM S2.

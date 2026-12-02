@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/temperate_stone_fruits.md
 ---
 
 This document covers **peach** (*Prunus persica* (L.) Batsch), **plum** (*Prunus* spp.), **cherry** (*Prunus* spp.), **apricot** (*Prunus armeniaca* L.), and **nectarine** (*Prunus persica* var. *nectarina*).

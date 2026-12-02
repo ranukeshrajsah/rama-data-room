@@ -1,3 +1,10 @@
+---
+title: Shaka zulu
+corpus_id: figures
+corpus_path: figures/shaka_zulu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          SHAKA ZULU
           Founder of the Zulu Kingdom and Architect of the

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/phylogenetics/phylogenomic_methods.md
 ---
 
 **Phylogenomics** is the use of large-scale genomic data — hundreds to thousands of genes or entire genomes — to infer evolutionary relationships. Phylogenomic methods have revolutionized plant systematics by resolving relationships that single-gene or few-gene analyses could not, revealing deep divergences, rapid radiations, and previously hidden relationships. This document describes the data types, analytical methods, and challenges of phylogenomics; see `phylogenetic_trees.md`, `species_tree_vs_gene_tree.md`, `character_evolution_and_homology.md`, and `divergence_time_estimation.md`.

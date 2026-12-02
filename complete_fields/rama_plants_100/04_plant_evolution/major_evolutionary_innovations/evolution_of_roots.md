@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/major_evolutionary_innovations/evolution_of_roots.md
 ---
 
 **Roots** are the underground organs of vascular plants that anchor the plant, absorb water and minerals from soil, and store nutrients. Their evolution was a key innovation that allowed plants to exploit terrestrial habitats by accessing soil resources. This document traces the structure, function, and evolutionary history of roots.

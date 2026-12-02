@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/thymelaeaceae.md
 ---
 
 **Thymelaeaceae** (the daphne family) is a family of roughly **900–950 species** in ~45–55 genera (POWO estimates; counts vary). Members are predominantly **woody trees, shrubs, or lianas**, characterized by **alternate leaves** (often with entire margins and aromatic properties), **actinomorphic flowers** with **4–5 sepals and petals** (often tubular), **superior or inferior ovaries**, and **drupes or capsules**. The family includes *Daphne* (daphnes), *Gnidia*, *Edgeworthia*, and *Pimelea*.

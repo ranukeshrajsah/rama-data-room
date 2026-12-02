@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/introduction_to_plant_biology/major_branches_of_botany.md
 ---
 
 Botany — the study of plants — is not a single discipline but a constellation of branches, each organized around a different level of biological organization or a different kind of question. This document maps the major branches, explains what each investigates and the methods it uses, and points to the corpus files where each is treated in depth. A useful way to navigate botany is to ask: *at what scale does this branch operate, and what kind of evidence does it produce?*

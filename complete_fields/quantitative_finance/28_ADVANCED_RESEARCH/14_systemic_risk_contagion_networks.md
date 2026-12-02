@@ -1,3 +1,11 @@
+---
+title: "14 — Systemic Risk Networks, Financial Contagion, and Network Models of Crisis"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/14_systemic_risk_contagion_networks.md
+document_type: document
+last_reviewed: 2026-11-30
+key_result: "there exists a **greatest clearing payment vector** $\\mathbf{p}^*$ that can be computed by iteration. Institutions with $p_i < 1$ are in default; their defaults reduce payments to others, causing cascades."
+---
 # 14 — Systemic Risk Networks, Financial Contagion, and Network Models of Crisis
 
 ## 14.1 Why Networks?

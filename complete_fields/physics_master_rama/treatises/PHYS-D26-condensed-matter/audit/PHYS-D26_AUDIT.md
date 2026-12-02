@@ -1,3 +1,11 @@
+---
+title: "PHYS-D26 CONDENSED MATTER PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/audit/PHYS-D26_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** all 10 installments (65,565 words), plan files, `00_metadata.json`, `plan/BIBLIOGRAPHY.md` ([D26-B01]–[D26-B183])"
+---
 # PHYS-D26 CONDENSED MATTER PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** all 10 installments (65,565 words), plan files, `00_metadata.json`, `plan/BIBLIOGRAPHY.md` ([D26-B01]–[D26-B183])

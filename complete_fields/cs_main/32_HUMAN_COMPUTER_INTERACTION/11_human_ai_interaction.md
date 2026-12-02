@@ -14,6 +14,10 @@ sources: [Amershi et al. 2019 Guidelines for Human-AI Interaction, Lee & See 200
 evidence_class: widely_accepted_practice
 related: [hci-02, hci-09, hci-12]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/11_human_ai_interaction.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Human-AI Interaction: Trust, Transparency, and Collaboration

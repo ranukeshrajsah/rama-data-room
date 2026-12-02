@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schlesinger 1997; Likens 1994; Verhoef & Fresco 1980; Wardle et al. 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/ecosystem_ecology/nutrient_cycles_and_biogeochemistry.md
+document_type: document
 ---
 
 Nutrients — carbon, nitrogen, phosphorus, and other elements essential for life — cycle through ecosystems between living organisms and the physical environment. Unlike energy, which flows one way and is lost as heat, nutrients are recycled. Animals are active participants in nutrient cycling through feeding, excretion, decomposition, and movement. This document covers the major nutrient cycles and how animals shape them.

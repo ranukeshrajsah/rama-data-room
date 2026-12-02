@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/fiji_pacific_high_islands.md
 ---
 
 **Fiji and Pacific high island flora** comprises the vascular plants of **Fiji** and the other **high volcanic islands** of the South Pacific — including Samoa, Tonga, Vanuatu, New Caledonia (see *new_caledonia_flora.md* for the detailed treatment), and the Cook Islands — characterized by a flora of ~**3,000–4,000 vascular plant species** in Fiji alone, high endemism (especially in the montane forests of the larger islands), and a flora shaped by the islands' volcanic origin, isolation, and position at the junction of the Malesian and Pacific biogeographic realms — see *papua_new_guinea_flora.md* and *solomon_islands_flora.md* for the adjacent island floras and *pacific_island_floras.md* for the broader Pacific context.

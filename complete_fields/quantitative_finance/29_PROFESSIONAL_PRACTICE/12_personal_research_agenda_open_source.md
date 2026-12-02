@@ -1,3 +1,10 @@
+---
+title: "12 — Personal Research Agenda, Open-Source Contributions, and Public Portfolio"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/12_personal_research_agenda_open_source.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12 — Personal Research Agenda, Open-Source Contributions, and Public Portfolio
 
 ## 12.1 Building a Personal Research Agenda

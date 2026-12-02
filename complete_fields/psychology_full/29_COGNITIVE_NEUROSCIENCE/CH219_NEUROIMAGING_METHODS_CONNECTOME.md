@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-157
 keywords: [neuroimaging, fMRI, connectome, brain-network, diffusion-MRI, EEG, MEG, neuroimaging-analysis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH219_NEUROIMAGING_METHODS_CONNECTOME.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neuroimaging Methods and the Connectome

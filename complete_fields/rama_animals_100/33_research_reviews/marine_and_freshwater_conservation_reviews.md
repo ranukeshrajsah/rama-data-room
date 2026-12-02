@@ -1,15 +1,16 @@
 ---
-title: Marine and Freshwater Conservation: Evidence Reviews
+title: "Marine and Freshwater Conservation: Evidence Reviews"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/33_research_reviews/marine_and_freshwater_conservation_reviews.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 33_research_reviews
 subdomain: reviews
 topic: marine-freshwater-conservation-review
-document_type: review
 biological_scale: ecosystem
 geographic_scope: global
 evidence_type: review
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

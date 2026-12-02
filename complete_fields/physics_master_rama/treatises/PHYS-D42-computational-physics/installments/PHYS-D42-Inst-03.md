@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 42 — COMPUTATIONAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D42-computational-physics/installments/PHYS-D42-Inst-03.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D42
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 42
+domain_title: Computational Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "6,923 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 3 of 12 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "As Installments 1–2; elementary real analysis, linear algebra"
+---
 # PHYSICS DOMAIN 42 — COMPUTATIONAL PHYSICS
 
 ```

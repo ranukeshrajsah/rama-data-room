@@ -1,3 +1,10 @@
+---
+title: Murasaki shikibu
+corpus_id: figures
+corpus_path: figures/murasaki_shikibu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  MURASAKI SHIKIBU, c. 973–1014 CE
      A TREATISE ON THE LIFE, NOVEL, AND ENDURING

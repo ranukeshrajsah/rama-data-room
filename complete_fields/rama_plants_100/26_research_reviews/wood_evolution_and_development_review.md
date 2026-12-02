@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/wood_evolution_and_development_review.md
 ---
 
 **Wood** — secondary xylem produced by the vascular cambium — is one of the most important plant tissues, enabling vertical growth, water transport, and mechanical support in trees and shrubs. Wood evolution spans ~400 million years, from the first vascular plants to the diverse modern lineages. This review synthesizes current understanding of wood evolution: its anatomical and developmental basis, its evolutionary origins and diversification, its functional significance, and the ongoing debates about its diversity and adaptation.

@@ -10,6 +10,7 @@ geographic_scope: global — temperate and tropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/hamamelidaceae.md
 ---
 
 **Hamamelidaceae** (the witch-hazel family) is a family of roughly **80–90 species** in ~25–30 genera (POWO estimates; counts vary). Members are predominantly **woody trees or shrubs**, characterized by **simple, alternate leaves** (often with stellate hairs), **unisexual or bisexual flowers** with **reduced perianth**, **inferior or superior ovaries**, and **capsule or samara fruits**. The family includes *Hamamelis* (witch-hazel), *Liquidambar* (sweetgum), and *Altingia*.

@@ -1,3 +1,10 @@
+---
+title: Special Functions in Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/12_SPECIAL_FUNCTIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Special Functions in Quantitative Finance
 
 ## Definition

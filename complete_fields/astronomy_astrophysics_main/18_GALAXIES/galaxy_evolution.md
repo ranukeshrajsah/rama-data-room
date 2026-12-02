@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [galaxy evolution, star formation history, quenching, red sequence, blue cloud, downsizing, morphological evolution, environment, feedback]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/galaxy_evolution.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galaxy Evolution

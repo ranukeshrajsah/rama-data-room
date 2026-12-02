@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/economic_botany.md
 ---
 
 Economic botany is the study of plants of commercial and industrial value — how they are used, cultivated, traded, and conserved. It spans agriculture (`agricultural_botany.md`), forestry, horticulture, medicinal plants (`medicinal_plants.md`), fiber crops, rubber, oils, beverages, and ornamental plants. Economic botany is applied botany (`applied_botany.md`) focused on human use: it asks not just how plants function but how they serve human needs. For the cultural and traditional dimensions see `ethnobotany.md`.

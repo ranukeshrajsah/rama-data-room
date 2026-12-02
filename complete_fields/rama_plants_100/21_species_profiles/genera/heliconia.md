@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/heliconia.md
 ---
 
 *Heliconia* L. is a genus of flowering plants in the family Heliconiaceae, comprising roughly 100–200 species of herbaceous perennials native to the Neotropics. The genus is best known for its large, showy inflorescences and its importance as an ornamental plant and cut-flower crop.

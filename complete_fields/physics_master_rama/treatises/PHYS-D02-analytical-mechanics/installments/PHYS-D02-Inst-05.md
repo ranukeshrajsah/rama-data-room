@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.4
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "3,065 (this installment, wc -w; cumulative ~25,633)"
+completion_status: "IN PROGRESS — Installment 5 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01 (Newtonian mechanics); Part 4 toolkit (variational calculus, ODE/PDE, geometry, Lie theory); Part 5 §§5.1–5.4 (Inst-04)"
+primary_subjects: "Noether's theorem, canonical transformations and generating functions, Hamilton–Jacobi theory"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D49"
+mathematical_requirements: "Variational symmetries, Legendre transforms, first-order PDEs (method of characteristics), separation of variables"
+experimental_requirements: None assumed
+primary_sources: "Noether (1918); Hamilton (1833–35); Jacobi (1866); Poisson (1811); Lagrange (1788)"
+known_limitations: "Installments 6+ pending; Parts 5 (§5.8–5.9 pending), 6–15 incomplete"
+next_installment: "PHYS-D02-Inst-06.md (Part 5 §§5.8–5.9 complete + Part 6 opening)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

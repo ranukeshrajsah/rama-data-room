@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/protochordates_amphioxus_and_tunicates.md
 ---
 
 Protochordates—the lancelets (Cephalochordata) and tunicates (Tunicata, also called urochordates)—are the closest living relatives of vertebrates. Although they lack a skull, jaws, and a vertebral column, they possess a notochord, a dorsal hollow nerve cord, pharyngeal slits, and a post-anal tail, and their genomes and developmental programs contain much of the genetic toolkit that was later elaborated in vertebrates. Studying them is the principal window we have into the chordate and vertebrate ancestor.

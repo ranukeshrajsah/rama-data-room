@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/gliding_and_soaring_aerial_adaptations_in_animals.md
 ---
 
 Gliding and soaring—moving through the air without flapping wings—are among the most efficient and widespread aerial adaptations in animals. Many animals (e.g., flying squirrels, sugar gliders, gliding lizards, birds) have evolved gliding or soaring to move through the air with minimal energy expenditure. This document describes gliding and soaring adaptations, the animals that use them, and their ecological significance.

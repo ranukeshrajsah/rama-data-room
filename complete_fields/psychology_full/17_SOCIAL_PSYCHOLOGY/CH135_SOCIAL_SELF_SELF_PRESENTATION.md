@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-135
 keywords: [social-self, self-presentation, impression-management, face, self-monitoring, symbolic-interactionism, audience-effects, authenticity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/17_SOCIAL_PSYCHOLOGY/CH135_SOCIAL_SELF_SELF_PRESENTATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Social Self — Self-Presentation, Impression Management, and the Presentation of Self in Everyday Life

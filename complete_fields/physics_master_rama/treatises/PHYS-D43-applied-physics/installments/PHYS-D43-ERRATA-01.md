@@ -1,3 +1,15 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — ERRATA INSTALLMENT 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/installments/PHYS-D43-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+installment_type: "dated errata / audit corrections (not new prose content)"
+date_issued: 2026-11-24
+basis: "`audit/PHYS-D43_AUDIT.md` (ERR recommendations F1–F13; findings A1–A12; coverage gaps C1–C5) + `standards/STANDARDS_ADDENDUM.md` S4 (no silent edits — all corrections recorded here as dated notes)"
+disposition: "ERR-01 through ERR-13 applied; coverage gaps C1–C3 resolved by dated supplement paragraphs (§E below) with residual depth limitations noted; C4–C5 confirmed as documented compressions. Bibliography extended to B190 via `plan/BIBLIOGRAPHY.md` and `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` (second pass)."
+reading_convention: "each entry gives *original claim / location* → *correction* → *derivation/verification* → *evidence level* → *affected file*. Original installment prose is NOT edited (S4); this installment is the authoritative correction layer."
+---
 # PHYS-D43 APPLIED PHYSICS — ERRATA INSTALLMENT 01
 
 **Installment type:** dated errata / audit corrections (not new prose content)

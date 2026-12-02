@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gena
 keywords: [DNA structure, RNA, gene expression, genome organization, mobile genetic elements, epigenetic inheritance, organelle genomes]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/03_GENETIC_FOUNDATIONS/04_molecular_foundations_of_heredity.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Molecular Foundations of Heredity

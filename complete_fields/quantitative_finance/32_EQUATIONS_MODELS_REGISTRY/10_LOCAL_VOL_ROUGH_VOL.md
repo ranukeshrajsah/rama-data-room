@@ -1,3 +1,12 @@
+---
+title: "Advanced Volatility Dynamics — Local Vol, Rough Bergomi, and Markov-Functional Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/10_LOCAL_VOL_ROUGH_VOL.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Dupire local volatility (full specification and calibration), the rBergomi rough volatility model, and the Markov-functional / Markov-SV approach to term structures. Extends `04_VOLATILITY_MODELS.md`."
+---
 # Advanced Volatility Dynamics — Local Vol, Rough Bergomi, and Markov-Functional Models
 
 **Status:** Deep (expanded)

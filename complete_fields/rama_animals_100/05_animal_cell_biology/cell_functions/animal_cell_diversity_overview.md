@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/animal_cell_diversity_overview.md
 ---
 
 **Cell diversity** is the remarkable variety of cell types that compose animal bodies — from simple epithelial cells to highly specialized neurons, muscle cells, and secretory cells. This document provides an overview of how animal cells differentiate, specialize, and coordinate to form functional tissues and organs. It complements the detailed documents on specific cell types and processes.

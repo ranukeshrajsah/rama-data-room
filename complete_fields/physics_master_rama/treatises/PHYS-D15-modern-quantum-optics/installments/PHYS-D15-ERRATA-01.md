@@ -1,3 +1,13 @@
+---
+title: "PHYS-D15 — ERRATA 01 (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/installments/PHYS-D15-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+original_incorrect: "\"for a fiber with γ = 2 W⁻¹m⁻¹, P₀ = 1 kW, β₂ = −20 fs²/m (anomalous at 1.55 µm): Ω_M = √(2×2×1000/20×10⁻³⁰) = √(4×10³²) ≈ 2×10¹⁶ s⁻¹ → frequency shift Δν = Ω_M/2π ≈ 3.2 THz.\""
+errors: "(i) γ = 2 W⁻¹m⁻¹ (= 2000 W⁻¹km⁻¹) exceeds typical highly-nonlinear fiber values by ~2–3 orders of magnitude; (ii) β₂ = −20 fs²/m misstates fiber GVD — at 1.55 µm, β₂ ≈ −20 ps²/km = −2×10⁻²⁶ s²/m (equivalently −20 fs²/mm); (iii) unit conversion error: the computed Ω_M ≈ 2×10¹⁶ rad/s corresponds to Δν ≈ 3.2×10¹⁵ Hz ≈ 3.2 PHz, not 3.2 THz."
+corrected_worked_example: "take γ = 0.01 W⁻¹m⁻¹ (10 W⁻¹km⁻¹, highly-nonlinear fiber, Level B), P₀ = 1 kW, β₂ = −2×10⁻²⁶ s²/m. Then"
+---
 # PHYS-D15 — ERRATA 01 (2026-11-24)
 
 *Issued per audit `audit/PHYS-D15_AUDIT.md` (findings A1–A6). Per S4 protocol, installment prose is NOT silently rewritten; corrections are recorded here and supersede the cited passages.*

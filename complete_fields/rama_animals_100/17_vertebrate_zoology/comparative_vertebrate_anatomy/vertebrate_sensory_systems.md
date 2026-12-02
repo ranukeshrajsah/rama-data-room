@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_sensory_systems.md
 ---
 
 Vertebrates possess some of the most sophisticated sensory systems in the animal kingdom, including vision, hearing, olfaction, gustation, mechanosensation, electroreception, and magnetoreception. This document reviews the comparative anatomy, physiology, and evolutionary significance of vertebrate sensory systems.

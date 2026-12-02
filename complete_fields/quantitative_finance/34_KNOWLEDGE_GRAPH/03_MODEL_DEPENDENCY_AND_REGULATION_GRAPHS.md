@@ -1,3 +1,12 @@
+---
+title: "Model Dependency & Regulation Graphs"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/03_MODEL_DEPENDENCY_AND_REGULATION_GRAPHS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Two specialized graph layers: (1) the model dependency DAG — which pricing/financial models build on which; (2) the regulation-to-model impact graph — how regulations constrain or mandate model choices."
+---
 # Model Dependency & Regulation Graphs
 
 **Status:** Deep (first pass)

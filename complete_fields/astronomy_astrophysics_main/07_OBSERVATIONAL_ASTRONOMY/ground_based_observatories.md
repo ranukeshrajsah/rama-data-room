@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-07
 keywords: [ground-based observatories, telescopes, observatory sites, optical telescopes, radio telescopes, millimeter telescopes, adaptive optics, dome seeing, site testing, VLT, Keck, ALMA, FAST]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/07_OBSERVATIONAL_ASTRONOMY/ground_based_observatories.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ground-Based Observatories

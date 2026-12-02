@@ -13,6 +13,10 @@ sources: ["Rudin, 'Stop Explaining Black Box Machine Learning Models' (2019)", "
 evidence_class: widely_accepted_practice
 related: [ce-003, ce-005]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-004_transparency_explainability.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Transparency, Accountability, and Explainable AI

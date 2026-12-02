@@ -13,6 +13,10 @@ sources: ["Pearl, 'Causality' (2009)", "Hernán & Robins, 'Causal Inference: Wha
 evidence_class: mathematically_proven
 related: [rf-015, rf-016]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-010_causal_ml.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Causal Machine Learning: From Correlation to Intervention

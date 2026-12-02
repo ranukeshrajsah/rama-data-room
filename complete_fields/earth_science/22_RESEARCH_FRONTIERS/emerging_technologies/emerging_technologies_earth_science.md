@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 scope: Survey of emerging technologies reshaping Earth sciences — quantum sensing, distributed acoustic sensing, autonomous systems, AI/ML, digital twins, edge computing, blockchain, advanced manufacturing, hyperspectral/SAR, space platforms, bio-inspired sensing, quantum computing, neuromorphic computing, and ML-driven discovery.
 convention: Technical descriptions reflect documented, peer-reviewed or officially reported capabilities as of ~2024-2026. Speculative future directions are labeled [SPECULATIVE]. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/22_RESEARCH_FRONTIERS/emerging_technologies/emerging_technologies_earth_science.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Emerging Technologies in Earth Sciences

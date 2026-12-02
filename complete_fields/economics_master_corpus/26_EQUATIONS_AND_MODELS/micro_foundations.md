@@ -1,3 +1,20 @@
+---
+title: "Micro Foundations — Equations & Models Archive"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/26_EQUATIONS_AND_MODELS/micro_foundations.md
+document_type: document
+last_reviewed: 2026-11-30
+formula: "max_{x} u(x₁,...,xₙ) subject to p·x ≤ w (budget constraint), x ≥ 0."
+variables: "u = utility (utils, ordinal); xᵢ = quantity of good i (units); pᵢ = price (currency/unit); w = income (currency)."
+units: "Mixed — utility is ordinal; quantities in physical units; prices and income in currency."
+assumptions: "Preferences complete, transitive, continuous, monotonic, convex (quasi-concave utility); budget set non-empty; prices positive."
+origin: "Formalized by Samuelson (*Foundations*, 1947) building on Edgeworth, Pareto, Hicks–Allen."
+interpretation: The consumer allocates income across goods to maximize satisfaction. The solution equates marginal utility per dollar across all consumed goods.
+applications: "Demand estimation, welfare analysis, cost-of-living indices, consumer surplus measurement."
+limitations: "Assumes stable preferences, no habit formation, no reference dependence, no framing effects; fails for goods with network effects or status goods."
+extensions: "Non-smooth preferences (kinks at reference points), discrete choice (random utility), habits (Ryder–Heal), Stone–Geary subsistence constraints."
+numerical_example: "u = √x₁ + √x₂, p₁ = 2, p₂ = 8, w = 24. FOC: MU₁/p₁ = MU₂/p₂ ⇒ (1/(2√x₁))/2 = (1/(2√x₂))/8 ⇒ 1/√x₁ · 1/4 = 1/√x₂ · 1/16 ⇒ 4/√x₁ = √x₂... solving: x₁* = 16, x₂* = 1. Check: 2·16 + 8·1 = 40 > 24 — incorrect; redo: 1/(4√x₁) = 1/(16√x₂) ⇒ 16√x₂ = 4√x₁ ⇒ 4√x₂ = √x₁ ⇒ x₁ = 16x₂. Budget: 2(16x₂) + 8x₂ = 40x₂ = 24 ⇒ x₂ = 0.6, x₁ = 9.6. Utility = √9.6 + √0.6 ≈ 3.10 + 0.77 = 3.87 utils."
+---
 # Micro Foundations — Equations & Models Archive
 
 Scope: consumer theory, producer theory, market equilibrium, general equilibrium, and game-theoretic market structures. All formulas assume standard neoclassical microeconomic conventions unless stated otherwise. **Every model is conditional on its assumptions; none is a universal law.**

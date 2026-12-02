@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-143
 keywords: [sleep-medicine, insomnia, sleep-apnea, circadian-rhythm-disorders, polysomnography, cognitive-behavioral-therapy-for-insomnia]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH143_CLINICAL_SLEEP_MEDICINE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical Sleep Medicine and Sleep Disorders

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/multi_access_and_computer_keys.md
 ---
 
 **Multi-access keys** (also called synoptic, tabular, or matrix keys) allow the user to select any combination of observable characters and return all taxa matching those characters — no fixed sequence is required. **Computer-assisted identification** extends this with interactive interfaces, character databases, images, and probabilistic ranking. These methods overcome the rigidity of dichotomous keys when specimens are incomplete or atypical, and they scale to large taxonomic groups where dichotomous keys become unwieldy. This document describes the structure, construction, and use of multi-access and computer keys; see `identification_keys.md`, `dichotomous_keys.md`, `dna_barcoding_and_molecular_identification.md`, and `identification_uncertainty.md`.

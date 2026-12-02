@@ -1,3 +1,13 @@
+---
+title: "PHYS-D27 SOLID STATE PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 10 (actual: 12) | **Research cutoff:** 2026-11-24"
+actual_word_counts_wc_w_2026_11_24: "Inst-01 7,400 · Inst-02 7,250 · Inst-03 8,028 · Inst-04 10,563 · Inst-05 8,676 · Inst-06 4,065 · Inst-07 4,436 · Inst-08 3,814 · Inst-09 3,254 · Inst-10 3,646 · Inst-11 5,045 · Inst-12 1,330 — **total 67,507** (~90% of target; Parts 5–10 ran short because equation-catalog/framework-table formats are word-efficient)."
+target_justification: "Blueprint §13 assigns D27 the standard 75k band. Allocation follows the blueprint percent table closely, with slight elevation of Parts 3–5 (concepts, math, equations) to reflect the mathematical density of band theory and lattice dynamics, and slight reduction of Part 8 (experiments) since many-body experimental techniques (ARPES deep, neutron scattering of quantum materials) are covered in D26. Totals sum to 100% of 75,000."
+---
 # PHYS-D27 SOLID STATE PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 10 (actual: 12) | **Research cutoff:** 2026-11-24

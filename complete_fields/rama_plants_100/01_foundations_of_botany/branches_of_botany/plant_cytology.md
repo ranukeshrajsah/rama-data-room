@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_cytology.md
 ---
 
 Plant cytology is the study of plant cells — their structure, division, and function. It sits at the intersection of cell biology, genetics, and anatomy: cytologists describe what cells look like (structure), how they divide (mitosis, meiosis), what they contain (organelles), and how they differentiate into specialized types. Plant cells differ fundamentally from animal cells — rigid walls, large central vacuoles, plastids, and plasmodesmata connecting cells — and cytology explains how these features arise and function. For the broader cellular context see `plant_cell_biology_overview.md`; for the genetic implications see `plant_genetics.md`.

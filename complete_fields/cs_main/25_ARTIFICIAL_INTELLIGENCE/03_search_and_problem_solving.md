@@ -15,6 +15,10 @@ sources:
 evidence_class: mathematically_proven
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/25_ARTIFICIAL_INTELLIGENCE/03_search_and_problem_solving.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Search and Problem Solving in AI

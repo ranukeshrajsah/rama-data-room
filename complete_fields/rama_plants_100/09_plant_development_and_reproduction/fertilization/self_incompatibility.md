@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/fertilization/self_incompatibility.md
 ---
 
 **Self-incompatibility (SI)** is a genetic mechanism that prevents self-fertilization in flowering plants by rejecting self-pollen at the stigma or style. It is one of the most important mechanisms promoting outcrossing, ensuring genetic diversity and reducing inbreeding depression. SI is found in ~40–50% of angiosperm families and has evolved multiple times independently. It is distinct from self-avoidance (spatial or temporal separation of male and female function); SI is a molecular recognition system that actively rejects incompatible pollen (see `self_vs_cross_pollination.md`, `pollen_development_and_germination.md`).

@@ -13,6 +13,10 @@ sources: ["MPI standard", "Gropp, Lusk & Skjellum — Using MPI", "Herlihy & Sha
 evidence_class: widely_accepted_practice
 related: ["conc-001", "conc-003", "conc-009", "os-016"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/04_distributed_memory_parallelism.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Distributed Memory Parallelism

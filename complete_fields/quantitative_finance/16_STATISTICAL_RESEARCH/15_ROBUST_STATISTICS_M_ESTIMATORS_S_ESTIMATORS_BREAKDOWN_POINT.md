@@ -1,3 +1,10 @@
+---
+title: "16.15 Robust Statistics for Financial Data: M-Estimators, S-Estimators, Breakdown Point, and Financial Applications"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/15_ROBUST_STATISTICS_M_ESTIMATORS_S_ESTIMATORS_BREAKDOWN_POINT.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.15 Robust Statistics for Financial Data: M-Estimators, S-Estimators, Breakdown Point, and Financial Applications
 
 ## 16.15.1 Overview

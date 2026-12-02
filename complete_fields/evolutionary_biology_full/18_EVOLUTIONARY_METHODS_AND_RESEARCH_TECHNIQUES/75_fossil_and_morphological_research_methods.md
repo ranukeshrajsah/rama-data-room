@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-methb
 keywords: [fossil excavation, fossil preparation, comparative morphology, morphometrics, geometric morphometrics, CT scanning, stable isotopes, radiometric dating, paleoproteomics, ancient biomolecules, biomechanics, fossil phylogenetics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/75_fossil_and_morphological_research_methods.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Fossil and Morphological Research Methods

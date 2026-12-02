@@ -11,6 +11,8 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Nilsson 2013; Gehring 2014; Arendt 2003; Briggs & Lim 2019
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_system_evolution.md
+document_type: document
 ---
 
 Sensory systems have evolved independently multiple times and in diverse forms across animal lineages. Understanding how sensory systems evolved — their origins, diversification, and loss — provides insight into animal evolution and the relationship between environment and sensation. This document covers the evolutionary history of sensory systems.

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-147
 keywords: [evidence classification, scientific reliability, replication, consensus, emerging research, contested findings, superseded interpretations, hypothesis, confidence, metadata schema, corpus governance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/00_CORPUS_CHARTER/LEGACY_EVIDENCE_AND_SCIENTIFIC_RELIABILITY_SYSTEM.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evidence and Scientific Reliability System

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D41 — RE-AUDIT (post-ERRATA-01)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D41-experimental-physics/audit/PHYS-D41_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** disposition verification of `installments/PHYS-D41-ERRATA-01.md` (E-1–E-12) against `audit/PHYS-D41_AUDIT.md` findings register §E and recommended corrections §F. Independent spot-check of every affected passage plus independent re-verification of the E-2 nuclear data."
+---
 # PHYS-D41 — RE-AUDIT (post-ERRATA-01)
 
 **Date:** 2026-11-24 · **Scope:** disposition verification of `installments/PHYS-D41-ERRATA-01.md` (E-1–E-12) against `audit/PHYS-D41_AUDIT.md` findings register §E and recommended corrections §F. Independent spot-check of every affected passage plus independent re-verification of the E-2 nuclear data.

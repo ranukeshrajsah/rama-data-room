@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_soil_ecology_and_decomposer_communities.md
 ---
 
 Tropical rainforest soil ecology—the study of soils and their communities of organisms in tropical rainforests—is among the most important and fascinating ecological topics on Earth. Tropical rainforest soils are among the most diverse and biologically active soils on the planet, and they support huge communities of microorganisms, invertebrates, and other organisms that play critical roles in nutrient cycling and ecosystem function. This document describes tropical rainforest soil ecology, its decomposer communities, and its importance.

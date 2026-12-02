@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p26
 keywords: [Bayesian hierarchical models, Gaussian processes, state-space models, GARCH, Cox model, competing risks, propensity score, structural causal model, factor analysis, mixture models, graphical models, LASSO, random forests, gradient boosting, neural networks, probabilistic graphical models]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/26_METHOD_MODEL_ENCYclopedias/CH103_STATISTICAL_MODEL_ENCYCLOPEDIA_II_BAYESIAN_TIMESERIES_SPATIAL_NETWORK_SURVIVAL_CAUSAL_LATENT_HD_ML_GRAPHICAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Model Encyclopedia II — Bayesian Models, Time-Series and Stochastic Models, Spatial and Network Models, Survival and Reliability Models, Causal Models, Latent-Variable Models, High-Dimensional Models, Machine-Learning Prediction Models, and Probabilistic Graphical Models
 

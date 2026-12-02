@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_defense/volatile_organic_compounds.md
 ---
 
 **Volatile organic compounds (VOCs)** are low-molecular-weight compounds that readily vaporize at ambient temperatures — over 1,000 identified in plants. They include terpenoids, phenylpropanoids, and fatty acid derivatives, and serve diverse functions in pollinator attraction, herbivore and pathogen defense, plant-plant communication, and—importantly for humans—flavor and fragrance. VOCs are synthesized in specialized cells (glandular trichomes, oil cells) or throughout tissues and released through stomata or secretory structures.

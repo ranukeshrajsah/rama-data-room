@@ -1,3 +1,10 @@
+---
+title: "Volatility Derivatives: Variance Swaps, Volatility Swaps, VIX, and Vol-of-Vol"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/12_VOLATILITY_DERIVATIVES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Volatility Derivatives: Variance Swaps, Volatility Swaps, VIX, and Vol-of-Vol
 
 ## 1. Introduction

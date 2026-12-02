@@ -1,3 +1,10 @@
+---
+title: Grace hopper
+corpus_id: figures
+corpus_path: figures/grace_hopper.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     GRACE HOPPER
                     A Comprehensive Scientific Biography

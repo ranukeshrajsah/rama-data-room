@@ -1,3 +1,10 @@
+---
+title: "Honoré de Balzac"
+corpus_id: figures
+corpus_path: figures/honor_de_balzac.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Honoré de Balzac
 
 ## Life and Formation

@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Empirical Asset Pricing and Factor Research"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/06_EMPIRICAL_ASSET_PRICING_FACTORS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The empirical literature that moved asset pricing from the single-factor CAPM to multifactor models, anomaly discovery, factor zoo, and machine-learning-based return prediction. Entries follow the requested citation–contribution–methodology–findings–influence format."
+---
 # Annotated Bibliography — Empirical Asset Pricing and Factor Research
 
 **Status:** Deep  

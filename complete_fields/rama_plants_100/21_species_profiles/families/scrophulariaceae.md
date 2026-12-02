@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/scrophulariaceae.md
 ---
 
 **Scrophulariaceae** (the figwort family) is a family of roughly **60–80 species** in ~4–8 genera (POWO estimates; the family has been greatly reduced by molecular studies). Members are predominantly **herbs or subshrubs**, characterized by **opposite leaves**, **actinomorphic or zygomorphic flowers** with **4–5 sepals and petals**, **superior ovaries**, and **capsule fruits**. The family includes *Scrophularia* (figworts) and *Verbascum* (mulleins) — though many former scrophulars are now placed in Plantaginaceae.

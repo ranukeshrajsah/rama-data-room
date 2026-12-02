@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/nematomorpha.md
 ---
 
 Nematomorphs (horsehair worms, Gordian worms) are long, thin, unsegmented worms that are parasitic in arthropods—particularly insects and crustaceans—during their larval stage and free-living as adults in water. They are among the longest animals relative to their width, with some species reaching over a meter in length.

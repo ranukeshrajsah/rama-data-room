@@ -1,3 +1,13 @@
+---
+title: "PHYS-D04 — ERRATA 01 (dated 2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D04-dimensional-analysis-measurement/installments/PHYS-D04-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+locations: "Inst-01 §2.9 (\"The international metrological system\"); Inst-08 §13.10 (\"Institutional directory and JCGM index\")."
+problem: "Inst-01 §2.9 garbles the roster — \"CCU (Ionizing Radiation)\" is wrong (CCU is the Consultative Committee for *Units*; ionizing radiation is CCEMRW), and \"Electromagnetism — CCEMW\" is a phantom duplicate of CCEM. Inst-08 §13.10 lists only nine committees and omits **CCTF (time and frequency)**."
+reader_guidance: "treat Inst-01 §2.9's parenthetical list and Inst-08 §13.10's directory as superseded by this entry. Institutional claims elsewhere in the treatise (MRA, KCDB, JCGM documents, BIPM role) are unaffected."
+---
 # PHYS-D04 — ERRATA 01 (dated 2026-11-24)
 
 *Issued under STANDARDS_ADDENDUM §S4 following the independent audit (`audit/PHYS-D04_AUDIT.md`). Per protocol, original installment prose is NOT silently rewritten; corrections are stated here with exact locations and replacement text. Severity follows the audit: MAJOR / MODERATE / MINOR.*

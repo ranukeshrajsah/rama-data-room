@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-103
 keywords: [character-strengths, virtues, values-in-action, signature-strengths, positive-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/27_POSITIVE_PSYCHOLOGY/CH103_CHARACTER_STRENGTHS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Character Strengths and Virtues

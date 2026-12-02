@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/primary_metabolism/plant_lipids.md
 ---
 
 **Plant lipids** are a diverse group of hydrophobic or amphipathic molecules essential for membrane structure, energy storage, signaling, and protection. Plants have unique lipid metabolic pathways: fatty acid synthesis occurs in plastids, membrane lipids are synthesized in the ER, and storage lipids (triacylglycerols) accumulate in oil bodies. This document covers the chemistry and metabolism of plant lipids; fatty acid synthesis is detailed in `05_plant_cell_biology/cellular_metabolism/lipid_and_fatty_acid_metabolism.md`.

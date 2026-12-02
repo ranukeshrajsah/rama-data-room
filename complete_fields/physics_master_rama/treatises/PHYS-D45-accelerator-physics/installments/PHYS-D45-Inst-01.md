@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/installments/PHYS-D45-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D45
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 45
+domain_title: Accelerator Physics and Beam Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "6,965 (this installment; wc -w)"
+completion_status: "IN PROGRESS — Installment 1"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Graduate electrodynamics, special relativity, Hamiltonian mechanics, basic plasma/collective concepts; notation per plan/RECONNAISSANCE.md §5"
+primary_subjects: "Relativistic charged-particle beams; acceleration; focusing; storage; collision; radiation; diagnostics"
+related_domains: "PHYS-D11, D12, D16, D22, D23, D29, D36, D40, D41, D42, D44, D49"
+mathematical_requirements: "Hamiltonian mechanics, vector/matrix formalism, Fourier analysis, ODE stability theory, special functions"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Citations keyed [D45-Bnn] to plan/BIBLIOGRAPHY.md (68 verified entries)"
+known_limitations: "Installments 02–11 pending; Parts 3–15 incomplete; report numbers flagged for archive-check"
+next_installment: "PHYS-D45-Inst-02.md (Part 2 §§2.4–2.6: cyclotron → betatron → synchrotron → Cosmotron/Bevatron)"
+---
 # PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS
 
 ```

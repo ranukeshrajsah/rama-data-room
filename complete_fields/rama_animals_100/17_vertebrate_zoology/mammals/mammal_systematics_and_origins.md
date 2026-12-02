@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/mammal_systematics_and_origins.md
 ---
 
 Mammals (class Mammalia) are the most diverse group of terrestrial vertebrates, comprising roughly 6,000–7,000 species found worldwide. They are characterized by hair, mammary glands, a four-chambered heart, and endothermy. Mammals evolved from synapsid reptiles in the late Triassic and diversified into a wide range of forms, including monotremes, marsupials, and placental mammals. This document reviews the systematics, anatomy, physiology, ecology, and evolution of mammals.

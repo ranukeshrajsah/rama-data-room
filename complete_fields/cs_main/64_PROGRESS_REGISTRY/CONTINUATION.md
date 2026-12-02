@@ -1,3 +1,10 @@
+---
+title: "Continuation Register — CS Master Corpus"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/64_PROGRESS_REGISTRY/CONTINUATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Continuation Register — CS Master Corpus
 
 Root: /Users/northiamran/Desktop/North/cs_main — BUILT 2026-11-25.

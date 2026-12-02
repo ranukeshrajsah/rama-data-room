@@ -1,3 +1,12 @@
+---
+title: "PHYS-D38 BIOPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D38-biophysics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24"
+word_allocation_deviation_note: "biophysics spans eight distinct subdisciplines; Part 7 (phenomena/mechanisms) and Part 4 (mathematical foundations) receive elevated shares (+2% and +1% over blueprint baseline). Parts 1–6, 8–10 follow blueprint proportions; Parts 11–15 are compressed to blueprint minimums. Documented justification per Blueprint §13."
+---
 # PHYS-D38 BIOPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24

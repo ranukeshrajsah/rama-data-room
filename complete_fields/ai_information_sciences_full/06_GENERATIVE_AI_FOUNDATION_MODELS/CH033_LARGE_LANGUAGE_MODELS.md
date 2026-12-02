@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [large language models, tokenization, scaling laws, transformer, instruction tuning, RLHF, DPO, decoding, quantization, context windows]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/06_GENERATIVE_AI_FOUNDATION_MODELS/CH033_LARGE_LANGUAGE_MODELS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Large Language Models — Tokenization, Scaling, Alignment, and Decoding

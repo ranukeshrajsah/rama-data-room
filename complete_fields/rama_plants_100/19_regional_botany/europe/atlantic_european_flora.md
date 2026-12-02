@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/atlantic_european_flora.md
 ---
 
 **Atlantic Europe** refers to the coastal and lowland regions of northwestern Europe influenced by the **Atlantic maritime climate** — including Ireland, Great Britain, the Netherlands, Belgium, northern France, and the Atlantic-facing coasts of Spain and Portugal. Its flora is characterized by oceanic conditions (mild winters, cool summers, high rainfall, low temperature seasonality) that support a distinctive vegetation of **Atlantic deciduous forests, heathlands, and grasslands**, with a flora that differs markedly from the continental interior — see *boreal_and_temperate_europe.md* for the broader temperate European context and *mediterranean_europe.md* for the contrasting southern climate.

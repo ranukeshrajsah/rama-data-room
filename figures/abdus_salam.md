@@ -1,3 +1,10 @@
+---
+title: Abdus salam
+corpus_id: figures
+corpus_path: figures/abdus_salam.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       ABDUS SALAM
         A Comprehensive Scientific Biography

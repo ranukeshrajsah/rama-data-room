@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [biological classification, taxonomy, nomenclature, Linnaeus, binomial nomenclature, type strain, priority, ICNP, ICTV, taxonomic ranks]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/02_MICROBIAL_DIVERSITY_TAXONOMY/CH010_principles_of_classification_and_nomenclature.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Principles of Biological Classification and Microbial Nomenclature

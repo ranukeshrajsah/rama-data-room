@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/jellyfish_and_gelatinous_zooplankton_ecology_beyond_the_sting.md
 ---
 
 Jellyfish and gelatinous zooplankton—soft-bodied, gelatinous animals including jellyfish, comb jellies, salps, and siphonophores—are among the most diverse and ecologically important animals in marine ecosystems. They play critical roles in food webs, nutrient cycling, and ecosystem function, and they are increasingly recognized as important components of marine ecosystems. This document describes gelatinous zooplankton ecology, their diversity, and their ecological significance.

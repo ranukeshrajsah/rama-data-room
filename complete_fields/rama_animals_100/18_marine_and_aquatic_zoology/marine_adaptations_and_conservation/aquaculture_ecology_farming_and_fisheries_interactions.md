@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/aquaculture_ecology_farming_and_fisheries_interactions.md
 ---
 
 Aquaculture—the farming of aquatic animals and plants—is one of the fastest-growing food production sectors in the world. It provides a significant portion of the world's fish and shellfish supply, but it also has significant environmental impacts. This document describes aquaculture ecology, its environmental impacts, and its role in food security.

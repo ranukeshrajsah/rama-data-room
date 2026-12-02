@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [motility, flagella, rotary motor, chemotaxis, MCP, CheY, gliding motility, twitching, swarming, secretion, type III secretion, quorum sensing, two-component system, stress response, stringent response, SOS response]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/CH049_MOTILITY_CHEMOTAXIS_AND_CELLULAR_SIGNALING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Motility, Chemotaxis, and Cellular Signaling — Flagella, Gliding, Secretion, and Stress Responses

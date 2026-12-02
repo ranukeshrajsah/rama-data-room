@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/rosmarinus.md
 ---
 
 *Rosmarinus` L. is the rosemary genus of the mint family Lamiaceae, containing the famous rosemary (*R. officinalis`) — an aromatic shrub native to the Mediterranean and widely cultivated worldwide. The genus contains only one or two species.

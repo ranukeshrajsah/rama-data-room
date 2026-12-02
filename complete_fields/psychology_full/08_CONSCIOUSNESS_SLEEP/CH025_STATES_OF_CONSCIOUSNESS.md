@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-025
 keywords: [consciousness, states-of-consciousness, wakefulness, sleep, coma, anesthesia, altered-states]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH025_STATES_OF_CONSCIOUSNESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # States of Consciousness

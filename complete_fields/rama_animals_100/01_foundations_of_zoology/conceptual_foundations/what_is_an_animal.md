@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/conceptual_foundations/what_is_an_animal.md
 ---
 
 The word *animal* derives from the Latin *animalis*, meaning “having breath” or “living.” In modern zoology, Kingdom Animalia is defined by a combination of characteristics rather than a single diagnostic trait: animals are multicellular, heterotrophic eukaryotes whose cells lack cell walls, whose development (in most lineages) proceeds through a blastula stage produced by embryonic cell divisions, and which obtain nutrition almost entirely by ingestion of organic matter or uptake of dissolved and particulate food. All lineages classified as animals — from sponges to songbirds — descend from a common ancestral lineage, though the exact boundaries of that lineage remain an active area of phylogenetic research.

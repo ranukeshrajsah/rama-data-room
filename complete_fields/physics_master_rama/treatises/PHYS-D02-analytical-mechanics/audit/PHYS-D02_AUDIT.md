@@ -1,3 +1,11 @@
+---
+title: "PHYS-D02 ANALYTICAL MECHANICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/audit/PHYS-D02_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent review pass (post-installment) · **Scope:** all 13 installments, plan files, metadata · **Standard:** standards/AUDIT_PROMPT.md"
+---
 # PHYS-D02 ANALYTICAL MECHANICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent review pass (post-installment) · **Scope:** all 13 installments, plan files, metadata · **Standard:** standards/AUDIT_PROMPT.md

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/phylogenetics/phylogenetic_trees.md
 ---
 
 **Phylogenetic trees** are branching diagrams that represent hypothesized evolutionary relationships among taxa — from populations to kingdoms. They are the primary output of phylogenetic analysis and the foundation of modern plant classification. Trees can be constructed from morphological, anatomical, or molecular data and analyzed by maximum parsimony, maximum likelihood, or Bayesian methods. This document describes tree types, construction methods, interpretation, and measures of support; see `cladistics.md`, `character_evolution_and_homology.md`, `divergence_time_estimation.md`, and `species_tree_vs_gene_tree.md`.

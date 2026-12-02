@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-lss
 keywords: ["N-body simulations", "Millennium", "IllustrisTNG", "EAGLE", "Illustris", "FLAMINGO", "cosmological simulations"]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/19_LARGE_SCALE_STRUCTURE/structure_formation_simulations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Structure Formation Simulations

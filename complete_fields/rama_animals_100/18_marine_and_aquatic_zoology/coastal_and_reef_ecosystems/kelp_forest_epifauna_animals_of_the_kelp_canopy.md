@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/kelp_forest_epifauna_animals_of_the_kelp_canopy.md
 ---
 
 Kelp forest epifauna—the animals that live on and among kelp plants—are among the most diverse and specialized communities in temperate coastal ecosystems. Kelp forests provide habitat for a huge diversity of organisms, from microscopic invertebrates to large fish and marine mammals. This document describes kelp forest epifauna, the animals that live there, and the ecological roles they play.

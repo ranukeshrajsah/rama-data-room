@@ -1,3 +1,11 @@
+---
+title: "15 — Designing a CCP Default Waterfall: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/15_ccp_default_waterfall.md
+document_type: document
+last_reviewed: 2026-11-30
+models: "historical simulation, filtered historical simulation, or parametric VaR. Portfolio margining recognizes offsets across correlated products."
+---
 # 15 — Designing a CCP Default Waterfall: End-to-End Case Study
 
 ## 15.1 Situation and Mandate

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch085
 keywords: [learning-theory, behaviorism, constructivism, social-cognitive-theory, cognitive-load-theory, situated-learning, direct-instruction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH085_LEARNING_THEORIES_EDUCATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Learning Theories in Education

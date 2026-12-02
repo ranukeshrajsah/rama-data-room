@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/botanical_science/botanical_observation_and_experimentation.md
 ---
 
 Botanical observation and experimentation is the practical toolkit of the discipline: how botanists find plants, record what they see, design manipulative experiments, and draw defensible inferences from both. It sits downstream of `principles_of_botanical_science.md` (the epistemic framework) and upstream of every specialized branch — taxonomy depends on observation, physiology on experimentation, ecology on both. This document covers the general methods; specialized techniques (molecular phylogenetics, leaf-area measurement, gas exchange) are treated in the relevant branch documents under `branches_of_botany/`.

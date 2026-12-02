@@ -1,3 +1,14 @@
+---
+title: "PHYS-D42 COMPUTATIONAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D42-computational-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D42-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "80,000 words (12 installments)"
+blueprint_slot: "Department IX — Experimental, Computational and Applied Physics; order position 41/50 (deliberately late: requires broad physics literacy to be concrete)"
+---
 # PHYS-D42 COMPUTATIONAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D42-RECON

@@ -13,6 +13,10 @@ sources: ["Frey & Osborne, 'The Future of Employment' (2013)", "Acemoglu & Restr
 evidence_class: empirically_measured
 related: [ce-010, ce-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-009_labor_automation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Labor, Automation, and the Future of Work

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-132
 keywords: [professional-ethics, boundaries, informed-consent, confidentiality, dual-relationships, competence, ethical-dilemmas]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH132_PROFESSIONAL_ETHICS_BOUNDARIES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Professional Ethics and Boundaries

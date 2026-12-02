@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/musa.md
 ---
 
 *Musa* L. is the banana genus of the banana family Musaceae, containing the world's most important fruit crop (banana) and its wild relatives. It is native to Southeast Asia and the Pacific and is cultivated throughout the tropics.

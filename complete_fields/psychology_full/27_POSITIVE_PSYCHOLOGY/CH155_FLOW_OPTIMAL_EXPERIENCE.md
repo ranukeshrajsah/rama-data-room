@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-155
 keywords: [flow, optimal-experience, engagement, intrinsic-motivation, peak-performance, positive-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/27_POSITIVE_PSYCHOLOGY/CH155_FLOW_OPTIMAL_EXPERIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Flow and Optimal Experience

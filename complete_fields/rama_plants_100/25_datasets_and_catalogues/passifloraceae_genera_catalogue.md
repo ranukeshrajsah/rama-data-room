@@ -9,6 +9,8 @@ geographic_scope: global — overwhelmingly pantropical, centres in the Neotropi
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Malpighiales, Passifloraceae); POWO; World Checklist of Passifloraceae; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/passifloraceae_genera_catalogue.md
+document_type: document
 ---
 
 # Passifloraceae (Passionflower Family) — Major Genera Catalogue

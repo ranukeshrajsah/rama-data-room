@@ -1,3 +1,10 @@
+---
+title: "21.17 Currency Regimes, IMF Programs, and Exchange Rate Determination Deep Dive"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/17_CURRENCY_REGIMES_IMF_PROGRAMS_EXCHANGE_RATE_DETERMINATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.17 Currency Regimes, IMF Programs, and Exchange Rate Determination Deep Dive
 
 ## 1. Introduction

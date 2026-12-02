@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-153
 keywords: [gratitude, meaning, purpose, positive-psychology, wellbeing, life-purpose, existential-meaning, savoring]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/27_POSITIVE_PSYCHOLOGY/CH153_GRATITUDE_MEANING_PURPOSE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Gratitude, Meaning, and Purpose

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Fessehaie et al. 2003; Elphinstone 2005
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/potato_bacterial_wilt.md
 ---
 
 **Bacterial wilt** of potato (*Solanum tuberosum` L.) is caused by the bacterium *Ralstonia solanacearum` (Smith) Yabuuchi et al. It is one of the most important bacterial diseases of potato in tropical and subtropical regions, causing vascular wilt and tuber rot that can reduce yield and quality; it is a quarantine disease in many countries.

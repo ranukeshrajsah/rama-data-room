@@ -1,3 +1,10 @@
+---
+title: Barbara mcclintock
+corpus_id: figures
+corpus_path: figures/barbara_mcclintock.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    BARBARA MCCLINTOCK
                     A Comprehensive Scientific Biography

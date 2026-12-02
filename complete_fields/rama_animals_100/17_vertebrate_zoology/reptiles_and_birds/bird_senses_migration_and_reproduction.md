@@ -10,6 +10,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/bird_senses_migration_and_reproduction.md
 ---
 
 Birds possess some of the most acute senses in the animal kingdom, including exceptional vision, hearing, and magnetoreception. Many species undertake extraordinary migratory journeys spanning thousands of kilometers, navigating by celestial cues, magnetic fields, and learned landmarks. Reproductive behavior in birds is unusually complex, ranging from elaborate courtship displays to cooperative breeding and long-term monogamy. This document reviews these three pillars of avian biology.

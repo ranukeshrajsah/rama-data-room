@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/vertebrate_evolution/vertebrate_evolution_overview.md
 ---
 
 Vertebrate evolution is one of the great stories of animal evolution — from the first jawless vertebrates in the Cambrian to the diversification of mammals, birds, and reptiles on land. Vertebrates have undergone major evolutionary transitions, including the origin of jaws, the colonization of land, the evolution of amniotic eggs, the origin of endothermy, and the radiation of mammals and birds. This document reviews the major events in vertebrate evolution, their mechanisms, and their consequences.

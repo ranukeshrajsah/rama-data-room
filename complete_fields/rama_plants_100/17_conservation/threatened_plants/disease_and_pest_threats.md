@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/disease_and_pest_threats.md
 ---
 
 **Pathogens** (fungi, oomycetes, bacteria, viruses, phytoplasmas) and **pests** (insects, nematodes, mollusks) kill plants directly and drive population declines. They are especially dangerous when introduced to naive host populations, when climate change expands their range, and when they interact with other stressors such as drought or habitat fragmentation.

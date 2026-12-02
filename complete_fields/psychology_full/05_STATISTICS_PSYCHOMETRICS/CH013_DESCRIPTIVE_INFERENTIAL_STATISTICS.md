@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-013
 keywords: [descriptive-statistics, inferential-statistics, hypothesis-testing, p-value, effect-size, statistical-significance]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/05_STATISTICS_PSYCHOMETRICS/CH013_DESCRIPTIVE_INFERENTIAL_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Descriptive and Inferential Statistics

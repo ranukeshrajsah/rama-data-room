@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [cross-disciplinary, philosophy of AI, philosophy of mind, cognitive science, psychology, economics, mechanism design, causal inference, medicine, clinical AI]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/27_CROSS_DISCIPLINARY_INTEGRATION/CH142_AI_INTERSECTIONS_PHILOSOPHY_PSYCH_ECON_MEDICINE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI Intersections with Philosophy, Psychology, Economics and Medicine

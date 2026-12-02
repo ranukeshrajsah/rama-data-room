@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_vent_animal_communities_and_chemosynthesis.md
 ---
 
 Deep-sea vent communities—communities of organisms that live around hydrothermal vents—are among the most fascinating and unique ecosystems on Earth. Hydrothermal vents are underwater hot springs that support communities of organisms that rely on chemosynthesis rather than photosynthesis for energy. This document describes deep-sea vent communities, the organisms that live there, and the ecological significance of chemosynthesis.

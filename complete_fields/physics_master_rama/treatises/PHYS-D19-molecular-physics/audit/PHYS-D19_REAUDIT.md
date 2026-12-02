@@ -1,3 +1,12 @@
+---
+title: "PHYS-D19 MOLECULAR PHYSICS — RE-AUDIT (POST-ERRATA)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/audit/PHYS-D19_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Auditor:** independent verification pass (AUDIT_PROMPT.md protocol) · **Scope:** disposition of `installments/PHYS-D19-ERRATA-01.md` (ERR-01…ERR-09) and `installments/PHYS-D19-GLOSSARY-ADD-01.md` against `audit/PHYS-D19_AUDIT.md`."
+method: "every errata claim was re-derived or re-verified independently; affected installment passages were re-read to confirm originals were *not* silently edited (STANDARDS_ADDENDUM §S4 compliance) and that corrections are scientifically correct."
+---
 # PHYS-D19 MOLECULAR PHYSICS — RE-AUDIT (POST-ERRATA)
 
 **Re-audit date:** 2026-11-24 · **Auditor:** independent verification pass (AUDIT_PROMPT.md protocol) · **Scope:** disposition of `installments/PHYS-D19-ERRATA-01.md` (ERR-01…ERR-09) and `installments/PHYS-D19-GLOSSARY-ADD-01.md` against `audit/PHYS-D19_AUDIT.md`.

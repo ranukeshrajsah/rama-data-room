@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/vertebrate_evolution/land_colonization.md
 ---
 
 The colonization of land was one of the most important transitions in the history of animal life. It required the evolution of adaptations for breathing air, supporting the body against gravity, preventing desiccation, and reproducing on land. This transition occurred independently in several lineages — including arthropods, molluscs, annelids, and vertebrates — and it set the stage for the diversification of terrestrial ecosystems. This document reviews the colonization of land by animals, the challenges involved, and the evolutionary innovations that made it possible.

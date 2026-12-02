@@ -1,3 +1,10 @@
+---
+title: "Division 24: Structured Finance and Securitization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 24: Structured Finance and Securitization
 
 ## Overview

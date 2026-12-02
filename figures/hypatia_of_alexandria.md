@@ -1,3 +1,10 @@
+---
+title: Hypatia of alexandria
+corpus_id: figures
+corpus_path: figures/hypatia_of_alexandria.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      HYPATIA OF ALEXANDRIA
                 A Comprehensive Biographical Study

@@ -1,3 +1,10 @@
+---
+title: "Measurement, Uncertainty & Data Analysis — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/measurement_uncertainty.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Measurement, Uncertainty & Data Analysis — Corpus Notes
 
 > **record_id:** PHYS-ART-MEAS-001

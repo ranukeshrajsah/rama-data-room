@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/streptophyte_algae/streptophyte_algae_and_terrestrialization.md
 ---
 
 **Streptophyte algae** are the green algae that are the closest living relatives of land plants (embryophytes). Together with land plants, they form the clade **Streptophyta** — one of the two major divisions of the green plant lineage (Viridiplantae). The critical fact for plant evolution is that **land plants are nested within streptophyte algae, specifically within the charophyte clade**: charophytes are the sister group to land plants, not a separate lineage. This means the ancestor of land plants was a charophyte-like alga, and streptophyte algae preserve many of the adaptations that enabled the transition to terrestrial life. This document provides an overview of streptophyte algae diversity, phylogeny, and their relationship to land plants; see `charophytes.md`, `zygnematophyceae.md`, `coleochaetophyceae.md`, `chara_and_related_taxa.md`, and `streptophyte_algae_and_terrestrialization.md`.

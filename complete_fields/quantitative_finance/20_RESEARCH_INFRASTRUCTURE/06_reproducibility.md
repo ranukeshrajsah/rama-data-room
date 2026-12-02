@@ -1,3 +1,10 @@
+---
+title: "20.06 — Reproducibility: Containers, Nix, Lockfiles, and Research Integrity"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/06_reproducibility.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.06 — Reproducibility: Containers, Nix, Lockfiles, and Research Integrity
 
 ## 1. The Reproducibility Crisis in Quantitative Research

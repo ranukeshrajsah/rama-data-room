@@ -5,6 +5,10 @@ department: Public Economics
 status: DRAFT COMPLETE
 agent: devin-specialist-public-economics
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/13_PUBLIC_ECONOMICS/125_government-failure-public-sector-efficiency.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 125 — Government Failure and Public-Sector Efficiency

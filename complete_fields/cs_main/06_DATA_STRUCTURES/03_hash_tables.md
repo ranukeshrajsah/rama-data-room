@@ -13,6 +13,10 @@ sources: [Cormen et al. ch. 11; Sedgewick; Mitzenmacher & Upfal]
 evidence_class: mathematically_proven
 related: [ds.arrays_lists, ds.bloom_filters]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/03_hash_tables.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Hash Tables and Hash Functions

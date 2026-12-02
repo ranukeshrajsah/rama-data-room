@@ -9,6 +9,10 @@ evidence_notes: |
   First-pass treatise on the Earth system concept, its component spheres,
   fluxes, feedbacks, tipping elements, and the Gaia hypothesis. Citations
   limited to canonical works (Lovelock, Vernadsky, global-change assessments).
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/earth_system_science.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Earth System Science

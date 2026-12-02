@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: island forests, grasslands, wetlands, coastal and marine ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/islands/island_zoology.md
 ---
 
 Islands are natural laboratories for animal evolution and conservation. Their isolation produces high endemism, distinctive faunas and extreme vulnerability to extinction. Island species often lack defenses against predators and have small populations, making them susceptible to invasive species, habitat loss and human impact. Island conservation is often urgent because many species exist nowhere else.

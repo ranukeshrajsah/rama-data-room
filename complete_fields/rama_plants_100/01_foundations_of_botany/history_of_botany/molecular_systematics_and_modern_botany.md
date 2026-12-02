@@ -11,6 +11,7 @@ evidence_type: historical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/history_of_botany/molecular_systematics_and_modern_botany.md
 ---
 
 Molecular systematics — the use of DNA and protein sequences to infer evolutionary relationships — revolutionized plant classification in the late 20th century and remains the dominant framework for plant systematics today. Where morphological classification had grouped plants by visible similarity, molecular phylogenetics revealed that many familiar groupings were artificial and that cryptic relationships cut across traditional boundaries. The result is the modern phylogenetic classification of plants embodied in APG IV (angiosperms), PPG I (ferns), and Chase & Reveal (gymnosperms) — and a fundamentally different understanding of plant evolution. For the contemporary disciplines, see `plant_systematics.md`, `plant_genetics.md`, and `plant_molecular_biology.md`; for the pre-molecular history see `birth_of_modern_taxonomy_linnaeus.md`.

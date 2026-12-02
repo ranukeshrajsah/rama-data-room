@@ -1,3 +1,10 @@
+---
+title: "67 — Quantitative Strategies for High-Frequency and Latency Arbitrage"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/67_HFT_Latency_Arbitrage.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 67 — Quantitative Strategies for High-Frequency and Latency Arbitrage
 
 ## 67.1 HFT Overview

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/aechmea.md
 ---
 
 *Aechmea* Ruiz & Pav. is a genus of bromeliads in the family Bromeliaceae, comprising roughly 250–300 species of epiphytic, lithophytic, and occasionally terrestrial bromeliads native to the Neotropics. The genus is best known for its spectacular, long-lasting inflorescences and its importance in horticulture.

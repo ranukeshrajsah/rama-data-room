@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/alpine_ibex_and_chamois_high_altitude_ungulate_ecology.md
 ---
 
 Alpine ibex and chamois—mountain-dwelling ungulates of the European Alps—are among the most iconic and well-studied alpine mammals. They have evolved remarkable adaptations to the harsh conditions of high-altitude environments and play important roles in alpine ecosystems. This document describes alpine ibex and chamois ecology, their adaptations, and their conservation status.

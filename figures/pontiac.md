@@ -1,3 +1,10 @@
+---
+title: Pontiac
+corpus_id: figures
+corpus_path: figures/pontiac.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Pontiac
 
 Pontiac (Obwandiyag, "He Who Throws Something, and Misses") was an Odawa (Ottawa) leader born around 1720 in the Great Lakes region of North America. He emerged as the principal organizer of a pan-Indigenous resistance movement against British rule following the French and Indian War, known as Pontiac's Rebellion or Pontiac's War (1763–1766).

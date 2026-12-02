@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-frontb
 keywords: [artificial life, digital organisms, Avida, Tierra, genetic algorithms, open-ended evolution, digital natural selection]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/21_EVOLUTIONARY_FRONTIERS/87_artificial_life_and_digital_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Artificial Life and Digital Evolution

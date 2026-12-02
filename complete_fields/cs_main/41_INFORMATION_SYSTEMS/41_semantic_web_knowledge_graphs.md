@@ -13,6 +13,10 @@ sources: ["Berners-Lee, Hendler & Lassila, 'The Semantic Web' (2001)", "W3C Sema
 evidence_class: officially_specified
 related: [is-007, is-009, is-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_semantic_web_knowledge_graphs.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Semantic Web, Knowledge Graphs, and Linked Data

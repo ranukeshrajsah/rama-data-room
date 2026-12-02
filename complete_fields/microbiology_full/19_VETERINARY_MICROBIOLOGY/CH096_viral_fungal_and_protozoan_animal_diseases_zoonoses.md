@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [animal virology, zoonoses, rabies, avian influenza, swine influenza, canine parvovirus, fungal diseases, protozoan diseases, toxoplasmosis, leishmaniasis, animal diseases]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/19_VETERINARY_MICROBIOLOGY/CH096_viral_fungal_and_protozoan_animal_diseases_zoonoses.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Viral, Fungal, and Protozoan Animal Diseases and Zoonoses

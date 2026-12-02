@@ -4,6 +4,10 @@ title: Scandinavian Welfare State Model (1930s–1990s)
 status: DRAFT COMPLETE
 agent: economics-research-agent
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/29_HISTORICAL_CASE_STUDIES/scandinavian-welfare.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Scandinavian Welfare State Model (1930s–1990s)

@@ -13,6 +13,10 @@ sources: ["Nonaka & Takeuchi, 'The Knowledge-Creating Company' (1995)", "Davenpo
 evidence_class: widely_accepted_practice
 related: [is-004, is-008, is-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_knowledge_management.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Knowledge Management and Enterprise Knowledge Systems

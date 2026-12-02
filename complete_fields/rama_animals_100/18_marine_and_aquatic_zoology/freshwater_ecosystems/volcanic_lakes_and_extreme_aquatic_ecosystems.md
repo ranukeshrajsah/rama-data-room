@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/volcanic_lakes_and_extreme_aquatic_ecosystems.md
 ---
 
 Volcanic lakes—lakes formed in volcanic craters, calderas, and maars—are among the most extreme and specialized freshwater ecosystems on Earth. They are characterized by unique chemistry (e.g., acidity, salinity, temperature), isolation, and often extreme conditions that support unique communities of organisms. This document describes volcanic lake ecology, the organisms that live in them, and their conservation challenges.

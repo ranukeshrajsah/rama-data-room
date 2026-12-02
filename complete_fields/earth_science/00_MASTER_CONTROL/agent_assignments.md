@@ -4,6 +4,10 @@ department: 00_MASTER_CONTROL
 authoring_agent: Devin (Chief Architect)
 date: 2026-11-25
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/00_MASTER_CONTROL/agent_assignments.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # AGENT ASSIGNMENTS — EARTH SCIENCES CORPUS

@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 country: india
 region: South Asia
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/country_profiles/india.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # India — Regional Earth Science Profile

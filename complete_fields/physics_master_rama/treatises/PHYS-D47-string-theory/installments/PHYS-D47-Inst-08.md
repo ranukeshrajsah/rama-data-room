@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/installments/PHYS-D47-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D47
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 47
+domain_title: String Theory and Higher-Dimensional Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "90,000"
+actual_word_count: "4,298 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 8 of ~13 (Part 8 §§8.1–8.7 + Part 9 §§9.1–9.7)"
+academic_level: "Research-level monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–7 of this treatise; particle physics experimental methods; cosmological observations"
+primary_subjects: "String theory, superstring theory, D-branes, M-theory, F-theory, dualities, compactification, AdS/CFT, holography, string phenomenology"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D24, PHYS-D25, PHYS-D26, PHYS-D33, PHYS-D34, PHYS-D46, PHYS-D48, PHYS-D49, PHYS-D50"
+mathematical_requirements: "Experimental statistics, collider physics, cosmological perturbation theory"
+experimental_requirements: "LHC constraints; table-top gravity; CMB; gravitational waves; axion searches"
+primary_sources: "Polchinski String Theory; Becker–Becker–Schwarz; Green–Schwarz–Witten; Kiritsis; Tong; Ginsparg; Di Francesco et al."
+secondary_sources: "Di Francesco–Mathieu–Sénéchal; Hori et al.; Moore; Cappelli–Itzykson–Zuber; Frenkel–Ben-Zvi; Ginsparg; Freedman–Van Proeyen; Maldacena; Aharony et al.; Baumann–McAllister; Burgess–Quevedo"
+known_limitations: "Installments 9–13 pending; Parts 10–15 pending"
+next_installment: "PHYS-D47-Inst-09.md (Part 10 §§10.1–10.10 — Advanced topics)"
+---
 # PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS
 
 ```

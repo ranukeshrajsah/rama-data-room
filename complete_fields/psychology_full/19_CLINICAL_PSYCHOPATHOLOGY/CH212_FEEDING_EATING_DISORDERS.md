@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-212
 keywords: [eating-disorders, anorexia-nervosa, bulimia-nervosa, binge-eating-disorder, body-image, food-avoidance, psychological-treatment]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH212_FEEDING_EATING_DISORDERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Feeding and Eating Disorders

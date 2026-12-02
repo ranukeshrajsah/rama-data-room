@@ -1,3 +1,10 @@
+---
+title: "16.18 Multivariate Time Series: State-Space Models, VAR Extensions, and Cointegration"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/18_MULTIVARIATE_TIME_SERIES_STATE_SPACE_VAR_COINTEGRATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.18 Multivariate Time Series: State-Space Models, VAR Extensions, and Cointegration
 
 ## 1. Introduction

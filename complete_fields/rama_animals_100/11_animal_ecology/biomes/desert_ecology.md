@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Whitford 2002; Noy-Meir 1973; Brown 1995; Ward et al. 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/desert_ecology.md
+document_type: document
 ---
 
 Deserts are arid ecosystems — defined by low precipitation (<250mm annually) rather than temperature. Deserts occur in hot regions (Sahara, Arabian) and cold regions (Gobi, Patagonian). Deserts support unique animal communities adapted to extreme aridity, temperature, and resource scarcity. This document examines desert ecology.

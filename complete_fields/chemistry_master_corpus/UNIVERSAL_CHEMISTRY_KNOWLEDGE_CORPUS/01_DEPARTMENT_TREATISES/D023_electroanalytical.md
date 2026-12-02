@@ -1,3 +1,10 @@
+---
+title: "D023 — Electroanalytical Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D023_electroanalytical.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D023 — Electroanalytical Chemistry
 - Domain ID: D023
 - Department: V — Analytical and Measurement Chemistry

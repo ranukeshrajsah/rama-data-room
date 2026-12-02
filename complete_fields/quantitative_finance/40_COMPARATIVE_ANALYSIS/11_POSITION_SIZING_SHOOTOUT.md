@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Position Sizing Shootout: Kelly Criterion vs Fractional Kelly vs Mean–Variance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/11_POSITION_SIZING_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of position sizing / portfolio allocation methods: full Kelly criterion, fractional Kelly, mean–variance optimization, and risk-parity approaches for maximizing long-run growth vs controlling risk."
+---
 # Comparative Analysis — Position Sizing Shootout: Kelly Criterion vs Fractional Kelly vs Mean–Variance
 
 **Status:** Deep (expanded)

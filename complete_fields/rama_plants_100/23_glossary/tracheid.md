@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/tracheid.md
 ---
 
 **Tracheids** are long, tapered water-conducting cells of xylem that have bordered pits for lateral water movement. They are found in all vascular plants — gymnosperms rely entirely on tracheids for water transport, while angiosperms have both tracheids and vessel elements. Tracheids are dead at maturity.

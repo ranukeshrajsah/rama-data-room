@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/circumscription.md
 ---
 
 **Circumscription** is the boundary of a taxon — the set of species or lower taxa included within it. Circumscription determines which species belong to a genus, family, or other taxon. Changes in circumscription are common in taxonomy as new evidence accumulates.

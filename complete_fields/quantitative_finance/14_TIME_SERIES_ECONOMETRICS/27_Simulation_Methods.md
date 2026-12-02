@@ -1,3 +1,10 @@
+---
+title: 27. Simulation Methods for Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/27_Simulation_Methods.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 27. Simulation Methods for Financial Time Series
 
 ## 27.1 Why Simulate?

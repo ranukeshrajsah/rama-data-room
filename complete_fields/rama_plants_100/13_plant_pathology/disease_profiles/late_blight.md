@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Fry 2008; Judelson & Blanco-Pérez 2005; CABI Compendium; Ah Fong et al. 2017
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/late_blight.md
 ---
 
 **Late blight** is a destructive foliar and tuber disease of potato (*Solanum tuberosum*) and tomato (*Solanum lycopersicum*), caused by the oomycete *Phytophthora infestans*. It is the most economically significant potato disease worldwide and remains a threat in every potato-producing region; see also `oomycete_diseases/late_blight_phytophthora.md`.

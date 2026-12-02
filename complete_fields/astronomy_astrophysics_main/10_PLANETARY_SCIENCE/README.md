@@ -1,3 +1,11 @@
+---
+title: "DEPARTMENT 10 — PLANETARY SCIENCE"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/10_PLANETARY_SCIENCE/README.md
+document_type: index
+last_reviewed: 2026-11-24
+note: depth-expansion passes on 2026-11-24 raised all 18 treatises to
+---
 # DEPARTMENT 10 — PLANETARY SCIENCE
 
 Planetary formation, interiors, geophysics, atmospheres, climates, magnetospheres,

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mecha
 keywords: [gene_flow, migration, dispersal, local_adaptation, hybrid_zone, introgression, species_boundaries]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/04_MECHANISMS_OF_EVOLUTION/11_gene_flow_and_migration.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Gene Flow and Migration

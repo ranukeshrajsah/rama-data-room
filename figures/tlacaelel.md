@@ -1,3 +1,10 @@
+---
+title: Tlacaelel
+corpus_id: figures
+corpus_path: figures/tlacaelel.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Tlacaelel
 
 Tlacaelel (also spelled Tlacaelel or Tlacaelel) was a powerful Mexican noble and priest who served as cihuacoatl (a high-ranking official) and de facto ruler of the Aztec Empire during the reigns of several tlatoani in the fifteenth century. He is credited with being one of the chief architects of the Aztec imperial ideology and with playing a crucial role in transforming the Mexica into a dominant empire.

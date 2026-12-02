@@ -1,3 +1,11 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words (BLUEPRINT §13 standard tier; range 50–100k) | **Installments planned:** 12 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D43 APPLIED PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words (BLUEPRINT §13 standard tier; range 50–100k) | **Installments planned:** 12 | **Research cutoff:** 2026-11-24

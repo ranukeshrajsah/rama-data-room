@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/gis_in_botany.md
 ---
 
 Geographic Information Systems (GIS) in botany are computational tools for capturing, storing, analyzing, and displaying spatial data on plants — their distributions, habitats, diversity, and ecological relationships. GIS underpins plant geography, ecology, conservation, and agriculture by linking biological observations to spatial coordinates and environmental layers (see `species_distribution_modeling.md`, `remote_sensing_and_vegetation_monitoring.md`).

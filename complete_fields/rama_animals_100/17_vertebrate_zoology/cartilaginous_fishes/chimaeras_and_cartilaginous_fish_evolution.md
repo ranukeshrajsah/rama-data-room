@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/cartilaginous_fishes/chimaeras_and_cartilaginous_fish_evolution.md
 ---
 
 Cartilaginous fishes (class Chondrichthyes) are a diverse group of jawed vertebrates characterized by a cartilaginous skeleton, placoid scales, and heterocercal caudal fins. They include the sharks, rays, skates, and chimaeras (ratfishes), and they are the earliest-diverging gnathostomes. This document reviews the anatomy, evolution, and diversity of cartilaginous fishes, with emphasis on the chimaeras and the evolutionary significance of the group.

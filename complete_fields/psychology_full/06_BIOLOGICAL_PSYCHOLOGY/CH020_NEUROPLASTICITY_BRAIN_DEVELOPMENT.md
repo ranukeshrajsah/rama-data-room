@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-020
 keywords: [neuroplasticity, brain-development, critical-periods, synaptic-pruning, brain-maturation, experience-dependent-plasticity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/06_BIOLOGICAL_PSYCHOLOGY/CH020_NEUROPLASTICITY_BRAIN_DEVELOPMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neuroplasticity and Brain Development

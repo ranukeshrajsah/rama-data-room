@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Tyack & Clark 2000; Janik 2009; Sayigh et al. 2007; King & Janik 2013
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/marine_mammal_communication.md
+document_type: document
 ---
 
 Marine mammals — whales, dolphins, seals, sea lions — communicate through sound in an environment where light attenuates rapidly and vision is limited. Sound travels over four times faster in water than air and can propagate for thousands of kilometres. This document covers the diversity of marine mammal communication, from cetacean songs and clicks to pinniped vocalizations.

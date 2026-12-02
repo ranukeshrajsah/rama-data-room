@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-064
 keywords: [cultural-psychology, cross-cultural-research, cultural-differences, cultural-universals, weired-samples, cultural-psychology-history, emic-etic, cultural-variation]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH064_CULTURAL_PSYCHOLOGY_CROSS_CULTURAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cultural Psychology and Cross-Cultural Research

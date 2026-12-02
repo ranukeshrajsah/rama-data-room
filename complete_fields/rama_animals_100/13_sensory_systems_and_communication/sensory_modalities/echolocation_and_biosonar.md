@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schnitzler & Kalko 2001; Thomas & Moss 1982; Au & Simmons 2007; Griffin 1958
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/echolocation_and_biosonar.md
+document_type: document
 ---
 
 Echolocation — emitting sounds and interpreting their echoes — allows animals to perceive their environment in complete darkness or murky water. It is the animal kingdom's most sophisticated active sensory system, evolved independently in bats, cetaceans, some birds, and a few other groups. This document covers how echolocation works, its diversity across animals, and its ecological functions.

@@ -1,3 +1,10 @@
+---
+title: Rudaki
+corpus_id: figures
+corpus_path: figures/rudaki.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Rudaki
 
 ## Early Life and Background

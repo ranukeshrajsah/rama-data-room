@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — Basel Committee Evolution, FRTB, and Market-Risk Capital"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/04_BASEL_EVOLUTION_FRTB.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The historical evolution of the Basel Committee framework from the 1988 credit-risk accord through Basel II, Basel III, and the current Basel III/FRTB reforms. The analysis emphasizes the economic rationale, quantitative mechanics, implementation timeline, and model-risk implications."
+---
 # Regulatory Analysis — Basel Committee Evolution, FRTB, and Market-Risk Capital
 
 **Status:** Deep  

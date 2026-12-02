@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/botanical_history_and_philosophy.md
 ---
 
 Botanical history and philosophy examines how botanical knowledge was produced, how ideas about plants evolved, and the philosophical frameworks that shaped the discipline. It is the reflexive dimension of botany: while other branches ask questions about plants, this branch asks questions about botanical knowledge itself — how we know what we know about plants, how classifications reflect philosophical commitments, and how cultural values have shaped scientific practice. For the detailed historical narrative see the `history_of_botany/` subdomain files; this document provides the philosophical synthesis.

@@ -14,6 +14,10 @@ verification_status: reviewed_against_standard_historiography
 status: DRAFT COMPLETE
 sources: [Ceruzzi "A History of Modern Computing" 2003, Haigh "The first 'shot heard round the world'" 2001, Turing 1936, Shannon 1948]
 related: [cs-foundations-definition-scope, cs-foundations-models-computation]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/02_history_of_computation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # History of Computation

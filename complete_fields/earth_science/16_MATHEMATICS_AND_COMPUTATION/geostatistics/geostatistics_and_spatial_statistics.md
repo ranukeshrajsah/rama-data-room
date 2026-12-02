@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5042
 status: first_pass
 evidence_notes: Describes established geostatistical and spatial-statistical methods and real software projects. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/16_MATHEMATICS_AND_COMPUTATION/geostatistics/geostatistics_and_spatial_statistics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # GEOSTATISTICS AND SPATIAL STATISTICS

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/grapes_and_small_fruits.md
 ---
 
 This document covers **grape** (*Vitis vinifera* L.) and other **small fruits**, including strawberry, raspberry, blackberry, and blueberry.

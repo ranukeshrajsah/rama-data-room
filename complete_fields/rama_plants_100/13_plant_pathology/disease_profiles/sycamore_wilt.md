@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Webber 1990; Panconesi 1981
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sycamore_wilt.md
 ---
 
 **Sycamore wilt** (also called **plane tree wilt** or **Ceratocystis wilt**) is a vascular wilt disease of sycamore (*Platanus` spp.) and plane trees caused by the ascomycete *Ceratocystis fimbriata` Ellis & Halst. (and related *Ceratocystis` species). It has caused widespread death of plane trees in Europe and North America and remains one of the most important tree diseases in urban and forest settings.

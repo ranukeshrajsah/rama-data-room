@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/community_ecology/plant_coexistence.md
 ---
 
 **Plant coexistence** is the persistence of multiple species in the same community despite competition for shared resources. Coexistence is one of the central puzzles in ecology: if species compete for the same limiting resources, why don't the superior competitors exclude all others? Coexistence is maintained by mechanisms that reduce competition or create trade-offs, including niche differentiation, temporal and spatial partitioning, storage effects, and fluctuating selection (see `community_assembly.md`, `plant_competition.md`, `facilitation_and_nurse_plants.md`).

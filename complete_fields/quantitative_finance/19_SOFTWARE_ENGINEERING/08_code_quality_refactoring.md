@@ -1,3 +1,10 @@
+---
+title: "19.08 — Code Quality, Refactoring, and Maintainability for Quant Systems"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/08_code_quality_refactoring.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.08 — Code Quality, Refactoring, and Maintainability for Quant Systems
 
 ## 1. The Maintainability Problem in Quantitative Finance

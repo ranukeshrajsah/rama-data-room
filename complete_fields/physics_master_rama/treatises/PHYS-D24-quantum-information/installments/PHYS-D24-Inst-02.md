@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 24 — QUANTUM INFORMATION PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/installments/PHYS-D24-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D24
+department: "V — Quantum and Fundamental Physics"
+domain_number: 24
+domain_title: Quantum Information Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000"
+actual_word_count: "~8,000 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 2 of 12 (per TOC_AND_ALLOCATION)"
+academic_level: Postgraduate / research monograph
+prerequisite_knowledge: "Graduate-level quantum mechanics (PHYS-D20): Hilbert"
+---
 # PHYSICS DOMAIN 24 — QUANTUM INFORMATION PHYSICS
 
 ```

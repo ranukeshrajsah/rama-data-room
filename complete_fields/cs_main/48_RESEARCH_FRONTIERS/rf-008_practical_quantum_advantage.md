@@ -13,6 +13,10 @@ sources: ["Arute et al., 'Quantum supremacy using a programmable superconducting
 evidence_class: experimentally_demonstrated
 related: [rf-007, rf-006]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-008_practical_quantum_advantage.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Practical Quantum Advantage: When Will Quantum Computers Win?

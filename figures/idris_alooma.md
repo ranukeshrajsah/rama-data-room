@@ -1,3 +1,10 @@
+---
+title: Idris Alooma
+corpus_id: figures
+corpus_path: figures/idris_alooma.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Idris Alooma
 
 Idris Alooma (also rendered Idris Aluma or Idris I of Kanem-Bornu) was the ruler of the Kanem-Bornu Empire in what is now northeastern Nigeria, Chad, Niger, and Cameroon. He reigned from approximately 1580 to 1617 and is remembered as one of the most capable administrators and military leaders in the history of the Lake Chad region, presiding over the empire at the height of its territorial extent and economic power.

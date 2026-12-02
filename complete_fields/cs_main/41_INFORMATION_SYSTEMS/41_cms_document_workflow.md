@@ -13,6 +13,10 @@ sources: ["ISO 15489 records management standard", "BPMN 2.0 specification", "Sh
 evidence_class: widely_accepted_practice
 related: [is-002, is-005, is-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_cms_document_workflow.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Content Management Systems, Document Management, and Enterprise Workflow

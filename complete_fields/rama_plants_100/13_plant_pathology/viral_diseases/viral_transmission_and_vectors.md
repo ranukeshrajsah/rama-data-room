@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Hull 2014; Irwin & Thresh 1990; Ng & Falk 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/viral_diseases/viral_transmission_and_vectors.md
 ---
 
 Plant viruses are transmitted by a variety of mechanisms, including insect vectors, mechanical transmission, seed transmission, and pollen transmission. Understanding transmission mechanisms is essential for managing virus diseases.

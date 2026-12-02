@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Southern Hemisphere and arid regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/aizoaceae.md
 ---
 
 **Aizoaceae** (the fig-marigold or ice-plant family) is a large family of roughly **2,300–2,400 species** in ~135–180 genera (POWO estimates; counts vary). Members are predominantly **succulent herbs or subshrubs**, often with **fleshy leaves**, **showy flowers**, and characteristic **hyaline epidermal cells** or **crystalline inclusions**. The family is overwhelmingly adapted to **arid and semi-arid environments**, especially in southern Africa, and includes many popular succulent ornamentals and some edible species.

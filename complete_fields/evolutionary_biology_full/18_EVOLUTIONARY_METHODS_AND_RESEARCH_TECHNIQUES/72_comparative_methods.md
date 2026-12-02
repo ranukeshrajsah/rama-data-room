@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-metha
 keywords: [comparative methods, phylogeny, independent contrasts, PGLS, OU model, ancestral states]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/72_comparative_methods.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 # Comparative Methods in Evolutionary Biology
 

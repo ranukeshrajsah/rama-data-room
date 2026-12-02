@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/carbohydrate_metabolism.md
 ---
 
 **Carbohydrate metabolism** encompasses the synthesis, degradation, and interconversion of sugars and polysaccharides in plants — the foundation of plant energy metabolism and carbon partitioning. Plants produce carbohydrates through photosynthesis, store them as starch, transport them as sucrose, and degrade them for energy through glycolysis and respiration. This document covers the major carbohydrate metabolic pathways; photosynthesis is detailed in `cellular_metabolism/photosynthetic_metabolism.md`.

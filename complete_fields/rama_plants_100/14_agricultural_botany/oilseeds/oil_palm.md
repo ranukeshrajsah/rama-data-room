@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/oilseeds/oil_palm.md
 ---
 
 **Oil palm** (*Elaeis guineensis* Jacq.) is the world's most important oil crop, produced on about 18 million hectares worldwide, primarily in Indonesia and Malaysia. It is valued for its high oil yield per hectare and is a major source of vegetable oil and biodiesel.

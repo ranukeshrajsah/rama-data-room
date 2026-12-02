@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary movement ecology
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/distribution_and_migration/migration_dispersal_and_movement_geography.md
 ---
 
 Animal movement is the spatial displacement of individuals or populations over time. It includes local movements within home ranges, seasonal migrations, dispersal of juveniles, nomadic wandering and large-scale range shifts. Movement geography studies where animals move, why they move, how they navigate and how movement patterns affect survival, reproduction and distribution. Understanding movement is essential for conservation because it determines connectivity, gene flow, vulnerability to threats and responses to environmental change.

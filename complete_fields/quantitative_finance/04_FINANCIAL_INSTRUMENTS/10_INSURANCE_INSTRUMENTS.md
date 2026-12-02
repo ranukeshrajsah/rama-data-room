@@ -1,3 +1,10 @@
+---
+title: "Insurance Instruments: Annuities, Life Insurance, P&C, Reinsurance, ILS, Cat Bonds, and Longevity Swaps"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/10_INSURANCE_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Insurance Instruments: Annuities, Life Insurance, P&C, Reinsurance, ILS, Cat Bonds, and Longevity Swaps
 
 ## 1. Overview

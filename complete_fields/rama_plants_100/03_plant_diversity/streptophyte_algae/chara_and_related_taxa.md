@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/streptophyte_algae/chara_and_related_taxa.md
 ---
 
 **Chara** and its relatives — *Nitella*, *Lamprothamnium*, *Tolypella*, and related genera — are the stoneworts, the most complex and plant-like of all green algae. They are the **sister group to land plants** within the Charophyceae, sharing with land plants apical growth, complex multicellular organization, oogamy, and a flagellar apparatus identical to that of land plant sperm. Chara is a model organism for plant cell biology and development, and its morphology — with stem-like axes, whorled leaves, and rhizoids — provides a living window into the ancestral condition from which land plants evolved. This document describes the taxonomy, morphology, reproduction, ecology, and evolutionary significance of *Chara* and related taxa; see `charophytes.md`, `streptophyte_algae_and_terrestrialization.md`, `zygnematophyceae.md`, and `coleochaetophyceae.md`.

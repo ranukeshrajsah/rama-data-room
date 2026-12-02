@@ -1,3 +1,11 @@
+---
+title: "22.08 — Commodity Indices: GSCI, BCOM, and Index Construction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/08_commodity_indices.md
+document_type: document
+last_reviewed: 2026-11-30
+rebalancing: "Annual (January), weights updated based on prior year"
+---
 # 22.08 — Commodity Indices: GSCI, BCOM, and Index Construction
 
 ## 1. The Role of Commodity Indices

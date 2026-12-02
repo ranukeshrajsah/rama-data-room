@@ -1,3 +1,10 @@
+---
+title: Noether
+corpus_id: figures
+corpus_path: figures/noether.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         AMALIE EMMA NOETHER
                     A Comprehensive Scientific Biography

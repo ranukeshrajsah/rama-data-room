@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/kalahari_and_nama_karoo.md
 ---
 
 **The Kalahari and Nama Karoo flora** encompasses the vascular plants of the Kalahari Basin (a vast, semi-arid region of southern Africa underlain by deep sands) and the Nama Karoo (a winter-rainfall desert and semi-desert of the western Cape interior). These regions are characterized by extreme aridity, deep sandy or saline soils, and a flora dominated by **succulents, drought-deciduous shrubs, and ephemeral annuals** — some of the most distinctive arid-zone vegetation on Earth.

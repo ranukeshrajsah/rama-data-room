@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [carbon fixation, Calvin cycle, RuBisCO, reverse TCA cycle, Wood-Ljungdahl pathway, 3-hydroxypropionate cycle, nitrogen fixation, nitrogenase, Nif, symbiotic nitrogen fixation, methanotrophy, methylotrophy, C1 metabolism, carboxysome, CO2 fixation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/10_MICROBIAL_METABOLISM/CH054_AUTOTROPHY_NITROGEN_FIXATION_AND_ONE_CARBON_METABOLISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Autotrophic Carbon Fixation, Nitrogen Fixation, and One-Carbon Metabolism — Calvin Cycle, rTCA, Wood–Ljungdahl, and Nitrogenase

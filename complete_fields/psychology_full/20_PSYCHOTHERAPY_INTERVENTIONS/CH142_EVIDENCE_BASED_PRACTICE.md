@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-142
 keywords: [evidence-based-practice, treatment-integrity, common-factors, fidelity, clinical-decision-making, practice-based-evidence]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH142_EVIDENCE_BASED_PRACTICE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evidence-Based Practice and Treatment Integration

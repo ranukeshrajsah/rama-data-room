@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/invasive_plants/invasive_grass_and_shrub_examples.md
 ---
 
 This document profiles representative invasive plant species across functional groups — aquatic plants, grasses, shrubs, trees, herbs, and vines — illustrating the diversity of invasion strategies and impacts. Each example is chosen for its global significance and well-documented impacts.

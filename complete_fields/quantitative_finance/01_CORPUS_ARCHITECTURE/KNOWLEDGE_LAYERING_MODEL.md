@@ -1,3 +1,11 @@
+---
+title: Knowledge Layering Model
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/KNOWLEDGE_LAYERING_MODEL.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Normative model; every file is classified into one or more layers."
+---
 # Knowledge Layering Model
 
 **RQFI — Corpus Architecture**

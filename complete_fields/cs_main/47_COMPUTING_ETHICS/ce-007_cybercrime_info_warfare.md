@@ -13,6 +13,10 @@ sources: ["Symantec Internet Security Threat Report", "Microsoft Digital Defense
 evidence_class: empirically_measured
 related: [ce-006, ce-008]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-007_cybercrime_info_warfare.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cybercrime, Information Warfare, and Digital Conflict

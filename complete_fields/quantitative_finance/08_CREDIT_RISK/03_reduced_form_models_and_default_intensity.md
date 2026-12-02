@@ -1,3 +1,10 @@
+---
+title: "03. Reduced-Form Credit Models: Hazard Rates, Intensity, and Default-Time Distributions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/03_reduced_form_models_and_default_intensity.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03. Reduced-Form Credit Models: Hazard Rates, Intensity, and Default-Time Distributions
 
 ## 3.1 Introduction

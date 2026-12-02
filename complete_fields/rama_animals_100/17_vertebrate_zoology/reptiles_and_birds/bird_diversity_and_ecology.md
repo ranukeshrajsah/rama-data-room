@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/bird_diversity_and_ecology.md
 ---
 
 Birds are the most diverse group of terrestrial vertebrates after mammals, with roughly 10,000–11,000 species found worldwide. This document reviews bird diversity, ecology—including feeding, habitat use, migration, and ecosystem engineering—and conservation status.

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/himalayan_medicinal_and_aromatic_plants.md
 ---
 
 **Himalayan medicinal and aromatic plants (MAPs)** are a cornerstone of traditional medicine systems in the Himalaya — including Ayurveda, Unani, Tibetan medicine, and local folk medicine. The region's extraordinary plant diversity (~10,000+ species, estimates vary) provides thousands of medicinal plants, many with ancient documented uses.

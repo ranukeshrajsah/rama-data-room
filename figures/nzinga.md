@@ -1,3 +1,10 @@
+---
+title: Nzinga of Ndongo and Matamba
+corpus_id: figures
+corpus_path: figures/nzinga.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Nzinga of Ndongo and Matamba
 
 ## Early Life and Rise to Power

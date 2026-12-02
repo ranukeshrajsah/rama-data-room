@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/salmon_migration_and_anadromous_fish_ecology.md
 ---
 
 Salmon—anadromous fish that migrate from the ocean to freshwater to spawn—are among the most iconic and ecologically important fish on Earth. Salmon migrations are among the most impressive animal movements, and they play critical roles in freshwater and marine ecosystems. This document describes salmon migration, their life cycles, and their ecological significance.

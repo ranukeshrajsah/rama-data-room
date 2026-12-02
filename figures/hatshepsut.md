@@ -1,3 +1,10 @@
+---
+title: Hatshepsut
+corpus_id: figures
+corpus_path: figures/hatshepsut.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         HATSHEPSUT
                 A Comprehensive Historical Biography

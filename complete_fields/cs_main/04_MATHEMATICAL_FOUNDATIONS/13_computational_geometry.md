@@ -14,6 +14,10 @@ abstract: "Computational geometry essentials: geometric primitives, convex hulls
 keywords: [computational geometry, convex hull, Voronoi diagram, triangulation, spatial data structures, graphics, robotics]
 sources: [de Berg "Computational Geometry: Algorithms and Applications", Preparata & Shamos "Computational Geometry", O'Rourke "Computational Geometry in C"]
 related: [mf-linear-algebra, mf-optimization-convex, dm-graph-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/13_computational_geometry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Computational Geometry: Algorithms for Spatial Data

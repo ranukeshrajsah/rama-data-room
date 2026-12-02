@@ -1,3 +1,10 @@
+---
+title: "01 — Value at Risk: Methodologies, Practice, and Failure Modes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/01_VaR_Methodologies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01 — Value at Risk: Methodologies, Practice, and Failure Modes
 
 ## 1.1 Introduction

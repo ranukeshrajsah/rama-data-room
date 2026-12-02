@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Ploetz & Freccon 2006; Chakraborty 2014
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/mango_anthracnose.md
 ---
 
 **Anthracnose** of mango (*Mangifera indica` L.) is caused by the ascomycete *Colletotrichum gloeosporioides` (Penz.) Penz. & Sacc. and related *Colletotrichum` species. It is one of the most important diseases of mango worldwide, causing fruit rot, leaf spots, and blossom blight; it is the most economically important disease of mango fruit.

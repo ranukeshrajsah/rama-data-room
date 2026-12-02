@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-209
 keywords: [dreams, memory, consciousness, sleep, dream-content]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH209_DREAMS_MEMORY_CONSCIOUSNESS_INTEGRATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Dreams, Memory, and Consciousness Integration

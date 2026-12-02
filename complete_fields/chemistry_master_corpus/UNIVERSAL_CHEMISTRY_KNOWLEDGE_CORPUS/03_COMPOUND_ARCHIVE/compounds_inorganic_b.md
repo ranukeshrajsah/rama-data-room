@@ -1,3 +1,10 @@
+---
+title: "Compound Archive — Inorganic, Coordination & Organometallic Compounds (Part B)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/03_COMPOUND_ARCHIVE/compounds_inorganic_b.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Compound Archive — Inorganic, Coordination & Organometallic Compounds (Part B)
 - Archive ID: CMP-INORG-B (ids continue from CMP-000071 in compounds_inorganic_a.md)
 - Authoring agent: V1

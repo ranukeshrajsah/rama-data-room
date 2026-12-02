@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 22 — PARTICLE PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/installments/PHYS-D22-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D22
+department: "V — Quantum and Fundamental Physics"
+domain_number: 22
+domain_title: Particle Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000 (treatise target; this errata is unbudgeted correction material)"
+actual_word_count: "3,471 (this installment only, wc -w; treatise prose total remains 71,476 words across Inst-01–11)"
+completion_status: "AUDIT CORRECTIONS — RE-AUDIT PENDING"
+academic_level: Graduate/research monograph
+prerequisite_knowledge: "All prior installments of this treatise; audit/PHYS-D22_AUDIT.md Sections A–G"
+primary_subjects: "Corrections to Installments 01–11 per independent audit PHYS-D22_AUDIT.md findings F-1–F-15"
+related_domains: "PHYS-D16, PHYS-D21, PHYS-D23, PHYS-D31–D34, PHYS-D41, PHYS-D45, PHYS-D46–D48"
+mathematical_requirements: "Unit conversion, PMNS parameter conventions, Higgs-potential expansion, neutrino mean free path, statistics bookkeeping"
+experimental_requirements: "None new; values checked against PDG/NuFIT-era sources cited in plan/BIBLIOGRAPHY.md"
+primary_sources: "audit/PHYS-D22_AUDIT.md (2026-11-24); plan/BIBLIOGRAPHY.md entries B37, B47, B59, B60"
+secondary_sources: "PDG Review of Particle Physics 2024; NuFIT-6.0 (B59); Erler–Freitas electroweak review (B60)"
+known_limitations: "Installment prose is NOT rewritten; this errata is authoritative wherever it conflicts with Inst-01–11. Re-audit of this errata is required before status promotion."
+next_installment: "Re-audit per standards/AUDIT_PROMPT.md (errata scope only); optional Part-13 density errata for F-9/F-15 if commissioned"
+---
 # PHYSICS DOMAIN 22 — PARTICLE PHYSICS
 
 ```

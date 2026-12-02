@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/liliaceae.md
 ---
 
 **Liliaceae** (the lily family) is a family of roughly **600–700 species** in ~15–20 genera (POWO estimates; counts vary, since the family has been greatly reduced from its former broad circumscription). Members are predominantly **herbaceous perennials**, often with **bulbs, corms, or rhizomes**, **parallel-veined leaves**, **6-merous flowers** (3 sepals + 3 petals, often petaloid), **superior ovaries**, and **capsule or berry fruits**. The family includes the true lilies (*Lilium*), tulips (*Tulipa*), and fritillaries (*Fritillaria*).

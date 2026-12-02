@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-11-EXPANSION.md
+document_type: treatise
+last_reviewed: 2026-11-25
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.10
+date_created: 2026-11-25
+last_revised: 2026-11-25
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~8,500 (this installment)"
+completion_status: "EXPANSION — post-audit depth pass (audit finding A3 / recommendation R1)"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Installments 01–10 complete; Parts 4–6 (Ginzburg–Landau, BCS, Eliashberg), Part 8 (Josephson effects), Part 9 (vortices)"
+primary_subjects: "Deepened derivations — BCS, Ginzburg–Landau, Josephson, vortices; additional worked examples W.4–W.7"
+related_domains: "As Installments 01–10"
+mathematical_requirements: "Variational calculus, Green's functions, complex order parameters, RG flow (BKT)"
+experimental_requirements: None assumed
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

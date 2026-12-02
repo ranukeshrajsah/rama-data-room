@@ -1,3 +1,10 @@
+---
+title: "CONSISTENCY AUDIT — Cross-Department Duplicate Topics, Domain-ID Collisions, Range Compliance"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/consistency_audit.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # CONSISTENCY AUDIT — Cross-Department Duplicate Topics, Domain-ID Collisions, Range Compliance
 
 Audit ID: CONS-001

@@ -10,6 +10,7 @@ geographic_scope: global — northern hemisphere family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/pinaceae.md
 ---
 
 **Pinaceae** (the pine family) is a large conifer family with roughly **250–300 species** in ~11–12 genera (POWO estimates). Members are predominantly evergreen trees and shrubs characterized by **needle-like leaves** (often in bundles or fascicles), **seed cones** (strobili), **pollen cones** (male), and **resin canals**. The family is ecologically dominant in boreal, montane, and Mediterranean forests worldwide.

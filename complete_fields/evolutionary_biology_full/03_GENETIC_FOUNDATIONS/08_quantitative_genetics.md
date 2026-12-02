@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-genb
 keywords: [quantitative genetics, heritability, additive genetic variance, selection response, breeder's equation, genetic correlation, QTL, GWAS, reaction norm, evolution of quantitative traits]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/03_GENETIC_FOUNDATIONS/08_quantitative_genetics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quantitative Genetics

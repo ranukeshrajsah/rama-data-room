@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["benchmarks_db.json"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/55_BENCHMARKS/INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Benchmarks Database

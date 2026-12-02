@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Cotton Diseases
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cotton_boll_rot.md
 ---
 
 **Cotton boll rot** is a complex of diseases of the cotton boll (fruit) caused by a range of fungi — most notably *Fusarium* species, *Rhizopus oryzae*, *Aspergillus* species, *Alternaria* species, and *Colletotrichum* species — that invade bolls, often through wounds or under conditions of high humidity and insect damage. Because it is a disease complex rather than a single-pathogen disease, symptoms vary, and management is equally complex. The disease is also called "cotton boll infection" or "boll blight" when associated with specific pathogens.

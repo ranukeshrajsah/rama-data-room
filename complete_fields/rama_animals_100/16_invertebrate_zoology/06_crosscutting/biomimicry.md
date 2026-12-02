@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/biomimicry.md
 ---
 
 Biomimicry—the practice of designing technology inspired by biological systems—has produced innovations in materials, robotics, medicine, and engineering. Invertebrates have inspired many biomimetic technologies due to their diverse body plans, materials, and behaviors.

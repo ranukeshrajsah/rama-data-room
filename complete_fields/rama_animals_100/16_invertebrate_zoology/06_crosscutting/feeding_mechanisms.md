@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: digestive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/feeding_mechanisms.md
 ---
 
 Invertebrate feeding mechanisms are extraordinarily diverse, reflecting adaptations to every conceivable food source and habitat. This document examines the major feeding strategies in detail: how animals capture, process, and digest food.

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/chordata_and_vertebrates.md
 ---
 
 Chordata is a phylum of animals defined by the presence of a notochord, a dorsal nerve cord, pharyngeal slits, and a post-anal tail at some stage of development. Chordates include three subphyla: Urochordata (tunicates), Cephalochordata (lancelets), and Vertebrata (vertebrates). Vertebrates — animals with a backbone — are the most familiar animals, including fishes, amphibians, reptiles, birds, and mammals. This document provides an overview of chordate diversity, anatomy, physiology, ecology, and evolution.

@@ -1,3 +1,10 @@
+---
+title: "D043 — Atmospheric Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D043_atmospheric_chemistry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D043 — Atmospheric Chemistry
 - Domain ID: D043
 - Department: IX — Environmental, Earth and Specialized Chemistry

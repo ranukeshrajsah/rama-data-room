@@ -1,3 +1,13 @@
+---
+title: "PHYS-D36 PLASMA PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/audit/PHYS-D36_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (Stage 4 / S4)"
+scope_reviewed: "`installments/PHYS-D36-Inst-01.md` … `Inst-10.md` (all 10 files, 74,742 words), `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`, `00_metadata.json`, `MASTER_DIRECTIVE.md`, `BLUEPRINT.md`, `standards/STANDARDS_ADDENDUM.md`."
+method: "full structural coverage check against the 15-part/348-leaf TOC; exhaustive `[D36-Bnn]` citation extraction and cross-check against `plan/BIBLIOGRAPHY.md`; line-by-line verification of every worked numerical example (Inst-01 §1.1.5, Inst-02 §3.4.6, Inst-03 §4.5.6, Inst-04 §5.7, Inst-05 §6.6, Inst-06 §7.5, Inst-07 closure example, Inst-08 probe example, Inst-09 Hall-reconnection example, Inst-10 §12.1 gyro-Bohm estimate); spot verification of governing-equation statements, constants tables, and h"
+---
 # PHYS-D36 PLASMA PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (Stage 4 / S4)

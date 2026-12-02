@@ -1,3 +1,10 @@
+---
+title: Tolstoy
+corpus_id: figures
+corpus_path: figures/tolstoy.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    LEO TOLSTOY
                     A Comprehensive Biography

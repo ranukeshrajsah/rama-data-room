@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, centres in Mediterranean, western Asi
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Brassicales, Brassicaceae); POWO; World Checklist of Brassicaceae; Al-Shehbaz et al. 2006; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/brassicaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Brassicaceae (Mustard/Cabbage Family) — Major Genera Catalogue

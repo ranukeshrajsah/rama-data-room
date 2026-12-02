@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Begon, Townsend & Harper 2006; Ricklefs & Miller 2014; Caswell 2001
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/population_dynamics_and_demography.md
 ---
 
 Population ecology studies the abundance, distribution, and change of animal populations through time. Demography — the statistical study of birth, death, age structure, and reproduction — provides the numerical backbone of this field. This document introduces the core models and quantities of population ecology, with emphasis on what they assume, where they fail, and how ecologists apply them to real animals.

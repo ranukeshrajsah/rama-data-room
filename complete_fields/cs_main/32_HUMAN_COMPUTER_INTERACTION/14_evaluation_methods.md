@@ -14,6 +14,10 @@ sources: [Hartson & Rusanov Evaluating Usability, Nielsen Usability Engineering,
 evidence_class: widely_accepted_practice
 related: [hci-01, hci-04, hci-03]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/14_evaluation_methods.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # HCI Evaluation Methods and Metrics

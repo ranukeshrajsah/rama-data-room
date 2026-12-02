@@ -16,6 +16,10 @@ sources:
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/26_MACHINE_LEARNING/10_ensemble_methods.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Ensemble Methods

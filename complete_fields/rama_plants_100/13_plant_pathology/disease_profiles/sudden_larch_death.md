@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Rizzo et al. 2002; Browning et al. 2011
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sudden_larch_death.md
 ---
 
 **Sudden larch death** is a devastating disease of larch (*Larix` spp.) caused by the oomycete *Phytophthora ramorum` Werres, De Cock & Man. It causes rapid wilting and death of infected larch trees and has caused extensive mortality of Japanese larch (*Larix kaempferi`) and other larch species in UK and Irish plantations; it is the European manifestation of the same pathogen that causes sudden oak death on the US west coast.

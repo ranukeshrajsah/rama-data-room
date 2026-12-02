@@ -3,6 +3,10 @@ title: "Protocol: GNSS Crustal Deformation Monitoring"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: gnss_crustal_monitoring
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/17_gnss_crustal_monitoring.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: GNSS Crustal Deformation Monitoring

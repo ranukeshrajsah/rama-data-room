@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [taxonomy, nomenclature, systematics, phylogeny, species concept, type strain, synonym, classification]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/33_GLOSSARIES_DICTIONARIES/CH147_taxonomic_and_systematic_terminology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Taxonomic and Systematic Terminology Glossary

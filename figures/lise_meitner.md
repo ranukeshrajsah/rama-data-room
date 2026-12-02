@@ -1,3 +1,10 @@
+---
+title: Lise meitner
+corpus_id: figures
+corpus_path: figures/lise_meitner.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                           LISE MEITNER
                  A Comprehensive Scientific Biography

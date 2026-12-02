@@ -13,6 +13,10 @@ sources: ["Shapiro, 'Embedded Multimedia' (2008)", "Sayood, 'Introduction to Dat
 evidence_class: mathematically_proven
 related: [dm-001, dm-003, dm-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-002_digital_audio_video.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Digital Audio and Video: Signal Processing and Compression

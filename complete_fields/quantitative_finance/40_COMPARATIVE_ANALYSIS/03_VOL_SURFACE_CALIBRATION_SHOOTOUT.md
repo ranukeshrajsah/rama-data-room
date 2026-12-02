@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Volatility Surface and Calibration Shootout: Heston vs SABR vs Local Vol vs Rough Vol"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/03_VOL_SURFACE_CALIBRATION_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of the four dominant equity/index volatility models for surface fitting, calibration stability, smile dynamics, and exotic pricing."
+---
 # Comparative Analysis — Volatility Surface and Calibration Shootout: Heston vs SABR vs Local Vol vs Rough Vol
 
 **Status:** Deep (expanded)

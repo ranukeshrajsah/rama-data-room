@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/marine_snow_and_deep_sea_carbon_flux.md
 ---
 
 Marine snow—the continuous rain of organic and inorganic particles from the surface ocean to the deep sea—is a critical mechanism for transporting carbon, nutrients, and energy from the productive surface ocean to the deep ocean floor. Marine snow consists of dead phytoplankton, fecal pellets, mucus, dust, and other particles that aggregate into larger flakes and sink. This document describes marine snow formation, its role in the biological pump, and its importance for deep-sea ecosystems.

@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/tissues/dermal_tissue.md
 ---
 
 Dermal tissue is the outer covering system of vascular plants, comprising the **epidermis** of primary organs and the **periderm** that replaces it in many woody stems and roots. It mediates gas exchange, water retention, mechanical protection, UV shielding, temperature regulation, and interaction with the environment. This document details epidermal structure and function; periderm is covered under secondary growth in `cambium_and_secondary_growth_tissues.md`.

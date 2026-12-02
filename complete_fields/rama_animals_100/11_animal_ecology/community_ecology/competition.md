@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Gause 1934; Tilman 1982; Schoener 1983; Chase & Leibold 2003
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/competition.md
+document_type: document
 ---
 
 Competition is interaction between individuals seeking the same limited resource — food, space, mates, territory. Competition can be direct (fighting, interference) or indirect (resource depletion, exploitation). Competition shapes community structure, species distributions, and evolutionary adaptations. This document examines competition in depth.

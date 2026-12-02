@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-054
 keywords: [self-determination, goal-setting, intrinsic-motivation, autonomy, competence, relatedness, flow, implementation-intentions]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH054_SELF_DETERMINATION_GOALS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Self-Determination and Goal-Setting

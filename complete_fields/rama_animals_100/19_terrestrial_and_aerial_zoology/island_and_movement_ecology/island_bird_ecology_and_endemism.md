@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/island_bird_ecology_and_endemism.md
 ---
 
 Island birds—birds that live on islands—are among the most diverse and threatened bird groups on Earth. Islands are isolated environments that support unique communities of plants and animals, many of which are found nowhere else. This document describes island bird ecology, the birds that live on islands, and the conservation challenges they face.

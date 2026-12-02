@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [interdisciplinary, life sciences, biochemistry, genetics, ecology, physiology, evolution, medicine]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/29_INTERDISCIPLINARY_FOUNDATIONS/CH139_microbiology_and_other_life_sciences.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbiology and Other Life Sciences

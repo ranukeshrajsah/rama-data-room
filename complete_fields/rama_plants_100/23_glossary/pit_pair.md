@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/pit_pair.md
 ---
 
 A **pit pair** is a matched pair of pits in the walls of two adjacent xylem cells — the pit on one side faces the pit on the other, allowing water to move laterally between cells. Pit pairs are the sites of lateral water movement in xylem and are bordered by thickened cell wall regions.

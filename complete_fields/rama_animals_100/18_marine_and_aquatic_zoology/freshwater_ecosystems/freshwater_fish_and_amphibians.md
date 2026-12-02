@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_fish_and_amphibians.md
 ---
 
 Freshwater ecosystems support an extraordinary diversity of fish and amphibians, including many species that are found nowhere else on Earth. Freshwater fish and amphibians are among the most threatened vertebrates, facing threats from habitat loss, pollution, overfishing, invasive species, and climate change. This document describes the diversity of freshwater fish and amphibians, their adaptations, ecological roles, and conservation status.

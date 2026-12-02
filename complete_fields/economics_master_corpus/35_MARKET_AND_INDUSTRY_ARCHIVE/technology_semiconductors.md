@@ -1,3 +1,11 @@
+---
+title: "Technology — Semiconductors & Electronics"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/technology_semiconductors.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the semiconductor industry — the defining strategic industry of the 2020s. Covers structure, key firms, drivers, regulation, trends, and data sources."
+---
 # Technology — Semiconductors & Electronics
 
 **Purpose:** Sector reference for the semiconductor industry — the defining strategic industry of the 2020s. Covers structure, key firms, drivers, regulation, trends, and data sources.

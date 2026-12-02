@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 30 — NANOPHYSICS AND MESOSCOPIC PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/installments/PHYS-D30-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D30
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 30
+domain_title: Nanophysics and Mesoscopic Physics
+version: 1.5
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "4,574 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 8 of 9 planned"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–10 of this treatise; foundational texts cited therein"
+---
 # PHYSICS DOMAIN 30 — NANOPHYSICS AND MESOSCOPIC PHYSICS
 
 ```

@@ -1,3 +1,10 @@
+---
+title: "16.14 Extreme Value Theory for Financial Risk: GEV, GPD, Peaks-over-Threshold, Hill Estimator"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/14_EXTREME_VALUE_THEORY_GEV_GPD_POT_HILL_ESTIMATOR.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.14 Extreme Value Theory for Financial Risk: GEV, GPD, Peaks-over-Threshold, Hill Estimator
 
 ## 16.14.1 Overview

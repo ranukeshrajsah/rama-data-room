@@ -1,3 +1,11 @@
+---
+title: "Economics × Evolutionary Biology — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_evolutionary_biology.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Evolutionary approaches to economic behavior — evolutionary game theory, cultural evolution, dual-inheritance theory, and the use of biological models to discipline economic assumptions. Companion to `econ_and_biology.md` (which covers neuroeconomics and epidemiology); this file focuses on evolution proper."
+---
 # Economics × Evolutionary Biology — Method Transfer Notes
 
 **Scope:** Evolutionary approaches to economic behavior — evolutionary game theory, cultural evolution, dual-inheritance theory, and the use of biological models to discipline economic assumptions. Companion to `econ_and_biology.md` (which covers neuroeconomics and epidemiology); this file focuses on evolution proper.

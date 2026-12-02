@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/ETI.md
 ---
 
 **Effector-triggered immunity (ETI)** is the second layer of plant defense — triggered by recognition of pathogen effectors by resistance (R) proteins. ETI provides specific, strong defense against pathogens that have evolved to suppress PTI.

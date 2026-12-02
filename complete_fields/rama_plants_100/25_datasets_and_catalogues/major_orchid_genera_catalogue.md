@@ -9,6 +9,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: POWO; Pridgeon et al. Genera Orchidacearum; Chase et al. 2015 (orchid phylogeny)
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_orchid_genera_catalogue.md
 ---
 
 # Major Orchid Genera Catalogue

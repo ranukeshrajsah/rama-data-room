@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [algorithms catalog, search algorithms, machine learning algorithms, optimization algorithms, information retrieval algorithms, complexity analysis]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/26_REFERENCE_COLLECTIONS/CH136_ALGORITHMS_CATALOG.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Algorithms Catalog — Canonical Algorithms Across AIIS Divisions

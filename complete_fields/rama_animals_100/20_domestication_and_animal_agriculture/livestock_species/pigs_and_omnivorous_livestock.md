@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/livestock_species/pigs_and_omnivorous_livestock.md
 ---
 
 Pigs are omnivorous monogastric mammals that were domesticated from the wild boar (*Sus scrofa*) in the Near East and China around 9,000 years ago. They are important livestock species for meat production worldwide. This document covers the biology, production systems, and management of pigs.

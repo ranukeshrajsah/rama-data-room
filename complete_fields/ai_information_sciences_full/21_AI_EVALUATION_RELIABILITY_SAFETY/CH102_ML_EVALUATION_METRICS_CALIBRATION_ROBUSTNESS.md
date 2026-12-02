@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [ML metrics, classification metrics, regression metrics, ranking metrics, calibration, generalization, robustness, fairness metrics, OOD detection, uncertainty quantification]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/21_AI_EVALUATION_RELIABILITY_SAFETY/CH102_ML_EVALUATION_METRICS_CALIBRATION_ROBUSTNESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Machine Learning Evaluation Metrics — Classification, Regression, Ranking, Calibration, and Robustness

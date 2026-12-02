@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/tibetan_plateau_edge.md
 ---
 
 **The Tibetan Plateau edge** refers to the flora of the high-altitude regions along the northern and eastern margins of the Tibetan Plateau — including the **trans-Himalayan valleys** (such as the Kali Gandaki, Manang, and Mustang valleys of Nepal), the **northern slopes of the Himalaya** in Tibet, and the **Qinghai–Tibet Plateau** margins. This is one of the highest and most extreme floras on Earth, with vegetation occurring up to ~5,500–6,000 m and characterized by extreme cold, drought, and high UV radiation — see *western_and_trans_himalaya.md* for the broader trans-Himalayan region and *himalayan_elevational_zonation.md* for the general zonation.

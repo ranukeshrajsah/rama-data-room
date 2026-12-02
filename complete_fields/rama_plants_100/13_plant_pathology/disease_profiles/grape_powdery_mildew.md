@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Gadoury et al. 2012; Gessler et al. 2011
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/grape_powdery_mildew.md
 ---
 
 **Powdery mildew** of grapevine (*Vitis vinifera*) is caused by the obligate biotrophic ascomycete *Erysiphe necator* (syn. *Uncinula necator*, *Oidium tuckeri*). It is one of the most important diseases of grapevines worldwide, affecting yield, fruit quality, and vine health in every major wine- and table-grape region.

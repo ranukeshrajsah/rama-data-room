@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/ocimum.md
 ---
 
 *Ocimum` L. is the basil genus of the mint family Lamiaceae, containing ~65 species of herbs distributed through tropical and subtropical regions worldwide. Ocimum includes sweet basil (*O. basilicum`), holy basil (*O. tenuiflorum`), and African basil (*O. gratissimum`), which are among the most important culinary and medicinal herbs in the world.

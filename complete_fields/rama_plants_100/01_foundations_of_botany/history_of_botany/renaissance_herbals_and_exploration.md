@@ -11,6 +11,7 @@ evidence_type: historical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/history_of_botany/renaissance_herbals_and_exploration.md
 ---
 
 The Renaissance (c. 1450–1650) transformed European botany from a branch of medicine into an independent science. Two forces drove the change: **humanist scholarship** recovering classical texts in their original languages, and **global exploration** flooding Europe with previously unknown plants from the Americas, Asia, and Africa. The printed **herbal** — the illustrated plant book — became the era's dominant botanical genre, and the first botanical gardens and university chairs institutionalized plant study. This period bridged ancient tradition and the scientific revolution; for the next stage see `birth_of_modern_taxonomy_linnaeus.md`.

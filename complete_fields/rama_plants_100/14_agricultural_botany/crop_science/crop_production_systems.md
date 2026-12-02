@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_production_systems.md
 ---
 
 **Crop production systems** are the integrated sets of practices used to grow crops, ranging from input-intensive conventional systems to low-input organic, agroecological, and regenerative approaches. The choice of system reflects economic, environmental, social, and regulatory considerations.

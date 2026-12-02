@@ -1,3 +1,11 @@
+---
+title: "ERRATA — PHYS-D46-quantum-gravity"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/audit/PHYS-D46_ERRATA_2026-11-25.md
+document_type: treatise
+last_reviewed: 2026-11-25
+date: "2026-11-25 · **Trigger:** `audit/PHYS-D46_AUDIT.md` findings D-1/D-2 and F.1–F.3."
+---
 # ERRATA — PHYS-D46-quantum-gravity
 
 **Date:** 2026-11-25 · **Trigger:** `audit/PHYS-D46_AUDIT.md` findings D-1/D-2 and F.1–F.3.

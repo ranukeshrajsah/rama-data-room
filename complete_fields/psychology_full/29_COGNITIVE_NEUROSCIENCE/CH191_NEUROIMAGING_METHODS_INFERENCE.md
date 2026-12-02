@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-191
 keywords: [neuroimaging, fmri, eeg, multivariate-analysis, reproducibility]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH191_NEUROIMAGING_METHODS_INFERENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neuroimaging Methods, Inference, and Reproducibility

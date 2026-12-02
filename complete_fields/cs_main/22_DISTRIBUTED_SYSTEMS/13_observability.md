@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [ds-12-fault-tolerance, ds-02-communication, ds-14-distributed-databases]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/13_observability.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Observability in Distributed Systems

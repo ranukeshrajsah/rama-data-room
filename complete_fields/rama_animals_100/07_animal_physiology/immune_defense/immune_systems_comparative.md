@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/immune_defense/immune_systems_comparative.md
 ---
 
 The **immune system** defends animals against pathogens, parasites, and abnormal cells while maintaining tolerance to self and beneficial microbes. Immune systems vary enormously across animals — from the simple innate defenses of sponges to the sophisticated adaptive immunity of jawed vertebrates — reflecting a billion years of evolutionary arms races with pathogens. This document covers immune defense layers, immune-cell types, the evolution of immunity, and the integration of immune function with other physiological systems.

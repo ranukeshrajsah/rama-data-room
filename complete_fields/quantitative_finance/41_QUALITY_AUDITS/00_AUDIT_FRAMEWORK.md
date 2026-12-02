@@ -1,3 +1,12 @@
+---
+title: "Quality Audits — Corpus Audit Framework and Quality Criteria"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/00_AUDIT_FRAMEWORK.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Audit framework for the quantitative finance corpus — coverage checklist, quality criteria, review process, and known gaps."
+---
 # Quality Audits — Corpus Audit Framework and Quality Criteria
 
 **Status:** Deep (first pass)

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-genb
 keywords: [coalescent theory, gene genealogy, effective population size, Bayesian skyline plot, multispecies coalescent, D-statistics, ABBA-BABA, introgression, phylogenetics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/03_GENETIC_FOUNDATIONS/coalescent_theory_and_inference.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Coalescent Theory and Inference

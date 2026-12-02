@@ -13,6 +13,10 @@ sources: ["Wong et al., Phase Change Memory", "Intel Optane DC Persistent Memory
 evidence_class: widely_accepted_practice
 related: ["memstor-001", "memstor-008", "memstor-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/07_persistent_memory.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Persistent Memory

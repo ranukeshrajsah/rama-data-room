@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [statistical learning, empirical risk minimization, structural risk minimization, bias-variance tradeoff, cross-validation, generalization, overfitting, regularization]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/15_STATISTICAL_LEARNING/CH057_LEARNING_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Learning Foundations — ERM, Bias–Variance, and Cross-Validation
 

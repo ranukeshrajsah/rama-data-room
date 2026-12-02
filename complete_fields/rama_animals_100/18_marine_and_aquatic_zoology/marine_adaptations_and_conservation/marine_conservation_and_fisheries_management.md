@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_conservation_and_fisheries_management.md
 ---
 
 Marine conservation is the practice of protecting marine ecosystems, species, and habitats from threats such as overfishing, habitat destruction, pollution, and climate change. It encompasses a wide range of approaches, from protected areas and fisheries management to pollution control and climate change mitigation. This document describes the major threats to marine biodiversity, the conservation tools available, and the challenges of implementing effective marine conservation in a changing ocean.

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/brazilian_cerrado.md
 ---
 
 **The Brazilian Cerrado** is a vast tropical savanna ecoregion covering ~2 million km² in central Brazil — the second-largest biome in South America after the Amazon — characterized by an exceptionally diverse flora of roughly **12,000–14,000 vascular plant species**, with high endemism (especially in the herbaceous layer) and a flora shaped by its seasonal climate, nutrient-poor soils, and frequent fire — see *amazonian_flora.md* for the contrasting rainforest and *pampas_flora.md* for the temperate grassland biome.

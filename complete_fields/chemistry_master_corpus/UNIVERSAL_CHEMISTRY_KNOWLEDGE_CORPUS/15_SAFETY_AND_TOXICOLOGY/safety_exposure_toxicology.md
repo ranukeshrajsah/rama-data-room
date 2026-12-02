@@ -1,3 +1,10 @@
+---
+title: "15_SAFETY_AND_TOXICOLOGY — safety_exposure_toxicology.md"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/15_SAFETY_AND_TOXICOLOGY/safety_exposure_toxicology.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # 15_SAFETY_AND_TOXICOLOGY — safety_exposure_toxicology.md
 
 - Archive ID: SAFE-ARCHIVE-02

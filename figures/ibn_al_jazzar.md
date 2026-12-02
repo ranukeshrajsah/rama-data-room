@@ -1,3 +1,10 @@
+---
+title: Ibn al-Jazzar
+corpus_id: figures
+corpus_path: figures/ibn_al_jazzar.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ibn al-Jazzar
 
 ## Early Life

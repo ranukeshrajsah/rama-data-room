@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/invertebrate_respiratory_systems.md
 ---
 
 **Invertebrate respiratory systems** are remarkably diverse — from simple diffusion across body surfaces to complex gills, tracheae, book lungs, and lung-like organs. This document covers respiratory strategies across invertebrate phyla, the structures that enable gas exchange, and the physiological adaptations that support different environments and metabolic demands.

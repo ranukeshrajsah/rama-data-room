@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/arctic_and_subarctic_north_america.md
 ---
 
 **Arctic and subarctic North America** covers Alaska and northern Canada — a vast region of tundra, boreal forest, and polar desert, with ~2,000–3,000 vascular plant species (estimates vary). The flora is characterized by circumpolar species, cold-adapted plants, and extreme adaptations to short growing seasons and permafrost.

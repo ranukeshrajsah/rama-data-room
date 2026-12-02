@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/sikkim_darjeeling.md
 ---
 
 **Sikkim and Darjeeling flora** comprises the vascular plants of the Indian state of Sikkim (~7,100 km²) and the Darjeeling district of West Bengal (~2,000 km²) — two adjacent, small, mountainous regions in the eastern Himalaya that are among the most botanically studied areas in the world and contain an exceptionally rich flora of roughly **4,500–5,000 vascular plant species** in Sikkim alone, with very high endemism.

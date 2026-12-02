@@ -1,3 +1,10 @@
+---
+title: Maxwell
+corpus_id: figures
+corpus_path: figures/maxwell.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               JAMES CLERK MAXWELL, 1831–1879 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/26_research_methods/field_methods/animal_movement_ecology_tracking.md
 ---
 
 # Animal Movement Ecology and Tracking Technologies

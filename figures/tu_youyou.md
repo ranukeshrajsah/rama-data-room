@@ -1,3 +1,10 @@
+---
+title: Tu youyou
+corpus_id: figures
+corpus_path: figures/tu_youyou.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   TU YOUYOU, b. 1930 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [information theory, entropy, conditional entropy, mutual information, KL divergence, cross-entropy, MDL, rate-distortion, information bottleneck, information geometry]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/02_MATHEMATICAL_COMPUTATIONAL_FOUNDATIONS/CH009_INFORMATION_MATHEMATICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Information Mathematics

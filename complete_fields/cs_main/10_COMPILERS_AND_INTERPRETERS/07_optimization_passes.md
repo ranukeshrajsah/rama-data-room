@@ -18,6 +18,10 @@ sources:
 evidence_class: mathematically_proven
 related: [comp-intermediate-representations, comp-code-generation, comp-jit-compilation]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/07_optimization_passes.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Compiler Optimization: Passes, Techniques, and Trade-offs

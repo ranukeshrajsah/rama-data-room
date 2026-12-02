@@ -1,3 +1,11 @@
+---
+title: "PHYS-D30 — ERRATA 01 (dated corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/installments/PHYS-D30-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Authority:** `standards/STANDARDS_ADDENDUM.md` §S4 and `standards/AUDIT_PROMPT.md` — corrections are issued as a dated errata installment; **the audited installment prose, plan files, and bibliography are not silently edited**. This document is authoritative: wherever an installment, continuity record, archive table, or bibliography entry contradicts an entry below, the entry below governs until a future dated revision pass. Source audit: `audit/PHYS-D30_AUDIT.md` (ERRATA ERR-1 th"
+---
 # PHYS-D30 — ERRATA 01 (dated corrections)
 
 **Date:** 2026-11-24 · **Authority:** `standards/STANDARDS_ADDENDUM.md` §S4 and `standards/AUDIT_PROMPT.md` — corrections are issued as a dated errata installment; **the audited installment prose, plan files, and bibliography are not silently edited**. This document is authoritative: wherever an installment, continuity record, archive table, or bibliography entry contradicts an entry below, the entry below governs until a future dated revision pass. Source audit: `audit/PHYS-D30_AUDIT.md` (ERRATA ERR-1 through ERR-11).

@@ -1,3 +1,10 @@
+---
+title: Katherine johnson
+corpus_id: figures
+corpus_path: figures/katherine_johnson.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  KATHERINE JOHNSON, 1918–2020 CE
      A TREATISE ON THE LIFE, MATHEMATICAL WORK, AND

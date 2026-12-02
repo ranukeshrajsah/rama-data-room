@@ -1,3 +1,10 @@
+---
+title: "16 — Graph Neural Networks for Financial Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/16_graph_neural_networks_markets.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16 — Graph Neural Networks for Financial Markets
 
 ## 16.1 Why Graphs?

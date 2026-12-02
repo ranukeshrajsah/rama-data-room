@@ -1,3 +1,10 @@
+---
+title: "15.17 Hyperparameter Optimization and Model Monitoring for Financial Machine Learning: Bayesian Optimization, Optuna, Drift Detection"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/17_HYPERPARAMETER_OPTIMIZATION_BAYESIAN_OPTUNA_MODEL_MONITORING_DRIFT.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.17 Hyperparameter Optimization and Model Monitoring for Financial Machine Learning: Bayesian Optimization, Optuna, Drift Detection
 
 ## 15.17.1 Overview

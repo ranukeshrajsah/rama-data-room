@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-046
 keywords: [developmental-theory, nature-nurture, piaget, vygotsky, erikson, attachment-theory, ecological-systems, epigenetics]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/14_DEVELOPMENTAL_PSYCHOLOGY/CH046_THEORIES_OF_DEVELOPMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Theories of Development

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mechb
 keywords: [sexual selection, mate choice, sexual dimorphism, sperm competition, cryptic female choice, handicap principle, runaway selection, mating systems]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/04_MECHANISMS_OF_EVOLUTION/13_sexual_selection.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Sexual Selection

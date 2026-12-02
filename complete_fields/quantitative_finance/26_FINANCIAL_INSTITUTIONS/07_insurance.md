@@ -1,3 +1,10 @@
+---
+title: "07. Insurance: Life, P&C, Reinsurance, Captives, and Insurance-Linked Securities"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/07_insurance.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. Insurance: Life, P&C, Reinsurance, Captives, and Insurance-Linked Securities
 
 ## 7.1 Introduction

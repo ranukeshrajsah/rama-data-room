@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-062
 keywords: [group-dynamics, intergroup-relations, social-identity, group-processes, social-psychology, prejudice, discrimination, group-behavior]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/17_SOCIAL_PSYCHOLOGY/CH062_GROUP_DYNAMICS_INTERGROUP.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Group Dynamics and Intergroup Relations

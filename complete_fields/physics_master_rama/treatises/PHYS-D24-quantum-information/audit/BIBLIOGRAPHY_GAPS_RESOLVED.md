@@ -1,3 +1,10 @@
+---
+title: "BIBLIOGRAPHY GAP RESOLUTION — PHYS-D24-quantum-information"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+---
 # BIBLIOGRAPHY GAP RESOLUTION — PHYS-D24-quantum-information
 
 Date: 2026-11-24 (research cutoff). Scope: items flagged in the SESSION

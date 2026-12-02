@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [experimental design, randomization, replication, blocking, control group, factorial design, confounding, Fisher principles]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/09_EXPERIMENTAL_DESIGN_CAUSAL/CH033_EXPERIMENTAL_DESIGN_PRINCIPLES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Experimental Design Principles
 

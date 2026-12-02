@@ -5,6 +5,10 @@ department: Labor and Demographics
 status: DRAFT COMPLETE
 agent: economics-corpus-worker-labor17-18
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/17_LABOR_AND_DEMOGRAPHICS/162_population-economics-demographic-transition.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 162 — Population Economics and the Demographic Transition

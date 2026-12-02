@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: solar-physics-agent
 keywords: [solar flares, magnetic reconnection, X-ray flares, CME, space weather, flare classification]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/09_SOLAR_PHYSICS/solar_flares.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Solar Flares

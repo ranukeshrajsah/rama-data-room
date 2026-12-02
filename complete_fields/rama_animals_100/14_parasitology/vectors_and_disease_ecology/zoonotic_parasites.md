@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/vectors_and_disease_ecology/zoonotic_parasites.md
 ---
 
 Zoonotic parasites are parasites transmitted between animals and humans. They are a major public health concern because most emerging parasitic diseases are zoonotic. This document covers major zoonotic parasites, their transmission routes, and control strategies. This is educational content; it does not replace professional medical advice.

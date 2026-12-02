@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 50 — EMERGENT PHYSICS AND COMPLEX SYSTEMS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D50-emergent-physics/installments/PHYS-D50-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D50
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 50
+domain_title: Emergent Physics and Complex Systems
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "8457 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 2 of 11 (per TOC_AND_ALLOCATION)"
+academic_level: Postgraduate / research monograph
+prerequisite_knowledge: "Graduate-level classical mechanics, statistical mechanics,"
+---
 # PHYSICS DOMAIN 50 — EMERGENT PHYSICS AND COMPLEX SYSTEMS
 
 ```

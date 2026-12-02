@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [epidemiology, transmission, R0, generation time, outbreak investigation, contact tracing, surveillance, phylodynamics, spatial epidemiology, reproductive number, epidemic curve, superspreading]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/24_MICROBIAL_EPIDEMIOLOGY_PUBLIC_HEALTH/CH113_infectious_disease_epidemiology.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Infectious Disease Epidemiology

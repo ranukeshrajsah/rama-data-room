@@ -1,3 +1,11 @@
+---
+title: 01 an inconvenient truth
+corpus_id: main
+corpus_path: main/05_documentaries/01_an_inconvenient_truth.md
+document_type: document
+last_reviewed: 2026-11-30
+an_inconvenient_truth: THE CLIMATE CRISIS AND THE POLITICS OF DENIAL
+---
 ================================================================================
 AN INCONVENIENT TRUTH: THE CLIMATE CRISIS AND THE POLITICS OF DENIAL
 A Comprehensive Treatise on the 2006 Documentary and Its Aftermath

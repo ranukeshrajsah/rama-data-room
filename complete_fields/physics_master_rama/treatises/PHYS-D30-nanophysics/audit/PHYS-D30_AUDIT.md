@@ -1,3 +1,13 @@
+---
+title: "PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/audit/PHYS-D30_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not write the installments)"
+scope: "all 9 installments (Parts 1–15), `plan/` files, `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`, `plan/BIBLIOGRAPHY.md`"
+word_count_verified: "`wc -w` total 74,154 vs metadata 74,153 (±1, immaterial); target 75,000 (−1.1%)"
+---
 # PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not write the installments)

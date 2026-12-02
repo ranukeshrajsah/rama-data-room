@@ -13,6 +13,7 @@ disclaimer: This document describes cultural traditions and scientific evidence 
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/cultural_uses/psychoactive_and_entheogenic_plant_traditions.md
 ---
 
 **Psychoactive plants** are plants containing compounds that alter consciousness, mood, perception, or behavior. **Entheogenic plants** are those used specifically in religious or spiritual contexts to induce altered states of consciousness interpreted as spiritual or divine experiences. This document provides a descriptive overview of psychoactive and entheogenic plant traditions worldwide.

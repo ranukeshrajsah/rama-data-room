@@ -1,3 +1,15 @@
+---
+title: "PHYS-D11 ELECTROMAGNETISM — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D11-electromagnetism/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D11-RECON
+version: "1.0 — 2026-11-24"
+research_cutoff: 2026-11-24
+target_treatise_length: "80,000 words (elevated target per BLUEPRINT §13; D11 is foundational for D12–D16)"
+deliverable_type: "Stage 1 reconnaissance — planning only, no installments."
+---
 # PHYS-D11 ELECTROMAGNETISM — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D11-RECON

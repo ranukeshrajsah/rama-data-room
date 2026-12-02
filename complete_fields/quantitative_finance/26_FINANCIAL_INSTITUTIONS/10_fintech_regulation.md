@@ -1,3 +1,10 @@
+---
+title: "10. Fintech Regulation: Open Banking, PSD2, and the Regulatory Response"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/10_fintech_regulation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10. Fintech Regulation: Open Banking, PSD2, and the Regulatory Response
 
 ## 10.1 Introduction

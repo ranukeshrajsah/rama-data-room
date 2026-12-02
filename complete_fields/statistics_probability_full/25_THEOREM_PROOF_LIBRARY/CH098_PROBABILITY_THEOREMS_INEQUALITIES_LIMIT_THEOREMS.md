@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p25-27-v2
 keywords: [Chebyshev, Cantelli, Chernoff, Hoeffding, Bernstein, McDiarmid, Azuma, Markov inequality, laws of large numbers, central limit theorem, Berry-Esseen, martingale convergence, optional stopping, Ito lemma, Girsanov, ergodic theorem]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/25_THEOREM_PROOF_LIBRARY/CH098_PROBABILITY_THEOREMS_INEQUALITIES_LIMIT_THEOREMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Probability Theorem Library II — Inequalities, Convergence, Limit Theorems, Martingales and Stochastic Calculus
 

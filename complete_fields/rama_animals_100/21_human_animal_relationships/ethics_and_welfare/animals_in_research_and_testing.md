@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/ethics_and_welfare/animals_in_research_and_testing.md
 ---
 
 Animals are used in scientific research and testing for biomedical, veterinary, and basic science purposes. This is a major ethical issue because animals can experience pain and distress. This document covers the uses, regulations, alternatives, and ethical considerations of animal research.

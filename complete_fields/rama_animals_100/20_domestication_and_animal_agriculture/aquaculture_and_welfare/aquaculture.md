@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/aquaculture_and_welfare/aquaculture.md
 ---
 
 Aquaculture is the farming of aquatic organisms—including fish, crustaceans, molluscs, and aquatic plants—in controlled environments. It is the fastest-growing food production sector globally and provides a significant portion of the world's seafood. This document covers the principles, species, systems, and challenges of aquaculture.

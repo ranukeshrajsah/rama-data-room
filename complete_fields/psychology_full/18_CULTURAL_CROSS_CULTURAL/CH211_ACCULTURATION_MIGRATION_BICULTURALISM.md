@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-211
 keywords: [acculturation, migration, biculturalism, acculturative-stress, cultural-identity, integration, assimilation, marginalization]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH211_ACCULTURATION_MIGRATION_BICULTURALISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Acculturation, Migration, and Biculturalism

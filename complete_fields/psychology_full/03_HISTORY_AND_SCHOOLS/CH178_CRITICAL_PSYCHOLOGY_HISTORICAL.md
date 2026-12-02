@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-178
 keywords: [critical-psychology, psychology-critique, deconstruction, postmodern-psychology, social-constructionism, power-knowledge]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH178_CRITICAL_PSYCHOLOGY_HISTORICAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Critical Psychology and the History of Psychological Critique

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/central_african_congo_flora.md
 ---
 
 **The Central African Congo Basin flora** comprises the vascular plants of the **Congo Basin rainforest** — the world's second-largest contiguous tropical rainforest (~2 million km²) covering much of the Democratic Republic of Congo (DRC), Republic of Congo, Central African Republic, Cameroon, Equatorial Guinea, Gabon, and parts of Angola and Zambia. It is one of the most species-rich regions on Earth, with an estimated **10,000–12,000 vascular plant species** in the lowland rainforest alone and high endemism in the montane forests and white-sand habitats — see *african_flora_overview.md* for the continental context and *west_african_and_guinean_flora.md* for the western extension of the rainforest.

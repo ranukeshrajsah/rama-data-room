@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [horizontal gene transfer, HGT, transformation, transduction, conjugation, plasmid, transposon, integron, genomic island, CRISPR, CRISPR-Cas, mobile genetic elements, MGE, antibiotic resistance, competence]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH023_HORIZONTAL_GENE_TRANSFER_MOBILE_GENETIC_ELEMENTS_CRISPR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Horizontal Gene Transfer and Mobile Genetic Elements in Bacteria — Transformation, Transduction, Conjugation, Plasmids, Transposons, Integrons, and CRISPR-Cas Immunity

@@ -10,6 +10,7 @@ geographic_scope: global — seed plants (gymnosperms and angiosperms)
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/seeds/seed_anatomy.md
 ---
 
 A **seed** is a mature ovule containing an embryo, stored food reserves (endosperm or perisperm), and a protective seed coat. Seeds are the primary means of plant reproduction and dispersal in seed plants (spermatophytes).

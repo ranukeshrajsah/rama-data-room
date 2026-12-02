@@ -1,3 +1,14 @@
+---
+title: "PHYS-D01 CLASSICAL MECHANICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/audit/PHYS-D01_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_id: "PHYS-D01-AUDIT-01 · **Date:** 2026-11-24 · **Auditor:** independent pass (did not write the treatise)"
+inputs_audited: "`installments/PHYS-D01-Inst-01.md` … `PHYS-D01-Inst-13.md` (all 13 files present), `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `plan/RECONNAISSANCE.md`, `00_metadata.json`."
+method: "every displayed equation, numerical worked example, date, name, citation, and cross-reference was checked against standard references (Goldstein/Poole/Safko; Landau–Lifshitz *Mechanics*; Arnold; Whittaker; Will *Theory and Experiment in Gravitational Physics*; CODATA 2022; IAU resolutions; primary papers where cited). External spot-verification performed for MICROSCOPE results, Coriolis publication date, Lense–Thirring magnitude, and Dimorphos mass."
+measured_size: "`wc -w` over all 13 installment files = **54,995 words** (includes LaTeX/markdown tokens; prose word count ≈ 52–53k). Target 75,000 → **~73% of target**. Reconnaissance completion floor (≥50k) is met; the TOC allocation is not."
+---
 # PHYS-D01 CLASSICAL MECHANICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit ID:** PHYS-D01-AUDIT-01 · **Date:** 2026-11-24 · **Auditor:** independent pass (did not write the treatise)

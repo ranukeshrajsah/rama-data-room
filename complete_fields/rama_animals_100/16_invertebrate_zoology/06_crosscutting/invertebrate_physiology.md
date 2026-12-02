@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: multi
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_physiology.md
 ---
 
 Invertebrate physiology encompasses the functional mechanisms that allow animals without backbones to survive, feed, respire, circulate fluids, excrete wastes, and reproduce. Because invertebrates span nearly all animal diversity, their physiological solutions are extraordinarily varied—often simpler than vertebrate systems but sometimes convergent on similar solutions.

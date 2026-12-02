@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [chemical evolution, galactic chemical evolution, metallicity, mass-metallicity relation, chemical enrichment, star formation history, galactic archaeology, stellar populations]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/chemical_evolution_of_galaxies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Chemical Evolution of Galaxies

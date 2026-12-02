@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/gentianaceae.md
 ---
 
 **Gentianaceae** (the gentian family) is a moderate-size cosmopolitan family with roughly **1,500–1,800 species** in ~85–90 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **opposite leaves**, **5-merous flowers** with a **fused corolla** (often tubular or funnel-shaped), **superior ovaries**, and often **capsules** or **berries**. The family includes many important medicinal plants, ornamental plants, and alpine species.

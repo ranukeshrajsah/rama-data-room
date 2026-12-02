@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: nervous, integumentary
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/sensory_systems.md
 ---
 
 Invertebrate sensory systems are extraordinarily diverse, ranging from simple chemoreceptors and mechanoreceptors to complex camera-type eyes in cephalopods and arthropods. Sensory systems are among the most convergent features of animal evolution—similar solutions to the same problems have evolved independently in many lineages.

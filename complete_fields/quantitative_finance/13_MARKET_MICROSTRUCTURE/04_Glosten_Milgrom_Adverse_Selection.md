@@ -1,3 +1,10 @@
+---
+title: "04. Adverse Selection: The Glosten–Milgrom Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/04_Glosten_Milgrom_Adverse_Selection.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04. Adverse Selection: The Glosten–Milgrom Model
 
 ## 4.1 The Adverse Selection Problem

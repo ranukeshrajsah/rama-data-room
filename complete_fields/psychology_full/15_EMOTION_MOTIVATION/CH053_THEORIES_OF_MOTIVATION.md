@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-053
 keywords: [motivation, drive-theory, incentive-theory, self-determination, maslow, expectancy-value, achievement-motivation, intrinsic-motivation]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH053_THEORIES_OF_MOTIVATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Theories of Motivation

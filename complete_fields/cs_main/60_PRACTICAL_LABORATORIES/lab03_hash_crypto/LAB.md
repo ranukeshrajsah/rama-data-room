@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["hash_crypto_lab.py in this directory"]
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/60_PRACTICAL_LABORATORIES/lab03_hash_crypto/LAB.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Lab 03 — Hash Functions & Applied Cryptography

@@ -1,3 +1,13 @@
+---
+title: "PHYS-D47 — BIBLIOGRAPHY GAP AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 (same session as bibliography cutoff)"
+scope: "named-but-uncited works in `installments/PHYS-D47-Inst-0{1,2,3}.md`, SESSION CONTINUITY RECORDs, `plan/RECONNAISSANCE.md`, and `plan/TOC_AND_ALLOCATION.md`."
+method: "every candidate was verified against publisher records, INSPIRE-HEP, ADS, or arXiv before inclusion. Nothing was fabricated."
+---
 # PHYS-D47 — BIBLIOGRAPHY GAP AUDIT
 
 **Date:** 2026-11-24 (same session as bibliography cutoff)

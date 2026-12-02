@@ -18,6 +18,10 @@ sources:
 evidence_class: officially_specified
 related: [comp-code-generation, comp-toolchains, pl-runtime-systems]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/09_linking_and_loading.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Linking and Loading: From Object Files to Executables

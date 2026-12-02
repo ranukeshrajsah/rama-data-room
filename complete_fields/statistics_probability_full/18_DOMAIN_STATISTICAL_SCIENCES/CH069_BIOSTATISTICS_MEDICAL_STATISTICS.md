@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p18
 keywords: [biostatistics, clinical trials, diagnostic accuracy, sensitivity, specificity, ROC, epidemiology, relative risk, odds ratio, meta-analysis, survival analysis, genomic statistics, real-world evidence, adaptive trials, causal inference in medicine]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/18_DOMAIN_STATISTICAL_SCIENCES/CH069_BIOSTATISTICS_MEDICAL_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Biostatistics and Medical Statistics — Trials, Diagnostics, Epidemiology, and Inference for Health Data
 

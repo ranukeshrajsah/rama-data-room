@@ -13,6 +13,10 @@ sources: ["Spivey — The Z Notation", "Abrial — The B-Book", "Lamport — Spe
 evidence_class: officially_specified
 related: [fm-001, fm-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/06_formal_specification_languages.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Formal Specification Languages

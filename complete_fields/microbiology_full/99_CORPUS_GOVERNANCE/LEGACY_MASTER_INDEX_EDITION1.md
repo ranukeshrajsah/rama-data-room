@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: corpus-orchestrator
 keywords: [microbiology, master index, corpus, taxonomy, reference]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/99_CORPUS_GOVERNANCE/LEGACY_MASTER_INDEX_EDITION1.md
+document_type: index
+last_reviewed: 2026-11-25
 ---
 
 # Microbiology Master Corpus — Edition 1 — Master Index

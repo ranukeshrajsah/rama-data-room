@@ -1,3 +1,20 @@
+---
+title: "PHYSICS DOMAIN 07 — STATISTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D07-statistical-mechanics/installments/PHYS-D07-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D07
+department: "II — Classical and Continuum Physics"
+domain_number: 07
+domain_title: Statistical Mechanics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~4,700 (this installment, per wc -w; cumulative"
+---
 # PHYSICS DOMAIN 07 — STATISTICAL MECHANICS
 
 ```

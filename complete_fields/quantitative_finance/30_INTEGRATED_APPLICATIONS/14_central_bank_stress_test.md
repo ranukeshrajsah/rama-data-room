@@ -1,3 +1,12 @@
+---
+title: "14 — Stress-Testing a Central Bank Balance Sheet: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/14_central_bank_stress_test.md
+document_type: document
+last_reviewed: 2026-11-30
+context: "the CB's liabilities are primarily currency ($2T) and bank reserves ($6T). It has $500B in capital and $200B in retained earnings. The CB does not face insolvency risk in the traditional sense — it can always create reserves — but it faces **financial risks** that affect its ability to conduct monetary policy and maintain credibility."
+mandate: "identify, measure, and manage financial risks; ensure the CB can absorb losses without compromising its mandate; communicate results to stakeholders."
+---
 # 14 — Stress-Testing a Central Bank Balance Sheet: End-to-End Case Study
 
 ## 14.1 Situation and Mandate

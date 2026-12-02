@@ -10,6 +10,7 @@ geographic_scope: global — managed tree populations
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/arboriculture/tree_pruning_and_maintenance.md
 ---
 
 **Tree pruning and maintenance** is the practice of caring for trees through pruning, cabling, bracing, soil management, and other interventions to maintain health, safety, and aesthetic value. Proper tree care is essential for urban and landscape trees, which face unique stresses and must coexist with human infrastructure. This document covers the principles and practices of tree maintenance for arborists and tree care professionals.

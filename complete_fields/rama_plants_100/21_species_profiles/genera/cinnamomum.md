@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cinnamomum.md
 ---
 
 *Cinnamomum* Schaeff. is a genus of flowering plants in the family Lauraceae, comprising roughly 250–300 species of evergreen trees and shrubs native to tropical Asia. The genus is best known for *Cinnamomum verum* — cinnamon — one of the world's most important spices, and *Cinnamomum camphora* — camphor — a major source of camphor oil.

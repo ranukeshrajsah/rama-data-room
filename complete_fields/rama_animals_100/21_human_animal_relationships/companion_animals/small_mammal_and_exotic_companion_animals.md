@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/companion_animals/small_mammal_and_exotic_companion_animals.md
 ---
 
 Beyond dogs and cats, a wide variety of small mammals, birds, reptiles, amphibians, and fish are kept as companion animals. These "exotic" pets have different biological needs, welfare requirements, and zoonotic risks. This document covers common companion species and their care considerations at an educational level.

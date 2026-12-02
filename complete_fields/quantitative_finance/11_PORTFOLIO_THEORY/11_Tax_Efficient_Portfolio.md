@@ -1,3 +1,10 @@
+---
+title: "11 — Tax-Efficient Portfolio Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/11_Tax_Efficient_Portfolio.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11 — Tax-Efficient Portfolio Management
 
 ## 11.1 The Tax Drag

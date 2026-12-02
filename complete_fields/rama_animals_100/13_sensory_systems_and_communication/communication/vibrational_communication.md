@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Cocroft & Rodriguez 2005; Hill 2009; Markl 1983; Brownell & Robert 2002
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/vibrational_communication.md
+document_type: document
 ---
 
 Vibrational communication is the use of substrate-borne vibrations for signalling — animals producing and detecting vibrations through plants, soil, water, or other substrates. Vibrational signals are used by insects, spiders, amphibians, mammals, and many other animals — particularly in environments where airborne sound is inefficient. This document examines vibrational communication in depth.

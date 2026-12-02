@@ -1,3 +1,11 @@
+---
+title: "08 — Partitioning and Indexing for Time-Series Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/08_PARTITIONING_INDEXING_TIMESERIES.md
+document_type: index
+last_reviewed: 2024-01-16
+trade_offs: "too fine → many small files (metadata overhead); too coarse → scan too much data."
+---
 # 08 — Partitioning and Indexing for Time-Series Data
 
 ## 8.1 The time-series access pattern

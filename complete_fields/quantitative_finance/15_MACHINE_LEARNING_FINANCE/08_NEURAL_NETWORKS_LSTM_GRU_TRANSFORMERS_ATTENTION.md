@@ -1,3 +1,10 @@
+---
+title: "15.8 Neural Networks for Financial Prediction II: LSTMs, GRUs, Transformers, and Attention for Time Series"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/08_NEURAL_NETWORKS_LSTM_GRU_TRANSFORMERS_ATTENTION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.8 Neural Networks for Financial Prediction II: LSTMs, GRUs, Transformers, and Attention for Time Series
 
 ## 15.8.1 Overview

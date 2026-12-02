@@ -1,3 +1,10 @@
+---
+title: "23 — Scenario Generation, Severity Calibration, and Reverse Stress Methods"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/23_Scenario_Generation_Severity_Calibration.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23 — Scenario Generation, Severity Calibration, and Reverse Stress Methods
 
 ## 23.1 Scenario Generation Frameworks

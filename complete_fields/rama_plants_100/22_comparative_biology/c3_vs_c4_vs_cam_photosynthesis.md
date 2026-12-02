@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/c3_vs_c4_vs_cam_photosynthesis.md
 ---
 
 **C3, C4, and CAM photosynthesis** are the three carbon-concentrating strategies plants use to fix CO₂. They differ in where the initial carbon fixation occurs, which enzyme catalyzes it, and the spatial/temporal separation of carbon fixation from the Calvin cycle. The differences are not merely biochemical curiosities — they determine which plants dominate which climates, crop yields, and the global carbon cycle. See `07_plant_physiology/photosynthesis` for the underlying biochemistry.

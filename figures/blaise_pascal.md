@@ -1,3 +1,10 @@
+---
+title: Blaise pascal
+corpus_id: figures
+corpus_path: figures/blaise_pascal.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                BLAISE PASCAL, 1623–1662
     A TREATISE ON THE LIFE AND WORK OF THE

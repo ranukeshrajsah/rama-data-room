@@ -1,3 +1,11 @@
+---
+title: Human civilization development
+corpus_id: human_civilization_development_md
+corpus_path: human_civilization_development.md
+document_type: document
+last_reviewed: 2026-11-30
+chapter_1: "INTRODUCTION — THE RISE OF CIVILIZATION"
+---
 HOW DID HUMAN CIVILIZATION DEVELOP, AND HOW HAS IT SHAPED THE MODERN WORLD?
 A Comprehensive Examination of the Emergence, Development, and Transformation of Human Civilization from Prehistoric Communities to the Complex Global Societies of the Twenty-First Century
 

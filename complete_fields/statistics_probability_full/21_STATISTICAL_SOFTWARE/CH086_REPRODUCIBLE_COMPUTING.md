@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [reproducible computing, reproducibility crisis, seeds, random number generation, dependency management, version control, provenance, literate programming, Jupyter notebooks, R Markdown, Quarto, computational reproducibility]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/21_STATISTICAL_SOFTWARE/CH086_REPRODUCIBLE_COMPUTING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Reproducible Computing — Workflows, Seeds, Environments, Version Control, Provenance, Literate Programming, and Notebooks

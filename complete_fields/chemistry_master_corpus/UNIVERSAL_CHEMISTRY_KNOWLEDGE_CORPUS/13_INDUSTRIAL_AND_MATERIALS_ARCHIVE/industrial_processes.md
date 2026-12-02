@@ -1,3 +1,10 @@
+---
+title: "Industrial and Materials Archive — Major Chemical Processes"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/13_INDUSTRIAL_AND_MATERIALS_ARCHIVE/industrial_processes.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Industrial and Materials Archive — Major Chemical Processes
 - Archive ID: PROC-
 - Authoring agent: F2

@@ -1,3 +1,10 @@
+---
+title: Abraham lincoln
+corpus_id: figures
+corpus_path: figures/abraham_lincoln.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  ABRAHAM LINCOLN, 1809–1865 CE
      A TREATISE ON THE LIFE, REVOLUTION, AND ENDURING

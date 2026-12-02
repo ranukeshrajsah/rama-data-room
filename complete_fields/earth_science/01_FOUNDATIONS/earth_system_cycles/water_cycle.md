@@ -14,6 +14,10 @@ evidence_notes: |
   groundwater, soil moisture, and permafrost inventories carry large
   uncertainties and are flagged where relevant. Citations avoided except for
   canonical assessment reports; no fabricated references.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/earth_system_cycles/water_cycle.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Water Cycle as an Earth-System Process

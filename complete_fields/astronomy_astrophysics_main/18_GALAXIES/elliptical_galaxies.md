@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [elliptical galaxies, de Vaucouleurs profile, Sersic, E classification, giant ellipticals, cD galaxies, velocity dispersion, fundamental plane, dry mergers, intracluster light]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/elliptical_galaxies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Elliptical Galaxies

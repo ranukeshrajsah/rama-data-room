@@ -1,3 +1,12 @@
+---
+title: "PHYS-D16 SPECIAL RELATIVITY — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D16-special-relativity/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24"
+department: "IV — Modern Physics and Relativity | **Prerequisites:** D01, D03, D11 (statements may be cited, not re-derived)"
+---
 # PHYS-D16 SPECIAL RELATIVITY — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24

@@ -1,18 +1,22 @@
 ---
+title: "Parallel Programming Models: OpenMP, MPI, CUDA, OpenCL"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/10_parallel_programming_models.md
+document_type: document
+last_reviewed: 2026-11-25
 id: conc-010
-title: Parallel Programming Models: OpenMP, MPI, CUDA, OpenCL
 domain: concurrency_and_parallelism
 subdomain: programming_models
-abstract: The major parallel programming models — OpenMP (shared memory), MPI (distributed memory), CUDA and OpenCL (GPU) — their APIs, execution models, and the trade-offs between portability, performance, and ease of use.
-keywords: [OpenMP, MPI, CUDA, OpenCL, parallel programming, shared memory, distributed memory, GPU, programming model]
+abstract: "The major parallel programming models — OpenMP (shared memory), MPI (distributed memory), CUDA and OpenCL (GPU) — their APIs, execution models, and the trade-offs between portability, performance, and ease of use."
+keywords: "[OpenMP, MPI, CUDA, OpenCL, parallel programming, shared memory, distributed memory, GPU, programming model]"
 agent: agent_systems
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: ["OpenMP specification", "MPI standard", "NVIDIA CUDA documentation", "Khronos OpenCL specification"]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[\"OpenMP specification\", \"MPI standard\", \"NVIDIA CUDA documentation\", \"Khronos OpenCL specification\"]"
 evidence_class: widely_accepted_practice
-related: ["conc-003", "conc-004", "conc-009"]
-status: "DRAFT COMPLETE"
+related: "[\"conc-003\", \"conc-004\", \"conc-009\"]"
+status: DRAFT COMPLETE
 ---
 
 # Parallel Programming Models: OpenMP, MPI, CUDA, OpenCL

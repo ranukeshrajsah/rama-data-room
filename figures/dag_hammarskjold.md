@@ -1,3 +1,10 @@
+---
+title: Dag hammarskjold
+corpus_id: figures
+corpus_path: figures/dag_hammarskjold.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    DAG HAMMARSKJOLD
        SWEDISH DIPLOMAT, SECOND SECRETARY-GENERAL

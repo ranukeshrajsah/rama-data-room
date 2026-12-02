@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-065
 keywords: [indigenous-psychology, non-western-psychology, indigenous-knowledge, cultural-psychology, decolonization, indigenous-perspectives, non-western-traditions]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH065_INDIGENOUS_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Indigenous Psychology and Non-Western Traditions

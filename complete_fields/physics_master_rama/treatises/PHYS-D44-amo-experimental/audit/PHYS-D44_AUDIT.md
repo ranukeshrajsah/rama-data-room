@@ -1,3 +1,13 @@
+---
+title: "PHYS-D44 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/audit/PHYS-D44_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (S4) · **Scope:** all 12 installments (Parts 1–15), `plan/` artifacts, `00_metadata.json`"
+documents_audited: "`installments/PHYS-D44-Inst-01.md` … `PHYS-D44-Inst-12.md` (82,417 words cumulative vs 75,000 target, +9.9%); `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md` (incl. ACTUAL MAPPING note), `plan/BIBLIOGRAPHY.md` (99 entries); `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`; `00_metadata.json`."
+method: "full structural check of all 15 parts against the TOC leaf tree; targeted recomputation of every worked example flagged in the audit brief plus additional examples found by grep (24 worked examples audited); formula-by-formula check of the equation catalog (§5.16, §13.2); citation-key extraction across all installments; bibliography entries spot-verified against known literature (~35 entries checked in detail, rest plausibility-checked); history/Nobel claims checked against Nobel records."
+---
 # PHYS-D44 — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (S4) · **Scope:** all 12 installments (Parts 1–15), `plan/` artifacts, `00_metadata.json`

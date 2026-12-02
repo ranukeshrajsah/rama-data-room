@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [dsci-04-transformation, dsci-10-quality-governance, db-14-warehousing]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/24_DATA_SCIENCE/05_integration.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Data Integration

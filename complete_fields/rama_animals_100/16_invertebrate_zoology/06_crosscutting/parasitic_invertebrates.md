@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/parasitic_invertebrates.md
 ---
 
 Parasitism is one of the most common life strategies among invertebrates. Parasitic invertebrates infect plants, animals, and other invertebrates, causing disease, regulating populations, and driving coevolution. This document surveys the major parasitic invertebrate groups and their biology.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [industrial microbiology, fermentation, bioreactors, microbial strains, penicillin, citric acid, industrial enzymes, amino acids, organic acids, fed-batch, continuous fermentation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/20_INDUSTRIAL_PHARMACEUTICAL_MICROBIOLOGY/CH099_industrial_microbial_strains_and_fermentation_technology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Industrial Microbial Strains and Fermentation Technology

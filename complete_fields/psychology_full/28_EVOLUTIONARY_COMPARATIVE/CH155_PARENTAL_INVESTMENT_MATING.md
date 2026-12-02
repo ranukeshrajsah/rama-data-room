@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-155
 keywords: [parental-investment, mating-psychology, sexual-selection, mate-choice, evolutionary-psychology, reproductive-strategy]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH155_PARENTAL_INVESTMENT_MATING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Parental Investment and Mating Psychology

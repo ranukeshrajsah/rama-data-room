@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [Poisson regression, negative binomial, overdispersion, offset, exposure, count data, rate ratio, quasi-Poisson]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/14_CATEGORICAL_COUNT_DATA/CH055_POISSON_NEGBIN_REGRESSION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Poisson and Negative Binomial Regression — Modeling Count Data
 

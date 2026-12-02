@@ -1,3 +1,10 @@
+---
+title: "29.16 PhD vs. Industry, Side Projects, Open Source, and Alternative Career Paths in Quant Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/16_PHD_VS_INDUSTRY_SIDE_PROJECTS_OPEN_SOURCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 29.16 PhD vs. Industry, Side Projects, Open Source, and Alternative Career Paths in Quant Finance
 
 ## 1. Introduction

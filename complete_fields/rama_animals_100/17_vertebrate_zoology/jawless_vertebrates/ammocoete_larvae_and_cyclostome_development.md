@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/jawless_vertebrates/ammocoete_larvae_and_cyclostome_development.md
 ---
 
 The ammocoete larva is one of the most remarkable life-history stages in the vertebrate world: a blind, worm-like, filter-feeding organism that burrows in stream sediment for years before undergoing a radical metamorphosis into a parasitic or non-parasitic adult lamprey. Hagfishes, by contrast, hatch directly as miniature adults with no larval stage. This contrast is central to understanding cyclostome evolution, vertebrate metamorphosis, and the origin of complex life cycles.

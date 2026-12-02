@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/fragaria.md
 ---
 
 *Fragaria` L. is the strawberry genus of the rose family Rosaceae, containing ~20 species of perennial herbs distributed through temperate regions worldwide. Strawberries are among the most popular fruit crops and include the cultivated garden strawberry (*F. × ananassa`).

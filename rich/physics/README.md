@@ -1,3 +1,13 @@
+---
+title: Rama Physics Test Corpus
+corpus_id: rich
+corpus_path: rich/physics/README.md
+document_type: index
+last_reviewed: 2026-11-30
+citation_anchors: "`[[cite:RECORD_ID]]` inline, where `RECORD_ID` is any"
+record_metadata: "tabular records carry `record_id`, `record_type`,"
+latex: "`$...$` inline, `$$...$$` display. `articles/streaming_stress.md`"
+---
 # Rama Physics Test Corpus
 
 A deterministic, self-contained fixture corpus for exercising Rama AI's

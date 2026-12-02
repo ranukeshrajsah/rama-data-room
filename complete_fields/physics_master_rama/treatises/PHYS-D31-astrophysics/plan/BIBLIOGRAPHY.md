@@ -1,3 +1,11 @@
+---
+title: "PHYS-D31 ASTROPHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D31-astrophysics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works; DOIs/ISBNs included only where confident. Entries marked ⚠ carry residual citation uncertainty (verify at Stage-2 before audit sign-off per S4). Cited in-text as [D31-Bnn]."
+---
 # PHYS-D31 ASTROPHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works; DOIs/ISBNs included only where confident. Entries marked ⚠ carry residual citation uncertainty (verify at Stage-2 before audit sign-off per S4). Cited in-text as [D31-Bnn].

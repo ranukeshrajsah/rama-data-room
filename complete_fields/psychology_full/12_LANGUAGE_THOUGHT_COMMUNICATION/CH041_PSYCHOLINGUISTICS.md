@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-041
 keywords: [psycholinguistics, language-processing, lexical-access, sentence-processing, syntactic-parsing, reading, discourse-comprehension, psycholinguistic-methods]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH041_PSYCHOLINGUISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Psycholinguistics and Language Processing

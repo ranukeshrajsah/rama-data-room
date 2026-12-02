@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [archaea, ether lipids, isoprenoid, phytanyl, glycerol-1-phosphate, S-layer, pseudomurein, pseudopeptidoglycan, archaella, cell envelope, membrane, halobacteria, Methanobacterium, HrrA]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/04_ARCHAEAL_BIOLOGY/CH028_ARCHAEAL_CELL_ENVELOPE_ETHER_LIPIDS_S_LAYER_MEMBRANES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Archaeal Cell Envelope — Ether Lipids, S-Layers, Membranes, Pseudomurein, and Archaella

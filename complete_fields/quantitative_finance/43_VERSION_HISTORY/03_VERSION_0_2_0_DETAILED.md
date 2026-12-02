@@ -1,3 +1,11 @@
+---
+title: "Version 0.2.0 — Detailed Release Notes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/43_VERSION_HISTORY/03_VERSION_0_2_0_DETAILED.md
+document_type: document
+last_reviewed: 2026-11-28
+release_date: "2026-11-28 · **Status:** Current · **Scope:** Wave 1 and Wave 2 expansions"
+---
 # Version 0.2.0 — Detailed Release Notes
 
 **Release date:** 2026-11-28 · **Status:** Current · **Scope:** Wave 1 and Wave 2 expansions

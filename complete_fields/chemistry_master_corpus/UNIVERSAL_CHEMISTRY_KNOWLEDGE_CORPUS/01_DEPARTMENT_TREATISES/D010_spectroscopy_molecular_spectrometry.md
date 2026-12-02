@@ -1,3 +1,10 @@
+---
+title: "D010 — Spectroscopy and Molecular Spectrometry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D010_spectroscopy_molecular_spectrometry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D010 — Spectroscopy and Molecular Spectrometry
 - Domain ID: D010
 - Department: II — Atomic, Molecular and Quantum Chemistry

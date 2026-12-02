@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/seed_dormancy_and_germination_review.md
 ---
 
 **Seed dormancy** — the failure of a viable seed to germinate under favorable conditions — is one of the most important adaptations in plant life history. It allows seeds to survive unfavorable periods, disperse through time and space, and synchronize germination with favorable conditions. This review synthesizes current understanding of seed dormancy and germination: the types and mechanisms of dormancy, the environmental cues that break dormancy, the genetic and hormonal control of germination, and the ongoing debates about dormancy evolution and its agricultural significance.

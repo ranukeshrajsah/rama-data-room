@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/pinnate_venation.md
 ---
 
 **Pinnate venation** is a reticulate venation pattern where a central midrib (midvein) runs from base to apex, with lateral veins branching off alternately or oppositely and rejoining to form a network. It is the most common venation pattern in eudicots and resembles a feather (pinnate = feather-like).

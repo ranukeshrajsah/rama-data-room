@@ -1,3 +1,10 @@
+---
+title: "20.03 — Compute Infrastructure: Clusters, Cloud, and Economics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/03_compute_infrastructure.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.03 — Compute Infrastructure: Clusters, Cloud, and Economics
 
 ## 1. The Compute Landscape for Quantitative Research

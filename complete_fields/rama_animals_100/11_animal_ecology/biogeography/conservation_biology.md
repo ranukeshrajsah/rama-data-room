@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Soulé 1985; Primack 2014; Gaston & Fuller 2008; Butchart et al. 2010
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biogeography/conservation_biology.md
+document_type: document
 ---
 
 Conservation biology is the applied science of protecting biodiversity — understanding threats, protecting species, and restoring ecosystems. Conservation biology integrates ecology, genetics, policy, and social science — addressing the biodiversity crisis. This document examines conservation biology in depth.

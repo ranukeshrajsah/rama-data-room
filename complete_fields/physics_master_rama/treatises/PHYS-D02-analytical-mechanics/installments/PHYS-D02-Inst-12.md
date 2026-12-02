@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 2.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "2,485 (this installment, wc -w; cumulative ~48,505)"
+completion_status: "IN PROGRESS — Installment 12 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "All prior parts (Parts 1–10 complete, Inst-01–11)"
+primary_subjects: "Cross-domain comparison (D01/D02/D03/D20/D21/D49/D42/D31), conceptual relationships, open problems, research frontiers"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D25, PHYS-D27, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D44, PHYS-D49"
+mathematical_requirements: "None beyond Parts 1–10"
+experimental_requirements: None assumed
+primary_sources: All prior primary sources
+secondary_sources: All prior secondary sources
+known_limitations: "Installments 13+ pending; Parts 11–12 now complete; Parts 13–15 incomplete"
+next_installment: "PHYS-D02-Inst-13.md (Parts 13–15: Reference Archive, Critical Synthesis, Bibliography)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

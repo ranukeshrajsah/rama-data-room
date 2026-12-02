@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/pollination_overview.md
 ---
 
 **Pollination** is the transfer of pollen from the anther (the male reproductive structure) of a flower to the stigma (the female receptive surface) of the same or another flower. For the vast majority of angiosperms, pollination is a prerequisite for fertilization and seed production; a minority reproduce asexually through apomixis or vegetative propagation (see `vegetative_propagation_and_clonal_reproduction.md`). Pollination is not merely a mechanical process but the central stage in a coevolutionary relationship between plants and their pollen vectors — insects, birds, bats, wind, water, and other animals — that has shaped floral diversity for over 100 million years.

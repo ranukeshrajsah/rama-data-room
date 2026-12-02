@@ -1,3 +1,10 @@
+---
+title: Chien shiung wu
+corpus_id: figures
+corpus_path: figures/chien_shiung_wu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   CHIEN-SHIUNG WU, 1912–1997 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

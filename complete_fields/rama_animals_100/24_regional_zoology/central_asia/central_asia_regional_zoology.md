@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: steppe, desert, mountain, wetland and riverine ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/central_asia/central_asia_regional_zoology.md
 ---
 
 Central Asia is a vast region of steppe, desert, mountain and riverine ecosystems stretching from the Caspian Sea to the Altai Mountains and from southern Siberia to the Tibetan Plateau. Its faunas include large herbivores, predators, rodents, birds and reptiles adapted to extreme climates. The region’s animal life reflects the Eurasian steppe corridor, which has connected Europe and Asia for millions of years, and the isolation of mountain and desert habitats.

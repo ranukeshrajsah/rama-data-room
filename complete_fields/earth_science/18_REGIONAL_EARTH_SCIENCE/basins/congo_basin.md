@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 region: Congo Basin
 subject: basin geology, hydrology, ecology, resources, climate, politics
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/basins/congo_basin.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Congo Basin — Regional Earth Science Treatise

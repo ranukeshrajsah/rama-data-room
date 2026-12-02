@@ -1,3 +1,11 @@
+---
+title: "PHYS-D27 SOLID STATE PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real publications; DOI/ISBN included where stable and known. Entries cited in-text as [D27-Bnn]. Entries marked *(VERIFY)* need bibliographic detail rechecked against a catalog before Part 15 sign-off. No fabricated citations."
+---
 # PHYS-D27 SOLID STATE PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real publications; DOI/ISBN included where stable and known. Entries cited in-text as [D27-Bnn]. Entries marked *(VERIFY)* need bibliographic detail rechecked against a catalog before Part 15 sign-off. No fabricated citations.

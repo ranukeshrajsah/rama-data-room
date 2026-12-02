@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [super-Earths, sub-Neptunes, radius valley, mini-Neptunes, Kepler, exoplanet demographics, atmospheric escape]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/super_earths_and_sub_neptunes.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Super-Earths and Sub-Neptunes — The Most Common Exoplanet Population

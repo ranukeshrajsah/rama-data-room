@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/marchantia.md
 ---
 
 *Marchantia* L. is the liverwort genus of the family Marchantiaceae, containing roughly 40–50 species distributed worldwide. Liverworts are the most primitive of the bryophytes and are characterised by a flattened, thalloid body that resembles a liver.

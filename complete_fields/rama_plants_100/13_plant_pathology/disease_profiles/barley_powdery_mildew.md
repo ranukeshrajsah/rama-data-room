@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Hovmøller et al. 2001; Jørgensen 1992
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/barley_powdery_mildew.md
 ---
 
 **Powdery mildew** of barley (*Hordeum vulgare*) is caused by the obligate biotrophic ascomycete *Blumeria graminis* f. sp. *hordei*. It is one of the most important foliar diseases of barley worldwide, causing yield losses through reduced photosynthetic area, lodging, and reduced grain fill. See `powdery_mildew.md` for general powdery-mildew biology and `grape_powdery_mildew.md` for the grape form.

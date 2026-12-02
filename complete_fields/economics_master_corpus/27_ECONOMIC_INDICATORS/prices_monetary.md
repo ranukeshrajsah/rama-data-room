@@ -1,3 +1,10 @@
+---
+title: "Economic Indicators — Prices and Monetary Aggregates"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/27_ECONOMIC_INDICATORS/prices_monetary.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Economic Indicators — Prices and Monetary Aggregates
 
 ## Overview

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Van Dover 2000; Tyler & Young 1999; Childress & Seibel 1998; Gage & Tyler 1991
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/deep_sea_ecosystems.md
+document_type: document
 ---
 
 Deep-sea ecosystems cover most of Earth's surface — the abyssal plain, trenches, and hydrothermal vents. Deep-sea environments are cold, dark, and high-pressure — supporting unique animal communities adapted to extreme conditions. This document examines deep-sea ecosystems and their animal communities.

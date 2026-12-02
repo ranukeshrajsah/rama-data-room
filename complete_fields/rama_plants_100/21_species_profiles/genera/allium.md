@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/allium.md
 ---
 
 *Allium` L. is the onion/garlic genus of the amaryllis family Amaryllidaceae, containing ~900 species of herbs distributed through temperate and subtropical regions worldwide. Alliums are among the most economically and culturally important genera of flowering plants, including onion, garlic, leeks, chives, and shallots.

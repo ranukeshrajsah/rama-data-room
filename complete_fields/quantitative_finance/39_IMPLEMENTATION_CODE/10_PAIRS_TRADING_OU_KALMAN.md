@@ -1,3 +1,11 @@
+---
+title: "Pairs Trading: Ornstein–Uhlenbeck Calibration and Kalman Filter Hedge Ratios"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/10_PAIRS_TRADING_OU_KALMAN.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, `statsmodels`, `pandas`"
+---
 # Pairs Trading: Ornstein–Uhlenbeck Calibration and Kalman Filter Hedge Ratios
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, `statsmodels`, `pandas`

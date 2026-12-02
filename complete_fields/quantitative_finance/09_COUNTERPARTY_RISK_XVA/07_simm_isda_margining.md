@@ -1,3 +1,10 @@
+---
+title: "07. SIMM and IMDA: The ISDA Standard Initial Margin Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/07_simm_isda_margining.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. SIMM and IMDA: The ISDA Standard Initial Margin Model
 
 ## 7.1 Introduction

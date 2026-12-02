@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-relastro
 evidence_labels: [THEORETICALLY DERIVED, DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/21_RELATIVISTIC_ASTROPHYSICS/kerr_black_holes.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Kerr Black Holes and Rotating Spacetime

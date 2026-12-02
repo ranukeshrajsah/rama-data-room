@@ -1,3 +1,10 @@
+---
+title: Vasubandhu
+corpus_id: figures
+corpus_path: figures/vasubandhu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Vasubandhu
 
 Vasubandhu (c. 4th–5th century CE) was a pivotal figure in Indian Buddhist philosophy, a prolific author whose work reshaped both Buddhist scholasticism and the broader intellectual landscape of classical India. Born in Purushapura in Gandhara, he began his career as an adherent of the Sarvastivada school, producing commentaries and treatises that became standard references for that tradition. His intellectual trajectory then turned decisively toward Mahayana Buddhism, and in his later works he became one of the founding thinkers of the Yogacara school, sometimes called the school of mind-only or consciousness-only.

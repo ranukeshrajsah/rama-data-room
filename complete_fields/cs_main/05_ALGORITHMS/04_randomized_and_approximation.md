@@ -13,6 +13,10 @@ sources: [Motwani & Raghavan, Randomized Algorithms; Vazirani, Approximation Alg
 evidence_class: mathematically_proven
 related: [alg.backtracking_bnb, alg.online_streaming, alg.parallel_distributed]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/04_randomized_and_approximation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Randomized Algorithms and Approximation Algorithms

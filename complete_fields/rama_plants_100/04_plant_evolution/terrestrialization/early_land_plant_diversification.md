@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/terrestrialization/early_land_plant_diversification.md
 ---
 
 The **early diversification of land plants** refers to the rapid radiation of embryophytes from their common ancestor into the major lineages that now dominate terrestrial ecosystems. This diversification occurred primarily during the Silurian–Devonian (~440–360 million years ago) and transformed Earth from a largely ocean-covered planet into one with forests, soils, and complex terrestrial ecosystems. This document summarizes the pattern and causes of this diversification.

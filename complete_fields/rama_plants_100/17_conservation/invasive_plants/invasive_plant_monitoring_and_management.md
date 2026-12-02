@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/invasive_plants/invasive_plant_monitoring_and_management.md
 ---
 
 Invasive plant management combines **monitoring** (detecting new invasions and tracking established ones) with **control** (reducing or eliminating populations) and **restoration** (reestablishing native vegetation). Effective management is prevention-first: preventing introduction is vastly cheaper than eradication or long-term control.

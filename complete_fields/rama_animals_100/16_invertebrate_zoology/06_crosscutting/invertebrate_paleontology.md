@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 time_period: Precambrian to present
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_paleontology.md
 ---
 
 The fossil record of invertebrates is the primary evidence for understanding early animal evolution. Because invertebrates lack bones, their fossils are often rare and fragmentary, but exceptional preservation sites (Lagerstätten) provide extraordinary windows into ancient ecosystems.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/iucn_red_list_and_assessment.md
 ---
 
 The **IUCN Red List of Threatened Species** is the world's most authoritative assessment of extinction risk. For plants, it evaluates species against five quantitative criteria (A–E) using population size, trend, range, and other data. The Red List is not a complete inventory of threatened species — it is a subset — but it is the primary tool for prioritizing conservation and tracking progress.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-104
 keywords: [resilience, post-traumatic-growth, flourishing, psychological-wellbeing, thriving]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/27_POSITIVE_PSYCHOLOGY/CH104_RESILIENCE_FLOURISHING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Resilience, Growth, and Flourishing

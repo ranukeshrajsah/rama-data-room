@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-theorya
 keywords: [extended evolutionary synthesis, evo-devo, niche construction, epigenetic inheritance, phenotypic plasticity, multilevel selection]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/05_EVOLUTIONARY_THEORY_AND_MODELS/16_extended_evolutionary_synthesis_and_contemporary_debates.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Extended Evolutionary Synthesis and Contemporary Debates

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/halophytes_vs_xerophytes_vs_mesophytes.md
 ---
 
 **Halophytes** are plants adapted to saline environments (salt marshes, coastal areas, saline soils); **xerophytes** are plants adapted to arid environments (deserts, dry regions); **mesophytes** are plants adapted to moderate moisture conditions (most temperate plants). These are alternative strategies for coping with water stress — but they solve different problems: halophytes must manage salt toxicity and osmotic stress, xerophytes must conserve water in arid conditions, and mesophytes are the "default" for moderate environments. This document compares the three strategies' mechanisms, adaptations, and ecological contexts.

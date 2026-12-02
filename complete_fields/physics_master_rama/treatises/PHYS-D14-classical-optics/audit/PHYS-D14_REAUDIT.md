@@ -1,3 +1,11 @@
+---
+title: "PHYS-D14 CLASSICAL OPTICS — RE-AUDIT OF ERRATA DISPOSITION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D14-classical-optics/audit/PHYS-D14_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+e_11: "arcsin(1/1.333)=48.60° — both recomputed, corrections correct);"
+---
 # PHYS-D14 CLASSICAL OPTICS — RE-AUDIT OF ERRATA DISPOSITION
 
 **Re-audit date:** 2026-11-24 · **Scope:** verify disposition of every errata

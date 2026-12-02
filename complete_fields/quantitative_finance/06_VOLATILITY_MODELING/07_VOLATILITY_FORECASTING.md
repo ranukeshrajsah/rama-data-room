@@ -1,3 +1,10 @@
+---
+title: Volatility Forecasting and Evaluation
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/07_VOLATILITY_FORECASTING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Volatility Forecasting and Evaluation
 
 ## 1. Introduction

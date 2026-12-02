@@ -1,3 +1,11 @@
+---
+title: "Economics × Architecture — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_architecture.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Architecture's economic dimensions — the economics of building design, construction, real estate markets, architectural value, and the relationship between built form and economic outcomes."
+---
 # Economics × Architecture — Method Transfer Notes
 
 **Scope:** Architecture's economic dimensions — the economics of building design, construction, real estate markets, architectural value, and the relationship between built form and economic outcomes.

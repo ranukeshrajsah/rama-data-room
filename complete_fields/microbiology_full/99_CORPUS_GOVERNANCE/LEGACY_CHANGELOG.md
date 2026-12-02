@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: corpus-orchestrator
 keywords: [changelog, version, microbiology, corpus]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/99_CORPUS_GOVERNANCE/LEGACY_CHANGELOG.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Changelog

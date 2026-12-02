@@ -13,6 +13,10 @@ sources: ["Klein et al. — seL4 verification", "Leroy — CompCert", "Protzenko
 evidence_class: formally_verified
 related: [fm-004, fm-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/11_verified_systems_software.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Verified Operating Systems and Systems Software

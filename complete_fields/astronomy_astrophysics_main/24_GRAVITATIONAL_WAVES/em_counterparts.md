@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: gravitational_waves_specialist
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, CONTESTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/24_GRAVITATIONAL_WAVES/em_counterparts.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Electromagnetic Counterparts of Compact-Object Mergers

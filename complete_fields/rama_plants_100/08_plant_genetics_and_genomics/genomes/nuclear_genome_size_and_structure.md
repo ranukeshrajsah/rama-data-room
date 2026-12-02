@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/genomes/nuclear_genome_size_and_structure.md
 ---
 
 The **nuclear genome** is the haploid set of chromosomes in a plant cell nucleus. Its size — the **C-value**, measured in picograms of DNA or in base pairs — varies more than 2,000-fold among land plants, making plants the record-holders for genome size variation among all organisms. This document explains what determines genome size, how genomes are structured internally, and why the variation exists.

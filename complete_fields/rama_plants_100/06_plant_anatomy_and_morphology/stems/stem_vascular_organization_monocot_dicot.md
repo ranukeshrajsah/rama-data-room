@@ -10,6 +10,7 @@ geographic_scope: global — monocots and dicots
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/stems/stem_vascular_organization_monocot_dicot.md
 ---
 
 The arrangement of vascular bundles in stems is a fundamental anatomical distinction between monocots and dicots (eudicots). This difference underlies their contrasting growth strategies, secondary growth potential, and ecological roles.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-215
 keywords: [telepsychology, digital-therapy, online-therapy, mental-health-apps, e-therapy, video-conferencing, digital-interventions]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH215_DIGITAL_TELEPSYCHOTHERAPY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Digital and Telepsychotherapy

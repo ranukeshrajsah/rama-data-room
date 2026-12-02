@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/apomixis.md
 ---
 
 **Apomixis** is asexual reproduction through seeds — seeds are produced without fertilization, typically by parthenogenesis (development of an unfertilized egg) or apospory (development of a somatic cell into an embryo). Apomictic plants produce seeds that are genetically identical to the mother plant — combining the dispersal advantages of seeds with the genetic uniformity of clones.

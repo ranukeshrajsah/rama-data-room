@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/eastern_himalaya_biodiversity_hotspot.md
 ---
 
 **Eastern Himalaya** is one of the world's greatest biodiversity hotspots — covering Nepal, Bhutan, northeastern India (Sikkim, Arunachal Pradesh, West Bengal), and southern Tibet — with ~8,000–10,000 vascular plant species (estimates vary), ~50% endemic. The region's extreme relief, monsoon climate, and geographic complexity have driven exceptional diversification.

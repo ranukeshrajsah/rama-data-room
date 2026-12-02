@@ -1,3 +1,11 @@
+---
+title: Corpus Statistics Dashboard
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/CORPUS_STATISTICS_DASHBOARD.md
+document_type: document
+last_reviewed: 2026-11-30
+method: "`find . -name \"*.md\" | wc -l` for file counts; `wc -w` summed over all files for words; per-division aggregation by directory. Generated at last audit pass; regenerate with the commands in §5 after each batch."
+---
 # Corpus Statistics Dashboard
 
 **RQFI Corpus — Master Index Supplement**

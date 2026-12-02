@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/biodiversity_hotspots_concept.md
 ---
 
 **Biodiversity hotspots** are regions defined by two criteria — exceptionally high **endemism** (measured chiefly by numbers of endemic vascular plant species) combined with exceptional **threat** (habitat loss and degradation). Introduced by Norman Myers in 1988 and formalized with coauthors in 2000, the concept reframed global conservation from a species-count approach to a threat-weighted prioritization: protecting a small, highly endemic, highly threatened area preserves more unique evolutionary history per hectare than protecting a large, species-rich but widespread region.

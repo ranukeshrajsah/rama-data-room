@@ -1,3 +1,11 @@
+---
+title: "Economics × Intelligence Studies — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_intelligence_studies.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Intelligence studies' contributions to economics — intelligence analysis as information production, economic intelligence (business intelligence, competitive intelligence), the economics of secrecy and information asymmetry, and intelligence failures as economic phenomena."
+---
 # Economics × Intelligence Studies — Method Transfer Notes
 
 **Scope:** Intelligence studies' contributions to economics — intelligence analysis as information production, economic intelligence (business intelligence, competitive intelligence), the economics of secrecy and information asymmetry, and intelligence failures as economic phenomena.

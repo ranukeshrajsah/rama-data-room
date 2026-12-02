@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [organism profiles, model organisms, reference strains, Escherichia coli, Bacillus subtilis, Saccharomyces cerevisiae, Mycobacterium tuberculosis, Pseudomonas aeruginosa, bacteriophage T4, Chlamydomonas reinhardtii, identifiers, NCBI TaxID]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/01_ORGANISM_PROFILES/CH121_organism_profiles_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Organism Profiles Encyclopedia: Model Microbes and Reference Strains

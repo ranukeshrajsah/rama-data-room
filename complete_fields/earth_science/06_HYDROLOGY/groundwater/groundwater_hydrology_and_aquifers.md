@@ -9,6 +9,10 @@ date: 2026-11-24
 word_count: ~5100
 status: draft
 evidence_notes: Governing equations are standard (Darcy's law, Dupuit–Forchheimer, Thiem steady-state well equation, Theis transient solution, Cooper–Jacob approximation). Hydrogeologic terminology follows Freeze & Cherry (1979) and standard references. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/06_HYDROLOGY/groundwater/groundwater_hydrology_and_aquifers.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Groundwater Hydrology and Aquifers

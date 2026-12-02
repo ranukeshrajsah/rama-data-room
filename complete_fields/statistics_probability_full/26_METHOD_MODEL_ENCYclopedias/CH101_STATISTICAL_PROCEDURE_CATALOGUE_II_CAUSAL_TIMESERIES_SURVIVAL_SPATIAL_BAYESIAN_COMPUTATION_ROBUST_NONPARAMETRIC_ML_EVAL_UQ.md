@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p26
 keywords: [propensity score, inverse probability weighting, difference-in-differences, regression discontinuity, instrumental variables, ARIMA, state-space, Cox model, Kaplan-Meier, kriging, MCMC, Metropolis-Hastings, robust regression, kernel density, cross-validation, conformal prediction, sensitivity analysis]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/26_METHOD_MODEL_ENCYclopedias/CH101_STATISTICAL_PROCEDURE_CATALOGUE_II_CAUSAL_TIMESERIES_SURVIVAL_SPATIAL_BAYESIAN_COMPUTATION_ROBUST_NONPARAMETRIC_ML_EVAL_UQ.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Procedure Catalogue II — Causal Inference, Time Series, Survival, Spatial, Bayesian Computation, Robust and Nonparametric Methods, ML Evaluation, and Uncertainty Quantification
 

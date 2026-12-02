@@ -1,3 +1,11 @@
+---
+title: "15 — Conformal Prediction for Financial Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/15_conformal_prediction_financial_risk.md
+document_type: document
+last_reviewed: 2026-11-30
+example: "predict 1-day ahead 5% VaR for SPX using GARCH mean + conformal residuals. Calibration on rolling 500-day window; weighted by volatility similarity."
+---
 # 15 — Conformal Prediction for Financial Risk
 
 ## 15.1 The Problem: Distribution-Free Risk Forecasts

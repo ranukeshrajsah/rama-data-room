@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-162
 keywords: [extremism, radicalization, political-violence, terrorism, deradicalization, ideological-extremism]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH162_EXTREMISM_RADICALIZATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Extremism, Radicalization, and Political Violence

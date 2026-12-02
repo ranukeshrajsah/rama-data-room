@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/lobe_finned_fishes/lungfishes_and_sarcopterygian_evolution.md
 ---
 
 Lungfishes (order Dipnoi) are lobe-finned fishes (Sarcopterygii) that possess both gills and lungs, allowing them to breathe air and survive in oxygen-poor or hypoxic environments. They are the closest living relatives of tetrapods (four-limbed vertebrates) and are critical for understanding the transition from water to land.

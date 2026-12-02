@@ -1,3 +1,10 @@
+---
+title: "D098 — Molecular Machines and Dynamic Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D098_molecular_machines_dynamic_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D098 — Molecular Machines and Dynamic Chemistry
 - Domain ID: D098
 - Department: XX — Frontier and Integrative Chemistry

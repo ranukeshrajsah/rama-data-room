@@ -1,3 +1,14 @@
+---
+title: "PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D30-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (9 installments planned)"
+status: "Planning stage — Stage-1 reconnaissance complete; Stage-2 allocation and Stage-3 bibliography drafted in `plan/`."
+---
 # PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D30-RECON

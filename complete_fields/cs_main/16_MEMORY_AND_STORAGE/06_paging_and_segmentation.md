@@ -13,6 +13,10 @@ sources: ["Tanenbaum, Modern Operating Systems", "Intel SDM Vol. 3A", "Silbersch
 evidence_class: widely_accepted_practice
 related: ["memstor-004", "memstor-005", "memstor-013"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/06_paging_and_segmentation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Paging and Segmentation

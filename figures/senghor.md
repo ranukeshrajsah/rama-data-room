@@ -1,3 +1,10 @@
+---
+title: "Léopold Sédar Senghor"
+corpus_id: figures
+corpus_path: figures/senghor.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Léopold Sédar Senghor
 
 Léopold Sédar Senghor (1906–2001) was a Senegalese poet, writer, politician, and theorist who co-founded the Négritude movement and served as the first president of Senegal after independence. He is widely regarded as one of the most important figures in twentieth-century African literature and politics, and his ideas about African identity, culture, and civilization had a profound influence on the decolonization movement and subsequent African intellectual life.

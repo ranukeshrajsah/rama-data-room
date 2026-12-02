@@ -1,3 +1,10 @@
+---
+title: Moctezuma i
+corpus_id: figures
+corpus_path: figures/moctezuma_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                           MOCTEZUMA I
                  A Comprehensive Historical Biography

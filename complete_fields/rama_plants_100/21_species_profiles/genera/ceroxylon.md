@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/ceroxylon.md
 ---
 
 *Ceroxylon* Bonpl. is a genus of palms in the family Arecaceae, comprising roughly 12–15 species of tall, waxy-trunked palms native to the Andes of South America and Panama. The genus is best known for *Ceroxylon quindiuense* — the wax palm or "palma de cera" — Colombia's national tree and one of the tallest palms in the world.

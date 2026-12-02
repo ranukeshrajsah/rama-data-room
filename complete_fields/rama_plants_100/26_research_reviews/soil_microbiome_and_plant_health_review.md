@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/soil_microbiome_and_plant_health_review.md
 ---
 
 The **soil microbiome** — the community of bacteria, fungi, archaea, and other microbes in soil — is a critical determinant of plant health, nutrient availability, and ecosystem function. This review synthesizes current understanding of the soil microbiome: its composition and diversity, its role in plant health and disease, its responses to management, and the ongoing debates about how to harness it for sustainable agriculture.

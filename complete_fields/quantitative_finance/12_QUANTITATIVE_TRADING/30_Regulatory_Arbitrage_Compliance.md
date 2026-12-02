@@ -1,3 +1,10 @@
+---
+title: "30 — Regulatory Arbitrage and Compliance in Quantitative Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/30_Regulatory_Arbitrage_Compliance.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 30 — Regulatory Arbitrage and Compliance in Quantitative Trading
 
 ## 30.1 Regulatory Arbitrage

@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, digestive, nervous, reproductive, excretory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/clitellata.md
 ---
 
 Clitellata is the annelid class containing earthworms (Oligochaeta) and leeches (Hirudinea). These animals lack parapodia and are characterized by a clitellum—a glandular band near the anterior end involved in reproduction—and are predominantly terrestrial or freshwater.

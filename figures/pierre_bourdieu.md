@@ -1,3 +1,10 @@
+---
+title: Pierre bourdieu
+corpus_id: figures
+corpus_path: figures/pierre_bourdieu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    PIERRE BOURDIEU
                A Comprehensive Sociological Biography

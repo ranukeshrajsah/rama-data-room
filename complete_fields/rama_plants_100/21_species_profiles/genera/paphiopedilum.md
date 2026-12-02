@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/paphiopedilum.md
 ---
 
 *Paphiopedilum* Pfitzer is a genus of orchids in the family Orchidaceae, containing roughly 80–100 species distributed in tropical Asia and the Pacific. Slipper orchids are among the most popular of all orchid genera and are prized for their unique, slipper-shaped flowers.

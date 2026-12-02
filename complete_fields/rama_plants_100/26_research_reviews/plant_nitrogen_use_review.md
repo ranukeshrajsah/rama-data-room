@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_nitrogen_use_review.md
 ---
 
 Nitrogen is the most limiting nutrient for plant growth in most terrestrial ecosystems, and plants have evolved diverse strategies to acquire, assimilate, and conserve it. Nitrogen is a component of proteins, nucleic acids, chlorophyll, and many secondary metabolites, and its availability strongly influences plant productivity, community structure, and ecosystem function. This review synthesizes the mechanisms of nitrogen acquisition and assimilation, the role of nitrogen in plant ecology and evolution, and the adaptations that enable plants to survive nitrogen-limited environments.

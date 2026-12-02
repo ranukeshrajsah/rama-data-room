@@ -1,3 +1,10 @@
+---
+title: "23.6 Ethereum, the EVM, and Smart-Contract Economics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/06_ETHEREUM_EVM_SMART_CONTRACTS_DEEP.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.6 Ethereum, the EVM, and Smart-Contract Economics
 
 ## 1. Introduction and Notation

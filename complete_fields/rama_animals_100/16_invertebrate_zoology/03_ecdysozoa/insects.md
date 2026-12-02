@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, nervous, digestive, reproductive, locomotory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/insects.md
 ---
 
 Insecta is the largest and most diverse class of animals, containing over 1 million described species—more than half of all known animal species. Insects dominate terrestrial ecosystems, occupy every habitat except the open ocean, and include pollinators, pests, vectors of disease, and models of development and behavior.

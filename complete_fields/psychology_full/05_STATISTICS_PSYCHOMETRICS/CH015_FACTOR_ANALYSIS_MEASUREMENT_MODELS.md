@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-015
 keywords: [factor-analysis, confirmatory-factor-analysis, exploratory-factor-analysis, item-response-theory, structural-equation-modeling, latent-variable]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/05_STATISTICS_PSYCHOMETRICS/CH015_FACTOR_ANALYSIS_MEASUREMENT_MODELS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Factor Analysis and Measurement Models

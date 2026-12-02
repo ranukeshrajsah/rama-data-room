@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/livestock_species/sheep_goats_and_small_ruminants.md
 ---
 
 Sheep and goats are small ruminants that provide meat, milk, fibre, and manure. They are important in diverse production systems worldwide, from extensive pastoralism to intensive systems. This document covers the biology, production systems, and management of sheep and goats.

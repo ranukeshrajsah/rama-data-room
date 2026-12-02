@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/population_genetics/genetic_bottlenecks_and_inbreeding.md
 ---
 
 Genetic bottlenecks and inbreeding are two consequences of small effective population sizes (N_e) that reduce genetic variation, increase homozygosity, and can reduce fitness through inbreeding depression. In plants they arise from habitat fragmentation, domestication, founder events, mating system shifts, and clonal reproduction. Understanding them is central to conservation genetics, crop breeding, and evolutionary biology (Hartl & Clark; see `genetic_variation_in_plant_populations.md`, `selection_and_adaptation.md`).

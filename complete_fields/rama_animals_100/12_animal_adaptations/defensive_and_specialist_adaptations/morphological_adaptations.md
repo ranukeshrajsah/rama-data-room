@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Wainwright 2007; Schwenk 2000; Kingsolver et al. 2013; Garibaldi 2003
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/morphological_adaptations.md
+document_type: document
 ---
 
 Morphological adaptations are structural features that enable animals to survive, reproduce, and thrive in specific environments. Morphological adaptations include body size and shape, appendages, integument, sense organs, and internal structures — shaped by natural selection for survival. This document examines morphological adaptations and their mechanisms.

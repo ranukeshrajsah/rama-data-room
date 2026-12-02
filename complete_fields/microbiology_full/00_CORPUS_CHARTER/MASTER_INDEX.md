@@ -1,3 +1,10 @@
+---
+title: "Microbiology Master Corpus — Master Index"
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/00_CORPUS_CHARTER/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Microbiology Master Corpus — Master Index
 
 Target: ~500,000 words, ~150 chapters (`CH###_TOPIC.md`), `domain_id: MMC-<PART>-<CH>`. Authoritative spec: `SPECIFICATION.md`.

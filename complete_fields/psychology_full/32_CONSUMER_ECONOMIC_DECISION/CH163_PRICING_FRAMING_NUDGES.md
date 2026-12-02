@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-163
 keywords: [pricing-psychology, framing, nudges, behavioral-economics, choice-architecture, anchoring, decoy-effect]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH163_PRICING_FRAMING_NUDGES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Pricing, Framing, and Behavioral Nudges

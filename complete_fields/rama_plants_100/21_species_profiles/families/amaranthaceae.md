@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/amaranthaceae.md
 ---
 
 **Amaranthaceae** (the amaranth family; including former Chenopodiaceae) is a large cosmopolitan family with roughly **1,800–2,000 species** in ~170–180 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **alternate or opposite leaves**, **small, inconspicuous flowers** (often with **perianth parts** that are not differentiated into sepals and petals), **superior ovaries**, and often **achenes** or **utricles** as fruits. The family includes many important food crops, ornamental plants, and weeds.

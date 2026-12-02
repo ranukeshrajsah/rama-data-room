@@ -1,3 +1,13 @@
+---
+title: "PHYS-D38 BIOPHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D38-biophysics/audit/PHYS-D38_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass (did not author installments)"
+scope: "all 14 installments (Parts 1–15), plan files, `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`"
+inputs_read: "`standards/AUDIT_PROMPT.md`, `MASTER_DIRECTIVE.md`, `BLUEPRINT.md` (via TOC), `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md` (B01–B123), `00_metadata.json`, and all `installments/PHYS-D38-Inst-01.md`–`Inst-14.md`. Prose audit covers Parts 1–15; quantitative audit re-derives every numbered worked example."
+---
 # PHYS-D38 BIOPHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass (did not author installments)

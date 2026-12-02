@@ -11,6 +11,7 @@ confidence: medium
 last_reviewed: 2026-11-30
 taxonomic_rank: phylum Chordata / subphylum Vertebrata
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/chordate_phylogeny_and_vertebrate_origins.md
 ---
 
 Chordates are deuterostomes (see `03_animal_diversity/`) defined by four principal characters in their bilaterian body plan: a dorsal hollow nerve cord, a notochord, pharyngeal gill slits, and a post-anal tail. The Vertebrata constitute a subclade of chordates nested within the Craniata, distinguished by a skull and, in most lineages, a backbone of vertebrae. This document summarizes the phylogenetic position of chordates among deuterostomes, the major chordate lineages, and the long-standing questions surrounding when, where, and from what chordates evolved.

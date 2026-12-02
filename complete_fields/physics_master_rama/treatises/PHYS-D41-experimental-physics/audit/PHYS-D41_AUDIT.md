@@ -1,3 +1,13 @@
+---
+title: "PHYS-D41 EXPERIMENTAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D41-experimental-physics/audit/PHYS-D41_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not write the installments)"
+scope_audited: "all 15 installments (106,218 words cumulative, `wc -w`-verified), `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`, `00_metadata.json`, `MASTER_DIRECTIVE.md`, `BLUEPRINT.md`, `standards/AUDIT_PROMPT.md`."
+note_on_spot_check_targets: "the commissioning brief cited several worked examples by installment number that do not exist at those locations. The actual worked examples were located and audited instead; mapping is given in §A.3. No TG-51/D_w example exists anywhere in the treatise (clinical dosimetry is correctly deferred to D40/IAEA TRS-398 [D41-B50]); no τ_s = 10 µs deadtime example exists (actual examples: Inst-02 §3.3 τ = 250 µs Geiger; Inst-04 §4.4 τ = 1 µs scintillation); no \"PE resolution 2.0 keV @ 662 keV\" example "
+---
 # PHYS-D41 EXPERIMENTAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not write the installments)

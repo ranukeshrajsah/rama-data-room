@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/cyme.md
 ---
 
 A **cyme** is a determinate inflorescence where the central (terminal) flower blooms first, followed by lateral flowers that bloom in sequence. The main axis terminates in a flower — it does not continue growing indefinitely. Cymes are common in many families (e.g., Caryophyllaceae, Boraginaceae, some Ranunculaceae).

@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/piperaceae.md
 ---
 
 **Piperaceae** (the pepper family) is a large pantropical family with roughly **3,500–4,000 species** in ~10–20 genera (POWO estimates). Members are predominantly herbaceous or woody vines and shrubs characterized by **alternate leaves** with **sheathing petiole bases**, **small, inconspicuous flowers** arranged in **spikes or racemes**, and **drupaceous fruits**. The family includes many important spice crops, medicinal plants, and traditional medicines.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p16-18-v2
 keywords: [optimization, Newton-Raphson, EM algorithm, gradient descent, L-BFGS, proximal gradient, coordinate descent, variational inference, Laplace approximation, INLA, convex optimization, stochastic gradient]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/16_COMPUTATIONAL_STATISTICS/CH064_COMPUTATIONAL_OPTIMIZATION_INFERENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Computational Optimization and Inference — EM, Gradient Methods, Proximal Algorithms, Variational and Approximate Bayesian Inference
 

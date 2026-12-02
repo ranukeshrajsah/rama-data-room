@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_interactions/plant_competition.md
 ---
 
 **Plant competition** is the interaction in which plants vie for shared limited resources — light, water, nutrients, and space — reducing each other's growth, reproduction, or survival. Competition is one of the most fundamental and widespread interactions in plant communities, shaping community structure, species distributions, and ecosystem function. It is a key mechanism in community assembly, succession, and the maintenance of biodiversity (see `plant_coexistence.md`, `community_assembly.md`, `facilitation_and_nurse_plants.md`).

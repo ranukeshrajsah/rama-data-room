@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/simple_pit.md
 ---
 
 A **simple pit** is a pit in a cell wall without a thickened border — the pit opening is simply a thin region in the cell wall. Simple pits are common in parenchyma cells and some xylem cells, and allow lateral movement of water or solutes between adjacent cells.

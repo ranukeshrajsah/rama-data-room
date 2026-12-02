@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [veterinary epidemiology, disease surveillance, herd health, biosecurity, antimicrobial stewardship, One Health, zoonotic risk, veterinary public health, outbreak investigation, disease modeling]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/19_VETERINARY_MICROBIOLOGY/CH098_veterinary_epidemiology_surveillance_and_one_health.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Veterinary Epidemiology, Surveillance, and One Health

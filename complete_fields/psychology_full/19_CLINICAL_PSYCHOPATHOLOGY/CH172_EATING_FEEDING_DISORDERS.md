@@ -1,13 +1,17 @@
 ---
+title: "Eating and Feeding Disorders: Clinical Science and Care"
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH172_EATING_FEEDING_DISORDERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: PSY-19-172
-title: Eating and Feeding Disorders: Clinical Science and Care
 version: 0.1
 status: DRAFT
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: psych-agent-172
-keywords: [eating-disorders, anorexia-nervosa, bulimia-nervosa, body-image, treatment]
-evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+keywords: "[eating-disorders, anorexia-nervosa, bulimia-nervosa, body-image, treatment]"
+evidence_labels: "[ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]"
 ---
 
 # Eating and Feeding Disorders: Clinical Science and Care

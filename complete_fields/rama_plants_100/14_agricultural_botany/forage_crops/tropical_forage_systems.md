@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/forage_crops/tropical_forage_systems.md
 ---
 
 **Tropical forage systems** are livestock production systems in tropical and subtropical regions, based on tropical grasses, legumes, and fodder trees. They support the majority of the world's ruminant livestock in tropical regions.

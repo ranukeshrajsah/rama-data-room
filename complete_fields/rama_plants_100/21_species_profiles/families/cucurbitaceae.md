@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/cucurbitaceae.md
 ---
 
 **Cucurbitaceae** (the cucumber family) is a large pantropical family with roughly **1,000–1,100 species** in ~95–100 genera (POWO estimates). Members are predominantly herbaceous vines (rarely shrubs or trees) characterized by **tendrils**, **alternate leaves** (often lobed or palmately veined), **unisexual flowers** (separate male and female flowers), and **pepo fruits** (hard-rinded, fleshy fruits). The family includes many important food crops, ornamental plants, and medicinal plants.

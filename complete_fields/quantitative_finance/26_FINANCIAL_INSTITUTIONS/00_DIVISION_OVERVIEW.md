@@ -1,3 +1,10 @@
+---
+title: "Division 26: Financial Institutions and Corporate Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 26: Financial Institutions and Corporate Finance
 
 ## Overview

@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [db-02-relational-model, db-14-warehousing, dsci-07-pipelines]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/24_DATA_SCIENCE/06_data_modeling.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Data Modeling for Analytics

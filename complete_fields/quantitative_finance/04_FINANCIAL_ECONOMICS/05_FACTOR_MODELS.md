@@ -1,3 +1,10 @@
+---
+title: "Factor Models of Asset Pricing: APT, ICAPM, and Intertemporal Extensions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/05_FACTOR_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Factor Models of Asset Pricing: APT, ICAPM, and Intertemporal Extensions
 
 ## 1. From Single-Factor to Multi-Factor Pricing

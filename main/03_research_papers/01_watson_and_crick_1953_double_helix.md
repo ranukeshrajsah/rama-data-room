@@ -1,3 +1,11 @@
+---
+title: 01 watson and crick 1953 double helix
+corpus_id: main
+corpus_path: main/03_research_papers/01_watson_and_crick_1953_double_helix.md
+document_type: document
+last_reviewed: 2026-11-30
+watson_and_crick_1953: "\"MOLECULAR STRUCTURE OF NUCLEIC ACIDS —"
+---
 ================================================================================
 WATSON AND CRICK (1953): "MOLECULAR STRUCTURE OF NUCLEIC ACIDS —
 A STRUCTURE FOR DEOXYRIBOSE NUCLEIC ACID"

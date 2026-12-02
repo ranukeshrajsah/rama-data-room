@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: savanna, rainforest, desert, mountain, wetland and coastal ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/africa/africa_regional_zoology.md
 ---
 
 Africa contains some of the most diverse and distinctive animal communities on Earth. Its fauna includes iconic savanna mammals, rainforest primates, desert specialists, mountain endemics, wetland birds and rich marine systems. African zoogeography reflects ancient Gondwanan history, Cenozoic mammalian radiations, Pleistocene climate cycles, human evolution and modern human impacts. Conservation in Africa must address biodiversity loss, poverty, land-use change, poaching, invasive species, disease and climate change within diverse national and local contexts.

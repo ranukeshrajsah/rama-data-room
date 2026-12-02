@@ -1,3 +1,10 @@
+---
+title: "Formula Archive — QRA/Consequence Modeling, LCA/TEA/Sustainability Metrics, Hydrogen Storage, and Power-System/Battery Equations"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_c.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Formula Archive — QRA/Consequence Modeling, LCA/TEA/Sustainability Metrics, Hydrogen Storage, and Power-System/Battery Equations
 - Archive: 06_FORMULA_AND_EQUATION_ARCHIVE
 - File: formulas_advanced_c.md

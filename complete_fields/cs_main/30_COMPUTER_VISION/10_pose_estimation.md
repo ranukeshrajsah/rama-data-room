@@ -14,6 +14,10 @@ sources: [Cao et al. 2017 OpenPose, Sun et al. 2019 HRNet, Xu et al. 2022 ViTPos
 evidence_class: widely_accepted_practice
 related: [cv-04, cv-12, cv-14]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/10_pose_estimation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Pose Estimation and Human Body Understanding

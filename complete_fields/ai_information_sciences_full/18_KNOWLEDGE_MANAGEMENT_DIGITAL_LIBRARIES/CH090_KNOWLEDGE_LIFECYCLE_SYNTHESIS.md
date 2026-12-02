@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [knowledge lifecycle, knowledge creation, knowledge capture, knowledge validation, knowledge reuse, knowledge obsolescence, knowledge retirement, organizational learning, knowledge governance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/18_KNOWLEDGE_MANAGEMENT_DIGITAL_LIBRARIES/CH090_KNOWLEDGE_LIFECYCLE_SYNTHESIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Knowledge Lifecycle: Creation, Use, Preservation, and Retirement

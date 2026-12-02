@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-05", "se-11-09", "se-11-10"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/08_design_principles_and_patterns.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Design Principles and Design Patterns

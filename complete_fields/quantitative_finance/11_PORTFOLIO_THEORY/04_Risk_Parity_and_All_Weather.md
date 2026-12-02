@@ -1,3 +1,10 @@
+---
+title: "04 — Risk Parity and All-Weather Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/04_Risk_Parity_and_All_Weather.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04 — Risk Parity and All-Weather Strategies
 
 ## 4.1 The Risk Parity Principle

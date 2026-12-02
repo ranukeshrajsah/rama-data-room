@@ -14,6 +14,10 @@ sources: [Thrun Probabilistic Robotics, Siciliano & Khatib Handbook of Robotics,
 evidence_class: widely_accepted_practice
 related: [rob-07, rob-08, rob-09, rob-11]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/10_autonomous_navigation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Autonomous Navigation: From Mobile Robots to Self-Driving Vehicles

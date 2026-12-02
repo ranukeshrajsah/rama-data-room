@@ -1,3 +1,10 @@
+---
+title: "Hedging and Greeks: Risk Management for Derivative Portfolios"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/19_HEDGING_GREEKS_GAMMA_SCALPING_DISCRETE_HEDGING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Hedging and Greeks: Risk Management for Derivative Portfolios
 
 ## 19.1 The Greeks: Sensitivities to Risk Factors

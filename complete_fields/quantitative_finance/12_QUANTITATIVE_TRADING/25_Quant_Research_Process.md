@@ -1,3 +1,10 @@
+---
+title: "25 — Quantitative Research Process and Strategy Development"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/25_Quant_Research_Process.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 25 — Quantitative Research Process and Strategy Development
 
 ## 25.1 The Research Workflow

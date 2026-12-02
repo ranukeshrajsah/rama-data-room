@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gloss
 keywords: [timeline, history of evolutionary thought, deep time, major transitions, Darwin, modern synthesis, genomics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/25_GLOSSARY_AND_TERMINOLOGY/EVOLUTIONARY_TIMELINE.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Timeline — History of Evolutionary Thought and History of Life

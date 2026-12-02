@@ -1,3 +1,24 @@
+---
+title: "PHYSICS DOMAIN 23 — NUCLEAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/installments/PHYS-D23-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D23
+department: "V — Quantum and Fundamental Physics"
+domain_number: 23
+domain_title: Nuclear Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "(updated in continuity record at end of file)"
+completion_status: "IN PROGRESS — Installment 4 of 10 planned (see continuity record)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics (Hilbert space, angular momentum algebra, perturbation theory), linear algebra (eigenvalue problems, sparse matrices), basic group theory; Parts 1–3 of this treatise"
+related_domains: "PHYS-D03, PHYS-D18, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D26, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D45"
+---
 # PHYSICS DOMAIN 23 — NUCLEAR PHYSICS
 
 ```

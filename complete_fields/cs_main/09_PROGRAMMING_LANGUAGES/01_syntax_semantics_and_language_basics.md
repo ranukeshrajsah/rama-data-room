@@ -18,6 +18,10 @@ sources:
 evidence_class: officially_specified
 related: [pl-type-systems, pl-design-principles, comp-compiler-architecture]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/01_syntax_semantics_and_language_basics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Programming Languages: Syntax, Semantics, and the Meaning of Programs

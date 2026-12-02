@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-179
 keywords: [consciousness, theories-of-consciousness, neural-correlates, global-workspace, integrated-information, higher-order]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH179_THEORIES_CONSCIOUSNESS_NEUROSCIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Theories of Consciousness and Neural Correlates

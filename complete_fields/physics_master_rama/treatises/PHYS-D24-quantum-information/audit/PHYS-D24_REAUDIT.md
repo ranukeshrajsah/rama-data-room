@@ -1,3 +1,12 @@
+---
+title: "PHYS-D24 — QUANTUM INFORMATION PHYSICS — ERRATA RE-AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/audit/PHYS-D24_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** verify disposition of every item in `installments/PHYS-D24-ERRATA-01.md` (audit ERRATA items 1–7) against `audit/PHYS-D24_AUDIT.md`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` (errata-round section), `plan/BIBLIOGRAPHY.md` entries 160–171, and affected installment sections."
+standard: "`standards/AUDIT_PROMPT.md` + `STANDARDS_ADDENDUM.md` S4 (dated corrections; audited prose not silently edited)."
+---
 # PHYS-D24 — QUANTUM INFORMATION PHYSICS — ERRATA RE-AUDIT
 
 **Date:** 2026-11-24 · **Scope:** verify disposition of every item in `installments/PHYS-D24-ERRATA-01.md` (audit ERRATA items 1–7) against `audit/PHYS-D24_AUDIT.md`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` (errata-round section), `plan/BIBLIOGRAPHY.md` entries 160–171, and affected installment sections.

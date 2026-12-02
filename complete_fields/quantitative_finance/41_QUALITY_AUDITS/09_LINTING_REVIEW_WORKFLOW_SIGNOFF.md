@@ -1,3 +1,11 @@
+---
+title: "Automated Linting, Review Workflow, and Sign-Off Criteria"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/09_LINTING_REVIEW_WORKFLOW_SIGNOFF.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** automated quality checks and human review process · **Applies to:** all divisions"
+---
 # Automated Linting, Review Workflow, and Sign-Off Criteria
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** automated quality checks and human review process · **Applies to:** all divisions

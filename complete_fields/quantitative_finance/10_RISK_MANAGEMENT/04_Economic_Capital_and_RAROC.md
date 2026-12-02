@@ -1,3 +1,10 @@
+---
+title: "04 — Economic Capital, RAROC, and Capital Allocation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/04_Economic_Capital_and_RAROC.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04 — Economic Capital, RAROC, and Capital Allocation
 
 ## 4.1 Economic Capital vs. Regulatory Capital

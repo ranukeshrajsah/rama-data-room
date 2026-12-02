@@ -1,3 +1,10 @@
+---
+title: Jane austen
+corpus_id: figures
+corpus_path: figures/jane_austen.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JANE AUSTEN
           A Comprehensive Literary Biography

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-211
 keywords: [intelligence, achievement, lifespan, education, occupational-outcomes]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/13_INTELLIGENCE_CREATIVITY/CH211_INTELLIGENCE_ACHIEVEMENT_LIFESPAN_OUTCOMES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Intelligence, Achievement, and Lifespan Outcomes

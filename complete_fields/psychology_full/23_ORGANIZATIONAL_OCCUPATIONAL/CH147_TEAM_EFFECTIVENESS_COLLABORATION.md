@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-147
 keywords: [team-effectiveness, collaboration, teamwork, psychological-safety, team-cohesion, virtual-teams, interprofessional-teams, group-performance]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH147_TEAM_EFFECTIVENESS_COLLABORATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Team Effectiveness and Collaborative Work

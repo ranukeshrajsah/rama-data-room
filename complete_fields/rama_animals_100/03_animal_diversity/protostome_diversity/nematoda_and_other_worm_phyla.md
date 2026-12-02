@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/nematoda_and_other_worm_phyla.md
 ---
 
 Several animal phyla consist of worms — elongated, soft-bodied, often legless animals that occupy diverse habitats and ecological roles. The most important worm phyla are Nematoda (roundworms), Platyhelminthes (flatworms), and several smaller phyla including Rotifera, Nemertea, and Acoelomorpha. Together they represent a substantial fraction of animal diversity and include both free-living organisms and important parasites.

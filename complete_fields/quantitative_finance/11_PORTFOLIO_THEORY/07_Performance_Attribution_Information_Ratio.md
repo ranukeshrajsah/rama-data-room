@@ -1,3 +1,10 @@
+---
+title: "07 — Performance Attribution and the Information Ratio"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/07_Performance_Attribution_Information_Ratio.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07 — Performance Attribution and the Information Ratio
 
 ## 7.1 The Need for Attribution

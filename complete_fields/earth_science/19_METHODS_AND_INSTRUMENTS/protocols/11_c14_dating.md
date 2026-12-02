@@ -3,6 +3,10 @@ title: "Protocol: Radiocarbon (\u00b9\u2074C) Dating"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: c14_dating
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/11_c14_dating.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Radiocarbon (¹⁴C) Dating

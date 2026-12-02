@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [SETI, radio astronomy, optical SETI, Breakthrough Listen, Allen Telescope Array, technosignatures, Drake equation]
 evidence_labels: [OBSERVATIONALLY INFERRED, SPECULATIVE, UNKNOWN]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/477_search_extraterrestrial_intelligence.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Search for Extraterrestrial Intelligence

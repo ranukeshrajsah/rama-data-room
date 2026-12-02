@@ -13,6 +13,10 @@ sources: ["npm documentation", "PEP 503/517/518/621 (Python packaging)", "Cargo 
 evidence_class: widely_accepted_practice
 related: [se-db-001, se-004, se-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-002_package_management.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Package Management and Dependency Ecosystems

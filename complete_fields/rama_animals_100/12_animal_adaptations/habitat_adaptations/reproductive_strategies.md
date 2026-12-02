@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: MacArthur & Wilson 1967; Pianka 1970; Stearns 1992; Charnov 1993
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/reproductive_strategies.md
+document_type: document
 ---
 
 Reproductive strategies describe how animals allocate resources to reproduction — the trade-offs between number, size, timing, and parental care of offspring. Life-history theory predicts optimal strategies balancing survival, reproduction, and growth under different conditions. This document examines reproductive strategies in depth.

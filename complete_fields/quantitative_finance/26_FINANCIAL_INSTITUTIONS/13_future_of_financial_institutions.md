@@ -1,3 +1,10 @@
+---
+title: "13. The Future of Financial Institutions: Digital Money, CBDCs, and the Disintermediated System"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/13_future_of_financial_institutions.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13. The Future of Financial Institutions: Digital Money, CBDCs, and the Disintermediated System
 
 ## 13.1 Introduction

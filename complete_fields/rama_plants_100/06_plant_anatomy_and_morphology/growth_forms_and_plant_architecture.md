@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/growth_forms_and_plant_architecture.md
 ---
 
 **Growth form** (or life form) describes the overall architecture and habit of a plant — its size, shape, woodiness, and mode of growth. Growth forms reflect evolutionary adaptations to environment and are fundamental to plant ecology.

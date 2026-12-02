@@ -13,6 +13,10 @@ sources: ["Woodcock et al. — industrial formal methods", "Bloom et al. — for
 evidence_class: empirically_measured
 related: [fm-003, fm-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/13_formal_methods_practice.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Formal Methods in Practice

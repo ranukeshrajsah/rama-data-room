@@ -1,3 +1,10 @@
+---
+title: 03. Limit Order Book Dynamics and Models
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/03_Limit_Order_Book_Dynamics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03. Limit Order Book Dynamics and Models
 
 ## 3.1 The Limit Order Book as a Stochastic System

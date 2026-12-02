@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-transients
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/25_TRANSIENT_ASTRONOMY/pulsar_astronomy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Pulsar Astronomy

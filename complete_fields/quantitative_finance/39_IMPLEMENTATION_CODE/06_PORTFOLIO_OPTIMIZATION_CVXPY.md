@@ -1,3 +1,11 @@
+---
+title: Portfolio Optimization with CVXPY
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/06_PORTFOLIO_OPTIMIZATION_CVXPY.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `cvxpy`, `numpy`, `pandas`, `scipy`"
+---
 # Portfolio Optimization with CVXPY
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `cvxpy`, `numpy`, `pandas`, `scipy`

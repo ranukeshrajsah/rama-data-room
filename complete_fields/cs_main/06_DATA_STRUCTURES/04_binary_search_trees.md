@@ -13,6 +13,10 @@ sources: [Cormen et al. ch. 12; Sedgewick]
 evidence_class: mathematically_proven
 related: [ds.balanced_trees, ds.b_trees, ds.heaps]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/04_binary_search_trees.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Binary Search Trees

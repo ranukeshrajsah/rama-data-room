@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_molecular_biology.md
 ---
 
 Plant molecular biology is the study of plant life at the molecular level — DNA, RNA, proteins, and their interactions that produce structure, function, and regulation. It is the most fundamental level of plant biology: every physiological process (photosynthesis, respiration, transport) is ultimately molecular, every developmental decision is gene-regulated, and every evolutionary change begins as molecular variation. This document covers the core concepts; specific topics are treated in dedicated files throughout the corpus (see `calvin_cycle.md`, `photosynthetic_electron_transport.md`, `cell_wall_biosynthesis.md`, `plant_developmental_biology.md`).

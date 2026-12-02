@@ -1,3 +1,11 @@
+---
+title: "22.10 — Commodity Trading Strategies and Structured Products"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/10_trading_strategies_structured_products.md
+document_type: document
+last_reviewed: 2026-11-30
+mechanism: "Producer sells futures at $F$, receives spot $S_T$ at"
+---
 # 22.10 — Commodity Trading Strategies and Structured Products
 
 ## 1. The Commodity Trading Landscape

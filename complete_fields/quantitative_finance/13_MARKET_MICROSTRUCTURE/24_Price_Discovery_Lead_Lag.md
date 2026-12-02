@@ -1,3 +1,10 @@
+---
+title: 24. Price Discovery and Lead-Lag Across Markets
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/24_Price_Discovery_Lead_Lag.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 24. Price Discovery and Lead-Lag Across Markets
 
 ## 24.1 The Price Discovery Question

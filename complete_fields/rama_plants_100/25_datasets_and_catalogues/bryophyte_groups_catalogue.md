@@ -9,6 +9,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: POWO; bryophyte monographs; Shaw et al. 2019; synonymized moss inventories
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/bryophyte_groups_catalogue.md
 ---
 
 # Bryophyte Groups Catalogue

@@ -1,3 +1,10 @@
+---
+title: "12 — Systemic Risk and Macroprudential Risk Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/12_Systemic_Macroprudential_Risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12 — Systemic Risk and Macroprudential Risk Management
 
 ## 12.1 Systemic Risk: Definition and Measurement

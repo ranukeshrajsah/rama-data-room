@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Raven et al. 2013; Graham et al. 2006 (Plant Development); Steeves & Sussex 1989
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/meristems/vascular_and_cork_cambium.md
 ---
 
 **Cambium** is a lateral meristem — a cylinder of dividing cells that produces secondary growth, increasing plant girth. There are two types: the **vascular cambium**, which produces secondary xylem and phloem, and the **cork cambium** (phellogen), which produces the periderm (cork and phelloderm) that replaces the epidermis in woody stems and roots. Together they are responsible for the thickening of trees and shrubs.

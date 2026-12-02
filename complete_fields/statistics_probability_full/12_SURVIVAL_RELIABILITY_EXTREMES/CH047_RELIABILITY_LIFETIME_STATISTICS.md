@@ -1,13 +1,17 @@
 ---
+title: "Reliability and Lifetime Statistics I: Failure-Time Distributions, System Reliability, and Life Testing"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/12_SURVIVAL_RELIABILITY_EXTREMES/CH047_RELIABILITY_LIFETIME_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-12-047
-title: Reliability and Lifetime Statistics I: Failure-Time Distributions, System Reliability, and Life Testing
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p12b
-keywords: [reliability, failure-time distribution, hazard rate, bathtub curve, system reliability, series-parallel, k-out-of-n, redundancy, reliability block diagram, accelerated life testing, degradation model, renewal theory, availability, reliability growth, warranty analysis]
-evidence_labels: [ESTABLISHED, EMERGING]
+keywords: "[reliability, failure-time distribution, hazard rate, bathtub curve, system reliability, series-parallel, k-out-of-n, redundancy, reliability block diagram, accelerated life testing, degradation model, renewal theory, availability, reliability growth, warranty analysis]"
+evidence_labels: "[ESTABLISHED, EMERGING]"
 ---
 
 # Reliability and Lifetime Statistics I: Failure-Time Distributions, System Reliability, and Life Testing

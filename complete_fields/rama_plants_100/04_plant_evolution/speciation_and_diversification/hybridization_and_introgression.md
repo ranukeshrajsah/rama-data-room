@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/hybridization_and_introgression.md
 ---
 
 **Hybridization** — interbreeding between different species or populations — and **introgression** — the transfer of genes between species through hybridization and backcrossing — are major forces in plant evolution. They can create new species, transfer adaptive traits, and blur species boundaries. This document explains how hybridization and introgression shape plant evolution.

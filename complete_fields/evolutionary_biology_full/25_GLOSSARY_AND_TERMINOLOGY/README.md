@@ -1,3 +1,10 @@
+---
+title: 25 Glossary And Terminology
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/25_GLOSSARY_AND_TERMINOLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 25 Glossary And Terminology
 
 Glossary of evolutionary biology terminology, acronyms/notation, and evolutionary timeline.

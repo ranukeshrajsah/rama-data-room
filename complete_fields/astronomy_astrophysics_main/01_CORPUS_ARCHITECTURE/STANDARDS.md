@@ -1,3 +1,10 @@
+---
+title: "ASTRONOMY AND ASTROPHYSICS MASTER CORPUS — SHARED STANDARDS"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/01_CORPUS_ARCHITECTURE/STANDARDS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # ASTRONOMY AND ASTROPHYSICS MASTER CORPUS — SHARED STANDARDS
 
 Version: 1.0

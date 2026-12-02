@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["WHATWG HTML Living Standard", "W3C HTML5 Recommendation", "WCAG 2.2, W3C Recommendation", "MDN Web Docs, HTML reference"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/05_html.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # HTML: The HyperText Markup Language

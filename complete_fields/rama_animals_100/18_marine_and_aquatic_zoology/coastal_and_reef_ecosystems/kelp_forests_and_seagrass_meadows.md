@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/kelp_forests_and_seagrass_meadows.md
 ---
 
 Kelp forests and seagrass meadows are the two great submerged macrophyte ecosystems of the marine realm. Both are built by large photosynthetic algae or flowering plants that grow rooted to the seafloor in shallow, sunlit coastal waters, and both support rich communities of animals that depend on them for food and shelter. Despite their superficial similarity—both are underwater "forests" of primary producers—they differ fundamentally in their biology, evolution, and ecological function. This document describes the structure and ecology of kelp forests and seagrass meadows, their associated animal communities, and the threats they face.

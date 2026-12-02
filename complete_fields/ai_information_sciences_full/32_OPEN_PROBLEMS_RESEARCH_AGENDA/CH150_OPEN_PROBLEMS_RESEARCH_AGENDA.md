@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [open problems, research agenda, grand challenges, AI safety, reasoning, memory, evaluation, future research]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/32_OPEN_PROBLEMS_RESEARCH_AGENDA/CH150_OPEN_PROBLEMS_RESEARCH_AGENDA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Open Problems and Research Agenda — Frontier Questions Across AIIS

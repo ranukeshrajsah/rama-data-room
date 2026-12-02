@@ -1,3 +1,10 @@
+---
+title: Kofi Annan
+corpus_id: figures
+corpus_path: figures/kofi_annan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Kofi Annan
 
 ## Early Life and Career

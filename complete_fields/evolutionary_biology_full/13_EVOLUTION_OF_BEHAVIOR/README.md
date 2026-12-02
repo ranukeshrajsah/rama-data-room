@@ -1,3 +1,10 @@
+---
+title: 13 Evolution Of Behavior
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/13_EVOLUTION_OF_BEHAVIOR/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 13 Evolution Of Behavior
 
 Part XII — Behavioral evolution, social behavior and cooperation, communication and signaling, cognition and intelligence.

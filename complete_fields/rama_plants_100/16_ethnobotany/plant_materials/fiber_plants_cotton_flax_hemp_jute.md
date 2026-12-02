@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/plant_materials/fiber_plants_cotton_flax_hemp_jute.md
 ---
 
 **Fiber plants** are plants cultivated or harvested for their fibrous tissues, used to make textiles, cordage, paper, and other products. Plant fibers are categorized as **bast fibers** (from stems), **leaf fibers** (from leaves), **seed fibers** (from seeds), and **fruit fibers** (from fruits). This document covers major fiber plants and their uses.

@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_longevity.md
 ---
 
 Invertebrate lifespans vary enormously, from days (some insects) to centuries (some clams, sponges, and other marine invertebrates). Understanding longevity requires examining life-history theory, the relationship between lifespan and body size, and the mechanisms of aging.

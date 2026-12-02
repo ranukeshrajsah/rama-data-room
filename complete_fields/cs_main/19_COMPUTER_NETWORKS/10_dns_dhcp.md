@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 1034, Domain Names — Concepts and Facilities", "RFC 1035, Domain Names — Implementation and Specification", "RFC 2181, Clarifications to the DNS Specification", "RFC 4033/4034/4035, DNS Security Extensions (DNSSEC)", "RFC 2131, Dynamic Host Configuration Protocol", "RFC 8415, DHCP for IPv6"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/10_dns_dhcp.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # DNS and DHCP

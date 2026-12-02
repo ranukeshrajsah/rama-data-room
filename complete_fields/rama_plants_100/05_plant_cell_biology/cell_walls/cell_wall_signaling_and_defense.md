@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_walls/cell_wall_signaling_and_defense.md
 ---
 
 The plant cell wall is not merely a passive barrier but an active signaling interface. **Cell-wall integrity (CWI) signaling** monitors wall status and triggers compensatory responses when walls are damaged or altered, while **wall-based defense** deploys physical barriers, chemical weapons, and enzyme cascades against pathogens and herbivores. The wall is simultaneously a structure, a sensor, and a weapon.

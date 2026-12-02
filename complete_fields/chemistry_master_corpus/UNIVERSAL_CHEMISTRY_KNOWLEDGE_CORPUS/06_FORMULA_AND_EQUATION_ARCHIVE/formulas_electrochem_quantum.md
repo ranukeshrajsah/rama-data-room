@@ -1,3 +1,10 @@
+---
+title: "Formula Archive — Electrochemistry and Quantum Mechanics"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/06_FORMULA_AND_EQUATION_ARCHIVE/formulas_electrochem_quantum.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Formula Archive — Electrochemistry and Quantum Mechanics
 - Archive: 06_FORMULA_AND_EQUATION_ARCHIVE
 - File: formulas_electrochem_quantum.md

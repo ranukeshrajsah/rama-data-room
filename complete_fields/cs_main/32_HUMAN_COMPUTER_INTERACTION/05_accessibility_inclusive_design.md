@@ -14,6 +14,10 @@ sources: [WCAG 2.1/2.2, W3C WAI guidelines, Shneiderman Designing the User Inter
 evidence_class: officially_specified
 related: [hci-01, hci-03, hci-04]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/05_accessibility_inclusive_design.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Accessibility and Inclusive Design

@@ -1,3 +1,10 @@
+---
+title: Li bai
+corpus_id: figures
+corpus_path: figures/li_bai.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     LI BAI
         A Comprehensive Biographical and Literary Study

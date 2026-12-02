@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/gesneriaceae.md
 ---
 
 **Gesneriaceae** (the gloxinia family) is a large pantropical family with roughly **3,000–3,500 species** in ~150–160 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **opposite leaves**, **bilabiate flowers** (two-lipped corollas), **zygomorphic flowers** (bilaterally symmetric), and often **fleshy fruits** (berries or capsules). The family includes many important ornamental plants and medicinal plants.

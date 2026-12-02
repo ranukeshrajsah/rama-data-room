@@ -1,3 +1,10 @@
+---
+title: Maria Theresa
+corpus_id: figures
+corpus_path: figures/maria_theresa.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Maria Theresa
 
 Maria Theresa (1717–1780) was the ruler of the Habsburg monarchy from 1740 to 1780, one of the most capable female sovereigns in European history. She inherited the Austrian lands, Hungary, and Bohemia from her father Charles VI and ruled over a vast and diverse empire during a period of war, reform, and intellectual change.

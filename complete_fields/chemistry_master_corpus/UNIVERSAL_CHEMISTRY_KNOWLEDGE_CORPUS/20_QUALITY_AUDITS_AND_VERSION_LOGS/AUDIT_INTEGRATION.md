@@ -1,3 +1,10 @@
+---
+title: "AUDIT — Integration Verification (Universal Chemistry Knowledge Corpus)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/20_QUALITY_AUDITS_AND_VERSION_LOGS/AUDIT_INTEGRATION.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # AUDIT — Integration Verification (Universal Chemistry Knowledge Corpus)
 
 - Date: 2026-11-24

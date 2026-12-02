@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [viral evolution, quasispecies, mutation, recombination, reassortment, antigenic drift, antigenic shift, host switching, zoonosis, emergence, pathogenesis, virulence, immune evasion, latency, oncogenesis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/CH036_viral_genetics_evolution_emergence_and_pathogenesis.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Viral Genetics, Evolution, Emergence, and Pathogenesis

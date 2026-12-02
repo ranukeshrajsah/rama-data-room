@@ -1,3 +1,11 @@
+---
+title: "PHYS-D14 CLASSICAL OPTICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D14-classical-optics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified real works; DOIs/ISBNs included where stable. Items marked *(boundary)* belong primarily to neighboring domains and are cited only at interface points."
+---
 # PHYS-D14 CLASSICAL OPTICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified real works; DOIs/ISBNs included where stable. Items marked *(boundary)* belong primarily to neighboring domains and are cited only at interface points.

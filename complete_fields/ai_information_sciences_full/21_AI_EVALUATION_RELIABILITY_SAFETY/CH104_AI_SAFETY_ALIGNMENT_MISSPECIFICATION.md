@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [AI reliability, fault tolerance, failure analysis, graceful degradation, monitoring, AI safety, alignment, reward hacking, misspecification, specification gaming, unintended behavior, control]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/21_AI_EVALUATION_RELIABILITY_SAFETY/CH104_AI_SAFETY_ALIGNMENT_MISSPECIFICATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI Reliability Engineering and AI Safety — Failure Modes, Alignment, and Misspecification

@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["RFC 791, Internet Protocol (IPv4)", "RFC 1518/1519, Classless Inter-Domain Routing", "RFC 4632, Classless Inter-domain Routing (CIDR): The Internet Address Assignment and Aggregation Plan", "RFC 1918, Address Allocation for Private Internets", "RFC 3022, Traditional IP Network Address Translator (Traditional NAT)"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/05_ipv4_addressing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # IPv4 Addressing

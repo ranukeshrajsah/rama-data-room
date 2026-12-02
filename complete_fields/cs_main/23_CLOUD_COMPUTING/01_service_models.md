@@ -18,6 +18,10 @@ evidence_class: officially_specified
 related: [cl-02-serverless, cl-04-kubernetes, cl-07-security]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/23_CLOUD_COMPUTING/01_service_models.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cloud Service Models: IaaS, PaaS, SaaS, and FaaS

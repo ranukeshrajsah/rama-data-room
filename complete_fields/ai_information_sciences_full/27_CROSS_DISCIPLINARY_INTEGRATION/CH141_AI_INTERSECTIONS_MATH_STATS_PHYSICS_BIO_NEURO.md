@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [cross-disciplinary, AI mathematics, statistics, physics, biology, neuroscience, computational neuroscience, quantum machine learning, statistical learning theory]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/27_CROSS_DISCIPLINARY_INTEGRATION/CH141_AI_INTERSECTIONS_MATH_STATS_PHYSICS_BIO_NEURO.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI Intersections with Mathematics, Statistics, Physics, Biology and Neuroscience

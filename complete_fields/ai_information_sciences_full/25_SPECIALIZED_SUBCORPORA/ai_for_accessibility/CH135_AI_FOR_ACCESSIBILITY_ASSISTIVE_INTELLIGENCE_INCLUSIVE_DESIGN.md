@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [AI for accessibility, assistive technology, disability, screen readers, computer vision aids, AAC, sign language AI, inclusive design, universal design]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/ai_for_accessibility/CH135_AI_FOR_ACCESSIBILITY_ASSISTIVE_INTELLIGENCE_INCLUSIVE_DESIGN.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Accessibility — Assistive Intelligence, Inclusive Design and Disability-Centered AI

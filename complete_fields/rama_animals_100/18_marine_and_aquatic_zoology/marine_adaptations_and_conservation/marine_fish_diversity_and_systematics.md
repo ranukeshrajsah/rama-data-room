@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_fish_diversity_and_systematics.md
 ---
 
 Fish are the most diverse group of vertebrates, with over 34,000 described species and many more undescribed. They occupy every aquatic habitat on Earth, from freshwater streams to the deep sea, and they play critical roles in aquatic ecosystems as predators, prey, and ecosystem engineers. Marine fish are particularly diverse, with over 15,000 described species in marine environments. This document describes the diversity of marine fish, their classification, adaptations, and ecological roles.

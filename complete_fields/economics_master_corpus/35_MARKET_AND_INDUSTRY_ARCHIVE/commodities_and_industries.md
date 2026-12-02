@@ -1,3 +1,11 @@
+---
+title: "Market & Industry Archive — Commodities & Industries"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/commodities_and_industries.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Reference archive covering major commodity and industry markets, their structures, key drivers, and economic characteristics. Complements the treatise library; meant as a factual sectoral reference."
+---
 # Market & Industry Archive — Commodities & Industries
 
 **Purpose:** Reference archive covering major commodity and industry markets, their structures, key drivers, and economic characteristics. Complements the treatise library; meant as a factual sectoral reference.

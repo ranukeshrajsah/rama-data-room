@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/polygonaceae.md
 ---
 
 **Polygonaceae** (the buckwheat family) is a moderate-size cosmopolitan family with roughly **1,100–1,300 species** in ~50–60 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **alternate leaves** with **stipules** (often forming an **ocrea** — a sheath around the stem), **small, inconspicuous flowers** arranged in **spikes or racemes**, and **achenes** or **nuts** as fruits. The family includes many important food crops, medicinal plants, and ornamental plants.

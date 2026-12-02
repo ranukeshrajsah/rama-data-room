@@ -1,3 +1,12 @@
+---
+title: "25. Regulatory Landscape: MiFID, Reg NMS, and Market Design"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/25_Regulation_Market_Design.md
+document_type: document
+last_reviewed: 2026-11-30
+pro_fragmentation: "competition lowers costs, innovation, specialized venues."
+anti_fragmentation: "complexity, arms race, regulatory arbitrage, systemic risk."
+---
 # 25. Regulatory Landscape: MiFID, Reg NMS, and Market Design
 
 ## 25.1 U.S. Equity Regulation

@@ -1,3 +1,10 @@
+---
+title: Frederick douglass
+corpus_id: figures
+corpus_path: figures/frederick_douglass.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               FREDERICK DOUGLASS, 1818–1895 CE
      A TREATISE ON THE LIFE, ABOLITION, AND ENDURING

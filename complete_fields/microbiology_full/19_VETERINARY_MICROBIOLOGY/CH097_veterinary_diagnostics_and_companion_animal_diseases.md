@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [veterinary diagnostics, companion animals, canine infectious diseases, feline infectious diseases, laboratory diagnosis, serology, molecular diagnostics, antimicrobial susceptibility testing, veterinary laboratory]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/19_VETERINARY_MICROBIOLOGY/CH097_veterinary_diagnostics_and_companion_animal_diseases.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Veterinary Diagnostics and Companion Animal Diseases

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/primary_metabolism/central_carbon_metabolism.md
 ---
 
 **Central carbon metabolism** encompasses the core pathways that convert carbon from CO₂ into organic compounds and then into energy and biosynthetic precursors — the Calvin cycle (photosynthesis), glycolysis, the TCA cycle, the pentose phosphate pathway, and gluconeogenesis. These pathways are interconnected and compartmentalized between cytosol, chloroplasts, mitochondria, and peroxisomes, creating a metabolic network that adapts to changing light, carbon, and energy status.

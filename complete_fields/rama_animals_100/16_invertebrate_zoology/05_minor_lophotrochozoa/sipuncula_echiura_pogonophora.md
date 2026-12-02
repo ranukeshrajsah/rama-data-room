@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/sipuncula_echiura_pogonophora.md
 ---
 
 Sipuncula (peanut worms), Echiura (spoon worms), and Pogonophora/Vestimentifera (tube worms) are marine invertebrates that were traditionally classified as separate phyla but are now often considered part of Annelida or closely related groups. They are unsegmented or weakly segmented worms with diverse feeding strategies and life histories.

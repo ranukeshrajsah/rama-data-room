@@ -9,6 +9,8 @@ geographic_scope: global — freshwater systems (lakes, rivers, wetlands, rice p
 confidence: high
 last_reviewed: 2026-11-30
 sources: Sculthorpe 1967; Cook 1996; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_aquatic_plants_catalogue.md
+document_type: document
 ---
 
 # Major Aquatic Plants Catalogue

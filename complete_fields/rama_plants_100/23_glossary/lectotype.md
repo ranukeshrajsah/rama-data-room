@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/lectotype.md
 ---
 
 A **lectotype** is a specimen selected from the original material of a species to serve as the nomenclatural type when no holotype was designated. Lectotypes are chosen to fix the application of a name — they are selected from syntypes or other original material.

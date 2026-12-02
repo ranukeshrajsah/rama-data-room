@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/bryozoa.md
 ---
 
 Bryozoa (moss animals) are colonial, sessile invertebrates that form encrusting, branching, or free-living structures on rocks, algae, shells, and other substrates. With over 6,000 described species, they are important components of marine and freshwater benthic communities and have a rich fossil record.

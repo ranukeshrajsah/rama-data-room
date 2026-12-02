@@ -1,3 +1,10 @@
+---
+title: "48 — Quantitative Strategies for Asset Allocation and Rebalancing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/28_Dynamic_Asset_Allocation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 48 — Quantitative Strategies for Asset Allocation and Rebalancing
 
 ## 48.1 Dynamic Asset Allocation

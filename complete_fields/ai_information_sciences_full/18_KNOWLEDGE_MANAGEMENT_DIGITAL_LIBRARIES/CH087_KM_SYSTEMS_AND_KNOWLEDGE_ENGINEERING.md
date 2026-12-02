@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [KM systems, knowledge base, expert system, lessons learned, communities of practice platforms, expertise directories, knowledge engineering, knowledge acquisition, knowledge elicitation, ontology engineering]
 evidence_labels: [ESTABLISHED, HISTORICAL, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/18_KNOWLEDGE_MANAGEMENT_DIGITAL_LIBRARIES/CH087_KM_SYSTEMS_AND_KNOWLEDGE_ENGINEERING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Knowledge Management Systems and Knowledge Engineering

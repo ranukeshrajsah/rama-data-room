@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/poaceae.md
 ---
 
 **Poaceae** (the grass family; synonym *Gramineae*) is one of the most economically important and ecologically dominant plant families, with roughly **12,000–12,500 species** in ~700–800 genera (POWO estimates). Grasses are herbaceous monocots characterized by **hollow culms** (stems), **linear leaves** with parallel venation and a **ligule** at the leaf base, and **spikelet inflorescences** subtended by **glumes**. The family dominates grasslands, savannas, and many agricultural systems worldwide.

@@ -1,3 +1,12 @@
+---
+title: "Dataset-to-Division Mapping & Concept Co-occurrence Matrix"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/04_DATASET_DIVISION_MAPPING_AND_CONCEPT_MATRIX.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Two complementary graph layers: (1) the bipartite dataset↔division mapping graph; (2) the concept co-occurrence matrix across corpus divisions."
+---
 # Dataset-to-Division Mapping & Concept Co-occurrence Matrix
 
 **Status:** Deep (first pass)

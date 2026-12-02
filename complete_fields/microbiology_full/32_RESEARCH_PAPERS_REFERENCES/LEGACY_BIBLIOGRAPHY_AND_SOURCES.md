@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: corpus-orchestrator
 keywords: [bibliography, references, databases, standards, microbiology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/32_RESEARCH_PAPERS_REFERENCES/LEGACY_BIBLIOGRAPHY_AND_SOURCES.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bibliography and Source Archive

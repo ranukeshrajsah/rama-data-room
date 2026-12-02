@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_circadian_review.md
 ---
 
 The circadian clock is an endogenous timekeeping mechanism that allows plants to anticipate and respond to daily environmental cycles, particularly light and temperature. The clock is a biological oscillator with a period of approximately 24 hours, and it regulates a wide range of physiological and developmental processes, including photosynthesis, stomatal conductance, hormone signaling, flowering time, and stress responses. This review synthesizes the molecular mechanisms of the plant circadian clock, its evolutionary history, and its ecological and agricultural significance.

@@ -1,3 +1,24 @@
+---
+title: "PHYSICS DOMAIN 18 — ATOMIC PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/installments/PHYS-D18-Inst-07.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D18
+department: "IV — Modern Physics and Relativity"
+domain_number: 18
+domain_title: Atomic Physics
+version: 1.0
+installment: "07 of 10 planned (see plan/TOC_AND_ALLOCATION.md)"
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise cumulative)"
+actual_word_count: "see SESSION CONTINUITY RECORD (wc -w)"
+completion_status: "IN PROGRESS — Installment 7 (Parts 8–9)"
+academic_level: "Postgraduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–7 of this treatise; radiative-transfer and plasma"
+---
 # PHYSICS DOMAIN 18 — ATOMIC PHYSICS
 
 ```

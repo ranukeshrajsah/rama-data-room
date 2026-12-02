@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/conventional_breeding.md
 ---
 
 **Conventional plant breeding** is the improvement of crops through controlled crossing, selection, and evaluation of progeny. It is the oldest and most widely used method of crop improvement, responsible for most of the yield gains of the past century.

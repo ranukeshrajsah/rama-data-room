@@ -1,3 +1,10 @@
+---
+title: PHYS-D19-molecular-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D19-molecular-physics
 
 PHYS-D19-molecular-physics — part of the Rama platform.

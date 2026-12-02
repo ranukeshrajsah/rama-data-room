@@ -14,6 +14,10 @@ sources: [Lucas & Kanade 1981, Horn & Schunck 1981, Dosovitskiy et al. 2015 Flow
 evidence_class: widely_accepted_practice
 related: [cv-01, cv-08, cv-14]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/07_motion_optical_flow.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Motion Estimation and Optical Flow

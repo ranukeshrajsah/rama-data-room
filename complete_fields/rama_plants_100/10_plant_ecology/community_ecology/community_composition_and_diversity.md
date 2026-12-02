@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/community_ecology/community_composition_and_diversity.md
 ---
 
 **Community composition** is the identity and relative abundance of species in a plant community. **Community diversity** encompasses species richness (number of species), species evenness (relative abundance distribution), and functional diversity (range of traits and ecological roles). Plant communities range from species-poor (monocultures, some grasslands) to species-rich (tropical rainforests with hundreds of tree species per hectare). Understanding community composition and diversity is fundamental to ecology, conservation, and ecosystem management (see `species_richness_and_evenness.md`, `ecological_succession.md`, `plant_coexistence.md`).

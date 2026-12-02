@@ -1,4 +1,4 @@
-\---
+---
 id: "15-01"
 title: "Processor Families Landscape: x86, Arm, RISC-V, and Emerging ISAs"
 domain: "Hardware Design"
@@ -15,7 +15,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-16", "13-04"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/01_processor_families_landscape.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Processor Families Landscape
 

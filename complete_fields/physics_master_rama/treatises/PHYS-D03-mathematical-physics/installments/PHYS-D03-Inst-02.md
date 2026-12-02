@@ -1,3 +1,31 @@
+---
+title: MATHEMATICAL PHYSICS
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/installments/PHYS-D03-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D03
+department: "I — Foundations of Physics"
+domain_number: 03
+domain_title: Mathematical Physics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "6,060 (wc -w, this installment; cumulative ~11,026)"
+completion_status: "IN PROGRESS — Installment 2 of ~30 (see continuity record)"
+academic_level: Graduate
+prerequisite_knowledge: "Advanced calculus, linear algebra, basic ODEs/PDEs, complex analysis"
+primary_subjects: "PDE theory, special functions, asymptotics, distributions, operator theory, Lie theory, differential geometry, calculus of variations, integrable systems, inverse problems"
+related_domains: "PHYS-D01, PHYS-D02, PHYS-D04, PHYS-D08, PHYS-D10, PHYS-D11, PHYS-D12, PHYS-D14, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D26, PHYS-D27, PHYS-D36, PHYS-D42, PHYS-D49"
+mathematical_requirements: "Multivariable calculus, ODE/PDE theory, complex analysis, linear algebra, functional analysis"
+experimental_requirements: "None (methods discipline)"
+primary_sources: "Green 1828; Fourier 1822; Riemann 1854; Lie 1888–93; Courant–Hilbert 1924–37; Sobolev 1936; Schwartz 1950–51; Hörmander 1983–85; Leray 1934"
+secondary_sources: "Arfken–Weber–Harris; Bender–Orszag; Olver 1974; Evans; Reed–Simon; Varadarajan; Frankel; Nakahara; DLMF"
+known_limitations: "Installments 3–30 pending; Parts 2–15 incomplete; Part 3 vocabulary begins here in compressed form (full taxonomy continues in Inst-03+)"
+next_installment: "PHYS-D03-Inst-03.md (Part 3 §§3.1–3.6 formal development + §3.12–3.13)"
+---
 # MATHEMATICAL PHYSICS
 
 ```

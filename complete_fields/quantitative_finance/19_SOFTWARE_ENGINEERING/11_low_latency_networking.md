@@ -1,3 +1,10 @@
+---
+title: "19.11 — Low-Latency Networking for Quantitative Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/11_low_latency_networking.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.11 — Low-Latency Networking for Quantitative Trading
 
 ## 1. The Latency Arms Race

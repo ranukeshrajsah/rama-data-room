@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: rainforest, woodland, grassland, wetland, desert, alpine and marine ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/oceania/oceania_regional_zoology.md
 ---
 
 Oceania comprises Australia, New Zealand, Papua New Guinea and thousands of Pacific islands. Its animal life is exceptionally distinctive because of long isolation, Gondwanan history and human arrival over tens of thousands of years. The region includes marsupials, monotremes, birds, reptiles and marine fauna found nowhere else. Oceania’s faunas are highly vulnerable to habitat loss, invasive species, hunting and climate change.

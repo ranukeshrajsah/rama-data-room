@@ -1,3 +1,11 @@
+---
+title: 01 un sdg report 2023
+corpus_id: main
+corpus_path: main/10_briefings_and_policy/01_un_sdg_report_2023.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: "THE AGENDA'S ORIGINS — FROM MILLENNIUM GOALS TO SDGS"
+---
 ================================================================================
 THE UN SUSTAINABLE DEVELOPMENT GOALS REPORT 2023: A MIDPOINT
 ASSESSMENT OF THE AGENDA 2030

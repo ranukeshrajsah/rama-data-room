@@ -1,3 +1,10 @@
+---
+title: "Mechanism Archive — Named Reaction Mechanisms, Round 4 (Remaining Named Refs)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/05_MECHANISM_ARCHIVE/mechanisms_named_2.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # Mechanism Archive — Named Reaction Mechanisms, Round 4 (Remaining Named Refs)
 - Archive ID: MECH-NAMED-2
 - Authoring agent: M4 (round 4)

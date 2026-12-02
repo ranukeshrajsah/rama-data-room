@@ -1,3 +1,10 @@
+---
+title: "05 — Optimal Execution: Almgren-Chriss and Beyond"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/05_Optimal_Execution_Almgren_Chriss.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05 — Optimal Execution: Almgren-Chriss and Beyond
 
 ## 5.1 The Execution Problem

@@ -1,3 +1,10 @@
+---
+title: "D020 — Natural Products and Bioorganic Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D020_natural_products_bioorganic.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D020 — Natural Products and Bioorganic Chemistry
 - Domain ID: D020
 - Department: IV — Organic Chemistry

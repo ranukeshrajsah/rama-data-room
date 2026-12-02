@@ -10,6 +10,7 @@ geographic_scope: global — northern hemisphere family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/fagaceae.md
 ---
 
 **Fagaceae** (the oak and beech family) is a moderate-size family with roughly **1,000–1,100 species** in ~7–10 genera (POWO estimates). Members are predominantly deciduous or evergreen trees and shrubs characterized by **alternate leaves** with **pinnate venation**, **unisexual flowers** (monoecious — separate male and female flowers on the same plant), and **nuts** (acorns, beechnuts, chinkapins) enclosed in **cupules**. The family is ecologically dominant in temperate and tropical forests worldwide.

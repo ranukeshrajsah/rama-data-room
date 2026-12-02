@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-39
 keywords: [comparative cell biology, prokaryote, eukaryote, cell wall, membrane, cytoskeleton, organelle, polarity, differentiation, stress response, programmed cell death]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/039_comparative_microbial_cell_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Comparative Microbial Cell Biology

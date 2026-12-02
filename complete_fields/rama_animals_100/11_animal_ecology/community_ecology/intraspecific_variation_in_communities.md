@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bolnick et al. 2003; Des Roches et al. 2014; Polly et al. 2013; Rezende et al. 2019
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/intraspecific_variation_in_communities.md
+document_type: document
 ---
 
 Intraspecific variation — differences among individuals within a species — is often overlooked in ecology, which treats species as units. But individuals differ in size, diet, behaviour, physiology, and life history. Intraspecific variation can affect population dynamics, species interactions, and community structure. This document examines intraspecific variation and its ecological significance.

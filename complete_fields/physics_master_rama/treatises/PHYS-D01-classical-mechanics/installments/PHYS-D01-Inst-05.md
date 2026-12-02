@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.4
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~8,700 cumulative (this installment ~1,180; corrected 2026-11-24)"
+completion_status: IN PROGRESS
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: "Parts 1–5 of this treatise"
+primary_subjects: Theoretical frameworks of classical mechanics
+related_domains: "PHYS-D02 (full analytical mechanics), PHYS-D16, PHYS-D20, PHYS-D49"
+mathematical_requirements: "Variational calculus, canonical equations (introductory)"
+experimental_requirements: None
+primary_sources: "Newton 1687; Lagrange 1788; Hamilton 1833–34; d'Alembert 1743"
+secondary_sources: "Goldstein; Arnold; Landau–Lifshitz; Whittaker; José & Saletan"
+known_limitations: "Parts 7–15 pending"
+next_installment: "PHYS-D01-Inst-06.md (Part 7 Phenomena & Mechanisms, part A)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

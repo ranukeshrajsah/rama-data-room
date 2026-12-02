@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [free-floating planets, rogue planets, microlensing, gravitational collapse, planet ejection, brown dwarfs]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/free_floating_planets.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Free-Floating Planets — Planetary-Mass Objects Not Orbiting Stars

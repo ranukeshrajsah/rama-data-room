@@ -1,3 +1,10 @@
+---
+title: "61 — Quantitative Strategies for Real Assets and Infrastructure (Deep Dive)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/32_Real_Assets_Infrastructure.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 61 — Quantitative Strategies for Real Assets and Infrastructure (Deep Dive)
 
 ## 61.1 Real Assets Overview

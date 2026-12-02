@@ -1,3 +1,10 @@
+---
+title: "13 — Moving into Leadership: Managing Teams and Technical Strategy"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/13_leadership_team_management.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13 — Moving into Leadership: Managing Teams and Technical Strategy
 
 ## 13.1 The Transition from IC to Manager

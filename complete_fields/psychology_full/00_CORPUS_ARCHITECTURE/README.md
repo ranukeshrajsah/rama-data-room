@@ -1,3 +1,10 @@
+---
+title: Psychology Corpus Architecture
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/00_CORPUS_ARCHITECTURE/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Psychology Corpus Architecture
 
 This directory contains the meta-documentation for the Psychology Knowledge Corpus. These documents define the corpus's structural logic, metadata schema, evidence classification system, knowledge graph specification, and integration governance.

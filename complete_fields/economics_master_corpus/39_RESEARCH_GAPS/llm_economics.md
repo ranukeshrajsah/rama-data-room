@@ -1,3 +1,11 @@
+---
+title: "LLM Economics: Costs, Markets, Deflation, and the IP Frontier"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/llm_economics.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — the economics of LLMs is a moving target; distinguish measured facts from projections."
+---
 # LLM Economics: Costs, Markets, Deflation, and the IP Frontier
 
 **Status:** Frontier dossier — the economics of LLMs is a moving target; distinguish measured facts from projections.

@@ -1,3 +1,10 @@
+---
+title: "49 — Quantitative Strategies for Emerging Market Debt and FX"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/45_EM_Debt_Quant_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 49 — Quantitative Strategies for Emerging Market Debt and FX
 
 ## 49.1 EM Debt Overview

@@ -1,3 +1,11 @@
+---
+title: "PHYSICS DOMAIN 06 — THERMODYNAMICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/installments/PHYS-D06-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D06
+---
 # PHYSICS DOMAIN 06 — THERMODYNAMICS
 
 ```

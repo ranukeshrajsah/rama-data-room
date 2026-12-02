@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Juzwik et al. 2008; Tainter & Baker 1996
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/oak_wilt.md
 ---
 
 **Oak wilt** is a devastating vascular wilt disease of oak (*Quercus` spp.) caused by the ascomycete *Ceratocystis fagacearum` (Bretz) J. Hunt. It has caused the death of millions of oak trees in North America, particularly in the US Midwest; it is one of the most important tree diseases in North America.

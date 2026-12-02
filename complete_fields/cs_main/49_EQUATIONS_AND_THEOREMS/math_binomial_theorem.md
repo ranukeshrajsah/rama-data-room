@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [binomial theorem, binomial coefficients, Pascal identity, combinations]
 sources: [Rosen "Discrete Mathematics", Graham "Concrete Mathematics"]
 related: [eq-inclusion-exclusion, dm-combinatorics-counting]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_binomial_theorem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Binomial Theorem

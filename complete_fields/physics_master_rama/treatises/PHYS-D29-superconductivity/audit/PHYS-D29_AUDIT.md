@@ -1,3 +1,12 @@
+---
+title: "PHYS-D29 AUDIT — Superconductivity & Superfluidity"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/audit/PHYS-D29_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** autonomous pipeline · **Scope:** all 10 installments, plan/, metadata"
+standards: "standards/AUDIT_PROMPT.md (S1–S4 protocol)"
+---
 # PHYS-D29 AUDIT — Superconductivity & Superfluidity
 
 **Audit date:** 2026-11-24 · **Auditor:** autonomous pipeline · **Scope:** all 10 installments, plan/, metadata

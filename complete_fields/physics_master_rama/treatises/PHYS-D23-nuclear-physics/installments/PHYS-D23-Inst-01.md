@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 23 — NUCLEAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/installments/PHYS-D23-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D23
+department: "V — Quantum and Fundamental Physics"
+domain_number: 23
+domain_title: Nuclear Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "6,901 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 1 of 10 planned (see continuity record)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics (Hilbert space, angular momentum), special relativity (E=mc²), basic nuclear notation (Z, N, A), statistical reasoning"
+primary_subjects: "Atomic nuclei, nuclear structure, nuclear reactions, radioactive decay, fission and fusion physics, nuclear data"
+related_domains: "PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D31, PHYS-D32, PHYS-D33, PHYS-D36, PHYS-D40, PHYS-D41, PHYS-D43, PHYS-D45"
+mathematical_requirements: "Quantum mechanics; angular momentum algebra; differential equations; probability/statistics; group theory (SU(2), seniority); scattering theory"
+experimental_requirements: "None assumed; experiments documented in Parts 2 and 8"
+primary_sources: "Rutherford 1911; Geiger–Nuttall 1912; Chadwick 1932; Fermi 1933; Bethe–Weizsäcker 1935; Hahn–Strassmann 1939; Meitner–Frisch 1939; Bohr–Wheeler 1939; Mayer 1948–49; B²FH 1957"
+secondary_sources: "Krane; Wong; Heyde; Blatt–Weisskopf; Bohr–Mottelson; Ring–Schuck; Preston–Bhaduri; Satchler; Vandenbosch–Huizenga; Rhodes; Pais; Kragh; Serber Primer"
+known_limitations: "Installments 2–10 pending; Parts 2b–15 incomplete"
+next_installment: "PHYS-D23-Inst-02.md (Part 2 Part B: 1945–present, shell-model and modern era)"
+---
 # PHYSICS DOMAIN 23 — NUCLEAR PHYSICS
 
 ```

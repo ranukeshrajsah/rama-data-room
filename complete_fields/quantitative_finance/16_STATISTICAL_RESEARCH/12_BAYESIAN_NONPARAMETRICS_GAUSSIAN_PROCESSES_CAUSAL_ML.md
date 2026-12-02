@@ -1,3 +1,10 @@
+---
+title: "16.12 Bayesian Nonparametrics: Dirichlet Process Mixtures, Gaussian Process Regression, and Causal Machine Learning"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/12_BAYESIAN_NONPARAMETRICS_GAUSSIAN_PROCESSES_CAUSAL_ML.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.12 Bayesian Nonparametrics: Dirichlet Process Mixtures, Gaussian Process Regression, and Causal Machine Learning
 
 ## 1. Introduction

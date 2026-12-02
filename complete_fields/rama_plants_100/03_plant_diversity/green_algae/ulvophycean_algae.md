@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/ulvophycean_algae.md
 ---
 
 **Ulvophycean green algae** (class Ulvophyceae) are a major class of multicellular green algae, predominantly marine, that includes the familiar seaweeds *Ulva* (sea lettuce), *Caulerpa*, *Cladophora*, *Codium*, and *Acetabularia*. They are characterized by a distinctive flagellar apparatus, a cell wall containing ulvans (sulfated polysaccharides), and diverse life cycles including isomorphic and heteromorphic alternation of generations. Ulvophyceans are ecologically important as primary producers, habitat formers, and in some cases invasive species. This document describes the classification, morphology, reproduction, and ecology of ulvophycean algae; see `chlorophyte_overview.md`, `chlorophycean_algae.md`, `trebouxiophycean_algae.md`, and `colonial_and_multicellular_green_algae.md`.

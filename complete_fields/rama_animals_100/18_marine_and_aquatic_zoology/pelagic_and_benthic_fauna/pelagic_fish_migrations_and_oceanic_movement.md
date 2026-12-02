@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/pelagic_fish_migrations_and_oceanic_movement.md
 ---
 
 Pelagic fish migrations—large-scale movements of fish through the open ocean—are among the most impressive animal movements on Earth. Many fish species migrate thousands of kilometres between feeding and breeding grounds, following ocean currents and seasonal changes in prey availability. This document describes pelagic fish migrations, the species that migrate, and the ecological significance of these movements.

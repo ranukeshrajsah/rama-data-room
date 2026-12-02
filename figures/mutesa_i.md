@@ -1,3 +1,10 @@
+---
+title: Mutesa I of Buganda
+corpus_id: figures
+corpus_path: figures/mutesa_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Mutesa I of Buganda
 
 Mutesa I, also known as Muteesa or Muteesa wa Walugembe, was the Kabaka (king) of Buganda, one of the most powerful kingdoms in East Africa, from 1856 to 1884. He presided over Buganda at a time of intense pressure from European powers, Arab traders, and internal religious movements, and his reign set the stage for both Buganda's later prominence and its eventual incorporation into the British colonial system.

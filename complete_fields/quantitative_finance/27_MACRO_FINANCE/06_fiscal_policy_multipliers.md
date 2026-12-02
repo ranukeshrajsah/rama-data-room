@@ -1,3 +1,11 @@
+---
+title: "06 — Fiscal Policy, Multipliers, and Government Debt Dynamics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/06_fiscal_policy_multipliers.md
+document_type: document
+last_reviewed: 2026-11-30
+key_insight: "the multiplier is **state-dependent**. At the ZLB with slack, multipliers are large because monetary policy cannot offset fiscal expansion. In normal times, the central bank raises rates to offset, keeping the multiplier near 1."
+---
 # 06 — Fiscal Policy, Multipliers, and Government Debt Dynamics
 
 ## 6.1 The Fiscal Transmission Mechanism

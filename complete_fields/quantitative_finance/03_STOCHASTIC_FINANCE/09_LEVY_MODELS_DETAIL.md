@@ -1,3 +1,10 @@
+---
+title: "Lévy Processes in Finance II: Stable, Variance Gamma, CGMY, NIG, and Tempered Stable Processes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/09_LEVY_MODELS_DETAIL.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Lévy Processes in Finance II: Stable, Variance Gamma, CGMY, NIG, and Tempered Stable Processes
 
 ## 1. Introduction

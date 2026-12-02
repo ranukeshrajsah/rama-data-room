@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/invasive_plants/introduction_pathways_and_naturalization.md
 ---
 
 Alien plants reach new regions through **introduction pathways** — routes by which humans transport species across geographic barriers. Understanding these pathways is essential for prevention, because most invasions can be traced to a handful of dominant routes. Once introduced, species must pass through a **naturalization** filter — surviving, reproducing, and forming self-sustaining populations — before they can become invasive.

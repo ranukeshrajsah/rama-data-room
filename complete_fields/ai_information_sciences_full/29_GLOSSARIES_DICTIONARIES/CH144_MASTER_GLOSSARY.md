@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [glossary, terminology, definitions, AIIS terms, master glossary, controlled vocabulary]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/29_GLOSSARIES_DICTIONARIES/CH144_MASTER_GLOSSARY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Master Glossary — Core Terms of Artificial Intelligence and Information Sciences

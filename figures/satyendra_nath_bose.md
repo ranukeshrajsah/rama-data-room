@@ -1,3 +1,10 @@
+---
+title: Satyendra Nath Bose
+corpus_id: figures
+corpus_path: figures/satyendra_nath_bose.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Satyendra Nath Bose
 
 ## Early life and education

@@ -1,3 +1,10 @@
+---
+title: "Constants Archive — Extended Thermodynamic Data (Compounds)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/08_CONSTANTS_AND_PROPERTIES/constants_thermo_extended.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Constants Archive — Extended Thermodynamic Data (Compounds)
 
 - Archive: 08_CONSTANTS_AND_PROPERTIES

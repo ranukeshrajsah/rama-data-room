@@ -1,3 +1,10 @@
+---
+title: "19.05 — Design Patterns for Trading and Research Systems"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/05_design_patterns_trading.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.05 — Design Patterns for Trading and Research Systems
 
 ## 1. The Case for Patterns in Quantitative Code

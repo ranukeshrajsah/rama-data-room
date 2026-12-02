@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-ism
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/16_INTERSTELLAR_MEDIUM/282_gas_accretion_galactic_outflows.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gas Accretion and Galactic Outflows — The Flows That Shape Galaxies

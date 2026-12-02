@@ -1,3 +1,10 @@
+---
+title: Ahmad ibn fadlan
+corpus_id: figures
+corpus_path: figures/ahmad_ibn_fadlan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       AHMAD IBN FADLAN
      A Comprehensive Biographical and Historical Study

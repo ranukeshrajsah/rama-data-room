@@ -1,3 +1,10 @@
+---
+title: 18_DATA_ENGINEERING
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 18_DATA_ENGINEERING
 
 18_DATA_ENGINEERING — part of the Rama platform.

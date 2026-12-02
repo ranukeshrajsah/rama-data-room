@@ -1,3 +1,10 @@
+---
+title: 28_ADVANCED_RESEARCH
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 28_ADVANCED_RESEARCH
 
 28_ADVANCED_RESEARCH — part of the Rama platform.

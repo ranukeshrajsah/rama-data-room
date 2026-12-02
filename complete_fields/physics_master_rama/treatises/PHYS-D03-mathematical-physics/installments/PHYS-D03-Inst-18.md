@@ -1,3 +1,23 @@
+---
+title: MATHEMATICAL PHYSICS
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/installments/PHYS-D03-Inst-18.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D03
+department: "I — Foundations of Physics"
+domain_number: 03
+domain_title: Mathematical Physics
+version: 2.7
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "3,252 (wc -w, this installment; cumulative 86,332 per verified wc -w totals)"
+completion_status: "INSTALLMENTS COMPLETE — AUDIT PENDING (all 15 parts written)"
+academic_level: Graduate / research monograph
+prerequisite_knowledge: "Parts 1–12 complete"
+---
 # MATHEMATICAL PHYSICS
 
 ```

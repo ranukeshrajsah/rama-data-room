@@ -1,3 +1,11 @@
+---
+title: "Microfinance & Financial Inclusion"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/microfinance.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for microfinance — structure, key institutions, economic drivers, regulation, trends, and data sources."
+---
 # Microfinance & Financial Inclusion
 
 **Purpose:** Sector reference for microfinance — structure, key institutions, economic drivers, regulation, trends, and data sources.

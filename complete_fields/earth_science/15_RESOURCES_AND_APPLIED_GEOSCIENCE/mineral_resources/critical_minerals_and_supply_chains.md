@@ -8,6 +8,10 @@ date: "2026-11-24"
 word_count: ~6000
 status: "completed"
 evidence_notes: "Critical mineral lists, demand projections, and supply-chain shares are published by USGS, IEA, EU, and national governments; figures reflect assessments circa 2020–2025 and will evolve. Market shares are approximate and subject to rapid change."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/15_RESOURCES_AND_APPLIED_GEOSCIENCE/mineral_resources/critical_minerals_and_supply_chains.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Critical Minerals and Supply Chains

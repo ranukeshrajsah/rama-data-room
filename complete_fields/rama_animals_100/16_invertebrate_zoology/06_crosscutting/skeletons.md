@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: skeletal
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/skeletons.md
 ---
 
 Invertebrate skeletons range from absent to elaborate: hydrostatic skeletons (fluid-filled body cavities), exoskeletons (cuticles and shells), and endoskeletons (internal supports). This document examines the types, functions, and evolution of skeletal support in invertebrates.

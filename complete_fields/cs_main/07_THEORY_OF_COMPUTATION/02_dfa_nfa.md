@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Hopcroft, Motwani, and Ullman", "Sipser", "Rabin and Scott, 'Finite automata and their decision problems' (1959)"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/02_dfa_nfa.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Finite Automata: Deterministic and Nondeterministic Models

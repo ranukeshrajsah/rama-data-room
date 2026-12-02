@@ -1,3 +1,11 @@
+---
+title: "PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. Entries below are real, verifiable works. DOI is included only where confidently known; otherwise journal/volume/pages are sufficient identifiers. These sources will be converted into the formal Part-15 bibliography during writing."
+---
 # PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. Entries below are real, verifiable works. DOI is included only where confidently known; otherwise journal/volume/pages are sufficient identifiers. These sources will be converted into the formal Part-15 bibliography during writing.

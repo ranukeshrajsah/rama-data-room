@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [CAP theorem, FLP, distributed systems, consistency, availability]
 sources: [Brewer 2000, Gilbert-Lynch 2002, Fischer-Lynch-Paterson 1985]
 related: [eq-hierarchy-theorems, cs-foundations-definition-scope, eq-pigeonhole-principle]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_cap_flp_theorems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # CAP Theorem and FLP Impossibility

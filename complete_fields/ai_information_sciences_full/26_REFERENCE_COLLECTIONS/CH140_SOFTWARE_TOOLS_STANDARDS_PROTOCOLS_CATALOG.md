@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [software catalog, tools, frameworks, PyTorch, TensorFlow, ONNX, standards, protocols, OWL, SPARQL, IEEE, ISO, interoperability]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/26_REFERENCE_COLLECTIONS/CH140_SOFTWARE_TOOLS_STANDARDS_PROTOCOLS_CATALOG.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Software, Tools, Standards and Protocols Catalog — AIIS Implementation Ecosystem

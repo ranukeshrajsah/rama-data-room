@@ -1,3 +1,10 @@
+---
+title: 22 Case Studies And Landmark Discoveries
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 22 Case Studies And Landmark Discoveries
 
 Part XXI — Landmark evolutionary case studies (25 studies) and landmark discoveries/researchers.

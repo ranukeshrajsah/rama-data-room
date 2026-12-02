@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-153
 keywords: [remote-work, virtual-teams, telework, work-from-home, virtual-communication, digital-nomads]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH153_REMOTE_WORK_VIRTUAL_TEAMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Remote Work and Virtual Teams

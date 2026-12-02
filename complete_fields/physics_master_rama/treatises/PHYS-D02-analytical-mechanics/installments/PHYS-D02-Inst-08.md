@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.7
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "3,094 (this installment, wc -w; cumulative ~36,110)"
+completion_status: "IN PROGRESS — Installment 8 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01; Part 4 toolkit; Parts 5–7 §7.1 (Inst-04–07)"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D27, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D49"
+mathematical_requirements: "Nonholonomic constraints (Chetaev), minimal coupling, averaging methods, separatrix structure, Dirac–Bergmann"
+experimental_requirements: None assumed
+primary_sources: "Chetaev; Dirac (1950); Ostrogradsky (1850); Poincaré (1892–99); Liouville (1849/1855); Lagrange (1788)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

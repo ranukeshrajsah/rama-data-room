@@ -1,3 +1,10 @@
+---
+title: "D026 — Chemical Kinetics and Reaction Dynamics"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D026_chemical_kinetics.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D026 — Chemical Kinetics and Reaction Dynamics
 - Domain ID: D026
 - Department: VI — Reaction Chemistry and Chemical Dynamics

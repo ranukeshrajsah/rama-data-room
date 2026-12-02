@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/mentha.md
 ---
 
 *Mentha* L. is the mint genus of the mint family Lamiaceae, containing ~40 species of aromatic herbs distributed through temperate and subtropical regions worldwide. Mints are famous for their aromatic leaves, culinary uses, and medicinal properties.

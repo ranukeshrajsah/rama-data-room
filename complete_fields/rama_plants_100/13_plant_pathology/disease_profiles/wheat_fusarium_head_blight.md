@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Goswami & Kistler 2004; Parry et al. 2009; CABI Compendium
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/wheat_fusarium_head_blight.md
 ---
 
 **Fusarium head blight** (FHB), also called **scab**, is a devastating floral and grain disease of wheat (*Triticum aestivum*) and barley (*Hordeum vulgare*), caused primarily by the ascomycete *Fusarium graminearum* (teleomorph *Gibberella zeae*) and related *Fusarium* species. It reduces grain yield and quality and contaminates grain with mycotoxins — deoxynivalenol (DON, "vomitoxin") and zearalenone — that threaten human and animal health.

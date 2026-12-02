@@ -1,3 +1,12 @@
+---
+title: Alternative Data Vendors
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/08_ALTERNATIVE_DATA_VENDORS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Non-traditional data feeds used in quantitative investing: satellite/imagery, credit card transactions, web/app analytics, news and social sentiment, AIS/shipping, geolocation, and other alt-data categories."
+---
 # Alternative Data Vendors
 
 **Status:** Deep (first pass)

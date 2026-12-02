@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [molecular biology, biochemistry, genetics, DNA, RNA, proteins, enzymes, metabolism, genomics]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/33_GLOSSARIES_DICTIONARIES/CH149_molecular_and_biochemical_terminology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Molecular and Biochemical Terminology Glossary

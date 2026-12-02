@@ -1,3 +1,11 @@
+---
+title: 05 nietzsche on the genealogy of morals
+corpus_id: main
+corpus_path: main/04_philosophical_treatises/05_nietzsche_on_the_genealogy_of_morals.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE WORK AND ITS CONTEXT
+---
 ================================================================================
 NIETZSCHE'S ON THE GENEALOGY OF MORALS
 A Research Treatment of the Work's Content, Context, and Significance

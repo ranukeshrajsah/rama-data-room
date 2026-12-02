@@ -1,3 +1,10 @@
+---
+title: "20 — Algorithmic Execution and Smart Order Routing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/20_Algorithmic_Execution_Smart_Routing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20 — Algorithmic Execution and Smart Order Routing
 
 ## 20.1 Smart Order Routing

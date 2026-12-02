@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Behavioral Finance Foundations"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/11_BEHAVIORAL_FINANCE_FOUNDATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The foundational literature on prospect theory, bounded rationality, market anomalies, investor sentiment, and behavioral explanations of asset-pricing puzzles. The annotations emphasize how cognitive biases and institutional frictions produce predictable deviations from rational expectations."
+---
 # Annotated Bibliography — Behavioral Finance Foundations
 
 **Status:** Deep  

@@ -1,3 +1,11 @@
+---
+title: 09 treaty of tordesillas
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/09_treaty_of_tordesillas.md
+document_type: document
+last_reviewed: 2026-11-30
+the_treaty_of_tordesillas: DIVIDING THE NEW WORLD
+---
 ================================================================================
 THE TREATY OF TORDESILLAS: DIVIDING THE NEW WORLD
 A Comprehensive Treatise on the 1494 Treaty That Divided

@@ -1,4 +1,4 @@
-\---
+---
 id: "13-13"
 title: "Multicore, Manycore, and Heterogeneous Computing: Parallelism at Scale"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-10", "13-12", "13-14"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/13_multicore_and_heterogeneous.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Multicore, Manycore, and Heterogeneous Computing
 

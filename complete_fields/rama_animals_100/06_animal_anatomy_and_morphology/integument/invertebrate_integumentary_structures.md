@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/integument/invertebrate_integumentary_structures.md
 ---
 
 **Integumentary structures** in invertebrates — cuticles, shells, spines, setae, scales, mucus — serve protection, support, locomotion, sensory reception, and osmoregulation. This document covers the diversity of invertebrate integumentary structures across phyla, their composition, development, and functional significance.

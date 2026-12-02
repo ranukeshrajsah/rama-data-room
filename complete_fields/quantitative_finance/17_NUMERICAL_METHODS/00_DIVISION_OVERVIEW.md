@@ -1,3 +1,10 @@
+---
+title: "Division 17: Numerical Methods and Computational Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 17: Numerical Methods and Computational Finance
 
 ## Overview

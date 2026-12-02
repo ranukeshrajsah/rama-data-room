@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Alexopoulos et al. 1996; Crouch & Beirn 2014; Dean et al. 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/fungal_diseases/anthracnose_and_leaf_spot_fungi.md
 ---
 
 **Anthracnose** and **leaf spot** diseases are caused by a diverse group of ascomycete and mitosporic fungi that produce characteristic lesions on plant leaves, stems, and fruits. They are among the most common and widespread plant diseases, affecting a wide range of crops and ornamental plants worldwide.

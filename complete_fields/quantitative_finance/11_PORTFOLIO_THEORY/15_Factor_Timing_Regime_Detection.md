@@ -1,3 +1,10 @@
+---
+title: "15 — Factor Timing, Regime Detection, and Adaptive Allocation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/15_Factor_Timing_Regime_Detection.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15 — Factor Timing, Regime Detection, and Adaptive Allocation
 
 ## 15.1 The Case for Factor Timing

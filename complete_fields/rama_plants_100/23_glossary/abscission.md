@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/abscission.md
 ---
 
 **Abscission** is the programmed separation of plant organs — leaves, flowers, fruits — from the parent plant at the **abscission zone**. It is a controlled process involving cell wall degradation and is essential for nutrient recycling, seed dispersal, and seasonal adaptation.

@@ -1,3 +1,10 @@
+---
+title: Michel Foucault
+corpus_id: figures
+corpus_path: figures/michel_foucault.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Michel Foucault
 
 ## Life and Formation

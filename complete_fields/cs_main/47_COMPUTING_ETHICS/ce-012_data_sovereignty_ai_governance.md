@@ -13,6 +13,10 @@ sources: ["EU AI Act (2024)", "NIST AI Risk Management Framework", "OECD AI Prin
 evidence_class: officially_specified
 related: [ce-001, ce-005, ce-013]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-012_data_sovereignty_ai_governance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Data Sovereignty, AI Governance, and the Global AI Race

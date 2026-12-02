@@ -13,6 +13,10 @@ sources: ["Vulkan spec", "CUDA programming guide", "NVIDIA CUDA docs", "Khronos 
 evidence_class: officially_specified
 related: [cg-004, cg-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/12_shaders_gpgpu.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Shaders and GPGPU

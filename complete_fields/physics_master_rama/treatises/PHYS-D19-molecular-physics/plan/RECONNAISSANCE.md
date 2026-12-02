@@ -1,3 +1,14 @@
+---
+title: "PHYS-D19 MOLECULAR PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D19-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (8–10 installments)"
+blueprint_ref: "§3 D19, §5 (15-part spine), §6 (generation order #18), §8 (math map), §13 (word allocation)"
+---
 # PHYS-D19 MOLECULAR PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D19-RECON

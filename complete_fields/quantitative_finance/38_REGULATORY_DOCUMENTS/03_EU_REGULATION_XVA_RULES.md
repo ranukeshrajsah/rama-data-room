@@ -1,3 +1,12 @@
+---
+title: "Regulatory Documents — EU Regulation, Market Abuse, and XVA Rules"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/03_EU_REGULATION_XVA_RULES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "MiFID II, EMIR, MAR, CRR/CRD, Solvency II, PSD2, IFRS 9/13, and margin/collateral rules affecting quantitative models."
+---
 # Regulatory Documents — EU Regulation, Market Abuse, and XVA Rules
 
 **Status:** Deep

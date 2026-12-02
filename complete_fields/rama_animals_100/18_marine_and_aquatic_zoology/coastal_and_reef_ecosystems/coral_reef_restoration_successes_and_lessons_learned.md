@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coral_reef_restoration_successes_and_lessons_learned.md
 ---
 
 Coral reef restoration—the active restoration of degraded coral reefs—is an important tool for coral reef conservation. Coral reefs are among the most diverse and valuable ecosystems on Earth, but they are also among the most threatened by human activities and climate change. This document describes coral reef restoration successes, lessons learned, and the challenges that remain.

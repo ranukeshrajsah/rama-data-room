@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Moreno et al. 2008; Bar-Joseph et al. 2011
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/citrus_tristeza.md
 ---
 
 **Citrus tristeza virus** (CTV) is a devastating viral disease of citrus (*Citrus` spp.) transmitted by aphid vectors. It causes stem pitting, quick decline, and death of infected trees; it is one of the most important viral diseases of citrus worldwide.

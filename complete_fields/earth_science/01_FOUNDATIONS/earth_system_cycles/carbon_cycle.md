@@ -14,6 +14,10 @@ evidence_notes: |
   recent IPCC AR6-era synthesis and the annual Global Carbon Budget updates.
   Deep-carbon fluxes, permafrost carbon mobilization, and long-term
   weathering feedbacks remain substantially uncertain.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/earth_system_cycles/carbon_cycle.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Carbon Cycle as an Earth-System Process

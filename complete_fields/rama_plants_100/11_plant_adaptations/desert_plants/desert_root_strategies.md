@@ -10,6 +10,7 @@ geographic_scope: global — arid regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: Nobel 2009; Lambers et al. 2014; Gurevitch et al. 2011
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/desert_plants/desert_root_strategies.md
 ---
 
 Desert plants have evolved root architectures that either maximize water acquisition from deep soil horizons or minimize exposure during dry periods. Root strategy is a key determinant of drought survival and competitive ability in arid ecosystems.

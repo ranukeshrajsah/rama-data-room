@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/herbarium.md
 ---
 
 A **herbarium** is a collection of preserved plant specimens — pressed, dried, and mounted on sheets with labels recording collection data. Herbaria are essential for taxonomy — they provide the physical reference for species names and allow identification of unknown specimens.

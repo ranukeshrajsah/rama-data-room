@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/procambium.md
 ---
 
 The **procambium** is a primary meristem that produces the primary vascular tissues — xylem and phloem — during primary growth. It is one of the three primary meristems (along with protoderm and ground meristem) derived from the apical meristem. The procambium differentiates into vascular bundles or a continuous vascular cylinder depending on the plant.

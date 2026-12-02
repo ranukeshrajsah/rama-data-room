@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Peanut Diseases
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/peanut_rust.md
 ---
 
 **Peanut rust** is a foliar disease of peanut (*Arachis hypogaea*) caused by the basidiomycete rust fungus *Puccinia arachidis*. It is one of the most important foliar diseases of peanut, capable of causing severe defoliation and yield loss under favourable conditions. The disease is characterized by orange-brown pustules on leaves and is particularly severe in humid tropical and subtropical regions where peanuts are grown in the rainy season.

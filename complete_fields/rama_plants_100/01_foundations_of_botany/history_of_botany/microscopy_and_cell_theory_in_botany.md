@@ -11,6 +11,7 @@ evidence_type: historical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/history_of_botany/microscopy_and_cell_theory_in_botany.md
 ---
 
 The microscope transformed botany in the 17th–19th centuries, revealing the cellular and tissue architecture that underlies plant form and function. From Robert Hooke's first observation of "cells" in cork (1665) through the formulation of cell theory (1838–39) to the electron-microscopic revolution of the 20th century, microscopy progressively unveiled the hidden structure of plants — and with it, the mechanistic basis of physiology. For the modern disciplines built on this foundation, see `plant_anatomy.md`, `plant_cytology.md`, and `plant_cell_biology_overview.md`.

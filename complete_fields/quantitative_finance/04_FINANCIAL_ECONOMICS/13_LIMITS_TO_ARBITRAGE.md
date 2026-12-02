@@ -1,3 +1,10 @@
+---
+title: "Limits to Arbitrage: Why Mispricing Persists"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/13_LIMITS_TO_ARBITRAGE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Limits to Arbitrage: Why Mispricing Persists
 
 ## 1. The Arbitrage Problem

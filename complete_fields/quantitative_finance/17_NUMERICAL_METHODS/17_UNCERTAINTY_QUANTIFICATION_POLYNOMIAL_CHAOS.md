@@ -1,3 +1,11 @@
+---
+title: "17 — Uncertainty Quantification and Polynomial Chaos"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/17_UNCERTAINTY_QUANTIFICATION_POLYNOMIAL_CHAOS.md
+document_type: document
+last_reviewed: 2026-11-30
+limitations: "$O(N^3)$ for $N$ training points — use sparse GPs, FMM, or $\\mathcal{H}$-matrices for large $N$."
+---
 # 17 — Uncertainty Quantification and Polynomial Chaos
 
 ## 17.1 Uncertainty quantification in finance

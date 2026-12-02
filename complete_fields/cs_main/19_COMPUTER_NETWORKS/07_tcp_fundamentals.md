@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["RFC 9293, Transmission Control Protocol (TCP) — August 2022 edition (obsoletes RFC 793)", "RFC 1122, Requirements for Internet Hosts — Communication Layers", "Jacobson, 'Congestion Avoidance and Control', SIGCOMM 1988"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/07_tcp_fundamentals.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # TCP: Transmission Control Protocol

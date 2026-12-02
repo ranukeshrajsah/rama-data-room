@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-compphil
 keywords: [sequence databases, alignment, genome comparison, variant calling, orthology, phylogenetic pipelines, population genomics, comparative genomics, data provenance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/19_COMPUTATIONAL_AND_DATA_DRIVEN_EVOLUTIONARY_BIOLOGY/78_bioinformatics_for_evolutionary_research.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bioinformatics for Evolutionary Research

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-140
 keywords: [special-education, learning-disabilities, dyslexia, dyscalculia, dysgraphia, inclusive-education, response-to-intervention, rti, individualized-education-program, idea]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH140_SPECIAL_EDUCATION_INCLUSIVE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Special Education, Learning Disabilities, and Inclusive Practice

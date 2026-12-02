@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/vertebrate_cardiac_physiology.md
 ---
 
 The **heart** is the vertebrate body's pump — a muscular organ that generates the pressure gradients driving blood through the circulatory system. Its structure ranges from the simple two-chambered hearts of fish to the four-chambered hearts of birds and mammals, and its function is finely tuned to metabolic demands. This document covers cardiac anatomy, the cardiac cycle, excitation and contraction, cardiac output regulation, and the electrophysiology that coordinates the heartbeat.

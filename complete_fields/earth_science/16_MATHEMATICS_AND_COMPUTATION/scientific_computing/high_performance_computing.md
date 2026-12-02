@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5104
 status: first_pass
 evidence_notes: Describes established HPC hardware, parallel-programming models, and widely used Earth-science model/workflow/data systems. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/16_MATHEMATICS_AND_COMPUTATION/scientific_computing/high_performance_computing.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # HIGH-PERFORMANCE COMPUTING IN EARTH SCIENCE

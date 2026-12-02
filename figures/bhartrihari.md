@@ -1,3 +1,10 @@
+---
+title: Bhartrihari
+corpus_id: figures
+corpus_path: figures/bhartrihari.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        BHARTRIHARI
          A Comprehensive Biography of the Grammarian

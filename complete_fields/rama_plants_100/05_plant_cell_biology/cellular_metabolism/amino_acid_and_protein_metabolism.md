@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/amino_acid_and_protein_metabolism.md
 ---
 
 **Amino acid and protein metabolism** encompasses the synthesis, interconversion, and degradation of amino acids and proteins in plants. Plants synthesize all 20 proteinogenic amino acids from inorganic nitrogen (via the GS/GOGAT cycle) and carbon skeletons (from glycolysis and the TCA cycle). Amino acids are the building blocks of proteins, the precursors of many secondary metabolites, and important transport molecules; proteins are the functional molecules of the cell.

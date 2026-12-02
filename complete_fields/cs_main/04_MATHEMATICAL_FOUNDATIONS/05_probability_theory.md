@@ -14,6 +14,10 @@ abstract: "Probability theory essentials: measure-theoretic foundations, random 
 keywords: [probability theory, measure theory, random variables, distributions, expectation, limit theorems, machine learning]
 sources: [Durrett "Probability: Theory and Examples", Billingsley "Probability and Measure", Ross "A First Course in Probability"]
 related: [dm-discrete-probability, mf-bayesian-statistics, mf-information-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/05_probability_theory.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Probability Theory: Foundations for Computing

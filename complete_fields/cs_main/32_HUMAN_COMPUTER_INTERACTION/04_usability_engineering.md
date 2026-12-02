@@ -14,6 +14,10 @@ sources: [Nielsen Usability Engineering, Shneiderman Designing the User Interfac
 evidence_class: widely_accepted_practice
 related: [hci-01, hci-03, hci-13]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/04_usability_engineering.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Usability Engineering and Evaluation

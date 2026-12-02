@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/gymnosperm_diversification.md
 ---
 
 **Gymnosperms** — "naked-seeded" plants — are the earliest-diverging lineage of seed plants, comprising conifers, cycads, ginkgoes, and gnetophytes. They dominated terrestrial ecosystems for ~150 million years (from the Permian to the Cretaceous) before being largely replaced by angiosperms. This document summarizes the evolutionary history and diversification of gymnosperms.

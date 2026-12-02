@@ -1,3 +1,10 @@
+---
+title: "28 — Operational Risk Capital Under FRTB-CVA and SA-CCR"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/28_CCR_SA_CCR_CVA_Capital.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 28 — Operational Risk Capital Under FRTB-CVA and SA-CCR
 
 ## 28.1 The Counterparty Credit Risk Capital Framework

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/installments/PHYS-D21-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D21
+department: "V — Quantum and Fundamental Physics"
+domain_number: 21
+domain_title: Quantum Field Theory
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000 (treatise); ~8,500 this installment"
+actual_word_count: "5256 (this installment; wc -w verified at write time; cumulative updated in continuity record and 00_metadata.json)"
+completion_status: "IN PROGRESS — Installment 8 (of 12 planned)"
+academic_level: "Postgraduate / research monograph; assumes D16, D20, D11, D02, D03, D07 at statement level"
+prerequisite_knowledge: "Relativistic kinematics, single-particle QM, classical field theory, statistical mechanics, group theory at introductory level"
+---
 # PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY
 
 ```

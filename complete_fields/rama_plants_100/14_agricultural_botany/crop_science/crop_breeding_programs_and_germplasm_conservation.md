@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_breeding_programs_and_germplasm_conservation.md
 ---
 
 **Crop breeding programs** are organized efforts to improve crop varieties. **Germplasm conservation** is the preservation of genetic diversity in crops and their wild relatives for future breeding and research.

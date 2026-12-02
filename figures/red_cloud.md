@@ -1,3 +1,10 @@
+---
+title: Red Cloud
+corpus_id: figures
+corpus_path: figures/red_cloud.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Red Cloud
 
 Red Cloud (Maȟpíya Lúta) was a Lakota war leader and diplomat born around 1822 in the Nebraska Territory. He emerged as one of the most successful military leaders in Lakota history, achieving a rare victory against the United States in Red Cloud's War (1866–1868) and forcing the American government to abandon its plans to build forts along the Bozeman Trail through Lakota hunting grounds.

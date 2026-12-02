@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/temperate_forests.md
 ---
 
 **Temperate forests** are forests in mid-latitude regions with distinct seasons, moderate rainfall, and cold winters. They include deciduous forests (dominated by trees that shed leaves in autumn), mixed forests (mix of deciduous and evergreen), and some evergreen forests. Temperate forests are among the most productive terrestrial ecosystems and support high biodiversity (see `tropical_rainforests.md`, `boreal_forests.md`, `mediterranean_vegetation.md`).

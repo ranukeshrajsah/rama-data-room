@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_interactions/plant_defense_signaling_and_induced_resistance.md
 ---
 
 **Plant defense signaling** is the system by which plants detect and respond to herbivores, pathogens, and other stresses. Upon attack, plants activate signaling pathways that induce defensive responses — production of toxins, repellents, and digestibility reducers — and may prime neighboring plants or future generations. Induced resistance is a key adaptation that allows plants to allocate defense resources only when needed (see `plant_herbivore_interactions.md`, `allelopathy_and_chemical_interactions.md`).

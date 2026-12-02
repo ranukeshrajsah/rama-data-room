@@ -1,3 +1,24 @@
+---
+title: "PHYSICS DOMAIN 20 — QUANTUM MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D20-quantum-mechanics/installments/PHYS-D20-Inst-24.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D20
+department: "IV — Modern Physics and Relativity"
+domain_number: 20
+domain_title: Quantum Mechanics
+version: 3.3
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "100,000"
+actual_word_count: "~2,000 (this installment; cumulative updated in continuity record)"
+completion_status: "SUPPLEMENTS IN PROGRESS — Installment 24"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–15 complete"
+primary_subjects: "Supplement A — uncertainty principles deep-dive;"
+---
 # PHYSICS DOMAIN 20 — QUANTUM MECHANICS
 
 ```

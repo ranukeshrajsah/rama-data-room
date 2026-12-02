@@ -1,3 +1,10 @@
+---
+title: Sulla
+corpus_id: figures
+corpus_path: figures/sulla.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Sulla
 
 Lucius Cornelius Sulla Felix was a Roman general and statesman who became the first man in Roman history to seize power through military force and establish himself as dictator. Born around 138 BC into a patrician family that had fallen on hard times, he rose through the ranks of the Roman army and political system through a combination of military genius, ruthless ambition, and personal charm. His dictatorship from 82 to 79 BC, during which he rewrote the Roman constitution to consolidate his power and eliminate his enemies, represents one of the most dramatic episodes in the collapse of the Roman Republic. His legacy is deeply ambivalent: he restored order after years of civil war but did so through violence and extralegal means that set dangerous precedents for the empire that followed.

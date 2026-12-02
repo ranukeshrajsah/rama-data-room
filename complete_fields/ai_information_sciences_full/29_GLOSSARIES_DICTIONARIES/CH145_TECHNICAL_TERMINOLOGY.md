@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [technical terminology, machine learning, deep learning, NLP, information retrieval, definitions, glossary]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/29_GLOSSARIES_DICTIONARIES/CH145_TECHNICAL_TERMINOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Technical Terminology — Machine Learning, Deep Learning, NLP and Information Retrieval

@@ -1,3 +1,10 @@
+---
+title: Zhu xi
+corpus_id: figures
+corpus_path: figures/zhu_xi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                             ZHU XI
              A Comprehensive Biographical Study

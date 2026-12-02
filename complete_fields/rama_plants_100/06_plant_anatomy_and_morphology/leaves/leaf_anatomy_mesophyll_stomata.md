@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/leaves/leaf_anatomy_mesophyll_stomata.md
 ---
 
 Leaf anatomy describes the internal structure of leaves — the organization of epidermal, mesophyll, and vascular tissues that enables photosynthesis, gas exchange, and transpiration. This document covers the detailed anatomy of leaf tissues.

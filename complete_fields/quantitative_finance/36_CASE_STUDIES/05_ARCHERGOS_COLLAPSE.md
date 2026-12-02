@@ -1,3 +1,13 @@
+---
+title: "Case Study — Archegos Capital Collapse (2021)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/05_ARCHERGOS_COLLAPSE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+date: March 2021
+theme: "Total return swaps, hidden leverage, family office opacity, and prime brokerage risk."
+---
 # Case Study — Archegos Capital Collapse (2021)
 
 **Status:** Deep

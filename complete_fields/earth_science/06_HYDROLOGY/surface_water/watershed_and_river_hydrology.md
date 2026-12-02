@@ -9,6 +9,10 @@ date: 2026-11-24
 word_count: ~5250
 status: draft
 evidence_notes: Equations are standard hydrological formulations (Penman-Monteith FAO-56, Green-Ampt, unit hydrograph theory, Gumbel/GEV extreme value distributions, SPI/PDSI/SPEI index definitions). Concepts follow standard textbooks (Chow, Maidment & Mays; Dingman; Bras; Tarboton & Chowdhury). No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/06_HYDROLOGY/surface_water/watershed_and_river_hydrology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Watershed and River Hydrology

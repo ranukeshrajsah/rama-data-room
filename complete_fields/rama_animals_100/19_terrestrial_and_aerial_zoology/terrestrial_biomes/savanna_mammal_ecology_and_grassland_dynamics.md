@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/savanna_mammal_ecology_and_grassland_dynamics.md
 ---
 
 Savanna mammals—mammals that live in tropical and subtropical savannas—are among the most diverse and important mammal groups on Earth. Savannas support large herbivores (e.g., elephants, giraffes, zebras) and their predators, as well as smaller mammals (e.g., rodents, hares) that play important roles in savanna ecosystems. This document describes savanna mammal ecology, the mammals that live in savannas, and the conservation challenges they face.

@@ -1,3 +1,10 @@
+---
+title: PHYS-D17-general-relativity
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D17-general-relativity
 
 PHYS-D17-general-relativity — part of the Rama platform.

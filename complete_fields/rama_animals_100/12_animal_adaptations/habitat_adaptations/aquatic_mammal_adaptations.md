@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Williams & Graham 2002; Ponganis 2015; Berta et al. 2015; Geisler 2011
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/aquatic_mammal_adaptations.md
+document_type: document
 ---
 
 Marine mammals — whales, dolphins, seals, sea lions, manatees, otters — are mammals that have adapted to aquatic life. They must solve fundamental challenges: breathing air while living in water, osmoregulating in seawater, moving efficiently in a dense medium, and thermoregulating in cold water. This document covers the adaptations of aquatic mammals to marine life.

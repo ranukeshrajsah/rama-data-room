@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-lss
 keywords: ["baryon acoustic oscillations", "BAO", "standard ruler", "cosmic distance", "large-scale structure", "dark energy"]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/19_LARGE_SCALE_STRUCTURE/baryon_acoustic_oscillations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Baryon Acoustic Oscillations

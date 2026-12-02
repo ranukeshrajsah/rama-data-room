@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/river_otter_ecology_and_freshwater_mammal_conservation.md
 ---
 
 River otters—semi-aquatic mammals of the family Mustelidae—are among the most charismatic and ecologically important mammals in freshwater ecosystems. They are found in rivers, streams, lakes, and wetlands across North America, Europe, and Asia. River otters are apex predators in freshwater food webs and are important indicators of freshwater ecosystem health. This document describes river otter ecology, their adaptations, and their conservation challenges.

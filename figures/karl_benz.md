@@ -1,3 +1,10 @@
+---
+title: Karl benz
+corpus_id: figures
+corpus_path: figures/karl_benz.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     KARL BENZ
      A Comprehensive Biographical and Historical Account

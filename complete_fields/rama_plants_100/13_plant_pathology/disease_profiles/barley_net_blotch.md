@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Jørgensen & Nielsen 1988; Seevers & Walters 1995
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/barley_net_blotch.md
 ---
 
 **Net blotch** is a major foliar disease of barley (*Hordeum vulgare*), caused by the ascomycete *Pyrenophora teres* (teleomorph) / *Drechslera teres* (anamorph). It is one of the most economically important barley diseases worldwide, causing yield losses through reduced photosynthetic area and premature senescence. Two distinct forms exist: **net-form net blotch** and **spot-form net blotch**, which differ in symptoms, epidemiology, and host response.

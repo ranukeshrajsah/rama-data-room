@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Brin & Page, 'The Anatomy of a Large-Scale Hypertextual Web Search Engine', 1998", "Google Search documentation", "Bing documentation", "Manning, Raghavan & Schütze, 'Introduction to Information Retrieval', 2008"]
 evidence_class: empirically_measured
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/20_search_engine_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Search Engine Architecture

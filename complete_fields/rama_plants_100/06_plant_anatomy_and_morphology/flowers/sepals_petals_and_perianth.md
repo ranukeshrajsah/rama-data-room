@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/sepals_petals_and_perianth.md
 ---
 
 The **perianth** is the collective term for the non-reproductive floral parts — sepals and petals. These modified leaves protect developing reproductive organs and attract pollinators.

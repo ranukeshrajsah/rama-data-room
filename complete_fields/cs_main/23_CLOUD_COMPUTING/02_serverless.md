@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [cl-01-service-models, cl-04-kubernetes, cl-13-reliability]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/23_CLOUD_COMPUTING/02_serverless.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Serverless Computing and FaaS

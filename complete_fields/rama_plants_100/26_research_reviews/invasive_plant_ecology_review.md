@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/invasive_plant_ecology_review.md
 ---
 
 **Invasive plants** — non-native species that spread and cause ecological or economic harm — are one of the most significant threats to biodiversity and ecosystem function worldwide. This review synthesizes current understanding of invasive plant ecology: the invasion process, the traits and mechanisms that enable invasion, the ecological and economic impacts, the debates about which species become invasive, and the management strategies being developed to control them.

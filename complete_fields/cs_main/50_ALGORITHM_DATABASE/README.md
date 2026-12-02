@@ -1,3 +1,10 @@
+---
+title: 50_ALGORITHM_DATABASE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/50_ALGORITHM_DATABASE/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # 50_ALGORITHM_DATABASE
 
 50 ALGORITHM DATABASE — part of the Rama platform.

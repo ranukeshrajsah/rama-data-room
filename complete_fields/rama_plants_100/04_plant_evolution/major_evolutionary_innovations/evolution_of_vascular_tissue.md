@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/major_evolutionary_innovations/evolution_of_vascular_tissue.md
 ---
 
 **Vascular tissue** — the system of specialised cells for long-distance transport of water, minerals, and photosynthates — is the defining innovation of **tracheophytes** (vascular plants), the clade that includes ferns, lycophytes, gymnosperms, and angiosperms. Its evolution transformed plants from small, ground-dwelling organisms into tall trees that could dominate terrestrial ecosystems. This document traces the structure, function, and evolutionary history of vascular tissue.

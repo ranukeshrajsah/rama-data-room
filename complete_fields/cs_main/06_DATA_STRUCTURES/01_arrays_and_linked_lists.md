@@ -13,6 +13,10 @@ sources: [Sedgewick & Wayne, Algorithms; Cormen et al.]
 evidence_class: mathematically_proven
 related: [ds.stacks_queues, ds.hash_tables]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/01_arrays_and_linked_lists.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Arrays and Linked Lists

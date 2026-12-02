@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-133
 keywords: [research-ethics, informed-consent, institutional-review-board, human-subjects, deception, confidentiality, vulnerable-populations]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH133_RESEARCH_ETHICS_HUMAN_SUBJECTS_PROTECTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Research Ethics and Human Subjects Protection

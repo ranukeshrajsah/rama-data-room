@@ -16,6 +16,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-01", "13-09", "13-10"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/02_von_neumann_and_harvard.md
+document_type: document
+last_reviewed: 2026-12-01
 ---
 
 # Von Neumann and Harvard Architectures

@@ -21,6 +21,10 @@ evidence_labels:
   - HYPOTHESIS
   - CONTESTED
   - HISTORICAL
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/005_general_bacteriology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # General Bacteriology

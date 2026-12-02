@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Sipser", "Arora and Barak", "Papadimitriou, Computational Complexity"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/01_time_complexity_classes.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Time Complexity Classes: P, NP, EXPTIME, and Beyond

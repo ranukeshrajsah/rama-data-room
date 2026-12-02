@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/protein_folding_and_quality_control.md
 ---
 
 **Proteostasis** — protein homeostasis — is the maintenance of a functional proteome through protein folding, quality control, and degradation. Misfolded proteins threaten cellular function; cells deploy chaperones, quality-control checkpoints, and degradation systems to prevent accumulation. This document covers protein folding pathways, the unfolded protein response, chaperone systems, and the ubiquitin-proteasome system that clears damaged proteins.

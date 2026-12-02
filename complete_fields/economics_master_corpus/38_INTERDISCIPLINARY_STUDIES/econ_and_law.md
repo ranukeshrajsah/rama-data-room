@@ -1,3 +1,11 @@
+---
+title: "Economics × Law — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_law.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Law and economics, legal institutions, and the economic analysis of legal rules — where Coase, Posner, and mechanism design meet jurisprudence."
+---
 # Economics × Law — Method Transfer Notes
 
 **Scope:** Law and economics, legal institutions, and the economic analysis of legal rules — where Coase, Posner, and mechanism design meet jurisprudence.

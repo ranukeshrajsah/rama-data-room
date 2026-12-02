@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/chaetognatha_gnathostomulida.md
 ---
 
 Chaetognaths (phylum Chaetognatha), commonly called arrow worms, are small, predatory marine animals — typically 2–120 mm long — with a streamlined body and a ring of spines around the mouth used for capturing prey. With roughly 200 described species found worldwide in marine environments, chaetognaths are important members of the marine food web and are often considered "living fossils" because they have changed little over hundreds of millions of years. Gnathostomulids (phylum Gnathostomulida) are microscopic marine animals — typically 0.3–1 mm long — with a distinctive jaw apparatus, found in interstitial habitats worldwide. Both groups have debated phylogenetic positions and are important for understanding early animal evolution. This document profiles both phyla.

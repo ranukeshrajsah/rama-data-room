@@ -1,3 +1,11 @@
+---
+title: Point-in-Time Integrity Framework
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/POINT_IN_TIME_INTEGRITY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Normative; primarily binds L1 (facts) and L5 (cases) layers, and all computed claims."
+---
 # Point-in-Time Integrity Framework
 
 **RQFI — Corpus Architecture**

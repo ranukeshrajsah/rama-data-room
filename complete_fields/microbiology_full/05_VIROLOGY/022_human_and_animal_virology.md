@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-22
 keywords: [virology, human viruses, animal viruses, respiratory viruses, neurotropic viruses, hemorrhagic fever viruses, zoonoses, persistent infections, oncogenic viruses, emerging viruses]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/022_human_and_animal_virology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Human and Animal Virology

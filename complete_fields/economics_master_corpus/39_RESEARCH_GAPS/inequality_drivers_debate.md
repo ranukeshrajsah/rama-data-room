@@ -1,3 +1,11 @@
+---
+title: "The Inequality Drivers Debate: Technology vs. Institutions vs. Globalization vs. Policy"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/inequality_drivers_debate.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — competing explanations with partial evidence for each; causal identification remains the bottleneck."
+---
 # The Inequality Drivers Debate: Technology vs. Institutions vs. Globalization vs. Policy
 
 **Status:** Frontier dossier — competing explanations with partial evidence for each; causal identification remains the bottleneck.

@@ -1,3 +1,10 @@
+---
+title: 11 Animal Ecology
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 11 Animal Ecology
 
 This domain covers animal ecology: the study of how animals relate to one another and to their physical environments across spatial and temporal scales. Documents here address population ecology (demography, dynamics, dispersal), community ecology (niches, competition, interactions), trophic ecology (food webs and energy flow), ecosystem functions, biomes and habitat types, and biogeography.

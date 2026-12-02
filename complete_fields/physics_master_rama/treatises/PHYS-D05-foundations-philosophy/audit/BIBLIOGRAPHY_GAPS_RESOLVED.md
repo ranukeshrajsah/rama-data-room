@@ -1,3 +1,11 @@
+---
+title: "PHYS-D05 — Bibliography Gap-Resolution Audit"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** named-but-uncited works collected from SESSION"
+---
 # PHYS-D05 — Bibliography Gap-Resolution Audit
 
 **Date:** 2026-11-24 · **Scope:** named-but-uncited works collected from SESSION

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-159
 keywords: [intelligence-testing, educational-policy, gifted-education, learning-disability, achievement]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/13_INTELLIGENCE_CREATIVITY/CH159_INTELLIGENCE_EDUCATION_POLICY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Intelligence, Learning, and Education Policy

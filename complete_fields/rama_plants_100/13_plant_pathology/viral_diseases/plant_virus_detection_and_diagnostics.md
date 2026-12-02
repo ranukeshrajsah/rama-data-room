@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Hull 2014; MacDiarmid et al. 2013; Al-Rwahnih et al. 2014; Villamor & Winter 2014
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/viral_diseases/plant_virus_detection_and_diagnostics.md
 ---
 
 **Plant virus detection and diagnostics** are the methods used to identify plant viruses. Accurate diagnosis is essential for managing virus diseases, which are difficult to control because viruses are obligate parasites.

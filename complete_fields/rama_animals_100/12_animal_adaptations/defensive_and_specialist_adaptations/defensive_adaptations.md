@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Edmunds 1974; Conner & Hartl 2004; Brodie & Brodie 1999; Cooper & Blumstein 2015
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/defensive_adaptations.md
+document_type: document
 ---
 
 Defensive adaptations protect animals from predators — through armour, toxins, chemical defence, behavioural responses, and escape mechanisms. Defensive adaptations are among the most diverse — from shells and spines to venom and camouflage — and are shaped by predator-prey coevolution. This document examines defensive adaptations in depth.

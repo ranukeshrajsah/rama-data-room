@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/oryza.md
 ---
 
 *Oryza* L. is the rice genus of the grass family Poaceae, containing the world's most important cereal crop species. Beyond *O. sativa* (Asian rice) and *O. glaberrima* (African rice), the genus includes dozens of wild relatives that are crucial for rice breeding and food security research.

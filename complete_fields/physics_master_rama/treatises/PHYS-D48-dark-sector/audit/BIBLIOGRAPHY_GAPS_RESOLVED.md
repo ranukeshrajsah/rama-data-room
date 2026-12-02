@@ -1,3 +1,10 @@
+---
+title: "PHYS-D48 — Bibliography Gap Audit"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+---
 # PHYS-D48 — Bibliography Gap Audit
 
 Date: 2026-11-24. Scope: documented gaps in `plan/BIBLIOGRAPHY.md` collected from SESSION CONTINUITY RECORDs of installments PHYS-D48-Inst-01.md through Inst-05.md plus `00_metadata.json` → `known_limitations`.

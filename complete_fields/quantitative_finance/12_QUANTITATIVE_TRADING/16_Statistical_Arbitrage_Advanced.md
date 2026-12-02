@@ -1,3 +1,10 @@
+---
+title: "16 — Pairs Trading and Statistical Arbitrage: Advanced Methods"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/16_Statistical_Arbitrage_Advanced.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16 — Pairs Trading and Statistical Arbitrage: Advanced Methods
 
 ## 16.1 Beyond Basic Pairs Trading

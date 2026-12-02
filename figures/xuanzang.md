@@ -1,3 +1,10 @@
+---
+title: Xuanzang
+corpus_id: figures
+corpus_path: figures/xuanzang.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          XUANZANG
       A Comprehensive Biographical and Historical Study

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/forest_floor_ecology_leaf_litter_decomposers_and_soil_communities.md
 ---
 
 The forest floor—the layer of leaf litter, dead wood, and soil beneath forest vegetation—is among the most biologically active and diverse habitats on Earth. It supports huge communities of microorganisms, invertebrates, and other organisms that play critical roles in nutrient cycling, decomposition, and ecosystem function. This document describes forest floor ecology, its decomposer communities, and its importance.

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/vertebrate_axial_skeleton_and_vertebral_column.md
 ---
 
 **Axial skeleton** comprises the skull, vertebral column, ribs, and sternum — the central support structure of the vertebrate body. The **vertebral column** is the defining feature of vertebrates, providing axial support, protecting the spinal cord, and enabling diverse locomotion. This document covers axial skeletal anatomy, vertebral column structure, regional specialization, and functional adaptation.

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/rauwolfia.md
 ---
 
 *Rauvolfia` Wall. ex A.DC. is the snakeroot genus of the dogbane family Apocynaceae, containing ~110 species of shrubs and trees distributed through tropical and subtropical regions worldwide. Rauvolfias are famous for their medicinal alkaloids, especially reserpine and ajmaline.

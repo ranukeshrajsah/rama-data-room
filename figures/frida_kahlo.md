@@ -1,3 +1,10 @@
+---
+title: Frida kahlo
+corpus_id: figures
+corpus_path: figures/frida_kahlo.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         FRIDA KAHLO
                     A Comprehensive Biographical Study

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-008
 keywords: [cognitive-revolution, humanistic-psychology, abraham-maslow, carl-rogers, information-processing, humanism, third-force, psychology-history]
 evidence_labels: [ESTABLISHED, HISTORICAL, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH008_COGNITIVE_REVOLUTION_HUMANISTIC.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Cognitive Revolution and Humanistic Psychology

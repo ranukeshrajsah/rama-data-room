@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_gigantism_why_deep_sea_animals_are_so_large.md
 ---
 
 Deep-sea gigantism—the tendency for deep-sea animals to be much larger than their shallow-water relatives—is one of the most striking patterns in marine biology. Deep-sea isopods, amphipods, squids, jellyfish, and other animals can be orders of magnitude larger than their shallow-water counterparts. This document describes deep-sea gigantism, the hypotheses that explain it, and the evidence for and against each.

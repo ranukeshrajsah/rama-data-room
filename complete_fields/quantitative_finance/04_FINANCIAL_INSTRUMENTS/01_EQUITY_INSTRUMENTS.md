@@ -1,3 +1,10 @@
+---
+title: "Equity Instruments: Common, Preferred, ADRs, Warrants, Convertibles, SPACs, Funds, and REITs"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/01_EQUITY_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Equity Instruments: Common, Preferred, ADRs, Warrants, Convertibles, SPACs, Funds, and REITs
 
 ## 1. Overview

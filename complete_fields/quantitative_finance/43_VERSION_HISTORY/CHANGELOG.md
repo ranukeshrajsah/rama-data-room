@@ -1,3 +1,12 @@
+---
+title: "Quantitative Finance Corpus — Changelog"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/43_VERSION_HISTORY/CHANGELOG.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Complete
+scope: "Version history of the quantitative finance corpus, including infrastructure build-out and content additions."
+---
 # Quantitative Finance Corpus — Changelog
 
 **Status:** Complete

@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_ecotoxicology.md
 ---
 
 Invertebrates are among the most sensitive organisms to environmental contaminants and are widely used as bioindicators of ecosystem health. Ecotoxicology—the study of toxic effects on organisms and ecosystems—has been largely built on invertebrate models. This document surveys the major classes of contaminants, their effects on invertebrates, and the use of invertebrates in environmental monitoring.

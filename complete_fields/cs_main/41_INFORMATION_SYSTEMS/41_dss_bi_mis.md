@@ -13,6 +13,10 @@ sources: ["Keen & Morton, 'Decision Support Systems' (1978)", "Inmon, 'Building 
 evidence_class: widely_accepted_practice
 related: [is-002, is-009, is-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_dss_bi_mis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Decision Support Systems, Business Intelligence, and Management Information Systems

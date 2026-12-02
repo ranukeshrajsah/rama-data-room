@@ -1,3 +1,11 @@
+---
+title: "PHYS-D39 CHEMICAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D39-chemical-physics/audit/PHYS-D39_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** Stage-9 independent review (did not write installments) · **Scope:** all 13 installments, plan files, 00_metadata.json, standards/AUDIT_PROMPT.md"
+---
 # PHYS-D39 CHEMICAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** Stage-9 independent review (did not write installments) · **Scope:** all 13 installments, plan files, 00_metadata.json, standards/AUDIT_PROMPT.md

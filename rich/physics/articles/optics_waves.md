@@ -1,3 +1,10 @@
+---
+title: "Optics & Wave Phenomena — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/optics_waves.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Optics & Wave Phenomena — Corpus Notes
 
 > **record_id:** PHYS-ART-OPTICS-001

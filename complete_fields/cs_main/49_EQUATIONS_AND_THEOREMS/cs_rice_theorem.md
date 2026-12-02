@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Rice theorem, undecidability, semantic properties, halting problem]
 sources: [Sipser "Introduction to the Theory of Computation", Odifreddi "Classical Recursion Theory"]
 related: [eq-hierarchy-theorems, eq-cook-levin, cs-foundations-limits-computation]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_rice_theorem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Rice's Theorem

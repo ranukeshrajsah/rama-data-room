@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 2.3
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise target; this errata is unbudgeted correction material)"
+actual_word_count: "5,275 (this installment only, wc -w; treatise total unchanged at 54,995 across Inst-01–13)"
+completion_status: "AUDIT CORRECTIONS — RE-AUDIT PENDING"
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: "All prior installments of this treatise; PHYS-D01_AUDIT.md Sections E–G"
+primary_subjects: "Corrections to Installments 02–12 per independent audit PHYS-D01-AUDIT-01"
+related_domains: "PHYS-D02, PHYS-D03, PHYS-D17, PHYS-D35, PHYS-D42"
+mathematical_requirements: "Vector mechanics, dimensional analysis, order-of-magnitude estimation"
+experimental_requirements: None
+primary_sources: "PHYS-D01_AUDIT.md (Sections E, F, G); Touboul et al. PRL 119, 231101 (2017); Touboul et al. PRL 129, 121102 (2022); Coriolis 1835; Will, Theory and Experiment in Gravitational Physics; CODATA 2022"
+secondary_sources: "Goldstein, Poole & Safko; Landau–Lifshitz Mechanics; Whittaker; Ciufolini & Wheeler; Schlamminger et al. (Eöt–Wash)"
+known_limitations: "Prior installments are NOT edited; this installment supersedes them wherever they conflict. Re-audit required before status promotion."
+next_installment: "Re-audit per standards/AUDIT_PROMPT.md; then status update and PHYS-D02 continuation or next corpus domain per BLUEPRINT order"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

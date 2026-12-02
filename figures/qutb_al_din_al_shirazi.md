@@ -1,3 +1,10 @@
+---
+title: Qutb al din al shirazi
+corpus_id: figures
+corpus_path: figures/qutb_al_din_al_shirazi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
              QUTB AL-DIN AL-SHIRAZI
             A TREATISE ON THE LIFE, WORK, AND ENDURING

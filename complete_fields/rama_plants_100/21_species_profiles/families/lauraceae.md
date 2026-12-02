@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/lauraceae.md
 ---
 
 **Lauraceae** (the laurel family) is a large pantropical family with roughly **2,800–3,200 species** in ~45–50 genera (POWO estimates). Members are predominantly evergreen trees and shrubs characterized by **alternate leaves** with **entire margins**, **aromatic bark and leaves** (containing oil glands), **small, inconspicuous flowers** arranged in **umbels or panicles**, and **single-seeded berries or drupes**. The family includes many important timber species, spice crops, and medicinal plants.

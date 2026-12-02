@@ -1,3 +1,10 @@
+---
+title: Krishnadevaraya
+corpus_id: figures
+corpus_path: figures/krishnadevaraya.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      KRISHNADEVARAYA
               A TREATISE ON THE LIFE, REIGN, AND

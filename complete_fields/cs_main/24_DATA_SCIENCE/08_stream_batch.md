@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [dsci-07-pipelines, dsci-09-big-data, dsci-02-collection]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/24_DATA_SCIENCE/08_stream_batch.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Batch and Stream Processing

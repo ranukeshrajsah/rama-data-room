@@ -1,3 +1,13 @@
+---
+title: "PHYS-D04 DIMENSIONAL ANALYSIS AND PHYSICAL MEASUREMENT — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D04-dimensional-analysis-measurement/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D04-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "60,000 words (compact allocation per BLUEPRINT §13; ~8 installments)"
+---
 # PHYS-D04 DIMENSIONAL ANALYSIS AND PHYSICAL MEASUREMENT — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D04-RECON

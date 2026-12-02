@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/temperate_wetland_ecology_and_conservation.md
 ---
 
 Temperate wetlands—marshes, swamps, and bogs in temperate regions—are among the most productive and diverse ecosystems on Earth. They support diverse communities of plants and animals and provide critical ecosystem services such as water purification, flood control, and carbon sequestration. This document describes temperate wetland ecology, its animal communities, and its conservation challenges.

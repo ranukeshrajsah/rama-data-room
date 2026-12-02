@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: digestive, integumentary
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/01_nonbilaterians/porifera_aquiferous_system.md
 ---
 
 The aquiferous system is the defining feature of sponge biology: a system of canals, chambers, and pores that moves water through the body for feeding, respiration, and waste removal. Understanding this system is essential for understanding sponge physiology, ecology, and evolution.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Ullstrup 1972; Snetselaar et al. 2018
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/maize_corn_smut.md
 ---
 
 **Common corn smut** (also called **boil smut** or **Ustilago maydis**) is caused by the basidiomycete *Ustilago maydis* (DC.) Corda. It is one of the most common diseases of maize (*Zea mays*) worldwide, producing large, tumour-like galls on leaves, stems, tassels, and ears. While it can reduce yield and grain quality, the galls are edible and even considered a delicacy in Mexican cuisine (*huitlacoche*).

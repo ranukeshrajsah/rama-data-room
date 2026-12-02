@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/acer.md
 ---
 
 *Acer* L. is the maple genus of the soapberry family (Sapindaceae), famous for its characteristic winged fruits (samaras), brilliant autumn foliage, and broad temperate distribution. Maples range from large forest trees to understory shrubs and are economically and culturally important worldwide.

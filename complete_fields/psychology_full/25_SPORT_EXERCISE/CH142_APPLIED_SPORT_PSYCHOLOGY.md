@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-142
 keywords: [applied-sport-psychology, team-dynamics, youth-sport, clinical-sport-psychology, coaching-psychology, athlete-wellbeing, performance-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/25_SPORT_EXERCISE/CH142_APPLIED_SPORT_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Applied Sport Psychology — Team Dynamics, Youth Sport, and Clinical Applications

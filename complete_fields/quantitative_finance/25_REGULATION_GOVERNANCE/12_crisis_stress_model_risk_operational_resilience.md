@@ -1,3 +1,10 @@
+---
+title: "12. Crisis Management, Stress Testing, Model Risk, and Operational Resilience"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/12_crisis_stress_model_risk_operational_resilience.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12. Crisis Management, Stress Testing, Model Risk, and Operational Resilience
 
 ## 12.1 Introduction

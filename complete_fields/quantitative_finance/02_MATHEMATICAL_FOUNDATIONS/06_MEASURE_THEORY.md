@@ -1,3 +1,10 @@
+---
+title: Measure Theory in Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/06_MEASURE_THEORY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Measure Theory in Quantitative Finance
 
 ## Definition

@@ -9,6 +9,8 @@ geographic_scope: global — pantropical, overwhelmingly Paleotropical with cent
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Zingiberales, Zingiberaceae); POWO; World Checklist of Zingiberaceae; Kress et al. 2002; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/zingiberaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Zingiberaceae (Ginger Family) — Major Genera Catalogue

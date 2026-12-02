@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/biological_nitrogen_fixation_in_crops.md
 ---
 
 **Biological nitrogen fixation (BNF)** is the process by which certain bacteria convert atmospheric nitrogen (N2) into ammonia (NH3), a form plants can use. In legumes, this process occurs through symbiotic association with **rhizobia** bacteria in root nodules.

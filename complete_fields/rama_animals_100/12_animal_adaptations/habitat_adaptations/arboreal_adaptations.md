@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Sokal 1982; Cartmill 1985; Vincent et al. 2007; Youlatos & Gasc 2011
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/arboreal_adaptations.md
+document_type: document
 ---
 
 Arboreal adaptations enable animals to live in trees — climbing, brachiating, gliding, and navigating complex three-dimensional environments. Arboreal animals include primates, arboreal mammals, birds, reptiles, amphibians, and invertebrates. This document examines arboreal adaptations and their mechanisms.

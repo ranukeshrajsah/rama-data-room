@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/hydraulic_conductance.md
 ---
 
 **Hydraulic conductance** is the measure of the ease with which water flows through plant tissues — expressed as the rate of water flow per unit pressure gradient. It is a key parameter in plant water relations, determining how efficiently water moves from roots to leaves.

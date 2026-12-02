@@ -1,3 +1,10 @@
+---
+title: "14 — Options Trading Strategies and Volatility Surface Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/14_Options_Trading_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14 — Options Trading Strategies and Volatility Surface Trading
 
 ## 14.1 The Options Trading Landscape

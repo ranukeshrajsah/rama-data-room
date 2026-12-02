@@ -1,3 +1,10 @@
+---
+title: "Division 27: Macro-Finance and Economic Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 27: Macro-Finance and Economic Models
 
 ## Overview

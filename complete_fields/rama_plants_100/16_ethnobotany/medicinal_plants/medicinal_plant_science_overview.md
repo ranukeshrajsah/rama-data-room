@@ -12,6 +12,7 @@ authority_note: overview review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/medicinal_plant_science_overview.md
 ---
 
 **Medicinal plants** are plant species used in traditional, complementary, or alternative medicine for the treatment or prevention of disease, or for maintaining health. The study of medicinal plants spans anthropology, pharmacology, chemistry, and clinical medicine. This document provides an overview of the field; related documents cover pharmacognosy (`pharmacognosy_and_phytochemistry.md`), traditional systems (`traditional_medicinal_systems.md`), evidence evaluation (`evidence_evaluation_framework.md`), safety (`safety_toxicology_and_interactions.md`), and drug discovery (`bioprospecting_and_drug_discovery.md`).

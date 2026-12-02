@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/origins_and_early_evolution/cambrian_explosion.md
 ---
 
 The Cambrian explosion — the rapid diversification of animal life in the early Cambrian (~541–521 million years ago) — is one of the most important events in the history of life. It marks the appearance of most major animal phyla, the evolution of complex body plans, and the establishment of modern marine ecosystems. The Cambrian explosion is crucial for understanding the origin of animals, the evolution of body plans, and the drivers of diversification. This document reviews the Cambrian explosion, its causes, its fossil record, and its significance for understanding animal evolution.

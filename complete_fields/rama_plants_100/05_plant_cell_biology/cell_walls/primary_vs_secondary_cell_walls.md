@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_walls/primary_vs_secondary_cell_walls.md
 ---
 
 Plant cell walls are conventionally divided into **primary walls** — deposited during cell growth and capable of extension — and **secondary walls** — deposited after growth stops in specialized cells and providing rigidity. The distinction is not merely structural but developmental and functional: primary walls must be extensible to permit growth, while secondary walls are optimized for strength, impermeability, and specialized functions (water conduction, support, defense). Some walls are intermediate, containing both primary and secondary layers in the same cell.

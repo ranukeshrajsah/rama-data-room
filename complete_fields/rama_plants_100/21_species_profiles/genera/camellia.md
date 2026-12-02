@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/camellia.md
 ---
 
 *Camellia* L. is the camellia genus of the tea family Theaceae, containing the tea plant (*C. sinensis*) and hundreds of ornamental species. It is one of the most economically and horticulturally important genera of flowering plants, with a centre of diversity in southern China.

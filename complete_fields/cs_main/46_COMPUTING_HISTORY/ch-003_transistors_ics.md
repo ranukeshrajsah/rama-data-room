@@ -13,6 +13,10 @@ sources: ["Riordan & Hoddeson, 'Crystal Fire' (1997)", "Moore, 'Cramming more co
 evidence_class: historically_documented
 related: [ch-002, ch-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-003_transistors_ics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Transistors, Integrated Circuits, and the Miniaturization Revolution

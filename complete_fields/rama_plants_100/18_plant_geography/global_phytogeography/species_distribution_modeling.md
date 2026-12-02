@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/species_distribution_modeling.md
 ---
 
 **Species distribution modeling** (SDM), also called ecological niche modeling (ENM), predicts the geographic range of a species from occurrence records and environmental variables. SDMs are among the most widely used tools in phytogeography, applied to conservation prioritization, climate-change impact assessment, invasion biology, and phylogeography.

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_circulation_respiration_and_homeostasis.md
 ---
 
 The vertebrate circulatory and respiratory systems are the transport networks of the body: the circulatory system moves blood, nutrients, gases, and wastes, while the respiratory system exchanges gases between the body and the environment. This document reviews the comparative anatomy, physiology, and evolutionary significance of these systems across all major vertebrate groups.

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/origins_and_early_evolution/origin_of_animals.md
 ---
 
 The origin of animals — the transition from unicellular eukaryotes to multicellular animals — is one of the most profound events in the history of life. It occurred sometime between roughly 900 and 650 million years ago, though the exact timing remains debated. Understanding this transition requires integrating evidence from molecular phylogenetics, comparative genomics, developmental biology, paleontology, and ecology. This document reviews what is known about the origin of animals, the evidence supporting different hypotheses, and the major unresolved questions.

@@ -1,3 +1,10 @@
+---
+title: Justinian i
+corpus_id: figures
+corpus_path: figures/justinian_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JUSTINIAN I, 483–565 CE
      A TREATISE ON THE LIFE, LAW CODE, AND ENDURING

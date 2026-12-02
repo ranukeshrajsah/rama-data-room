@@ -1,3 +1,10 @@
+---
+title: "01. Counterparty Credit Risk: Exposure, Netting, and the CCR Framework"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/01_counterparty_credit_risk_and_exposure_basics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01. Counterparty Credit Risk: Exposure, Netting, and the CCR Framework
 
 ## 1.1 Introduction

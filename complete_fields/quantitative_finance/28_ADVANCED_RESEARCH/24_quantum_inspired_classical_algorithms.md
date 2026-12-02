@@ -1,3 +1,10 @@
+---
+title: "24 — Quantum-Inspired Classical Algorithms for Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/24_quantum_inspired_classical_algorithms.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 24 — Quantum-Inspired Classical Algorithms for Finance
 
 ## 24.1 The Quantum-Inspired Paradigm

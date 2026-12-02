@@ -1,3 +1,10 @@
+---
+title: "11. Macroprudential Policy, Central Bank Mandates, and Financial Stability Boards"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/11_macroprudential_central_banks_fsb.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11. Macroprudential Policy, Central Bank Mandates, and Financial Stability Boards
 
 ## 11.1 Introduction

@@ -13,6 +13,10 @@ sources: ["Binstock & Mesirov, language ecosystem analysis", "Tiobe Index", "Sta
 evidence_class: strongly_supported
 related: [se-001, se-002]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-004_language_ecosystems.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Language Ecosystems: Design, Adoption, and Network Effects

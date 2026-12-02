@@ -1,3 +1,12 @@
+---
+title: "11 — LLM-Based Alpha Research and Quantitative Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/11_llm_alpha_research.md
+document_type: document
+last_reviewed: 2026-11-30
+prompt: "\"Design an alpha factor for US equities based on earnings surprises. The factor should be computed monthly and predict 1-month forward returns. Provide the economic intuition, the formula, and Python code.\""
+backtest: "the LLM-generated code can be backtested in minutes — a task that would take a human researcher hours."
+---
 # 11 — LLM-Based Alpha Research and Quantitative Finance
 
 ## 11.1 The LLM Opportunity in Quant Finance

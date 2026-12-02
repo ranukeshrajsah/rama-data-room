@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_protected_areas_and_ocean_conservation.md
 ---
 
 Marine protected areas (MPAs)—areas of the ocean that are protected from human activities such as fishing, mining, and pollution—are one of the most important tools for ocean conservation. MPAs can protect marine ecosystems, restore depleted populations, and provide refuges for endangered species. This document describes marine protected areas, their effectiveness, and their challenges.

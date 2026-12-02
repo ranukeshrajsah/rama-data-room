@@ -19,6 +19,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["emb-001", "emb-003", "emb-005", "emb-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/37_EMBEDDED_SYSTEMS/04_rtos_and_scheduling.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Real-Time Operating Systems and Scheduling

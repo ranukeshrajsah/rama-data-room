@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/streptophyte_algae/charophytes.md
 ---
 
 **Charophytes** are the complex multicellular green algae that are the **sister group to land plants** — the closest living relatives of embryophytes. They include the stoneworts (*Chara*, *Nitella*, *Lamprothamnium*) and related genera, characterized by large, branched, differentiated thalli with stem-like axes, leaves, and rhizoids — remarkably plant-like morphology. Charophytes are critical for understanding the origin of land plants because they preserve many of the adaptations that enabled the transition to terrestrial life, and because land plants evolved from a charophyte-like ancestor. This document describes the classification, morphology, reproduction, ecology, and evolutionary significance of charophytes; see `streptophyte_algae_and_terrestrialization.md`, `chara_and_related_taxa.md`, `zygnematophyceae.md`, and `coleochaetophyceae.md`.

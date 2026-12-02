@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [biosecurity, dual-use research, DURC, gain-of-function, responsible conduct, governance, select agents, biological weapons, ethics, oversight, stewardship, incidents, regulations]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/25_BIOSAFETY_BIOSECURITY/CH117_biosecurity_dual_use_and_ethics.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Biosecurity, Dual-Use Research, and Ethics in Microbiology

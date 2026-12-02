@@ -1,3 +1,10 @@
+---
+title: Emmeline pankhurst
+corpus_id: figures
+corpus_path: figures/emmeline_pankhurst.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      EMMELINE PANKHURST
           A Comprehensive Political Biography

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Colmers & Yeomans 2017; O'Leary & Korioth 1990; Smith & Echtenkamp 1990; Wright et al. 1998
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/pressure_baroreception.md
+document_type: document
 ---
 
 Pressure reception enables animals to sense water depth, atmospheric pressure, and blood pressure — critical for diving, altitude adaptation, and cardiovascular regulation. Baroreceptors detect blood pressure changes; mechanoreceptors detect pressure changes in the environment. This document examines pressure and baroreception.

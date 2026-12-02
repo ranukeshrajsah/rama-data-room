@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/ocean_gyres_and_the_sargasso_sea_floating_ecosystems_of_the_open_ocean.md
 ---
 
 Ocean gyres—large systems of rotating ocean currents—are among the most distinctive and important features of the open ocean. They are characterized by clockwise or counterclockwise circulation, convergence zones, and accumulation of marine debris and organisms. The Sargasso Sea, located in the North Atlantic gyre, is the only sea without land boundaries. This document describes ocean gyre ecology, their animal communities, and their conservation challenges.

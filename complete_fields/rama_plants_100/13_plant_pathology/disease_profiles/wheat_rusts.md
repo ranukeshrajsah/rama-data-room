@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Kolmer 2013; Singh et al. 2011; CABI Compendium
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/wheat_rusts.md
 ---
 
 **Wheat rusts** are caused by three distinct obligate biotrophic basidiomycete pathogens — *Puccinia triticina* (leaf rust), *Puccinia striiformis* f. sp. *tritici* (stripe or yellow rust), and *Puccinia graminis* f. sp. *tritici* (stem rust) — which collectively cause some of the most economically important diseases of wheat (*Triticum aestivum*) worldwide. Rusts reduce yield through loss of photosynthetic area (leaf/stripe rust) and direct damage to stems, rachis, and glumes (stem rust).

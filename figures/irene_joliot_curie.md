@@ -1,3 +1,10 @@
+---
+title: Irene joliot curie
+corpus_id: figures
+corpus_path: figures/irene_joliot_curie.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    IRENE JOLIOT-CURIE
         A Comprehensive Scientific Biography

@@ -9,6 +9,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: this registry itself catalogs sources; see each entry
+corpus_path: complete_fields/rama_plants_100/28_sources_and_references/source_registry.md
 ---
 
 # Source Registry

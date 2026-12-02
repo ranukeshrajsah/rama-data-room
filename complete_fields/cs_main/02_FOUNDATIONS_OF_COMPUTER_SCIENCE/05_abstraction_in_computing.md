@@ -14,6 +14,10 @@ abstract: "The concept and practice of abstraction: levels of abstraction, repre
 keywords: [abstraction, abstraction layers, representation, leaky abstraction, complexity management, interfaces]
 sources: [Parnas 1972 "On the criteria to be used in decomposing systems", Dijkstra "The humble programmer" 1972, Spolsky 2002 "The Law of Leaky Abstractions"]
 related: [cs-foundations-computational-thinking, cs-foundations-models-computation]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/05_abstraction_in_computing.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Abstraction in Computing

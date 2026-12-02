@@ -1,3 +1,10 @@
+---
+title: "21.03 — Dornbusch Overshooting and the Mundell–Fleming Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/03_dornbusch_mundell_fleming.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.03 — Dornbusch Overshooting and the Mundell–Fleming Model
 
 ## 1. Two Canonical Open-Economy Models

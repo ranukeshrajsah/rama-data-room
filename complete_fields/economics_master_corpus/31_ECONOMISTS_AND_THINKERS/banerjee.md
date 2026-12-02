@@ -5,6 +5,11 @@ school: Development / experimental economics
 country: India / United States
 status: DRAFT COMPLETE
 agent: archive-expansion
+title: "Abhijit Banerjee (1961– )"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/banerjee.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Abhijit Banerjee (1961– )

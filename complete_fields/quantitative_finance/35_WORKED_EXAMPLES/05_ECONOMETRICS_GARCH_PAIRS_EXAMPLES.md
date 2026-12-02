@@ -1,3 +1,12 @@
+---
+title: "Worked Examples — Econometrics: GARCH, Pairs Trading, Time Series"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/05_ECONOMETRICS_GARCH_PAIRS_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "GARCH(1,1) variance forecasting, ADF test intuition, OU pairs-trading calibration, and a cointegration walkthrough."
+---
 # Worked Examples — Econometrics: GARCH, Pairs Trading, Time Series
 
 **Status:** Deep

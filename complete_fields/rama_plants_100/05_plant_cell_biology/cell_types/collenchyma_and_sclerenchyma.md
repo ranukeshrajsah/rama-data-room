@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/collenchyma_and_sclerenchyma.md
 ---
 
 **Collenchyma** and **sclerenchyma** are the two specialized cell types that provide mechanical support to plant tissues. They differ fundamentally: collenchyma cells are living, with unevenly thickened primary walls rich in pectin and cellulose; sclerenchyma cells are dead at maturity, with thick, often lignified secondary walls. Together they form the structural framework that allows plants to stand upright, resist wind, and support their own weight.

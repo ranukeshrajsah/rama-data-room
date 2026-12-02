@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-8
 keywords: [bacterial growth, binary fission, bacterial cell cycle, batch culture, exponential phase, stationary phase, death phase, generation time, chemostat, turbidostat, biofilm growth, population dynamics, growth limitation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/008_bacterial_growth_and_reproduction.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bacterial Growth and Reproduction

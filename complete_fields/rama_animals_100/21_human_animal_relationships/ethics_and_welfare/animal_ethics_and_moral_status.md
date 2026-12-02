@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/ethics_and_welfare/animal_ethics_and_moral_status.md
 ---
 
 Animal ethics is the branch of ethics that studies the moral status of animals and our obligations to them. It addresses questions about animal welfare, animal rights, and the ethical use of animals in research, food, and entertainment. This document covers the main ethical theories, debates, and frameworks in animal ethics.

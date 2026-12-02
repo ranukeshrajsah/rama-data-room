@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/ex_situ_conservation/seed_banks_and_germplasm_storage.md
 ---
 
 **Seed banks** are facilities that store seeds under controlled conditions to preserve genetic diversity and provide material for restoration, research, and breeding. They are one of the most effective ex situ conservation tools for plants, capable of preserving thousands of species in a relatively small space.

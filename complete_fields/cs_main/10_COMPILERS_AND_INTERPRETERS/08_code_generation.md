@@ -18,6 +18,10 @@ sources:
 evidence_class: mathematically_proven
 related: [comp-intermediate-representations, comp-optimization-passes, comp-linking-loading]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/08_code_generation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Code Generation: Instruction Selection, Register Allocation, and Target-Specific Codegen

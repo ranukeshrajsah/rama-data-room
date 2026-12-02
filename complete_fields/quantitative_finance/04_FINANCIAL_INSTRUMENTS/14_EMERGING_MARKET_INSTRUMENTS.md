@@ -1,3 +1,10 @@
+---
+title: "Emerging Market and Frontier Instruments: Sovereign Debt, Corporate Debt, Local Currency Bonds, and EM Equities"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/14_EMERGING_MARKET_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Emerging Market and Frontier Instruments: Sovereign Debt, Corporate Debt, Local Currency Bonds, and EM Equities
 
 ## 1. Overview

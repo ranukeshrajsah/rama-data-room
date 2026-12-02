@@ -1,3 +1,10 @@
+---
+title: "01 — Hypothesis Testing Foundations"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/01_HYPOTHESIS_TESTING_FOUNDATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01 — Hypothesis Testing Foundations
 
 ## 1.1 Purpose and scope

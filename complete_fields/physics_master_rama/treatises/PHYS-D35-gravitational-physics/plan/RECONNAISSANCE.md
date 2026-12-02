@@ -1,3 +1,14 @@
+---
+title: "PHYS-D35 GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D35-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "100,000 words (maximum tier; single volume or two volumes — BLUEPRINT §13)"
+installments_planned: "~40 (see TOC_AND_ALLOCATION.md)"
+---
 # PHYS-D35 GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D35-RECON

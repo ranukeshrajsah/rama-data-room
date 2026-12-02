@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/apoptosis_and_programmed_cell_death.md
 ---
 
 **Apoptosis** — programmed cell death — is the controlled, energy-dependent elimination of cells that are damaged, unnecessary, or dangerous to the organism. It is as essential to life as cell division: apoptosis sculpts developing bodies, eliminates infected or cancerous cells, maintains tissue homeostasis, and prevents autoimmune responses. Defective apoptosis causes cancer, autoimmune disease, and neurodegeneration; excessive apoptosis causes tissue atrophy and degenerative disease. This document covers the molecular machinery of apoptosis, its physiological roles, its regulation, and its failure in disease.

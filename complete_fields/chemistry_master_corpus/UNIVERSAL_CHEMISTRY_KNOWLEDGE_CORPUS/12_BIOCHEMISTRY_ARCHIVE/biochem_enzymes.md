@@ -1,3 +1,10 @@
+---
+title: "Biochemistry Archive — Key Enzymes"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Biochemistry Archive — Key Enzymes
 - Archive ID: BIOCHEM-ENZYMES
 - Authoring agent: F3

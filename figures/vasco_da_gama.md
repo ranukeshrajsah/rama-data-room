@@ -1,3 +1,10 @@
+---
+title: Vasco da gama
+corpus_id: figures
+corpus_path: figures/vasco_da_gama.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         VASCO DA GAMA
                     A Comprehensive Biography

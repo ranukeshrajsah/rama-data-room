@@ -1,3 +1,10 @@
+---
+title: 08. Wrong-Way Risk and Right-Way Risk
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/08_wrong_way_and_right_way_risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08. Wrong-Way Risk and Right-Way Risk
 
 ## 8.1 Introduction

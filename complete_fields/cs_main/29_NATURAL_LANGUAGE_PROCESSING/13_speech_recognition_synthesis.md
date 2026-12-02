@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 9-11, Radford et al. 2023 Whisper, Baevski e
 evidence_class: widely_accepted_practice
 related: [nlp-02, nlp-05, nlp-12]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/13_speech_recognition_synthesis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Automatic Speech Recognition and Text-to-Speech

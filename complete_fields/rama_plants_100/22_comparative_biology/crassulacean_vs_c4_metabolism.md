@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/crassulacean_vs_c4_metabolism.md
 ---
 
 **CAM** (Crassulacean acid metabolism) and **C4** photosynthesis are both carbon-concentrating mechanisms that suppress photorespiration, but they solve the problem differently: C4 separates carbon fixation and the Calvin cycle **in space** using Kranz anatomy, while CAM separates them **in time** by fixing CO₂ at night and releasing it to the Calvin cycle during the day. Both use PEP carboxylase for initial fixation; the differences in timing, anatomy, and ecological context are substantial. For the three-way comparison including C3, see `c3_vs_c4_vs_cam_photosynthesis.md`.

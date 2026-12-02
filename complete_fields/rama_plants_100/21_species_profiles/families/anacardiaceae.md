@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/anacardiaceae.md
 ---
 
 **Anacardiaceae** (the cashew or sumac family) is a moderate-size pantropical family with roughly **800–900 species** in ~75–80 genera (POWO estimates). Members are predominantly trees and shrubs (rarely herbs) characterized by **alternate leaves** (often compound), **resin canals** in bark and leaves, **small, inconspicuous flowers**, and **drupes** (stone fruits) that often have a fleshy **mesocarp** (fruit wall). The family includes many important fruit crops, timber species, and medicinal plants.

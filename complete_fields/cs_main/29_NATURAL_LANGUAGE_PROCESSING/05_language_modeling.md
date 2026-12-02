@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 3-9, Vaswani et al. 2017 Attention Is All Yo
 evidence_class: experimentally_demonstrated
 related: [nlp-01, nlp-04, nlp-10]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/05_language_modeling.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Language Modeling: From N-grams to Large Language Models

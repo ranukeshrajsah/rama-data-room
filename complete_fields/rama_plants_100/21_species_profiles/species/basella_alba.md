@@ -10,6 +10,7 @@ geographic_scope: regional — native to South Asia and Southeast Asia, now cult
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/species/basella_alba.md
 ---
 
 ## Identification

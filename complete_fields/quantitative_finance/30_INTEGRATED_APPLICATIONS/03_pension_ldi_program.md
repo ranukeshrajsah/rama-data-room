@@ -1,3 +1,11 @@
+---
+title: "03 — Running a Pension Liability-Driven Investment (LDI) Program"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/03_pension_ldi_program.md
+document_type: document
+last_reviewed: 2026-11-30
+current_liability: "£6B at 1.5% real yields and 3% inflation."
+---
 # 03 — Running a Pension Liability-Driven Investment (LDI) Program
 
 ## 3.1 Situation and Mandate

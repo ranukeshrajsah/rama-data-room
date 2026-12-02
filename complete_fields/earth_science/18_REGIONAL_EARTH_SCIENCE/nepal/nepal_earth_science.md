@@ -1,4 +1,4 @@
-```yaml
+---
 id: REG-NEPAL-001
 title: "Nepal Earth Science: Regional Treatise"
 department: "18_REGIONAL_EARTH_SCIENCE / 32_REGIONAL_EARTH_SCIENCE"
@@ -8,7 +8,11 @@ date: 2026-11-24
 word_count: 5164
 status: in_progress
 evidence_notes: "Earthquake magnitudes are given as commonly cited values with uncertainty noted; mineral and resource figures are order-of-magnitude and flagged where estimates vary."
-```
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/nepal/nepal_earth_science.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 
 # Nepal Earth Science
 

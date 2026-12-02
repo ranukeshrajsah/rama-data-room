@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_pathology.md
 ---
 
 Plant pathology — plant pathology is the study of plant diseases: their causes, mechanisms, epidemiology, and management. It is both a basic science (understanding host-pathogen interactions, immune responses, evolution of virulence) and an applied discipline (protecting crops, forests, and natural ecosystems from disease). Plant diseases cause enormous economic losses annually — the FAO estimates that pests and diseases destroy roughly 20–40% of global crop production — and have shaped human history (the Irish potato famine, coffee rust, chestnut blight). This document covers the science of plant disease; for plant defense mechanisms see `plant_defense_mechanisms.md`; for the fungi and oomycetes that cause many diseases see `fungal_pathogens.md` and `oomycete_pathogens.md`.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-142
 keywords: [open-science, preregistration, data-sharing, research-integrity, reproducibility]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/04_RESEARCH_METHODS/CH142_OPEN_SCIENCE_RESEARCH_INTEGRITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Open Science and Research Integrity in Psychology

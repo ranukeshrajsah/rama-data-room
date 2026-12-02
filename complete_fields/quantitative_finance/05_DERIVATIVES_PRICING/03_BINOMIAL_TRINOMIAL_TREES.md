@@ -1,3 +1,10 @@
+---
+title: Binomial and Trinomial Trees
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/03_BINOMIAL_TRINOMIAL_TREES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Binomial and Trinomial Trees
 
 ## 3.1 Why Trees: Discretizing Continuous Models

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/terrestrial_biomes_overview.md
 ---
 
 Terrestrial biomes are the major types of ecosystems on land, defined by their climate, vegetation, and characteristic animal communities. They range from tropical rainforests—warm, wet, and densely vegetated—to deserts—dry and sparsely vegetated—to tundra—cold and treeless. This document provides an overview of the major terrestrial biomes, their defining features, the animal communities they support, and the ecological processes that shape them.

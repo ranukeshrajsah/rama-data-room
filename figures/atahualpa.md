@@ -1,3 +1,10 @@
+---
+title: Atahualpa
+corpus_id: figures
+corpus_path: figures/atahualpa.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Atahualpa
 
 Atahualpa (also spelled Atahualpa or Atahuallpa) was the last Sapa Inca (emperor) of the Inca Empire, ruling from 1532 to 1533. He is best known as the Inca ruler captured by Spanish conquistador Francisco Pizarro during the Spanish conquest of Peru, an event that marked the beginning of the end of the Inca Empire and the start of Spanish colonial rule in the Andes.

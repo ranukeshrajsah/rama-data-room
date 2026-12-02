@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-12-01
 author_agent: devin-subagent
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/20_COSMOLOGY/flrw_cosmology.md
+document_type: document
+last_reviewed: 2026-12-01
 ---
 
 # 343. FLRW Cosmology

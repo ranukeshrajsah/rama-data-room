@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/flooding_and_hypoxia.md
 ---
 
 **Flooding and hypoxia stress** is the physiological response to waterlogging of soil or submergence of shoots, which deprives roots and submerged tissues of oxygen. Flooding affects ~10% of arable land globally and is a major agricultural constraint in low-lying regions, deltas, and monsoon climates. Plants respond through anaerobic metabolism (fermentation), aerenchyma formation (gas transport channels), shoot elongation (escape strategy), quiescence (tolerance strategy), and hormonal signaling — but flooding tolerance varies enormously among species.

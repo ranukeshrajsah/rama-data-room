@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/vertebrate_respiratory_gas_transport.md
 ---
 
 **Respiratory gas transport** is the process by which O₂ is transported from respiratory surfaces to tissues and CO₂ is transported from tissues to respiratory surfaces for excretion. This document covers gas transport mechanisms — hemoglobin binding, dissolved gases, bicarbonate transport — and the factors that affect gas transport across vertebrates.

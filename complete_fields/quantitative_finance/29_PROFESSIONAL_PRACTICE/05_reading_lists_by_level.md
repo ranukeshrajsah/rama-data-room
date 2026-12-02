@@ -1,3 +1,10 @@
+---
+title: "05 — Reading Lists by Level: From Beginner to Expert"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/05_reading_lists_by_level.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05 — Reading Lists by Level: From Beginner to Expert
 
 ## 5.1 Beginner Level (0–2 years experience)

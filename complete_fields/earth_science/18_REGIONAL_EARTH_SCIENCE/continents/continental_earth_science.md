@@ -5,6 +5,10 @@ department: "18_REGIONAL_EARTH_SCIENCE"
 authoring_agent: "AG-18"
 date: 2026-11-24
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/continents/continental_earth_science.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Continental Earth Science: A Systematic Treatise on the Earth's Continental Provinces

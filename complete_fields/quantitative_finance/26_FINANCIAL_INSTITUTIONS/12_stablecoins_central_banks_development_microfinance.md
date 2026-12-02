@@ -1,3 +1,10 @@
+---
+title: "12. Stablecoins, Central Banks, Development Banks, and Microfinance Institutions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/12_stablecoins_central_banks_development_microfinance.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12. Stablecoins, Central Banks, Development Banks, and Microfinance Institutions
 
 ## 12.1 Introduction

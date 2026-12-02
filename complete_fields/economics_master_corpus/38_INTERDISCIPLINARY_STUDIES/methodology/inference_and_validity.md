@@ -1,3 +1,10 @@
+---
+title: "Inference, Validity, and the Credibility of Economic Evidence"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/methodology/inference_and_validity.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Inference, Validity, and the Credibility of Economic Evidence
 
 *Methodology note — Economics Master Corpus, section 38_INTERDISCIPLINARY_STUDIES/methodology*

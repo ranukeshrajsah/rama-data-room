@@ -14,6 +14,10 @@ abstract: "Comprehensive treatment of modular arithmetic: congruences, finite fi
 keywords: [modular arithmetic, congruences, finite fields, quadratic residues, discrete logarithm, cryptography, hashing]
 sources: [Ireland & Rosen "A Classical Introduction to Modern Number Theory", Koblitz "A Course in Number Theory and Cryptography", Menezes "Handbook of Applied Cryptography"]
 related: [dm-number-theory-basics, mf-cryptography, mf-information-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/09_modular_arithmetic.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Modular Arithmetic: Theory and Applications

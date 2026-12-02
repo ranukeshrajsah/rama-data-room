@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [cl-09-data-centers, cl-10-scheduling, cl-13-edge-fog]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/23_CLOUD_COMPUTING/12_reliability.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Reliability Engineering for Cloud Systems

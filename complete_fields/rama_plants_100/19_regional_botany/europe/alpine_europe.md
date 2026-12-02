@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/alpine_europe.md
 ---
 
 **Alpine Europe** covers the high mountains of Europe — the Alps, Pyrenees, Carpathians, Apennines, Dinaric Alps, and Scandinavian Mountains — a region of exceptional plant diversity (~5,000–8,000 vascular species in alpine habitats, estimates vary) characterized by short growing seasons, cold temperatures, high radiation, and remarkable adaptations.

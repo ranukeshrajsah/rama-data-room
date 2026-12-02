@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/wind_pollination.md
 ---
 
 **Wind pollination** (**anemophily**) is the transfer of pollen from anthers to stigmas by air currents. It is the ancestral and most widespread pollination mode in gymnosperms and is dominant in many angiosperm families — grasses (Poaceae), sedges, oaks, birches, alders, poplars, and most conifers. Although less visually spectacular than insect pollination, anemophily is remarkably efficient: wind-pollinated species produce vast quantities of lightweight pollen and expose stigmas to capture it, achieving fertilization rates that often exceed those of insect-pollinated plants.

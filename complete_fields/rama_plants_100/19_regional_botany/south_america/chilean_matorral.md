@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/chilean_matorral.md
 ---
 
 **The Chilean matorral** (also called **Chilean scrub** or **Chilean winter-rainfall sclerophyllous scrub**) is a Mediterranean-climate biome of central Chile — extending roughly from ~30°S to ~38°S along the coastal and central valleys — characterized by a distinctive flora of ~**3,000–4,000 vascular plant species**, high endemism (especially in the coastal ranges), and a vegetation type that converges ecologically with but is floristically distinct from other Mediterranean-climate regions — see *mediterranean_climate_regions.md* for the global Mediterranean-climate context and *andean_flora.md* for the high-elevation Andean vegetation.

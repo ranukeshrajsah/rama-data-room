@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_systems_overview.md
 ---
 
 Roots are the belowground (or sometimes aerial) organs specialized for anchorage, water and mineral uptake, and storage. Root systems vary enormously in architecture — from a single primary root to dense fibrous mats or specialized aerial forms — and are a major determinant of plant ecology and agricultural performance. This document provides an overview of root system types and organization; detailed anatomy is covered in `root_anatomy_primary.md`, development in `root_apical_meristem.md`, and branching in `root_branching_and_architecture.md`.

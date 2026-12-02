@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/vegetables/integrated_pest_management_in_vegetables.md
 ---
 
 **Integrated pest management (IPM)** in vegetable production is the coordinated use of multiple strategies to manage pests, diseases, and weeds while minimizing environmental impact and pesticide use.

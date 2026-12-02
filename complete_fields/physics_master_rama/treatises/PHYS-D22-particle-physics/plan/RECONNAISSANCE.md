@@ -1,3 +1,14 @@
+---
+title: "PHYS-D22 PARTICLE PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D22-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "80,000 words (11 installments)"
+department: "V — Quantum and Fundamental Physics"
+---
 # PHYS-D22 PARTICLE PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D22-RECON

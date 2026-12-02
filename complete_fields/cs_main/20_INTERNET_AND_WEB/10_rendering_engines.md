@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Chromium source code", "WebKit blog", "Mozilla Hacks", "V8 blog", "MDN browser internals"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/10_rendering_engines.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Rendering Engines

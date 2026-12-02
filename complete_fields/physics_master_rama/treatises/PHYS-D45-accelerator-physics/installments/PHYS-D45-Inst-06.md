@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/installments/PHYS-D45-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D45
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 45
+domain_title: Accelerator Physics and Beam Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "8,726 (this installment; wc -w verified post-write)"
+completion_status: "IN PROGRESS — Installment 6"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Graduate electrodynamics, special relativity, Hamiltonian mechanics, complex analysis; notation per plan/RECONNAISSANCE.md §5"
+---
 # PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS
 
 ```

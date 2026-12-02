@@ -14,6 +14,10 @@ abstract: "The philosophical questions raised by computation: mechanism vs. mind
 keywords: [philosophy, computation, computability, mechanism, mind, Church-Turing, computationalism, AI]
 sources: [Turing 1950 "Computing Machinery and Intelligence", Church 1936, Putnam 1960, Searle 1980, Chalmers 1996]
 related: [cs-foundations-models-computation, cs-foundations-limits-computation]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/03_philosophy_of_computation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Philosophy of Computation

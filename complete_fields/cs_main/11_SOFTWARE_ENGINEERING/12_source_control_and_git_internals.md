@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-13", "se-11-14", "se-11-08"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/12_source_control_and_git_internals.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Source Control and Git Internals

@@ -14,6 +14,10 @@ sources: [Siciliano & Khatib Handbook of Robotics, Craig Introduction to Robotic
 evidence_class: widely_accepted_practice
 related: [rob-02, rob-04, rob-06]
 status: IN PROGRESS
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/01_robotics_foundations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Robotics Foundations: History, Concepts, and System Architecture

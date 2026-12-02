@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: species
 time_period: contemporary conservation practice
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/in_situ_and_ex_situ/reintroduction_assisted_colonisation_and_genetic_rescue.md
 ---
 
 Conservation translocation is the deliberate movement of organisms from one place to another for conservation benefit. Reintroduction releases animals into areas where the species has disappeared; reinforcement adds animals to an existing population; assisted colonization moves species to suitable habitat outside their historical range in response to climate change or other threats; and ecological replacement uses a substitute species to restore an ecological function when the original species cannot return. These interventions can prevent extinction but carry ecological, genetic, ethical and social risks that require careful evaluation.

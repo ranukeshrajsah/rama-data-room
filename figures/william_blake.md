@@ -1,3 +1,10 @@
+---
+title: William Blake
+corpus_id: figures
+corpus_path: figures/william_blake.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # William Blake
 
 ## Life and Formation

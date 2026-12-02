@@ -9,6 +9,10 @@ word_count: 5018
 status: draft
 status_note: Comprehensive treatise; no fabricated citations; open questions flagged.
 evidence_notes: Values drawn from standard marine geology literature (plate tectonic reconstructions, IODP results, marine geophysics texts). Numerical figures are order-of-magnitude accurate; verify against primary sources before formal publication.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/07_OCEANOGRAPHY/geological/coastal_marine_geology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 > **See also:** [../coastal/coastal_marine_geology_deep.md](../coastal/coastal_marine_geology_deep.md) — deep-dive companion on coastal stratigraphy, sequence stratigraphy, and marine cores; [../coastal/coastal_oceanography.md](../coastal/coastal_oceanography.md) — the oceanographic (dynamics, estuaries, upwelling) counterpart of the same coastal zone.

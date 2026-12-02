@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-solar-system-specialist
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/11_SOLAR_SYSTEM/galilean_moons.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galilean Moons

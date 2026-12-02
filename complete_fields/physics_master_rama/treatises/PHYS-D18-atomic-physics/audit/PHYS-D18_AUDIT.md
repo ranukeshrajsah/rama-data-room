@@ -1,3 +1,12 @@
+---
+title: "PHYS-D18 ATOMIC PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/audit/PHYS-D18_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` and STANDARDS_ADDENDUM S4 (auditor did not write the installments) · **Scope:** all 10 installments (Parts 1–15), `plan/` files, `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`, MASTER_DIRECTIVE/BLUEPRINT/STANDARDS_ADDENDUM."
+method: "full read of all installments; independent recomputation of every worked example and key numerical claim (CODATA 2022 constants, NIST ASD values, analytic checks); source verification of all `[D18-Bnn]` citation keys against `plan/BIBLIOGRAPHY.md` B01–B63; coverage check against `plan/TOC_AND_ALLOCATION.md`."
+---
 # PHYS-D18 ATOMIC PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` and STANDARDS_ADDENDUM S4 (auditor did not write the installments) · **Scope:** all 10 installments (Parts 1–15), `plan/` files, `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`, MASTER_DIRECTIVE/BLUEPRINT/STANDARDS_ADDENDUM.

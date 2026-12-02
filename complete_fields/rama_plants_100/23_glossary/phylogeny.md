@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/phylogeny.md
 ---
 
 **Phylogeny** is the evolutionary history of a group of organisms — the branching pattern of descent with modification. It is represented by phylogenetic trees or cladograms that show hypothesized relationships among taxa.

@@ -1,3 +1,10 @@
+---
+title: Ada lovelace
+corpus_id: figures
+corpus_path: figures/ada_lovelace.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    ADA LOVELACE
         A Comprehensive Biographical Study

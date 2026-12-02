@@ -9,6 +9,8 @@ geographic_scope: global — pantropical, strongly concentrated in tropical Asia
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Rosales, Moraceae); POWO; World Checklist of Moraceae; Berg 2001; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/moraceae_genera_catalogue.md
+document_type: document
 ---
 
 # Moraceae (Fig/Mulberry Family) — Major Genera Catalogue

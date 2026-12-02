@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/identification_and_databases/biodiversity_databases.md
 ---
 
 Biodiversity databases — large, organized collections of species occurrence records — are crucial tools for understanding and conserving Earth's biodiversity. Three of the most important biodiversity databases are GBIF (Global Biodiversity Information Facility), iNaturalist, and eBird. These databases provide open-access data on species distributions, abundance, and ecology, and are used by researchers, conservationists, and policymakers worldwide. This document profiles these databases, their structure, coverage, and use in animal science.

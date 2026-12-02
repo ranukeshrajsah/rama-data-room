@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/inheritance/quantitative_genetics.md
 ---
 
 Quantitative genetics is the statistical framework for understanding traits controlled by many genes of small effect plus environmental influences — the traits that dominate plant breeding: yield, height, flowering time, disease resistance, and nearly all morphological variation. Unlike Mendelian traits with discrete phenotypes, quantitative traits show **continuous variation** because many loci (quantitative trait loci, QTLs) contribute additively, and environmental variance blurs genotypic differences. The central problem — decomposing phenotypic variance into genetic and environmental components — was formalized by R.A. Fisher and applied to crops by Comstock and Robinson (Griffiths et al., *Introduction to Genetic Analysis*; Falconer & Mackay, *Introduction to Quantitative Genetics*).

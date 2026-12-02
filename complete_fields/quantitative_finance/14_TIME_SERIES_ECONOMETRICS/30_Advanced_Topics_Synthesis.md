@@ -1,3 +1,10 @@
+---
+title: "30. Advanced Topics: A Synthesis and Research Agenda"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/30_Advanced_Topics_Synthesis.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 30. Advanced Topics: A Synthesis and Research Agenda
 
 ## 30.1 Synthesis: What We've Learned

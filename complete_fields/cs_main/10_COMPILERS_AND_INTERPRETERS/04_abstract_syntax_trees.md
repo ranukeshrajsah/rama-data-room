@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [comp-parsing, comp-semantic-analysis, comp-intermediate-representations]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/04_abstract_syntax_trees.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Abstract Syntax Trees: Representation, Construction, and Transformation

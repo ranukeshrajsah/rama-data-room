@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_microbiomes/nitrogen_fixing_symbioses.md
 ---
 
 **Nitrogen-fixing symbioses** are mutualistic associations between plants and nitrogen-fixing bacteria in which the bacteria convert atmospheric nitrogen (N₂) into ammonia (NH₃), a form plants can use. Nitrogen is often the most limiting nutrient for plant growth, and biological nitrogen fixation is a major source of nitrogen in natural ecosystems and agriculture. These symbioses are among the most important plant-microbe interactions, essential for the nitrogen cycle and agricultural productivity (see `rhizosphere_and_phyllosphere.md`, `mycorrhizal_symbioses.md`, `plant_growth_promoting_bacteria.md`).

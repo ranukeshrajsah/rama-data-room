@@ -1,3 +1,12 @@
+---
+title: "Graph Construction Pipeline, Entity Resolution & Temporal Knowledge Graph"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/07_GRAPH_CONSTRUCTION_PIPELINE_AND_TEMPORAL_KG.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Practical methods for building and maintaining the corpus knowledge graph: extraction pipeline, entity resolution for finance concepts, temporal versioning (how concepts evolve), and quality assurance."
+---
 # Graph Construction Pipeline, Entity Resolution & Temporal Knowledge Graph
 
 **Status:** Deep (first pass)

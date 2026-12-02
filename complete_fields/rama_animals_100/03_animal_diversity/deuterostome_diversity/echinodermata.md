@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/deuterostome_diversity/echinodermata.md
 ---
 
 Echinoderms (phylum Echinodermata) are marine deuterostome animals — animals with radial cleavage and anus-before-mouth development — that include starfish (sea stars), sea urchins, sand dollars, brittle stars, sea cucumbers, and their relatives. With roughly 7,000 described species found worldwide in marine environments, echinoderms are among the most successful marine animals and are important members of marine ecosystems. They are characterized by a unique water vascular system, radial symmetry (in adults), and a calcareous endoskeleton. This document profiles echinoderm diversity, anatomy, ecology, and evolutionary significance.

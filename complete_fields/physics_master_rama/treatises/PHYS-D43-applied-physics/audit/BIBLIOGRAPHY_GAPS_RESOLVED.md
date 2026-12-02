@@ -1,3 +1,10 @@
+---
+title: PHYS-D43 BIBLIOGRAPHY GAP RESOLUTION AUDIT
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+---
 # PHYS-D43 BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 Date: 2026-11-24. Scope: all "flagged for Part 15 bibliography expansion" items recorded in the SESSION CONTINUITY RECORDs of `installments/PHYS-D43-Inst-01.md` through `PHYS-D43-Inst-05.md`, plus the open_problems list in `00_metadata.json`. Sources: `plan/BIBLIOGRAPHY.md` B1–B110.

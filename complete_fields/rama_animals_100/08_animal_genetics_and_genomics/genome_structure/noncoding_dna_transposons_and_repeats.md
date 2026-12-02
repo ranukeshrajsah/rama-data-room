@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI; REPEATMASKER; Repbase
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/genome_structure/noncoding_dna_transposons_and_repeats.md
 ---
 
 # Noncoding DNA, Transposable Elements, and Repetitive Sequences in Animal Genomes

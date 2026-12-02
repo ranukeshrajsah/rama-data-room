@@ -18,6 +18,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["emb-001", "emb-002", "emb-004", "emb-005"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/37_EMBEDDED_SYSTEMS/03_firmware_bare_metal.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Firmware and Bare-Metal Programming

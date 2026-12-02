@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/floral_symmetry_and_architecture.md
 ---
 
 Floral symmetry describes the arrangement of floral parts and their mirror-image properties. It is a fundamental aspect of flower morphology that reflects developmental patterns, pollination biology, and evolutionary history.

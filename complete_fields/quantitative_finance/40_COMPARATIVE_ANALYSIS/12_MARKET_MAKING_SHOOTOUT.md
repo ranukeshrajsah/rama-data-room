@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Market Making Shootout: Avellaneda–Stoikov vs GLFT vs Reinforcement Learning"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/12_MARKET_MAKING_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of market-making strategies: Avellaneda–Stoikov (inventory-based), Guéant–Lehalle–Fernandez-Tapia (GLFT, closed-form approximation), and reinforcement learning approaches for optimal bid/ask spread setting."
+---
 # Comparative Analysis — Market Making Shootout: Avellaneda–Stoikov vs GLFT vs Reinforcement Learning
 
 **Status:** Deep (expanded)

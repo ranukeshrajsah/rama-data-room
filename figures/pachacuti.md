@@ -1,3 +1,10 @@
+---
+title: Pachacuti
+corpus_id: figures
+corpus_path: figures/pachacuti.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         PACHAKUTI
            A Comprehensive Historical Biography

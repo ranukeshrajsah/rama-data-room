@@ -1,3 +1,10 @@
+---
+title: Einstein
+corpus_id: figures
+corpus_path: figures/einstein.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ALBERT EINSTEIN, 1879–1955
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/leaf_economics_spectrum_review.md
 ---
 
 The **leaf economics spectrum (LES)** is a global pattern of covariation among leaf functional traits that reflects a fundamental trade-off between resource acquisition and conservation. At one end of the spectrum are "acquisitive" leaves — thin, low-density, short-lived, and photosynthetically active — that are adapted to resource-rich, disturbance-prone environments. At the other end are "conservative" leaves — thick, dense, long-lived, and photosynthetically efficient — that are adapted to resource-poor, stable environments. The LES is a major framework in plant functional ecology, and it has been used to predict plant productivity, community structure, and ecosystem function across diverse environments. This review synthesizes the traits that define the LES, the mechanisms underlying the trade-offs, and the ecological and evolutionary significance of the spectrum.

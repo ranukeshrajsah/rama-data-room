@@ -1,3 +1,11 @@
+---
+title: "01 — Data Pipeline Architectures: ETL, ELT, and Modern Data Engineering"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/01_DATA_PIPELINE_ARCHITECTURES.md
+document_type: document
+last_reviewed: 2026-11-30
+in_finance: "market data is often ELT (raw tick data → warehouse → transform to bars, features), while real-time risk calculations use ETL (transform → load to low-latency store)."
+---
 # 01 — Data Pipeline Architectures: ETL, ELT, and Modern Data Engineering
 
 ## 1.1 The data pipeline problem

@@ -13,6 +13,10 @@ sources: ["Gu & Dao, 'Mamba' (2023)", "Hinton, 'The Forward-Forward Algorithm' (
 evidence_class: experimentally_demonstrated
 related: [rf-009, rf-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-021_new_paradigms_architectures.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # New Computing Paradigms and Architectures Beyond Transformers and GPUs

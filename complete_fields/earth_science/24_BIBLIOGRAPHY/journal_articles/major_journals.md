@@ -3,6 +3,10 @@ title: "Major Earth Science Journals"
 authoring_agent: AG-TP4
 date: 2026-11-25
 scope: Curated list of major peer-reviewed Earth science journals with scope and publisher
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/24_BIBLIOGRAPHY/journal_articles/major_journals.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Major Earth Science Journals

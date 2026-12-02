@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_mussel_ecology_and_unionid_conservation.md
 ---
 
 Freshwater mussels—bivalve molluscs of the family Unionidae and related families—are among the most diverse and imperiled groups of animals in North American freshwater ecosystems. With hundreds of species in North America alone, freshwater mussels play important roles in nutrient cycling, water filtration, and food webs. Many species are endangered. This document describes freshwater mussel ecology, their unique life cycles, and the conservation challenges they face.

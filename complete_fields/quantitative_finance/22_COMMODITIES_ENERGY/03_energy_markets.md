@@ -1,3 +1,11 @@
+---
+title: "22.03 — Energy Markets: Crude Oil, Natural Gas, Power, and Carbon"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/03_energy_markets.md
+document_type: document
+last_reviewed: 2026-11-30
+brent_wti_spread: "Normally $2–5/bbl (Brent higher due to waterborne"
+---
 # 22.03 — Energy Markets: Crude Oil, Natural Gas, Power, and Carbon
 
 ## 1. The Structure of Energy Markets

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [microbiology, microorganisms, bacteria, archaea, viruses, fungi, protists, microbial diversity, microbial abundance, domains of life]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/CH001_scope_and_diversity_of_the_microbial_world.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Scope, Definition, and the Diversity of the Microbial World

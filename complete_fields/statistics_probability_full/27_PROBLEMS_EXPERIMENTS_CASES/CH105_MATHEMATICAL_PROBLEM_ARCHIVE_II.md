@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p27
 keywords: [limit theorems, measure-theoretic probability, stochastic processes, point estimation, hypothesis testing, regression, Bayesian inference, worked problems]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/27_PROBLEMS_EXPERIMENTS_CASES/CH105_MATHEMATICAL_PROBLEM_ARCHIVE_II.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Worked Mathematical Problems Archive II — Limit Theorems, Measure Theory, Stochastic Processes, Estimation, Testing, Regression and Bayesian Inference
 

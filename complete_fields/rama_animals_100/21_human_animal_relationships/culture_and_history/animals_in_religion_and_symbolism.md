@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/culture_and_history/animals_in_religion_and_symbolism.md
 ---
 
 Animals have been central to human religion, mythology, and symbolism throughout history. They have been worshipped, sacrificed, used as symbols, and associated with deities. This document covers the role of animals in religion and symbolism across cultures and time.

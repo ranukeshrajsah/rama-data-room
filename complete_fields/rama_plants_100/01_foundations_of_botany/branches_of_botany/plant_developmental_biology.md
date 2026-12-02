@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_developmental_biology.md
 ---
 
 Plant developmental biology is the study of how plants grow and change form — how a fertilized egg develops into a mature plant with roots, stems, leaves, flowers, and fruits, and how each cell knows what to become. Development is the process that transforms the genome into phenotype: genes provide the instructions, hormones and environmental signals provide the cues, and developmental biology explains how they integrate. This discipline sits at the intersection of genetics (`plant_genetics.md`), physiology (`plant_physiology.md`), and morphology (`plant_morphology.md`).

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch086
 keywords: [motivation, engagement, intrinsic-motivation, self-determination-theory, expectancy-value-theory, growth-mindset, academic-engagement]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH086_MOTIVATION_ENGAGEMENT_EDUCATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Motivation and Engagement in Education

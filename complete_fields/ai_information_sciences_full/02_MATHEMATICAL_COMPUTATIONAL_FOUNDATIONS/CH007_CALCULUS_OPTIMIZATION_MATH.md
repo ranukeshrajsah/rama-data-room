@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [calculus, derivatives, gradients, Jacobians, Hessians, convexity, constrained optimization, Lagrange multipliers, numerical optimization, stochastic optimization]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/02_MATHEMATICAL_COMPUTATIONAL_FOUNDATIONS/CH007_CALCULUS_OPTIMIZATION_MATH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Calculus and Optimization Mathematics for AI

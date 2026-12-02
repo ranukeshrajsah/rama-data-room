@@ -1,3 +1,10 @@
+---
+title: "Department 19 — Large-Scale Structure"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/19_LARGE_SCALE_STRUCTURE/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 19 — Large-Scale Structure
 
 Treatises on the large-scale distribution of matter in the Universe:

@@ -1,3 +1,12 @@
+---
+title: "Regulatory Documents — Master Catalog and Impact on Quant Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/00_MASTER_REGULATORY_CATALOG.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Master index of regulatory documents and their impact on quantitative finance models, methods, and infrastructure."
+---
 # Regulatory Documents — Master Catalog and Impact on Quant Models
 
 **Status:** Deep

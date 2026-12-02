@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_aquaculture.md
 ---
 
 Invertebrates are major components of global aquaculture and fisheries. Farmed invertebrates include shellfish (oysters, mussels, clams, scallops), crustaceans (shrimp, prawns, crayfish), and cephalopods (squid, octopus). Wild-caught invertebrates include crabs, lobsters, shrimp, squid, and many others. Aquaculture is the fastest-growing food production sector and now supplies over half of the fish and shellfish consumed by humans.

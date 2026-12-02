@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/wildlife_health/wildlife_health_and_disease_surveillance.md
 ---
 
 Wildlife health is the study of disease, injury, and well-being in wild animal populations. Wildlife diseases can have significant ecological, conservation, and public health implications. Disease surveillance in wildlife is challenging due to sampling difficulties, diagnostic limitations, and funding constraints. This document covers principles of wildlife health, major disease systems, and surveillance approaches.

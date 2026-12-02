@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-140
 keywords: [advanced-statistics, multilevel-modeling, structural-equation-modeling, bayesian-statistics, item-response-theory, power-analysis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/05_STATISTICS_PSYCHOMETRICS/CH140_ADVANCED_STATISTICAL_METHODS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Advanced Statistical Methods for Psychological Research

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/corymb.md
 ---
 
 A **corymb** is a flat-topped or convex inflorescence where flowers are borne on pedicels of unequal length — outer flowers have longer pedicels, bringing all flowers to approximately the same level. This creates a flattened or rounded cluster. Corymbs are common in many families (e.g., Brassicaceae, Rosaceae, Apiaceae).

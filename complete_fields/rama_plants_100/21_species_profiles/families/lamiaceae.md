@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/lamiaceae.md
 ---
 
 **Lamiaceae** (the mint family; synonym *Labiatae*) is a large cosmopolitan family with roughly **7,500–8,000 species** in ~230–250 genera (POWO estimates). Members are predominantly herbs (rarely shrubs or trees) characterized by **square stems**, **opposite leaves**, **bilabiate flowers** (two-lipped corollas), and **aromatic essential oils**. The family is one of the most important sources of culinary herbs, medicinal plants, and essential oils worldwide.

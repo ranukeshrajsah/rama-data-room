@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Graham et al. 2006 (Plant Development); Taiz & Zeiger 2010; Steeves & Sussex 1989
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/meristems/shoot_apical_meristem.md
 ---
 
 The **shoot apical meristem (SAM)** is the dome-shaped region of undifferentiated, dividing cells at the tip of every shoot that generates all above-ground organs — leaves, stems, axillary buds, and flowers. It is the plant's primary source of new growth, persisting for the plant's entire life and enabling indeterminate (open-ended) growth. Understanding the SAM is essential for development, architecture, and responses to environment.

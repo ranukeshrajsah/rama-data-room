@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Cauchy-Schwarz, inner product, inequality, vectors, analysis]
 sources: [Axler "Linear Algebra Done Right", Rudin "Principles of Mathematical Analysis", Steele "The Cauchy-Schwarz Master Class"]
 related: [eq-rank-nullity, mf-linear-algebra, mf-information-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_cauchy_schwarz.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Cauchy–Schwarz Inequality

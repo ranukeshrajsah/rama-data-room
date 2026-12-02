@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-molb
 keywords: [transposable elements, DNA transposons, retrotransposons, LINEs, SINEs, LTR retrotransposons, endogenous retroviruses, genome expansion, genomic conflict, exaptation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/09_MOLECULAR_AND_GENOMIC_EVOLUTION/37_transposable_elements_and_genome_dynamics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Transposable Elements and Genome Dynamics

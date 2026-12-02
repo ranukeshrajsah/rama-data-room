@@ -1,3 +1,10 @@
+---
+title: "20 — Retirement and Decumulation Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/20_Retirement_Decumulation_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20 — Retirement and Decumulation Strategies
 
 ## 20.1 The Decumulation Problem

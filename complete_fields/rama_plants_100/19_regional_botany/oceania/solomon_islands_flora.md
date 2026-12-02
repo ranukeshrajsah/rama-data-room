@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/solomon_islands_flora.md
 ---
 
 **The Solomon Islands flora** comprises the vascular plants of the **Solomon Islands** — an archipelago of ~990 islands in the western Pacific Ocean, east of Papua New Guinea and north of Vanuatu — characterized by an exceptionally diverse flora of roughly **3,500–4,500 vascular plant species**, high endemism (especially in the montane forests of the larger islands), and a flora shaped by its position at the junction of the Malesian and Pacific biogeographic realms — see *papua_new_guinea_flora.md* for the adjacent island flora and *pacific_island_floras.md* for the broader Pacific context.

@@ -1,3 +1,10 @@
+---
+title: 29. Event Studies and Abnormal Returns in Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/31_Event_Studies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 29. Event Studies and Abnormal Returns in Financial Time Series
 
 ## 29.1 The Event Study Methodology

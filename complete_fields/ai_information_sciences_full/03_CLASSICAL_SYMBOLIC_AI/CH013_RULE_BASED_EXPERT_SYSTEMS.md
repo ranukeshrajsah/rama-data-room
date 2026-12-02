@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [rule-based systems, production systems, expert systems, if-then rules, forward chaining, backward chaining, conflict resolution, rule engines, knowledge acquisition, MYCIN, XCON]
 evidence_labels: [ESTABLISHED, HISTORICAL, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/03_CLASSICAL_SYMBOLIC_AI/CH013_RULE_BASED_EXPERT_SYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Rule-Based Systems, Production Systems, and Expert Systems

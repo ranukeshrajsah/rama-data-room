@@ -1,3 +1,10 @@
+---
+title: "High-Frequency Volatility Estimation: Two-Scales, Pre-Averaging, and Realized Kernels"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/10_HIGH_FREQUENCY_VOL_ESTIMATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # High-Frequency Volatility Estimation: Two-Scales, Pre-Averaging, and Realized Kernels
 
 ## 1. Introduction

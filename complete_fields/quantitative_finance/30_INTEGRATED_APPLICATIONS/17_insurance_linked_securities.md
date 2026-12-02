@@ -1,3 +1,11 @@
+---
+title: "17 — Pricing and Managing an Insurance-Linked Securities (ILS) Portfolio"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/17_insurance_linked_securities.md
+document_type: document
+last_reviewed: 2026-11-30
+key_feature: "cat bond returns depend on **natural catastrophe occurrence**, not market risk — making them a genuine diversifier."
+---
 # 17 — Pricing and Managing an Insurance-Linked Securities (ILS) Portfolio
 
 ## 17.1 Situation and Mandate

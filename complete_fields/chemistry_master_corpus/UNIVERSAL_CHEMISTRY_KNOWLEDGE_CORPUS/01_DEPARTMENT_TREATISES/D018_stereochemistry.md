@@ -1,3 +1,10 @@
+---
+title: "D018 — Stereochemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D018_stereochemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D018 — Stereochemistry
 - Domain ID: D018
 - Department: IV — Organic Chemistry

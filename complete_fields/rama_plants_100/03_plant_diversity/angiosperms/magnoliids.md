@@ -10,6 +10,7 @@ geographic_scope: global — tropical and subtropical regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/magnoliids.md
 ---
 
 **Magnoliids** are a diverse group of angiosperms comprising ~9,000 species in ~11 orders and ~20 families. They include magnolias, laurels, peppers, and many other familiar plants. Magnoliids are the sister group to eudicots and monocots, and they retain many ancestral features that provide insights into early angiosperm evolution. They are found worldwide, especially in tropical and subtropical regions.

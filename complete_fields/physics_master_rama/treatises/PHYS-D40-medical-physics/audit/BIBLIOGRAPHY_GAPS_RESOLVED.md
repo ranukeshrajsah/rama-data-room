@@ -1,3 +1,13 @@
+---
+title: "PHYS-D40 — BIBLIOGRAPHY GAP CLOSURE AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D40-medical-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: 2026-11-24
+scope: Named-but-uncited references recorded in the SESSION CONTINUITY
+method: Each candidate was verified by web search against independent
+---
 # PHYS-D40 — BIBLIOGRAPHY GAP CLOSURE AUDIT
 
 **Date:** 2026-11-24

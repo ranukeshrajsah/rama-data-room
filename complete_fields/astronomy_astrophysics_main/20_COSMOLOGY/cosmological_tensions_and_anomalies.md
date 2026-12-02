@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent
 evidence_labels: [CONTESTED, MULTI-OBSERVATION SUPPORTED, PRELIMINARY, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/20_COSMOLOGY/cosmological_tensions_and_anomalies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 358. Cosmological Tensions and Anomalies

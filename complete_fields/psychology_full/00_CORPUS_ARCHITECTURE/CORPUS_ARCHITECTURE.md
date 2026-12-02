@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-architect
 keywords: [corpus-design, information-architecture, psychology, directory-structure, documentation]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/00_CORPUS_ARCHITECTURE/CORPUS_ARCHITECTURE.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Corpus Architecture — Design Rationale

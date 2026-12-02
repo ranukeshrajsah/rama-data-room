@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/bracteole.md
 ---
 
 A **bracteole** (or **bractlet**) is a small bract borne on a flower stalk (pedicel), typically in pairs below the flower. It is smaller than a bract and is associated with the individual flower rather than the inflorescence. Bracteoles are common in many families (e.g., Fabaceae, Ranunculaceae).

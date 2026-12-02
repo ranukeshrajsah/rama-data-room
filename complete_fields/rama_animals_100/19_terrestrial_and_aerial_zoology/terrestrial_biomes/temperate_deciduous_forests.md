@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/temperate_deciduous_forests.md
 ---
 
 Temperate deciduous forests are found in temperate regions with moderate climates and distinct seasons. They are characterized by trees that shed their leaves in autumn and grow new leaves in spring, and they support diverse communities of plants and animals. Temperate deciduous forests are among the most productive and biodiverse terrestrial ecosystems on Earth, but they have also been heavily impacted by human activities. This document describes temperate deciduous forest ecology, its animal communities, and its conservation significance.

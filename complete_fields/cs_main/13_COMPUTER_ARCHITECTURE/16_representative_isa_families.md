@@ -1,4 +1,4 @@
-\---
+---
 id: "13-16"
 title: "Representative Architectures: x86-64, Armv8/9, and RISC-V Implementation Notes"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-03", "13-04", "13-11"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/16_representative_isa_families.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Representative Architectures: x86-64, Armv8/9, and RISC-V
 

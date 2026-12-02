@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/vertebrate_appendicular_skeleton_and_limb_girdles.md
 ---
 
 **Appendicular skeleton** comprises the bones of the limbs and their supporting girdles — pectoral (shoulder) and pelvic girdles. It provides structural support for locomotion, manipulation, and weight-bearing. This document covers appendicular skeletal anatomy across vertebrates — girdle structure, limb bone patterns, joint types, and functional specialization.

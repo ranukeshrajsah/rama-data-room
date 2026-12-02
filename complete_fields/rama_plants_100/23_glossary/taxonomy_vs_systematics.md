@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/taxonomy_vs_systematics.md
 ---
 
 **Taxonomy** is the science of naming and classifying organisms — it provides the names and categories for biodiversity. **Systematics** is the broader science that includes taxonomy but also studies evolutionary relationships, classification, and biodiversity patterns. Taxonomy is a subset of systematics.

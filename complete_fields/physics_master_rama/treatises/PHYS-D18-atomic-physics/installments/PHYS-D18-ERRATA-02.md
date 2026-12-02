@@ -1,3 +1,11 @@
+---
+title: "PHYS-D18 — ERRATA INSTALLMENT 02 (Re-Audit Residual Corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/installments/PHYS-D18-ERRATA-02.md
+document_type: treatise
+last_reviewed: 2026-11-30
+installment: "ERRATA-02 · **Date applied:** 2026-11-24 · **Basis:** `audit/PHYS-D18_REAUDIT.md` §5 residuals R-1–R-4 · **Standard:** STANDARDS_ADDENDUM S4 — corrections recorded here as dated notes; **no installment prose was silently rewritten**. This installment dispositions the four documentation/labeling residuals found during re-audit of ERRATA-01; all physics corrections from ERRATA-01 (E-1–E-14 + Mi-4) were verified correct by the re-audit and are unaffected."
+---
 # PHYS-D18 — ERRATA INSTALLMENT 02 (Re-Audit Residual Corrections)
 
 **Installment:** ERRATA-02 · **Date applied:** 2026-11-24 · **Basis:** `audit/PHYS-D18_REAUDIT.md` §5 residuals R-1–R-4 · **Standard:** STANDARDS_ADDENDUM S4 — corrections recorded here as dated notes; **no installment prose was silently rewritten**. This installment dispositions the four documentation/labeling residuals found during re-audit of ERRATA-01; all physics corrections from ERRATA-01 (E-1–E-14 + Mi-4) were verified correct by the re-audit and are unaffected.

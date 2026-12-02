@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/life_cycles_and_transmission/transmission_ecology_of_parasites.md
 ---
 
 Transmission is the process by which parasites move from one host to another. It is the central bottleneck of most parasite life cycles: a parasite may produce thousands or millions of offspring, yet only a tiny fraction reach a new host. Transmission ecology studies the factors that determine whether transmission succeeds—host density, contact patterns, environmental survival, vector competence, and host susceptibility. This document examines transmission in depth.

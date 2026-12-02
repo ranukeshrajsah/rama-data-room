@@ -1,3 +1,11 @@
+---
+title: "Economics × Psychology — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_psychology.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Behavioral economics, neuroeconomics, and social psychology's contributions to economic theory — and the limits of importing psychological findings into aggregate models."
+---
 # Economics × Psychology — Method Transfer Notes
 
 **Scope:** Behavioral economics, neuroeconomics, and social psychology's contributions to economic theory — and the limits of importing psychological findings into aggregate models.

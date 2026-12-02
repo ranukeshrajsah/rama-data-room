@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [molecular diagnostics, PCR, NAAT, antimicrobial susceptibility testing, disk diffusion, broth microdilution, MALDI-TOF, resistance genes, whole genome sequencing, multiplex panels, stewardship, MIC, breakpoints]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH085_CLINICAL_MICROBIOLOGY_MOLECULAR_DIAGNOSTICS_AND_SUSCEPTIBILITY_TESTING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical Microbiology II: Molecular Diagnostics, Antimicrobial Susceptibility Testing, and Result Interpretation

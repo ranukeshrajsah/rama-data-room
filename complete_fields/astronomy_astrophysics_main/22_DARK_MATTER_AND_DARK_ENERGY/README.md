@@ -1,3 +1,10 @@
+---
+title: "Department 22 — Dark Matter and Dark Energy"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/22_DARK_MATTER_AND_DARK_ENERGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 22 — Dark Matter and Dark Energy
 
 Master-corpus treatises on the dark sector — the observational

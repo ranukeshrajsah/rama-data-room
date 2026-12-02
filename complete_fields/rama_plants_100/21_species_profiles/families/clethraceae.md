@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Northern Hemisphere and montane tropi
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/clethraceae.md
 ---
 
 **Clethraceae** (the clethra family) is a small family of roughly **85–90 species** in 2 genera (*Clethra* and *Pentaphylax* depending on treatment) (POWO estimates). Members are predominantly **woody shrubs or small trees**, characterized by **alternate leaves**, **actinomorphic flowers** with **5 sepals and 5 petals**, **superior ovaries**, and **capsule fruits**. The family is best known for *Clethra alnifolia* (summersweet), a popular ornamental shrub, and includes the Japanese montane genus *Pentaphylax*.

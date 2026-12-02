@@ -1,3 +1,12 @@
+---
+title: "Exchange & Reference Data Catalog"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/06_EXCHANGE_AND_REFERENCE_DATA.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Exchange-traded and reference datasets — NYSE, Nasdaq, LSE, Deutsche Börse/Xetra, CME, Eurex — covering equities, fixed income, FX, futures, options, and benchmarks."
+---
 # Exchange & Reference Data Catalog
 
 **Status:** Deep (first pass)

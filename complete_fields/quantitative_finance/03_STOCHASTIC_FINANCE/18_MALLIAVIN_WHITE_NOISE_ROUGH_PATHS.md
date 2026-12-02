@@ -1,3 +1,10 @@
+---
+title: "Malliavin Calculus, White Noise Analysis, and Rough Paths"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/18_MALLIAVIN_WHITE_NOISE_ROUGH_PATHS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Malliavin Calculus, White Noise Analysis, and Rough Paths
 
 ## 1. Introduction

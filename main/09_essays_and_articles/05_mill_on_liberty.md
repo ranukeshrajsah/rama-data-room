@@ -1,3 +1,11 @@
+---
+title: 05 mill on liberty
+corpus_id: main
+corpus_path: main/09_essays_and_articles/05_mill_on_liberty.md
+document_type: document
+last_reviewed: 2026-11-30
+john_stuart_mill_on_liberty: "THE HARM PRINCIPLE, INDIVIDUALITY, AND THE"
+---
 ================================================================================
 JOHN STUART MILL ON LIBERTY: THE HARM PRINCIPLE, INDIVIDUALITY, AND THE
 LIMITS OF MAJORITY POWER

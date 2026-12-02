@@ -1,3 +1,10 @@
+---
+title: "22.19 Carbon Markets Deep Dive, Metals Markets, and Commodity Index Construction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/19_CARBON_MARKETS_METALS_COMMODITY_INDICES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.19 Carbon Markets Deep Dive, Metals Markets, and Commodity Index Construction
 
 ## 1. Introduction

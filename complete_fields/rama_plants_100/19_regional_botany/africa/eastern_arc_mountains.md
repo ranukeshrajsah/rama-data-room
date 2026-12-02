@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/eastern_arc_mountains.md
 ---
 
 **The Eastern Arc Mountains flora** comprises the vascular plants of a chain of ancient, isolated mountain blocks running roughly north–south through Kenya and Tanzania — the **Taita Hills, Pare Mountains, Usambara Mountains, Nguru Mountains, Uluguru Mountains, Ukaguru Mountains, Mahenge Mountains, and Udzungwa Mountains** — plus the associated coastal forests. These mountains are among the oldest and most botanically distinctive landscapes in Africa, with an exceptionally high rate of endemism produced by millions of years of isolation in a tropical climate.

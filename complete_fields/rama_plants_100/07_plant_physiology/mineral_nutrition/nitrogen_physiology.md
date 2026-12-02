@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/mineral_nutrition/nitrogen_physiology.md
 ---
 
 **Nitrogen physiology** encompasses the acquisition, assimilation, transport, and utilization of nitrogen — the most abundant mineral nutrient in plant tissue and the element most frequently limiting plant growth. Plants absorb nitrogen primarily as nitrate (NO₃⁻) or ammonium (NH₄⁺), assimilate it into amino acids through the glutamine/glutamate pathway, distribute it via xylem and phloem, and deploy it to synthesize proteins, nucleic acids, chlorophyll, and secondary metabolites. Because nitrogen is central to photosynthetic capacity, leaf area development, and yield, its physiology intersects virtually every aspect of plant function.

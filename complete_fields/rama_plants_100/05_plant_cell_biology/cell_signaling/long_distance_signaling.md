@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_signaling/long_distance_signaling.md
 ---
 
 **Long-distance signaling** is the transmission of information across plant tissues — from roots to shoots, leaves to roots, and within tissues — enabling coordinated responses to environmental stimuli and developmental cues. Plants lack a nervous system, so they use a combination of **chemical signals** (hormones, peptides, RNAs), **electrical signals** (action potentials, variation potentials), **hydraulic signals** (pressure waves), and **symplastic signals** (Ca²⁺ waves, ROS) to transmit information over distances ranging from centimeters to meters.

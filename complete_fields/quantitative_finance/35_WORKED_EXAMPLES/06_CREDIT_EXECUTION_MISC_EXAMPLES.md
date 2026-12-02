@@ -1,3 +1,12 @@
+---
+title: "Worked Examples — Credit, Execution, and Miscellaneous"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/06_CREDIT_EXECUTION_MISC_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "CDS spread approximation, credit triangle, Almgren–Chriss intuition, variance swap, covered interest parity, and a Sharpe-ratio calculation."
+---
 # Worked Examples — Credit, Execution, and Miscellaneous
 
 **Status:** Deep

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/flowering/flowering_time_genes.md
 ---
 
 Flowering time in plants is controlled by a relatively small set of regulatory genes that act as integrators of environmental and endogenous signals. Four genes — **FT**, **FLC**, **SOC1**, and **CO** — form the core of the best-characterized network, discovered primarily in *Arabidopsis thaliana*. These genes are not universal names across all species; orthologs exist in crops and other plants but may have different names (e.g., *Hd3a* in rice, *VRN3* in wheat are FT orthologs). Understanding this network explains how plants measure day length, remember winter, and time reproduction (see `floral_induction.md`, `photoperiodism_in_plants.md`, `vernalization.md`).

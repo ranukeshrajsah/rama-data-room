@@ -9,6 +9,8 @@ geographic_scope: global — pantropical, strongest in tropical Asia and South A
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Alismatales, Araceae); POWO; World Checklist of Araceae; Croat 1998; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/araceae_genera_catalogue.md
+document_type: document
 ---
 
 # Araceae (Arum/Philodendron Family) — Major Genera Catalogue

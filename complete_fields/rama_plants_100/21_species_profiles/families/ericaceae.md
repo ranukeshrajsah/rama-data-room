@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/ericaceae.md
 ---
 
 **Ericaceae** (the heath family) is a large cosmopolitan family with roughly **3,500–4,000 species** in ~120–130 genera (POWO estimates). Members are predominantly woody plants (trees, shrubs, and some herbs) characterized by **alternate leaves** (often with **rolled margins** or **leathery texture**), **urceolate or campanulate flowers** (often with fused petals), **superior or inferior ovaries**, and often **fleshy berries** or **capsules**. The family includes many important ornamental plants, fruit crops, and medicinal plants.

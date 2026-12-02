@@ -1,3 +1,12 @@
+---
+title: "Worked Examples — Fixed Income: Duration, Convexity, Yield Curve"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/03_FIXED_INCOME_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Bond pricing, Macaulay/modified duration, convexity, DV01, yield curve bootstrapping, and spot/forward rate extraction."
+---
 # Worked Examples — Fixed Income: Duration, Convexity, Yield Curve
 
 **Status:** Deep

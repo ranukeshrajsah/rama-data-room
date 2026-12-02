@@ -1,3 +1,10 @@
+---
+title: "11 — API Design for Data Services"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/11_API_DESIGN_DATA_SERVICES.md
+document_type: document
+last_reviewed: 2024-01-15
+---
 # 11 — API Design for Data Services
 
 ## 11.1 API design principles for data services

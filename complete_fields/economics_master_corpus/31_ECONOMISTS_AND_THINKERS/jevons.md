@@ -8,6 +8,11 @@ country: United Kingdom
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "William Stanley Jevons (1835–1882)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/jevons.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # William Stanley Jevons (1835–1882)

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/hordeum.md
 ---
 
 *Hordeum* L. is the barley genus of the grass family Poaceae, containing the world's fourth most important cereal crop and its wild relatives. Barley was domesticated in the Fertile Crescent and is one of the founding crops of agriculture.

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/dna_barcoding_and_molecular_identification.md
 ---
 
 **DNA barcoding** is the use of a short, standardized DNA sequence — the "barcode" — to identify an organism by comparison with a reference database. In plants, barcoding uses one or more of several standard markers (rbcL, matK, ITS, trnH-psbA) because no single marker resolves all plant species. Molecular identification extends barcoding to include phylogenetic placement, species delimitation, and detection of hybrids and cryptic species. This document describes the markers, methods, databases, and limitations of molecular plant identification; see `morphological_identification.md`, `identification_keys.md`, `herbarium_comparison_methods.md`, and `identification_uncertainty.md`.

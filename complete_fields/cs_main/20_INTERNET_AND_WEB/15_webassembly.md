@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["WebAssembly Core Specification (W3C)", "WebAssembly System Interface (WASI)", "Mozilla Hacks, 'WebAssembly: A New Hope for the Web'", "Figma engineering blog", "Rust Wasm book"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/15_webassembly.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # WebAssembly: Near-Native Performance in the Browser

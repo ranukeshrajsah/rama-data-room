@@ -1,3 +1,10 @@
+---
+title: "Isotope Archive — Detailed Isotope Records (ISO-000098 onward)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/isotopes_detailed.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # Isotope Archive — Detailed Isotope Records (ISO-000098 onward)
 - Archive: Element archive extension (agent EL2)
 - File: `02_ELEMENT_ARCHIVE/isotopes_detailed.md`

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div09-11
 keywords: [intelligent robotics, perception-action, navigation, reinforcement learning, imitation learning, task planning, human-robot interaction, collaborative robots, robot learning]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/11_ROBOTICS_EMBODIED_INTELLIGENCE/CH057_INTELLIGENT_ROBOTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Intelligent Robotics — Perception, Learning, and Human-Robot Interaction

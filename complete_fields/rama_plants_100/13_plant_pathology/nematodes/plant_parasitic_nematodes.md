@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Perry & Moens 2011; Siddiqui 1982; Jones et al. 2013
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/nematodes/plant_parasitic_nematodes.md
 ---
 
 **Plant-parasitic nematodes** are microscopic roundworms that infect plants, causing a wide range of diseases including stunting, wilting, root galls, and yield loss. They are among the most important plant pests, causing billions of dollars in losses annually and affecting a wide range of crops.

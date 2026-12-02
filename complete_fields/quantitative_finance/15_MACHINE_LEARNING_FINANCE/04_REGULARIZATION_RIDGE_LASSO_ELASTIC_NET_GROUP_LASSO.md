@@ -1,3 +1,10 @@
+---
+title: 15.4 Regularization and Shrinkage for Financial Prediction
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/04_REGULARIZATION_RIDGE_LASSO_ELASTIC_NET_GROUP_LASSO.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.4 Regularization and Shrinkage for Financial Prediction
 
 ## 15.4.1 Motivation: Why Regularization Is Mandatory in Finance

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-casec
 keywords: [dog domestication, maize domestication, teosinte, domestication syndrome, echolocation, convergent evolution, ancient DNA]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/case_studies_domestication_convergence_and_sensory.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Case Studies — Domestication, Convergence, and Sensory Evolution

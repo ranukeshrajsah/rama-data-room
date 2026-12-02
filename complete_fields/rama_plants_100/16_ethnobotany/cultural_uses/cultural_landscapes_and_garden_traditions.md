@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/cultural_uses/cultural_landscapes_and_garden_traditions.md
 ---
 
 **Cultural landscapes** are landscapes shaped by human interaction with nature over time, reflecting cultural values, practices, and histories. **Garden traditions** are culturally specific approaches to cultivating plants for aesthetic, practical, spiritual, or social purposes. This document surveys major cultural landscape and garden traditions worldwide.

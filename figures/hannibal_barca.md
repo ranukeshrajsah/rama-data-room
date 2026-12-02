@@ -1,3 +1,11 @@
+---
+title: Hannibal barca
+corpus_id: figures
+corpus_path: figures/hannibal_barca.md
+document_type: document
+last_reviewed: 2026-11-30
+bce: "the Alpine crossing, Trebia, Trasimene, and"
+---
 ================================================================================
                           HANNIBAL BARCA
                   A Comprehensive Historical Biography

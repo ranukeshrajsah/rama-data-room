@@ -1,3 +1,20 @@
+---
+title: "Econometric Methods — Equations & Models Archive"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/26_EQUATIONS_AND_MODELS/econometrics_methods.md
+document_type: document
+last_reviewed: 2026-11-30
+formula: "τ̂_DiD = (Ȳ_T,post − Ȳ_T,pre) − (Ȳ_C,post − Ȳ_C,pre), where T = treated group, C = control group, post = after treatment, pre = before treatment."
+variables: "Ȳ = mean outcome; T = treatment group indicator; C = control group; post = post-treatment period; pre = pre-treatment period; τ = treatment effect."
+units: "Outcome in original units; τ in same units as outcome."
+assumptions: "Parallel trends — treated and control groups would have followed same trend absent treatment; no anticipation; no spillovers; stable composition; exogeneity of treatment assignment (conditional on observables in extended versions)."
+origin: "Snow (1855) for cholera; modern formalization by Ashenfelter (1978), Card (1990/1999), Angrist–Pischke (2008)."
+interpretation: Compares change in outcome for treated vs. control before/after treatment. Difference-in-differences isolates treatment effect by differencing out common time trends.
+applications: "Policy evaluation (minimum wage, job training, Medicaid expansion), program evaluation, natural experiments."
+limitations: "Parallel trends assumption untestable (can test pre-trends); selection bias if treatment assignment correlated with trends; spillovers violate SUTVA; anticipation effects."
+extensions: "Event-study DiD (dynamic effects); staggered adoption (Callaway–Sant'Anna, Sun–Abraham); synthetic control (Abadie–Gardeazabal); triple differences; instrumental variables DiD."
+numerical_example: "Treated group: pre-treatment mean wage = $15, post = $17 (change +$2). Control group: pre = $14, post = $14.50 (change +$0.50). DiD estimate = 2.00 − 0.50 = $1.50 — treatment increased wages by $1.50/hour. If parallel trends violated (treated group was already growing faster), DiD overestimates effect."
+---
 # Econometric Methods — Equations & Models Archive
 
 Scope: causal inference and estimation methods. All formulas assume standard econometric conventions. **Every method is conditional on its assumptions; none is a universal law.**

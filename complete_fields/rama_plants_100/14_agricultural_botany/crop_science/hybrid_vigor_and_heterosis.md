@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/hybrid_vigor_and_heterosis.md
 ---
 
 **Heterosis**, also called **hybrid vigor**, is the phenomenon where the progeny of a cross between genetically distinct parents outperform both parents for traits such as yield, vigour, and stress tolerance. Hybrid breeding exploits this effect and is the foundation of modern seed industries for maize, rice, sunflower, and many vegetables.

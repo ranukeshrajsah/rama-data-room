@@ -13,6 +13,10 @@ sources: ["Hoare 1969 axiomatic basis", "Dijkstra — weakest precondition", "Fl
 evidence_class: mathematically_proven
 related: [fm-001, fm-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/02_hoare_logic_verification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Hoare Logic and Deductive Program Verification

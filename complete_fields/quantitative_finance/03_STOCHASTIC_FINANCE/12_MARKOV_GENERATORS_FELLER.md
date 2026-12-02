@@ -1,3 +1,10 @@
+---
+title: "Markov Processes, Generators, and Feller Processes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/12_MARKOV_GENERATORS_FELLER.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Markov Processes, Generators, and Feller Processes
 
 ## 1. Introduction

@@ -1,3 +1,10 @@
+---
+title: "07 — The Term Structure of Interest Rates: Term Premiums, Expectations, and Yield-Curve Forecasting"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/07_yield_curve_term_premium_forecasting.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07 — The Term Structure of Interest Rates: Term Premiums, Expectations, and Yield-Curve Forecasting
 
 ## 7.1 Decomposing the Yield Curve

@@ -1,4 +1,4 @@
-\---
+---
 id: "14-12"
 title: "Hardware Verification: Ensuring Correctness in Digital Design"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["14-06", "14-11", "14-13"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/12_hardware_verification.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Hardware Verification
 

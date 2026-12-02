@@ -1,3 +1,10 @@
+---
+title: "15. XVA Quantitative Methods: Simulation, Calibration, and Sensitivity Computation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/15_xva_quantitative_methods.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15. XVA Quantitative Methods: Simulation, Calibration, and Sensitivity Computation
 
 ## 15.1 Introduction

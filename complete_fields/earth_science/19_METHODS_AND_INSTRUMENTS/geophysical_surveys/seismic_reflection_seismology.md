@@ -6,6 +6,10 @@ status: first_pass
 kind: treatise
 department: 29 — Earth Science Methods, Instruments & Experimentation
 path: geophysical_surveys/seismic_reflection_seismology.md
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/geophysical_surveys/seismic_reflection_seismology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Seismic Reflection Seismology

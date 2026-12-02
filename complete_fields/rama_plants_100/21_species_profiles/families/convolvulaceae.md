@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/convolvulaceae.md
 ---
 
 **Convolvulaceae** (the morning glory family) is a large cosmopolitan family with roughly **1,900–2,000 species** in ~55–65 genera (POWO estimates). Members are predominantly herbaceous vines (rarely shrubs or trees) characterized by **tendrils** (often absent), **alternate leaves** (often lobed or palmately veined), **fused corollas** (often funnel-shaped), and **capsule or berry fruits**. The family includes many important food crops, medicinal plants, and notorious weeds.

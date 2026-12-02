@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nutrition_metabolism/vertebrate_feeding_mechanics_and_digestive_physiology.md
 ---
 
 **Feeding mechanics** is how animals acquire, process, and ingest food — from prey capture to mastication to swallowing. **Digestive physiology** is how the gastrointestinal tract breaks down food, absorbs nutrients, and eliminates waste. This document covers the mechanics of feeding and the physiology of digestion across vertebrates — from fish suction feeding to mammalian mastication and rumination.

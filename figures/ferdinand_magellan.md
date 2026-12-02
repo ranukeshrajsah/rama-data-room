@@ -1,3 +1,10 @@
+---
+title: Ferdinand magellan
+corpus_id: figures
+corpus_path: figures/ferdinand_magellan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             FERDINAND MAGELLAN, c. 1480–1521 CE
      A TREATISE ON THE LIFE, EXPLORATION, AND ENDURING

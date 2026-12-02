@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/principles/noninfectious_disease_and_metabolic_disorders.md
 ---
 
 Noninfectious diseases are caused by factors other than pathogenic microorganisms—genetic defects, nutritional imbalances, metabolic disorders, degenerative processes, immune-mediated diseases, neoplasia, environmental toxins, and trauma. They are a major cause of morbidity and mortality in animals, especially in intensive production systems. This document covers major categories of noninfectious disease.

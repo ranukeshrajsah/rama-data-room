@@ -1,3 +1,10 @@
+---
+title: "Department 16 — Interstellar & Intergalactic Medium"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/16_INTERSTELLAR_MEDIUM/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 16 — Interstellar & Intergalactic Medium
 
 18 treatises covering the interstellar medium (ISM), its phases,

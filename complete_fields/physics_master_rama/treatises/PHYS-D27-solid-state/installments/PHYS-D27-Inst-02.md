@@ -1,3 +1,26 @@
+---
+title: "PHYSICS DOMAIN 27 — SOLID STATE PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/installments/PHYS-D27-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D27
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 27
+domain_title: Solid State Physics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,250 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 2 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics at the level of PHYS-D20; statistical mechanics at the level of PHYS-D07; electromagnetism at the level of PHYS-D11"
+mathematical_requirements: "Linear algebra, Fourier analysis, group theory, partial differential equations, variational calculus, tensor calculus"
+experimental_requirements: "None assumed; experiments documented with evidence levels inline"
+primary_sources: "Bardeen & Brattain 1948; Shockley 1949/1950; Hohenberg & Kohn 1964; Kohn & Sham 1965; Novoselov et al. 2004; Nobel lectures 1956/1986/1987/1998/2000/2010"
+---
 # PHYSICS DOMAIN 27 — SOLID STATE PHYSICS
 
 ```

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/27_computational_zoology/bioinformatics/gene_expression_and_transcriptomics.md
 ---
 
 # Gene Expression and Transcriptomics in Animal Research

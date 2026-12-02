@@ -8,6 +8,10 @@ date: "2026-11-24"
 word_count: ~6000
 status: "completed"
 evidence_notes: "Established deposit-type models, published exploration criteria, and industry-standard codes (JORC, NI 43-101, SAMREC). Deposit names, grades, and tonnages are widely published figures; specific numbers are representative and should be verified against current disclosures before reuse."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/economic_geology/ore_deposits_and_mineral_systems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ore Deposits and Mineral Systems

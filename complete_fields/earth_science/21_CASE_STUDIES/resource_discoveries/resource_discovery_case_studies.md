@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 scope: "Case studies of landmark mineral, metal, and hydrocarbon discoveries, 1867–present, covering orogenic gold, porphyry copper, IOCG, rare earths, diamonds, conventional oil and gas, shale gas, and deepwater petroleum."
 convention: "Production figures are approximate and change over time; reserves are classified under SEC/CRIRSCO-style categories where relevant. Uncertain values are labeled."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/21_CASE_STUDIES/resource_discoveries/resource_discovery_case_studies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Resource Discovery Case Studies

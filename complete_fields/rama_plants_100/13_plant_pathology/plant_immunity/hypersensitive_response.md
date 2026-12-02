@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lamb, 1996; Greenberg & Yao 2004; Mur et al. 2008; Jones & Dangl 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/hypersensitive_response.md
 ---
 
 The **hypersensitive response (HR)** is a form of programmed cell death in plants that is triggered by pathogen infection. It is a key component of effector-triggered immunity (ETI) and serves to confine pathogens to a small area, preventing their spread throughout the plant.

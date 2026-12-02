@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/body_plan/segmentation_and_metamerism.md
 ---
 
 **Segmentation** — the repetition of body units along the body axis — is one of the most striking organizational principles in animal anatomy. From the repeating vertebrae of vertebrates to the segments of annelid worms, arthropod tagmata, and the somites of chordate embryos, segmentation allows modular construction: each unit can specialize while retaining developmental and functional similarity to its neighbors. This document covers the types, origins, and functional significance of segmentation across animals.

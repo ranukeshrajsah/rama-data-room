@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/molecular_biology/noncoding_rnas_in_plants.md
 ---
 
 Noncoding RNAs (ncRNAs) are functional RNA molecules that are not translated into protein. In plants they constitute a large and rapidly expanding fraction of the transcriptome — ribosomal RNAs, transfer RNAs, small regulatory RNAs (miRNAs, siRNAs — see `rna_interference_and_small_rnas.md`), and diverse long noncoding RNAs (lncRNAs). Plant ncRNAs regulate gene expression at transcriptional, post-transcriptional, and translational levels, control chromatin state, and mediate genome defense (Buchanan et al.; Chen 2012; see `gene_regulation_and_transcription_factors.md`).

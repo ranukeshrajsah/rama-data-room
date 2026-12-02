@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/respiration/cellular_respiration_in_plants.md
 ---
 
 **Cellular respiration** in plants is the mitochondrial oxidative process that converts organic molecules — primarily carbohydrates produced by photosynthesis — into ATP, CO₂, and water. It provides the energy and carbon skeletons for biosynthesis, nutrient uptake, transport, growth, and stress responses, and operates continuously in all plant cells (photosynthetic and non-photosynthetic) throughout the day and night. Plant respiration differs from animal respiration in several respects: it is tightly coupled to photosynthesis (consuming some of the carbon fixed), it involves alternative oxidase and uncoupling pathways that dissipate energy as heat, and it operates in organs (roots, seeds, fruits) that may have very different energy demands than leaves.

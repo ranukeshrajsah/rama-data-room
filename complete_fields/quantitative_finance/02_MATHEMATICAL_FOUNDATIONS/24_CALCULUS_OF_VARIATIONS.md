@@ -1,3 +1,10 @@
+---
+title: Calculus of Variations
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/24_CALCULUS_OF_VARIATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Calculus of Variations
 
 ## 1. Introduction

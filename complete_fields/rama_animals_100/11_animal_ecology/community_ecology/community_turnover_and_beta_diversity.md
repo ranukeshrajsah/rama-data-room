@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Whittaker 1960; Magurran 1988; Jost 2007; Tuomisto 2010
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/community_turnover_and_beta_diversity.md
+document_type: document
 ---
 
 Community turnover — change in species composition over space or time — is a fundamental aspect of ecology. Beta diversity measures how species composition varies among sites. This document examines community turnover and beta diversity — their measurement, causes, and ecological significance.

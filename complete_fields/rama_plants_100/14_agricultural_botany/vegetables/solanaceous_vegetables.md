@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References table
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/vegetables/solanaceous_vegetables.md
 ---
 
 This document covers **solanaceous vegetables** — vegetables in the family Solanaceae, including tomato, pepper, eggplant, and potato (as a vegetable).

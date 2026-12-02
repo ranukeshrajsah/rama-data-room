@@ -1,12 +1,13 @@
 ---
-title: Relationship Records — Carnivorous Plants: Convergent Evolution and Trap Types
+title: "Relationship Records — Carnivorous Plants: Convergent Evolution and Trap Types"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/carnivorous_plants_overview.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: carnivorous_plants_overview
-document_type: comparative
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

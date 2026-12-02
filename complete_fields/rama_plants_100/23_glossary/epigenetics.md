@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/epigenetics.md
 ---
 
 **Epigenetics** is the study of heritable changes in gene expression that do not involve changes to the DNA sequence — modifications to DNA (methylation) or histones (acetylation, methylation) that alter gene activity without changing the genetic code. Epigenetics is a key mechanism of gene regulation and environmental response in plants.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/sequoia_wood_density.md
 ---
 
 # Giant Sequoia: Wood Properties, Longevity, and Fire Ecology

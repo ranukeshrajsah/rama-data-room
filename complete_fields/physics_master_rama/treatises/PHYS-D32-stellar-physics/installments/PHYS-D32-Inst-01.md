@@ -1,3 +1,25 @@
+---
+title: "PHYSICS DOMAIN 32 — STELLAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/installments/PHYS-D32-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D32
+department: "VII — Astrophysics and Cosmology"
+domain_number: 32
+domain_title: Stellar Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "84,000"
+actual_word_count: "~8,700 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 1 (of 10 planned)"
+academic_level: "Postgraduate / research monograph; assumes classical mechanics, thermodynamics, statistical mechanics, electromagnetism, and introductory quantum mechanics at statement level"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D06, PHYS-D07, PHYS-D08, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D23, PHYS-D31, PHYS-D33, PHYS-D34, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D48, PHYS-D49"
+experimental_requirements: "None assumed; observational techniques documented at survey level in Part 8"
+primary_sources: "Historical anchors verified in plan/RECONNAISSANCE.md §7; foundational papers keyed in plan/BIBLIOGRAPHY.md (Tier 1–6, entries B01–B546)"
+---
 # PHYSICS DOMAIN 32 — STELLAR PHYSICS
 
 ```

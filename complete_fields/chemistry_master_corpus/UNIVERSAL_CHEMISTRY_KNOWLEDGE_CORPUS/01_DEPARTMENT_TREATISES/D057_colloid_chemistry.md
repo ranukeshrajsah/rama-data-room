@@ -1,3 +1,10 @@
+---
+title: "D057 — Colloid Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D057_colloid_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D057 — Colloid Chemistry
 - Domain ID: D057
 - Department: XII — Solutions, Interfaces and Colloidal Systems

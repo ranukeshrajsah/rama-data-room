@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/larix.md
 ---
 
 *Larix* Mill. is the larch genus of the pine family Pinaceae, comprising deciduous conifers of boreal and montane forests across the Northern Hemisphere. Larches are the only major group of conifers that shed their needles annually, giving them striking golden autumn colour.

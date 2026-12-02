@@ -1,3 +1,11 @@
+---
+title: "PHYS-D04 DIMENSIONAL ANALYSIS AND PHYSICAL MEASUREMENT — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D04-dimensional-analysis-measurement/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "60,000 words (compact allocation per BLUEPRINT §13 — D04 may consolidate at 60k) | **Installments planned:** 8 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D04 DIMENSIONAL ANALYSIS AND PHYSICAL MEASUREMENT — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 60,000 words (compact allocation per BLUEPRINT §13 — D04 may consolidate at 60k) | **Installments planned:** 8 | **Research cutoff:** 2026-11-24

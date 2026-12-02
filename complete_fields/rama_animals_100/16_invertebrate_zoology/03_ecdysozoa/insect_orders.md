@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: order
 anatomical_system: integumentary, nervous, digestive, reproductive, locomotory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/insect_orders.md
 ---
 
 Insects are divided into numerous orders, each with distinct body plans, life cycles, and ecological roles. This document surveys the major insect orders, their defining features, and representative species. For general insect anatomy and physiology, see `insects.md`.

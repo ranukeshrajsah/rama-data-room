@@ -1,3 +1,11 @@
+---
+title: "Economics × Biology — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_biology.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Evolutionary economics, behavioral ecology, neuroeconomics, and epidemiological models — where biological concepts inform economic theory and where biological analogies fail."
+---
 # Economics × Biology — Method Transfer Notes
 
 **Scope:** Evolutionary economics, behavioral ecology, neuroeconomics, and epidemiological models — where biological concepts inform economic theory and where biological analogies fail.

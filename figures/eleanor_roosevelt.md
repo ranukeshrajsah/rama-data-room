@@ -1,3 +1,10 @@
+---
+title: Eleanor roosevelt
+corpus_id: figures
+corpus_path: figures/eleanor_roosevelt.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               ELEANOR ROOSEVELT, 1884–1962 CE
      A TREATISE ON THE LIFE, HUMAN RIGHTS, AND ENDURING

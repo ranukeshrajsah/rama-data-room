@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/cenozoic_vegetation_and_grasslands.md
 ---
 
 The **Cenozoic** (~66 million years ago to present) was the age of angiosperms — the "Age of Mammals" when flowering plants became dominant and diversified into the plant groups that dominate modern ecosystems. This era saw the rise of grasslands, the diversification of modern plant families, and the evolution of modern plant communities. This document summarizes the vegetation of the Cenozoic and its significance.

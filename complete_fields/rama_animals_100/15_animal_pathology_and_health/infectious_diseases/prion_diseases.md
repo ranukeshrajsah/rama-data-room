@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/infectious_diseases/prion_diseases.md
 ---
 
 Prion diseases (transmissible spongiform encephalopathies, TSEs) are fatal neurodegenerative diseases caused by misfolded proteins called prions. They affect many mammals and are characterized by long incubation periods, progressive neurological disease, and spongiform changes in the brain. This document covers the biology, major animal prion diseases, transmission, and public health implications.

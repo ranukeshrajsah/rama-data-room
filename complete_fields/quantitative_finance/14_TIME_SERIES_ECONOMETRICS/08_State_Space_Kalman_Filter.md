@@ -1,3 +1,10 @@
+---
+title: 08. State-Space Models and the Kalman Filter
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/08_State_Space_Kalman_Filter.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08. State-Space Models and the Kalman Filter
 
 ## 8.1 The State-Space Framework

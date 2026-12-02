@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: subphylum
 anatomical_system: integumentary, digestive, nervous, reproductive, respiratory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/crustacea_in_depth.md
 ---
 
 Crustaceans are among the most diverse and ecologically important arthropods, with over 70,000 described species occupying every aquatic habitat and some terrestrial niches. This document expands on the crustacean overview, focusing on molting, reproduction, larval development, and major ecological groups.

@@ -1,3 +1,11 @@
+---
+title: Naming Conventions
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/NAMING_CONVENTIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Normative for all new files; grandfather clause for pre-existing names."
+---
 # Naming Conventions
 
 **RQFI Corpus — Master Index Supplement**

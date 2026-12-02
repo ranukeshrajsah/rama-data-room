@@ -12,6 +12,7 @@ authority_note: foundational review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/traditional_plant_knowledge/ethnobotany_overview.md
 ---
 
 **Ethnobotany** is the scientific study of the relationships between people and plants, encompassing the uses of plants for food, medicine, materials, and cultural purposes, the knowledge systems that govern those uses, and the reciprocal influences of human societies and plant biodiversity on one another. The term was coined in 1895 by the American botanist John William Harshberger, who defined it as "the plants used by primitive and aboriginal people in wild state for food, medicine, clothing, shelter, weapons, etc." Modern usage has expanded well beyond "primitive" peoples to include all societies, including industrialized ones.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/cephalopods_and_marine_invertebrate_diversity.md
 ---
 
 Cephalopods—octopuses, squids, cuttlefish, and nautiluses—are among the most intelligent and behaviourally complex invertebrates on Earth. They have evolved remarkable adaptations for life in the ocean, including sophisticated nervous systems, complex behaviours, and the ability to change colour and texture instantaneously. Cephalopods are also among the most diverse groups of marine invertebrates, with over 800 described species and many more undescribed. This document describes the biology and ecology of cephalopods, their diversity and adaptations, and their role in marine ecosystems.

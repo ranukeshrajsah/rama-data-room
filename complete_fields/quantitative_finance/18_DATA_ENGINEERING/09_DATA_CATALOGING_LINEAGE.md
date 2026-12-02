@@ -1,3 +1,11 @@
+---
+title: "09 — Data Cataloging and Lineage"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/09_DATA_CATALOGING_LINEAGE.md
+document_type: document
+last_reviewed: 2026-11-30
+in_finance: "DataHub for market data catalog, feature store metadata, ML model lineage."
+---
 # 09 — Data Cataloging and Lineage
 
 ## 9.1 The data discovery problem

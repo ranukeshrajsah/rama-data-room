@@ -1,3 +1,10 @@
+---
+title: Hugo grotius
+corpus_id: figures
+corpus_path: figures/hugo_grotius.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         HUGO GROTIUS
        DUTCH JURIST, THEOLOGIAN, AND DIPLOMAT,

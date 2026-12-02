@@ -1,3 +1,12 @@
+---
+title: "Macro & Statistical Datasets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/09_MACRO_STATISTICAL_DATASETS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Official statistical and macroeconomic datasets: ALFRED vintage data, FRED, OECD, UN Comtrade, WTO, IMF, BIS, national central banks, and academic replication archives."
+---
 # Macro & Statistical Datasets
 
 **Status:** Deep (first pass)

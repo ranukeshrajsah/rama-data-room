@@ -1,3 +1,11 @@
+---
+title: 01 ipcc ar6 working group i
+corpus_id: main
+corpus_path: main/08_scientific_reports/01_ipcc_ar6_working_group_i.md
+document_type: document
+last_reviewed: 2026-11-30
+ipcc_ar6_working_group_i_report: "CLIMATE CHANGE 2021 — THE PHYSICAL SCIENCE"
+---
 ================================================================================
 IPCC AR6 WORKING GROUP I REPORT: CLIMATE CHANGE 2021 — THE PHYSICAL SCIENCE
 BASIS — A TREATISE ON THE UNAMBIGUOUS FINDINGS OF THE INTERGOVERNMENTAL PANEL

@@ -1,3 +1,11 @@
+---
+title: 01 walter isaacson albert einstein
+corpus_id: main
+corpus_path: main/07_biographies_and_memoirs/01_walter_isaacson_albert_einstein.md
+document_type: document
+last_reviewed: 2026-11-30
+albert_einstein: HIS LIFE AND UNIVERSE
+---
 ================================================================================
 ALBERT EINSTEIN: HIS LIFE AND UNIVERSE
 Walter Isaacson

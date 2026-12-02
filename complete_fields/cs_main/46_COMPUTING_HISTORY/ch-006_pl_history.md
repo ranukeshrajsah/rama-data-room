@@ -13,6 +13,10 @@ sources: ["Sebesta, 'Concepts of Programming Languages'", "Hickey, 'Beating the 
 evidence_class: historically_documented
 related: [ch-007, ch-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-006_pl_history.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Programming Languages: From Machine Code to Modern PLs

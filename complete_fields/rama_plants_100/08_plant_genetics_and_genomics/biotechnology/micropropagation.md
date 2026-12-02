@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/micropropagation.md
 ---
 
 Micropropagation is the large-scale clonal multiplication of plants in vitro using tissue culture techniques. It produces genetically identical copies of elite genotypes — disease-free, uniform, and available year-round — and is essential for ornamental crops, fruit trees, forestry species, and vegetatively propagated crops like potato, banana, and sugarcane (George et al.; see `plant_tissue_culture.md`, `somatic_embryogenesis.md`).

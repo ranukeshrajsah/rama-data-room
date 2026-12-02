@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: subagent-planetary-environments
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/28_PLANETARY_ENVIRONMENTS/lunar_geology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Lunar Geology

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Vidaver & Schaad 1988; Stall & Jones 2005; Mansfield et al. 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/bacterial_diseases/bacterial_blights_and_wilts.md
 ---
 
 **Bacterial blights and wilts** are plant diseases caused by bacteria that infect plant tissues, causing leaf spots, wilting, and tissue death. They are among the most important bacterial plant diseases, affecting a wide range of crops and causing significant economic losses.

@@ -14,6 +14,10 @@ sources: [Salisbury et al. 1988 grasping, Bicchi & Kumar 2000 robotic grasping, 
 evidence_class: widely_accepted_practice
 related: [rob-02, rob-03, rob-06]
 status: IN PROGRESS
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/04_manipulation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Robot Manipulation and Grasping

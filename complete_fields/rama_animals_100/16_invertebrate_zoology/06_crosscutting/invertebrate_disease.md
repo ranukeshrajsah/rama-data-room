@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_disease.md
 ---
 
 Invertebrates are affected by diverse pathogens—viruses, bacteria, fungi, protozoa, and parasites—and by environmental stressors that increase disease susceptibility. Invertebrate diseases can have major ecological impacts, including population declines, ecosystem changes, and impacts on aquaculture and agriculture.

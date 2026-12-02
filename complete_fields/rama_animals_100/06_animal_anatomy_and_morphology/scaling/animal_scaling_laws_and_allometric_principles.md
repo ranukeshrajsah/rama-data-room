@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/scaling/animal_scaling_laws_and_allometric_principles.md
+document_type: document
 ---
 
 **Scaling** is the study of how animal body size affects structure, function, and physiology. **Allometric principles** describe how traits change non-proportionally with body size — metabolic rate, heart rate, lifespan, and organ proportions all scale systematically. This document covers geometric similarity, dynamic similarity, allometric equations, and the physiological consequences of size.

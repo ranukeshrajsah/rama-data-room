@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Cucurbit Diseases
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cucumber_downy_mildew.md
 ---
 
 **Cucumber downy mildew** is an oomycete disease of cucumber (*Cucumis sativus*) and other cucurbits caused by *Pseudoperonospora cubensis*. It is one of the most important foliar diseases of cucumber, causing severe yield losses in susceptible cultivars, particularly in humid conditions. The pathogen has evolved to overcome major-gene resistance, making it a model system for studying resistance durability and oomycete population dynamics in cucurbit crops.

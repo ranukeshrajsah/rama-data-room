@@ -1,18 +1,22 @@
 ---
+title: "Parallel Performance: Amdahl, Gustafson, and Beyond"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/12_parallel_performance.md
+document_type: document
+last_reviewed: 2026-11-25
 id: conc-012
-title: Parallel Performance: Amdahl, Gustafson, and Beyond
 domain: concurrency_and_parallelism
 subdomain: performance
-abstract: The theoretical and practical limits of parallel performance — Amdahl's law, Gustafson's law, communication overhead, memory bandwidth, and the techniques for achieving scalable parallel performance.
-keywords: [parallel performance, Amdahl's law, Gustafson's law, speedup, efficiency, scalability, communication overhead, memory bandwidth]
+abstract: "The theoretical and practical limits of parallel performance — Amdahl's law, Gustafson's law, communication overhead, memory bandwidth, and the techniques for achieving scalable parallel performance."
+keywords: "[parallel performance, Amdahl's law, Gustafson's law, speedup, efficiency, scalability, communication overhead, memory bandwidth]"
 agent: agent_systems
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: ["Gustafson — Reevaluating Amdahl's Law", "Amdahl — Validity of the Single Processor Approach", "Herlihy & Shavit — The Art of Multiprocessor Programming"]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[\"Gustafson — Reevaluating Amdahl's Law\", \"Amdahl — Validity of the Single Processor Approach\", \"Herlihy & Shavit — The Art of Multiprocessor Programming\"]"
 evidence_class: widely_accepted_practice
-related: ["conc-002", "conc-003", "conc-008"]
-status: "DRAFT COMPLETE"
+related: "[\"conc-002\", \"conc-003\", \"conc-008\"]"
+status: DRAFT COMPLETE
 ---
 
 # Parallel Performance: Amdahl, Gustafson, and Beyond

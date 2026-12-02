@@ -13,6 +13,10 @@ sources: ["FIPS 186-4/186-5 DSA/ECDSA/EdDSA", "RFC 8032 EdDSA", "PKCS#1 v2.2", "
 evidence_class: officially_specified
 related: [cr-001, cr-004, cr-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/06_digital_signatures.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Digital Signatures

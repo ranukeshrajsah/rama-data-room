@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["RFC 8200, Internet Protocol, Version 6 (IPv6) Specification", "RFC 4861, Neighbor Discovery for IP version 6 (IPv6)", "RFC 4862, IPv6 Stateless Address Autoconfiguration", "RFC 8415, DHCP for IPv6 (DHCPv6)", "RFC 6052/6146, IPv6 Addressing of IPv4/IPv6 Translators and DNS64/NAT64", "RFC 2460 obsoleted by RFC 8200"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/06_ipv6_transition.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # IPv6

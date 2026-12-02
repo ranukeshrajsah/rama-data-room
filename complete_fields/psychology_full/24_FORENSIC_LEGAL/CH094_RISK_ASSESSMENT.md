@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-094
 keywords: [risk-assessment, criminal-behaviour, violence-prediction, recidivism, actuarial-tools]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/24_FORENSIC_LEGAL/CH094_RISK_ASSESSMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Risk Assessment and Criminal Behaviour

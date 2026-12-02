@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/mollusca.md
 ---
 
 Mollusca is the second-largest animal phylum after Arthropoda, with over 100,000 described species and an estimated total diversity that may exceed 200,000 species. Molluscs range from microscopic sea snails to giant squids, from garden slugs to deep-sea octopuses. They are found in virtually every habitat on Earth — marine, freshwater, terrestrial, and even parasitic — and they play crucial roles as grazers, predators, filter feeders, and prey. This document provides an overview of molluscan diversity, anatomy, physiology, ecology, and evolution.

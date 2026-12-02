@@ -1,3 +1,10 @@
+---
+title: Banu musa
+corpus_id: figures
+corpus_path: figures/banu_musa.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          Banu Musa
     The Three Brothers of Baghdad: A Comprehensive

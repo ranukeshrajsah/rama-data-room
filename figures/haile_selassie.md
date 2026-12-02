@@ -1,3 +1,10 @@
+---
+title: Haile Selassie I
+corpus_id: figures
+corpus_path: figures/haile_selassie.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Haile Selassie I
 
 Haile Selassie I, born Tafari Makonnen in Harar, Ethiopia, in 1892, ruled as emperor of Ethiopia from 1930 until his overthrow in 1974, though he had governed the country for years before formally taking the throne. As regent and then emperor, he presided over an ancient monarchy at a moment of intensifying European imperialism in Africa, and he made Ethiopia one of the few African states never permanently colonized. His rule was marked by ambitious modernization, significant diplomatic skill, and growing popular discontent that culminated in a Marxist revolution.

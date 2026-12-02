@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [digital library, digital repository, institutional repository, open access, scholarly communication, digital preservation, interoperability, OAI-PMH, DSpace, full-text search, digital curation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/18_KNOWLEDGE_MANAGEMENT_DIGITAL_LIBRARIES/CH088_DIGITAL_LIBRARIES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Digital Libraries: Collections, Repositories, and Access

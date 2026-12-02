@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Elton 1927; Pimm 1982; Polis et al. 1996; Morin 1999
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/food_webs_and_trophic_ecology.md
 ---
 
 Trophic ecology studies how energy and nutrients flow through communities via feeding relationships. Food chains and food webs describe these flows; trophic levels, omnivory, and trophic cascades describe their structure and consequences. This document covers the theory and empirical foundations of food web ecology, and how food webs connect to ecosystem function.

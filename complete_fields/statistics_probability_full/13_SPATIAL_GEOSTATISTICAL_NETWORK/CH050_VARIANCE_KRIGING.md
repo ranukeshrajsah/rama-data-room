@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [variogram, semivariogram, sill, nugget, range, kriging, ordinary kriging, universal kriging, cokriging, Gaussian random field, BLUP]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/13_SPATIAL_GEOSTATISTICAL_NETWORK/CH050_VARIANCE_KRIGING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Variograms, Covariance Models, and Kriging
 

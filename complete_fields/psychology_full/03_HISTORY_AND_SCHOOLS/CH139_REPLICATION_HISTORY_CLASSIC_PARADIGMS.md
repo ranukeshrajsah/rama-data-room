@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-139
 keywords: [replication, classic-experiments, methodological-reform, preregistration, meta-analysis]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH139_REPLICATION_HISTORY_CLASSIC_PARADIGMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Replication History of Classic Psychological Paradigms

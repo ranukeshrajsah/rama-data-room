@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/cell_cycle_and_division.md
 ---
 
 The **cell cycle** is the ordered sequence of events by which a cell duplicates its contents and divides into two daughter cells. In animals, the cell cycle is the engine of growth, development, tissue maintenance, and reproduction — and its dysregulation is the basis of cancer. This document covers the phases of the cell cycle, the molecular machinery that drives and controls it, and how division differs across animal cell types and lineages.

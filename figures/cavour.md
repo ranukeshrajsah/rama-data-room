@@ -1,3 +1,10 @@
+---
+title: "Camillo Benso, Count of Cavour"
+corpus_id: figures
+corpus_path: figures/cavour.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Camillo Benso, Count of Cavour
 
 ## Early Life and Career

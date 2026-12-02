@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, dominant in wetlands, peatlands, and 
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Cyperaceae); POWO; World Checklist of Cyperaceae; Goetghebeur & González Elizondo 2010
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/cyperaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Cyperaceae (Sedge Family) — Major Genera Catalogue

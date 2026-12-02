@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_invertebrate_diversity_and_adaptations.md
 ---
 
 Deep-sea invertebrates—insects, crustaceans, molluscs, echinoderms, and other invertebrates that live in the deep ocean—are among the most diverse and specialized animals on Earth. The deep sea is the largest habitat on Earth, and it supports a huge diversity of invertebrates that are adapted to extreme conditions such as high pressure, low temperature, and darkness. This document describes deep-sea invertebrate diversity, their adaptations, and their ecological importance.

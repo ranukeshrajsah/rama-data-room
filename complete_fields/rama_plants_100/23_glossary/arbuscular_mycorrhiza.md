@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/arbuscular_mycorrhiza.md
 ---
 
 **Arbuscular mycorrhiza** (AM) is the most common type of mycorrhizal association — the fungus penetrates root cells and forms arbuscules (branched structures) inside them. AM fungi are ancient (~450 million years old) and associate with the vast majority of land plants (~80%).

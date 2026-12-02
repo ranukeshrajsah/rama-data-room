@@ -5,6 +5,10 @@ department: Urban, Regional & Spatial Economics
 status: DRAFT COMPLETE
 agent: spatial-econ-researcher
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/21_URBAN_AND_REGIONAL_ECONOMICS/198_economic-geography-spatial-economics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Economic Geography and Spatial Economics

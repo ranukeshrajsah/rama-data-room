@@ -13,6 +13,10 @@ sources: ["Silberschatz, Galvin & Gagne, Operating System Concepts", "POSIX Thre
 evidence_class: widely_accepted_practice
 related: ["os-003", "os-007", "os-008", "conc-005", "conc-007"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/17_OPERATING_SYSTEMS/06_synchronization_primitives.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Synchronization Primitives

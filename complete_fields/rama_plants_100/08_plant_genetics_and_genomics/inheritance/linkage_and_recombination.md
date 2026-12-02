@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/inheritance/linkage_and_recombination.md
 ---
 
 Linkage describes the tendency of genes located on the same chromosome to be inherited together more often than predicted by Mendel's law of independent assortment. Recombination — the exchange of chromosome segments between homologs during meiosis — breaks up linkage and creates new allele combinations. Together, linkage and recombination determine the **genetic map** of a species: the order and relative distances of loci along chromosomes, measured in **centiMorgans (cM)**, where 1 cM corresponds to 1% recombination frequency (Griffiths et al., *Introduction to Genetic Analysis*; see `mendelian_inheritance_in_plants.md`).

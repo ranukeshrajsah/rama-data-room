@@ -1,3 +1,11 @@
+---
+title: "22.07 — Agricultural Commodities and Shipping/Freight Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/07_agriculture_shipping.md
+document_type: document
+last_reviewed: 2026-11-30
+key_exporters: "India, Thailand, Vietnam, Pakistan, US."
+---
 # 22.07 — Agricultural Commodities and Shipping/Freight Markets
 
 ## 1. Agricultural Commodity Markets

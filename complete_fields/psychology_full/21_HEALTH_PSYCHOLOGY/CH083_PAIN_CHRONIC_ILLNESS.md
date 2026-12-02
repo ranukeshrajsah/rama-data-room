@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch083
 keywords: [pain, chronic-illness, adjustment, coping, pain-catastrophizing, illness-representation, rehabilitation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/21_HEALTH_PSYCHOLOGY/CH083_PAIN_CHRONIC_ILLNESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Pain, Chronic Illness, and Adjustment

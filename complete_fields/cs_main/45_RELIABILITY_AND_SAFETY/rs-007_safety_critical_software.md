@@ -13,6 +13,10 @@ sources: ["RTCA DO-178C", "IEC 62304 Medical Device Software", "ISO 26262 Automo
 evidence_class: officially_specified
 related: [rs-006, rs-008, rs-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-007_safety_critical_software.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Safety-Critical Software: Standards, Certification, and Assurance

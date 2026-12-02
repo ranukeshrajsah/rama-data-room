@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Merckx et al. 2013; Leake 1994; Selosse et al. 2012; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/parasitic_plants/mycoheterotrophy.md
 ---
 
 **Mycoheterotrophy** is a nutritional strategy in which plants obtain carbon and nutrients from fungi rather than from photosynthesis or directly from other plants. Mycoheterotrophic plants are "fungal parasites" — they parasitize mycorrhizal fungi that are themselves associated with photosynthetic plants. This is a three-way interaction: the mycoheterotroph exploits the fungal partner of a plant host.

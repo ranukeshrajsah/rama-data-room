@@ -7,6 +7,10 @@ date: 2026-11-25
 status: completed
 status_note: Read-only audit plus safe documentation/cross-link fixes; no treatise headers rewritten.
 evidence_notes: All counts computed programmatically over the 205 .md files under north/earth_science/ on 2026-11-25.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/25_QUALITY_ASSURANCE/terminology_audit/consistency_report.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Consistency Report — Earth Sciences Corpus

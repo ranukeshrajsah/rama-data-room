@@ -13,6 +13,10 @@ sources: ["Leveson, 'Engineering a Safer World' (2011)", "NASA System Safety Han
 evidence_class: widely_accepted_practice
 related: [rs-007, rs-008, rs-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-006_safety_engineering.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Safety Engineering: Hazard Analysis and Risk Management

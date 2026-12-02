@@ -13,6 +13,10 @@ sources: ["Dwork et al. 2006 differential privacy", "Dwork & Roth 2014 survey", 
 evidence_class: mathematically_proven
 related: [cr-013, cs-016]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/14_differential_privacy.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Differential Privacy

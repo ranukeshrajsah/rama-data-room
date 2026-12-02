@@ -1,3 +1,11 @@
+---
+title: "PHYS-D45 ACCELERATOR PHYSICS & BEAM PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D45 ACCELERATOR PHYSICS & BEAM PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24

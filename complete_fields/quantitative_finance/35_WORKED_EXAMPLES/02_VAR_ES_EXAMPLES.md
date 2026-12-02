@@ -1,3 +1,12 @@
+---
+title: "Worked Examples — Risk Measures (VaR and Expected Shortfall)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/02_VAR_ES_EXAMPLES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Parametric VaR, historical simulation VaR, filtered historical simulation, and expected shortfall — with full numerical detail."
+---
 # Worked Examples — Risk Measures (VaR and Expected Shortfall)
 
 **Status:** Deep

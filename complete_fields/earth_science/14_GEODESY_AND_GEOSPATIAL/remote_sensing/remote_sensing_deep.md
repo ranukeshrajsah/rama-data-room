@@ -5,6 +5,10 @@ date: 2026-11-24
 kind: treatise
 status: first_pass
 department: 22 — Geodesy, Cartography & Geospatial Science
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/14_GEODESY_AND_GEOSPATIAL/remote_sensing/remote_sensing_deep.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Remote Sensing: Principles and Deep Practice for Earth Science

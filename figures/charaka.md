@@ -1,3 +1,10 @@
+---
+title: Charaka
+corpus_id: figures
+corpus_path: figures/charaka.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                CHARAKA, c. 2nd CENTURY BCE–CE (TRADITIONAL)
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

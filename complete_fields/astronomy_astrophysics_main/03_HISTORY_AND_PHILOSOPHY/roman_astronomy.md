@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-history-dept
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, CONTESTED, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/03_HISTORY_AND_PHILOSOPHY/roman_astronomy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Roman Astronomy

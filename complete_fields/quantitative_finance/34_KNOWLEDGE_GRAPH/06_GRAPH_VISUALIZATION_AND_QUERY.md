@@ -1,3 +1,12 @@
+---
+title: "Graph Visualization & Query Examples"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/06_GRAPH_VISUALIZATION_AND_QUERY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Mermaid visualizations of major corpus subgraphs and practical query examples in Cypher (Neo4j/NetworkX) and Gremlin (Amazon Neptune/TinkerPop)."
+---
 # Graph Visualization & Query Examples
 
 **Status:** Deep (first pass)

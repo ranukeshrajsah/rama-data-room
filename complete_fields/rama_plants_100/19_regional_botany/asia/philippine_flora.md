@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/philippine_flora.md
 ---
 
 **Philippine flora** covers the Philippine archipelago — ~7,600 islands between the South China Sea and Pacific — with ~13,000–16,000 vascular plant species (estimates vary), ~3,000–5,000 endemic. The flora combines Asian mainland elements with endemic radiations, shaped by island isolation and volcanic activity.

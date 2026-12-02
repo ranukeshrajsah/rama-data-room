@@ -1,3 +1,10 @@
+---
+title: "D059 — Adsorption and Porous Materials"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D059_adsorption_porous_materials.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D059 — Adsorption and Porous Materials
 - Domain ID: D059
 - Department: XII — Solutions, Interfaces and Colloidal Systems

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/rootstock.md
 ---
 
 A **rootstock** is the root system (and often lower stem) of a grafted plant — it provides the root system for the grafted plant. Rootstocks are selected for disease resistance, drought tolerance, soil adaptation, and vigor.

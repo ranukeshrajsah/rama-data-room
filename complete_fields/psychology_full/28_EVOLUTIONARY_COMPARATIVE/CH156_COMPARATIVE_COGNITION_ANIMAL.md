@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-156
 keywords: [comparative-cognition, animal-minds, cognition-evolution, mirror-self-recognition, theory-of-mind-animals, animal-emotion]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH156_COMPARATIVE_COGNITION_ANIMAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Comparative Cognition and Animal Minds

@@ -1,3 +1,11 @@
+---
+title: "Statistics Appendix — Raw Division Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/42_PROGRESS_REGISTRY/STATS_APPENDIX.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Data appendix; raw counts underlying `00_MASTER_INDEX/CORPUS_STATISTICS_DASHBOARD.md` and `COVERAGE_HEATMAP.md`. Regenerate per MAINTENANCE_SOP §7."
+---
 # Statistics Appendix — Raw Division Data
 
 **RQFI — Progress Registry**

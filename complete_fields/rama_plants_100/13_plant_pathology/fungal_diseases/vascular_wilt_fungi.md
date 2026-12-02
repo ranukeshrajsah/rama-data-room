@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Alexopoulos et al. 1996; Snyder & Hughes 1999; Michielse & Rep 2009
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/fungal_diseases/vascular_wilt_fungi.md
 ---
 
 **Vascular wilt fungi** are plant pathogens that infect the vascular system (xylem) of plants, causing wilting, vascular discoloration, and often plant death. They are among the most destructive plant pathogens, causing billions of dollars in losses annually and affecting a wide range of crops.

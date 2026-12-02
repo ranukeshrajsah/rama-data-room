@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div09-11
 keywords: [knowledge graph, RDF, property graph, triple store, entity resolution, relation extraction, knowledge graph embedding, graph neural network, link prediction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/09_KNOWLEDGE_REPRESENTATION_REASONING/CH048_KNOWLEDGE_GRAPHS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Knowledge Graphs — RDF, Property Graphs, and Construction

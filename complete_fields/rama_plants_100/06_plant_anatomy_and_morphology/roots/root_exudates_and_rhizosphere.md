@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_exudates_and_rhizosphere.md
 ---
 
 The **rhizosphere** is the narrow zone of soil directly influenced by root activity — typically extending a few millimeters from the root surface. It is chemically and biologically distinct from bulk soil, shaped by **root exudates** released from roots and associated mucilage. The rhizosphere is one of the most biologically active zones in terrestrial ecosystems.

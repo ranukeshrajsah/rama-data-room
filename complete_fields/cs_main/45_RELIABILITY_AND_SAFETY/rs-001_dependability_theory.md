@@ -13,6 +13,10 @@ sources: ["Avizienis et al., 'Basic Concepts and Taxonomy of Dependable and Secu
 evidence_class: mathematically_proven
 related: [rs-002, rs-003, rs-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-001_dependability_theory.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Dependability and Reliability Theory: Foundations and Mathematics

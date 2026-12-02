@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/tillandsia.md
 ---
 
 *Tillandsia* L. is the largest genus of bromeliads in the family Bromeliaceae, comprising roughly 600–700 species of epiphytic, lithophytic, and occasionally terrestrial bromeliads native to the Americas. The genus is best known for its "air plants" — species that absorb moisture and nutrients through specialized leaf scales and require no soil.

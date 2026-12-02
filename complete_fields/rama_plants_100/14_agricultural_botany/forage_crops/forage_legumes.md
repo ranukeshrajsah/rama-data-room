@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/forage_crops/forage_legumes.md
 ---
 
 **Forage legumes** are legumes cultivated for livestock feed, providing high-protein forage and fixing atmospheric nitrogen. They are essential components of pasture, hay, and silage systems worldwide.

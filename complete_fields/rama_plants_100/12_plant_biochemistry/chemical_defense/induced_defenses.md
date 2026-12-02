@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_defense/induced_defenses.md
 ---
 
 **Induced defenses** are plant defense responses that are activated only after attack — unlike **constitutive defenses** (always present), induced defenses are deployed in response to herbivore feeding, pathogen infection, or wounding. They include chemical defenses (secondary metabolites, defensive proteins), physical defenses (lignification, callose deposition), and systemic responses that prime distant tissues for attack. Induced defenses are energy-efficient but slower than constitutive defenses.

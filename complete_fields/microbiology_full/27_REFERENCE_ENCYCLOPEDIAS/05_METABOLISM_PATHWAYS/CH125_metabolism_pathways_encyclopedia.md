@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [metabolism, metabolic pathways, glycolysis, Entner-Doudoroff, pentose phosphate, TCA cycle, electron transport chain, ATP synthase, fermentation, photosynthesis, chemolithotrophy, nitrogen fixation, carbon fixation, methanogenesis, anammox, KEGG, MetaCyc, BRENDA]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/05_METABOLISM_PATHWAYS/CH125_metabolism_pathways_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Metabolism and Pathways Encyclopedia: Catabolic and Anabolic Pathway Records with Database Identifiers

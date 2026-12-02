@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/mosses.md
 ---
 
 **Mosses** are the largest and most morphologically diverse group of bryophytes, comprising roughly 13,000–14,000 species in the class Bryopsida (the phylum Bryophyta sensu stricto). They are the most familiar bryophytes to most people — the green, carpet-forming plants of forests, rock faces, and peatlands. Mosses are distinguished from liverworts and hornworts by their filamentous **protonema** (the juvenile stage that develops from a germinated spore), their leaves usually arranged in spirals or two ranks with a midrib (**costa**), and their capsule with a specialized **peristome** — a ring of teeth that regulates spore release.

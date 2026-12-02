@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/western_and_trans_himalaya.md
 ---
 
 **Western and Trans-Himalaya** covers the western Himalaya (Pakistan, Ladakh, Himachal Pradesh, Uttarakhand) and the Trans-Himalaya (Tibetan Plateau side) — a region of alpine desert, steppe, and montane forest with ~4,000–6,000 vascular plant species (estimates vary). The flora is drier and more continental than the monsoon-dominated east, with high endemism in alpine zones.

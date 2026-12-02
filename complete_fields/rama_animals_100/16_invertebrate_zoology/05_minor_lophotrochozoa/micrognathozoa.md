@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/micrognathozoa.md
 ---
 
 Micrognathozoans are microscopic, unsegmented, pseudocoelomate animals, typically 0.3–0.7 mm long, that live in freshwater sediments. They are among the smallest and most recently discovered animal phyla (described in 1994) and are known for their complex jaw apparatus.

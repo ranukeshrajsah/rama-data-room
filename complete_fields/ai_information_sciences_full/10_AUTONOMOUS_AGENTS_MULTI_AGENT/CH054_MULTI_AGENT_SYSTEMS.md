@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div09-11
 keywords: [multi-agent systems, agent communication, coordination, cooperation, competition, negotiation, distributed problem solving, consensus, collective intelligence, emergence]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/10_AUTONOMOUS_AGENTS_MULTI_AGENT/CH054_MULTI_AGENT_SYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Multi-Agent Systems — Coordination, Communication, and Emergence

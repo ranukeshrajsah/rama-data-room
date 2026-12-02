@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_insect_communities_and_aquatic_entomology.md
 ---
 
 Freshwater insects—insects that live in or depend on freshwater habitats—are among the most diverse and important animals in freshwater ecosystems. Freshwater insects play critical roles in nutrient cycling, food webs, and ecosystem function, and they are important indicators of freshwater ecosystem health. This document describes freshwater insect communities, their diversity, and their ecological importance.

@@ -1,3 +1,10 @@
+---
+title: "Hannah Höch"
+corpus_id: figures
+corpus_path: figures/hannah_hoch.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Hannah Höch
 
 ## Early Life and the Dada Movement

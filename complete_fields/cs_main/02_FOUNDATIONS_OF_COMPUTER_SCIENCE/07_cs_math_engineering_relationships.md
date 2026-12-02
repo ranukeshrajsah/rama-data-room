@@ -1,19 +1,23 @@
 ---
+title: "Computer Science, Mathematics, and Engineering: Relationships and Boundaries"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/07_cs_math_engineering_relationships.md
+document_type: document
+last_reviewed: 2026-11-24
 id: cs-foundations-cs-math-engineering
 agent: agent_foundations_math
 created: 2026-11-24
 updated: 2026-11-24
-version: "0.1"
-title: "Computer Science, Mathematics, and Engineering: Relationships and Boundaries"
+version: 0.1
 domain: foundations_of_computer_science
 subdomain: discipline_relationships
 evidence_class: widely_accepted_practice
 verification_status: review_of_curricular_and_philosophical_literature
 status: DRAFT COMPLETE
 abstract: "How computer science relates to mathematics and engineering: the asymmetric borrowings, the differences in method and epistemology, the hybrid character of CS, and the practical consequences for education and research."
-keywords: [mathematics, engineering, computer science, epistemology, abstraction, formal methods, empirical methods]
-sources: [Denning 1985 "What is CS?", ACM/IEEE-CS 2013 Curriculum, Brooks "No Silver Bullet" 1986, Dijkstra "The humble programmer"]
-related: [cs-foundations-definition-scope, cs-foundations-scientific-method]
+keywords: "[mathematics, engineering, computer science, epistemology, abstraction, formal methods, empirical methods]"
+sources: "[Denning 1985 \"What is CS?\", ACM/IEEE-CS 2013 Curriculum, Brooks \"No Silver Bullet\" 1986, Dijkstra \"The humble programmer\"]"
+related: "[cs-foundations-definition-scope, cs-foundations-scientific-method]"
 ---
 
 # Computer Science, Mathematics, and Engineering

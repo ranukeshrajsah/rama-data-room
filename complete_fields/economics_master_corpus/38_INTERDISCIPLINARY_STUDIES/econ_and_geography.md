@@ -1,3 +1,11 @@
+---
+title: "Economics × Geography — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_geography.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Economic geography, spatial economics, urban studies, and the geographic dimensions of economic activity — where space matters and where spatial models oversimplify place."
+---
 # Economics × Geography — Method Transfer Notes
 
 **Scope:** Economic geography, spatial economics, urban studies, and the geographic dimensions of economic activity — where space matters and where spatial models oversimplify place.

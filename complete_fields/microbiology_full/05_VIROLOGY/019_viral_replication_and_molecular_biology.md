@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-19
 keywords: [viral attachment, receptor recognition, penetration, uncoating, genome replication, viral transcription, translation, protein processing, virion assembly, budding, cell lysis, viral release, RNA-dependent RNA polymerase, reverse transcription, integrase, viral protease, replication complex, host-cell manipulation, viral gene regulation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/019_viral_replication_and_molecular_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Viral Replication and Molecular Biology

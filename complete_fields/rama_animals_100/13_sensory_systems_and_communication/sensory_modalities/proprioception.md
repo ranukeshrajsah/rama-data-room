@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Proske & Gandevia 2012; Sainas & Fuglevand 2016; Sainas 2011; Levin 2006
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/proprioception.md
+document_type: document
 ---
 
 Proprioception is the sense of body position, movement, and force — how animals know where their limbs are, how they're moving, and how much force they're exerting. Proprioception is essential for coordinated movement, balance, and motor control — without it, movement becomes clumsy and uncoordinated. This document examines proprioception — its mechanisms, functions, and importance.

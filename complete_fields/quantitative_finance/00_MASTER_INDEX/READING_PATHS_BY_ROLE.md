@@ -1,3 +1,11 @@
+---
+title: Reading Paths by Role
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/READING_PATHS_BY_ROLE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Standing document; paths are cumulative and assume canonical (`NN`-numbered) directories."
+---
 # Reading Paths by Role
 
 **RQFI Corpus — Master Index Supplement**

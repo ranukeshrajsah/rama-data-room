@@ -1,3 +1,10 @@
+---
+title: "Multivariate Volatility: DCC, GO-GARCH, and BEKK"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/11_MULTIVARIATE_VOLATILITY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Multivariate Volatility: DCC, GO-GARCH, and BEKK
 
 ## 1. Introduction

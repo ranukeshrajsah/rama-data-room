@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/flowering/seasonal_reproduction.md
 ---
 
 **Seasonal reproduction** refers to the scheduling of flowering, pollination, seed set, and dispersal to coincide with favorable environmental conditions. In temperate, boreal, and monsoon climates, reproduction is tightly coupled to seasonal cycles of temperature, day length, and precipitation; in tropical and desert environments, reproduction may track rainfall or dry-season constraints rather than photoperiod. Seasonal timing is one of the strongest selective forces shaping plant life histories and is a major axis of phenological research (see `floral_induction.md`, `photoperiodism_in_plants.md`, `vernalization.md`).

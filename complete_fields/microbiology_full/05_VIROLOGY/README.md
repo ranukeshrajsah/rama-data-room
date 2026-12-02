@@ -1,3 +1,11 @@
+---
+title: 05_VIROLOGY
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+part: VIROLOGY
+---
 # 05_VIROLOGY
 
 **Part:** VIROLOGY

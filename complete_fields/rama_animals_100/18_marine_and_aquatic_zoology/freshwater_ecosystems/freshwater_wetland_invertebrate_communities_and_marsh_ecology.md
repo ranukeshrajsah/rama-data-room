@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_wetland_invertebrate_communities_and_marsh_ecology.md
 ---
 
 Freshwater wetland invertebrates—insects, crustaceans, molluscs, and other invertebrates that live in wetland habitats—are among the most diverse and important animals in wetland ecosystems. They play critical roles in nutrient cycling, food webs, and ecosystem function. This document describes freshwater wetland invertebrate diversity, their adaptations, and their ecological importance.

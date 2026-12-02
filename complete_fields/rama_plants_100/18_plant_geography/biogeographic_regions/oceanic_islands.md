@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/biogeographic_regions/oceanic_islands.md
 ---
 
 **Oceanic islands** are landmasses that have never been connected to continents — formed by volcanic activity, coral growth, or seafloor uplift, and colonized only by long-distance dispersal. Their floras are among the most distinctive and threatened on Earth, characterized by high endemism, rapid adaptive radiation, and extreme vulnerability to extinction.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/vegetables/vegetable_production_systems.md
 ---
 
 **Vegetable production systems** range from traditional field production to intensive greenhouse and hydroponic systems. The choice of system depends on climate, market, scale, and available resources.

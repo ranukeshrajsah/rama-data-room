@@ -1,3 +1,10 @@
+---
+title: Kalidasa
+corpus_id: figures
+corpus_path: figures/kalidasa.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                           KALIDASA
                A Comprehensive Literary Biography

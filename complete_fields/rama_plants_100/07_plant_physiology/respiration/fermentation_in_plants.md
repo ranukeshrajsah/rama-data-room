@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/respiration/fermentation_in_plants.md
 ---
 
 **Fermentation** in plants is the anaerobic metabolic pathway that regenerates NAD⁺ from NADH when oxygen is unavailable or insufficient for mitochondrial respiration. It allows glycolysis to continue producing ATP (2 ATP per glucose) in the absence of O₂, at the cost of incomplete oxidation of glucose. Plant fermentation primarily produces **ethanol** (via alcohol dehydrogenase) and **lactate** (via lactate dehydrogenase) — though ethanol is the dominant product in most plants. Fermentation is essential for surviving temporary oxygen deprivation (flooding, waterlogging) but is energetically inefficient and produces toxic metabolites that limit its duration.

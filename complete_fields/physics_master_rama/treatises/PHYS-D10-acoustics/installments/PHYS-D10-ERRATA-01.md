@@ -1,3 +1,11 @@
+---
+title: "PHYSICS DOMAIN 10 — ACOUSTICS AND WAVE MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D10-acoustics/installments/PHYS-D10-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D10
+---
 # PHYSICS DOMAIN 10 — ACOUSTICS AND WAVE MECHANICS
 
 ```

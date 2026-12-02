@@ -1,3 +1,10 @@
+---
+title: "05. Potential Future Exposure, Margin Period of Risk, and Gap Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/05_potential_future_exposure_and_gap_risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05. Potential Future Exposure, Margin Period of Risk, and Gap Risk
 
 ## 5.1 Introduction

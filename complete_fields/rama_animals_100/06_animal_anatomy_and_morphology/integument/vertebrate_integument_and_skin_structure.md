@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/integument/vertebrate_integument_and_skin_structure.md
 ---
 
 **Vertebrate integument** — skin and its derivatives — is the body's largest organ, providing protection, sensation, thermoregulation, vitamin D synthesis, and excretion. This document covers skin structure and function across vertebrate groups — epidermis, dermis, hypodermis, and specialized derivatives (hair, feathers, scales, claws, horns) — complementing `integument_and_derivatives.md`.

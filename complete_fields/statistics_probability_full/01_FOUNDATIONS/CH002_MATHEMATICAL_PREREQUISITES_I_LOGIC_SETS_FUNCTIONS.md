@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p1-3
 keywords: [mathematical prerequisites, logic, set theory, functions, proofs, inequalities, floating point, numerical stability]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/01_FOUNDATIONS/CH002_MATHEMATICAL_PREREQUISITES_I_LOGIC_SETS_FUNCTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Mathematical Prerequisites I — Logic, Sets, Functions, Proof, and Numerical Foundations
 

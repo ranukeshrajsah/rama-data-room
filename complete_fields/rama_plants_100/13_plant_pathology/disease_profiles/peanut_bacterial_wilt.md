@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Peanut Diseases; Potnis et al. 2015
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/peanut_bacterial_wilt.md
 ---
 
 **Peanut bacterial wilt** is a vascular wilt disease of peanut (*Arachis hypogaea*) caused by the bacterium *Ralstonia solanacearum*. It is one of the most damaging diseases of peanut in many tropical and subtropical regions, causing severe yield losses and sometimes complete crop failure. The pathogen is a broad-host-range bacterium that also causes wilt in tomato, potato, tobacco, and many other crops, making it a major threat to food security worldwide.

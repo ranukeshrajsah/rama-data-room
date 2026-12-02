@@ -1,3 +1,10 @@
+---
+title: Wolfgang amadeus mozart
+corpus_id: figures
+corpus_path: figures/wolfgang_amadeus_mozart.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
           WOLFGANG AMADEUS MOZART
              A Comprehensive Biography

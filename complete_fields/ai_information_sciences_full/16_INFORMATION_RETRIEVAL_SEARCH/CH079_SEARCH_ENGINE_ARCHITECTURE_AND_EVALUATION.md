@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [web crawling, inverted index, search engine architecture, ranking pipeline, PageRank, learning to rank, precision, recall, MAP, MRR, NDCG, TREC, evaluation methodology]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/16_INFORMATION_RETRIEVAL_SEARCH/CH079_SEARCH_ENGINE_ARCHITECTURE_AND_EVALUATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Search Engine Architecture and Information Retrieval Evaluation

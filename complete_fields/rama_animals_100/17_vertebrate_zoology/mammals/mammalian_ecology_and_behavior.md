@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/mammalian_ecology_and_behavior.md
 ---
 
 Mammals occupy virtually every terrestrial and aquatic habitat on Earth and exhibit an extraordinary diversity of ecological roles and behaviors. This document reviews mammalian ecology—including feeding, habitat use, social organization, communication, migration, and ecosystem engineering—and mammalian behavior, from the simple reflexes of small mammals to the complex cognition of primates and cetaceans.

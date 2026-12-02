@@ -1,17 +1,21 @@
 ---
+title: "Choosing Data Structures: A Comparative Framework"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/13_data_structure_selection.md
+document_type: document
+last_reviewed: 2026-11-25
 id: ds.comparison_summary
-title: Choosing Data Structures: A Comparative Framework
 domain: computer_science
 subdomain: data-structures
-abstract: A decision framework for selecting data structures — mapping problem requirements (lookup, ordering, range queries, persistence, geometry) to optimal structures, with complexity tables and workload-driven heuristics.
-keywords: [data-structure-selection, comparison, trade-offs, decision-framework, workload-analysis]
+abstract: "A decision framework for selecting data structures — mapping problem requirements (lookup, ordering, range queries, persistence, geometry) to optimal structures, with complexity tables and workload-driven heuristics."
+keywords: "[data-structure-selection, comparison, trade-offs, decision-framework, workload-analysis]"
 agent: agent_algorithms_ds
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: [Sedgewick & Wayne; Cormen et al.; engineering practice]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[Sedgewick & Wayne; Cormen et al.; engineering practice]"
 evidence_class: widely_accepted_practice
-related: [ds.hash_tables, ds.b_trees, ds.bloom_filters]
+related: "[ds.hash_tables, ds.b_trees, ds.bloom_filters]"
 status: DRAFT COMPLETE
 ---
 

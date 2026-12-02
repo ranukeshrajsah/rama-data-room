@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-035
 keywords: [problem-solving, metacognition, insight, algorithms, heuristics, expert-performance, learning, cognitive-psychology]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/10_COGNITIVE_PSYCHOLOGY/CH035_PROBLEM_SOLVING_METACOGNITION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Problem-Solving and Metacognition

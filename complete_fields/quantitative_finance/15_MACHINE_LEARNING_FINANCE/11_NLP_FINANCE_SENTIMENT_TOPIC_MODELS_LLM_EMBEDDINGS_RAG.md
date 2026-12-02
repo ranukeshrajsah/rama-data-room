@@ -1,3 +1,10 @@
+---
+title: "15.11 Natural Language Processing for Finance: Sentiment, Topic Models, LLMs, Embeddings, and RAG"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/11_NLP_FINANCE_SENTIMENT_TOPIC_MODELS_LLM_EMBEDDINGS_RAG.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.11 Natural Language Processing for Finance: Sentiment, Topic Models, LLMs, Embeddings, and RAG
 
 ## 15.11.1 Overview

@@ -1,3 +1,10 @@
+---
+title: "Spectroscopy Archive — X-Ray Diffraction (XRD) and Crystallography"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/07_SPECTROSCOPY_ARCHIVE/spectroscopy_xray_diffraction.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Spectroscopy Archive — X-Ray Diffraction (XRD) and Crystallography
 
 - Archive: 07_SPECTROSCOPY_ARCHIVE

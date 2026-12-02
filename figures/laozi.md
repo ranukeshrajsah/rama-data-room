@@ -1,3 +1,10 @@
+---
+title: Laozi
+corpus_id: figures
+corpus_path: figures/laozi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                           LAOZI, c. 6th century BCE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

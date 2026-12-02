@@ -1,3 +1,13 @@
+---
+title: "Case Study — Yen Carry Trade Unwind (August 2024)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/10_YEN_CARRY_TRADE_UNWIND_2024.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+date: "July–August 2024"
+theme: "Carry trade crash, BoJ rate hike, risk-off cascade, and global deleveraging."
+---
 # Case Study — Yen Carry Trade Unwind (August 2024)
 
 **Status:** Deep

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/niche.md
 ---
 
 A **niche** is the role or position of a species in an ecosystem — the sum of its ecological requirements and interactions, including the resources it uses, the conditions it tolerates, and its relationships with other species. The niche concept distinguishes a species' realized niche (where it actually lives) from its fundamental niche (where it could live without competitors).

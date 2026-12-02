@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-ism-gapfill
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/16_INTERSTELLAR_MEDIUM/275_astrochemical_reactions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Astrochemical Reactions — The Kinetics of Chemistry in Space

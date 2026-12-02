@@ -9,6 +9,10 @@ word_count: 5197
 status: draft
 status_note: Comprehensive treatise; no fabricated citations; open questions flagged.
 evidence_notes: Values drawn from standard oceanographic literature (UNESCO EOS-80/TEOS-10 conventions, Sverdrup/Shepherd frameworks, AMOC observational syntheses). Numerical figures are order-of-magnitude accurate but should be cross-checked against primary sources before formal publication.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/07_OCEANOGRAPHY/physical/physical_oceanography.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Physical Oceanography

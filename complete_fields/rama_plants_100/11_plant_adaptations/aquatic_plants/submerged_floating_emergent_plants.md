@@ -10,6 +10,7 @@ geographic_scope: global — freshwater habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: Sculthorpe 1967; Lambers et al. 2014; Gurevitch et al. 2011
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/aquatic_plants/submerged_floating_emergent_plants.md
 ---
 
 Aquatic vascular plants are categorized by their position relative to the water surface. Each life form faces distinct physical constraints and has evolved corresponding morphological and physiological adaptations.

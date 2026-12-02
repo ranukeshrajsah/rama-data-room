@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/classification/monophyly_paraphyly_polyphyly.md
 ---
 
 **Monophyly**, **paraphyly**, and **polyphyly** describe how named groups relate to evolutionary history. A monophyletic group (a **clade**) contains an ancestor and all of its descendants; a paraphyletic group contains an ancestor but only some of its descendants; a polyphyletic group contains members that do not share a single most recent common ancestor within the group. These concepts underpin modern phylogenetic classification and determine whether familiar plant groups — such as "green algae," "gymnosperms," or "algae" — are natural (monophyletic) or artificial (paraphyletic or polyphyletic). This document defines the terms, illustrates them with plant examples, and explains how systematists handle non-monophyletic groups.

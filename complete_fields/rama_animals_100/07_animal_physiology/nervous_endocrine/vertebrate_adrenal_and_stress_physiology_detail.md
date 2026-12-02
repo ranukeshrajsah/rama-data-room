@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/vertebrate_adrenal_and_stress_physiology_detail.md
 ---
 
 **Adrenal physiology** is the study of how the adrenal glands produce hormones that regulate stress response, metabolism, electrolyte balance, and reproduction. This document provides detailed mechanistic coverage of adrenal cortex and medulla function, cortisol and catecholamine release, and the physiological consequences of stress across vertebrates — complementing `endocrine_systems_and_hormone_action.md` and `stress_physiology_and_allostasis.md`.

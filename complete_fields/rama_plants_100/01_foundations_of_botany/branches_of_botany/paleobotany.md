@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/paleobotany.md
 ---
 
 Paleobotany is the study of fossil plants — their morphology, anatomy, evolution, and the environments they inhabited. It is the only direct evidence for plant evolution over geological time: living plants show the endpoints of evolution, but only fossils reveal the intermediate forms, the timing of innovations, and the responses of plants to mass extinctions and climate change. Paleobotany underpins our understanding of plant origins (land plant evolution, see `04_plant_evolution/`), the evolution of major plant groups (ferns, gymnosperms, angiosperms), and the history of Earth's vegetation and climate. For the living diversity see `plant_diversity_overview.md`.

@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/genome_evolution.md
 ---
 
 Invertebrate genomes are remarkably diverse in size, structure, and gene content. Comparative genomics has revealed that genome evolution is driven by gene loss, gene duplication, horizontal gene transfer, and changes in gene regulation. This document surveys the major patterns and mechanisms of invertebrate genome evolution.

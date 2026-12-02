@@ -1,3 +1,14 @@
+---
+title: "10 — Partial Differential Equations: Discretization and Solvers"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/10_PDE_SOLVERS.md
+document_type: document
+last_reviewed: 2026-11-30
+explicit_forward_euler: "$V^{n+1} = V^n + \\Delta t \\\\mathcal{L}_h V^n$ — conditionally stable, requires $\\Delta t \\le C h^2/\\sigma^2$ (parabolic CFL). For fine grids, $\\Delta t$ becomes tiny — impractical."
+implicit_backward_euler: "$(I - \\Delta t \\\\mathcal{L}_h) V^{n+1} = V^n$ — unconditionally stable, first-order in time. Requires solving a tridiagonal (1D) or sparse (multi-D) linear system per step."
+crank_nicolson: "$\\left(I - \\frac{\\Delta t}{2}\\\\mathcal{L}_h\\right)V^{n+1} = \\left(I + \\frac{\\Delta t}{2}\\\\mathcal{L}_h\\right)V^n$ — second-order in time, unconditionally stable. The standard for option pricing: tridiagonal solves via Thomas algorithm in $O(N)$ per step."
+higher_order_time_schemes: "BDF2 (second-order, L-stable — damps high-frequency modes), SDIRK (singly diagonally implicit RK — second/third order), and extrapolation methods (Gragg–Bulirsch–Stoer) for high accuracy."
+---
 # 10 — Partial Differential Equations: Discretization and Solvers
 
 ## 10.1 PDEs in quantitative finance

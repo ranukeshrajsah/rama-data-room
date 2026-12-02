@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/island_biogeography.md
 ---
 
 Islands are among the most distinctive and vulnerable ecosystems on Earth. They range from tiny oceanic islets to large continental islands, and they support animal communities that have evolved in isolation from mainland faunas. Island biogeography—the study of species distributions on islands—has been one of the most productive areas of ecological research, yielding fundamental insights into species-area relationships, colonization and extinction dynamics, and the evolution of insular faunas. This document describes the principles of island biogeography, the characteristics of island faunas, and the conservation challenges faced by island ecosystems.

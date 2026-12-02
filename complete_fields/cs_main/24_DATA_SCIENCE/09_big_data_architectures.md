@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [dsci-07-pipelines, dsci-08-stream-batch, db-14-warehousing, db-13-olap-stores]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/24_DATA_SCIENCE/09_big_data_architectures.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Big Data Architectures

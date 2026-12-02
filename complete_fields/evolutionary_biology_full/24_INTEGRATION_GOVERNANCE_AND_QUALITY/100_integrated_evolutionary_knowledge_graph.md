@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gov
 keywords: [knowledge graph, provenance, causal edges, evidence labels, lineage tracing, corpus architecture]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/24_INTEGRATION_GOVERNANCE_AND_QUALITY/100_integrated_evolutionary_knowledge_graph.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Integrated Evolutionary Knowledge Graph — Specification and Content Overview

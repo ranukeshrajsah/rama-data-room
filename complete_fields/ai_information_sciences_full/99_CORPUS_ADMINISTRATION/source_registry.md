@@ -6,6 +6,10 @@ status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 keywords: [sources, citations, tier-1, tier-2, provenance]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/99_CORPUS_ADMINISTRATION/source_registry.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Source Registry

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/botanical_science/plant_identification_principles.md
 ---
 
 Plant identification is the process of assigning an observed plant to a taxon — species, genus, family — using morphology, anatomy, and increasingly DNA. It is the operational skill on which taxonomy, ecology, conservation, and ethnobotany all depend: every distribution record, every voucher, every claim about a species presupposes correct identification. This document covers the principles and workflow; the nomenclatural rules for naming what is identified are in `botanical_description_and_nomenclature_basics.md`, and the deeper systematics behind modern classifications are in `plant_systematics.md` and `plant_taxonomy.md`.

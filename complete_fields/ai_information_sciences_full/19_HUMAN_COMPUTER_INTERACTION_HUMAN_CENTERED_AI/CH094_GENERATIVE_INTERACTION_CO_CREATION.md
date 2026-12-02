@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [generative interaction, prompt engineering UX, co-creation, iterative refinement, AI-assisted writing, AI-assisted programming, context engineering, human-AI collaboration]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/19_HUMAN_COMPUTER_INTERACTION_HUMAN_CENTERED_AI/CH094_GENERATIVE_INTERACTION_CO_CREATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Generative Interaction and AI-Assisted Co-Creation

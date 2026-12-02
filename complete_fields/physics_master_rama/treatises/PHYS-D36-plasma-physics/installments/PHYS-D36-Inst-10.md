@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 36 — PLASMA PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/installments/PHYS-D36-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D36
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 36
+domain_title: Plasma Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,999 (this installment; measured via `wc -w`)"
+completion_status: "PROSE COMPLETE — Installments 1–10 of 10 written; audit pending (see SESSION CONTINUITY RECORD)"
+academic_level: "Graduate / research monograph; Parts 12–15 are reference and synthesis layers"
+prerequisite_knowledge: "Full Parts 1–11 of this treatise (definitions, history, concepts,"
+---
 # PHYSICS DOMAIN 36 — PLASMA PHYSICS
 
 ```

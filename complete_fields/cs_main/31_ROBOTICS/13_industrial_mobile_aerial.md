@@ -14,6 +14,10 @@ sources: [Nof Handbook of Industrial Robotics, Siciliano & Khatib Handbook of Ro
 evidence_class: widely_accepted_practice
 related: [rob-01, rob-04, rob-10]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/13_industrial_mobile_aerial.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Industrial, Mobile, and Aerial Robotics

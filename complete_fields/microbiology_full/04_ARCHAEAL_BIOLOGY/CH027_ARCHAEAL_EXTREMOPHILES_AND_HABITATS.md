@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [extremophiles, thermophiles, hyperthermophiles, acidophiles, alkaliphiles, psychrophiles, halophiles, piezophiles, subsurface archaea, hydrothermal vents, hot springs, salt lakes, radiation resistance, astrobiology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/04_ARCHAEAL_BIOLOGY/CH027_ARCHAEAL_EXTREMOPHILES_AND_HABITATS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Archaeal Extremophiles and Habitats — Thermophiles, Acidophiles, Alkaliphiles, Psychrophiles, Halophiles, and Subsurface Archaea

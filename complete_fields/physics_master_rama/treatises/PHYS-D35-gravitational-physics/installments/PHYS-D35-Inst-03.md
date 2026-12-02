@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 35 — GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/installments/PHYS-D35-Inst-03.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D35
+department: "VII — Astrophysics and Cosmology"
+domain_number: 35
+domain_title: Gravitational Physics and Gravitational Waves
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "100,000"
+actual_word_count: "4,018 (this installment per `wc -w`)"
+completion_status: "IN PROGRESS — Installment 3 of 40 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–2 §§1.1–2.2; Newtonian mechanics; Kepler's laws"
+---
 # PHYSICS DOMAIN 35 — GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES
 
 ```

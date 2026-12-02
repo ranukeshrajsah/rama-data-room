@@ -13,6 +13,10 @@ sources: ["Micheloni et al., Inside NAND Flash Memories", "NAND Flash Technical 
 evidence_class: widely_accepted_practice
 related: ["memstor-001", "memstor-009", "memstor-012", "memstor-015"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/08_flash_ssd_hdd_and_controllers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Flash, SSDs, HDDs, and Storage Controllers

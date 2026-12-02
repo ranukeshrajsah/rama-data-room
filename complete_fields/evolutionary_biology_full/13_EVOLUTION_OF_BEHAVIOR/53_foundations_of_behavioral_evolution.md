@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-behav
 keywords: [behavioral evolution, proximate vs ultimate, Tinbergen, genetic and environmental influences, plasticity, adaptation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/13_EVOLUTION_OF_BEHAVIOR/53_foundations_of_behavioral_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Foundations of Behavioral Evolution

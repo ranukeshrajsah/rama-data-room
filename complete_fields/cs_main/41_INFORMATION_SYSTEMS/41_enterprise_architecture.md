@@ -13,6 +13,10 @@ sources: ["TOGAF Standard (The Open Group)", "Zachman Framework for Enterprise A
 evidence_class: widely_accepted_practice
 related: [is-002, is-011, se-ecosystem-governance]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_enterprise_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Enterprise Architecture: Principles, Frameworks, and Practice

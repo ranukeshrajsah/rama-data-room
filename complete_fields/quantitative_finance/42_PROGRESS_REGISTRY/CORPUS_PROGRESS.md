@@ -1,3 +1,10 @@
+---
+title: Quantitative Finance Corpus Progress Registry
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/42_PROGRESS_REGISTRY/CORPUS_PROGRESS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Quantitative Finance Corpus Progress Registry
 
 ## Overall Status

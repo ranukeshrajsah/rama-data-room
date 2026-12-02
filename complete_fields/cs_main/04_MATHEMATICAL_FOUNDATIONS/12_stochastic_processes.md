@@ -14,6 +14,10 @@ abstract: "Stochastic processes: Markov chains, Poisson processes, Brownian moti
 keywords: [stochastic processes, Markov chains, Poisson process, Brownian motion, queueing theory, simulation, finance]
 sources: [Durrett "Probability: Theory and Examples", Ross "Introduction to Probability Models", Kelly "Reversibility and Stochastic Networks"]
 related: [mf-probability-theory, mf-information-theory, mf-optimization-convex]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/12_stochastic_processes.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Stochastic Processes: Randomness Over Time

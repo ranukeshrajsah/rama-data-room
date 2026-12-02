@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/fertilization/pollen_development_and_germination.md
 ---
 
 **Pollen development and germination** is the process by which pollen grains — the male gametophytes — mature, are dispersed, land on a receptive stigma, and germinate to produce pollen tubes that deliver sperm cells to the ovule. This process bridges pollination (the transfer of pollen between flowers) and fertilization (the fusion of gametes); without successful pollen germination and tube growth, fertilization cannot occur. Pollen development begins in the anther with microsporogenesis (see `gametogenesis_in_plants.md`) and continues through pollination, hydration on the stigma, germination, and tube growth through the style to the ovule.

@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["ECMA-262, ECMAScript Language Specification", "MDN JavaScript reference", "TC39 proposals", "V8 blog, 'JavaScript engine fundamentals'"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/07_javascript.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # JavaScript: The Web's Programming Language

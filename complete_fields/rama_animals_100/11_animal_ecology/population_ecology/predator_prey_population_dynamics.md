@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lotka 1925; Volterra 1926; Begon, Townsend & Harper 2006; Hudson & Bjørnstad 2003
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/predator_prey_population_dynamics.md
+document_type: document
 ---
 
 Predator–prey interactions are among the most intensively studied ecological processes. The coupled dynamics of predator and prey populations produce oscillations, cycles, and complex dynamics that have fascinated ecologists for a century. This document covers the theory of predator–prey dynamics, empirical patterns, and the mechanisms that produce population cycles.

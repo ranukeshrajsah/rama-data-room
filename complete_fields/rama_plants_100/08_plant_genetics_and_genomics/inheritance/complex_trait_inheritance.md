@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/inheritance/complex_trait_inheritance.md
 ---
 
 Complex trait inheritance encompasses all patterns of phenotypic variation that cannot be explained by a single Mendelian locus — traits controlled by many genes of small effect (quantitative traits, see `quantitative_genetics.md`), by gene interactions (epistasis), by genotype-by-environment interaction, and by epigenetic or cytoplasmic factors. Most traits of agricultural, ecological, and evolutionary importance in plants are complex: flowering time, drought tolerance, disease resistance, yield components, secondary metabolite profiles, and adaptive traits such as freezing tolerance. Understanding complex inheritance requires integrating quantitative genetics, molecular mapping, genomics, and environmental physiology (Lynch & Walsh, *Genetics and Analysis of Quantitative Traits*).

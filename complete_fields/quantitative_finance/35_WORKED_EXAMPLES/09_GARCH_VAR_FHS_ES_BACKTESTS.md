@@ -1,3 +1,10 @@
+---
+title: "Worked Example 09 — GARCH(1,1) Estimation, 10-Day VaR Forecast, Filtered Historical Simulation, and ES Backtests"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/09_GARCH_VAR_FHS_ES_BACKTESTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Worked Example 09 — GARCH(1,1) Estimation, 10-Day VaR Forecast, Filtered Historical Simulation, and ES Backtests
 
 ## Part A — GARCH(1,1) parameter estimation

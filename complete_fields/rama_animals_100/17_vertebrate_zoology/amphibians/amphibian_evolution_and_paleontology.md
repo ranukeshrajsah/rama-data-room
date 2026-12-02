@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/amphibian_evolution_and_paleontology.md
 ---
 
 Amphibians are the first vertebrates to have evolved a terrestrial lifestyle, and their evolution is intimately linked to the origin of tetrapods. This document reviews the evolutionary history of amphibians, from their origins in lobe-finned fishes to the diversification of modern amphibian orders.

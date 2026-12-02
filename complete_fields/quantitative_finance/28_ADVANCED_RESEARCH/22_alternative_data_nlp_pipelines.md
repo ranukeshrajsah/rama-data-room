@@ -1,3 +1,11 @@
+---
+title: "22 — Alternative Data and NLP Pipelines for Quantitative Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/22_alternative_data_nlp_pipelines.md
+document_type: document
+last_reviewed: 2026-11-30
+setup: predict next-day stock returns from earnings call transcripts.
+---
 # 22 — Alternative Data and NLP Pipelines for Quantitative Finance
 
 ## 22.1 The Alternative Data Landscape

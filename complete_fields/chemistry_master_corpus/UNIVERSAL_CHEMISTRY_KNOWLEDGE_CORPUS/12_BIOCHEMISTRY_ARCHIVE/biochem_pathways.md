@@ -1,3 +1,10 @@
+---
+title: "Biochemistry Archive — Metabolic Pathways"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/12_BIOCHEMISTRY_ARCHIVE/biochem_pathways.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Biochemistry Archive — Metabolic Pathways
 - Archive ID: BIOCHEM-PATHWAYS
 - Authoring agent: F3

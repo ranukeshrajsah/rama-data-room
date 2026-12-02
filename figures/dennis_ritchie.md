@@ -1,3 +1,10 @@
+---
+title: Dennis ritchie
+corpus_id: figures
+corpus_path: figures/dennis_ritchie.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        DENNIS RITCHIE
      A Comprehensive Biographical and Historical Study

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/south_asian_flora.md
 ---
 
 **South Asian flora** covers India, Sri Lanka, Nepal, Bhutan, Bangladesh, and Pakistan — a region of extraordinary plant diversity (~20,000–25,000 vascular species, estimates vary) spanning tropical rainforests, Himalayan mountains, deserts, and grasslands. The Western Ghats and Eastern Himalaya are among the world's top biodiversity hotspots.

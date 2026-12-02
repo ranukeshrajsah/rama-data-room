@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/spike_inflorescence.md
 ---
 
 A **spike** is an indeterminate inflorescence where flowers are sessile (lacking pedicels) and borne directly along a central axis. The flowers are attached by their bases to the rachis — there are no stalks. Spikes are common in grasses, sedges, and many other families.

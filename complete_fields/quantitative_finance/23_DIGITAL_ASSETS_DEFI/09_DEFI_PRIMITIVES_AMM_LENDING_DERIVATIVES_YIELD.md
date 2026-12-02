@@ -1,3 +1,10 @@
+---
+title: "23.9 DeFi Primitives: AMMs, Lending, Derivatives, and Yield"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/09_DEFI_PRIMITIVES_AMM_LENDING_DERIVATIVES_YIELD.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.9 DeFi Primitives: AMMs, Lending, Derivatives, and Yield
 
 ## 1. Introduction and Notation

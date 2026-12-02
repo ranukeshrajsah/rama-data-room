@@ -1,3 +1,10 @@
+---
+title: "Consumption-Based Asset Pricing: CCAPM, Habits, and Long-Run Risks"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/04_CONSUMPTION_BASED_ASSET_PRICING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Consumption-Based Asset Pricing: CCAPM, Habits, and Long-Run Risks
 
 ## 1. Motivation and Canonical Equation

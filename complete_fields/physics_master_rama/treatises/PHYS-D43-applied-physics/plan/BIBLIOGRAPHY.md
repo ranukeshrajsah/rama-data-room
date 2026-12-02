@@ -1,3 +1,11 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works; editions/years given where certain. Tier-1 primary sources first, then authoritative textbooks, then reviews/standards/historical references. Entries will be cited in-text as [D43-Bnn]. The treatise's scope is broad; this list is the authoritative core — Part 15 may add specialist references with the same verification rules."
+---
 # PHYS-D43 APPLIED PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works; editions/years given where certain. Tier-1 primary sources first, then authoritative textbooks, then reviews/standards/historical references. Entries will be cited in-text as [D43-Bnn]. The treatise's scope is broad; this list is the authoritative core — Part 15 may add specialist references with the same verification rules.

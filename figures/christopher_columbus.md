@@ -1,3 +1,10 @@
+---
+title: Christopher columbus
+corpus_id: figures
+corpus_path: figures/christopher_columbus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
           CHRISTOPHER COLUMBUS, c. 1451–1506 CE
      A TREATISE ON THE LIFE, EXPLORATION, AND ENDURING

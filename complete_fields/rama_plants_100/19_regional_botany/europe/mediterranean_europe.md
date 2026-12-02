@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/mediterranean_europe.md
 ---
 
 **Mediterranean Europe** covers the Mediterranean Basin's European shore — Iberia, southern France, Italy, the Balkans, and Greece — a region of exceptional plant diversity (~25,000–30,000 species in the broader Mediterranean Basin, estimates vary) characterized by sclerophyllous vegetation, winter rainfall, hot dry summers, and high endemism.

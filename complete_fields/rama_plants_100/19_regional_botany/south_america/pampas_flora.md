@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/pampas_flora.md
 ---
 
 **Pampas flora** covers the temperate grasslands of South America's southern cone — the Pampas of Argentina, Uruguay, and southern Brazil (~750,000 km²) — with ~1,500–2,000 native vascular plant species (estimates vary). The Pampas is one of the world's most productive grasslands and a major agricultural region, but its native grassland flora has been largely converted to cropland.

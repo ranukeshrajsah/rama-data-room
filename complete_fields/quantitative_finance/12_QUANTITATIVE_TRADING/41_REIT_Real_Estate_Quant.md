@@ -1,3 +1,10 @@
+---
+title: "44 — Quantitative Strategies for REITs and Real Estate Securities"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/41_REIT_Real_Estate_Quant.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 44 — Quantitative Strategies for REITs and Real Estate Securities
 
 ## 44.1 REIT Overview

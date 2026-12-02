@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [activated sludge, wastewater treatment, nitrification, denitrification, biological nutrient removal, activated sludge process, aeration tank, secondary clarifier, biological phosphorus removal, EBPR]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/21_ENVIRONMENTAL_WATER_MICROBIOLOGY/CH103_activated_sludge_and_biological_nutrient_removal.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Activated Sludge and Biological Nutrient Removal

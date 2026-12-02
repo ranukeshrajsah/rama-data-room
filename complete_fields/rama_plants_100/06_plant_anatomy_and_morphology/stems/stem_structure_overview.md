@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/stems/stem_structure_overview.md
 ---
 
 Stems are the aboveground (or sometimes underground) axes that support leaves, flowers, and fruits, conduct water and nutrients between roots and shoots, and often serve as storage and reproductive organs. This document provides an overview of stem organization; detailed topics include nodes and branching (`nodes_buds_and_branching.md`), primary growth (`primary_growth_in_stems.md`), secondary growth (`secondary_growth_and_wood_formation.md`), and modified stems (`modified_stems_rhizomes_tubers_bulbs_corms.md`).

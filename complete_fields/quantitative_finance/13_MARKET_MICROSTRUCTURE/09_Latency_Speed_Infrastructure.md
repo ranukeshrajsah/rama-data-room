@@ -1,3 +1,10 @@
+---
+title: "09. Latency, Speed, and the Microstructure Arms Race"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/09_Latency_Speed_Infrastructure.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09. Latency, Speed, and the Microstructure Arms Race
 
 ## 9.1 What Latency Buys

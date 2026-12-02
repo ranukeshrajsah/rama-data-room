@@ -1,3 +1,10 @@
+---
+title: "Element Archive — Batch 057–068 (Lanthanum → Erbium)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/elements_057_068.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Element Archive — Batch 057–068 (Lanthanum → Erbium)
 - Agent: U2 · Corpus: UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS · Archive: 02_ELEMENT_ARCHIVE
 - Version: 0.1 · Created: 2026-11-24 · Status: draft

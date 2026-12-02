@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/circulatory_systems_comparative.md
 ---
 
 The **circulatory system** transports respiratory gases, nutrients, wastes, hormones, and immune cells throughout the animal body. Its design varies enormously across animals — from the simple diffusion-based systems of sponges to the high-pressure, closed systems of vertebrates — reflecting body size, metabolic rate, and environmental demands. Understanding circulatory diversity requires understanding the fundamental trade-offs between open and closed systems, the mechanics of the heart, and how circulation integrates with respiration and metabolism.

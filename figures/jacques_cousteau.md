@@ -1,3 +1,10 @@
+---
+title: Jacques cousteau
+corpus_id: figures
+corpus_path: figures/jacques_cousteau.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JACQUES COUSTEAU
           A Comprehensive Biographical Study

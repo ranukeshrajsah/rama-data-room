@@ -1,3 +1,11 @@
+---
+title: "Development Finance Institutions (DFIs)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/development_finance_institutions.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for development finance institutions — structure, key institutions, economic drivers, regulation, trends, and data sources."
+---
 # Development Finance Institutions (DFIs)
 
 **Purpose:** Sector reference for development finance institutions — structure, key institutions, economic drivers, regulation, trends, and data sources.

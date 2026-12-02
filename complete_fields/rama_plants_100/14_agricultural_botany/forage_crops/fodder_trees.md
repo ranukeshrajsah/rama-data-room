@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/forage_crops/fodder_trees.md
 ---
 
 **Fodder trees** are trees and shrubs cultivated for livestock feed, particularly in tropical and subtropical regions. They provide high-protein browse and are important components of agroforestry and silvopastoral systems.

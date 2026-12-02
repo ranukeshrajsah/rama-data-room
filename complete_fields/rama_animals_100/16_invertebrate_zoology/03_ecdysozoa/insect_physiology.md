@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: integumentary, nervous, digestive, respiratory, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/insect_physiology.md
 ---
 
 Insect physiology is remarkably diverse, reflecting the extraordinary range of habitats and life histories in the class. This document covers key physiological systems: flight, metamorphosis, respiration, thermoregulation, and osmoregulation.

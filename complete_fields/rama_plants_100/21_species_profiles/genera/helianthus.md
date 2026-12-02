@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/helianthus.md
 ---
 
 *Helianthus` L. is the sunflower genus of the aster family Asteraceae, containing ~70 species of annual and perennial herbs native to the Americas. Sunflowers are among the most important oilseed crops and are famous for their large, showy flowers that track the sun.

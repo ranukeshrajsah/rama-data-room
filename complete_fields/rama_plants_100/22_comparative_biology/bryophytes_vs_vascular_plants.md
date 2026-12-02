@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/bryophytes_vs_vascular_plants.md
 ---
 
 **Bryophytes** — liverworts (Marchantiophyta), mosses (Bryophyta), and hornworts (Anthocerotophyta) — are the three living lineages of non-vascular embryophytes, defined by a gametophyte-dominant life cycle and the absence of lignified vascular tissue. **Vascular plants** (tracheophytes: lycophytes, ferns and allies, gymnosperms, angiosperms) possess true xylem and phloem and, in most, a dominant sporophyte generation. The contrast is the deepest division within crown-group land plants and explains much of the ecological distribution of terrestrial vegetation.

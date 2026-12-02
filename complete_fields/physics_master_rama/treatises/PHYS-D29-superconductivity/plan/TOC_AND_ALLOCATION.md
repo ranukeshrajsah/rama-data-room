@@ -1,3 +1,12 @@
+---
+title: "PHYS-D29 SUPERCONDUCTIVITY & SUPERFLUIDITY — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+target_justification: "The corpus index assigns D29 the standard 75k band; this plan uses 80k because the domain spans two distinct macro-quantum phenomena (superconductivity AND superfluidity) plus a dense applications literature. The extra ~5k is allocated to Part 7 (phenomena — vortex matter, ³He textures) and Part 9 (applications — magnets, MRI, fusion, quantum devices). Within the authorized 75,000–85,000 band."
+---
 # PHYS-D29 SUPERCONDUCTIVITY & SUPERFLUIDITY — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

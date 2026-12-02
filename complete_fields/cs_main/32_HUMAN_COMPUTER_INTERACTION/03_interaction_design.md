@@ -14,6 +14,10 @@ sources: [Norman Design of Everyday Things, Krug Don't Make Me Think, Cooper Abo
 evidence_class: widely_accepted_practice
 related: [hci-01, hci-04, hci-06]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/03_interaction_design.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interaction Design and UX/UI Principles

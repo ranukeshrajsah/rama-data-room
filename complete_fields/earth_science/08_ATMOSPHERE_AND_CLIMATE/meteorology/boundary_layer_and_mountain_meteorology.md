@@ -1,3 +1,10 @@
+---
+title: Boundary-Layer and Mountain Meteorology
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/08_ATMOSPHERE_AND_CLIMATE/meteorology/boundary_layer_and_mountain_meteorology.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Boundary-Layer and Mountain Meteorology
 
 ```yaml

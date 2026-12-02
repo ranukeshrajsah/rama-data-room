@@ -10,6 +10,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/mammalian_genomics_and_evolution.md
 ---
 
 Mammalian genomics has transformed our understanding of mammalian evolution, revealing the deep relationships among mammals, the origins of mammalian-specific genes, and the genetic basis of mammalian adaptations. This document reviews the major findings of mammalian genomics and their implications for understanding mammalian biology and evolution.

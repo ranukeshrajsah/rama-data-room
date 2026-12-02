@@ -1,3 +1,11 @@
+---
+title: 05 moby dick
+corpus_id: main
+corpus_path: main/11_literary_works/05_moby_dick.md
+document_type: document
+last_reviewed: 2026-11-30
+moby_dick: THE WHITE WHALE AND THE AMERICAN EPIC
+---
 ================================================================================
 MOBY-DICK: THE WHITE WHALE AND THE AMERICAN EPIC
 A Comprehensive Treatise on Herman Melville's Great Novel

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/taxonomic_databases/gbif_and_occurrence_data.md
 ---
 
 **GBIF** (Global Biodiversity Information Facility) is the world's largest aggregator of biodiversity occurrence data — records of where and when organisms have been observed, collected, or recorded. For plants, GBIF provides occurrence records from herbarium specimens, field observations, citizen science, and other sources, linked to taxonomic names through backbone taxonomies. GBIF data are essential for distribution mapping, ecological analysis, conservation assessment, and understanding plant diversity patterns. This document describes GBIF's structure, data types, and applications; see `powo_wfo_ipni_overview.md`, `plant_trait_databases.md`, and `taxonomic_database_integration.md`.

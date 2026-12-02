@@ -1,3 +1,11 @@
+---
+title: "19 — Bayesian Deep Learning for Financial Forecasting"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/26_bayesian_deep_learning_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+implementation: "train a standard neural net with dropout; at inference, run $T = 50$–$100$ forward passes with dropout enabled; use mean as prediction, variance as uncertainty."
+---
 # 19 — Bayesian Deep Learning for Financial Forecasting
 
 ## 19.1 Why Bayesian?

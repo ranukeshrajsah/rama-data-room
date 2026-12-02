@@ -1,0 +1,99 @@
+{
+ "record_id": "RAMA-TOPICS-MANIFEST-001",
+ "record_type": "corpus.manifest",
+ "corpus": "topics",
+ "section_root": "topics",
+ "files": 10,
+ "entries": [
+  {
+   "path": "advaita_vedanta_main.md",
+   "bytes": 267663,
+   "record_id": null,
+   "title": "ADVaita VEDANTA: A COMPREHENSIVE REPORT",
+   "document_type": "document",
+   "corpus_id": "advaita_vedanta_main_md",
+   "word_count": 40183
+  },
+  {
+   "path": "ai_main.md",
+   "bytes": 133448,
+   "record_id": null,
+   "title": "The Origin, Nature, and Future of Artificial Intelligence",
+   "document_type": "document",
+   "corpus_id": "ai_main_md",
+   "word_count": 20103
+  },
+  {
+   "path": "buddhism_main.md",
+   "bytes": 206933,
+   "record_id": null,
+   "title": "Buddhism: A Comprehensive Report",
+   "document_type": "document",
+   "corpus_id": "buddhism_main_md",
+   "word_count": 31466
+  },
+  {
+   "path": "climate_earth.md",
+   "bytes": 142733,
+   "record_id": null,
+   "title": "How Earth's Climate System Works, How It Has Changed, and How Humans Are Altering It",
+   "document_type": "document",
+   "corpus_id": "climate_earth_md",
+   "word_count": 21216
+  },
+  {
+   "path": "eastern_philosophy_main.md",
+   "bytes": 212551,
+   "record_id": null,
+   "title": "Eastern Philosophy, Religion, and the Nature of Existence",
+   "document_type": "document",
+   "corpus_id": "eastern_philosophy_main_md",
+   "word_count": 30014
+  },
+  {
+   "path": "human_brain_mechanics.md",
+   "bytes": 157340,
+   "record_id": null,
+   "title": "Human brain mechanics",
+   "document_type": "document",
+   "corpus_id": "human_brain_mechanics_md",
+   "word_count": 23549
+  },
+  {
+   "path": "human_civilization_development.md",
+   "bytes": 131236,
+   "record_id": null,
+   "title": "Human civilization development",
+   "document_type": "document",
+   "corpus_id": "human_civilization_development_md",
+   "word_count": 19814
+  },
+  {
+   "path": "human_mind.md",
+   "bytes": 139978,
+   "record_id": null,
+   "title": "How the Human Mind Evolved, How the Brain Generates Thought, and Why Humans Possess Such Remarkable Cognitive Capacities",
+   "document_type": "document",
+   "corpus_id": "human_mind_md",
+   "word_count": 20571
+  },
+  {
+   "path": "the_origin_of_life.md",
+   "bytes": 167930,
+   "record_id": null,
+   "title": "The origin of life",
+   "document_type": "document",
+   "corpus_id": "the_origin_of_life_md",
+   "word_count": 25617
+  },
+  {
+   "path": "universe_origin_cosmology.md",
+   "bytes": 132379,
+   "record_id": null,
+   "title": "Universe origin cosmology",
+   "document_type": "document",
+   "corpus_id": "universe_origin_cosmology_md",
+   "word_count": 21429
+  }
+ ]
+}

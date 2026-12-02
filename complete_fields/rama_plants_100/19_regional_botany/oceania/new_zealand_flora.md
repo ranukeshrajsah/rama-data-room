@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/new_zealand_flora.md
 ---
 
 **New Zealand's flora** is one of the most distinctive on Earth — ~2,500 native vascular plant species, ~80% endemic — reflecting ancient Gondwanan heritage, extreme isolation, and unique adaptations. The flora is dominated by southern beech forests, podocarp forests, and alpine herbfields, with iconic genera like *Metrosideros* (pohutukawa) and *Agathis* (kauri).

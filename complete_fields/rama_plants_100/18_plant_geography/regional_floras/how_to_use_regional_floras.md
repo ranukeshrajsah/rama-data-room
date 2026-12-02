@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/regional_floras/how_to_use_regional_floras.md
 ---
 
 A **regional flora** (plural: floras) is a published or online inventory of the plant taxa occurring in a defined geographic area — a country, state, province, or natural region — with descriptions, keys, distribution maps, and often ecology and uses. Floras are the working tools of plant identification, inventory, and conservation; learning to use them is a core botanical skill.

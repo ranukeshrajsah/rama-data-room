@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-final-gapfill
 keywords: [semantic information, pragmatic information, cognitive information, meaning, relevance, informativeness, Bar-Hillel-Carnap theory, situated information, information behavior]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/14_INFORMATION_THEORY_INFORMATION_SCIENCE/CH070_SEMANTIC_PRAGMATIC_COGNITIVE_INFORMATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Semantic, Pragmatic, and Cognitive Information: Beyond Shannon's Quantitative Framework

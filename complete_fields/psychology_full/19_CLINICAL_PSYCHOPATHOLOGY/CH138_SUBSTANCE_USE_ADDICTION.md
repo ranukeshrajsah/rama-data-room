@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-138
 keywords: [substance-use-disorder, addiction, alcohol-use-disorder, opioid-use-disorder, gambling-disorder, behavioral-addictions, withdrawal, relapse-prevention, harm-reduction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH138_SUBSTANCE_USE_ADDICTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Substance Use Disorders, Addiction, and Behavioral Addictions — A Contemporary Review

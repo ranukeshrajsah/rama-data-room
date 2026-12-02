@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-142
 keywords: [multisensory-integration, synesthesia, crossmodal-perception, sensory-binding, perceptual-unity, sensory-substitution]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/07_SENSATION_PERCEPTION/CH142_MULTISENSORY_INTEGRATION_SYNESTHESIA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Multisensory Integration and Synesthesia

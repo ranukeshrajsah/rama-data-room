@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/body_plan/invertebrate_body_plans_and_phylum_organization.md
 ---
 
 **Invertebrate body plans** describe the fundamental architectural patterns that organize animal bodies — symmetry, germ layers, body cavities, segmentation, and organ systems — across the ~35+ invertebrate phyla. This document provides a phylum-by-phylum overview of invertebrate body organization, complementing `body_plans_and_symmetry.md` and `germ_layers_and_body_cavities.md`.

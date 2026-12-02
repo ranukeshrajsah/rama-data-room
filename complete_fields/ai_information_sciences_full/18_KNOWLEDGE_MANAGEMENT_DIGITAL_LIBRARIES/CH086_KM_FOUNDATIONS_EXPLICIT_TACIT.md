@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [knowledge management, explicit knowledge, tacit knowledge, SECI model, knowledge creation, knowledge sharing, communities of practice, organizational knowledge, knowledge assets]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/18_KNOWLEDGE_MANAGEMENT_DIGITAL_LIBRARIES/CH086_KM_FOUNDATIONS_EXPLICIT_TACIT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Knowledge Management Foundations: Explicit and Tacit Knowledge

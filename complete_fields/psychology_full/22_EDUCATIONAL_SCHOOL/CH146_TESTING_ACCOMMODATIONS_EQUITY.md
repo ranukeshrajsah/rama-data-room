@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-146
 keywords: [testing-accommodations, assessment-equity, universal-design, bias, fairness, high-stakes-testing, accessible-assessment]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH146_TESTING_ACCOMMODATIONS_EQUITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Testing Accommodations and Assessment Equity

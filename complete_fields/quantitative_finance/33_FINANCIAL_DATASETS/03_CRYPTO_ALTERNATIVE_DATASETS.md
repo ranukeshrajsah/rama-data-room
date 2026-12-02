@@ -1,3 +1,12 @@
+---
+title: "Financial Datasets — Crypto, Alternative, and Data Infrastructure"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/03_CRYPTO_ALTERNATIVE_DATASETS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Crypto market data, on-chain data, alternative data sources, and data infrastructure for quantitative finance."
+---
 # Financial Datasets — Crypto, Alternative, and Data Infrastructure
 
 **Status:** Deep

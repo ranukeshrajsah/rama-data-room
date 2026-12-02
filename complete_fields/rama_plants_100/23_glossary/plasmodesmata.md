@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/plasmodesmata.md
 ---
 
 **Plasmodesmata** (singular: plasmodesma) are microscopic channels that traverse plant cell walls, connecting the cytoplasm of adjacent cells. They allow direct cytoplasmic continuity — movement of water, ions, metabolites, and signaling molecules between cells — forming the **symplast**.

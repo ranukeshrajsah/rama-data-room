@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [methanogens, halophiles, haloarchaea, thermophiles, hyperthermophiles, ammonia-oxidizing archaea, Thaumarchaeota, Nitrososphaerota, marine archaea, planktonic archaea, Bathyarchaeota, ecology, biogeochemistry]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/04_ARCHAEAL_BIOLOGY/CH026_ARCHAEAL_ECOLOGICAL_GUILDS_METHANOGENS_HALOPHILES_THERMOPHILES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Archaeal Ecological Guilds — Methanogens, Halophiles, Thermophiles, Ammonia Oxidizers, and Marine Archaea

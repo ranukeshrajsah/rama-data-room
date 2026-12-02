@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 habitat: freshwater, terrestrial
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/freshwater_terrestrial_ecology.md
 ---
 
 Freshwater and terrestrial invertebrates dominate inland biodiversity and perform essential ecosystem functions: they pollinate plants, decompose organic matter, control pests, and form the base of food webs. This document surveys the major freshwater and terrestrial invertebrate habitats and the ecological roles of their inhabitants.

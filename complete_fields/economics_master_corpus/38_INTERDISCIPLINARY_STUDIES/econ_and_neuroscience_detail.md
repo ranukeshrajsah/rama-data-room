@@ -1,3 +1,11 @@
+---
+title: "Economics × Neuroscience (Methods) — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_neuroscience_detail.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Neuroscientific methods and findings relevant to economics — neuroimaging, computational neuroscience, neuropharmacology, and neural data as complements to behavioral and experimental economic evidence. Companion to `econ_and_biology.md` §neuroeconomics; this file covers method in depth."
+---
 # Economics × Neuroscience (Methods) — Method Transfer Notes
 
 **Scope:** Neuroscientific methods and findings relevant to economics — neuroimaging, computational neuroscience, neuropharmacology, and neural data as complements to behavioral and experimental economic evidence. Companion to `econ_and_biology.md` §neuroeconomics; this file covers method in depth.

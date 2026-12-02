@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/genomes/chloroplast_genome.md
 ---
 
 The **chloroplast genome** (plastome) is a circular, double-stranded DNA molecule of typically 120–160 kilobases found in the stroma of chloroplasts. It encodes a small but essential set of genes for photosynthesis, transcription, and translation, and is inherited almost exclusively maternally in angiosperms. Chloroplast genomes are among the most conserved of all genomes, yet they vary enough in structure and sequence to serve as powerful tools for phylogenetics and population genetics.

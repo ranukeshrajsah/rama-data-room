@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-130
 keywords: [psychological-testing, assessment-instruments, self-report-measures, projective-tests, neuropsychological-testing, psychometrics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH130_PSYCHOLOGICAL_TESTING_ASSESSMENT_TOOLS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Psychological Testing and Assessment Tools

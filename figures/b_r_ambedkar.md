@@ -1,3 +1,10 @@
+---
+title: B r ambedkar
+corpus_id: figures
+corpus_path: figures/b_r_ambedkar.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    B. R. AMBEDKAR
                     A Comprehensive Biography

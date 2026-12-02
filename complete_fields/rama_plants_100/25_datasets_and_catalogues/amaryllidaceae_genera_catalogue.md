@@ -9,6 +9,8 @@ geographic_scope: global — pantropical/subtropical, strongly centred in southe
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Asparagales, Amaryllidaceae); POWO; World Checklist of Amaryllidaceae; Meerow et al. 1999; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/amaryllidaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Amaryllidaceae (Amaryllis/Daffodil/Narcissus Family) — Major Genera Catalogue

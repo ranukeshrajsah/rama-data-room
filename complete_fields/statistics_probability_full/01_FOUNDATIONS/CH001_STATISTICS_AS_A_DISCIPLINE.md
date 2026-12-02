@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p1-3
 keywords: [statistics, inference, population, parameter, descriptive statistics, uncertainty, statistical thinking, models]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/01_FOUNDATIONS/CH001_STATISTICS_AS_A_DISCIPLINE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistics as a Discipline
 

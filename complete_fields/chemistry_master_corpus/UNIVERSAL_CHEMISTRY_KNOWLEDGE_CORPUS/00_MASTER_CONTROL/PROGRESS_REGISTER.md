@@ -1,3 +1,10 @@
+---
+title: "Master Progress Register — Universal Chemistry Knowledge Corpus"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/00_MASTER_CONTROL/PROGRESS_REGISTER.md
+document_type: meta
+last_reviewed: 2026-11-30
+---
 # Master Progress Register — Universal Chemistry Knowledge Corpus
 
 Coordinator: Devin (chief scientific editor). Started: 2026-11-24.

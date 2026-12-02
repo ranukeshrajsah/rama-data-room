@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-073
 keywords: [neurodevelopmental-disorders, autism-spectrum-disorder, adhd, intellectual-disability, communication-disorders, developmental-assessment]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH073_NEURODEVELOPMENTAL_DISORDERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neurodevelopmental Disorders

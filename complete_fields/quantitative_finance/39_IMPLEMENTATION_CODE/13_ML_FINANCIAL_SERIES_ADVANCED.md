@@ -1,3 +1,11 @@
+---
+title: "Machine Learning for Financial Time Series: Transformers, LSTM, XGBoost, Conformal, Survival, Hawkes, LOB, Market Making"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/13_ML_FINANCIAL_SERIES_ADVANCED.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `torch`/`tensorflow`, `xgboost`, `numpy`, `pandas`"
+---
 # Machine Learning for Financial Time Series: Transformers, LSTM, XGBoost, Conformal, Survival, Hawkes, LOB, Market Making
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `torch`/`tensorflow`, `xgboost`, `numpy`, `pandas`

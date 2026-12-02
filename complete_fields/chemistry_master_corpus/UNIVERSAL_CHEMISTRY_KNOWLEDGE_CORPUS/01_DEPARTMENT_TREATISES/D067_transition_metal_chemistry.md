@@ -1,3 +1,10 @@
+---
+title: "D067 — Transition-Metal Chemistry: The d-Block Elements"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D067_transition_metal_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D067 — Transition-Metal Chemistry: The d-Block Elements
 - Domain ID: D067
 - Department: XIV — Advanced Inorganic and Materials Science

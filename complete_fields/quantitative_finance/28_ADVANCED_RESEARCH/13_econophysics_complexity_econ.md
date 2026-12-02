@@ -1,3 +1,11 @@
+---
+title: "13 — Econophysics, Complexity Economics, and Statistical Physics of Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/13_econophysics_complexity_econ.md
+document_type: document
+last_reviewed: 2026-11-30
+criticism: "SOC models are qualitative; they do not make precise quantitative predictions. But they provide intuition for why markets exhibit power-law tails and volatility clustering."
+---
 # 13 — Econophysics, Complexity Economics, and Statistical Physics of Markets
 
 ## 13.1 What Is Econophysics?

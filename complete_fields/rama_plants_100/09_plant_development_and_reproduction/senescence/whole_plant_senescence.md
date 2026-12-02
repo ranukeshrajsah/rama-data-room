@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/senescence/whole_plant_senescence.md
 ---
 
 **Whole-plant senescence** is the aging and death of the entire plant, as opposed to the senescence of individual organs (leaves, flowers). It ranges from **monocarpy** — death after a single reproductive episode (annuals, biennials, many bamboos) — to **polycarpy** — repeated reproduction over multiple years until death (most perennials, trees). Whole-plant senescence is a fundamental life-history trait shaped by evolution, ecology, and resource allocation (see `leaf_senescence.md`, `flower_and_fruit_senescence.md`, `vegetative_propagation_and_clonal_reproduction.md`).

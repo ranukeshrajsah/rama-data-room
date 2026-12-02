@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/transport/source_sink_relationships.md
 ---
 
 **Source–sink relationships** describe how plants allocate carbon, nitrogen, and other resources among organs and tissues. A **source** is any tissue that exports more carbon (or other nutrients) than it consumes — typically mature photosynthetically active leaves, storage organs during mobilization, or senescing tissues remobilizing nutrients. A **sink** is any tissue that imports more than it produces — typically growing tissues (meristems, young leaves, roots, fruits, seeds) and storage organs during accumulation. The balance between sources and sinks determines plant growth, yield, and responses to environmental conditions, and is regulated by both local metabolic signals and long-distance hormonal and RNA signals.

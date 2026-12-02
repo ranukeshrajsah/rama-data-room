@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Tudzynski & Scheidt 2006; Lang 1984
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/rye_ergot.md
 ---
 
 **Ergot** is a floral disease of cereals caused by the ascomycete *Claviceps purpurea* (Fr.) Tul. (teleomorph *Sphacelia segetum*) and related *Claviceps* species. It replaces developing grains with hard, dark sclerotia (ergot bodies) that contain toxic alkaloids — ergotamine, ergocristine, and others — that cause ergotism, a historically devastating poisoning of humans and livestock.

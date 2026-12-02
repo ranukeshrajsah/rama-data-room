@@ -1,3 +1,11 @@
+---
+title: 05 festinger 1959 theory of cognitive dissonance
+corpus_id: main
+corpus_path: main/03_research_papers/05_festinger_1959_theory_of_cognitive_dissonance.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: "THE WORLD BEFORE 1959 — THE QUESTION OF COGNITIVE DISSONANCE"
+---
 ================================================================================
 A THEORY OF COGNITIVE DISSONANCE
 A Comprehensive Treatise on Leon Festinger's Landmark Theory of Cognitive Dissonance

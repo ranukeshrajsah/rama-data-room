@@ -1,3 +1,10 @@
+---
+title: "D068 — Lanthanide and Actinide Chemistry: The f-Block Elements"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D068_lanthanide_actinide.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D068 — Lanthanide and Actinide Chemistry: The f-Block Elements
 - Domain ID: D068
 - Department: XIV — Advanced Inorganic and Materials Science

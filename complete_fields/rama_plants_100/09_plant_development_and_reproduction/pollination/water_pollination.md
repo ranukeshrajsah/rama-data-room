@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/water_pollination.md
 ---
 
 **Water pollination** (**hydrophily**) is the transfer of pollen through water, either on the surface (epihydrophily) or entirely underwater (hypohydrophily). It is the rarest pollination mode, occurring in only ~30–40 angiosperm genera — a tiny fraction of flowering plant diversity — yet it has evolved independently at least 28–30 times across unrelated families, indicating strong convergent evolution. Hydrophilous plants are aquatic or semi-aquatic herbs and seagrasses; all other aquatic plants use insects, wind, or self-pollination.

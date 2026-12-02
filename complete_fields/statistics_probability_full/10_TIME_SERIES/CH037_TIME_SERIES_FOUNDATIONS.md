@@ -1,13 +1,17 @@
 ---
+title: "Time Series Foundations: Stationarity, Dependence, and Spectral Analysis"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/10_TIME_SERIES/CH037_TIME_SERIES_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-10-037
-title: Time Series Foundations: Stationarity, Dependence, and Spectral Analysis
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
-keywords: [time series, stationarity, autocorrelation, white noise, spectral density, ACF, PACF, decomposition, ergodicity, unit root]
-evidence_labels: [ESTABLISHED]
+keywords: "[time series, stationarity, autocorrelation, white noise, spectral density, ACF, PACF, decomposition, ergodicity, unit root]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Time Series Foundations: Stationarity, Dependence, and Spectral Analysis

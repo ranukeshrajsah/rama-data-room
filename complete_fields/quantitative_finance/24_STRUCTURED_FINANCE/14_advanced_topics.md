@@ -1,3 +1,10 @@
+---
+title: "14. Structured Finance: Advanced Topics — Correlation Trading, Re-Remics, Private Credit, and the Future"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/14_advanced_topics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14. Structured Finance: Advanced Topics — Correlation Trading, Re-Remics, Private Credit, and the Future
 
 ## 14.1 Introduction

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/senescence/organ_abscission.md
 ---
 
 **Abscission** is the controlled shedding of plant organs — leaves, flowers, fruits, seeds, branches, and roots — through the breakdown of cells at a specialized separation layer. It is a developmental process distinct from senescence: senescence is the aging of an organ, while abscission is the physical detachment. Abscission is regulated by hormones (primarily auxin and ethylene), involves specific anatomical structures (the abscission zone), and serves ecological functions including resource conservation, pathogen defense, and seed dispersal (see `leaf_senescence.md`, `flower_and_fruit_senescence.md`).

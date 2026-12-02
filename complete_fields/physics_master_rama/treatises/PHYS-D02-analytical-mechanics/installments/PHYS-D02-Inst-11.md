@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-11.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 2.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "3,396 (this installment, wc -w; cumulative ~46,020)"
+completion_status: "IN PROGRESS — Installment 11 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01; Part 4 toolkit; Parts 5–10 §§10.1–10.4 (Inst-04–10)"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D27, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D49"
+mathematical_requirements: "First-order PDEs, Dirac constraint algorithm, symplectic/Poisson/contact geometry, Lie groups & Lie algebras"
+experimental_requirements: None assumed
+primary_sources: "Dirac (1950/1964); Jacobi (1866); Hamilton (1833–35); Ostrogradsky (1850); Lagrange (1788); Routh (1860–77); Noether (1918)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

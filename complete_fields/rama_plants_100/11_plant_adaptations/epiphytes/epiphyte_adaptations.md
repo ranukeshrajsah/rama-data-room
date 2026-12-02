@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Zotz 2013; Benzing 1990; Nadkarni 1984; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/epiphytes/epiphyte_adaptations.md
 ---
 
 **Epiphytes** are plants that grow on the surface of other plants — typically tree branches, trunks, and sometimes leaves — without being parasitic. They obtain water and nutrients from rain, dew, atmospheric dust, and accumulated organic debris rather than from their host. Epiphytes are most diverse in tropical and subtropical forests, where they can constitute a significant fraction of plant diversity and biomass, but they also occur in temperate rainforests and even deserts.

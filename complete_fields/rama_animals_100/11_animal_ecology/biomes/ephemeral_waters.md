@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Williams 2006; Merritt & Cummins 1996; Batzer & Boix 2016; Wellborn et al. 1996
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/ephemeral_waters.md
+document_type: document
 ---
 
 Ephemeral waters — temporary pools, ponds, puddles, and wetlands that fill seasonally or episodically — are among the most challenging aquatic habitats. They exist for days to months before drying, subjecting inhabitants to boom-and-bust cycles, extreme temperature and oxygen fluctuations, and the need to survive desiccation or complete life cycles before the water disappears. This document covers the ecology of ephemeral aquatic communities.

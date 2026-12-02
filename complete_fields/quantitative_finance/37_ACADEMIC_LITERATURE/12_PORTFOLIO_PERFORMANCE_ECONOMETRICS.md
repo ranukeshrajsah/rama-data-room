@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Portfolio Theory, Performance Evaluation, and Financial Econometrics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/12_PORTFOLIO_PERFORMANCE_ECONOMETRICS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The literature connecting portfolio construction to performance measurement and econometric estimation. It covers classical portfolio optimization, performance attribution, factor models, risk-adjusted returns, backtesting, and time-series econometrics."
+---
 # Annotated Bibliography — Portfolio Theory, Performance Evaluation, and Financial Econometrics
 
 **Status:** Deep  

@@ -1,3 +1,10 @@
+---
+title: Vesalius
+corpus_id: figures
+corpus_path: figures/vesalius.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    ANDREAS VESALIUS
           A Comprehensive Scientific Biography

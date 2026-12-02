@@ -9,6 +9,8 @@ geographic_scope: global — pantropical, strongest in tropical Africa, Asia, an
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Gentianales, Apocynaceae); POWO; World Checklist of Apocynaceae; Endress et al. 2018; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/apocynaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Apocynaceae (Dogbane Family) — Major Genera Catalogue

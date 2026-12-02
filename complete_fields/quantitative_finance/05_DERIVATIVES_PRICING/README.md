@@ -1,3 +1,10 @@
+---
+title: 05_DERIVATIVES_PRICING
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 05_DERIVATIVES_PRICING
 
 05_DERIVATIVES_PRICING — part of the Rama platform.

@@ -1,3 +1,10 @@
+---
+title: "06. VECM and BEKK: Vector Error Correction and Multivariate GARCH"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/06_VECM_BEKK_Multivariate_Cointegration.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. VECM and BEKK: Vector Error Correction and Multivariate GARCH
 
 ## 6.1 The Vector Error Correction Model (VECM)

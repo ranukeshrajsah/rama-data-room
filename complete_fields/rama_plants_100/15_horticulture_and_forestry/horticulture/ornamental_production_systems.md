@@ -10,6 +10,7 @@ geographic_scope: global — ornamental horticulture industry
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/ornamental_production_systems.md
 ---
 
 **Ornamental production systems** encompass the cultivation of plants grown for aesthetic value — cut flowers, potted flowering plants, foliage plants, and woody ornamentals — in commercial production systems optimized for quality, timing, and market demand. Ornamental horticulture is distinguished by the importance of visual quality (color, form, size, uniformity) and precise production scheduling for market events (holidays, seasons).

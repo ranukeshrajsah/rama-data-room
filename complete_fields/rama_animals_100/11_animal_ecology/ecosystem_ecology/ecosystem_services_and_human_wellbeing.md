@@ -10,6 +10,8 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Daily 1997; Costanza et al. 1997; Millennium Ecosystem Assessment 2005; Cardinale et al. 2012
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/ecosystem_ecology/ecosystem_services_and_human_wellbeing.md
+document_type: document
 ---
 
 Ecosystem services are the benefits that humans derive from ecosystems — the goods and services that support human well-being. Animals play critical roles in providing many ecosystem services: pollination, seed dispersal, pest control, nutrient cycling, and more. This document covers the concept of ecosystem services, the role of animals in providing them, and the challenges of valuation and conservation.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [flagella, bacterial motility, chemotaxis, pili, fimbriae, conjugative pilus, type IV pilus, endospore, sporulation, germination, capsule, magnetosome, inclusion bodies, differentiation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH020_BACTERIAL_MOTILITY_ADHESION_FLAGELLA_PILI_ENDOSPORES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Motility, Adhesion, and Specialized Structures — Flagella, Pili, Fimbriae, Endospores, and Differentiation

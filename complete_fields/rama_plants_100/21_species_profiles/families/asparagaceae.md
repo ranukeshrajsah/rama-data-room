@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/asparagaceae.md
 ---
 
 **Asparagaceae** (the asparagus family; sensu lato) is a large cosmopolitan family with roughly **2,500–3,700 species** in ~150–160 genera (POWO estimates, including former Agavaceae, Hyacinthaceae, and Laxmanniaceae). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **rhizomes, bulbs, or corms**, **strap-like or lanceolate leaves** (often reduced to scales), and **small, inconspicuous flowers** with **6 tepals** (undifferentiated sepals and petals). The family includes many important ornamental plants, food crops, and medicinal plants.

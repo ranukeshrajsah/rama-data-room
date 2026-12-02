@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["nginx documentation", "Apache HTTP Server documentation", "Node.js documentation", "RFC 2616/7230 HTTP", "Kubernetes documentation"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/11_web_servers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Web Servers and Application Servers

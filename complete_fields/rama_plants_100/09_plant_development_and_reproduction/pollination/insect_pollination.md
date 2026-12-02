@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/insect_pollination.md
 ---
 
 **Insect pollination** (**entomophily**) is the transfer of pollen between flowers by insects — the most diverse and ecologically dominant pollination mode in angiosperms. Bees, flies, butterflies, moths, beetles, wasps, and ants collectively visit the flowers of the vast majority of flowering plant species, and the mutualism between plants and insects has driven the evolution of floral diversity, insect behavior, and coevolutionary specialization. Entomophily is the foundation of most terrestrial ecosystems and a large fraction of global agriculture (see `pollination_overview.md`, `pollination_syndromes.md`, `floral_rewards.md`).

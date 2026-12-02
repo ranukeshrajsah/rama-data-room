@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["scientists_db.json"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/58_SCIENTISTS_AND_INSTITUTIONS/INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Scientists & Institutions Database

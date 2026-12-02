@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: species
 time_period: contemporary conservation planning
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/in_situ_and_ex_situ/species_recovery_plans_and_population_targets.md
 ---
 
 A species recovery plan translates extinction-risk assessment into measurable objectives, management actions and monitoring commitments. It is not merely a list of threats or a fundraising document; it is a decision framework that identifies what must be achieved, where intervention is needed, who is responsible, how success will be measured and when the plan should be revised. Effective recovery planning begins with the biology of the species but must also account for landscape context, governance, funding, social acceptance and uncertainty.

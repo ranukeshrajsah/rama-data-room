@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/wetland_restoration_and_recovery.md
 ---
 
 Wetland restoration—the active restoration of wetlands that have been degraded or lost—is an important tool for wetland conservation. Wetlands have been drained, filled, and degraded at alarming rates, and their restoration can help recover the ecosystem services they provide. This document describes wetland restoration methods, their effectiveness, and their challenges.

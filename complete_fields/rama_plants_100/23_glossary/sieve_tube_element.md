@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/sieve_tube_element.md
 ---
 
 **Sieve tube elements** are the solute-conducting cells of phloem — elongated cells connected end-to-end by **sieve plates** perforated with pores that allow cytoplasmic streaming between cells. They are living at maturity but lack nuclei, relying on companion cells for metabolic support.

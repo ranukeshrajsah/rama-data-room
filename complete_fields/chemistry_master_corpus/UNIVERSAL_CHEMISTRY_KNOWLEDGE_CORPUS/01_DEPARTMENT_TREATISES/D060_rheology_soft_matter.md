@@ -1,3 +1,10 @@
+---
+title: "D060 — Rheology and Soft Matter"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D060_rheology_soft_matter.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D060 — Rheology and Soft Matter
 - Domain ID: D060
 - Department: XII — Solutions, Interfaces and Colloidal Systems

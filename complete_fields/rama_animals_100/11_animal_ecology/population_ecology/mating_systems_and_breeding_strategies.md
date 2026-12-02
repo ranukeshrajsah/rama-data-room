@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Clutton-Brock 1989; Emlen & Oring 1977; Andersson 1994; Kokko & Jennions 2008
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/mating_systems_and_breeding_strategies.md
+document_type: document
 ---
 
 How animals reproduce — with whom, when, and how — is shaped by ecological conditions and sexual selection. Mating systems — monogamy, polygyny, polyandry, promiscuity — and breeding systems reflect trade-offs between parental care, mate competition, and resource defence. This document covers the diversity of mating and breeding systems and their ecological drivers.

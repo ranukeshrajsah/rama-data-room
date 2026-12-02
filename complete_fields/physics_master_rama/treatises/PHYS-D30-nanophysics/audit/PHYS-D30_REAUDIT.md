@@ -1,3 +1,13 @@
+---
+title: "PHYS-D30 NANOPHYSICS — RE-AUDIT OF ERRATA DISPOSITION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/audit/PHYS-D30_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Basis:** `audit/PHYS-D30_AUDIT.md` (ERR-1–ERR-11) and `installments/PHYS-D30-ERRATA-01.md`"
+scope: "verify each erratum is correctly dispositioned; re-verify MODERATE formula corrections; decide final metadata status."
+convention: "per `standards/STANDARDS_ADDENDUM.md` §S4, installment prose is intentionally unedited; `PHYS-D30-ERRATA-01.md` is authoritative wherever it conflicts with installment text."
+---
 # PHYS-D30 NANOPHYSICS — RE-AUDIT OF ERRATA DISPOSITION
 
 **Re-audit date:** 2026-11-24 · **Basis:** `audit/PHYS-D30_AUDIT.md` (ERR-1–ERR-11) and `installments/PHYS-D30-ERRATA-01.md`

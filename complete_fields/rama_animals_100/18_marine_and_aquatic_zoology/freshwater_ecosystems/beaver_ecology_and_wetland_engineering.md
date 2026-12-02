@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/beaver_ecology_and_wetland_engineering.md
 ---
 
 Beavers (*Castor canadensis* in North America, *Castor fiber* in Europe) are among the most important ecosystem engineers in freshwater habitats. By building dams and lodges, beavers transform streams and rivers into complex wetland habitats that support diverse communities of plants and animals. This document describes beaver ecology, their ecosystem engineering, and their role in freshwater ecosystems.

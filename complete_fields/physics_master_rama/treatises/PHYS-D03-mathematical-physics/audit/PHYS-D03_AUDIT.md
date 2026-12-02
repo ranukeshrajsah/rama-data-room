@@ -1,3 +1,12 @@
+---
+title: "PHYS-D03 MATHEMATICAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/audit/PHYS-D03_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass (S4 protocol; auditor did not write the installments) · **Scope:** installments PHYS-D03-Inst-01..18 (87,099 words, wc -w verified), plan/*, 00_metadata.json."
+method: "full read of Inst-01..12, 14, 16; section/catalog-level review of Inst-13, 15, 17, 18 (prose/reference chapters); independent recomputation of representative worked examples (Sturm–Liouville resolvent, Bessel Frobenius, WKB/quantization, Laplace inversion, Fourier–Bessel drum, Airy bouncer, Kelvin image, wave/heat Green's functions, Navier–Stokes energy estimate, tunneling action, Weyl counting, infinite-well triple-framework check). Bibliography keys checked for internal consistency (all `[D03-"
+---
 # PHYS-D03 MATHEMATICAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass (S4 protocol; auditor did not write the installments) · **Scope:** installments PHYS-D03-Inst-01..18 (87,099 words, wc -w verified), plan/*, 00_metadata.json.

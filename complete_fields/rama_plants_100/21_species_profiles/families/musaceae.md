@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/musaceae.md
 ---
 
 **Musaceae** (the banana family) is a small pantropical family with roughly **70–80 species** in ~3 genera (POWO estimates). Members are predominantly giant herbaceous perennials characterized by **pseudostems** (formed from leaf sheaths), **large, broad leaves** with **parallel venation**, **large, showy flowers** with **6 tepals** (undifferentiated sepals and petals), and **berries** (bananas) as fruits. The family is ecologically and economically important, with bananas being one of the world's most important food crops.

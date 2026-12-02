@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["idc-002", "idc-003", "idc-009"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/40_INTERDISCIPLINARY_COMPUTING/01_computational_biology_genomics_proteomics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Computational Biology, Genomics, and Proteomics

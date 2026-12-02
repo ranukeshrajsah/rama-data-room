@@ -1,3 +1,10 @@
+---
+title: "19.16 Advanced Performance Engineering: SIMD, Cache-Oblivious Algorithms, NUMA Tuning, and Formal Methods for Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/16_SIMD_CACHE_OBLIVIOUS_NUMA_FORMAL_METHODS_FINANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.16 Advanced Performance Engineering: SIMD, Cache-Oblivious Algorithms, NUMA Tuning, and Formal Methods for Finance
 
 ## 1. Introduction

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 9000, QUIC: A UDP-Based Multiplexed and Secure Transport", "RFC 9001, Using TLS to Secure QUIC", "RFC 9002, QUIC Loss Detection and Congestion Control", "RFC 9221, Datagram Extension for QUIC", "Iyengar & Thomson, 'QUIC: A UDP-Based Multiplexed and Secure Transport', 2021"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/09_quic_protocol.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # QUIC: Quick UDP Internet Connections

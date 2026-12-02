@@ -1,3 +1,11 @@
+---
+title: "PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D50-emergent-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works. DOIs included only where stable and certain; ISBNs omitted to avoid transcription errors — Part 15 will add them."
+---
 # PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works. DOIs included only where stable and certain; ISBNs omitted to avoid transcription errors — Part 15 will add them.

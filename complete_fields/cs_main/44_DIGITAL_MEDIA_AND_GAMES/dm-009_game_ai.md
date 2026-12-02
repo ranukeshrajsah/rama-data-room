@@ -13,6 +13,10 @@ sources: ["Rabin, 'AI Game Programming Wisdom' series", "Millington & Funge, 'AI
 evidence_class: widely_accepted_practice
 related: [dm-006, dm-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-009_game_ai.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Game AI: Pathfinding, Behavior, and Learning

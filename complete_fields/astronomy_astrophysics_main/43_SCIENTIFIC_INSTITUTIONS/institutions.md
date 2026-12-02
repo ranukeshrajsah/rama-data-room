@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-institutions
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY]
 keywords: [astronomical institutions, space agencies, observatories, IAU, NASA, ESA, observatory organizations, research institutes, collaborations]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/43_SCIENTIFIC_INSTITUTIONS/institutions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Scientific Institutions — Major Organizations in Astronomy and Astrophysics

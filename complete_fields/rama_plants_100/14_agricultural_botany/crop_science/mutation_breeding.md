@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/mutation_breeding.md
 ---
 
 **Mutation breeding** is the use of induced or spontaneous mutations to create new genetic variation for crop improvement. It was a major breeding method in the mid-20th century and remains useful for introducing novel traits that are not available in existing germplasm.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/rubisco.md
 ---
 
 **RuBisCO** (ribulose-1,5-bisphosphate carboxylase/oxygenase) is the enzyme that fixes CO₂ in the Calvin cycle — it catalyzes the reaction of CO₂ with ribulose-1,5-bisphosphate (RuBP) to form 3-phosphoglycerate. It is the most abundant protein on Earth and the rate-limiting enzyme of photosynthesis.

@@ -1,14 +1,15 @@
 ---
-title: One Health: Integrating Human, Animal, and Environmental Health
+title: "One Health: Integrating Human, Animal, and Environmental Health"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/one_health/one_health.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 15_animal_pathology_and_health
 subdomain: one_health
 topic: one-health
-document_type: review
 biological_scale: ecosystem
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

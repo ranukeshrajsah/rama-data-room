@@ -1,3 +1,10 @@
+---
+title: "16. High-Dimensional Time Series: Factor Models, LASSO-VAR, and Big Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/16_High_Dimensional_Time_Series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16. High-Dimensional Time Series: Factor Models, LASSO-VAR, and Big Data
 
 ## 16.1 The Curse of Dimensionality in Time Series

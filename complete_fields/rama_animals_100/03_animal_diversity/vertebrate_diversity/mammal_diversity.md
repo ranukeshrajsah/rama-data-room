@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/mammal_diversity.md
 ---
 
 Mammals (class Mammalia) are endothermic vertebrates with hair, mammary glands, and a four-chambered heart. With roughly 6,500 described species found worldwide — from the Arctic to the Antarctic, from deserts to rainforests — mammals include monotremes (egg-laying mammals), marsupials (pouched mammals), and placentals (placental mammals). Mammals are among the most diverse and successful vertebrates, having colonized virtually every habitat on Earth. This document profiles mammal diversity, anatomy, ecology, and evolutionary significance.

@@ -13,6 +13,10 @@ sources: ["Brin & Page, 'The Anatomy of a Large-Scale Hypertextual Web Search En
 evidence_class: widely_accepted_practice
 related: [is-007, is-010, is-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_search_engines.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Search Engines: Architecture, Ranking, and Web-Scale Systems

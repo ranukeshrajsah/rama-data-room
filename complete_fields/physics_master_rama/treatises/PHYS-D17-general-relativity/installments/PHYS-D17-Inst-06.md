@@ -1,3 +1,30 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — THEORETICAL FRAMEWORKS & PHYSICAL PHENOMENA"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/installments/PHYS-D17-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D17
+department: "IV — Modern Physics and Relativity"
+domain_number: 17
+domain_title: General Relativity
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "7,057 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 6 of 9 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+primary_subjects: "Exact-solution framework (isometries, Petrov types), post-Newtonian/cosmological/alternative-gravity frameworks, quantum-gravity context; Mercury perihelion + light deflection/lensing/Shapiro delay"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D16, PHYS-D20, PHYS-D21, PHYS-D31, PHYS-D33, PHYS-D34, PHYS-D35, PHYS-D46, PHYS-D47, PHYS-D48"
+mathematical_requirements: "Killing-vector algebra, Petrov classification, PPN expansion, FLRW reduction, null-geodesic deflection"
+experimental_requirements: "Classical tests (perihelion, light deflection, Shapiro delay, lensing)"
+primary_sources: "Einstein 1915–1917; Schwarzschild 1916; Kerr 1963; Newman et al. 1965; Friedmann 1922/1924; Penrose 1965; Hawking 1967"
+secondary_sources: "MTW; Wald; Carroll; Weinberg; Landau–Lifshitz; Straumann; Hawking–Ellis; Stephani et al.; Poisson–Will; Will; Chandrasekhar 1983"
+known_limitations: "Installments 7–9 pending; Parts 7–15 incomplete; Part 6 now complete through §6.11; Part 7 open through §7.2"
+next_installment: "PHYS-D17-Inst-07.md (Part 7 §7.3 onward; then Part 8)"
+---
 # PHYS-D17 GENERAL RELATIVITY — THEORETICAL FRAMEWORKS & PHYSICAL PHENOMENA
 
 ```

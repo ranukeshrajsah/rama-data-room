@@ -13,6 +13,10 @@ sources: ["Reason, 'Human Error' (1990)", "Leveson, 'Engineering a Safer World' 
 evidence_class: strongly_supported
 related: [rs-006, rs-009, rs-010]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-008_human_error_systemic.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Human Error, Human Factors, and Systemic Failures

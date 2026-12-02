@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-052
 keywords: [emotion-regulation, emotion-expression, cognitive-reappraisal, expressive-suppression, mindfulness, alexithymia, emotional-labor, display-rules]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH052_EMOTION_REGULATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Emotion Regulation and Expression

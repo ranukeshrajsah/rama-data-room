@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [dwarf galaxies, dwarf spheroidals, dwarf irregulars, Local Group, missing satellites, reionization, feedback, dark matter, ultra-faint dwarfs, satellite galaxies]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/dwarf_galaxies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Dwarf Galaxies

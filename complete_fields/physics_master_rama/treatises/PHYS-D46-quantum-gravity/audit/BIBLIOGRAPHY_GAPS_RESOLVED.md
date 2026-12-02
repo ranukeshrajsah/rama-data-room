@@ -1,3 +1,10 @@
+---
+title: "BIBLIOGRAPHY GAP RESOLUTION — PHYS-D46-quantum-gravity"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+---
 # BIBLIOGRAPHY GAP RESOLUTION — PHYS-D46-quantum-gravity
 
 Date: 2026-11-24 (research cutoff). Scope: items flagged in the SESSION

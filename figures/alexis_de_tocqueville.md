@@ -1,3 +1,10 @@
+---
+title: Alexis de tocqueville
+corpus_id: figures
+corpus_path: figures/alexis_de_tocqueville.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     ALEXIS DE TOCQUEVILLE
             A Comprehensive Biographical and Intellectual Study

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/euphorbia.md
 ---
 
 *Euphorbia* L. is the largest genus of flowering plants in the family Euphorbiaceae, comprising roughly 2,000 species of herbaceous perennials, shrubs, trees, and succulents distributed worldwide. The genus is best known for its diverse growth forms — including cacti-like succulents, herbs, shrubs, and trees — and its importance as a source of latex, medicine, and ornament.

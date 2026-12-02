@@ -10,6 +10,7 @@ geographic_scope: global — tropical and temperate
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/aristolochiaceae.md
 ---
 
 **Aristolochiaceae** (the birthwort family) is a family of roughly **500–600 species** in ~8–10 genera (POWO estimates; counts vary). Members are predominantly **woody vines (lianas), shrubs, or herbs**, characterized by **alternate leaves** (often cordate), **reduced unisexual flowers** with a **perianth tube** (often curved or flask-shaped), **inferior ovaries**, and **capsule fruits**. The family is best known for *Aristolochia*, which includes species with remarkable **fly-pollination mechanisms** and some species containing toxic aristolochic acids.

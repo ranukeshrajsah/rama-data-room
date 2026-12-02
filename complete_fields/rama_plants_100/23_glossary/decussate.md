@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/decussate.md
 ---
 
 **Decussate arrangement** is a specific form of opposite phyllotaxy where successive pairs of opposite leaves are oriented perpendicular to each other — each pair is rotated 90° relative to the previous pair. This creates a cross-shaped pattern when viewed from above and is common in the mint family (Lamiaceae) and other families with square stems.

@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_husbandry.md
 ---
 
 Invertebrates are kept in captivity for aquaculture, research, education, and the pet trade. Their husbandry requirements vary enormously by group, from simple containers for rotifers to complex systems for cephalopods. This document covers the principles of invertebrate husbandry and the emerging field of invertebrate welfare.

@@ -1,3 +1,10 @@
+---
+title: "D075 — Corrosion and Electrochemical Protection"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D075_corrosion_protection.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D075 — Corrosion and Electrochemical Protection
 
 - Domain ID: D075

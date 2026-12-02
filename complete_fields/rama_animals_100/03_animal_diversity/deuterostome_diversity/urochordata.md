@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/deuterostome_diversity/urochordata.md
 ---
 
 Urochordates (subphylum Urochordata, phylum Chordata) — commonly called tunicates or sea squirts — are marine chordates with a notochord in the larval stage that is lost in adults. They are the closest invertebrate relatives of vertebrates and are crucial for understanding the evolution of chordates and vertebrates. With roughly 3,000 described species found worldwide in marine environments, urochordates include three major groups: ascidians (sea squirts), appendicularians (larvaceans), and thaliaceans (salps and doliolids). This document profiles urochordate diversity, anatomy, ecology, and evolutionary significance.

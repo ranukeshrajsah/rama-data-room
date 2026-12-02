@@ -1,3 +1,12 @@
+---
+title: "PHYS-D47 STRING THEORY & HIGHER-DIMENSIONAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "90,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24"
+allocation_note: "Blueprint standard is 75,000; D47 is assigned 90,000 (+20%) because its scope spans perturbative string theory, non-perturbative dualities, M/F-theory, compactification, gauge/gravity duality, black-hole microphysics, and phenomenology — comparable in breadth to the blueprint's elevated domains. Word allocation deviates from §13 percentages with justification: Parts 3–6 receive ~44,000 (49%) to accommodate the unusually heavy mathematical apparatus (worldsheet CFT, superconformal algebra, Kähler"
+---
 # PHYS-D47 STRING THEORY & HIGHER-DIMENSIONAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 90,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24

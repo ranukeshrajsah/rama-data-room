@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/basal_angiosperms_vs_core_angiosperms.md
 ---
 
 **Basal angiosperms** are the earliest-diverging lineages of flowering plants — Amborellales (the single species *Amborella trichopoda*), Nymphaeales (water lilies and relatives), Austrobaileyales, and Chloranthales — forming a paraphyletic grade at the base of the angiosperm tree. **Core angiosperms** comprise the derived clade containing magnoliids, monocots, and eudicots (APG IV). The distinction matters because "basal" describes phylogenetic position, not primitiveness in a value-laden sense — basal lineages are modern species that have evolved independently for tens of millions of years.

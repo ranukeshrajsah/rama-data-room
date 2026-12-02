@@ -12,6 +12,7 @@ authority_note: drug discovery review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/bioprospecting_and_drug_discovery.md
 ---
 
 **Bioprospecting** is the search for commercially valuable biological resources — including medicinal plants — in nature. **Drug discovery** is the process of identifying, developing, and bringing new therapeutic agents to market. Medicinal plants remain a significant source of new drugs, though their relative contribution has declined as synthetic and biologic drugs dominate modern pipelines.

@@ -1,3 +1,10 @@
+---
+title: PHYS-D08-fluid-mechanics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D08-fluid-mechanics
 
 PHYS-D08-fluid-mechanics — part of the Rama platform.

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 2475, An Architecture for Differentiated Services", "RFC 3246, The Use of the DSCP", "RFC 2597, Assured Forwarding PHB Group", "RFC 3247, Extensions to RSVP", "RFC 7560, Bulk Congestion Control for the V2XR", "Kurose & Ross, Computer Networking"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/15_qos_performance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quality of Service and Performance Engineering

@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: sea ice, tundra, polar desert, marine and freshwater ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/polar_regions/polar_regions_zoology.md
 ---
 
 Polar regions support distinctive animal communities adapted to extreme cold, seasonal darkness and ice-dependent habitats. The Arctic includes northern North America, Greenland, Scandinavia, Russia and northern Asia; the Antarctic includes the Antarctic continent, surrounding ocean and sub-Antarctic islands. Polar fauna includes marine mammals, seabirds, polar bears, seals, penguins, whales and many invertebrates. These species are highly vulnerable to climate change, sea-ice loss and human activity.

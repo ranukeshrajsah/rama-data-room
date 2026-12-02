@@ -1,3 +1,13 @@
+---
+title: "PHYS-D12 ELECTRODYNAMICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/audit/PHYS-D12_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not author the installments)"
+scope: "all 10 installments (`installments/PHYS-D12-Inst-01.md` … `Inst-10.md`, 71,779 words), `plan/` files, `00_metadata.json`, prior `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`"
+method: "full read of structural material; targeted verification of every worked numerical example, every governing radiation formula, the equation index (E1–E49), constants tables, and all `[D12-Bnn]`/`[Bnn]` citation keys against `plan/BIBLIOGRAPHY.md`; cross-installment consistency checks."
+---
 # PHYS-D12 ELECTRODYNAMICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (auditor did not author the installments)

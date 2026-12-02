@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 06 — THERMODYNAMICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/installments/PHYS-D06-Inst-09.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D06
+department: "II — Classical and Continuum Physics"
+domain_number: 06
+domain_title: Thermodynamics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "2,918 (this installment, wc -w incl. markup; cumulative ~53,818)"
+completion_status: "IN PROGRESS — Installment 9 of 10 planned"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "All of Parts 1–10 of this treatise; familiarity with"
+---
 # PHYSICS DOMAIN 06 — THERMODYNAMICS
 
 ```

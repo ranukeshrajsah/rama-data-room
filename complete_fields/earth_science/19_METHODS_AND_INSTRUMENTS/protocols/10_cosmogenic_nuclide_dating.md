@@ -3,6 +3,10 @@ title: "Protocol: Cosmogenic Nuclide Dating"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: cosmogenic_nuclide_dating
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/10_cosmogenic_nuclide_dating.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Cosmogenic Nuclide Dating

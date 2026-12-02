@@ -1,3 +1,10 @@
+---
+title: "PHYS-D40 — RE-AUDIT (ERRATA CLOSURE)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D40-medical-physics/audit/PHYS-D40_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+---
 # PHYS-D40 — RE-AUDIT (ERRATA CLOSURE)
 
 *Re-audit date: 2026-11-25 · Scope: `installments/PHYS-D40-ERRATA-01.md` (ERR-01–ERR-13 + Inst-14 adjudication table), `plan/BIBLIOGRAPHY.md` keying for the RTOG 0614 citation-mapping request.*

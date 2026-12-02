@@ -1,3 +1,10 @@
+---
+title: "AIIS Corpus — Design Specification (authoritative for all agents)"
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/00_CORPUS_ARCHITECTURE/SPECIFICATION.md
+document_type: document
+last_reviewed: 2026-11-29
+---
 # AIIS Corpus — Design Specification (authoritative for all agents)
 
 Canonical name: `Artificial_Intelligence_and_Information_Sciences` (AIIS).

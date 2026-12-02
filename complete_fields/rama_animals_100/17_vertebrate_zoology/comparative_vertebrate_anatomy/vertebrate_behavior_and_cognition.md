@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_behavior_and_cognition.md
 ---
 
 Vertebrate behavior ranges from the simple reflexes of lampreys to the complex cognition of corvids, cetaceans, and primates. This document reviews the major categories of vertebrate behavior—feeding, reproduction, sociality, communication, learning, and cognition—across all major vertebrate groups, with emphasis on mechanisms, diversity, and the evidence for complex cognition.

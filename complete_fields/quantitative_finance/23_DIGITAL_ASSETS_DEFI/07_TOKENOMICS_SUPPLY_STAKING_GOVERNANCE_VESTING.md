@@ -1,3 +1,10 @@
+---
+title: "23.7 Tokenomics: Supply Schedules, Staking, Governance, and Vesting"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/07_TOKENOMICS_SUPPLY_STAKING_GOVERNANCE_VESTING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.7 Tokenomics: Supply Schedules, Staking, Governance, and Vesting
 
 ## 1. Introduction and Notation

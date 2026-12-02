@@ -1,3 +1,10 @@
+---
+title: "02 — Expected Shortfall, Spectral Risk Measures, and Coherent Risk Theory"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/02_Expected_Shortfall_and_Spectral_Risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02 — Expected Shortfall, Spectral Risk Measures, and Coherent Risk Theory
 
 ## 2.1 From VaR to Tail Measures

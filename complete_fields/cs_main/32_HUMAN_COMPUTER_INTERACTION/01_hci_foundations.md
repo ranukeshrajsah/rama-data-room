@@ -14,6 +14,10 @@ sources: [Shneiderman Designing the User Interface, Norman The Design of Everyda
 evidence_class: widely_accepted_practice
 related: [hci-02, hci-03, hci-04]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/01_hci_foundations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # HCI Foundations and Human Factors

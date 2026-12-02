@@ -1,3 +1,10 @@
+---
+title: "10. AML, KYC, and Beneficial Ownership: The Financial Crime Framework"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/10_aml_kyc_beneficial_ownership.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10. AML, KYC, and Beneficial Ownership: The Financial Crime Framework
 
 ## 10.1 Introduction

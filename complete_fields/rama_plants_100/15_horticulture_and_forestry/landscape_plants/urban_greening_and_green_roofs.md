@@ -10,6 +10,7 @@ geographic_scope: global — urban areas worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/landscape_plants/urban_greening_and_green_roofs.md
 ---
 
 **Urban greening** is the practice of increasing vegetation in urban areas — through street trees, parks, green roofs, green walls, and other forms of urban vegetation. It provides numerous environmental, social, and economic benefits: improved air quality, reduced urban heat island effect, stormwater management, biodiversity, and improved quality of life. **Green roofs** (vegetated roofs) are a specific form of urban greening where plants are grown on building roofs, providing insulation, stormwater management, and habitat.

@@ -1,3 +1,10 @@
+---
+title: "75 — Quantitative Strategies for Regime Detection and Adaptive Allocation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/38_Regime_Detection_Adaptive_Allocation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 75 — Quantitative Strategies for Regime Detection and Adaptive Allocation
 
 ## 75.1 Regime Detection

@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 time_period: Cambrian to present
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/arthropod_evolution.md
 ---
 
 Arthropoda is the largest and most diverse animal phylum, with a fossil record extending to the early Cambrian (~530 Ma). Understanding arthropod evolution requires integrating paleontology, developmental biology, and molecular phylogenetics.

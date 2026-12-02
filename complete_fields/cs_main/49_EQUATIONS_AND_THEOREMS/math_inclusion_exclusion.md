@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [inclusion-exclusion, combinatorics, counting, surjections, derangements]
 sources: [Rosen "Discrete Mathematics", Stanley "Enumerative Combinatorics"]
 related: [eq-pigeonhole-principle, dm-combinatorics-counting]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_inclusion_exclusion.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Inclusion–Exclusion Principle

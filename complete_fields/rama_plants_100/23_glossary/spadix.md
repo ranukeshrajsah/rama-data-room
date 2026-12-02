@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/spadix.md
 ---
 
 A **spadix** is a fleshy, spike-like inflorescence where tiny flowers are densely packed along a central axis, typically enclosed by a spathe (a large bract). It is characteristic of the arum family (Araceae) — including peace lily, philodendron, and calla lily — and some other families.

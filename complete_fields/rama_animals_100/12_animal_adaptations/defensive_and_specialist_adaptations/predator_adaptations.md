@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schmitt-Nielsen 1975; Hughes 2008; Caro 2005; FitzGibbon 1989
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/predator_adaptations.md
+document_type: document
 ---
 
 Predation — the killing and consumption of prey — is one of the most important ecological interactions. Predators have evolved a remarkable diversity of adaptations for detecting, capturing, and consuming prey. This document covers the major predatory strategies and their associated adaptations, complementing `camouflage_and_mimicry.md` and `venom_and_poison_adaptations.md` which cover defensive and chemical adaptations.

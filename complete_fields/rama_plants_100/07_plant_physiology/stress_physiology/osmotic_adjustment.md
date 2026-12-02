@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/osmotic_adjustment.md
 ---
 
 **Osmotic adjustment** is the active accumulation of compatible solutes (osmolytes) in plant cells to lower cellular osmotic potential (Ψs), thereby maintaining water uptake, turgor, and cell expansion under conditions of low external water potential. It is a key mechanism of drought, salinity, and freezing tolerance — allowing plants to continue extracting water from increasingly negative water potentials in soil or to survive cellular dehydration. Osmotic adjustment is metabolically costly (requiring carbon and energy for solute synthesis and transport) but provides a critical buffer against water stress.

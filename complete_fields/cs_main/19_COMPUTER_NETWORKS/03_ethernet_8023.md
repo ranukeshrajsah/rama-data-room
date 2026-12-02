@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["IEEE Std 802.3-2022, IEEE Standard for Ethernet", "IEEE Std 802.1Q-2022, Bridges and Bridged Networks", "RFC 894, A Standard for the Transmission of IP Datagrams over Ethernet Networks", "Metcalfe & Boggs, 'Ethernet: Distributed Packet Switching for Local Computer Networks', CACM 19(7), 1976"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/03_ethernet_8023.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Ethernet: The Dominant Link-Layer Technology

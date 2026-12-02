@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/programmed_cell_death_in_plants.md
 ---
 
 **Programmed cell death (PCD)** is the genetically controlled, orderly death of plant cells — a process essential for development, defense, and stress responses. Unlike necrosis (uncontrolled cell death), PCD is an active process involving specific gene expression, organelle degradation, and cellular dismantling. Plants lack the apoptotic machinery of animals (e.g., caspases), but execute PCD through distinct mechanisms involving vacuolar hydrolysis, autophagy, and organelle-specific degradation pathways.

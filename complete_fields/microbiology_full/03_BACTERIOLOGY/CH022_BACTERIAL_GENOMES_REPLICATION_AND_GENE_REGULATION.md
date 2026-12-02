@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [bacterial genome, chromosome, oriC, DnaA, replication, operon, lac operon, trp operon, sigma factor, two-component system, transcription, translation, ribosome binding site, regulon, gene regulation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH022_BACTERIAL_GENOMES_REPLICATION_AND_GENE_REGULATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Genomes, Replication, and Gene Regulation — Chromosome Organization, Operons, and Regulatory Networks

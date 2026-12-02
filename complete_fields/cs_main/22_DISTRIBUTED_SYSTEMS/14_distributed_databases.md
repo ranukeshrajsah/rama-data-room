@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [ds-05-consensus, ds-07-distributed-transactions, db-12-nosql, db-11-distributed-transactions]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/14_distributed_databases.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Distributed Databases: NewSQL and Beyond

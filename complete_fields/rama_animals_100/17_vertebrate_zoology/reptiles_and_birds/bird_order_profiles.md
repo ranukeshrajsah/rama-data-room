@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/bird_order_profiles.md
 ---
 
 This document provides detailed profiles of the major bird orders, covering their diversity, anatomy, ecology, behavior, and conservation status. Birds are divided into two major clades—Paleognathae (ratites and tinamous) and Neognathae (all other birds)—with Neognathae further divided into Galloanserae (waterfowl and landfowl) and Neoaves (the vast majority of birds).

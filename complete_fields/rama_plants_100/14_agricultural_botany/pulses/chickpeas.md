@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/chickpeas.md
 ---
 
 **Chickpea** (*Cicer arietinum* L.) is the third most important pulse crop worldwide, produced on about 15 million hectares primarily in South Asia and the Middle East. It is a staple food in many developing countries and is valued for its protein and nutritional content.

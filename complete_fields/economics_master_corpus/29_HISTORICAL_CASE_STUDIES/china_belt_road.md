@@ -4,6 +4,10 @@ title: China's Belt and Road Initiative (2013–Present)
 status: DRAFT COMPLETE
 agent: economics-research-agent
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/29_HISTORICAL_CASE_STUDIES/china_belt_road.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # China's Belt and Road Initiative (2013–Present)

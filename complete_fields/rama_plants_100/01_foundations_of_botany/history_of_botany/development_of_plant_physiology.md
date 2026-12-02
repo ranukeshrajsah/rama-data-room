@@ -11,6 +11,7 @@ evidence_type: historical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/history_of_botany/development_of_plant_physiology.md
 ---
 
 Plant physiology — the study of how plants function — emerged as a distinct discipline in the 17th–19th centuries, when natural philosophers began asking *how* plants work rather than merely *what* they are. The field developed through three phases: **pneumatic chemistry** (discovery of gases and their roles), **experimental physiology** (measurement and manipulation), and **biochemistry** (molecular mechanisms). Each phase transformed understanding of photosynthesis, respiration, water relations, and growth. For the modern discipline, see `plant_physiology.md`; for the microscopy that enabled anatomical understanding, see `microscopy_and_cell_theory_in_botany.md`.

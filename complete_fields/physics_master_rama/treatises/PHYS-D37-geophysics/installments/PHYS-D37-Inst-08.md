@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 37 — GEOPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/installments/PHYS-D37-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D37
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 37
+domain_title: Geophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000 (treatise total; per TOC_AND_ALLOCATION.md)"
+actual_word_count: "~5,300 (this installment; wc -w 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 8; Part 5 complete (Chs. 5.4–5.5 finished Part 5)"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 3–4 (concepts; mathematical foundations); Chs. 5.1–5.3 (elastic wave, Earth-structure, geomagnetic equations); potential theory, spherical harmonics, rotating-frame fluid dynamics"
+primary_subjects: "Gravity and geodesy equations; geophysical fluid dynamics equations"
+related_domains: "PHYS-D08, D09, D10, D11, D14, D16, D17, D35, D36, D39, D42, D44, D48"
+mathematical_requirements: "Potential theory, spherical harmonics, Stokes's formula, geodetic reference frames, primitive equations, geostrophic balance, Ekman dynamics, tidal theory, Darcy flow"
+experimental_requirements: "None assumed; measurement systems documented in Part 8"
+secondary_sources: "Hofmann-Wellenhof & Legat 2008; Montenbruck & Gill 2000; Cazenave & Llovel 2010; IERS Conventions 2010; Stacey & Davis 2008; Turcotte & Schubert 2014; Holton & Hakim 2017; Randall 2012"
+next_installment: "PHYS-D37-Inst-09.md (Part 6 Theoretical Frameworks, Part A: Chs. 6.1–6.2 — seismological frameworks; Earth-interior frameworks)"
+---
 # PHYSICS DOMAIN 37 — GEOPHYSICS
 
 ```

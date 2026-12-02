@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/terrestrialization/embryo_protection_and_sporopollenin.md
 ---
 
 Two related innovations allowed early land plants to reproduce successfully on dry land: **embryo protection** — retaining and sheltering the developing embryo — and **sporopollenin**, the extraordinarily durable biopolymer that walls spores and pollen grains. Together they solved the problem of reproducing without continuous water, and their chemical and developmental evolution is one of the most distinctive features separating embryophytes from their algal ancestors.

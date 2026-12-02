@@ -1,3 +1,10 @@
+---
+title: Mary Somerville
+corpus_id: figures
+corpus_path: figures/mary_somerville.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Mary Somerville
 
 ## Early life and self-education

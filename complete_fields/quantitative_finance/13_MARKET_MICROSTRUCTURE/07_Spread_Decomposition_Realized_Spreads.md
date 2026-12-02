@@ -1,3 +1,10 @@
+---
+title: "07. Bid–Ask Spread Decomposition and Realized Spreads"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/07_Spread_Decomposition_Realized_Spreads.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. Bid–Ask Spread Decomposition and Realized Spreads
 
 ## 7.1 Why Decompose the Spread?

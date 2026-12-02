@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/oilseeds/rapeseed_and_canola.md
 ---
 
 **Rapeseed** and **canola** are terms for the same crop — *Brassica napus* L. (winter and spring types) and *B. rapa* L. (turnip rape). **Canola** is a specific type of rapeseed with low erucic acid and low glucosinolate content, developed in Canada in the 1970s. The crop is grown on about 37 million hectares worldwide.

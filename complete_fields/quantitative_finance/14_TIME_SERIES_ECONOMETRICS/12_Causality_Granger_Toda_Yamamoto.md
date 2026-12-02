@@ -1,3 +1,10 @@
+---
+title: "12. Causality Testing: Granger, Toda-Yamamoto, and Nonlinear Extensions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/12_Causality_Granger_Toda_Yamamoto.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12. Causality Testing: Granger, Toda-Yamamoto, and Nonlinear Extensions
 
 ## 12.1 The Concept of Granger Causality

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/indo_burma_hotspot.md
 ---
 
 **Indo-Burma** is one of the world's 36 biodiversity hotspots (see *biodiversity_hotspots_concept.md*), covering mainland Southeast Asia west of Wallace's Line — **Myanmar, Thailand, Laos, Vietnam, Cambodia, and peninsular Malaysia** — plus parts of southern China. It is a center of plant diversity with exceptional endemism, but also one of the most threatened regions due to rapid deforestation, agricultural expansion, and infrastructure development.

@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/20_COSMOLOGY/dark_matter_cosmology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 350. Dark Matter Cosmology

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D07 STATISTICAL MECHANICS — REAUDIT (post-errata)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D07-statistical-mechanics/audit/PHYS-D07_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** audit/PHYS-D07_AUDIT.md + installments/PHYS-D07-ERRATA-01.md"
+---
 # PHYS-D07 STATISTICAL MECHANICS — REAUDIT (post-errata)
 
 **Date:** 2026-11-24 · **Basis:** audit/PHYS-D07_AUDIT.md + installments/PHYS-D07-ERRATA-01.md

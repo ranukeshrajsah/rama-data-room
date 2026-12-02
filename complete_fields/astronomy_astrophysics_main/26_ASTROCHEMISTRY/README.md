@@ -1,3 +1,10 @@
+---
+title: "26_ASTROCHEMISTRY — Department Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 26_ASTROCHEMISTRY — Department Index
 
 Astrochemistry: the chemistry of the universe — from Big Bang nucleosynthesis through interstellar molecules, dust-grain catalysis, complex organics, and planetary atmospheres to the origin of life. Fifteen domains covering elemental abundances, molecular formation, chemical networks, spectroscopy, isotopes, prebiotic chemistry, galactic chemical evolution, circumstellar envelopes, comets, and planetary atmospheres.

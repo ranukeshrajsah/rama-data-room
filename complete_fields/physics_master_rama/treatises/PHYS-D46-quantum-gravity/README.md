@@ -1,3 +1,10 @@
+---
+title: PHYS-D46-quantum-gravity
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D46-quantum-gravity
 
 PHYS-D46-quantum-gravity — part of the Rama platform.

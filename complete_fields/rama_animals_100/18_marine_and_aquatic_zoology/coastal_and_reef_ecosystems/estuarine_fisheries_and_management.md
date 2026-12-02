@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/estuarine_fisheries_and_management.md
 ---
 
 Estuarine fisheries—fisheries that target fish and other animals in estuarine habitats—are among the most important and valuable fisheries on Earth. Estuaries are highly productive ecosystems that support diverse communities of fish and other animals, and they are important for commercial and recreational fisheries. This document describes estuarine fisheries, their management, and their conservation challenges.

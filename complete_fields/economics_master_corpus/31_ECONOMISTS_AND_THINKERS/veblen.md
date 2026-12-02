@@ -6,6 +6,11 @@ country: United States/Norway
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Thorstein Veblen (1857–1929)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/veblen.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Thorstein Veblen (1857–1929)

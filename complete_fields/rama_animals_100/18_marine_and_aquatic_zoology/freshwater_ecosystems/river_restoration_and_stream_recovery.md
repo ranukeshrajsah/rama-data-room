@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/river_restoration_and_stream_recovery.md
 ---
 
 River restoration—the active restoration of rivers and streams that have been degraded or channelized—is an important tool for freshwater conservation. Rivers and streams have been modified by human activities (e.g., channelization, damming, pollution), and their restoration can help recover the ecosystem services they provide. This document describes river restoration methods, their effectiveness, and their challenges.

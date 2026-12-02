@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lambers et al. 2014; Farquhar & Sharkey 1982; Baker & Rosenqvist 2004; Flexas et al. 2007
+corpus_path: complete_fields/rama_plants_100/20_research_methods/physiological_methods/plant_physiological_measurement.md
 ---
 
 **Plant physiological measurement** is the measurement of plant physiological processes, including photosynthesis, respiration, water relations, and nutrient uptake. It is essential for understanding plant function and ecology.

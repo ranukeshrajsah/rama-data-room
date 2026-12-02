@@ -1,3 +1,10 @@
+---
+title: Omar khayyam
+corpus_id: figures
+corpus_path: figures/omar_khayyam.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                             OMAR KHAYYAM
               A Comprehensive Scientific Biography

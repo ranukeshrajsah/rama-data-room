@@ -6,6 +6,10 @@ date: 2026-11-25
 status: first_pass
 country: ghana
 region: West Africa
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/country_profiles/ghana.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Ghana — Regional Earth Science Profile

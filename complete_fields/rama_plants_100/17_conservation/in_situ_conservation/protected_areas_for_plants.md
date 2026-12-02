@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/in_situ_conservation/protected_areas_for_plants.md
 ---
 
 **Protected areas** — geographically defined spaces managed for conservation — are the primary tool for in situ plant conservation. They preserve habitat, populations, and ecological processes while allowing natural evolutionary processes to continue. Globally, protected areas cover roughly 15–17% of Earth's land surface, but their effectiveness for plants depends on size, connectivity, management, and the threats they face.

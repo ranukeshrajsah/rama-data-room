@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/post_harvest_physiology_of_fruits.md
 ---
 
 **Post-harvest physiology** is the study of the physiological processes that continue after harvest and determine the quality, shelf life, and nutritional value of fruits. Post-harvest losses are a major global challenge — an estimated 30–50% of harvested fruits and vegetables are lost before consumption.

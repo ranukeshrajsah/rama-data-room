@@ -1,3 +1,12 @@
+---
+title: "Asset Pricing Models — Habits, Long-Run Risks, Recursive Preferences, Rare Disasters, and Intermediary/Behavioral Frameworks"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/17_ASSET_PRICING_ADVANCED.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Consumption-based extensions addressing the equity premium and risk-free rate puzzles: habit formation, long-run risks, recursive preferences (Epstein–Zin), rare disasters, intermediary asset pricing, and behavioral asset pricing. Extends `07_ASSET_PRICING_ECONOMETRIC_MODELS.md` and `04_FINANCIAL_ECONOMICS`."
+---
 # Asset Pricing Models — Habits, Long-Run Risks, Recursive Preferences, Rare Disasters, and Intermediary/Behavioral Frameworks
 
 **Status:** Deep (expanded)

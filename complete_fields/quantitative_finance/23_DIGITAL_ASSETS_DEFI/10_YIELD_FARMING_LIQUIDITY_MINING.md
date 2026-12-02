@@ -1,3 +1,10 @@
+---
+title: "23.10 Yield Farming and Liquidity Mining: Mechanics and Sustainability"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/10_YIELD_FARMING_LIQUIDITY_MINING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.10 Yield Farming and Liquidity Mining: Mechanics and Sustainability
 
 ## 1. Introduction and Notation

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Rizzo et al. 2005; Erwin & Ribeiro 1996
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/ramorum_blight.md
 ---
 
 **Ramorum blight** is the foliar and stem disease caused by the oomycete *Phytophthora ramorum` Werres, De Cock & Man. on ornamental and nursery plants — rhododendron, camellia, viburnum, lilac, and mountain laurel. On these hosts it causes leaf spots, shoot blight, and stem cankers; it is the same pathogen that causes sudden oak death and sudden larch death in forest trees.

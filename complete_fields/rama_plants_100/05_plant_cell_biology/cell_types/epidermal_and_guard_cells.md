@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/epidermal_and_guard_cells.md
 ---
 
 The **epidermis** is the outermost cell layer of plant organs — leaves, stems, roots, and reproductive structures. Epidermal cells form a protective barrier against desiccation, UV radiation, and pathogens, while specialized epidermal derivatives — **guard cells**, **trichomes**, and **root hairs** — perform critical physiological functions including gas exchange regulation, defense, and nutrient absorption. Guard cells are among the most specialized plant cells: they are the only epidermal cells capable of changing shape to open and close the **stomatal pore**.

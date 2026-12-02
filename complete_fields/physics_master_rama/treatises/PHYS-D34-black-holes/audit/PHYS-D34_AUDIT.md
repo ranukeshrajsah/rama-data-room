@@ -1,3 +1,11 @@
+---
+title: "PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/audit/PHYS-D34_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md · **Scope:** installments 01–09, plan files, 00_metadata.json"
+---
 # PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md · **Scope:** installments 01–09, plan files, 00_metadata.json

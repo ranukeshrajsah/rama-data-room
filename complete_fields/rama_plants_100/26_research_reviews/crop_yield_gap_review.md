@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/crop_yield_gap_review.md
 ---
 
 The **crop yield gap** — the difference between actual farm yields and the potential yield achievable with current technology and management — is one of the central problems of global food security. This review synthesizes current understanding of yield gaps: their definition and measurement, their causes, their magnitude across crops and regions, and the strategies being developed to close them.

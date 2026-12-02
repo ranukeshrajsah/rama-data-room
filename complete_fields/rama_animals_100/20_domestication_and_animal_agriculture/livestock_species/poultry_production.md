@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/livestock_species/poultry_production.md
 ---
 
 Poultry includes chickens, turkeys, ducks, geese, and other domesticated birds raised for meat, eggs, and other products. Poultry production is one of the most important animal protein sectors globally. This document covers the biology, production systems, and management of poultry.

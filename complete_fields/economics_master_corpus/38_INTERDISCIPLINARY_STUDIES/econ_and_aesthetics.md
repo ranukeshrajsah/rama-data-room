@@ -1,3 +1,11 @@
+---
+title: "Economics × Aesthetics — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_aesthetics.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Aesthetics' contributions to economics — the economics of art, beauty, and taste; aesthetic value vs. economic value; creative industries; and the philosophical questions aesthetics raises for economic theory."
+---
 # Economics × Aesthetics — Method Transfer Notes
 
 **Scope:** Aesthetics' contributions to economics — the economics of art, beauty, and taste; aesthetic value vs. economic value; creative industries; and the philosophical questions aesthetics raises for economic theory.

@@ -1,3 +1,10 @@
+---
+title: "20.04 — Data Versioning and Management: DVC, Git LFS, and Beyond"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/04_data_versioning.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.04 — Data Versioning and Management: DVC, Git LFS, and Beyond
 
 ## 1. The Data Versioning Problem in Quantitative Research

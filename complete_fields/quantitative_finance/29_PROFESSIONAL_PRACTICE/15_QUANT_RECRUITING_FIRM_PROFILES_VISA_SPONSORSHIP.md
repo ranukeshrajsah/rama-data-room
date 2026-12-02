@@ -1,3 +1,10 @@
+---
+title: "29.15 Quant Recruiting Deep Dive, Firm Profiles, and Visa/Sponsorship Landscape"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/15_QUANT_RECRUITING_FIRM_PROFILES_VISA_SPONSORSHIP.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 29.15 Quant Recruiting Deep Dive, Firm Profiles, and Visa/Sponsorship Landscape
 
 ## 1. Introduction

@@ -1,4 +1,4 @@
-\---
+---
 id: "13-14"
 title: "Performance Analysis: CPI, IPC, Amdahl's Law, and Roofline Model"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-11", "13-12", "13-15"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/14_performance_analysis.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Performance Analysis
 

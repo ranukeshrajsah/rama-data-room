@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 scope: Research frontiers for Earth sciences in 2050-2100 — decadal emerging questions, anticipated capabilities, paradigm shifts, observational advances, expected breakthroughs, challenges, scenario analysis, and research-priority recommendations.
 convention: Forward-looking content is explicitly speculative where appropriate; near-term extrapolations (2030-2040) are more reliable than far-future projections (2080-2100).
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/22_RESEARCH_FRONTIERS/future_research/research_frontiers_2050_2100.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Research Frontiers in Earth Sciences: 2050-2100

@@ -16,6 +16,10 @@ sources:
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/28_GENERATIVE_AI/08_preference_optimization.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Preference Optimization

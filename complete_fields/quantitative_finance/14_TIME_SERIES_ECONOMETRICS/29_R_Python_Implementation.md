@@ -1,3 +1,10 @@
+---
+title: "29. Time Series Econometrics in R and Python: Practical Implementation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/29_R_Python_Implementation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 29. Time Series Econometrics in R and Python: Practical Implementation
 
 ## 29.1 R Packages

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-macroa
 keywords: [macroevolution, evolutionary dynamics, diversification, extinction, tempo and mode]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/07_MACROEVOLUTION_AND_LARGE_SCALE_PATTERNS/24_foundations_of_macroevolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Foundations of Macroevolution

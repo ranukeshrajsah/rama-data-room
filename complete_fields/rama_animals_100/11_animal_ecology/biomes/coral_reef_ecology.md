@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Veron 2000; Birkeland 1997; Hoegh-Guldberg et al. 2007; Hughes et al. 2017
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/coral_reef_ecology.md
+document_type: document
 ---
 
 Coral reefs are tropical marine ecosystems built by coral polyps — supporting the highest marine biodiversity per unit area. Reefs cover <1% of ocean floor but support ~25% of marine species. Coral reefs are among the most threatened ecosystems — vulnerable to warming, acidification, overfishing, and pollution. This document examines coral reef ecology.

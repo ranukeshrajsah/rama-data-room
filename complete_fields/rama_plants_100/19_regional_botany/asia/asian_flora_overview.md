@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/asian_flora_overview.md
 ---
 
 **Asia's flora** is the most diverse on Earth — estimates of ~150,000–300,000 vascular plant species (varies by circumscription) across tropical rainforests, montane forests, deserts, grasslands, and tundra. From the Himalaya to Siberia, Asia spans the Indomalayan, Palearctic, and parts of the Oceanian floristic regions, containing several of the world's major biodiversity hotspots.

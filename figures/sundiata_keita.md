@@ -1,3 +1,10 @@
+---
+title: Sundiata keita
+corpus_id: figures
+corpus_path: figures/sundiata_keita.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    SUNDIATA KEITA
     A Comprehensive Biography of the Founder of the Mali Empire

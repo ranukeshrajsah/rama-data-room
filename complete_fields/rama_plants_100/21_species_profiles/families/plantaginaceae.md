@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/plantaginaceae.md
 ---
 
 **Plantaginaceae** (the plantain family) is a family of roughly **1,700–1,900 species** in ~80–90 genera (POWO estimates; counts vary). Members are predominantly **herbs or small shrubs**, characterized by **alternate or basal leaves** (often with parallel or pinnate venation), **small, actinomorphic flowers** often in **spikes or racemes**, **superior ovaries**, and **capsule fruits**. The family includes *Plantago* (plantains), *Digitalis* (foxgloves), *Verbena* (verbenas), *Scrophularia* (figworts), and *Antirrhinum* (snapdragons).

@@ -1,3 +1,10 @@
+---
+title: "23.13 Cross-Chain Bridges: Lock-and-Mint, Burn-and-Mint, and Trust Assumptions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/13_CROSS_CHAIN_BRIDGES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.13 Cross-Chain Bridges: Lock-and-Mint, Burn-and-Mint, and Trust Assumptions
 
 ## 1. Introduction and Notation

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [human gut microbiome, gut microbiota, enterotypes, short-chain fatty acids, fiber fermentation, dysbiosis, probiotics, metagenomics, gut-brain axis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/14_MICROBIOMES/CH071_human_gut_microbiome.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Human Gut Microbiome

@@ -1,3 +1,10 @@
+---
+title: "Department 15 — Compact Objects"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/15_COMPACT_OBJECTS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 15 — Compact Objects
 
 Master-corpus treatises on compact objects — white dwarfs, neutron

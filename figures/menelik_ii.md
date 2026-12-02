@@ -1,3 +1,10 @@
+---
+title: Menelik II
+corpus_id: figures
+corpus_path: figures/menelik_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Menelik II
 
 ## Early Life and Accession

@@ -12,6 +12,7 @@ evidence_type: fossil and comparative
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/lobe_finned_fishes/tetrapodomorphs_and_tetrapod_origins.md
 ---
 
 Tetrapodomorph fishes are the lobe-finned fish lineage that gave rise to tetrapods (four-limbed vertebrates). The transition from fish to tetrapod is one of the most important events in vertebrate evolution, marking the conquest of land. This document reviews the fossil record, anatomy, and evolutionary significance of tetrapodomorph fishes and the origin of tetrapods.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Fones & Gurr 2015; Eyal et al. 1987
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/wheat_leaf_blight.md
 ---
 
 **Septoria leaf blotch** (also called **Septoria tritici blotch** or **Zymoseptoria tritici blotch**) is a major foliar disease of wheat (*Triticum aestivum*), caused by the ascomycete *Zymoseptoria tritici* (Desm.) Quaedrain. It is one of the most economically important wheat diseases in temperate regions, causing yield losses through premature leaf senescence and reduced photosynthetic capacity.

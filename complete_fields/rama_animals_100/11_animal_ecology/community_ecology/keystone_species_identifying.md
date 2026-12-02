@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Paine 1966; Paine 1969; Power et al. 1996; Menge et al. 1994
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/keystone_species_identifying.md
+document_type: document
 ---
 
 Keystone species have effects on ecosystems disproportionate to their abundance or biomass. Removing a keystone species causes dramatic ecosystem changes — species loss, habitat degradation, trophic cascades. Keystone species maintain biodiversity and ecosystem function. This document examines keystone species and their ecological significance.

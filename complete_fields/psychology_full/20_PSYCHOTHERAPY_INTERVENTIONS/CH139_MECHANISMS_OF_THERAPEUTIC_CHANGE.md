@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-139
 keywords: [therapeutic-change, common-factors, specific-ingredients, therapeutic-alliance, empathy, expectancy, mechanisms-of-change, psychotherapy-outcomes]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH139_MECHANISMS_OF_THERAPEUTIC_CHANGE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Mechanisms of Therapeutic Change — Common Factors, Specific Ingredients, and How Psychotherapy Works

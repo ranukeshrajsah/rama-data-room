@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-175
 keywords: [behavioral-medicine, chronic-disease, medication-adherence, self-management, lifestyle]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/21_HEALTH_PSYCHOLOGY/CH175_BEHAVIORAL_MEDICINE_INTERVENTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavioral Medicine Interventions for Chronic Conditions

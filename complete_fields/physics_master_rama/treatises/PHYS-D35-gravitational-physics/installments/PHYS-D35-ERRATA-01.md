@@ -1,3 +1,11 @@
+---
+title: "PHYS-D35 — ERRATA 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/installments/PHYS-D35-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Issued after:** `audit/PHYS-D35_AUDIT.md` · **Protocol:** S4 — corrections recorded as errata; original installment prose is not silently rewritten."
+---
 # PHYS-D35 — ERRATA 01
 
 **Date:** 2026-11-24 · **Issued after:** `audit/PHYS-D35_AUDIT.md` · **Protocol:** S4 — corrections recorded as errata; original installment prose is not silently rewritten.

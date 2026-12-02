@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_microbial_ecology_and_symbiosis.md
 ---
 
 Marine microorganisms—bacteria, archaea, protists, and viruses—are the most abundant and diverse life forms in the ocean, and they play critical roles in marine ecosystems. They are responsible for much of the ocean's primary production, nutrient cycling, and biogeochemical processes, and they form intimate symbiotic relationships with many marine animals. This document describes the diversity of marine microorganisms, their ecological roles, the symbiotic relationships they form with animals, and their importance in a changing ocean.

@@ -1,3 +1,10 @@
+---
+title: 29_PROFESSIONAL_PRACTICE
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 29_PROFESSIONAL_PRACTICE
 
 29_PROFESSIONAL_PRACTICE — part of the Rama platform.

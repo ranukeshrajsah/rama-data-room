@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-151
 keywords: [cultural-adaptation, evidence-based-practice, cultural-competence, intervention-fidelity, cultural-formulation, treatment-equivalence]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH151_CULTURAL_ADAPTATION_INTERVENTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cultural Adaptation of Psychological Interventions

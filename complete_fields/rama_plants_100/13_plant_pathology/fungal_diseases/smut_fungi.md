@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Alexopoulos et al. 1996; Müller et al. 2000; Dodd et al. 2001
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/fungal_diseases/smut_fungi.md
 ---
 
 **Smut fungi** are basidiomycete pathogens in the order Ustilaginales that infect plants, causing characteristic dark, powdery spore masses (sori) on infected tissues. They are obligate biotrophs that cannot be cultured on artificial media and are among the most important plant pathogens of cereals and other crops.

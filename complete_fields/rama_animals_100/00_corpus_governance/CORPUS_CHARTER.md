@@ -1,3 +1,10 @@
+---
+title: Animalia Corpus Charter
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/00_corpus_governance/CORPUS_CHARTER.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Animalia Corpus Charter
 
 ## Mission

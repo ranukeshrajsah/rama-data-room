@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/neural_crest_development_and_diversity.md
 ---
 
 The neural crest is a transient, migratory population of multipotent stem cells unique to craniates (vertebrates and hagfishes). It is often called the "fourth germ layer" because, like ectoderm, mesoderm, and endoderm, it gives rise to a wide array of differentiated cell types. Neural crest cells originate at the dorsal lip of the neural tube, delaminate, migrate along defined pathways, and differentiate into peripheral neurons, glia, pigment cells, craniofacial cartilage and bone, and endocrine cells. Its evolution is one of the most important innovations in vertebrate history.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [quorum sensing, autoinducers, AI-2, AHL, DPD, signaling, communication, biofilm, virulence, antibiotic resistance]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/13_MICROBIAL_INTERACTIONS_BIOFILMS/CH067_quorum_sensing_and_chemical_communication.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Quorum Sensing and Microbial Chemical Communication

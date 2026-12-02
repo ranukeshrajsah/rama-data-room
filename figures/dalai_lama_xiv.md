@@ -1,3 +1,10 @@
+---
+title: Dalai lama xiv
+corpus_id: figures
+corpus_path: figures/dalai_lama_xiv.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  DALAI LAMA XIV (TENZIN GYATSO), b. 1935
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

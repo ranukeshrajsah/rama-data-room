@@ -1,3 +1,10 @@
+---
+title: Kinich janaab pakal
+corpus_id: figures
+corpus_path: figures/kinich_janaab_pakal.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    K'INICH JANAAB' PAKAL
                 A Comprehensive Maya Biography

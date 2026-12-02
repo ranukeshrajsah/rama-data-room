@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/body_plan/notochord_and_chordate_axis.md
 ---
 
 The **notochord** is a defining feature of chordates — a flexible, rod-like structure running along the dorsal midline of the embryo and, in many species, persisting into adulthood. It is one of the four diagnostic chordate characters (along with a dorsal hollow nerve cord, pharyngeal slits, and a post-anal tail) and represents the chordates' ancestral solution to axial support before the evolution of the vertebral column. Understanding the notochord is essential for understanding chordate evolution and the developmental origins of the vertebrate spine.

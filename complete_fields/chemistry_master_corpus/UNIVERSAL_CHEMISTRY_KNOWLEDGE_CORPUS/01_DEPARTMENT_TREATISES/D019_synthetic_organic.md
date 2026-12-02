@@ -1,3 +1,10 @@
+---
+title: "D019 — Synthetic Organic Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D019_synthetic_organic.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D019 — Synthetic Organic Chemistry
 - Domain ID: D019
 - Department: IV — Organic Chemistry

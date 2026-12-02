@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-176
 keywords: [open-science, reproducibility, replication-crisis, pre-registration, open-data, registered-reports, meta-science]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH176_OPEN_SCIENCE_REPRODUCIBILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Open Science and Reproducibility in Psychology

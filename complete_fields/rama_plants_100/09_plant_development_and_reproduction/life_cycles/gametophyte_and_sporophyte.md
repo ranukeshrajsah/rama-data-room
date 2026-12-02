@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Raven et al. 2013; Graham et al. 2006 (Plant Development); Renzaglia et al. 2009
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/life_cycles/gametophyte_and_sporophyte.md
 ---
 
 The **gametophyte** (haploid generation) and **sporophyte** (diploid generation) are the two multicellular phases of the plant life cycle. This document describes their morphology and development across plant groups, emphasizing the structural reduction that defines seed plants. For the conceptual alternation itself see `alternation_of_generations.md`.

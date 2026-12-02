@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/pacific_island_floras.md
 ---
 
 **Pacific island floras** cover the vast Pacific Ocean from Melanesia to Polynesia — thousands of islands ranging from New Guinea to Hawaii, with highly variable plant diversity (~500–20,000 species per island group, estimates vary). Pacific island floras are characterized by high endemism, oceanic dispersal, and unique adaptive radiations.

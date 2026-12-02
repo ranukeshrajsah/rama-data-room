@@ -1,3 +1,11 @@
+---
+title: 08 up from slavery
+corpus_id: main
+corpus_path: main/02_autobiographies/08_up_from_slavery.md
+document_type: document
+last_reviewed: 2026-11-30
+up_from_slavery: AN AUTOBIOGRAPHY
+---
 ================================================================================
 UP FROM SLAVERY: AN AUTOBIOGRAPHY
 By Booker T. Washington

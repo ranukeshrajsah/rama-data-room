@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: species
 time_period: contemporary conservation practice
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/conservation_frameworks/flagship_species_and_charismatic_conservation.md
 ---
 
 Flagship species are animals chosen to represent a conservation cause, raise public awareness and attract funding. They are often large, charismatic and culturally significant, such as pandas, tigers, elephants, whales, gorillas and eagles. Flagship campaigns can generate public support, media attention and donations, but they can also distort conservation priorities by focusing resources on a few species while neglecting less charismatic but equally important taxa. Effective flagship conservation requires balancing public appeal with ecological need and ensuring that benefits extend beyond the flagship itself.

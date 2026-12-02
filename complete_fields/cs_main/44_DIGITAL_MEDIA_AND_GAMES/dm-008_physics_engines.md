@@ -13,6 +13,10 @@ sources: ["Eberly, 'Game Physics' (2010)", "PhysX documentation", "Havok documen
 evidence_class: mathematically_proven
 related: [dm-005, dm-007, dm-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-008_physics_engines.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Physics Engines and Simulation for Games and Media

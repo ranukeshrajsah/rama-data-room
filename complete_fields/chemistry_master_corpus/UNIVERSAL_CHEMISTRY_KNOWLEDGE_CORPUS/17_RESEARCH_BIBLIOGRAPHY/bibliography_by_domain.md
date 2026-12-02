@@ -1,3 +1,11 @@
+---
+title: "Bibliography by Department — Source Mapping"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/17_RESEARCH_BIBLIOGRAPHY/bibliography_by_domain.md
+document_type: document
+last_reviewed: 2026-11-24
+focus: "fundamental principles, thermodynamics, equilibrium, solution"
+---
 # Bibliography by Department — Source Mapping
 
 - Archive: 17_RESEARCH_BIBLIOGRAPHY

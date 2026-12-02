@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/apple_and_pome_fruits.md
 ---
 
 This document covers **apple** (*Malus domestica* Borkh.) and other **pome fruits** — fruits in the family Rosaceae with a core containing seeds surrounded by fleshy tissue.

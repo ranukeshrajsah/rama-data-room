@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/head_development_and_craniates.md
 ---
 
 The craniate head is one of the most complex and evolutionarily significant structures in the animal kingdom. It houses the brain, sensory organs, jaws, and associated musculature and skeleton, and its development involves a unique interplay of neural crest, mesoderm, endoderm, and ectoderm. Understanding the development of the craniate head is essential for understanding vertebrate evolution, comparative anatomy, and the causes of congenital anomalies.

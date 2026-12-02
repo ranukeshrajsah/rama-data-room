@@ -1,3 +1,10 @@
+---
+title: "D081 — Enzymology"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D081_enzymology.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D081 — Enzymology
 - Domain ID: D081
 - Department: XVII — Specialized Biological and Medical Chemistry

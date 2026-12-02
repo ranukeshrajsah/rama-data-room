@@ -1,3 +1,11 @@
+---
+title: "29_SPACE_MISSIONS — Department Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/29_SPACE_MISSIONS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+note: "all 15 treatises now meet the ≥5,000-word lower bound."
+---
 # 29_SPACE_MISSIONS — Department Index
 
 Space Science & Exploration. Domain range: AA-29-491 to AA-29-505

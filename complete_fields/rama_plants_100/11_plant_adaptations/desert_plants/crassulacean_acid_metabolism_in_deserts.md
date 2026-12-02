@@ -10,6 +10,7 @@ geographic_scope: global — arid regions and seasonally dry habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: Nobel 2009; Lüttge 2011; Winter & Smith 1996
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/desert_plants/crassulacean_acid_metabolism_in_deserts.md
 ---
 
 **Crassulacean Acid Metabolism (CAM)** is a photosynthetic pathway that temporally separates CO2 uptake from the light reactions of photosynthesis: stomata open at night to fix CO2 into organic acids, which are decarboxylated during the day to supply CO2 to RuBisCO in the light. CAM dramatically reduces water loss in hot, dry environments and is the dominant photosynthetic strategy of many desert succulents.

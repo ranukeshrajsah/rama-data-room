@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/mollusc_diversity.md
 ---
 
 Molluscs (phylum Mollusca) are soft-bodied animals with a mantle and often a shell — one of the most diverse animal phyla, with over 100,000 described species found in virtually every habitat on Earth, from the deepest ocean trenches to high mountains, from deserts to rainforests. Molluscs include snails, clams, octopuses, squid, and their relatives. They are lophotrochozoans — protostomes with spiral cleavage and a trochophore larva — and they are among the most successful animals, having colonized virtually every habitat on Earth. This document profiles mollusc diversity, anatomy, ecology, and evolutionary significance.

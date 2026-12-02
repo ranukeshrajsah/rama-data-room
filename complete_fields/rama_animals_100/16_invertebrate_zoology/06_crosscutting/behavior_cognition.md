@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 behaviour_category: cognition, learning, communication, navigation
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/behavior_cognition.md
 ---
 
 Invertebrate behavior ranges from simple reflexes and taxis in sponges and cnidarians to complex learning, memory, tool use, and social communication in insects, arachnids, and cephalopods. Understanding invertebrate behavior requires moving beyond vertebrate-centric models and recognizing diverse solutions to the same problems.

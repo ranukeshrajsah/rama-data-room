@@ -1,3 +1,10 @@
+---
+title: 14. Bootstrap Methods for Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/14_Bootstrap_Time_Series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14. Bootstrap Methods for Time Series
 
 ## 14.1 Why Bootstrap for Time Series?

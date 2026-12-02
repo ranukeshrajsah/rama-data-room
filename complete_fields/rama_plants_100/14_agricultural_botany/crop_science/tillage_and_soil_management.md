@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/tillage_and_soil_management.md
 ---
 
 **Tillage** is the mechanical manipulation of soil for crop production. **Soil management** encompasses all practices that maintain or improve soil health, structure, and fertility.

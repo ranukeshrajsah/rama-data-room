@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Elliott 1990; Warham 1990; Gaston & Jones 1998; Shaffer et al. 2006
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/seabird_marine_adaptations.md
+document_type: document
 ---
 
 Seabirds — birds that spend most of their lives at sea — have evolved remarkable adaptations for marine life. They must cope with salt water, wave action, diving for prey, long migrations, and the challenges of breeding on land while feeding at sea. This document covers the adaptations of seabirds to marine environments.

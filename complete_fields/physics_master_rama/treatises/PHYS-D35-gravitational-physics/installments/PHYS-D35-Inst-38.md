@@ -1,3 +1,13 @@
+---
+title: "PHYSICS DOMAIN 35 — GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/installments/PHYS-D35-Inst-38.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D35
+department: "VII — Astrophysics and Cosmology"
+domain_number: 35
+---
 # PHYSICS DOMAIN 35 — GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES
 
 ```

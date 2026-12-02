@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Darwin 1871; Andersson 1994; Eberhard 1996; Kokko et al. 2006
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/mate_choice_sexual_selection.md
+document_type: document
 ---
 
 Mate choice and sexual selection shape animal reproduction — individuals choosing mates based on traits indicating quality, compatibility, or attractiveness. Sexual selection drives evolution of ornaments, weapons, behaviours — often producing extreme traits. This document examines mate choice and sexual selection in depth.

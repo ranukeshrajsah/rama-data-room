@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [decision tree, random forest, gradient boosting, SVM, kernel method, k-nearest neighbors, naive Bayes, ensemble, boosting, bagging]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/15_STATISTICAL_LEARNING/CH058_SUPERVISED_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Supervised Learning Algorithms — Trees, Ensembles, Kernels, and SVMs
 

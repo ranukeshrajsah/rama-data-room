@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/lycophytes/lycophyte_morphology_microphylls_strobili.md
 ---
 
 Lycophytes share several distinctive morphological features that distinguish them from other vascular plants: **microphylls** (small leaves with a single unbranched vascular trace), a simple **stele** (vascular cylinder) in the stem, and **strobili** (cone-like structures composed of sporophylls). Understanding these features is essential for understanding lycophyte evolution and diversity.

@@ -1,3 +1,10 @@
+---
+title: Ashikaga Yoshimitsu
+corpus_id: figures
+corpus_path: figures/ashikaga_yoshimitsu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ashikaga Yoshimitsu
 
 Ashikaga Yoshimitsu (足利義満, 1358–1408) was the third shogun of the Ashikaga shogunate, ruling Japan from 1368 to 1394. His reign marked the height of Ashikaga power and the beginning of the Muromachi period's golden age of cultural exchange, particularly with Ming China. Yoshimitsu's diplomacy and cultural patronage transformed Japan's international relations and artistic landscape.

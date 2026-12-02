@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/viscum.md
 ---
 
 *Viscum* L. is a genus of hemiparasitic plants in the family Viscaceae (or Santalaceae in some treatments), containing roughly 70–100 species distributed worldwide. Mistletoes are hemiparasitic plants that parasitise other plants and are famous for their ability to produce sticky, white berries that are dispersed by birds.

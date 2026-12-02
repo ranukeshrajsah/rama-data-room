@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-histb
 keywords: [plant evolution, primary endosymbiosis, charophytes, land plants, bryophytes, vascular plants, seeds, gymnosperms, angiosperms, pollination, mycorrhizae]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/10_EVOLUTIONARY_HISTORY_OF_LIFE/42_evolution_of_plants.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolution of Plants

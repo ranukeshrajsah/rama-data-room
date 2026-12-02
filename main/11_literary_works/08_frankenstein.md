@@ -1,3 +1,11 @@
+---
+title: 08 frankenstein
+corpus_id: main
+corpus_path: main/11_literary_works/08_frankenstein.md
+document_type: document
+last_reviewed: 2026-11-30
+frankenstein: "OR, THE MODERN PROMETHEUS"
+---
 ================================================================================
 FRANKENSTEIN: OR, THE MODERN PROMETHEUS
 A Comprehensive Treatise on Mary Shelley's Founding Text of Science Fiction

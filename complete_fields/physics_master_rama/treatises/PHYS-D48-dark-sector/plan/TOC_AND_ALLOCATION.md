@@ -1,3 +1,12 @@
+---
+title: "PHYS-D48 DARK MATTER AND DARK ENERGY PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "85,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+allocation_note: "Elevated from 75k baseline (+10k) justified in RECONNAISSANCE §1 — D48 synthesizes evidence and methods from nearly all of physics; Parts 4, 5, 10 receive +1–2% each to cover the candidate/detection theory stack and the rapidly evolving frontier."
+---
 # PHYS-D48 DARK MATTER AND DARK ENERGY PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 85,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

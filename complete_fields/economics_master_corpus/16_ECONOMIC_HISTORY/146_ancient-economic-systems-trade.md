@@ -6,6 +6,10 @@ status: DRAFT COMPLETE
 agent: agent-development-history
 date: 2026-11-24
 dept_dir: 16_ECONOMIC_HISTORY
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/16_ECONOMIC_HISTORY/146_ancient-economic-systems-trade.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ancient Economic Systems and Trade

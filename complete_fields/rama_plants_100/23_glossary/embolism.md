@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/embolism.md
 ---
 
 **Embolism** is the blockage of xylem vessels or tracheids by air bubbles — it prevents water transport and can lead to wilting and death. Embolism is caused by cavitation (air bubble formation) or by aspiration (air entry through pits). It is the primary mechanism of drought-induced hydraulic failure.

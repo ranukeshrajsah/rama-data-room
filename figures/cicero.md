@@ -1,3 +1,10 @@
+---
+title: Cicero
+corpus_id: figures
+corpus_path: figures/cicero.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         CICERO OF ROME
                     A Comprehensive Intellectual Biography

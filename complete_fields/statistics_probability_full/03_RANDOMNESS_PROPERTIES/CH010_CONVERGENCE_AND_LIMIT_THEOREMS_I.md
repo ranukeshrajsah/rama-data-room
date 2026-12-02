@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p03
 keywords: [almost sure convergence, convergence in probability, convergence in distribution, Lp convergence, convergence of moments, Slutsky theorem, continuous mapping theorem, portmanteau theorem, law of large numbers, central limit theorem, Lindeberg-Feller, Berry-Esseen, Lyapunov condition]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/03_RANDOMNESS_PROPERTIES/CH010_CONVERGENCE_AND_LIMIT_THEOREMS_I.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Convergence and Limit Theorems I — Modes of Convergence, LLN, CLT
 

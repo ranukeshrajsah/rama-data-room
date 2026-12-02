@@ -1,3 +1,10 @@
+---
+title: Linus torvalds
+corpus_id: figures
+corpus_path: figures/linus_torvalds.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        LINUS TORVALDS
      A Comprehensive Biographical and Historical Study

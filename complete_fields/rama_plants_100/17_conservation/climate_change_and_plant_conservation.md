@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/climate_change_and_plant_conservation.md
 ---
 
 Climate change is rapidly becoming the dominant threat to plant biodiversity, interacting with and amplifying existing threats such as habitat loss and invasive species. This document synthesizes how climate change affects plants, how it changes conservation priorities, and the debates surrounding adaptation strategies such as assisted migration.

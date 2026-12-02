@@ -13,6 +13,10 @@ sources: ["Herlihy & Shavit — The Art of Multiprocessor Programming", "Google 
 evidence_class: widely_accepted_practice
 related: ["conc-001", "conc-006", "conc-007"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/15_parallel_debugging_and_testing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Parallel Debugging and Testing

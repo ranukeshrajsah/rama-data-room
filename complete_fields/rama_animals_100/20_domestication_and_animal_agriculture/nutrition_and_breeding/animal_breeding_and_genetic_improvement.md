@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/nutrition_and_breeding/animal_breeding_and_genetic_improvement.md
 ---
 
 Animal breeding is the science of improving animals through selective mating. It has been practiced for thousands of years and has transformed livestock into highly productive animals. Modern breeding combines traditional selection with advanced genetic technologies. This document covers the principles and methods of animal breeding.

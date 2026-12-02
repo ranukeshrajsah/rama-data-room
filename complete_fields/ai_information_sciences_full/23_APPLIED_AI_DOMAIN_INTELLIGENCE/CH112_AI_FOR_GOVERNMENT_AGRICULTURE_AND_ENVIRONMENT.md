@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [government AI, public sector AI, precision agriculture, climate AI, environmental monitoring, disaster response, smart cities, digital government]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/23_APPLIED_AI_DOMAIN_INTELLIGENCE/CH112_AI_FOR_GOVERNMENT_AGRICULTURE_AND_ENVIRONMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Government, Agriculture, and Environment — Public Services, Food Systems, and Planetary Stewardship

@@ -13,6 +13,10 @@ sources: ["C++ Concurrency in Action", "POSIX Threads standard", "Java Concurren
 evidence_class: widely_accepted_practice
 related: ["conc-001", "conc-003", "conc-006", "os-003"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/05_multithreading.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Multithreading

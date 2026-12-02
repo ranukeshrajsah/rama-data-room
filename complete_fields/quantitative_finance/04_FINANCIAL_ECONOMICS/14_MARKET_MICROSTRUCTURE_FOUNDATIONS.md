@@ -1,3 +1,10 @@
+---
+title: "Market Microstructure Foundations: How Prices Are Formed"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/14_MARKET_MICROSTRUCTURE_FOUNDATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Market Microstructure Foundations: How Prices Are Formed
 
 ## 1. What Microstructure Studies

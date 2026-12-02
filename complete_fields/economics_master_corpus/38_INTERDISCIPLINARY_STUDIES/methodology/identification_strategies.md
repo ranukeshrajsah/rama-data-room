@@ -1,3 +1,10 @@
+---
+title: Identification Strategies in Economics
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/methodology/identification_strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Identification Strategies in Economics
 
 *Methodology note — Economics Master Corpus, section 38_INTERDISCIPLINARY_STUDIES/methodology*

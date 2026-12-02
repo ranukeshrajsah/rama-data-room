@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/habitat_loss_and_fragmentation.md
 ---
 
 **Habitat loss** — the outright destruction of vegetation — and **habitat fragmentation** — the breaking of continuous habitat into smaller, isolated patches — are the dominant drivers of plant extinction. Together they account for the majority of threatened plant species globally and interact with every other threat to amplify decline.

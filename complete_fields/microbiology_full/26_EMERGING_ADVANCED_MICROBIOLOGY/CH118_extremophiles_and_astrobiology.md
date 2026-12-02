@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [extremophiles, thermophiles, hyperthermophiles, psychrophiles, acidophiles, alkaliphiles, halophiles, piezophiles, radiophiles, subsurface life, astrobiology, habitability, Mars, Europa, Enceladus, origin of life]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/26_EMERGING_ADVANCED_MICROBIOLOGY/CH118_extremophiles_and_astrobiology.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Extremophiles and Astrobiology

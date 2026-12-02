@@ -12,6 +12,10 @@ evidence_notes: |
   disturbance, carbon burial, and sea level. Rates are representative ranges
   rather than a unified global observation; estimates vary by method and
   timescale.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/earth_system_cycles/sediment_cycle_and_landscape_systems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Sediment Cycle and Landscape Systems

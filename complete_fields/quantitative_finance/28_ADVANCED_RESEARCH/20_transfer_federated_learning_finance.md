@@ -1,3 +1,10 @@
+---
+title: "20 — Transfer Learning and Federated Learning for Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/20_transfer_federated_learning_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20 — Transfer Learning and Federated Learning for Finance
 
 ## 20.1 Transfer Learning

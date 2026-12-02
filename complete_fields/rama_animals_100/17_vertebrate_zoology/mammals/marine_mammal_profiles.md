@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/marine_mammal_profiles.md
 ---
 
 Marine mammals are mammals that have adapted to life in the ocean. They include cetaceans (whales, dolphins, porpoises), sirenians (manatees and dugongs), and pinnipeds (seals, sea lions, walruses). This document provides detailed profiles of these groups.

@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/tiliaceae.md
 ---
 
 **Tiliaceae** (the linden family) is a family of roughly **600–700 species** in ~50–55 genera (POWO estimates; counts vary). Members are predominantly **woody trees or shrubs**, characterized by **alternate leaves** (often with entire or serrate margins and asymmetric bases), **actinomorphic flowers** with **4–5 sepals and petals**, **superior ovaries**, and **capsule or drupe fruits**. The family includes *Tilia* (lindens), *Grewia* (crossberries), *Colona*, and *Microcos*.

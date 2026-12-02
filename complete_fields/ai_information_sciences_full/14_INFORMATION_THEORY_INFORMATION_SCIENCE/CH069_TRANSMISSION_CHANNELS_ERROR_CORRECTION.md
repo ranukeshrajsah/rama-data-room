@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-final-gapfill
 keywords: [data transmission, communication channels, modulation, error detection, error correction, ARQ, channel coding, link reliability, Shannon limit]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/14_INFORMATION_THEORY_INFORMATION_SCIENCE/CH069_TRANSMISSION_CHANNELS_ERROR_CORRECTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Transmission, Channels, and Error Correction: From Signals to Reliable Systems

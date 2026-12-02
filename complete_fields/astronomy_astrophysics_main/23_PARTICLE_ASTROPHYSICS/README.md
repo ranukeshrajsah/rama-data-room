@@ -1,3 +1,10 @@
+---
+title: "Department 23 — Particle Astrophysics"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/23_PARTICLE_ASTROPHYSICS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 23 — Particle Astrophysics
 
 This directory contains the treatises for the Astronomy & Astrophysics Master Corpus department **23_PARTICLE_ASTROPHYSICS**. All files follow the metadata and evidence-label conventions in `../01_CORPUS_ARCHITECTURE/STANDARDS.md`.

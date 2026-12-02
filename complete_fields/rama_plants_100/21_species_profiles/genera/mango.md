@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/mango.md
 ---
 
 *Mangifera* L. is a genus of flowering plants in the family Anacardiaceae, comprising roughly 40–50 species of evergreen trees native to tropical Asia, Africa, and Australia. The genus is best known for *Mangifera indica* — mango — one of the world's most important fruit crops.

@@ -1,3 +1,10 @@
+---
+title: 17. Realized Volatility and High-Frequency Econometrics
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/17_Realized_Volatility_High_Frequency.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 17. Realized Volatility and High-Frequency Econometrics
 
 ## 17.1 From Daily to Intraday Volatility

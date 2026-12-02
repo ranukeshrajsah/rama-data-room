@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — Cryptocurrency, Stablecoins, DeFi, and Digital-Asset Oversight"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/09_CRYPTO_REGULATION.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The evolving regulatory landscape for cryptocurrencies, stablecoins, decentralized finance (DeFi), digital-asset service providers, and central bank digital currencies (CBDCs). The analysis emphasizes jurisdictional fragmentation, quantitative risk, and compliance architecture."
+---
 # Regulatory Analysis — Cryptocurrency, Stablecoins, DeFi, and Digital-Asset Oversight
 
 **Status:** Deep  

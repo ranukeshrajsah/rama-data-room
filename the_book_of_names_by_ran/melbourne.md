@@ -504,6 +504,10 @@ has_media_references: false
 source_note: >
   Converted from externally-supplied treatise; intended as parent topic
   record for Melbourne; sub-topics should become independent records.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/melbourne.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Melbourne
 

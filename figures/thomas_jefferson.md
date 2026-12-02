@@ -1,3 +1,10 @@
+---
+title: Thomas jefferson
+corpus_id: figures
+corpus_path: figures/thomas_jefferson.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  THOMAS JEFFERSON, 1743–1826 CE
      A TREATISE ON THE LIFE, REVOLUTION, AND ENDURING

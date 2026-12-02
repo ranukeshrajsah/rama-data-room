@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch091
 keywords: [organizational-culture, organizational-climate, culture-change, organizational-identity, values, climate-survey]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH091_ORGANIZATIONAL_CULTURE_CLIMATE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Organizational Culture and Climate

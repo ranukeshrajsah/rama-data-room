@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-138
 keywords: [advanced-experimental-design, longitudinal-research, multilevel-modeling, experience-sampling, causal-inference, mixed-designs]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/04_RESEARCH_METHODS/CH138_ADVANCED_EXPERIMENTAL_DESIGNS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Advanced Experimental and Longitudinal Designs

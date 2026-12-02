@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_signaling/ros_signaling.md
 ---
 
 **Reactive oxygen species (ROS)** — including superoxide (O₂⁻), hydrogen peroxide (H₂O₂), hydroxyl radical (•OH), and singlet oxygen (¹O₂) — are produced as byproducts of aerobic metabolism but also function as deliberate signaling molecules in plants. ROS signaling is a major component of plant responses to light, pathogen attack, wounding, drought, and other stresses, coordinating both defense and acclimation responses. Unlike animal cells, plant cells use ROS both as damaging agents (under stress) and as specific signals (under controlled conditions).

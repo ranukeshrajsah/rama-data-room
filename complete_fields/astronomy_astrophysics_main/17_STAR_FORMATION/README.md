@@ -1,3 +1,11 @@
+---
+title: "Department 17 — Star Formation"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/17_STAR_FORMATION/README.md
+document_type: index
+last_reviewed: 2026-11-30
+status: "DRAFT COMPLETE — first drafts exist; not yet audited. Domains 293–300 received a depth-expansion pass (2026-11-24) adding §26 addenda with deeper Jeans/Toomre analysis, IMF-averaged yields, feedback energetics, dynamo theory, cosmic-ray propagation, wind launching, and orbital dynamics. A second pass (2026-11-24) raised the six shortest treatises (287–292, previously 2,874–3,737 w) to ≥4,500 w by appending §§26–30 addenda on Jeans fragmentation/CMF–IMF link, radiation-pressure and disk-mediated "
+---
 # Department 17 — Star Formation
 
 Master corpus treatises for domains 283–300: star formation from molecular cloud collapse to galactic dynamics. Each file is a Markdown treatise following the corpus standards in `01_CORPUS_ARCHITECTURE/STANDARDS.md`.

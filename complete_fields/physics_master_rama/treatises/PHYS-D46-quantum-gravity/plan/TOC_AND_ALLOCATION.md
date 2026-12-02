@@ -1,3 +1,13 @@
+---
+title: "PHYS-D46 QUANTUM GRAVITY — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 14 | **Parts:** 15 (universal blueprint spine) | **Research cutoff:** 2026-11-24"
+status: "Stage-2 outline; awaits generation."
+allocation_note: "BLUEPRINT §13 assigns D46 the corpus-standard 75,000-word target. The standard percentage-derived word column sums to 71,250 rather than 75,000, so this plan uses an explicit 75,000-word allocation: modest increases to Parts 3–7 and 10–15 reflect the breadth of competing quantum-gravity programs, black-hole information, phenomenology, and mathematical machinery."
+---
 # PHYS-D46 QUANTUM GRAVITY — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 14 | **Parts:** 15 (universal blueprint spine) | **Research cutoff:** 2026-11-24

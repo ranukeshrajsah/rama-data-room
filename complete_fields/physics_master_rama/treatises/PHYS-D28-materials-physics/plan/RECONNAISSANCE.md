@@ -1,3 +1,14 @@
+---
+title: "PHYS-D28 MATERIALS PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D28-materials-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D28-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (standard 75k allocation, Blueprint §13)"
+department: "VI — Condensed Matter and Materials Physics"
+---
 # PHYS-D28 MATERIALS PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D28-RECON

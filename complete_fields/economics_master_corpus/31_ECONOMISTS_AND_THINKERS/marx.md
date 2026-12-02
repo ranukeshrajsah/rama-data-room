@@ -6,6 +6,11 @@ country: Germany/United Kingdom
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Karl Marx (1818–1883)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/marx.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Karl Marx (1818–1883)

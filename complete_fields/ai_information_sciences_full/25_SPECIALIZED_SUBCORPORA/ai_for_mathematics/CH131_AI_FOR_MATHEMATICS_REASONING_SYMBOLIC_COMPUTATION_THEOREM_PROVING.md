@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [AI for mathematics, theorem proving, automated reasoning, Lean, AlphaGeometry, neural theorem proving, mathematical reasoning, conjecture generation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/ai_for_mathematics/CH131_AI_FOR_MATHEMATICS_REASONING_SYMBOLIC_COMPUTATION_THEOREM_PROVING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Mathematics — Automated Reasoning, Theorem Proving and Mathematical Discovery

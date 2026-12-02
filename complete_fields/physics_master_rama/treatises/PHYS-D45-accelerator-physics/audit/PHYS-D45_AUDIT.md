@@ -1,3 +1,11 @@
+---
+title: "PHYS-D45 ACCELERATOR PHYSICS & BEAM PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/audit/PHYS-D45_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md · **Scope:** installments/PHYS-D45-Inst-01.md through Inst-12.md (12 files, ~107,854 wc -w words), plan/, 00_metadata.json."
+---
 # PHYS-D45 ACCELERATOR PHYSICS & BEAM PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per standards/AUDIT_PROMPT.md · **Scope:** installments/PHYS-D45-Inst-01.md through Inst-12.md (12 files, ~107,854 wc -w words), plan/, 00_metadata.json.

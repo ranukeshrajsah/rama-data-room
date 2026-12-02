@@ -19,6 +19,10 @@ evidence_class: mathematically_proven
 related: [ds-01-foundations, ds-04-coordination, ds-07-distributed-transactions]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/05_consensus.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Consensus Protocols: Paxos, Raft, and Beyond

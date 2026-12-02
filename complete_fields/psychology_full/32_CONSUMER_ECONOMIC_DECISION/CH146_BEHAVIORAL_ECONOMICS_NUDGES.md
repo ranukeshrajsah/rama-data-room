@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-146
 keywords: [behavioral-economics, heuristics, cognitive-biases, nudges, prospect-theory, loss-aversion, mental-accounting, choice-architecture]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH146_BEHAVIORAL_ECONOMICS_NUDGES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavioral Economics — Heuristics, Biases, Nudges, and the Psychology of Market Decisions

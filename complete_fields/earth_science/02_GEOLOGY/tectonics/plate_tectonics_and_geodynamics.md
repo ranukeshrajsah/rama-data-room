@@ -7,6 +7,10 @@ authoring_agent: AG-03
 date: 2026-11-24
 word_count: 6120
 status: draft
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/tectonics/plate_tectonics_and_geodynamics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Plate Tectonics and Geodynamics

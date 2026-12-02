@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Culver & Pipan 2009; Romero 2009; White 2005; Vandel 1965
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/cave_troglobite_adaptations.md
+document_type: document
 ---
 
 Caves are among the most extreme habitats on Earth — permanent darkness, stable temperature and humidity, low nutrients, and limited space. Animals that live permanently in caves (**troglobites**) have evolved a distinctive suite of adaptations collectively called **troglomorphy**. This document covers the adaptations of cave-adapted animals and the ecology of cave ecosystems.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [terminology, glossary, definitions, microbe, microbiota, microbiome, species concept, strain, type strain, binomial nomenclature, pathovar, serovar, virulence, biofilm, resistance, MIC, taxonomy, phylum, domain, HGT, metagenomics, MAG, OTU, ASV, epidemiology, vaccine, biosafety]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/10_TERMINOLOGY_CONCEPTS/CH130_terminology_concepts_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Terminology and Concepts Encyclopedia: Controlled Vocabulary of Microbiology

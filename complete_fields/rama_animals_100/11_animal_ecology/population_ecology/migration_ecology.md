@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Dingle & Smith 2004; Alerstam 1990; Newton 2008; Wilcove & Wikelski 2008
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/migration_ecology.md
+document_type: document
 ---
 
 Migration is the seasonal, directed movement of animals between breeding and non-breeding areas — one of the most remarkable phenomena in biology. Migrants include birds, mammals, fish, insects, reptiles — covering distances from tens to thousands of kilometres. This document examines migration ecology in depth.

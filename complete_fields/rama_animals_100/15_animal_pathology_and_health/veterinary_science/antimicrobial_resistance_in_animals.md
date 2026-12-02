@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/veterinary_science/antimicrobial_resistance_in_animals.md
 ---
 
 Antimicrobial resistance (AMR) is the ability of microorganisms to resist the effects of antimicrobial drugs. It is a major global health threat affecting humans and animals. In animals, AMR can reduce treatment efficacy, increase disease burden, and threaten food security. This document covers the mechanisms, drivers, consequences, and management of AMR in animals.

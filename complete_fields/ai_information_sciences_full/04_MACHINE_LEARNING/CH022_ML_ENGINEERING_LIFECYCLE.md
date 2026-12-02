@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04rem-05
 keywords: [ML engineering, MLOps, data pipelines, feature engineering, hyperparameter optimization, model training, deployment, model monitoring, data drift, retraining, AutoML]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/04_MACHINE_LEARNING/CH022_ML_ENGINEERING_LIFECYCLE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Machine Learning Engineering and Lifecycle: Data, Features, Training, Deployment, and Monitoring

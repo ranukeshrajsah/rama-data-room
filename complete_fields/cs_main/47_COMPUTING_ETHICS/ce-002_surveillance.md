@@ -13,6 +13,10 @@ sources: ["Zuboff, 'The Age of Surveillance Capitalism' (2019)", "Snowden revela
 evidence_class: strongly_supported
 related: [ce-001, ce-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-002_surveillance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Surveillance, Monitoring, and the Surveillance State

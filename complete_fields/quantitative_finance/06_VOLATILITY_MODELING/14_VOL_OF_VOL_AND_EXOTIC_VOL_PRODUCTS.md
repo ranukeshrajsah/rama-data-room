@@ -1,3 +1,10 @@
+---
+title: "Volatility of Volatility, Smile Dynamics, and Exotic Volatility Products"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/14_VOL_OF_VOL_AND_EXOTIC_VOL_PRODUCTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Volatility of Volatility, Smile Dynamics, and Exotic Volatility Products
 
 ## 1. Introduction

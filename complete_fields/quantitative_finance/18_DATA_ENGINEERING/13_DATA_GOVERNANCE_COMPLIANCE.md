@@ -1,3 +1,11 @@
+---
+title: "13 — Data Governance and Compliance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/13_DATA_GOVERNANCE_COMPLIANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+pii_detection: "automated tools (Presidio, AWS Macie, Azure Purview) scan data for PII — names, emails, SSNs, credit card numbers."
+---
 # 13 — Data Governance and Compliance
 
 ## 13.1 Data governance framework

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_microbiomes/mycorrhizal_symbioses.md
 ---
 
 **Mycorrhizal symbioses** are mutualistic associations between plant roots and fungi in which the fungus provides enhanced nutrient and water uptake while the plant provides carbon. Mycorrhizal associations are among the most widespread and ecologically important plant-microbe symbioses: approximately 90% of land plant species form mycorrhizal associations, and these symbioses have persisted for over 400 million years since plants colonized land. Understanding mycorrhizal symbioses is essential for plant nutrition, ecosystem function, and agriculture (see `rhizosphere_and_phyllosphere.md`, `nitrogen_fixing_symbioses.md`, `plant_growth_promoting_bacteria.md`).

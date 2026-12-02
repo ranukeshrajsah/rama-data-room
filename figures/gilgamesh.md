@@ -1,3 +1,10 @@
+---
+title: Gilgamesh
+corpus_id: figures
+corpus_path: figures/gilgamesh.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     GILGAMESH, c. 2700 BCE (TRADITIONAL)
      A TREATISE ON THE LIFE, QUESTS, AND ENDURING

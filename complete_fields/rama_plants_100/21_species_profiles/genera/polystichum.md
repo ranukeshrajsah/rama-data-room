@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/polystichum.md
 ---
 
 *Polystichum* Roth is the shield fern genus of the family Dryopteridaceae, containing roughly 200–300 species distributed worldwide. Shield ferns are robust, usually evergreen ferns of shaded forest floors and rocky slopes, many with stiff, arching fronds and prominent scale-covered stipes.

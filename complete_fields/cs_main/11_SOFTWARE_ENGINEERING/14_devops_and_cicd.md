@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-01", "se-11-12", "se-11-13", "se-11-15", "se-11-16"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/14_devops_and_cicd.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # DevOps and CI/CD

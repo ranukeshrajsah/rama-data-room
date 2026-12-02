@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [biosafety, BSL, biosafety levels, containment, biological safety cabinets, PPE, decontamination, waste management, risk assessment, microbiological safety, exposure control]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/25_BIOSAFETY_BIOSECURITY/CH116_laboratory_biosafety.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Laboratory Biosafety

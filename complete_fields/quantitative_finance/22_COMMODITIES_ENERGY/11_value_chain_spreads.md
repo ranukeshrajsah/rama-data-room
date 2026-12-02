@@ -1,3 +1,11 @@
+---
+title: "22.11 — Commodity Value Chains, Basis Trading, and Crack Spreads"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/11_value_chain_spreads.md
+document_type: document
+last_reviewed: 2026-11-30
+worked_example: "WTI futures at $75, local Cushing cash at $72"
+---
 # 22.11 — Commodity Value Chains, Basis Trading, and Crack Spreads
 
 ## 1. The Physical-Commercial Interface

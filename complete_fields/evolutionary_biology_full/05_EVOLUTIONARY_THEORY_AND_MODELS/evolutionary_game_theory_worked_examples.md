@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-theoryb
 keywords: [hawk-dove, prisoner's dilemma, tit-for-tat, sex ratio, signaling game, handicap principle, public goods game, ESS derivation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/05_EVOLUTIONARY_THEORY_AND_MODELS/evolutionary_game_theory_worked_examples.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Game Theory: Worked Examples and Derivations

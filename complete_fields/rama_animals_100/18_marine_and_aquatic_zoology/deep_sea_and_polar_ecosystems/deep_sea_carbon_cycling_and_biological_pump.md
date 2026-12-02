@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_carbon_cycling_and_biological_pump.md
+document_type: document
 ---
 
 The deep sea plays a critical role in the global carbon cycle through the "biological pump"—the process by which carbon is transported from the surface ocean to the deep sea and seafloor. The biological pump is driven by the production of organic matter by phytoplankton in the surface ocean and its sinking to the deep sea, where it is consumed by deep-sea organisms or stored in sediments. This document describes deep-sea carbon cycling, the biological pump, and its importance for climate regulation.

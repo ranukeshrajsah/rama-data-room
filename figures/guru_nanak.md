@@ -1,3 +1,10 @@
+---
+title: Guru nanak
+corpus_id: figures
+corpus_path: figures/guru_nanak.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   GURU NANAK, 1469–1539 CE
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

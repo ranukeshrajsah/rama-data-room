@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/insect_flight_and_aerial_invertebrates.md
 ---
 
 Insects are the most diverse and abundant group of animals on Earth, with over a million described species and many more undescribed. They have been flying for over 300 million years, and their flight is one of the most successful adaptations in the animal kingdom. Insects dominate aerial ecosystems, and their flight enables them to exploit resources, escape predators, migrate over vast distances, and colonize new habitats. This document describes the biology and ecology of insect flight, the diversity of flying insects, and the ecological significance of aerial invertebrates.

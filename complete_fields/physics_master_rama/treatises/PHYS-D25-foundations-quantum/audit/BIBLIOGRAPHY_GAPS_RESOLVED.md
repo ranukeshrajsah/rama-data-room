@@ -1,3 +1,13 @@
+---
+title: "PHYS-D25 — BIBLIOGRAPHY GAPS RESOLVED"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D25-foundations-quantum/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 (continuation session)"
+scope: "`plan/BIBLIOGRAPHY.md` — Part-15 gap closure requested by continuity records of `installments/PHYS-D25-Inst-04.md` and `PHYS-D25-Inst-05.md` and by `00_metadata.json` `known_limitations`."
+method: "every candidate reference was checked via `web_search` against publisher/journal records (APS, Nature, Springer, arXiv, INSPIRE, ADS). Only verifiable works were added; unverifiable or ambiguous items are listed under \"Skipped\". No edits were made to `00_metadata.json` or any installment file."
+---
 # PHYS-D25 — BIBLIOGRAPHY GAPS RESOLVED
 
 **Date:** 2026-11-24 (continuation session)

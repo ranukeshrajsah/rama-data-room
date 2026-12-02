@@ -1,3 +1,10 @@
+---
+title: "Buddhism: A Comprehensive Report"
+corpus_id: buddhism_main_md
+corpus_path: buddhism_main.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Buddhism: A Comprehensive Report
 
 ## Part I — Origins, History, and Development

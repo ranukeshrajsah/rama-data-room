@@ -1,3 +1,12 @@
+---
+title: "Academic Literature — Master Index"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/00_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Master index of all 300+ references in the quantitative finance corpus literature library."
+---
 # Academic Literature — Master Index
 
 **Status:** Deep

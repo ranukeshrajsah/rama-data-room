@@ -5,6 +5,10 @@ domain: 101, 103
 status: DRAFT COMPLETE
 agent: agent-international
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/34_POLICY_ARCHIVE/exchange_rate_policy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Exchange Rate Policy

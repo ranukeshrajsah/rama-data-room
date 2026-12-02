@@ -1,3 +1,10 @@
+---
+title: "16.21 Nonparametric Bayesian Methods: Dirichlet Processes, Bayesian Bootstrap, Pólya Urns, and Dependent Dirichlet Processes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/21_NONPARAMETRIC_BAYESIAN_METHODS_DIRICHLET_PROCESS_BAYESIAN_BOOTSTRAP.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.21 Nonparametric Bayesian Methods: Dirichlet Processes, Bayesian Bootstrap, Pólya Urns, and Dependent Dirichlet Processes
 
 ## 16.21.1 Overview

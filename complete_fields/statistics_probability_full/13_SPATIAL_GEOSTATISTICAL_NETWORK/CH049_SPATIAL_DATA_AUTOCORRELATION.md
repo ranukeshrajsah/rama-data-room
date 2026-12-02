@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [spatial statistics, point pattern, areal data, Moran's I, Geary's C, spatial autocorrelation, Tobler's law, edge effects, support]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/13_SPATIAL_GEOSTATISTICAL_NETWORK/CH049_SPATIAL_DATA_AUTOCORRELATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Spatial Data Structures, Spatial Randomness, and Measures of Spatial Autocorrelation
 

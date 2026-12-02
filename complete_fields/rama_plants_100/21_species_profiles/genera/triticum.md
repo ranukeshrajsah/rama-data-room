@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/triticum.md
 ---
 
 *Triticum* L. is the wheat genus of the grass family Poaceae, containing the world's most important bread and pasta crops and their wild progenitors. Wheat is one of the founding crops of agriculture, domesticated in the Fertile Crescent ~10,000 years ago.

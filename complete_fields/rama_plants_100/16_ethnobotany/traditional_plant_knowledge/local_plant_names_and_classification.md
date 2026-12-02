@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/traditional_plant_knowledge/local_plant_names_and_classification.md
 ---
 
 People name plants constantly — in every language, plant names outnumber names of almost any other category of objects. These names are not arbitrary labels but **compressed knowledge**: they encode morphology, habitat, use, seasonality, danger, or spiritual significance. Studying local names and **folk classification systems** reveals how different cultures organize botanical knowledge.

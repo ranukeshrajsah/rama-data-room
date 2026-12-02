@@ -1,3 +1,10 @@
+---
+title: Boethius
+corpus_id: figures
+corpus_path: figures/boethius.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         BOETHIUS
             A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cassytha.md
 ---
 
 *Cassytha* L. is a genus of parasitic plants in the family Lauraceae, containing roughly 20–30 species distributed worldwide. Love vines are hemiparasitic plants that parasitise other plants and are famous for their ability to produce flowers that resemble those of their hosts.

@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["idc-007", "idc-008", "idc-010"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/40_INTERDISCIPLINARY_COMPUTING/06_economics_finance_trading.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Economics, Finance, and Computational Trading

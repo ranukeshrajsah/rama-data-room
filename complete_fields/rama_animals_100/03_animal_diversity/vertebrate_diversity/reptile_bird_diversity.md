@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/reptile_bird_diversity.md
 ---
 
 Reptiles and birds are amniote vertebrates — animals with amniotic eggs that can develop on land. With roughly 10,000 described reptile species and over 10,000 described bird species found worldwide, reptiles and birds are among the most diverse and successful vertebrates. Reptiles include turtles, lizards, snakes, crocodilians, and tuatara; birds are the only living descendants of dinosaurs. This document profiles reptile and bird diversity, anatomy, ecology, and evolutionary significance.

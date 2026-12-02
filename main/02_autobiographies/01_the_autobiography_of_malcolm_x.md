@@ -1,3 +1,11 @@
+---
+title: 01 the autobiography of malcolm x
+corpus_id: main
+corpus_path: main/02_autobiographies/01_the_autobiography_of_malcolm_x.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE BOOK AND ITS MAKING
+---
 ================================================================================
 THE AUTOBIOGRAPHY OF MALCOLM X
 As Told to Alex Haley

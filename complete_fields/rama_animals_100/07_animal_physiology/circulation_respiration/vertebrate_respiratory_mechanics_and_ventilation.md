@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/vertebrate_respiratory_mechanics_and_ventilation.md
 ---
 
 **Respiratory mechanics** is the study of how animals move air (or water) into and out of respiratory organs — the physical work of breathing. Ventilation — the bulk movement of the breathing medium — is driven by muscles, regulated by the nervous system, and constrained by anatomy. This document covers respiratory mechanics across vertebrate groups, the muscles of breathing, pressure–volume relationships, work of breathing, and the control of ventilation.

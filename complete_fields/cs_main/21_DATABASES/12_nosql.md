@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [db-01-foundations, db-02-relational-model, ds-09-consistency-models]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/12_nosql.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # NoSQL Systems: Beyond the Relational Model

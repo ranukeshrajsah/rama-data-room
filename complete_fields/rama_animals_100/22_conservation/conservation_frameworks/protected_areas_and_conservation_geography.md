@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary policy with historical development
 taxonomic_scope: animals within protected-area systems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/conservation_frameworks/protected_areas_and_conservation_geography.md
 ---
 
 Protected areas are spatially defined places where human activities are regulated to conserve nature and its services. They remain one of the most important tools for animal conservation because they can preserve habitat, restrict direct mortality, maintain ecological processes and provide refuges for species that cannot persist in heavily modified landscapes. Yet a boundary on a map is not itself protection. Effective conservation depends on governance, enforcement, habitat condition, connectivity, buffer management, compatible land use and the livelihoods of people living inside or adjacent to the area.

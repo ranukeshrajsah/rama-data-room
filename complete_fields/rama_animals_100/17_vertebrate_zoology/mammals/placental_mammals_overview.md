@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/placental_mammals_overview.md
 ---
 
 Placental mammals (infraclass Placentalia, also called Eutheria) are the most diverse and species-rich group of mammals, comprising roughly 5,500 species found worldwide. They are characterized by a complex placenta that allows for extended gestation, high maternal investment, and a wide range of reproductive strategies. This document reviews the systematics, anatomy, physiology, ecology, and evolution of placental mammals.

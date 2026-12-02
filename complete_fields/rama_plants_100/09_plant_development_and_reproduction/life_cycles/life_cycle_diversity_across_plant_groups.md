@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Raven et al. 2013; Graham et al. 2006 (Algae); Goffinet et al. 2009; Crandall-Stotler et al. 2009
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/life_cycles/life_cycle_diversity_across_plant_groups.md
 ---
 
 Plant life cycles vary enormously in the relative size, complexity, and longevity of the haploid (**gametophyte**) and diploid (**sporophyte**) generations. This diversity reflects over a billion years of evolution, from unicellular green algae through the land plants. The unifying feature is **alternation of generations** (see `alternation_of_generations.md`), but the balance between generations ranges from near-equal to extreme asymmetry.

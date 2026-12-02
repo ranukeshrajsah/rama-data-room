@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Levins 1969; Hanski 1999; Hanski & Ovaskainen 2000; Hanski 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/metapopulation_dynamics.md
+document_type: document
 ---
 
 Metapopulations are populations linked by dispersal — spatially separated subpopulations exchanging migrants. Metapopulation dynamics describes how local populations are born, persist, go extinct, and recolonize — maintaining regional persistence despite local extinctions. This document examines metapopulation dynamics in depth.

@@ -1,3 +1,10 @@
+---
+title: Shams tabrizi
+corpus_id: figures
+corpus_path: figures/shams_tabrizi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     SHAMS TABRIZI
                     A Comprehensive Religious Biography

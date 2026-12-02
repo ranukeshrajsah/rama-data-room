@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/environmental_physiology.md
 ---
 
 Invertebrates must cope with extreme temperatures, desiccation, and other environmental stresses. Their physiological adaptations determine their distribution, abundance, and vulnerability to climate change. This document examines how invertebrates regulate body temperature, conserve water, and survive extreme environments.

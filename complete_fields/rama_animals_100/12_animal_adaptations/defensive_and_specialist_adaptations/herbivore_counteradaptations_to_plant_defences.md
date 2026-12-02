@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Levin 1976; Rosenthal & Janzen 1979; Berenbaum 1981; Singer et al. 2002
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/herbivore_counteradaptations_to_plant_defences.md
+document_type: document
 ---
 
 Plants are not passive victims of herbivores — they defend themselves with physical structures (thorns, spines, tough leaves), chemical toxins (alkaloids, tannins, cyanogenic compounds), and indirect defences (attracting predators of herbivores). Herbivores have evolved equally diverse counteradaptations. This document covers the coevolutionary arms race between plants and herbivores, the counteradaptations herbivores use to overcome plant defences, and the ecological consequences.

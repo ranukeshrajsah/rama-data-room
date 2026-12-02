@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-methb
 keywords: [experimental evolution, LTEE, serial transfer, chemostat, long-term evolution, artificial selection, adaptation, parallel evolution, replication, model organisms]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/76_experimental_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Experimental Evolution

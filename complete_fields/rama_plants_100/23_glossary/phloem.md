@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/phloem.md
 ---
 
 **Phloem** is the vascular tissue responsible for transport of photosynthates (sugars, amino acids) and other solutes from sources (leaves, storage organs) to sinks (roots, fruits, meristems). It consists of living sieve tube elements and companion cells, and transports solutes bidirectionally via pressure flow (osmotic gradients).

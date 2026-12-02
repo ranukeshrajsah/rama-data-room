@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-047
 keywords: [cognitive-development, piaget, theory-of-mind, executive-function, working-memory, information-processing, metacognition, critical-period]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/14_DEVELOPMENTAL_PSYCHOLOGY/CH047_COGNITIVE_DEVELOPMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cognitive Development

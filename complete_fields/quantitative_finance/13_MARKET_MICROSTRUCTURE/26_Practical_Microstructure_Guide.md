@@ -1,3 +1,10 @@
+---
+title: "26. Market Microstructure in Practice: A Desk-Level Guide"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/26_Practical_Microstructure_Guide.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 26. Market Microstructure in Practice: A Desk-Level Guide
 
 ## 26.1 The Microstructure Stack

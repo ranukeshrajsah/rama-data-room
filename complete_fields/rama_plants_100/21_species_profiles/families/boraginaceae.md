@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/boraginaceae.md
 ---
 
 **Boraginaceae** (the borage family; sensu lato) is a large cosmopolitan family with roughly **2,000–2,500 species** in ~130–150 genera (POWO estimates, including former Hydrophyllaceae). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **alternate leaves** (often with **rough hairs**), **scorpioid cymes** (coiled inflorescences), **5-merous flowers** with a **fused corolla** (often tubular or funnel-shaped), and often **nutlets** as fruits. The family includes many important medicinal plants, ornamental plants, and weeds.

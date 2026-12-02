@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary restoration science
 taxonomic_scope: animal communities and their habitats
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/habitat_and_restoration/habitat_restoration_and_rewilding.md
 ---
 
 Habitat restoration is the process of assisting the recovery of degraded ecosystems so that they can support native species and ecological processes. For animals, restoration may involve removing invasive species, restoring vegetation, reconnecting habitats, reintroducing keystone species or managing disturbance regimes. Rewilding is a broader approach that aims to restore natural processes and, in some cases, reintroduce species that have been lost, potentially including large herbivores or apex predators. Both approaches recognize that protecting remaining habitat is not enough; degraded areas must also be repaired.

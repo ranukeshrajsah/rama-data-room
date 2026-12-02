@@ -1,3 +1,12 @@
+---
+title: "PHYS-D46 QUANTUM GRAVITY — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/audit/PHYS-D46_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+audit_date: "2026-11-25 · **Auditor pass:** post-generation review per `standards/AUDIT_PROMPT.md`"
+scope: "installments/PHYS-D46-Inst-01.md … Inst-15.md (15 files, 96,253 words); plan/TOC_AND_ALLOCATION.md; plan/BIBLIOGRAPHY.md (68 entries); 00_metadata.json."
+---
 # PHYS-D46 QUANTUM GRAVITY — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-25 · **Auditor pass:** post-generation review per `standards/AUDIT_PROMPT.md`

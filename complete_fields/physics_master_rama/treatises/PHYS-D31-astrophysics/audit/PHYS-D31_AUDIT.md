@@ -1,3 +1,10 @@
+---
+title: "PHYS-D31 ASTROPHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D31-astrophysics/audit/PHYS-D31_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # PHYS-D31 ASTROPHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 *Audit date: 2026-11-24. Auditor: independent pass per standards/AUDIT_PROMPT.md. Scope: all 16 installments in `installments/`, `plan/` artifacts, `00_metadata.json`, STANDARDS_ADDENDUM S2/S4.*

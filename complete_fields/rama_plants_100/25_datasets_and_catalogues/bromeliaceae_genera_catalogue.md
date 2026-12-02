@@ -9,6 +9,8 @@ geographic_scope: global — almost entirely Neotropical, centred in the Andes, 
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Poales, Bromeliaceae); POWO; World Checklist of Bromeliaceae; Givnish et al. 2007, 2011; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/bromeliaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Bromeliaceae (Pineapple/Bromeliad Family) — Major Genera Catalogue

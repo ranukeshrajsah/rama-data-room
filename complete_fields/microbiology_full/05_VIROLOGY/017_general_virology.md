@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-17
 keywords: [virus, virology, viral structure, viral genome, replication, tropism, latency, persistence, taxonomy]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/017_general_virology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # General Virology

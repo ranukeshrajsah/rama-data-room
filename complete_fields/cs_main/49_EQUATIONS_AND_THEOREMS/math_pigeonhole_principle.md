@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [pigeonhole, combinatorics, counting, Ramsey]
 sources: [Rosen "Discrete Mathematics", van Lint & Wilson "A Course in Combinatorics"]
 related: [eq-inclusion-exclusion, dm-combinatorics-counting]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_pigeonhole_principle.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Pigeonhole Principle

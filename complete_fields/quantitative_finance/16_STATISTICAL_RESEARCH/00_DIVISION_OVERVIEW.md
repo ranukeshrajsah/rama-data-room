@@ -1,3 +1,10 @@
+---
+title: "Division 16: Statistical Research and Quantitative Scientific Method"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 16: Statistical Research and Quantitative Scientific Method
 
 ## Overview

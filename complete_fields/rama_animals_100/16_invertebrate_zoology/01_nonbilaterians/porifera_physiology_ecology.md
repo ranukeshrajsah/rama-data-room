@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: digestive, respiratory, reproductive
 habitat: benthic, sessile
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/01_nonbilaterians/porifera_physiology_ecology.md
 ---
 
 Sponges are filter feeders whose physiology is built around water movement, phagocytosis, and the exploitation of dissolved and particulate food in the water column. This document covers feeding mechanics, metabolic physiology, reproduction, development, symbiosis, and the ecological roles of sponges.

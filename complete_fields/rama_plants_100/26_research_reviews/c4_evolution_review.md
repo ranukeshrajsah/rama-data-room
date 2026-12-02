@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/c4_evolution_review.md
 ---
 
 C4 photosynthesis is one of the most striking examples of convergent evolution in plants: the same complex suite of anatomical and biochemical innovations has evolved independently at least 60–65 times across roughly 20–25 lineages of eudicots and monocots, and possibly more if cryptic C4 is counted. This review synthesizes what is known about how, when, and why C4 photosynthesis evolved, where genuine disagreement remains, and what frontiers are opening as comparative genomics and physiology mature.

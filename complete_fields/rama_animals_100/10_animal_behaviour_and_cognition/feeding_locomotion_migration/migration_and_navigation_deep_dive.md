@@ -1,19 +1,20 @@
 ---
-title: Migration and Navigation: Mechanisms, Cognition, and Evolution
+title: "Migration and Navigation: Mechanisms, Cognition, and Evolution"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/feeding_locomotion_migration/migration_and_navigation_deep_dive.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 10_animal_behaviour_and_cognition
 subdomain: feeding_locomotion_migration
 topic: migration-navigation-deep-dive
 accepted_names: Metazoa
 taxonomic_rank: clade
-anatomical_system: nervous system; behaviour
-document_type: foundations
+anatomical_system: "nervous system; behaviour"
 biological_scale: organismal
-geographic_scope: global — migratory species worldwide
+geographic_scope: "global — migratory species worldwide"
 confidence: high
-last_reviewed: 2026-11-30
 evidence_type: review
-taxon_ids: NCBI; Movebank
+taxon_ids: "NCBI; Movebank"
 sources: see References section
 ---
 

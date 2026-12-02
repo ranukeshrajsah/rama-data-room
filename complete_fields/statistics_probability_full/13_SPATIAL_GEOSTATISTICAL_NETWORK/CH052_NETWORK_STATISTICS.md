@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [network statistics, random graph, ERGM, stochastic block model, degree distribution, centrality, community detection, latent space model, graphon, network dependence]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/13_SPATIAL_GEOSTATISTICAL_NETWORK/CH052_NETWORK_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Network Statistics — Random Graphs, ERGM, and Stochastic Block Models
 

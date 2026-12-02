@@ -1,3 +1,11 @@
+---
+title: 07 cuban missile crisis
+corpus_id: main
+corpus_path: main/01_important_events/07_cuban_missile_crisis.md
+document_type: document
+last_reviewed: 2026-11-30
+the_cuban_missile_crisis: THE THIRTEEN DAYS THAT CHANGED THE WORLD
+---
 ================================================================================
 THE CUBAN MISSILE CRISIS: THE THIRTEEN DAYS THAT CHANGED THE WORLD
 A Comprehensive Treatise on the Cold War's Closest Approach to Nuclear War

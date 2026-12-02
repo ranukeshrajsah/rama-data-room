@@ -1,3 +1,11 @@
+---
+title: "12. Margin Value Adjustment (MVA) and Capital Value Adjustment (KVA)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/12_margin_and_capital_value_adjustment.md
+document_type: document
+last_reviewed: 2026-11-30
+worked_example: "$1$bn uncleared book, average SIMM IM $30$mm, funding spread 150bp, average life 5Y:"
+---
 # 12. Margin Value Adjustment (MVA) and Capital Value Adjustment (KVA)
 
 ## 12.1 Introduction

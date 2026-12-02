@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [planning, STRIPS, partial-order planning, HTN, temporal planning, resource-constrained scheduling, probabilistic planning, PDDL, plan execution]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/03_CLASSICAL_SYMBOLIC_AI/CH014_PLANNING_SCHEDULING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Planning and Scheduling

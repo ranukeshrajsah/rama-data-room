@@ -1,3 +1,10 @@
+---
+title: Augustus
+corpus_id: figures
+corpus_path: figures/augustus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  AUGUSTUS, 63 BCE–14 CE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

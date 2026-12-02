@@ -1,3 +1,11 @@
+---
+title: 03 the diary of anne frank
+corpus_id: main
+corpus_path: main/02_autobiographies/03_the_diary_of_anne_frank.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE DIARY AND ITS CONTEXT
+---
 ================================================================================
 THE DIARY OF A YOUNG GIRL
 By Anne Frank

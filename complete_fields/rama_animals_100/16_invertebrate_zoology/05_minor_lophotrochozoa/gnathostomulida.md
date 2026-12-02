@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/gnathostomulida.md
 ---
 
 Gnathostomulids (jaw worms) are microscopic, unsegmented, acoelomate animals, typically 0.5–5 mm long, that live in marine sediments. They are among the smallest and least known animal phyla, discovered only in 1956, and are important members of the meiofauna.

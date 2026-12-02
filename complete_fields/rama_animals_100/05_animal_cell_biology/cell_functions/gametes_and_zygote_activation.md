@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/gametes_and_zygote_activation.md
 ---
 
 Sexual reproduction in animals depends on two specialized cell types — **gametes** (sperm and egg/oocyte) — that differ from all other animal cells in ploidy (haploid), differentiation (specialized for fertilization and early development), and fate (fusion produces a totipotent zygote). The production, maturation, and fusion of gametes is one of the most elaborately regulated processes in biology, involving meiosis, cytoplasmic reprogramming, species-specific recognition, and activation of the embryonic genome. This document covers gametogenesis, gamete structure and function, fertilization, and zygote activation.

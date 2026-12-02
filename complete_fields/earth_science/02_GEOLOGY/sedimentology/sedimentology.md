@@ -7,6 +7,10 @@ authoring_agent: AG-W3A
 date: 2026-11-24
 status: first_pass
 scope: Sedimentology, covering sediment properties, transport mechanisms, bedforms, sedimentary structures, depositional environments, facies analysis, sequence stratigraphy, sedimentary basins, basin analysis methods, economic sedimentology, and case studies including the Nile and Mississippi deltas, Grand Canyon, Bengal Fan, and the North Sea.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/sedimentology/sedimentology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Sedimentology — Sediment Properties, Transport, Facies, Basins, and Economic Applications

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [trustworthy AI, AI reliability, fairness, robustness, privacy, accountability, AI governance, safety]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/trustworthy_ai/CH123_TRUSTWORTHY_AI_RELIABILITY_FAIRNESS_ROBUSTNESS_PRIVACY_ACCOUNTABILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Trustworthy AI — Reliability, Fairness, Robustness, Privacy and Accountability

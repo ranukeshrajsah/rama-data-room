@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [rationality, agency, autonomy, adaptation, learning, perception, action, goals, utility, intelligent agent]
 evidence_labels: [ESTABLISHED, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/01_FOUNDATIONS_OF_AI/CH002_INTELLIGENCE_RATIONALITY_AGENCY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Intelligence, Rationality, Adaptation, Autonomy, and Agency

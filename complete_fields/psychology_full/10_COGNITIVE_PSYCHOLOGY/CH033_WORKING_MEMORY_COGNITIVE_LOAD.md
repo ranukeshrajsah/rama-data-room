@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-033
 keywords: [working-memory, cognitive-load, baddeley, working-memory-model, cognitive-load-theory, executive-function, short-term-memory, memory-systems]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/10_COGNITIVE_PSYCHOLOGY/CH033_WORKING_MEMORY_COGNITIVE_LOAD.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Working Memory and Cognitive Load

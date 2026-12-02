@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/phosphorus_acquisition_review.md
 ---
 
 Phosphorus (P) is the second most limiting nutrient for plant growth in terrestrial ecosystems, after nitrogen, and is essential for ATP synthesis, nucleic acid formation, membrane phospholipids, and many metabolic processes. Unlike nitrogen, phosphorus has no gaseous phase and cannot be fixed from the atmosphere; it must be acquired from soil, where it is often present in insoluble, unavailable forms. Plants have evolved a remarkable diversity of strategies to acquire phosphorus, from root architectural changes and mycorrhizal associations to the production of phosphatases and organic acid exudates. This review synthesizes the mechanisms of phosphorus acquisition, the role of phosphorus in plant ecology and evolution, and the adaptations that enable plants to survive phosphorus-limited environments.

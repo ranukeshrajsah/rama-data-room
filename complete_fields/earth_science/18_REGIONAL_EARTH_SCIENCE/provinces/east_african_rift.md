@@ -1,4 +1,4 @@
-```yaml
+---
 id: REG-EAST-AFRICAN-RIFT-001
 title: "The East African Rift System: Regional Earth Science Treatise"
 department: "18_REGIONAL_EARTH_SCIENCE / provinces"
@@ -7,7 +7,11 @@ authoring_agent: AG-W3T
 date: 2026-11-24
 status: first_pass
 evidence_notes: "Numbers reflect published values; where studies differ ranges are given. No fabricated citations."
-```
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/provinces/east_african_rift.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 
 # The East African Rift System
 

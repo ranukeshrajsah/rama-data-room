@@ -13,6 +13,10 @@ sources: ["Muller et al. XPBD 2016", "Macklin et al. XPBD 2016", "Stam — stabl
 evidence_class: experimentally_demonstrated
 related: [cg-009, cg-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/10_physics_based_animation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Physics-Based Animation and Simulation

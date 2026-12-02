@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/quantum_yield.md
 ---
 
 **Quantum yield** is the efficiency of photosynthesis — the number of CO₂ molecules fixed per photon absorbed. It is a measure of how efficiently light energy is converted to chemical energy. Maximum quantum yield is ~0.125 (8 photons per CO₂) for C3 plants; C4 plants have lower quantum yield but higher photosynthetic rates under hot conditions.

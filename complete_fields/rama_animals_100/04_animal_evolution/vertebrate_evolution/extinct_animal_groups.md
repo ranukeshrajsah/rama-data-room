@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/vertebrate_evolution/extinct_animal_groups.md
 ---
 
 Extinction is the permanent loss of a species, genus, or higher taxon. Throughout Earth's history, animals have gone extinct at a background rate — species are continually replaced by new species — and at five or more mass extinction events that eliminated large fractions of all life. Extinct animals are crucial for understanding evolution: they reveal transitional forms, document adaptive radiations and declines, and show how ecosystems have changed over deep time. This document reviews the major extinct animal groups, their biology, and their evolutionary significance.

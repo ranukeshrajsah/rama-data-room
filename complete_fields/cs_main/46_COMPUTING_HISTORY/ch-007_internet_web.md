@@ -13,6 +13,10 @@ sources: ["Abbate, 'Inventing the Internet' (1999)", "Leiner et al., 'A Brief Hi
 evidence_class: historically_documented
 related: [ch-004, ch-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-007_internet_web.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Internet and the World Wide Web: From ARPANET to the Web

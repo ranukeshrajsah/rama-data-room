@@ -1,3 +1,10 @@
+---
+title: 08 Evolutionary Developmental Biology
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 08 Evolutionary Developmental Biology
 
 Part VII — Evo-devo foundations, developmental genetics, phenotypic plasticity, morphology and body-plan evolution.

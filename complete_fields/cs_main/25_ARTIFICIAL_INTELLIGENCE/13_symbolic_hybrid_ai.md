@@ -16,6 +16,10 @@ sources:
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/25_ARTIFICIAL_INTELLIGENCE/13_symbolic_hybrid_ai.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Symbolic, Sub-Symbolic, and Hybrid AI Architectures

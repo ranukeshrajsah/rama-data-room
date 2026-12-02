@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/installments/PHYS-D21-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D21
+department: "V — Quantum and Fundamental Physics"
+domain_number: 21
+domain_title: Quantum Field Theory
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000 (treatise); ~8,500 this installment"
+actual_word_count: "~7,000 (this installment; wc -w verified at write time; cumulative updated in continuity record and 00_metadata.json)"
+completion_status: "IN PROGRESS — Installment 10 (of 12 planned)"
+academic_level: "Postgraduate / research monograph; assumes D16, D20, D11, D02, D03, D07 at statement level"
+prerequisite_knowledge: "Relativistic kinematics, single-particle QM, classical field theory, statistical mechanics, group theory at introductory level"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D22, PHYS-D23, PHYS-D24, PHYS-D26–D30, PHYS-D33, PHYS-D36, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D50"
+mathematical_requirements: "Covariant tensor/spinor notation, Green's functions, RG flow, CFT/bootstrap (survey), lattice methods (concept level)"
+experimental_requirements: "None assumed; comparisons reference Part 8 results"
+primary_sources: "Weinberg 1979; Coleman Aspects; Cardy; Di Francesco; Ginsparg; lattice QCD collaborations; 't Hooft instantons; Witten TQFT; Kitaev; Wen; PDG"
+secondary_sources: "Peskin–Schroeder; Weinberg QTF III; Zinn-Justin; Zuber 2021; Cardy; Di Francesco; Ginsparg; Wen QFT many-body; Kragh; Schweber; reviews"
+known_limitations: "Installments 11–12 pending; Parts 12–15 incomplete; frontier topics are survey-level → D47/D46"
+next_installment: "PHYS-D21-Inst-11.md (Part 12 Open Problems §§12.1–12.11 + Part 13 Reference & Technical Archive §§13.1–13.10 + Part 14 Critical Synthesis)"
+---
 # PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY
 
 ```

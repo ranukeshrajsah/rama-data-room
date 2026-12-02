@@ -1,3 +1,11 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — ERRATA 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/installments/PHYS-D17-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-25
+document_id: PHYS-D17
+---
 # PHYS-D17 GENERAL RELATIVITY — ERRATA 01
 
 ```

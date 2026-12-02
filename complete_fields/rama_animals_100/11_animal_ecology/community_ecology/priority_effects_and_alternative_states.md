@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Fukami 2010; Connell & Slatyer 1977; Beisner et al. 2003; Petraitis & Latham 1999
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/priority_effects_and_alternative_states.md
+document_type: document
 ---
 
 Priority effects occur when the order in which species arrive influences community composition. Early arrivals can modify conditions — resources, habitat structure, species interactions — favouring themselves or other early species, making it difficult for later arrivals to establish. Alternative stable states are different community configurations that can persist under identical environmental conditions, depending on history. This document examines priority effects and alternative stable states.

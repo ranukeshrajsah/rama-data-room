@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Mobley & Kain 1965; Barnes & Hughes 1999; Halpern et al. 2008; Mora & Sale 2011
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/marine_ecosystems_oceans_coasts.md
+document_type: document
 ---
 
 Marine ecosystems cover ~71% of Earth's surface — oceans, seas, and coastal habitats. Marine environments range from shallow coastal waters to deep-sea trenches — supporting diverse animal communities and providing critical ecosystem services. This document examines marine ecosystems and their animal ecology.

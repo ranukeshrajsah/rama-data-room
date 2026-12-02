@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [rocky exoplanets, terrestrial planets, Earth analogs, super-Earths, TRAPPIST-1, Kepler-186f, Proxima b, habitability]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/rocky_exoplanets.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Rocky Exoplanets — Terrestrial Worlds Beyond the Solar System

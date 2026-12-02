@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/seeds/endosperm.md
 ---
 
 **Endosperm** is the nutritive tissue that develops from the fusion of the male and female polar nuclei after fertilization (the **primary endosperm nucleus** or PEN). It nourishes the developing embryo and seedling and is a defining feature of angiosperm seeds.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/typification_and_type_specimens.md
 ---
 
 **Typification** is the procedure by which the application of a botanical name is fixed to a physical specimen or, exceptionally, an illustration or description. The **type specimen** is the single specimen (or, historically, illustration) designated or implied as the reference point for a name; it anchors the name to a concrete organism, not to an author's shifting concept. This document explains the types of types, the rules for their designation and selection, and how typification resolves misidentification; see `valid_publication_and_legitimacy.md`, `synonyms_and_basionyms.md`, `herbarium_comparison_methods.md`, and `identification_uncertainty.md`.

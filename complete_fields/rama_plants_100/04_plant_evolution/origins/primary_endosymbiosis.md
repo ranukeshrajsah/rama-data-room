@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/origins/primary_endosymbiosis.md
 ---
 
 Primary endosymbiosis is the single evolutionary event — estimated at roughly 1.5–1.1 billion years ago — in which a eukaryotic cell acquired a cyanobacterium that became the ancestor of all plastids in Archaeplastida (glaucophytes, red algae, green algae, and their land plant descendants). This document explains the mechanism of that acquisition and the evidence for it; see `origins_of_photosynthetic_eukaryotes.md` for the broader context and `plastid_genome_evolution.md` for subsequent changes.

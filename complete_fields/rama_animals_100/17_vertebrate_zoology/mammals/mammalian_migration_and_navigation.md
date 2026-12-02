@@ -10,6 +10,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/mammalian_migration_and_navigation.md
 ---
 
 Many mammals undertake extraordinary migrations spanning thousands of kilometers, navigating by a combination of innate programs, learned landmarks, celestial cues, magnetic fields, and olfactory cues. This document reviews mammalian migration, navigation, and homing behavior.

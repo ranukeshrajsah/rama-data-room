@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [microalgae, phytoplankton, diatoms, dinoflagellates, green algae, cryptophytes, euglenoids, haptophytes, cyanobacteria, harmful algal blooms, HABs, photosynthesis, primary production, marine ecology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/08_MICROALGAL_BIOLOGY/CH045_microalgal_biology_diversity_photosynthesis_and_harmful_algal_blooms.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microalgal Biology: Diversity, Photosynthesis, and Harmful Algal Blooms

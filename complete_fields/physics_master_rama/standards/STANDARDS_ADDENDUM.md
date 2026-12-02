@@ -1,3 +1,10 @@
+---
+title: "STANDARDS ADDENDUM — Part II mechanisms (ratified 2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/standards/STANDARDS_ADDENDUM.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # STANDARDS ADDENDUM — Part II mechanisms (ratified 2026-11-24)
 
 These four mechanisms augment MASTER_DIRECTIVE.md and BLUEPRINT.md. They are binding on all treatise work.

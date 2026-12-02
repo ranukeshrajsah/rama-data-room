@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/mitochondria_in_plants.md
 ---
 
 **Mitochondria** are double-membrane-bound organelles descended from an ancient alphaproteobacterial endosymbiont. In plant cells they carry out oxidative phosphorylation, the tricarboxylic acid (TCA) cycle, parts of amino-acid and lipid metabolism, and serve as integration hubs for cellular energy status, redox state, and programmed cell death. Plant mitochondria differ from animal mitochondria in several respects: they import metabolites through specialized carrier families, participate in photorespiration and C4/CAM carbon metabolism, and possess alternative respiratory pathways absent from animals.

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D15 MODERN AND QUANTUM OPTICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified real works; DOIs/ISBNs included where stable. Volume/page numbers given only where certain; entries flagged `[verify]` need a metadata check before Part 15."
+---
 # PHYS-D15 MODERN AND QUANTUM OPTICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified real works; DOIs/ISBNs included where stable. Volume/page numbers given only where certain; entries flagged `[verify]` need a metadata check before Part 15.

@@ -1,3 +1,10 @@
+---
+title: Joseph priestley
+corpus_id: figures
+corpus_path: figures/joseph_priestley.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                JOSEPH PRIESTLEY, 1733–1804
      A COMPREHENSIVE BIOGRAPHY OF THE CHEMIST WHO

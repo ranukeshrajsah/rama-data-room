@@ -14,6 +14,10 @@ sources: [Barfoot State Estimation for Robotics, Thrun Probabilistic Robotics, M
 evidence_class: widely_accepted_practice
 related: [rob-05, rob-07, rob-08]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/11_sensor_fusion.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Sensor Fusion and State Estimation for Robotics

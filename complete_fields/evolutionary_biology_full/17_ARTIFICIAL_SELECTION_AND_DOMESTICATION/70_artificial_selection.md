@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-dom
 keywords: [artificial selection, breeding, breeder's equation, quantitative genetics, domestication syndrome, genomic selection, inbreeding]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/17_ARTIFICIAL_SELECTION_AND_DOMESTICATION/70_artificial_selection.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Artificial Selection: Principles, Methods, and Limits

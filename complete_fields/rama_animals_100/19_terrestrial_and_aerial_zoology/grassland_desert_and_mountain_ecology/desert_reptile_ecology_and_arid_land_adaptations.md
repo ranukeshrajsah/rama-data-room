@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/desert_reptile_ecology_and_arid_land_adaptations.md
 ---
 
 Desert reptiles—lizards, snakes, turtles, and other reptiles that live in desert ecosystems—are among the most specialized and interesting animals on Earth. Deserts are harsh environments characterized by extreme temperatures, low precipitation, and limited food and water, and the reptiles that live there have evolved remarkable adaptations to survive. This document describes desert reptile ecology, their adaptations, and the conservation challenges they face.

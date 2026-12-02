@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Ollerton et al. 2011; Kearns et al. 1998; Fenster et al. 2004; Ashworth et al. 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/pollination_ecology.md
+document_type: document
 ---
 
 Pollination is the transfer of pollen from male to female plant parts — essential for plant reproduction. Animals — bees, butterflies, birds, bats, flies, beetles — pollinate ~80% of flowering plants. Pollination is a mutualism — plants provide rewards (nectar, pollen), animals provide pollen transfer. This document examines pollination ecology in depth.

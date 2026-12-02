@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Mebs 2002; Fry et al. 2005; Casewell et al. 2013; Gopalakrishnakone 2007
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/venom_and_poison_adaptations.md
+document_type: document
 ---
 
 Venomous and poisonous animals have evolved toxins as weapons, defences, or tools for prey capture. **Venomous** animals actively deliver toxins through specialized structures (fangs, stingers, spines); **poisonous** animals produce or sequester toxins that harm on contact or ingestion. This distinction is important and often confused. This document covers the diversity of venom and poison systems, their chemical composition, delivery mechanisms, and evolutionary origins.

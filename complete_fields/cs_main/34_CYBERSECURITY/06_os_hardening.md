@@ -13,6 +13,10 @@ sources: ["CIS Benchmarks", "NIST SP 800-123 guide to general server security", 
 evidence_class: widely_accepted_practice
 related: [cs-001, cs-011, cs-012]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/06_os_hardening.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Operating System Security and Hardening

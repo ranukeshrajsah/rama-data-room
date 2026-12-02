@@ -1,3 +1,14 @@
+---
+title: "PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY — ERRATA 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/installments/PHYS-D21-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D21
+errata_number: 01
+date: 2026-11-24
+trigger: Independent audit per standards/AUDIT_PROMPT.md
+---
 # PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY — ERRATA 01
 
 ```

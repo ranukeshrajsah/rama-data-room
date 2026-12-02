@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/inheritance/non_mendelian_inheritance.md
 ---
 
 Non-Mendelian inheritance describes all patterns of trait transmission that deviate from the laws of segregation and independent assortment because the hereditary material responsible does not reside on nuclear chromosomes or does not behave like a standard autosomal locus. In plants the major categories are **cytoplasmic (organelle) inheritance**, **maternal/paternal effects**, **sex-linked inheritance** on heteromorphic sex chromosomes, **paramutation**, and **genomic imprinting**. Non-Mendelian modes are common in plants — plastid and mitochondrial genomes are transmitted in every angiosperm — and recognizing them is essential for interpreting crosses, breeding pedigrees, and evolutionary patterns (Griffiths et al., *Introduction to Genetic Analysis*; Birky, *Non-Mendelian Inheritance*).

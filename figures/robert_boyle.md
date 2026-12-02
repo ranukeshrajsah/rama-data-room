@@ -1,3 +1,10 @@
+---
+title: Robert boyle
+corpus_id: figures
+corpus_path: figures/robert_boyle.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ROBERT BOYLE, 1627–1691
      A COMPREHENSIVE BIOGRAPHY OF THE FOUNDING FATHER

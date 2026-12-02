@@ -1,3 +1,10 @@
+---
+title: PHYS-D32-stellar-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D32-stellar-physics
 
 PHYS-D32-stellar-physics — part of the Rama platform.

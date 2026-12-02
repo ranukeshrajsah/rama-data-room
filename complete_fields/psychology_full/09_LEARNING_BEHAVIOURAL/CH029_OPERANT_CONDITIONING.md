@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-029
 keywords: [operant-conditioning, reinforcement, punishment, schedules-of-reinforcement, skinner, shaping, behaviorism, learning-theory]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/09_LEARNING_BEHAVIOURAL/CH029_OPERANT_CONDITIONING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Operant Conditioning

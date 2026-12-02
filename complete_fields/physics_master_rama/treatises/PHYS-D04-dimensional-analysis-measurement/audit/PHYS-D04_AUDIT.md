@@ -1,3 +1,12 @@
+---
+title: "PHYS-D04 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D04-dimensional-analysis-measurement/audit/PHYS-D04_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+auditor_role: "independent reviewer per `standards/AUDIT_PROMPT.md` (S4). The auditor did not write the installments; findings are based on direct reading of all eight installments, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `00_metadata.json`, and recomputation of every worked example whose numbers could be checked by hand or by script."
+date: "2026-11-24 · **Research cutoff:** 2026-11-24 · **Scope:** treatise prose complete (Parts 1–15 across Inst-01–08; 51,398 words vs 60,000 target)."
+---
 # PHYS-D04 — INDEPENDENT SCIENTIFIC AUDIT
 
 **Auditor role:** independent reviewer per `standards/AUDIT_PROMPT.md` (S4). The auditor did not write the installments; findings are based on direct reading of all eight installments, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `00_metadata.json`, and recomputation of every worked example whose numbers could be checked by hand or by script.

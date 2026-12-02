@@ -1,3 +1,10 @@
+---
+title: "13_STELLAR_ASTROPHYSICS — Department Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/13_STELLAR_ASTROPHYSICS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 13_STELLAR_ASTROPHYSICS — Department Index
 
 Stellar astrophysics: the structure, evolution, and fate of stars, from

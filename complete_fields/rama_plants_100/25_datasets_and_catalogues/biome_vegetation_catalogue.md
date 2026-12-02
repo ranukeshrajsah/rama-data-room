@@ -9,6 +9,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Whittaker biome classification; Olson et al. 2001; Holdridge life zones; UNEP-WCMC
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/biome_vegetation_catalogue.md
 ---
 
 # Biome and Vegetation Catalogue

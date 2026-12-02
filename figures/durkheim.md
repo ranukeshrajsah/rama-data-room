@@ -1,3 +1,10 @@
+---
+title: Durkheim
+corpus_id: figures
+corpus_path: figures/durkheim.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                             ÉMILE DURKHEIM
        A Comprehensive Biographical and Intellectual Study

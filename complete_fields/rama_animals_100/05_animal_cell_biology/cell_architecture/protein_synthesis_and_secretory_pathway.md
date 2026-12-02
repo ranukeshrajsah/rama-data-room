@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_architecture/protein_synthesis_and_secretory_pathway.md
 ---
 
 **Protein synthesis** is the process by which cells translate mRNA into protein — the central mechanism of gene expression. This document covers the machinery of protein synthesis (ribosomes, tRNA, translation factors), the secretory pathway that delivers proteins to their destinations, and how these processes are regulated and coordinated with cellular physiology.

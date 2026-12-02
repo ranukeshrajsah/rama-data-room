@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/afromontane_forests.md
 ---
 
 **Afromontane forests** are montane forests of tropical and subtropical Africa, occurring on mountains from Ethiopia to South Africa. They are isolated "sky islands" of forest in a sea of savanna, harboring high plant diversity and endemism — remnants of once-widespread African montane forests that contracted during arid periods.

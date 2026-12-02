@@ -1,3 +1,12 @@
+---
+title: "PHYS-D41 — ERRATA-01 (dated correction notes)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D41-experimental-physics/installments/PHYS-D41-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Authority:** `audit/PHYS-D41_AUDIT.md` §E findings register and §F recommended corrections (ERRATA items 1–9; findings E-1–E-12)."
+protocol: "per `standards/STANDARDS_ADDENDUM.md` S4, corrections to audited content are applied as dated correction notes — **no installment prose has been silently rewritten**. Each item below gives: original claim + location → correct value with derivation/verification → evidence level → affected file(s). Items marked \"PROSE UNCHANGED\" mean the correct value is recorded here and in metadata; the installment text stands as audited and should be cleaned at the next authorized revision pass."
+---
 # PHYS-D41 — ERRATA-01 (dated correction notes)
 
 **Date:** 2026-11-24 · **Authority:** `audit/PHYS-D41_AUDIT.md` §E findings register and §F recommended corrections (ERRATA items 1–9; findings E-1–E-12).

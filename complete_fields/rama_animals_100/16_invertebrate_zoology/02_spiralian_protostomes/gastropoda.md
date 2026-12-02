@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, digestive, nervous, skeletal, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/gastropoda.md
 ---
 
 Gastropoda is the largest class of mollusks, containing roughly 65,000 described species of snails and slugs. Gastropods have colonized every habitat on Earth—marine, freshwater, terrestrial, and even parasitic forms—and include herbivores, predators, scavengers, and parasites.

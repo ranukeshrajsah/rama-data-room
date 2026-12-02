@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/simple_vs_compound_leaves.md
 ---
 
 A **simple leaf** has a single undivided blade (lamina) attached to the stem by a petiole, though the margin may be lobed or serrated. A **compound leaf** has a blade divided into separate leaflets — each leaflet resembling a small leaf but arising from a common petiole (the rachis in pinnate leaves, or the petiole in palmate leaves). The distinction is morphological, not genetic: a compound leaf is a single leaf with multiple leaflets, while leaflets on separate petioles are separate leaves. This distinction is fundamental in plant identification and has developmental, functional, and evolutionary implications.

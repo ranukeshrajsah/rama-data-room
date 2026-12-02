@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/population_evolutionary_genetics/speciation_and_gene_flow.md
 ---
 
 # Speciation, Gene Flow, and Reproductive Isolation in Animals

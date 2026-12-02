@@ -1,3 +1,10 @@
+---
+title: "05 — Operational Risk: Loss Distribution, LDA, and AMA"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/05_Operational_Risk_LDA_AMA.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05 — Operational Risk: Loss Distribution, LDA, and AMA
 
 ## 5.1 Definition and Scope

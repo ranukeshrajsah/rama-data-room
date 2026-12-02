@@ -10,6 +10,7 @@ geographic_scope: global — all forest ecosystems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/forest_health_and_biosecurity.md
 ---
 
 **Forest health and biosecurity** is the science and practice of protecting forests from pests, diseases, invasive species, and other threats that compromise forest health and productivity. Forest health is a critical component of sustainable forest management — healthy forests provide ecosystem services, support biodiversity, and produce timber and non-timber products. Biosecurity measures are essential to prevent the introduction and spread of harmful organisms.

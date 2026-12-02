@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/ethiopian_highlands_flora.md
 ---
 
 **The Ethiopian Highlands flora** comprises the vascular plants of the Ethiopian Plateau — a vast, elevated region averaging 1,500–2,500 m across northern and central Ethiopia and parts of Eritrea and South Sudan — including the **Afromontane** forests and grasslands, **Afroalpine** vegetation above ~3,500 m, and the **shea-butter and acacia woodlands** of the lower plateaux. It is one of Africa's most species-rich and botanically distinctive regions, with a flora influenced by both African and Arabian affinities and shaped by a long history of human land use.

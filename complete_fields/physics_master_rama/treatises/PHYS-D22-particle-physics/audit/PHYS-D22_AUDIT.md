@@ -1,3 +1,13 @@
+---
+title: "PHYS-D22 PARTICLE PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/audit/PHYS-D22_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md`"
+scope: "all 11 installments (71,476 words actual), plan/ artifacts, 00_metadata.json."
+method: "every installment read in full; all worked-example arithmetic re-derived with unit checks; all §-numbering checked against `plan/TOC_AND_ALLOCATION.md`; all cited [D22-Bnn] keys checked against `plan/BIBLIOGRAPHY.md` (entries B1–B65, contiguous); Tier-5 gap-fill entries (B59–B65) cross-checked against `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`."
+---
 # PHYS-D22 PARTICLE PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md`

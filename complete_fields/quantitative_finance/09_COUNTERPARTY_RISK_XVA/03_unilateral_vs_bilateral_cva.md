@@ -1,3 +1,11 @@
+---
+title: "03. Unilateral vs. Bilateral CVA: Default Ordering and the First-to-Default Problem"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/03_unilateral_vs_bilateral_cva.md
+document_type: document
+last_reviewed: 2026-11-30
+subtlety: "after our default, the counterparty becomes a creditor of our estate. If $V>0$ (they owe us), they still owe our estate in full — we recover $V$ through the estate. If $V<0$ (we owe them), they have a claim of $|V|$ on our estate and recover $R_B |V|$ — we save $\\mathrm{LGD}_B |V|$. This is exactly the DVA term."
+---
 # 03. Unilateral vs. Bilateral CVA: Default Ordering and the First-to-Default Problem
 
 ## 3.1 Introduction

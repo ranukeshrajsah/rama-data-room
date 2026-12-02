@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [antibiotics, molecular microbiology, DNA, genetic code, recombinant DNA, archaea, Woese, PCR, metagenomics, genomics, systems biology, microbiome]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/CH006_molecular_genomic_and_systems_era.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Molecular, Genomic, and Systems Era of Microbiology

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/pigments/betalains.md
 ---
 
 **Betalains** are nitrogen-containing pigments that provide red, purple, and yellow colors in the order **Caryophyllales** — beets, amaranth, cacti, bougainvillea, and many others. They are structurally distinct from anthocyanins (which they replace in Caryophyllales) and are synthesized from tyrosine via a unique pathway. Betalains serve functions in pollinator attraction, UV protection, and defense.

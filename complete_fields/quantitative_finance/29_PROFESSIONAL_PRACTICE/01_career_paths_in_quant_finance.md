@@ -1,3 +1,12 @@
+---
+title: "01 — Career Paths in Quantitative Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/01_career_paths_in_quant_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+pros: "exposure to cutting-edge research, client interaction, structured career path, good work-life balance."
+cons: "less upside than buy-side, less autonomy, more politics."
+---
 # 01 — Career Paths in Quantitative Finance
 
 ## 1.1 The Quant Finance Landscape

@@ -1,3 +1,10 @@
+---
+title: Sitting bull
+corpus_id: figures
+corpus_path: figures/sitting_bull.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                           SITTING BULL
             A Comprehensive Biographical Study of Tatanka Iyotake

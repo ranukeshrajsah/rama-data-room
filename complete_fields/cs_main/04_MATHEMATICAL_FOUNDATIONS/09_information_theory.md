@@ -14,6 +14,10 @@ abstract: "Information theory essentials: entropy, mutual information, channel c
 keywords: [information theory, entropy, mutual information, channel capacity, coding theory, compression, machine learning]
 sources: [Cover & Thomas "Elements of Information Theory", Shannon 1948, MacKay "Information Theory, Inference, and Learning Algorithms"]
 related: [mf-coding-theory, mf-probability-theory, mf-machine-learning]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/09_information_theory.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Information Theory: Shannon Entropy and Coding

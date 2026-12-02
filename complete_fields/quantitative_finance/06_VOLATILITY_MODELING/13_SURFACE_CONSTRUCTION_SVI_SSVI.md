@@ -1,3 +1,12 @@
+---
+title: "Volatility Surface Construction: SVI, SSVI, and No-Arbitrage Constraints"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/13_SURFACE_CONSTRUCTION_SVI_SSVI.md
+document_type: document
+last_reviewed: 2026-11-30
+asymptotic_behavior: "as $|k| \\to \\infty$,"
+atm_point: "at $k = m$ (which is not necessarily $k=0$), $w(m) = a + b\\sigma_{SVI}$. The actual ATM total variance $w(0)$ must be computed from the formula."
+---
 # Volatility Surface Construction: SVI, SSVI, and No-Arbitrage Constraints
 
 ## 1. Introduction

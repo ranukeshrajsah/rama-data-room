@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/lythraceae.md
 ---
 
 **Lythraceae** (the loosestrife family) is a family of roughly **600–700 species** in ~30–35 genera (POWO estimates; counts vary). Members are predominantly **herbs or shrubs**, often with **opposite or whorled leaves**, **actinomorphic flowers** with **4–6 sepals and petals** (often in two whorls), **superior or inferior ovaries**, and **capsule fruits**. The family includes *Lagerstroemia* (crape myrtles), *Lythrum* (loosestrifes), *Punica* (pomegranates), and *Rotala*.

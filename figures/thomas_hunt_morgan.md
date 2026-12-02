@@ -1,3 +1,10 @@
+---
+title: Thomas hunt morgan
+corpus_id: figures
+corpus_path: figures/thomas_hunt_morgan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
         THOMAS HUNT MORGAN, 1866–1945 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND ENDURING

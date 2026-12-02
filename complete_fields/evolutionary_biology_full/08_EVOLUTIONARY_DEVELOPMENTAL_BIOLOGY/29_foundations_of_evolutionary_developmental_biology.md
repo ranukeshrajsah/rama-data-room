@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-evodevo
 keywords: [evo-devo, developmental biology, embryology, gene regulatory networks, Hox, body plans]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/08_EVOLUTIONARY_DEVELOPMENTAL_BIOLOGY/29_foundations_of_evolutionary_developmental_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Foundations of Evolutionary Developmental Biology

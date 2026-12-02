@@ -1,3 +1,10 @@
+---
+title: "18 — Sustainable and ESG Investing in Portfolio Construction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/17_ESG_Sustainable_Investing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18 — Sustainable and ESG Investing in Portfolio Construction
 
 ## 18.1 The ESG Framework

@@ -5,6 +5,10 @@ department: "21_CASE_STUDIES"
 authoring_agent: "AG-21"
 date: 2026-11-24
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/21_CASE_STUDIES/geological_events/case_studies_earth_history.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geological Events — Case Studies of Major Earth History Events

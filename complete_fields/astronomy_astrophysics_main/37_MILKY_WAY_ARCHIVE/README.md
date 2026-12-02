@@ -1,3 +1,10 @@
+---
+title: "37_MILKY_WAY_ARCHIVE — Directory Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/37_MILKY_WAY_ARCHIVE/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 37_MILKY_WAY_ARCHIVE — Directory Index
 
 Research dossier archive on the Milky Way galaxy: morphology, structure,

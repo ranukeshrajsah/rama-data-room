@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-039
 keywords: [memory-enhancement, mnemonics, memory-strategies, cognitive-training, memory-improvement, learning-techniques, memory-aids]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/11_MEMORY_FORGETTING/CH039_MEMORY_ENHANCEMENT_MNEMONICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Memory Enhancement and Mnemonics

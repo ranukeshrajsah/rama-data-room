@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/phylogenetics_and_cladistics/phylogenetics.md
 ---
 
 Phylogenetics is the branch of systematics concerned with reconstructing evolutionary relationships among species. A phylogeny — commonly represented as a branching tree — hypothesizes which lineages share common ancestors and in what order they diverged. Phylogenies are the foundation of modern classification: they determine which groups are recognized as clades, which names are valid, and which traits are homologous. This document explains the principles, methods, and applications of phylogenetic inference.

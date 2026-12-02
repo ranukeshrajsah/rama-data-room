@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Cook-Levin, NP-completeness, SAT, polynomial reduction]
 sources: [Cook 1971, Levin 1973, Sipser "Introduction to the Theory of Computation"]
 related: [eq-hierarchy-theorems, eq-big-o-definition, eq-master-theorem, eq-pcp-theorem]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_cook_levin_theorem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Cook–Levin Theorem

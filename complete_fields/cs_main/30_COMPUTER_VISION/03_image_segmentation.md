@@ -14,6 +14,10 @@ sources: [Szeliski Computer Vision, Ronneberger et al. 2015 U-Net, He et al. 201
 evidence_class: widely_accepted_practice
 related: [cv-02, cv-04, cv-12]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/03_image_segmentation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Image Segmentation: From Thresholding to Deep Learning

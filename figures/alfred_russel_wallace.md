@@ -1,3 +1,10 @@
+---
+title: Alfred russel wallace
+corpus_id: figures
+corpus_path: figures/alfred_russel_wallace.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    ALFRED RUSSEL WALLACE
         A Comprehensive Scientific Biography

@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/acanthocephala.md
 ---
 
 Acanthocephalans (thorny-headed worms) are parasitic, unsegmented, pseudocoelomate animals that live in the intestines of vertebrates. They are among the most specialized parasites of animals, with a complex life cycle involving an arthropod intermediate host and a vertebrate definitive host. Their name derives from the spiny, retractable proboscis used to attach to the host's intestinal wall.

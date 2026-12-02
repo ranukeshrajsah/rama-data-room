@@ -1,3 +1,11 @@
+---
+title: Agent Batch History Log
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/42_PROGRESS_REGISTRY/AGENT_BATCH_HISTORY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Append-only log of content batches; each entry records scope, files, word deltas, and outcomes."
+---
 # Agent Batch History Log
 
 **RQFI — Progress Registry**

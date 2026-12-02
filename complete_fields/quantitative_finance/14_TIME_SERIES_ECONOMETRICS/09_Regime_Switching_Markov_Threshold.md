@@ -1,3 +1,10 @@
+---
+title: "09. Regime Switching: Markov, Threshold, and Smooth Transition Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/09_Regime_Switching_Markov_Threshold.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09. Regime Switching: Markov, Threshold, and Smooth Transition Models
 
 ## 9.1 Motivation: Financial Series Are Not Single-Regime

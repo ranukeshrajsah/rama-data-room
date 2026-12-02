@@ -1,3 +1,11 @@
+---
+title: "PHYS-D06 THERMODYNAMICS — REAUDIT (post-errata disposition)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/audit/PHYS-D06_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Protocol:** standards/AUDIT_PROMPT.md closure pass · **Prior audit:** `audit/PHYS-D06_AUDIT.md` · **Errata:** `installments/PHYS-D06-ERRATA-01.md`"
+---
 # PHYS-D06 THERMODYNAMICS — REAUDIT (post-errata disposition)
 
 **Date:** 2026-11-24 · **Protocol:** standards/AUDIT_PROMPT.md closure pass · **Prior audit:** `audit/PHYS-D06_AUDIT.md` · **Errata:** `installments/PHYS-D06-ERRATA-01.md`

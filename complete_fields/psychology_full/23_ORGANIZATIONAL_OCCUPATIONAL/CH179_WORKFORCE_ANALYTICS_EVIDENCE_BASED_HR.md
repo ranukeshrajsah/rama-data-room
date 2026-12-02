@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-179
 keywords: [workforce-analytics, human-resource-management, personnel-selection, performance-management, analytics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH179_WORKFORCE_ANALYTICS_EVIDENCE_BASED_HR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Workforce Analytics and Evidence-Based Human Resource Practice

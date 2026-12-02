@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Lipps et al. 1999; Ullstrup 1972
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/maize_northern_leaf_blight.md
 ---
 
 **Northern leaf blight** (NLB) of maize (*Zea mays*) is caused by the ascomycete *Exserohilum turcicum* (Leonard & Suggs) K.J. Leonard & E.G. Suggs. It is one of the most important foliar diseases of maize worldwide, causing yield losses through reduced photosynthetic area and premature senescence.

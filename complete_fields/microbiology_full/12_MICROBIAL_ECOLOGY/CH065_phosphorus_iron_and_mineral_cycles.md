@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [phosphorus cycle, iron cycle, mineral weathering, trace elements, manganese, calcium, silicon, microbial solubilization, biogeochemistry, planetary processes]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/12_MICROBIAL_ECOLOGY/CH065_phosphorus_iron_and_mineral_cycles.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Phosphorus, Iron, and Other Elemental Cycles: Mineral Weathering and Planetary Processes

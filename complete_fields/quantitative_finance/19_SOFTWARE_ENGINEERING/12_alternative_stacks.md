@@ -1,3 +1,10 @@
+---
+title: "19.12 — Alternative Stacks: Rust, kdb+/q, and Analytical Databases for Quant"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/12_alternative_stacks.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.12 — Alternative Stacks: Rust, kdb+/q, and Analytical Databases for Quant
 
 ## 1. Why Look Beyond Python and C++

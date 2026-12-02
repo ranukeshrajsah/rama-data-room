@@ -1,3 +1,13 @@
+---
+title: "PHYS-D25 — RE-AUDIT (post-errata verification)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D25-foundations-quantum/audit/PHYS-D25_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Auditor:** independent re-audit pass per `standards/AUDIT_PROMPT.md` (auditor did not write installments, errata, or the expansion installment)"
+scope: "disposition of `installments/PHYS-D25-ERRATA-01.md` (E1–E12) and `installments/PHYS-D25-Inst-12-PART13-EXPANSION.md` (E9); re-verification of all 5 MAJOR items; spot-check of moderates and Tier-6 bibliography additions."
+method: "independent recomputation (Python float64) of every corrected worked example; section-level read of all affected passages; key-census of Part-13 expansion against `plan/BIBLIOGRAPHY.md`; external spot-check of B112–B146 entries against journal records."
+---
 # PHYS-D25 — RE-AUDIT (post-errata verification)
 
 **Date:** 2026-11-24 · **Auditor:** independent re-audit pass per `standards/AUDIT_PROMPT.md` (auditor did not write installments, errata, or the expansion installment)

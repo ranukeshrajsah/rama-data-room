@@ -1,3 +1,10 @@
+---
+title: Alexander graham bell
+corpus_id: figures
+corpus_path: figures/alexander_graham_bell.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    ALEXANDER GRAHAM BELL
                     A Comprehensive Biography

@@ -1,3 +1,10 @@
+---
+title: Thorstein Veblen
+corpus_id: figures
+corpus_path: figures/thorstein_veblen.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Thorstein Veblen
 
 ## Life and Formation

@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/apocynaceae.md
 ---
 
 **Apocynaceae** (the dogbane family; including former Asclepiadaceae) is a large cosmopolitan family with roughly **5,000–5,500 species** in ~400–420 genera (POWO estimates). Members are predominantly woody plants (trees, shrubs, lianas) and herbs characterized by **milky latex**, **opposite or whorled leaves**, **5-merous flowers** with a **fused corolla**, and often **pollinia** (pollen masses) in the subfamily Asclepiadoideae. The family includes many important medicinal plants, ornamental plants, and notorious toxic species.

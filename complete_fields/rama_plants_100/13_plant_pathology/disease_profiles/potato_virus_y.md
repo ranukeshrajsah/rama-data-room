@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Gray et al. 2016; Valkonen 2007
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/potato_virus_y.md
 ---
 
 **Potato virus Y** (PVY) is the most economically important virus of potato (*Solanum tuberosum` L.) worldwide. It causes mosaic, necrosis, and yield loss; the **PVY^N** strain causes potato stem necrosis (a severe disease of tobacco and potato) and **PVY^O` causes ordinary mosaic. It is transmitted by aphid vectors in a non-persistent manner.

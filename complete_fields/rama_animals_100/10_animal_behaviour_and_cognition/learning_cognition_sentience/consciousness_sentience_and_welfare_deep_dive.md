@@ -1,17 +1,18 @@
 ---
-title: Consciousness, Sentience, and Animal Welfare: A Scientific Assessment
+title: "Consciousness, Sentience, and Animal Welfare: A Scientific Assessment"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/learning_cognition_sentience/consciousness_sentience_and_welfare_deep_dive.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 10_animal_behaviour_and_cognition
 subdomain: learning_cognition_sentience
 topic: consciousness-sentience-welfare
 accepted_names: Metazoa
 taxonomic_rank: clade
-anatomical_system: nervous system; behaviour
-document_type: review
+anatomical_system: "nervous system; behaviour"
 biological_scale: organismal
-geographic_scope: global — all animal lineages
+geographic_scope: "global — all animal lineages"
 confidence: high
-last_reviewed: 2026-11-30
 evidence_type: mixed
 taxon_ids: NCBI
 sources: see References section

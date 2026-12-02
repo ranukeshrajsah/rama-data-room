@@ -1,3 +1,10 @@
+---
+title: "Instrumentation Archive — Spectrometers and Chromatographs (Part 2)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/10_INSTRUMENTATION/instruments_spectrometers_chromatographs.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Instrumentation Archive — Spectrometers and Chromatographs (Part 2)
 - Archive ID: INST-
 - Authoring agent: Z

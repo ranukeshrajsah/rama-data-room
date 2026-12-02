@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [rank-nullity, linear algebra, kernel, image, dimension]
 sources: [Axler "Linear Algebra Done Right", Strang "Introduction to Linear Algebra", Horn & Johnson "Matrix Analysis"]
 related: [eq-lagrange-theorem-group, mf-linear-algebra]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_rank_nullity.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Rank–Nullity Theorem

@@ -1,3 +1,10 @@
+---
+title: "23 — Minimum Tracking Error and Benchmark-Relative Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/23_Minimum_Tracking_Error.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23 — Minimum Tracking Error and Benchmark-Relative Management
 
 ## 23.1 Tracking Error

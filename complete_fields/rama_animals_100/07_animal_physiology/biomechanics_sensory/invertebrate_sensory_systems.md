@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/invertebrate_sensory_systems.md
 ---
 
 **Invertebrate sensory systems** are remarkably diverse — from simple photoreceptors in flatworms to compound eyes in insects, chemoreceptors in mollusks, and mechanoreceptors in arthropods. This document covers sensory modalities, receptor types, and sensory physiology across invertebrate phyla.

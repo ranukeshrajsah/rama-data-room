@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-207
 keywords: [implementation-science, quality-improvement, fidelity, sustainability, dissemination]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH207_IMPLEMENTATION_SCIENCE_QUALITY_IMPROVEMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Implementation Science and Quality Improvement in Psychology

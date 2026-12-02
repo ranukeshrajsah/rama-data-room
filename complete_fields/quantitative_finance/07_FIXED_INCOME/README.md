@@ -1,3 +1,10 @@
+---
+title: 07_FIXED_INCOME
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 07_FIXED_INCOME
 
 07_FIXED_INCOME — part of the Rama platform.

@@ -1,3 +1,10 @@
+---
+title: Amrita Sher-Gil
+corpus_id: figures
+corpus_path: figures/amrita_sher_gil.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Amrita Sher-Gil
 
 ## Early Life Between Worlds

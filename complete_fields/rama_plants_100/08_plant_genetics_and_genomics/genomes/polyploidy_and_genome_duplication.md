@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/genomes/polyploidy_and_genome_duplication.md
 ---
 
 **Polyploidy** — the possession of more than two complete sets of chromosomes — is one of the most striking features of plant biology. Roughly 30–80% of angiosperm species are polyploid (estimates vary because polyploidy is recurrent), and virtually every major angiosperm lineage has experienced at least one **whole-genome duplication (WGD)** in its evolutionary history. Polyploidy drives speciation, reshapes gene expression, buffers against deleterious mutations, and underlies the genetics of many of our most important crops.

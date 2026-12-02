@@ -10,6 +10,7 @@ geographic_scope: global — all plant production systems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/transplanting_and_establishment.md
 ---
 
 **Transplanting** is the process of moving a plant from one growing environment to another — from seedling tray to field, nursery bed to container, container to landscape, or one field to another. **Establishment** is the period after transplanting during which the plant develops a functional root system in its new environment and resumes active growth. Successful establishment is the critical determinant of transplant survival and long-term performance.

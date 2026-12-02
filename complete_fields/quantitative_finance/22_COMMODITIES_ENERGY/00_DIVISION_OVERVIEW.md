@@ -1,3 +1,10 @@
+---
+title: "Division 22: Commodities and Energy Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 22: Commodities and Energy Markets
 
 ## Overview

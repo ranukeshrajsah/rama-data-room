@@ -1,3 +1,11 @@
+---
+title: Versioning Strategy and Quality Gates
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/VERSIONING_AND_QUALITY_GATES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Normative; covers both corpus versioning and the quality gates that gate each version."
+---
 # Versioning Strategy and Quality Gates
 
 **RQFI — Corpus Architecture**

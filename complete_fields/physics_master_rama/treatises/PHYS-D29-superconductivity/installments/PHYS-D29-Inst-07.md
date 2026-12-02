@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-07.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.6
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~7,000 (this installment)"
+completion_status: "IN PROGRESS — Installment 7 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–7b complete"
+primary_subjects: "Superfluid ³He, ultracold Fermi gases, BEC–BCS crossover, experimental techniques"
+related_domains: As Installment 01
+mathematical_requirements: "As Parts 4–5"
+experimental_requirements: None assumed
+secondary_sources: "Tinkham; Schrieffer; de Gennes; Orlando et al.; Leggett; Pethick & Smith; Pitaevskii & Stringari"
+known_limitations: "Installments 8–10 pending; Parts 9–15 incomplete"
+next_installment: "PHYS-D29-Inst-08.md (Part 9 Applications)"
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

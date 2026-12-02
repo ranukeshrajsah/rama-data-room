@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/grains_and_seeds.md
 ---
 
 **Grains and seeds** are the dry fruits or seeds of plants consumed as food. They provide the majority of global dietary energy and protein. This document covers cereals (grasses), legumes (beans, peas, lentils), oilseeds (sunflower, soybean, rapeseed), and pseudocereals (quinoa, amaranth, buckwheat).

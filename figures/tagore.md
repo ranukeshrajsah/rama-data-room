@@ -1,3 +1,10 @@
+---
+title: Tagore
+corpus_id: figures
+corpus_path: figures/tagore.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               RABINDRANATH TAGORE, 1861–1941 CE
      A TREATISE ON THE LIFE, POETRY, AND ENDURING

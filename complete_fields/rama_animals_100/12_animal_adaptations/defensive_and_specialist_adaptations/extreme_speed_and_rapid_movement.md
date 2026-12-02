@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Roberts & Azizi 2011; Wood et al. 2022; Patek et al. 2006; Katz et al. 2016
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/extreme_speed_and_rapid_movement.md
+document_type: document
 ---
 
 Some animals move at extraordinary speeds — from the cheetah's ~100 km/h sprint to the mantis shrimp's punch that accelerates faster than a bullet to the trap-jaw ant's jaw snap in 0.13 ms. These extreme movements push the limits of biological materials and biomechanics. This document covers the adaptations that enable extreme speed and rapid movement.

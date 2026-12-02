@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/asclepias.md
 ---
 
 *Asclepias* L. is a genus of flowering herbs in the family Apocynaceae, containing roughly 150–200 species distributed worldwide. Milkweeds are among the most popular of all butterflies' host plants and are prized for their showy, colourful flowers.

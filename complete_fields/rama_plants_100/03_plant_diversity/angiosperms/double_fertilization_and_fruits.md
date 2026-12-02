@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/double_fertilization_and_fruits.md
 ---
 
 **Double fertilization** is a unique reproductive process in angiosperms where two sperm fertilize two different cells to produce an embryo and endosperm. **Fruits** are structures that enclose seeds and develop from the ovary. These features are key innovations that distinguish angiosperms from gymnosperms and other seed plants.

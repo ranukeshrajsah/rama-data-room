@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/solanum.md
 ---
 
 *Solanum* L. is one of the largest and most diverse genera of flowering plants, in the nightshade family Solanaceae. It includes globally important food crops (tomato, potato, eggplant), major alkaloid-producing medicinal plants (henbane relatives, belladonna), and hundreds of wild species of ecological and evolutionary interest.

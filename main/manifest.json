@@ -1,0 +1,657 @@
+{
+ "record_id": "RAMA-MAIN-MANIFEST-001",
+ "record_type": "corpus.manifest",
+ "corpus": "main",
+ "section_root": "main",
+ "files": 72,
+ "entries": [
+  {
+   "path": "01_important_events/01_french_revolution.md",
+   "bytes": 74300,
+   "record_id": null,
+   "title": "01 french revolution",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10725
+  },
+  {
+   "path": "01_important_events/02_american_revolution.md",
+   "bytes": 69052,
+   "record_id": null,
+   "title": "02 american revolution",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10034
+  },
+  {
+   "path": "01_important_events/03_russian_revolution.md",
+   "bytes": 67563,
+   "record_id": null,
+   "title": "03 russian revolution",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10026
+  },
+  {
+   "path": "01_important_events/04_world_war_i.md",
+   "bytes": 64957,
+   "record_id": null,
+   "title": "04 world war i",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10049
+  },
+  {
+   "path": "01_important_events/05_world_war_ii.md",
+   "bytes": 64464,
+   "record_id": null,
+   "title": "05 world war ii",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10069
+  },
+  {
+   "path": "01_important_events/06_industrial_revolution.md",
+   "bytes": 72073,
+   "record_id": null,
+   "title": "06 industrial revolution",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10035
+  },
+  {
+   "path": "01_important_events/07_cuban_missile_crisis.md",
+   "bytes": 68092,
+   "record_id": null,
+   "title": "07 cuban missile crisis",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10057
+  },
+  {
+   "path": "01_important_events/08_fall_of_berlin_wall.md",
+   "bytes": 66310,
+   "record_id": null,
+   "title": "08 fall of berlin wall",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10058
+  },
+  {
+   "path": "01_important_events/09_september_11_attacks.md",
+   "bytes": 67023,
+   "record_id": null,
+   "title": "09 september 11 attacks",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10082
+  },
+  {
+   "path": "01_important_events/10_rwandan_genocide.md",
+   "bytes": 71099,
+   "record_id": null,
+   "title": "10 rwandan genocide",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10054
+  },
+  {
+   "path": "02_autobiographies/01_the_autobiography_of_malcolm_x.md",
+   "bytes": 67838,
+   "record_id": null,
+   "title": "01 the autobiography of malcolm x",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10075
+  },
+  {
+   "path": "02_autobiographies/02_long_walk_to_freedom.md",
+   "bytes": 68481,
+   "record_id": null,
+   "title": "02 long walk to freedom",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10029
+  },
+  {
+   "path": "02_autobiographies/03_the_diary_of_anne_frank.md",
+   "bytes": 67662,
+   "record_id": null,
+   "title": "03 the diary of anne frank",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10070
+  },
+  {
+   "path": "02_autobiographies/04_narrative_of_the_life_of_frederick_douglass.md",
+   "bytes": 70409,
+   "record_id": null,
+   "title": "04 narrative of the life of frederick douglass",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10036
+  },
+  {
+   "path": "02_autobiographies/05_gandhi_an_autobiography.md",
+   "bytes": 72818,
+   "record_id": null,
+   "title": "05 gandhi an autobiography",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10027
+  },
+  {
+   "path": "02_autobiographies/06_autobiography_of_benjamin_franklin.md",
+   "bytes": 74017,
+   "record_id": null,
+   "title": "06 autobiography of benjamin franklin",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10037
+  },
+  {
+   "path": "02_autobiographies/07_dreams_from_my_father.md",
+   "bytes": 73128,
+   "record_id": null,
+   "title": "07 dreams from my father",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10712
+  },
+  {
+   "path": "02_autobiographies/08_up_from_slavery.md",
+   "bytes": 77364,
+   "record_id": null,
+   "title": "08 up from slavery",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10899
+  },
+  {
+   "path": "02_autobiographies/09_the_color_of_water.md",
+   "bytes": 74027,
+   "record_id": null,
+   "title": "09 the color of water",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10757
+  },
+  {
+   "path": "02_autobiographies/10_my_life_on_the_road.md",
+   "bytes": 78407,
+   "record_id": null,
+   "title": "10 my life on the road",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 11458
+  },
+  {
+   "path": "03_research_papers/01_watson_and_crick_1953_double_helix.md",
+   "bytes": 81178,
+   "record_id": null,
+   "title": "01 watson and crick 1953 double helix",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 11769
+  },
+  {
+   "path": "03_research_papers/02_milgram_1963_obedience_to_authority.md",
+   "bytes": 89192,
+   "record_id": null,
+   "title": "02 milgram 1963 obedience to authority",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 12189
+  },
+  {
+   "path": "03_research_papers/03_asch_1951_conformity_experiments.md",
+   "bytes": 87541,
+   "record_id": null,
+   "title": "03 asch 1951 conformity experiments",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 11990
+  },
+  {
+   "path": "03_research_papers/04_loftus_and_palmer_1974_reconstruction_of_automobile_destruction.md",
+   "bytes": 73432,
+   "record_id": null,
+   "title": "04 loftus and palmer 1974 reconstruction of automobile destruction",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10030
+  },
+  {
+   "path": "03_research_papers/05_festinger_1959_theory_of_cognitive_dissonance.md",
+   "bytes": 71825,
+   "record_id": null,
+   "title": "05 festinger 1959 theory of cognitive dissonance",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10029
+  },
+  {
+   "path": "03_research_papers/06_bandura_1961_bobo_doll_experiment.md",
+   "bytes": 71440,
+   "record_id": null,
+   "title": "06 bandura 1961 bobo doll experiment",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10028
+  },
+  {
+   "path": "03_research_papers/07_zimbardo_1971_stanford_prison_experiment.md",
+   "bytes": 70529,
+   "record_id": null,
+   "title": "07 zimbardo 1971 stanford prison experiment",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10029
+  },
+  {
+   "path": "03_research_papers/08_mischel_1972_marshmallow_test.md",
+   "bytes": 73243,
+   "record_id": null,
+   "title": "08 mischel 1972 marshmallow test",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10021
+  },
+  {
+   "path": "03_research_papers/09_seligman_1967_learned_helplessness.md",
+   "bytes": 70802,
+   "record_id": null,
+   "title": "09 seligman 1967 learned helplessness",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10067
+  },
+  {
+   "path": "03_research_papers/10_kahneman_and_tversky_1979_prospect_theory.md",
+   "bytes": 30171,
+   "record_id": null,
+   "title": "10 kahneman and tversky 1979 prospect theory",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 4299
+  },
+  {
+   "path": "04_philosophical_treatises/01_plato_the_republic.md",
+   "bytes": 70430,
+   "record_id": null,
+   "title": "01 plato the republic",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10052
+  },
+  {
+   "path": "04_philosophical_treatises/02_aristotle_nicomachean_ethics.md",
+   "bytes": 70916,
+   "record_id": null,
+   "title": "02 aristotle nicomachean ethics",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10038
+  },
+  {
+   "path": "04_philosophical_treatises/03_descartes_meditations_on_first_philosophy.md",
+   "bytes": 70217,
+   "record_id": null,
+   "title": "03 descartes meditations on first philosophy",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10033
+  },
+  {
+   "path": "04_philosophical_treatises/04_kant_critique_of_pure_reason.md",
+   "bytes": 73198,
+   "record_id": null,
+   "title": "04 kant critique of pure reason",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10414
+  },
+  {
+   "path": "04_philosophical_treatises/05_nietzsche_on_the_genealogy_of_morals.md",
+   "bytes": 70518,
+   "record_id": null,
+   "title": "05 nietzsche on the genealogy of morals",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10052
+  },
+  {
+   "path": "04_philosophical_treatises/06_wittgenstein_philosophical_investigations.md",
+   "bytes": 72648,
+   "record_id": null,
+   "title": "06 wittgenstein philosophical investigations",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10069
+  },
+  {
+   "path": "04_philosophical_treatises/07_heidegger_being_and_time.md",
+   "bytes": 71754,
+   "record_id": null,
+   "title": "07 heidegger being and time",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10196
+  },
+  {
+   "path": "05_documentaries/01_an_inconvenient_truth.md",
+   "bytes": 71445,
+   "record_id": null,
+   "title": "01 an inconvenient truth",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10324
+  },
+  {
+   "path": "05_documentaries/02_free_solo.md",
+   "bytes": 69162,
+   "record_id": null,
+   "title": "02 free solo",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10230
+  },
+  {
+   "path": "05_documentaries/03_13th.md",
+   "bytes": 68966,
+   "record_id": null,
+   "title": "03 13th",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10024
+  },
+  {
+   "path": "05_documentaries/04_the_fog_of_war.md",
+   "bytes": 67561,
+   "record_id": null,
+   "title": "04 the fog of war",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10033
+  },
+  {
+   "path": "05_documentaries/05_food_inc.md",
+   "bytes": 58784,
+   "record_id": null,
+   "title": "05 food inc",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 8576
+  },
+  {
+   "path": "05_documentaries/08_grizzly_man.md",
+   "bytes": 70029,
+   "record_id": null,
+   "title": "08 grizzly man",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10416
+  },
+  {
+   "path": "06_history_and_civilizations/01_the_roman_empire.md",
+   "bytes": 37487,
+   "record_id": null,
+   "title": "01 the roman empire",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 5349
+  },
+  {
+   "path": "06_history_and_civilizations/05_the_han_dynasty.md",
+   "bytes": 64524,
+   "record_id": null,
+   "title": "05 the han dynasty",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 9769
+  },
+  {
+   "path": "07_biographies_and_memoirs/01_walter_isaacson_albert_einstein.md",
+   "bytes": 39497,
+   "record_id": null,
+   "title": "01 walter isaacson albert einstein",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 6010
+  },
+  {
+   "path": "07_biographies_and_memoirs/05_robin_lane_fox_alexander_the_great.md",
+   "bytes": 41086,
+   "record_id": null,
+   "title": "05 robin lane fox alexander the great",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 6177
+  },
+  {
+   "path": "07_biographies_and_memoirs/08_taylor_branch_parting_the_waters.md",
+   "bytes": 37020,
+   "record_id": null,
+   "title": "08 taylor branch parting the waters",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 5626
+  },
+  {
+   "path": "08_scientific_reports/01_ipcc_ar6_working_group_i.md",
+   "bytes": 62736,
+   "record_id": null,
+   "title": "01 ipcc ar6 working group i",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 8935
+  },
+  {
+   "path": "08_scientific_reports/08_who_world_malaria_report.md",
+   "bytes": 60747,
+   "record_id": null,
+   "title": "08 who world malaria report",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 8242
+  },
+  {
+   "path": "09_essays_and_articles/01_orwell_politics_and_the_english_language.md",
+   "bytes": 35758,
+   "record_id": null,
+   "title": "01 orwell politics and the english language",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 5405
+  },
+  {
+   "path": "09_essays_and_articles/05_mill_on_liberty.md",
+   "bytes": 66194,
+   "record_id": null,
+   "title": "05 mill on liberty",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 9385
+  },
+  {
+   "path": "09_essays_and_articles/08_swift_a_modest_proposal.md",
+   "bytes": 44273,
+   "record_id": null,
+   "title": "08 swift a modest proposal",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 7014
+  },
+  {
+   "path": "10_briefings_and_policy/01_un_sdg_report_2023.md",
+   "bytes": 74143,
+   "record_id": null,
+   "title": "01 un sdg report 2023",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10353
+  },
+  {
+   "path": "10_briefings_and_policy/05_imf_world_economic_outlook.md",
+   "bytes": 38165,
+   "record_id": null,
+   "title": "05 imf world economic outlook",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 5127
+  },
+  {
+   "path": "10_briefings_and_policy/08_who_universal_health_coverage_report.md",
+   "bytes": 73069,
+   "record_id": null,
+   "title": "08 who universal health coverage report",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10056
+  },
+  {
+   "path": "11_literary_works/01_to_kill_a_mockingbird.md",
+   "bytes": 41666,
+   "record_id": null,
+   "title": "01 to kill a mockingbird",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 6622
+  },
+  {
+   "path": "11_literary_works/05_moby_dick.md",
+   "bytes": 30276,
+   "record_id": null,
+   "title": "05 moby dick",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 4688
+  },
+  {
+   "path": "11_literary_works/08_frankenstein.md",
+   "bytes": 57695,
+   "record_id": null,
+   "title": "08 frankenstein",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 8817
+  },
+  {
+   "path": "12_religious_and_spiritual_texts/01_the_bible.md",
+   "bytes": 54821,
+   "record_id": null,
+   "title": "01 the bible",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 7905
+  },
+  {
+   "path": "14_psychology_and_behavioral_science/08_wilson_the_moral_animal.md",
+   "bytes": 17209,
+   "record_id": null,
+   "title": "08 wilson the moral animal",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 2485
+  },
+  {
+   "path": "28_archives_and_primary_sources/01_the_federalist_papers.md",
+   "bytes": 75339,
+   "record_id": null,
+   "title": "01 the federalist papers",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10472
+  },
+  {
+   "path": "28_archives_and_primary_sources/02_declaration_of_independence.md",
+   "bytes": 71565,
+   "record_id": null,
+   "title": "02 declaration of independence",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10048
+  },
+  {
+   "path": "28_archives_and_primary_sources/03_us_constitution.md",
+   "bytes": 73412,
+   "record_id": null,
+   "title": "03 us constitution",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10091
+  },
+  {
+   "path": "28_archives_and_primary_sources/04_magna_carta.md",
+   "bytes": 68435,
+   "record_id": null,
+   "title": "04 magna carta",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10025
+  },
+  {
+   "path": "28_archives_and_primary_sources/05_code_of_hammurabi.md",
+   "bytes": 64383,
+   "record_id": null,
+   "title": "05 code of hammurabi",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10035
+  },
+  {
+   "path": "28_archives_and_primary_sources/06_the_twelve_tables.md",
+   "bytes": 70417,
+   "record_id": null,
+   "title": "06 the twelve tables",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10035
+  },
+  {
+   "path": "28_archives_and_primary_sources/07_napoleonic_code.md",
+   "bytes": 71972,
+   "record_id": null,
+   "title": "07 napoleonic code",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10023
+  },
+  {
+   "path": "28_archives_and_primary_sources/08_engels_the_condition_of_the_working_class_in_england.md",
+   "bytes": 72438,
+   "record_id": null,
+   "title": "08 engels the condition of the working class in england",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10027
+  },
+  {
+   "path": "28_archives_and_primary_sources/09_treaty_of_tordesillas.md",
+   "bytes": 72725,
+   "record_id": null,
+   "title": "09 treaty of tordesillas",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 10118
+  },
+  {
+   "path": "28_archives_and_primary_sources/10_treaty_of_westphalia.md",
+   "bytes": 80455,
+   "record_id": null,
+   "title": "10 treaty of westphalia",
+   "document_type": "document",
+   "corpus_id": "main",
+   "word_count": 11032
+  },
+  {
+   "path": "_PROGRESS.md",
+   "bytes": 12841,
+   "record_id": null,
+   "title": "Corpus build plan \u2014 28 categories x 10 entries (280 total)",
+   "document_type": "meta",
+   "corpus_id": "main",
+   "word_count": 1262
+  }
+ ]
+}

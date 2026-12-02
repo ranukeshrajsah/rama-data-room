@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/invertebrate_nervous_system_diversity.md
 ---
 
 **Invertebrate nervous systems** range from simple nerve nets to complex brains with learning, memory, and problem-solving abilities. This document covers nervous system organization across invertebrate phyla — from diffuse nerve nets to ganglionated cords to cephalopod brains — and the neural mechanisms that enable diverse behaviors.

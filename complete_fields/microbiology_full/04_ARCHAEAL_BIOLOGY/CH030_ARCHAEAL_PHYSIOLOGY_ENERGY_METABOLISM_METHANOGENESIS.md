@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [methanogenesis, methanogens, methyl-coenzyme M reductase, F420, methanofuran, tetrahydromethanopterin, coenzyme M, coenzyme B, heterodisulfide reductase, phototrophy, bacteriorhodopsin, sulfur metabolism, extremophile adaptations, energy conservation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/04_ARCHAEAL_BIOLOGY/CH030_ARCHAEAL_PHYSIOLOGY_ENERGY_METABOLISM_METHANOGENESIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Archaeal Physiology and Energy Metabolism — Methanogenesis, Phototrophy, Sulfur Metabolism, and Extremophile Adaptations

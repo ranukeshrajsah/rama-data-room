@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [causal machine learning, heterogeneous treatment effects, causal forests, double machine learning, orthogonalization, meta-learners, targeted learning, causal discovery, invariant causal prediction, transportability, interference, distribution shift]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/20_HIGH_DIMENSIONAL_MODERN/CH080_CAUSAL_MACHINE_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Causal Machine Learning and Modern Causal Inference — Heterogeneous Effects, Double Machine Learning, Discovery, and Transportability

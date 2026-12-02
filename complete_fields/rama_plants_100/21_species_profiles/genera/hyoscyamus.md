@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/hyoscyamus.md
 ---
 
 *Hyoscyamus` L. is the henbane genus of the nightshade family Solanaceae, containing the famous henbane (*H. niger`) — a toxic plant that has been used in medicine, witchcraft, and poison for centuries. The genus contains ~15 species.

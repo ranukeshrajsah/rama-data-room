@@ -1,3 +1,10 @@
+---
+title: "Debt Instruments: Bonds, TIPS, Floating Rate, Perpetuals, Covered Bonds, Sukuk, and Securitized Debt"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/02_DEBT_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Debt Instruments: Bonds, TIPS, Floating Rate, Perpetuals, Covered Bonds, Sukuk, and Securitized Debt
 
 ## 1. Overview

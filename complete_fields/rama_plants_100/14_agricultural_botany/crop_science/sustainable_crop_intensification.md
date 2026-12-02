@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/sustainable_crop_intensification.md
 ---
 
 **Sustainable crop intensification** (SCI) is the practice of increasing crop productivity per unit area while reducing environmental impact and maintaining or improving natural resources. It seeks to produce more food on existing land without expanding agricultural area.

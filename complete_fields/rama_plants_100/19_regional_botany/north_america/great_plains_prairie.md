@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/great_plains_prairie.md
 ---
 
 **Great Plains prairie** is the vast grassland biome of central North America — extending from Canada to Texas and from the Rocky Mountains to the Mississippi — historically covering ~400 million hectares, now among the most altered ecosystems on Earth. The prairie flora (~3,000–4,000 species, estimates vary) is dominated by grasses, forbs, and legumes, with extraordinary belowground biomass.

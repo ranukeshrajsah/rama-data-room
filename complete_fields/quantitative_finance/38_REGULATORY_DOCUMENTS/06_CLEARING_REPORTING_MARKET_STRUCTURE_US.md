@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — EMIR Clearing, FITRS, MAR Surveillance, and US Market Structure"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/06_CLEARING_REPORTING_MARKET_STRUCTURE_US.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Regulatory mechanics for derivatives reporting and clearing in the EU and US, transaction-reporting regimes (EMIR, Dodd-Frank, MiFID II FITRS), market-abuse surveillance under MAR, and US equity-market structure under Reg NMS and Reg ATS."
+---
 # Regulatory Analysis — EMIR Clearing, FITRS, MAR Surveillance, and US Market Structure
 
 **Status:** Deep  

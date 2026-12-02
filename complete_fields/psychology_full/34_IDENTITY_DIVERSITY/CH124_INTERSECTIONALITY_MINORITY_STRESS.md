@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-124
 keywords: [intersectionality, minority-stress, discrimination, marginalization, identity, resilience]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/34_IDENTITY_DIVERSITY/CH124_INTERSECTIONALITY_MINORITY_STRESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Intersectionality and Minority Stress

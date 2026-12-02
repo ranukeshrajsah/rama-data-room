@@ -1,3 +1,11 @@
+---
+title: "PHYS-D44 — BIBLIOGRAPHY GAP RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** gaps documented in Installment 1–5 SESSION CONTINUITY RECORDs and `00_metadata.json` `known_limitations` · **Action:** verified real publication details via web search; appended new entries to `plan/BIBLIOGRAPHY.md` as keys **96–99**. No installment or metadata files were modified."
+---
 # PHYS-D44 — BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 **Date:** 2026-11-24 · **Scope:** gaps documented in Installment 1–5 SESSION CONTINUITY RECORDs and `00_metadata.json` `known_limitations` · **Action:** verified real publication details via web search; appended new entries to `plan/BIBLIOGRAPHY.md` as keys **96–99**. No installment or metadata files were modified.

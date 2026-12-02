@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/homonym.md
 ---
 
 A **homonym** is a name that is identical to another name but refers to a different taxon — e.g., two species in different genera with the same specific epithet, or two genera with the same name. Homonyms are prohibited by nomenclatural rules — the later homonym must be replaced.

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D15 MODERN AND QUANTUM OPTICS — REAUDIT (post-ERRATA-01)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/audit/PHYS-D15_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** disposition of all findings in `audit/PHYS-D15_AUDIT.md`"
+---
 # PHYS-D15 MODERN AND QUANTUM OPTICS — REAUDIT (post-ERRATA-01)
 
 **Date:** 2026-11-24 · **Scope:** disposition of all findings in `audit/PHYS-D15_AUDIT.md`

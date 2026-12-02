@@ -1,3 +1,10 @@
+---
+title: Samudragupta
+corpus_id: figures
+corpus_path: figures/samudragupta.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         SAMUDRAGUPTA
               A TREATISE ON THE LIFE, CONQUESTS, AND

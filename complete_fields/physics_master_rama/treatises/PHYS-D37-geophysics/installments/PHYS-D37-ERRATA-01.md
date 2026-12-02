@@ -1,3 +1,12 @@
+---
+title: "PHYS-D37 GEOPHYSICS — ERRATA INSTALLMENT 01 (dated corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/installments/PHYS-D37-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-25
+date: "2026-11-25 · **Basis:** second-pass independent audit `audit/PHYS-D37_AUDIT.md` (findings N1–N8, B-1, B-2)"
+protocol: "S4 — corrections are documented here; the corresponding installment prose was corrected **in place** on 2026-11-25 with inline \"*(Corrected 2026-11-25 per ERRATA-01 …)*\" markers at each site. No silent edits: every change is listed below with original → corrected content."
+---
 # PHYS-D37 GEOPHYSICS — ERRATA INSTALLMENT 01 (dated corrections)
 
 **Date:** 2026-11-25 · **Basis:** second-pass independent audit `audit/PHYS-D37_AUDIT.md` (findings N1–N8, B-1, B-2)

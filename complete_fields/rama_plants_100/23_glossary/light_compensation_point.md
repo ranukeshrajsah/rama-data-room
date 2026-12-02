@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/light_compensation_point.md
 ---
 
 The **light compensation point** is the light intensity at which photosynthetic CO₂ uptake exactly balances respiratory CO₂ release — the point where net photosynthesis is zero. Below this light level, the plant loses more carbon through respiration than it gains through photosynthesis.

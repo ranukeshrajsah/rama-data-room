@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Wyatt 2003; Hölldobler & Wilson 1990; Wyatt 2014; Touhara & Vosshall 2009
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/chemical_communication.md
+document_type: document
 ---
 
 Chemical communication is the use of chemical signals — pheromones, semiochemicals — for conveying information between animals. Chemical signals are produced by one individual, detected by another — via olfaction, gustation, or direct contact. This document examines chemical communication in depth.

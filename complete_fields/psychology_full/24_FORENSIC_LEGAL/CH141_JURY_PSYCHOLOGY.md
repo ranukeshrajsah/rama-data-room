@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-141
 keywords: [jury-psychology, jury-deliberation, voir-dire, jury-selection, jury-decision-making, group-dynamics, trial-consulting, expert-testimony]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/24_FORENSIC_LEGAL/CH141_JURY_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Jury Psychology — How Juries Deliberate, Decide, and Are Influenced

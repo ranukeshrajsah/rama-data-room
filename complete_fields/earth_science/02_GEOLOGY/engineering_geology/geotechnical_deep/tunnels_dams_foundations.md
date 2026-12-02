@@ -5,6 +5,10 @@ department: 02 — Geology / Engineering Geology
 authoring_agent: AG-W3Q
 date: 2026-11-24
 status: first_pass
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/engineering_geology/geotechnical_deep/tunnels_dams_foundations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Tunnels, Dams, Foundations, Ground Improvement, Slopes, and Geotechnical Failure Case Studies

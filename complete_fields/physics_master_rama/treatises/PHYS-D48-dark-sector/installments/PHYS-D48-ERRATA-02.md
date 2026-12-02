@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 48 — DARK SECTOR"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/installments/PHYS-D48-ERRATA-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D48
+department: "(per treatise metadata)"
+domain_number: 48
+domain_title: Dark Sector
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: unbudgeted correction material
+actual_word_count: "~2,100 (this installment only)"
+completion_status: "AUDIT CORRECTIONS — RE-AUDIT PENDING"
+academic_level: Graduate monograph
+prerequisite_knowledge: "Installments PHYS-D48-Inst-01–11; audit/PHYS-D48_AUDIT.md finding E-02;"
+---
 # PHYSICS DOMAIN 48 — DARK SECTOR
 
 ```

@@ -10,6 +10,7 @@ geographic_scope: global — all plant production systems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/propagation/propagation_hygiene_and_disease_management.md
 ---
 
 **Propagation hygiene and disease management** is the practice of preventing, controlling, and managing pests and diseases in plant propagation systems. Propagation concentrates young plants in high densities under controlled conditions — ideal conditions for pest and pathogen spread. Effective hygiene and disease management are essential for producing healthy, high-quality planting material and for preventing the spread of pests and diseases to production areas and natural ecosystems.

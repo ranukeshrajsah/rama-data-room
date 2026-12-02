@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Platt 2012; Guirao et al. 2006; Angelaki & Cullen 2008; Hudspeth 2014
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/vestibular_systems_balance_orientation.md
+document_type: document
 ---
 
 The vestibular system — the sense of balance and spatial orientation — detects head position, acceleration, and rotation. It is essential for maintaining posture, coordinating movement, and orienting in space. This document covers the anatomy and physiology of vestibular systems across animals.

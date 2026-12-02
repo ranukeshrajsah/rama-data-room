@@ -1,3 +1,10 @@
+---
+title: "11. Rating Agency Models: Moody's, S&P, and Fitch for Structured Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/11_rating_agency_models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11. Rating Agency Models: Moody's, S&P, and Fitch for Structured Finance
 
 ## 11.1 Introduction

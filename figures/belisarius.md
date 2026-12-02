@@ -1,3 +1,10 @@
+---
+title: Belisarius
+corpus_id: figures
+corpus_path: figures/belisarius.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     BELISARIUS
               A Comprehensive Military Biography

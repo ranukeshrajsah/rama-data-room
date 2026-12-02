@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-observatories
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/34_OBSERVATORIES_AND_INSTRUMENTS/observatories.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Major Astronomical Observatories and Instruments

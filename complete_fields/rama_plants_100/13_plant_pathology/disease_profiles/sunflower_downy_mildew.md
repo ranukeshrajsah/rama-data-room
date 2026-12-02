@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; sunflower pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sunflower_downy_mildew.md
 ---
 
 **Sunflower downy mildew** is an oomycete disease of sunflower (*Helianthus annuus*) caused by *Plasmopara halstedii*. It is one of the most important diseases of sunflower worldwide, causing significant yield losses in susceptible cultivars, particularly in cool, wet conditions. The pathogen has evolved to overcome major-gene resistance, making it a model system for studying resistance durability and oomycete population dynamics.

@@ -1,3 +1,10 @@
+---
+title: "Implied Volatility Surfaces: Smile, Skew, and Term Structure"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/04_IMPLIED_VOLATILITY_SURFACES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Implied Volatility Surfaces: Smile, Skew, and Term Structure
 
 ## 1. Introduction

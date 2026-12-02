@@ -13,6 +13,10 @@ sources: ["Manning, Raghavan & Schütze, 'Introduction to Information Retrieval'
 evidence_class: mathematically_proven
 related: [is-008, is-009, is-010]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_information_retrieval.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Information Retrieval: Foundations, Models, and Modern Practice

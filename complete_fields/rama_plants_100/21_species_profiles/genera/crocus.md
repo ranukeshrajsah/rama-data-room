@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/crocus.md
 ---
 
 *Crocus` Mill. is the crocus genus of the iris family Iridaceae, containing ~100 species of small perennial herbs native to Europe, Asia, and North Africa. Crocuses are among the most popular ornamental plants in the world and include the source of saffron (*C. sativus`).

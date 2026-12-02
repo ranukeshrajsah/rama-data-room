@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_secondary_metabolism_evolution_review.md
 ---
 
 **Secondary metabolites** — the vast array of non-primary compounds plants produce, including alkaloids, terpenoids, phenolics, and glucosinolates — are among the most chemically diverse products of life on Earth. Unlike primary metabolites (sugars, amino acids, lipids) that are essential for growth, secondary metabolites are generally dispensable for survival under optimal conditions but provide ecological functions: defense against herbivores and pathogens, attraction of pollinators and seed dispersers, allelopathy, and stress tolerance. This review synthesizes current understanding of secondary metabolism evolution: its origins, diversification, ecological drivers, and the ongoing debates about its function and evolution.

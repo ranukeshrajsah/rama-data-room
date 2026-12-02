@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/photosynthesis/photosynthetic_regulation_and_efficiency.md
 ---
 
 **Photosynthetic regulation** is the multi-level control system that coordinates light harvesting, electron transport, carbon fixation, and photoprotection to maximize carbon gain while minimizing damage from excess light, and to balance resource allocation under varying environmental conditions. **Photosynthetic efficiency** refers to the fraction of incident solar energy converted to chemical energy or biomass — a parameter critical for understanding crop productivity, ecosystem productivity, and bioenergy potential. This document covers both the regulatory mechanisms operating at timescales from seconds to seasons and the efficiency metrics used to quantify photosynthetic performance.

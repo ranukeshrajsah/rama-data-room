@@ -1,3 +1,28 @@
+---
+title: "PHYSICS DOMAIN 26 — CONDENSED MATTER PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/installments/PHYS-D26-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D26
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 26
+domain_title: Condensed Matter Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "7,227 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 1 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+primary_subjects: "Emergent phases of matter, electron liquids, magnetism, phase transitions, strongly correlated systems, superconductivity foundations, topological phases, quantum Hall effects"
+mathematical_requirements: "Second quantization, Green's functions, statistical ensembles, complex analysis; topology (homotopy, Chern numbers, Berry phases) introduced progressively"
+experimental_requirements: "None assumed; experiments documented with evidence levels in Part 8 and per-installment"
+primary_sources: "Drude 1900; Sommerfeld 1928; Bloch 1928; Heisenberg 1928; Ising 1925; Bethe 1931; Landau 1937; Ginzburg–Landau 1950; Landau Fermi liquid 1956"
+secondary_sources: "Chaikin & Lubensky; Ashcroft & Mermin; Kittel; Coleman; Girvin & Yang; Fradkin; Altland & Simons; Auerbach; Hewson; Sachdev; von Klitzing/Laughlin Nobel lectures"
+known_limitations: "Installments 2–10 pending; Parts 2b–15 incomplete; all citations drawn from plan/BIBLIOGRAPHY.md ([D26-B01]–[D26-B170])"
+---
 # PHYSICS DOMAIN 26 — CONDENSED MATTER PHYSICS
 
 ```

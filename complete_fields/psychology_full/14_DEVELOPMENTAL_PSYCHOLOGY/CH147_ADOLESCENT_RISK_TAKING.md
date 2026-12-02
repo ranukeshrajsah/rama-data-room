@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-147
 keywords: [adolescent-risk-taking, brain-development, dual-systems-model, sensation-seeking, adolescent-behavior, prefrontal-cortex]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/14_DEVELOPMENTAL_PSYCHOLOGY/CH147_ADOLESCENT_RISK_TAKING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Adolescent Risk-Taking and Brain Development

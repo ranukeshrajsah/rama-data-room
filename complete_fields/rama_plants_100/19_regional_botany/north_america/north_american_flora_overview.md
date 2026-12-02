@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/north_american_flora_overview.md
 ---
 
 **North American flora** (North of Mexico) covers the United States and Canada — the Nearctic region — with ~20,000–25,000 vascular plant species (estimates vary). It spans Arctic tundra, boreal forest, temperate forest, grassland, desert, and Mediterranean vegetation, with major centers of endemism in California, the Appalachians, and the Rocky Mountains.

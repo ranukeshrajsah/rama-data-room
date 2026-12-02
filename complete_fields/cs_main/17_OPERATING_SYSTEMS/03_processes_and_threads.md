@@ -13,6 +13,10 @@ sources: ["Silberschatz, Galvin & Gagne, Operating System Concepts", "Linux kern
 evidence_class: widely_accepted_practice
 related: ["os-001", "os-005", "os-006", "os-018"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/17_OPERATING_SYSTEMS/03_processes_and_threads.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Processes and Threads

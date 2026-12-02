@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/quercus.md
 ---
 
 *Quercus* L. is the type genus of the beech family, Fagaceae, and one of the largest and most ecologically important tree genera in the Northern Hemisphere. Oaks dominate or co-dominate temperate and subtropical forests across roughly half the northern landmass and are foundational species in forest ecology, forestry, and ethnobotany.

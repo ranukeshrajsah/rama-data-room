@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-152
 keywords: [habit-formation, automaticity, implementation-intentions, behavior-change, maintenance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/09_LEARNING_BEHAVIOURAL/CH152_HABIT_FORMATION_BEHAVIOR_CHANGE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Habit Formation, Automaticity, and Long-Term Behavior Change

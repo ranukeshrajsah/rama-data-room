@@ -1,3 +1,10 @@
+---
+title: "D078 — Pesticide and Agrochemical Science"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D078_pesticide_agrochemical.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D078 — Pesticide and Agrochemical Science
 
 - Domain ID: D078

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/yield_formation.md
 ---
 
 **Yield formation** is the process by which crops produce harvestable product — grain, fruit, tuber, or fibre — through the integration of photosynthesis, resource allocation, and reproductive development. Understanding yield formation is central to both breeding and crop management.

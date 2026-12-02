@@ -8,6 +8,10 @@ date: "2026-11-24"
 word_count: ~6200
 status: "first_pass"
 evidence_notes: "Published assessments from the IEA, IRENA, IPCC, USGS Mineral Commodity Summaries, and peer-reviewed CCS and hydrogen literature. Quantitative demand and capacity figures are order-of-magnitude values from these sources circa 2020-2025 and are model-dependent; where estimates remain highly uncertain they are labeled as such."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/15_RESOURCES_AND_APPLIED_GEOSCIENCE/energy_transition/energy_transition_geoscience.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Energy Transition Geoscience

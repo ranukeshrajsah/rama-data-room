@@ -1,4 +1,4 @@
-\---
+---
 id: "14-01"
 title: "Boolean Algebra and Logic Gates: Foundations of Digital Design"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "mathematically_proven"
 related: ["14-02", "14-05"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/01_boolean_algebra_and_gates.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Boolean Algebra and Logic Gates
 

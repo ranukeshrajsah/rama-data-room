@@ -1,3 +1,10 @@
+---
+title: "14 — Data Mesh Architecture"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/14_DATA_MESH_ARCHITECTURE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14 — Data Mesh Architecture
 
 ## 14.1 The data mesh paradigm

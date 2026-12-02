@@ -1,3 +1,10 @@
+---
+title: Nanny of the Maroons
+corpus_id: figures
+corpus_path: figures/nanny_of_the_maroons.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Nanny of the Maroons
 
 ## Origins and Flight to Freedom

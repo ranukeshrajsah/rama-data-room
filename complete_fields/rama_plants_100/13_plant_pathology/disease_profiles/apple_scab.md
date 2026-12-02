@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Bowen et al. 2011; MacHardy & Gadoury 1989
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/apple_scab.md
 ---
 
 **Apple scab** is the most important fungal disease of apple (*Malus domestica*) and a significant disease of crabapple (*Malus* spp.). It is caused by the ascomycete *Venturia inaequalis* (Cooke) G. Winter, which produces olive-green to black lesions on leaves and fruit and causes premature defoliation and fruit blemishes that reduce marketability.

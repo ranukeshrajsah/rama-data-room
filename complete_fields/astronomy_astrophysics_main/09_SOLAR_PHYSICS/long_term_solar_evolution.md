@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: solar-physics-agent
 keywords: [solar evolution, faint young sun, solar luminosity, main sequence, solar cycle, grand minima]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/09_SOLAR_PHYSICS/long_term_solar_evolution.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Long-Term Solar Evolution

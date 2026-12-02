@@ -8,6 +8,11 @@ country: United Kingdom
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "David Ricardo (1776–1823)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/ricardo.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # David Ricardo (1776–1823)

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-117
 keywords: [consumer-psychology, behavioral-economics, decision-making, choice-architecture, heuristics, nudging]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH117_CONSUMER_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Consumer Psychology and Behavioural Economics

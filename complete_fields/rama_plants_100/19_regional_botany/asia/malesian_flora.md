@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/malesian_flora.md
 ---
 
 **Malesia** is the floristic region comprising the Malay Peninsula, Sumatra, Java, Borneo, Sulawesi, the Philippines, and smaller islands between mainland Asia and Australia — bounded by Wallace's Line to the east. It holds one of Earth's richest floras (~40,000–50,000 vascular plant species across Malesia, estimates vary), centered on the everwet rainforests of Borneo and Sumatra.

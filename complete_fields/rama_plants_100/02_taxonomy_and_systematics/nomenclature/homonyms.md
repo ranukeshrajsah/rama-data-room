@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/homonyms.md
 ---
 
 A **homonym** is a name identical in spelling to another name already validly published for a different taxon in the same rank and genus. Under the *International Code of Nomenclature* (ICN), a later homonym is **illegitimate** and must be replaced; the earlier name has priority and stands. Homonymy is one of the most common causes of illegitimacy in plant nomenclature, because epithets are finite resources — names like *albus*, *vulgaris*, *sativus* recur constantly. This document defines homonyms, orthographic variants, tautonyms, and the procedures for replacement; see `synonyms_and_basionyms.md`, `valid_publication_and_legitimacy.md`, and `nomenclatural_change_management.md`.

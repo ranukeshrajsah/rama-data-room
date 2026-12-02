@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: specialist-agent (object database)
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED, STRONGLY SUPPORTED INCOMPLETE, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/32_CELESTIAL_OBJECT_DATABASE/objects_README.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Objects README — CSV data products

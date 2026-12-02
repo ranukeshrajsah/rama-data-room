@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Elvidge 2001; Richardson & Pyšek 2006; Sax et al. 2007; Vitousek et al. 1997
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/biological_invasions.md
+document_type: document
 ---
 
 Biological invasions are the establishment and spread of species outside their native range — introduced by humans, intentionally or accidentally. Invasive species can dramatically alter ecosystems — displacing natives, changing food webs, affecting ecosystem function. This document examines biological invasions in depth.

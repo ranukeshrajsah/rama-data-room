@@ -1,3 +1,12 @@
+---
+title: "WRDS Sub-Databases — Deep Dive"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/05_WRDS_DATABASES_DEEP_DIVE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Detailed catalog of Wharton Research Data Services (WRDS) databases used in academic and practitioner quantitative research: coverage, schema highlights, access patterns, and canonical uses."
+---
 # WRDS Sub-Databases — Deep Dive
 
 **Status:** Deep (first pass)

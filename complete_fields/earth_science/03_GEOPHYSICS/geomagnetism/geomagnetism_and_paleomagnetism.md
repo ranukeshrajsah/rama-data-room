@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5104
 status: first_pass
 evidence_notes: Standard textbook-level geomagnetism and paleomagnetism (Chapman & Bartels; Merrill, McElhinny & McFadden; Butler; Tauxe; Jacobs; Langlais et al.). Equations and physical parameters verified against standard formulations. Chron age assignments (e.g., Brunhes–Matuyama ~0.78 Ma) are well-established; specific excursion ages given are approximate and hedged. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/03_GEOPHYSICS/geomagnetism/geomagnetism_and_paleomagnetism.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geomagnetism and Paleomagnetism

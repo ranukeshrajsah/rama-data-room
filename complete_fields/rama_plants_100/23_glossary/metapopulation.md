@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/metapopulation.md
 ---
 
 A **metapopulation** is a group of spatially separated populations of the same species that are linked by dispersal — individuals move between patches, and local extinctions are balanced by recolonization. The metapopulation concept explains how species persist in fragmented habitats.

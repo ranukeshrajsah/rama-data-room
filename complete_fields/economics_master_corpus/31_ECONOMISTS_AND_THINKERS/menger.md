@@ -8,6 +8,11 @@ country: Austria-Hungary
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Carl Menger (1840–1921)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/menger.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Carl Menger (1840–1921)

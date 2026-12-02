@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/allopolyploidy.md
 ---
 
 **Allopolyploidy** is polyploidy arising from hybridization between two different species followed by chromosome doubling — combining two distinct genomes into one. It is the most common form of polyploidy in nature and has produced many important crop species (wheat, cotton, strawberries).

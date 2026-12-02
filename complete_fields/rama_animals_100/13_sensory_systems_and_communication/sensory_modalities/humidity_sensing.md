@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Enjin et al. 2016; Knecht et al. 2016; Liu et al. 2007; Ma et al. 2018
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/humidity_sensing.md
+document_type: document
 ---
 
 Humidity sensing enables animals to detect moisture levels in the environment — critical for finding water, avoiding desiccation, and navigating environments. Animals sense humidity through specialized receptors — hygroreceptors — detecting absolute humidity or relative humidity. This document examines humidity sensing and its ecological significance.

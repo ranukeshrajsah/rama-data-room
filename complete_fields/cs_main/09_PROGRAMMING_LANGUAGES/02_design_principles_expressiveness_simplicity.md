@@ -19,6 +19,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-introduction-syntax-semantics, pl-language-evolution, pl-type-systems]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/02_design_principles_expressiveness_simplicity.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Principles of Language Design: Expressiveness, Simplicity, and Orthogonality

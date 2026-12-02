@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/R_gene.md
 ---
 
 An **R gene** (resistance gene) is a plant gene that confers resistance to a specific pathogen — it recognizes pathogen effectors and triggers effector-triggered immunity (ETI). R genes are the basis of plant breeding for disease resistance.

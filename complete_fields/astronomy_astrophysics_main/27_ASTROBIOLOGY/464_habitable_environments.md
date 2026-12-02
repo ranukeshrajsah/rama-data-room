@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [habitable environments, circumstellar habitable zone, liquid water, energy sources, chemical disequilibrium, planetary environments]
 evidence_labels: [THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED, SPECULATIVE, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/464_habitable_environments.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Habitable Environments

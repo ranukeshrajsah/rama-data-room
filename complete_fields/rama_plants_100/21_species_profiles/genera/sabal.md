@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/sabal.md
 ---
 
 *Sabal* Adans. is a genus of palms in the family Arecaceae, comprising roughly 15–20 species of fan-leaved palms native to the southeastern United States, the Caribbean, and Central America. The genus is best known for *Sabal palmetto* — the sabal palmetto or cabbage palmetto — the state tree of South Carolina and Florida and a symbol of the American South.

@@ -1,3 +1,10 @@
+---
+title: "03 — Monetary Policy Transmission: Channels, Frictions, and Quantitative Mapping"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/03_monetary_policy_transmission.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03 — Monetary Policy Transmission: Channels, Frictions, and Quantitative Mapping
 
 ## 3.1 Overview

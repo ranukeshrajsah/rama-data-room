@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/leaf_margin.md
 ---
 
 **Leaf margin** describes the edge of the leaf blade — its regularity, teeth, and lobes. Standard terms include **entire** (smooth, no teeth), **serrate** (saw-toothed), **dentate** (toothed), **crenate** (rounded teeth), **lobed** (deep indentations), and **revolute** (edges rolled under). The margin is a key diagnostic character in plant identification and may correlate with ecology (e.g., serrate margins in temperate trees).

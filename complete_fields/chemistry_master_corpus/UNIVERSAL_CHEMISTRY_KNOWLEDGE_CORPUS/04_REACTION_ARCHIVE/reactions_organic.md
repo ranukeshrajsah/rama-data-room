@@ -1,3 +1,10 @@
+---
+title: "Reaction Archive — Organic Reactions (Part A)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/04_REACTION_ARCHIVE/reactions_organic.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Reaction Archive — Organic Reactions (Part A)
 - Archive ID: RXN-ORG
 - Authoring agent: W

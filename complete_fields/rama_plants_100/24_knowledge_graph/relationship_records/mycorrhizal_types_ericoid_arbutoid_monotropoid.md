@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Mycorrhizal Types: Ericoid, Arbutoid, Monotropoid
+title: "Relationship Records — Mycorrhizal Types: Ericoid, Arbutoid, Monotropoid"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/mycorrhizal_types_ericoid_arbutoid_monotropoid.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: mycorrhizal_types_ericoid_arbutoid_monotropoid
-document_type: dataset
 evidence_type: direct-experimental
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

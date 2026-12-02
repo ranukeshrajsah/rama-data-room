@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/edible_leaves_and_vegetables.md
 ---
 
 **Edible leaves and vegetables** include plant leaves, stems, shoots, and other vegetative parts consumed as food. They range from domesticated crops (lettuce, spinach, cabbage) to wild greens (amaranth, purslane, nettle) and include thousands of species worldwide. Leafy vegetables are particularly important for micronutrient (vitamin A, iron, calcium, folate) and dietary fiber intake.

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/infectious_diseases/canine_and_feline_medicine_overview.md
 ---
 
 Dogs and cats are the most common companion animals, and their health is a major focus of veterinary medicine. This document provides an educational overview of major diseases and health issues in dogs and cats.

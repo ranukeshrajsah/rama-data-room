@@ -1,3 +1,10 @@
+---
+title: "07 — Liquidity Risk: Funding, Market, and Regulatory Metrics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/07_Liquidity_Risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07 — Liquidity Risk: Funding, Market, and Regulatory Metrics
 
 ## 7.1 The Two Faces of Liquidity Risk

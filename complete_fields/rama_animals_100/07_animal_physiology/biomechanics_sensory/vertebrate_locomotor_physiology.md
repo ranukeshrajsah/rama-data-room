@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/vertebrate_locomotor_physiology.md
 ---
 
 **Locomotor physiology** is how vertebrates generate, coordinate, and control movement. It integrates muscle contraction, skeletal mechanics, neural control, cardiovascular-respiratory support, and energetic costs. This document covers the physiology of locomotion across vertebrate groups — swimming, flying, running, jumping — and the mechanisms that make movement efficient and adaptable.

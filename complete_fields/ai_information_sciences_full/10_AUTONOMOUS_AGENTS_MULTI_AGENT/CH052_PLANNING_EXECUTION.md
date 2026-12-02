@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div09-11
 keywords: [planning, execution, task decomposition, hierarchical planning, HTN, execution monitoring, plan repair, long-horizon tasks, scheduling]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/10_AUTONOMOUS_AGENTS_MULTI_AGENT/CH052_PLANNING_EXECUTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Planning, Execution, and Long-Horizon Task Management

@@ -5,6 +5,10 @@ department: "05_GEOMORPHOLOGY"
 authoring_agent: "AG-09"
 date: 2026-11-24
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/05_GEOMORPHOLOGY/tectonic_hillslope_karst/hillslope_tectonic_karst_geomorphology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Hillslope, Tectonic, and Karst Geomorphology — Slopes, Structures, and Dissolution Landscapes

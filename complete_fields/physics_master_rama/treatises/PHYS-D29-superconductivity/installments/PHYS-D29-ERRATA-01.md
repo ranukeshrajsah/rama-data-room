@@ -1,3 +1,11 @@
+---
+title: "PHYS-D29 ERRATA-01 — Bookkeeping Corrections"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Type:** bookkeeping/metadata corrections only (S4 protocol — no silent prose rewriting)"
+---
 # PHYS-D29 ERRATA-01 — Bookkeeping Corrections
 
 **Date:** 2026-11-24 · **Type:** bookkeeping/metadata corrections only (S4 protocol — no silent prose rewriting)

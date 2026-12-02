@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/tepui_flora.md
 ---
 
 **Tepui flora** is the plant life of the tabletop mountains (tepuis) of the Guiana Shield — ancient sandstone plateaus rising 1,000–3,000 m above the surrounding lowlands in Venezuela, Guyana, and Brazil. The tepuis are ecological islands with exceptionally high endemism (~40–50% of species endemic to individual tepuis or small clusters, estimates vary), shaped by isolation, poor soils, and fire.

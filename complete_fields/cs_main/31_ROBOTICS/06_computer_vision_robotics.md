@@ -14,6 +14,10 @@ sources: [Siciliano & Khatib Handbook of Robotics, Corke Robotics Vision and Con
 evidence_class: widely_accepted_practice
 related: [rob-05, rob-07, rob-08, cv-04]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/06_computer_vision_robotics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Computer Vision for Robotics

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [veterinary bacteriology, livestock diseases, bovine mastitis, foot-and-mouth disease, anthrax, brucellosis, tuberculosis, avian diseases, fish diseases, bacterial pathogens]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/19_VETERINARY_MICROBIOLOGY/CH095_bacterial_diseases_of_livestock_and_aquatic_animals.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Diseases of Livestock and Aquatic Animals

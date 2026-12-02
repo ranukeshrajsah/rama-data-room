@@ -1,3 +1,12 @@
+---
+title: "04 — The Quant Research Workflow: From Idea to Production"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/04_research_workflow_idea_to_production.md
+document_type: document
+last_reviewed: 2026-11-30
+bad_hypothesis: "\"Momentum works.\" Too vague — which momentum? Over what horizon? In which markets?"
+good_hypothesis: "\"12-month momentum (excluding the most recent month) predicts positive returns over the next month in US equities, with an information coefficient of at least 0.02.\""
+---
 # 04 — The Quant Research Workflow: From Idea to Production
 
 ## 4.1 The Research Lifecycle

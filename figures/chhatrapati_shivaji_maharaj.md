@@ -1,3 +1,10 @@
+---
+title: Chhatrapati shivaji maharaj
+corpus_id: figures
+corpus_path: figures/chhatrapati_shivaji_maharaj.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 CHATRAPATI SHIVAJI MAHARAJ
               A TREATISE ON THE LIFE, CONQUESTS, AND

@@ -1,3 +1,11 @@
+---
+title: 08 swift a modest proposal
+corpus_id: main
+corpus_path: main/09_essays_and_articles/08_swift_a_modest_proposal.md
+document_type: document
+last_reviewed: 2026-11-30
+jonathan_swift_s_a_modest_proposal: "SATIRE, IRONY, AND THE CRISIS OF IRELAND"
+---
 ================================================================================
 JONATHAN SWIFT'S A MODEST PROPOSAL: SATIRE, IRONY, AND THE CRISIS OF IRELAND
 A Comprehensive Treatise on the Essay That Defined Political Satire

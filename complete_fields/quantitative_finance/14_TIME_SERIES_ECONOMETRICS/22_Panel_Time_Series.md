@@ -1,3 +1,10 @@
+---
+title: 22. Panel Time Series and Large Cross-Sections
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/22_Panel_Time_Series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22. Panel Time Series and Large Cross-Sections
 
 ## 22.1 Panel Data Structure

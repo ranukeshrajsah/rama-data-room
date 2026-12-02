@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Paine 1966; Power et al. 1996; Estes et al. 2011; Schmitz et al. 2000
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/keystone_species_and_trophic_cascades.md
 ---
 
 A keystone species has an effect on its community that is disproportionate to its abundance or biomass. Trophic cascades are indirect effects that propagate through food webs when a predator's abundance changes. Together, these concepts describe how single species can shape entire ecosystems — a major theme in community ecology. This document examines the evidence for keystone species and trophic cascades, their mechanisms, and their limitations.

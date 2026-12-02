@@ -1,3 +1,10 @@
+---
+title: Ban Zhao
+corpus_id: figures
+corpus_path: figures/ban_zhao.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ban Zhao
 
 Ban Zhao (c. 45–116 CE) was a Chinese historian, scholar, and essayist of the Eastern Han dynasty whose work left a lasting imprint on Chinese historiography and gender discourse. Born into a prominent scholarly family, her father Ban Biao and brother Ban Gu were both distinguished historians who served at the Han court. Ban Zhao herself became one of the most learned women of her era, mastering classical texts, calligraphy, and the Confucian canon, and she played a significant role in the compilation of the Han Shu, the official history of the Han dynasty.

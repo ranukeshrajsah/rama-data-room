@@ -1,3 +1,10 @@
+---
+title: "15.3 Cross-Validation for Financial Machine Learning: Purging, Embossing, and Combinatorial Schemes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/03_CROSS_VALIDATION_FINANCIAL_ML_PURGED_EMBARGO_COMBINATORIAL.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.3 Cross-Validation for Financial Machine Learning: Purging, Embossing, and Combinatorial Schemes
 
 ## 15.3.1 Why Standard k-Fold Fails in Finance

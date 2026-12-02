@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/ananas.md
 ---
 
 *Ananas* Mill. is the pineapple genus of the bromeliad family Bromeliaceae, containing the pineapple (*A. comosus*) and its wild relatives. It is native to South America and is cultivated throughout the tropics.

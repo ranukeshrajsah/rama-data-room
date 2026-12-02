@@ -1,3 +1,10 @@
+---
+title: "21.09 — Emerging Market Currencies, Carry Trade, and Currency Investment"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/09_em_currencies_carry_trade.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.09 — Emerging Market Currencies, Carry Trade, and Currency Investment
 
 ## 1. Emerging Market Currencies: Characteristics and Risks

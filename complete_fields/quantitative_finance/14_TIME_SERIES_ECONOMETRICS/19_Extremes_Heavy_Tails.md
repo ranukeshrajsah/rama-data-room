@@ -1,3 +1,10 @@
+---
+title: 19. Extremes and Heavy Tails in Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/19_Extremes_Heavy_Tails.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19. Extremes and Heavy Tails in Financial Time Series
 
 ## 19.1 Why Extremes Matter

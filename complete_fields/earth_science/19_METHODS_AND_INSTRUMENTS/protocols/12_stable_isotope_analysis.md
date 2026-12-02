@@ -3,6 +3,10 @@ title: "Protocol: Stable Isotope Analysis (C, O, H, N, S)"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: stable_isotope_analysis
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/12_stable_isotope_analysis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Stable Isotope Analysis (C, O, H, N, S)

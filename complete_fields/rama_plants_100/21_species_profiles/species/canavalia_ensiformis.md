@@ -10,6 +10,7 @@ geographic_scope: regional — native to the Americas and Africa, now cultivated
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/species/canavalia_ensiformis.md
 ---
 
 ## Identification

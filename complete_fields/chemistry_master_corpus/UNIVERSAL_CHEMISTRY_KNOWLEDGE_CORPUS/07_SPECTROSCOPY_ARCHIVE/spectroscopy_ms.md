@@ -1,3 +1,10 @@
+---
+title: "Spectroscopy Archive — Mass Spectrometry (MS)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/07_SPECTROSCOPY_ARCHIVE/spectroscopy_ms.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Spectroscopy Archive — Mass Spectrometry (MS)
 
 - Archive: 07_SPECTROSCOPY_ARCHIVE

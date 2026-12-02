@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/plant_biodiversity/global_biodiversity_patterns.md
 ---
 
 Plant species richness on Earth is far from evenly distributed. Certain regions — the tropics, mountains, islands, and ancient landscapes — concentrate most of the world's plant diversity, while others, particularly high latitudes and extreme deserts, harbor relatively few species. These patterns reflect deep-time evolutionary history, climate, geology, and contemporary human impacts.

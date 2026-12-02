@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; tropical forestry pathology literature; FAO/IPGRI reports
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cedrela_wilt.md
 ---
 
 **Cedrela wilt** is a vascular wilt disease of Spanish cedar and related *Cedrela* species caused by the ascomycete fungus *Ceratocystis fimbriata* (in its broad sense, now often treated as a species complex). It is one of the most important diseases of tropical timber species, causing severe losses in plantations and natural forests in Latin America, Africa, and Asia. The disease has been particularly devastating in *Cedrela odorata* (Spanish cedar) plantations and has also been reported on other valuable tropical timber species.

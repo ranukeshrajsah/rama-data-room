@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/lilium.md
 ---
 
 *Lilium` L. is the lily genus of the lily family Liliaceae, containing ~100 species of perennial herbs distributed through temperate regions of the Northern Hemisphere. Lilies are among the most popular ornamental plants in the world and include many species of cultural and economic importance.

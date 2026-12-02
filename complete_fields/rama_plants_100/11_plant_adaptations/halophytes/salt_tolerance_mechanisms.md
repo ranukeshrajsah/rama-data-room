@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Munns & Tester 2008; Flowers & Colmer 2008; Apse & Blumwald 2007; Zhu 2001
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/halophytes/salt_tolerance_mechanisms.md
 ---
 
 **Salt tolerance** in halophytes is a multi-layered defense system that operates at the level of roots, shoots, cells, and organelles. Understanding these mechanisms requires distinguishing between the osmotic phase of salt stress (water uptake limitation) and the ionic phase (toxic accumulation of Na⁺ and Cl⁻), because halophytes deploy different strategies against each.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/river_connectivity_and_fish_passage_dams_barriers_and_migration.md
 ---
 
 River connectivity—the degree to which rivers are connected longitudinally (upstream-downstream), laterally (river-floodplain), and vertically (surface-groundwater)—is fundamental to the ecology of river ecosystems. Dams, weirs, and other barriers fragment rivers, blocking fish migration and altering river ecosystems. This document describes river connectivity, its importance, and the restoration of connectivity.

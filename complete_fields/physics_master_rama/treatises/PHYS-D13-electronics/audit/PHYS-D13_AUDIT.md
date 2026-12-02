@@ -1,3 +1,12 @@
+---
+title: "PHYS-D13 ELECTRONICS AND CIRCUIT PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D13-electronics/audit/PHYS-D13_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent review pass per standards/AUDIT_PROMPT.md · **Scope:** all 9 installments (66,329 words), plan files, 00_metadata.json"
+inputs_reviewed: "installments/PHYS-D13-Inst-01..09.md; plan/TOC_AND_ALLOCATION.md; plan/BIBLIOGRAPHY.md; 00_metadata.json; standards/AUDIT_PROMPT.md; standards/STANDARDS_ADDENDUM.md."
+---
 # PHYS-D13 ELECTRONICS AND CIRCUIT PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent review pass per standards/AUDIT_PROMPT.md · **Scope:** all 9 installments (66,329 words), plan files, 00_metadata.json

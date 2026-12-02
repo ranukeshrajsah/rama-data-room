@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/transport/mineral_long_distance_transport.md
 ---
 
 **Long-distance transport of mineral nutrients** is the movement of essential inorganic elements from roots (where they are absorbed) to shoots and other organs (where they are used), and their redistribution within the plant. Unlike carbon, which moves primarily in the phloem from sources to sinks, most mineral nutrients move upward in the **xylem** with the transpiration stream and are redistributed via the **phloem** only if phloem-mobile. This dual transport system — xylem for upward delivery, phloem for downward redistribution — determines nutrient distribution patterns, deficiency symptom locations, and the plant's ability to allocate resources to growing tissues.

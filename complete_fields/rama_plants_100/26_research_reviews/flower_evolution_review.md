@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/flower_evolution_review.md
 ---
 
 The **flower** is the defining innovation of angiosperms — a compressed reproductive shoot with differentiated perianth (sepals and petals), stamens, and carpels — and its evolution is one of the most debated topics in plant evolution. This review synthesizes current understanding of flower evolution: the developmental genetic basis of floral organs, the evolutionary origins of the flower, the diversity of floral forms, and the ongoing debates about its ancestry and function.

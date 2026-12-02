@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coral_bleaching_mechanisms_triggers_and_ecological_consequences.md
 ---
 
 Coral bleaching is the loss of color in corals caused by the expulsion of symbiotic algae (zooxanthellae) from coral tissues. Bleaching is a stress response that can lead to coral death if the stress persists. This document describes the mechanisms of coral bleaching, the triggers that cause it, and the ecological consequences for coral reef ecosystems.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/pharmacognosy_and_phytochemistry.md
 ---
 
 **Pharmacognosy** is the branch of pharmaceutical science concerned with the study of crude drugs of biological origin — primarily plants, but also animals and minerals — including their botanical identity, chemical composition, pharmacological activity, and quality control. **Phytochemistry** is the study of the chemical compounds produced by plants. Together, they provide the scientific framework for understanding how medicinal plants work.

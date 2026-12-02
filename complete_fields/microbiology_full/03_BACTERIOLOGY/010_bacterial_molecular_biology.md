@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-10
 keywords: [gene expression, operons, sigma factors, two-component systems, quorum sensing, small RNAs, riboswitches, transcription, translation, secretion systems, cell division, chromosome organization, stress response, protein folding]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/010_bacterial_molecular_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bacterial Molecular Biology

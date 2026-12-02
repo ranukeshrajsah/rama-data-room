@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/annonaceae.md
 ---
 
 **Annonaceae** (the custard-apple or soursop family) is a large tropical family of roughly **2,200–2,400 species** in ~130–140 genera (POWO estimates). Members are predominantly **woody trees, shrubs, or lianas**, characterized by **alternate leaves**, **trimerous flowers** (parts in threes), **numerous spirally arranged stamens and carpels**, **inferior ovaries**, and often **aggregate fruits** (multiple carpels fused into a syncarp). The family includes important tropical fruit crops such as soursop (*Annona muricata*) and sugar-apple (*A. squamosa*).

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/community_ecology/niche_theory_and_niche_construction.md
 ---
 
 **Niche theory** is the framework for understanding how species coexist by partitioning resources and environmental conditions. The **niche** of a species is the set of conditions and resources it requires and the way it interacts with its environment and other species. **Niche construction** is the process by which organisms modify their environment, creating or altering the conditions they experience. Niche theory explains community assembly, species coexistence, and the maintenance of biodiversity (see `community_assembly.md`, `plant_coexistence.md`, `beta_diversity_and_species_turnover.md`).

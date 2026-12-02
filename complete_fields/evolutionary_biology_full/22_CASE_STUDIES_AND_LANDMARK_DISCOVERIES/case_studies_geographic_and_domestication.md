@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-casea
 keywords: [Galápagos tortoise, Chelonoidis, island radiation, shell morphology, conservation genetics, Lonesome George, African cichlid, speciation, sexual selection, stickleback, Gasterosteus, parallel evolution, armor plates, QTL, David Kingsley, marine-freshwater transition]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/case_studies_geographic_and_domestication.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Case Studies in Geographic Radiation and Domestication — Galápagos Tortoises, African Cichlids, and Stickleback Freshwater Adaptation

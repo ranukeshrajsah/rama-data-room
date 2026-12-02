@@ -1,3 +1,10 @@
+---
+title: "Commodity Instruments: Futures, Forwards, ETFs, ETCs, and Physical Commodities"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/07_COMMODITY_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Commodity Instruments: Futures, Forwards, ETFs, ETCs, and Physical Commodities
 
 ## 1. Overview

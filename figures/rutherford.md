@@ -1,3 +1,10 @@
+---
+title: Rutherford
+corpus_id: figures
+corpus_path: figures/rutherford.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     ERNEST RUTHERFORD
                     A Comprehensive Scientific Biography

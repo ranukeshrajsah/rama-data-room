@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/wetland_fish_ecology_and_freshwater_fish_communities.md
 ---
 
 Wetland fish—fish that live in or depend on wetland habitats—are among the most diverse and important fish groups in freshwater ecosystems. Wetlands provide critical habitat for many fish species, including spawning, nursery, and feeding habitats. This document describes wetland fish ecology, the fish that live in wetlands, and the conservation challenges they face.

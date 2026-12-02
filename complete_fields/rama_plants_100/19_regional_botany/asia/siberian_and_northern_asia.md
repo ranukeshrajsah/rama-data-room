@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/siberian_and_northern_asia.md
 ---
 
 **Siberian and northern Asian flora** covers Russia east of the Urals — Siberia, the Russian Far East, and northern Mongolia — a vast region of boreal forest (taiga), tundra, and steppe, with ~10,000–15,000 vascular plant species (estimates vary). The flora is characterized by circumpolar boreal species, cold-adapted plants, and relict Tertiary elements.

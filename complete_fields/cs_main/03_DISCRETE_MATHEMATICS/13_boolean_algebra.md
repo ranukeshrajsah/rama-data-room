@@ -14,6 +14,10 @@ abstract: "Boolean algebra: axioms, operations, theorems, normal forms, logic mi
 keywords: [Boolean algebra, Boolean functions, logic minimization, Karnaugh maps, Quine-McCluskey, digital circuits]
 sources: [Enderton "Elements of Set Theory", Rosen "Discrete Mathematics", Mano "Digital Design"]
 related: [dm-propositional-logic, dm-set-theory-basics, eq-handshake-lemma]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/13_boolean_algebra.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Boolean Algebra: Theory and Applications

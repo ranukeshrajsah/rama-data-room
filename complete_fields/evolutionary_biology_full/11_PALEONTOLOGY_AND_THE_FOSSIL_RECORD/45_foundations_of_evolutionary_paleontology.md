@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-paleo
 keywords: [fossils, evolutionary evidence, taphonomy, sedimentary record, trace fossils, biomarkers, fossil biases, transitional fossils]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/11_PALEONTOLOGY_AND_THE_FOSSIL_RECORD/45_foundations_of_evolutionary_paleontology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Foundations of Evolutionary Paleontology

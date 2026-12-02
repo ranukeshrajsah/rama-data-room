@@ -1,3 +1,10 @@
+---
+title: PHYS-D04-dimensional-analysis-measurement
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D04-dimensional-analysis-measurement/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D04-dimensional-analysis-measurement
 
 PHYS-D04-dimensional-analysis-measurement — part of the Rama platform.

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Violle et al. 2007; Cadotte et al. 2011; McGill et al. 2006; Lavorel & Garnier 2002
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/functional_trait_ecology.md
+document_type: document
 ---
 
 Functional trait ecology studies how animal traits — body size, diet, mobility, reproductive strategy, stress tolerance — determine species' roles in communities and ecosystems. Traits are the mechanistic link between species and ecosystem function. This document examines trait-based approaches to community ecology.

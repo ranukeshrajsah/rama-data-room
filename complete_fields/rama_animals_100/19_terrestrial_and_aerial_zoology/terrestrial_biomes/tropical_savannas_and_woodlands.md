@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/tropical_savannas_and_woodlands.md
 ---
 
 Savannas are tropical and subtropical grasslands characterized by scattered trees and shrubs. They are found in regions with a distinct wet and dry season, and they support diverse communities of plants and animals. Savannas are among the most biodiverse terrestrial ecosystems on Earth, and they play important roles in global carbon cycling and climate regulation. This document describes savanna ecology, its animal communities, and its conservation significance.

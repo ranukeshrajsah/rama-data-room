@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/terrestrial_conservation.md
 ---
 
 Terrestrial conservation is the practice of protecting land-based ecosystems, species, and habitats from threats such as habitat loss, overexploitation, pollution, and climate change. It encompasses a wide range of approaches, from protected areas and sustainable land management to species recovery and habitat restoration. This document describes the major threats to terrestrial biodiversity, the conservation tools available, and the challenges of implementing effective terrestrial conservation.

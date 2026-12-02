@@ -16,6 +16,10 @@ sources:
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/25_ARTIFICIAL_INTELLIGENCE/04_adversarial_search.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Adversarial Search and Game Playing

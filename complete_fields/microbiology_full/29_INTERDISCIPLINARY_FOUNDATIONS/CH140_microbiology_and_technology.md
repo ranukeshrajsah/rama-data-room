@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [microbial technology, biotechnology, fermentation, bioprocessing, instrumentation, bioengineering, diagnostics, vaccines]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/29_INTERDISCIPLINARY_FOUNDATIONS/CH140_microbiology_and_technology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbiology and Technology

@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/food_webs_energy_flow.md
 ---
 
 Invertebrates dominate animal food webs and perform essential roles in energy flow and biogeochemical cycling. This document examines how invertebrates transfer energy through ecosystems, their trophic roles, and their contributions to nutrient cycling.

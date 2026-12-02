@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5041
 status: completed
 evidence_notes: Standard seismological theory (Aki & Richards; Stein & Wysession; Lay & Wallace; Udias). Equations verified against standard formulations. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/03_GEOPHYSICS/seismology/seismology_and_seismic_waves.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Seismology and Seismic Waves

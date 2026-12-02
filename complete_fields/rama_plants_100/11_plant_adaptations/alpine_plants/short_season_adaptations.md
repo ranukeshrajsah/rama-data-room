@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Körner 2003; Larcher 2003; Billings & Mooney 1968; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/alpine_plants/short_season_adaptations.md
 ---
 
 **Short-season adaptations** are the suite of traits that allow plants to complete their life cycle, or at least reproduce, within a growing season that may last only a few weeks. In alpine and arctic environments, the period above freezing and with adequate light may be compressed to 6–12 weeks, and plants must balance rapid growth, reproduction, and stress tolerance within this window.

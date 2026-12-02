@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/protostomia.md
 ---
 
 Protostomes are the largest and most diverse clade of animals, comprising the vast majority of animal species. They are defined by a specific developmental pattern: during embryonic development, the first opening to form (the blastopore) becomes the mouth, while the anus forms later. Protostomes include arthropods, molluscs, annelids, nematodes, flatworms, rotifers, and many other phyla. This document provides an overview of the major protostome phyla, their characteristics, and their evolutionary relationships.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_classification.md
 ---
 
 **Crop classification** is the systematic organization of cultivated plants into categories based on botanical, agronomic, and economic criteria. Classification is essential for germplasm management, breeding programme organization, and international trade and regulation.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/ground_meristem.md
 ---
 
 The **ground meristem** is a primary meristem that produces the **ground tissues** — parenchyma, collenchyma, and sclerenchyma. It is one of the three primary meristems (along with procambium and protoderm) derived from the apical meristem. The ground meristem differentiates into the bulk of the plant body — cortex, pith, and ground tissue systems.

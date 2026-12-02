@@ -10,6 +10,7 @@ geographic_scope: global — all forest ecosystems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/forest_trees_and_silviculture.md
 ---
 
 **Forest trees** are the dominant woody plants of forest ecosystems — long-lived, tall-growing species that form the structural and functional backbone of forests. **Silviculture** is the practice of controlling the establishment, growth, composition, health, and quality of forests to meet specified objectives — timber production, watershed protection, wildlife habitat, recreation, or aesthetic values. Silviculture integrates ecology, physiology, genetics, and economics to manage forest stands over decades to centuries.

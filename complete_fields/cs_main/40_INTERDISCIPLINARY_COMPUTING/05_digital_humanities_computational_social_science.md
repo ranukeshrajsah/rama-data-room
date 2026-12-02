@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["idc-004", "idc-007", "idc-008"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/40_INTERDISCIPLINARY_COMPUTING/05_digital_humanities_computational_social_science.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Digital Humanities and Computational Social Science

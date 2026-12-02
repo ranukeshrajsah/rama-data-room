@@ -11,6 +11,10 @@ evidence_notes: |
   adjustment. Entries flag established vs. empirical vs. model-dependent
   status. Citations kept to canonical texts and seminal papers without
   fabricated details.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/laws_and_theories/geological_principles_and_laws.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geological Principles and Laws

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/rice.md
 ---
 
 **Rice** (*Oryza sativa* L.) is the world's most important food crop by human consumption, providing roughly half of the calories for more than four billion people. It is a domesticated grass in the family Poaceae, genus *Oryza*, and is grown on about 160 million hectares worldwide, predominantly in Asia.

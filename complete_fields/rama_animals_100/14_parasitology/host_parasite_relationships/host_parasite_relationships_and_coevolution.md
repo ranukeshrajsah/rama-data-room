@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/host_parasite_relationships/host_parasite_relationships_and_coevolution.md
 ---
 
 A host–parasite relationship is an ecological and evolutionary interaction in which one organism (the parasite) lives in or on another (the host) and draws resources from it. These relationships range from mildly burdensome to lethal, and they shape host physiology, behaviour, population dynamics, community structure, and evolution on both sides. Understanding them requires distinguishing several distinct processes that are often conflated: infection, disease, virulence, pathogenicity, and parasitism itself.

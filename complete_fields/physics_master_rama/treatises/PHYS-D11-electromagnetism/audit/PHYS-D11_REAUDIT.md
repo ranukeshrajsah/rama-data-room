@@ -1,3 +1,11 @@
+---
+title: "PHYS-D11 ELECTROMAGNETISM — REAUDIT (post-errata verification)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D11-electromagnetism/audit/PHYS-D11_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Trigger:** disposition of all findings in `audit/PHYS-D11_AUDIT.md` via `installments/PHYS-D11-ERRATA-01.md`."
+---
 # PHYS-D11 ELECTROMAGNETISM — REAUDIT (post-errata verification)
 
 **Date:** 2026-11-24 · **Trigger:** disposition of all findings in `audit/PHYS-D11_AUDIT.md` via `installments/PHYS-D11-ERRATA-01.md`.

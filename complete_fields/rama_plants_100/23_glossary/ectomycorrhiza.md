@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/ectomycorrhiza.md
 ---
 
 **Ectomycorrhiza** (ECM) is a type of mycorrhizal association where the fungus forms a sheath (mantle) around the root surface and penetrates between root cells (Hartig net) without entering them. It is common in temperate and boreal trees (oaks, pines, birches, beeches) and provides enhanced nutrient and water uptake.

@@ -1,3 +1,10 @@
+---
+title: "Interest-Rate Derivatives I: Swaps, Caps, Floors, and Swaptions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/09_IR_DERIVATIVES_SWAPS_CAPS_FLOORS_SWAPTIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Interest-Rate Derivatives I: Swaps, Caps, Floors, and Swaptions
 
 ## 9.1 The Interest-Rate Derivative Landscape

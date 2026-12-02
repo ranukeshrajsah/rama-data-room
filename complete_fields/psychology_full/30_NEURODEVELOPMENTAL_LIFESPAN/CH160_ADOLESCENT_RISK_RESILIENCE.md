@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-160
 keywords: [adolescent-risk, risk-taking, resilience, puberty, peer-influence, sensation-seeking, adolescent-development]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH160_ADOLESCENT_RISK_RESILIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Adolescent Risk-Taking and Resilience

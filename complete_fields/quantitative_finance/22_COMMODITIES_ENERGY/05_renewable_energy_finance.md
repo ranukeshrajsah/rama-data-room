@@ -1,3 +1,10 @@
+---
+title: "22.05 — Renewable Energy Finance: Investment, Risk, and Policy"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/05_renewable_energy_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.05 — Renewable Energy Finance: Investment, Risk, and Policy
 
 ## 1. The Renewable Energy Investment Landscape

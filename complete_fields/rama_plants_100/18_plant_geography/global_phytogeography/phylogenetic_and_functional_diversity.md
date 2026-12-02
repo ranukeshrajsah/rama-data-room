@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/phylogenetic_and_functional_diversity.md
 ---
 
 **Phylogenetic diversity (PD)** and **functional diversity (FD)** extend the species-count approach of classical phytogeography by measuring the *evolutionary history* and *ecological function* represented in a flora, rather than just the number of species. They answer different questions: species richness counts taxa; PD counts the evolutionary branches connecting them; FD counts the range of ecological roles they perform. Integrating all three gives a fuller picture of what a flora contains and why it matters — see *quantitative_biogeography_metrics.md* for the metrics framework and *phytogeographic_element_analysis.md* for compositional analysis.

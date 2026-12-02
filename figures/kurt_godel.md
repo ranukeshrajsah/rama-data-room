@@ -1,3 +1,10 @@
+---
+title: Kurt godel
+corpus_id: figures
+corpus_path: figures/kurt_godel.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             KURT GÖDEL, 1906–1978
     A TREATISE ON THE LIFE AND WORK OF THE

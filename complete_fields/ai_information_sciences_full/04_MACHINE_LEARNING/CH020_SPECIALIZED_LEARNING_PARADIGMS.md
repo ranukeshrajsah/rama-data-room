@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04rem-05
 keywords: [transfer learning, domain adaptation, meta-learning, few-shot learning, continual learning, online learning, active learning, federated learning, causal machine learning]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/04_MACHINE_LEARNING/CH020_SPECIALIZED_LEARNING_PARADIGMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Specialized Learning Paradigms: Transfer, Meta-Learning, Continual, Federated, and Causal ML

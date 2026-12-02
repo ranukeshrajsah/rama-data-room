@@ -14,6 +14,10 @@ abstract: "How the scientific method operates in computer science: the interplay
 keywords: [scientific method, empirical research, theory, experiment, reproducibility, CS research methodology]
 sources: [Denning 1985, Parnas & Clements 1986 "A rational design process", ACM Code of Ethics, Naur 1985 "Computing: a human activity"]
 related: [cs-foundations-cs-math-engineering, cs-foundations-definition-scope]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/08_scientific_method_in_computing.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Scientific Method in Computing

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/deep_sea_seamount_communities_and_submarine_mountain_ecology.md
 ---
 
 Deep-sea seamount communities—the communities of organisms that live on seamounts—are among the most diverse and unique ecosystems on Earth. Seamounts are isolated submarine mountains that rise from the abyssal plain to within a few hundred metres of the surface, and they support communities of organisms that are adapted to the unique conditions of seamount environments. This document describes seamount communities, their animal fauna, and their ecological significance.

@@ -1,3 +1,10 @@
+---
+title: Lycurgus of sparta
+corpus_id: figures
+corpus_path: figures/lycurgus_of_sparta.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      LYCURGUS OF SPARTA
           LEGENDARY LAWGIVER OF THE SPARTAN STATE,

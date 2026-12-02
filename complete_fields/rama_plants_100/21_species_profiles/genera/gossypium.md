@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/gossypium.md
 ---
 
 *Gossypium* L. is the cotton genus of the mallow family Malvaceae, containing the world's most important fibre crops and dozens of wild relatives. Cotton is one of the oldest domesticated plants and a cornerstone of the global textile industry.

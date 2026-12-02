@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["Berners-Lee, 'Weaving the Web', 1999", "RFC 3986, Uniform Resource Identifier (URI): Generic Syntax", "WHATWG URL Standard", "W3C HTML Living Standard"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/03_world_wide_web.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The World Wide Web

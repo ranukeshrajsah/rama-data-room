@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-026
 keywords: [sleep, dreams, sleep-stages, rem-sleep, sleep-disorders, circadian-rhythm]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH026_SLEEP_DREAMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Sleep and Dreams

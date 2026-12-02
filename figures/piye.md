@@ -1,3 +1,10 @@
+---
+title: Piye
+corpus_id: figures
+corpus_path: figures/piye.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          PIYE
           King of Kush, Lord of the Two Lands,

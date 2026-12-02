@@ -4,6 +4,10 @@ authoring_agent: AG-TP7
 date: 2026-11-25
 revision: "Expanded ~220 terms across all letter sections; added See also cross-reference clusters"
 scope: Earth Sciences master glossary
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/26_FINAL_SYNTHESIS/master_glossary.md
+document_type: meta
+last_reviewed: 2026-11-25
 ---
 
 # Master Glossary — Earth Sciences

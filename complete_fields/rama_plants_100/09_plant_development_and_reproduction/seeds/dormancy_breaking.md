@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/seeds/dormancy_breaking.md
 ---
 
 **Dormancy breaking** refers to the suite of treatments and natural processes that terminate seed dormancy and permit germination. For agriculture, restoration ecology, and seed banking, controlled dormancy breaking is essential: crop seeds must germinate uniformly, restoration species must establish reliably, and seed bank protocols must accurately assess viability. Methods range from simple physical treatments (scarification) to complex physiological manipulations (stratification, chemical treatments), each targeting specific dormancy mechanisms (see `seed_dormancy.md`, `germination_physiology.md`).

@@ -1,3 +1,10 @@
+---
+title: Wangari maathai
+corpus_id: figures
+corpus_path: figures/wangari_maathai.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          WANGARI MAATHAI
               A Comprehensive Biographical Study

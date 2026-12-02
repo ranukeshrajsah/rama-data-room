@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_ecology/plant_insect_chemical_communication.md
 ---
 
 **Plant–insect chemical communication** encompasses the chemical signals exchanged between plants and insects — including plant volatile organic compounds (VOCs) that attract pollinators and natural enemies of herbivores, herbivore-induced plant volatiles (HIPVs) that recruit predators, insect pheromones and kairomones that plants exploit, and plant defensive compounds that deter or intoxicate herbivores. This communication is a central feature of plant-insect ecological interactions and drives coevolutionary arms races.

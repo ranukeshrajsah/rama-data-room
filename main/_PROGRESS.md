@@ -1,3 +1,10 @@
+---
+title: "Corpus build plan — 28 categories x 10 entries (280 total)"
+corpus_id: main
+corpus_path: main/_PROGRESS.md
+document_type: meta
+last_reviewed: 2026-11-30
+---
 # Corpus build plan — 28 categories x 10 entries (280 total)
 Format: [x] done (>=10,000 words, verified) | [~] in progress | [ ] pending
 Rule: never mark [x] without a passing wc -w count.

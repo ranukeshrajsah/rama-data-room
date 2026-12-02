@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, nervous, reproductive, skeletal
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/01_nonbilaterians/cnidarian_classes.md
 ---
 
 Cnidaria is divided into four main classes, each with distinct body plans, life cycles, and ecological roles. This document surveys the classes in detail; for general cnidarian anatomy and physiology, see `cnidaria.md`.

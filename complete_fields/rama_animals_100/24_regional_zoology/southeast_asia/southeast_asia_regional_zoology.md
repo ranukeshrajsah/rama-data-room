@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: rainforest, mangrove, montane forest, wetland, coastal and island ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/southeast_asia/southeast_asia_regional_zoology.md
 ---
 
 Southeast Asia is a global biodiversity hotspot where continental and insular faunas meet. Mainland Southeast Asia connects South Asia to East Asia through Indochina, Myanmar, Thailand, Laos, Cambodia, Vietnam and peninsular Malaysia. Insular Southeast Asia includes the Philippines, Indonesia, Borneo, Sumatra, Java, Sulawesi, New Guinea and many smaller islands. The region’s animal life reflects ancient land bridges, volcanic islands, monsoon forests, mangroves and intense human influence.

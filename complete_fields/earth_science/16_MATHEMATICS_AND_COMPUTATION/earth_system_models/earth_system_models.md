@@ -9,6 +9,10 @@ date: 2026-11-24
 word_count: 5239
 status: draft
 evidence_notes: Standard governing equations and modeling practice; equations verified against canonical forms. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/16_MATHEMATICS_AND_COMPUTATION/earth_system_models/earth_system_models.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # EARTH SYSTEM MODELS AND GOVERNING EQUATIONS

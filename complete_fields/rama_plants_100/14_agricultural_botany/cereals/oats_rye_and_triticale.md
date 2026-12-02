@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/oats_rye_and_triticale.md
 ---
 
 This document covers three temperate cereals: **oats** (*Avena sativa* L.), **rye** (*Secale cereale* L.), and **triticale** (*× Triticosecale* Wittmack). Each has distinct characteristics, uses, and breeding programmes.

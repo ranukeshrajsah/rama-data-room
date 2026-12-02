@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Poulin 1998; Poulin 2011; Clayton & Moore 1997; Kennedy 2006
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/parasitic_adaptations.md
+document_type: document
 ---
 
 Parasitism is one of the most widespread and successful life strategies in the animal kingdom. Parasites — organisms that live on or in a host and obtain nutrients at the host's expense — range from microscopic protozoa to large helminths and parasitic crustaceans. This document covers the morphological, physiological, and life-cycle adaptations that enable parasitism, and the host–parasite evolutionary dynamics they generate.

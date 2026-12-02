@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/asplenium.md
 ---
 
 *Asplenium* L. is the spleenwort genus of the family Aspleniaceae, containing roughly 700–900 species — one of the largest genera of ferns. Spleenworts range from tiny filmy ferns of humid ravines to robust species of cliffs and forest floors.

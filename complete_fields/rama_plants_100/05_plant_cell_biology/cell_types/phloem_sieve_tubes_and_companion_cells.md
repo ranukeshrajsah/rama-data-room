@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/phloem_sieve_tubes_and_companion_cells.md
 ---
 
 **Phloem** is the vascular tissue responsible for transporting photosynthates (sugars, amino acids) from sources (leaves, storage organs) to sinks (roots, fruits, seeds, growing tissues). It consists of **sieve tube elements** — dead at maturity with sieve plates that allow bulk flow — and **companion cells** — living cells that support and regulate sieve tube function. Together they form the functional unit of phloem transport.

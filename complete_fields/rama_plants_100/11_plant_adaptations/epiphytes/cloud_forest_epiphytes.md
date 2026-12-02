@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Nadkarni 2000; Bruijnzeel 2001; Kappelle 1996; Bohlman et al. 1995
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/epiphytes/cloud_forest_epiphytes.md
 ---
 
 **Cloud forest epiphytes** are plants that grow on trees in cloud forests — tropical montane forests where clouds frequently envelop the canopy. These forests are characterized by high humidity, frequent fog, and nutrient-poor soils, creating unique conditions for epiphytes.

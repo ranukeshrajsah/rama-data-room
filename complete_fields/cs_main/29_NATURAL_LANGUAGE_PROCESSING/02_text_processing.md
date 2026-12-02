@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP 3rd ed. ch. 2-3, Manning & Schutze ch. 2, Kudo &
 evidence_class: widely_accepted_practice
 related: [nlp-01, nlp-05, nlp-14]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/02_text_processing.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Text Processing: Tokenization, Normalization, and Preprocessing Pipelines

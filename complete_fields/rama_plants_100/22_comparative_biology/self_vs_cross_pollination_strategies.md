@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/self_vs_cross_pollination_strategies.md
 ---
 
 **Self-pollination** is the transfer of pollen to the stigma of the same flower (autogamy) or to another flower on the same plant (geitonogamy); it produces genetically uniform offspring. **Cross-pollination** is the transfer of pollen between genetically different plants (xenogamy); it produces genetically diverse offspring. Most angiosperms are facultative — capable of both — but many are strongly biased by morphology, phenology, or genetic self-incompatibility. This document focuses on the strategic trade-offs; for the existing detailed treatment see `09_plant_development_and_reproduction/pollination/self_vs_cross_pollination.md`.

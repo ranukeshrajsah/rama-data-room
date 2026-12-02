@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/birds.md
 ---
 
 Birds (class Aves) are the only living dinosaurs — a diverse group of over 10,000 described species that evolved from theropod dinosaurs in the Jurassic period and diversified into the dominant aerial vertebrates. Birds are found in virtually every habitat on Earth, from the Arctic tundra to tropical rainforests to the open ocean, and they play crucial roles in ecosystems as predators, prey, pollinators, seed dispersers, and indicators of environmental health. This document provides an overview of avian diversity, anatomy, physiology, ecology, and evolution.

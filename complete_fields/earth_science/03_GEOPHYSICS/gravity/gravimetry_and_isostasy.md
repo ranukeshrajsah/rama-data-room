@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5173
 status: first_pass
 evidence_notes: Standard textbook-level geodesy and geophysics (Heiskanen & Moritz; Telford; Lowrie; Vaníček & Krakiwsky; Watts et al. flexure). Equations verified dimensionally. Satellite mission facts (GRACE/GRACE-FO, GOCE, EGM) are well-established; magnitudes hedged where published estimates vary. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/03_GEOPHYSICS/gravity/gravimetry_and_isostasy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gravimetry and Isostasy

@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 17 — GENERAL RELATIVITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/installments/PHYS-D17-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D17
+department: "IV — Modern Physics and Relativity"
+domain_number: 17
+domain_title: General Relativity
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "7,020 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 5 of 9 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–5 through §5.5: manifolds, tensors, connections, curvature, geodesics, Killing vectors, field equations, energy–momentum tensor, Bianchi identity; variational calculus"
+primary_subjects: "Junction conditions (Israel formalism), Palatini/tetrad/scalar-tensor/f(R) formulations, equation catalog, theoretical frameworks of GR"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D16, PHYS-D33, PHYS-D34, PHYS-D35, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D48"
+mathematical_requirements: "Distribution theory (delta-function sources), hypersurface geometry, alternative variational principles"
+experimental_requirements: None assumed
+primary_sources: "Einstein 1907/1915/1916/1917; Hilbert 1915; Brans–Dicke 1961; Dirac action formalism"
+secondary_sources: "MTW; Wald; Carroll; Weinberg; Landau–Lifshitz; Straumann; Hawking–Ellis; Stephani et al.; Poisson–Will; Will; Israel 1966"
+known_limitations: "Installments 6–9 pending; Parts 6–15 incomplete; Part 5 now complete through §5.8; Part 6 opened through §6.5"
+next_installment: "PHYS-D17-Inst-06.md (Part 6 §6.6–6.11; then Part 7 §7.1 onward)"
+---
 # PHYSICS DOMAIN 17 — GENERAL RELATIVITY
 
 ```

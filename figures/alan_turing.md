@@ -1,3 +1,10 @@
+---
+title: Alan turing
+corpus_id: figures
+corpus_path: figures/alan_turing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ALAN TURING, 1912–1954 CE
      A TREATISE ON THE LIFE, MATHEMATICAL AND COMPUTER

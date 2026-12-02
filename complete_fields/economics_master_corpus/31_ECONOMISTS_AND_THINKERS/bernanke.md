@@ -6,6 +6,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: monetary-economics specialist
 date: 2026-11-24
+title: "Ben Bernanke (1953–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/bernanke.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ben Bernanke (1953–present)

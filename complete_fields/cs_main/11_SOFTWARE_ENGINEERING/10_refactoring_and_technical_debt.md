@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-08", "se-11-11", "se-11-18"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/10_refactoring_and_technical_debt.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Refactoring and Technical Debt

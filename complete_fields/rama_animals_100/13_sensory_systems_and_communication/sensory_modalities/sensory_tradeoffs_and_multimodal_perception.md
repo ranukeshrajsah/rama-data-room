@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Stevens 2013; Cronin et al. 2014; Partan & Marler 2005; Heesy & Halpern 2010
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/sensory_tradeoffs_and_multimodal_perception.md
+document_type: document
 ---
 
 Animals rely on multiple sensory modalities simultaneously — vision, hearing, olfaction, taste, touch, and others. No animal has unlimited sensory capacity; sensory systems involve trade-offs in neural investment, morphological space, and behavioural allocation. This document covers the trade-offs that shape sensory systems and the integration of multimodal information.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-079
 keywords: [group-therapy, family-therapy, couples-therapy, systemic-therapy, interpersonal-psychotherapy]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH079_GROUP_FAMILY_COUPLES_THERAPY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Group, Family, and Couples Therapy

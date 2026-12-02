@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-148
 keywords: [aggression, violence, anger, hostile-aggression, instrumental-aggression, social-learning-theory]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH148_AGGRESSION_VIOLENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Aggression and Violence

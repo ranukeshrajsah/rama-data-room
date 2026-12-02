@@ -1,3 +1,10 @@
+---
+title: Jan van eyck
+corpus_id: figures
+corpus_path: figures/jan_van_eyck.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       JAN VAN EYCK
              A Comprehensive Biography

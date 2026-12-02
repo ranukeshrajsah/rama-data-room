@@ -14,6 +14,10 @@ abstract: "Recurrence relations: definitions, solving linear recurrences, charac
 keywords: [recurrence relations, characteristic equation, generating functions, divide and conquer, Fibonacci, algorithm analysis]
 sources: [Cormen "Introduction to Algorithms", Rosen "Discrete Mathematics", Graham "Concrete Mathematics"]
 related: [dm-combinatorics-counting, dm-mathematical-induction, eq-master-theorem]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/11_recurrence_relations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Recurrence Relations: Theory and Applications

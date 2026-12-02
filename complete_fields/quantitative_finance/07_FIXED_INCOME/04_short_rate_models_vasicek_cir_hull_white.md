@@ -1,3 +1,11 @@
+---
+title: "04. Short-Rate Models: Vasicek, CIR, and Hull–White"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/04_short_rate_models_vasicek_cir_hull_white.md
+document_type: document
+last_reviewed: 2026-11-30
+limitation: "Gaussian rates go negative with positive probability. $\\Pr(r_t<0) = \\Phi\\bigl(-\\mathbb{E}[r_t]/\\mathrm{sd}(r_t)\\bigr)$, which is non-negligible for typical parameters at long horizons. Post-2008 negative rates made this less objectionable, but pre-crisis the model was criticized; in practice negative-rate regions are handled by shifted/lognormal variants."
+---
 # 04. Short-Rate Models: Vasicek, CIR, and Hull–White
 
 ## 4.1 Introduction

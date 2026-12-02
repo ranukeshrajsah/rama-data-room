@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/skeletal_systems_comparative.md
 ---
 
 The **skeleton** is the animal's structural framework — the system that resists mechanical forces, provides attachment for muscles, protects organs, and (in many animals) stores minerals. Animal skeletons come in three fundamental types — **hydrostatic**, **exoskeletal**, and **endoskeletal** — and their diversity reflects different solutions to the same engineering problem: how to support, move, and protect the body. Understanding skeletal systems requires understanding materials, mechanics, and evolutionary history.

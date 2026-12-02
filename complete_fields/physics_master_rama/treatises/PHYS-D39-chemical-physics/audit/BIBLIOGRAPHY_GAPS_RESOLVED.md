@@ -1,3 +1,11 @@
+---
+title: "PHYS-D39 — Bibliography Gaps Resolved (Audit)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D39-chemical-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` only; `00_metadata.json` and installments untouched."
+---
 # PHYS-D39 — Bibliography Gaps Resolved (Audit)
 
 **Date:** 2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` only; `00_metadata.json` and installments untouched.

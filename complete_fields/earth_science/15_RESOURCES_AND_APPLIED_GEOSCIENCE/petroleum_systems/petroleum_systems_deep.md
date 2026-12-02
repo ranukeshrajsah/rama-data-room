@@ -8,6 +8,10 @@ date: "2026-11-24"
 word_count: ~5000
 status: "first_pass"
 evidence_notes: "General technical knowledge of petroleum geology and engineering; field parameters reflect published descriptions of named reservoirs and basins circa 2020–2025 and will evolve."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/15_RESOURCES_AND_APPLIED_GEOSCIENCE/petroleum_systems/petroleum_systems_deep.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Petroleum Systems: Elements, Processes, and Unconventional Resources

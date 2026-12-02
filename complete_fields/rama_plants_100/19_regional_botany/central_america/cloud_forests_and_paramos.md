@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/central_america/cloud_forests_and_paramos.md
 ---
 
 **Cloud forests and páramos** are the two major high-elevation ecosystems of Central America — narrow belts of montane forest and high-altitude grassland that harbor exceptional biodiversity and endemism. They occur on the volcanic highlands and Talamanca Mountains, typically above 1,500 m.

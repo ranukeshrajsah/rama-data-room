@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-architect
 keywords: [metadata, YAML frontmatter, schema, domain_id, versioning, controlled-vocabulary]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/00_CORPUS_ARCHITECTURE/METADATA_SCHEMA.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Metadata Schema — YAML Frontmatter Specification

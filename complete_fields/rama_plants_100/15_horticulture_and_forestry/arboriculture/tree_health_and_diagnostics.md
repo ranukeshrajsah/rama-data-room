@@ -10,6 +10,7 @@ geographic_scope: global — all tree species
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/arboriculture/tree_health_and_diagnostics.md
 ---
 
 **Tree health and diagnostics** is the science and practice of assessing the condition of trees, identifying the causes of decline or disease, and determining appropriate management responses. Trees are long-lived organisms that can be affected by a wide range of biotic (pests, pathogens) and abiotic (environmental stress, mechanical damage) factors. Accurate diagnosis is essential for effective management — incorrect diagnosis leads to ineffective treatment and wasted resources.

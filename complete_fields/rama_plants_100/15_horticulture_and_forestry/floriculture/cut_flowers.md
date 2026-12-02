@@ -10,6 +10,7 @@ geographic_scope: global — floriculture industry
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/floriculture/cut_flowers.md
 ---
 
 **Cut flower production** is the cultivation of flowers and foliage harvested for use in floral arrangements, bouquets, and decorative displays. The cut flower industry is a major component of horticulture, with global trade dominated by a few major crops (rose, carnation, chrysanthemum, gerbera, lily, alstroemeria) and significant production in the Netherlands, Colombia, Kenya, Ethiopia, and Ecuador.

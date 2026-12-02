@@ -1,3 +1,11 @@
+---
+title: "Economics × Statistics — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_statistics.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Statistical inference as the empirical backbone of economics; where statistical methods transfer cleanly and where economic data violate their assumptions."
+---
 # Economics × Statistics — Method Transfer Notes
 
 **Scope:** Statistical inference as the empirical backbone of economics; where statistical methods transfer cleanly and where economic data violate their assumptions.

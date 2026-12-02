@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [foundational discoveries, history of microbiology, Leeuwenhoek, Pasteur, Koch, germ theory, antibiotics, viruses, phages, DNA, PCR, genomics, metagenomics, CRISPR, milestones]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/28_CASE_STUDIES_RESEARCH_ARCHIVES/63_FOUNDATIONAL_DISCOVERIES/CH131_foundational_discoveries_archive.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Foundational Discoveries Archive: Chronology of Microbiological Milestones

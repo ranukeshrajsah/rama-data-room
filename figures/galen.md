@@ -1,3 +1,10 @@
+---
+title: Galen
+corpus_id: figures
+corpus_path: figures/galen.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       GALEN, c. 129–216 CE
      A TREATISE ON THE LIFE, MEDICAL AND ANATOMICAL

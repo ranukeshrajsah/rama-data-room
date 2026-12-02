@@ -1,3 +1,10 @@
+---
+title: 32. Credit Risk and Default Modeling in Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/32_Credit_Risk_Default.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 32. Credit Risk and Default Modeling in Time Series
 
 ## 32.1 The Default Prediction Problem

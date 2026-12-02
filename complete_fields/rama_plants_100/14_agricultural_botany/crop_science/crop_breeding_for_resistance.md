@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_breeding_for_resistance.md
 ---
 
 **Breeding for disease and pest resistance** is the development of crop varieties that resist infection or damage by pathogens and pests. It is one of the most effective and sustainable strategies for crop protection, reducing the need for chemical pesticides.

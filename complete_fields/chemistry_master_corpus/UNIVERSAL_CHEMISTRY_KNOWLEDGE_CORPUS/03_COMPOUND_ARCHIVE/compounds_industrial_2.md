@@ -1,3 +1,10 @@
+---
+title: "Compound Archive — Industrial & Specialty Chemicals (Part 2)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/03_COMPOUND_ARCHIVE/compounds_industrial_2.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Compound Archive — Industrial & Specialty Chemicals (Part 2)
 - Archive ID: CMP-IND2 (plain CMP-### ids; CMP-000351 onward)
 - Authoring agent: V5

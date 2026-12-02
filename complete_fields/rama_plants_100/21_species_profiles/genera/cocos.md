@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cocos.md
 ---
 
 *Cocos* L. is a monotypic genus of the palm family Arecaceae containing only the coconut palm (*C. nucifera*), one of the most economically important tropical trees in the world. It is pantropical in cultivation and native to the Pacific and Indian Oceans.

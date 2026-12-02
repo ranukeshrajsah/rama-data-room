@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [dialogue systems, task-oriented dialogue, dialogue state tracking, intent recognition, context management, conversational AI, mixed-initiative, turn-taking]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/07_NATURAL_LANGUAGE_SPEECH_INTELLIGENCE/CH039_DIALOGUE_SYSTEMS_AND_CONVERSATIONAL_AI.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Dialogue Systems — DST, Intent Recognition, Context Management, and Conversational AI

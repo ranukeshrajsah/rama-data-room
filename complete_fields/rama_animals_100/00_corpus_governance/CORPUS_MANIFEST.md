@@ -1,3 +1,14 @@
+---
+title: Animalia Corpus Manifest
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/00_corpus_governance/CORPUS_MANIFEST.md
+document_type: document
+last_reviewed: 2026-11-30
+corpus: "`animals`"
+root: "`/Users/northiamran/Desktop/rama_animals_100`"
+generated: 2026-11-30
+format: Markdown with standardized metadata headers
+---
 # Animalia Corpus Manifest
 
 **Corpus:** `animals`  

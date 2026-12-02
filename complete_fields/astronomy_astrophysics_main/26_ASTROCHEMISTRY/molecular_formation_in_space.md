@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [molecule formation, H2 formation, grain-surface chemistry, gas-phase chemistry, photodissociation, cosmic rays, ISM phases, molecular clouds, ice mantles, desorption]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/molecular_formation_in_space.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Molecular Formation in Space

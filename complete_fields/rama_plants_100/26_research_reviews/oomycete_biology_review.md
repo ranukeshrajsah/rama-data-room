@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/oomycete_biology_review.md
 ---
 
 Oomycetes ("water molds") are a group of stramenopile (heterokont) eukaryotes that are morphologically similar to fungi but are phylogenetically unrelated to them. They include some of the most devastating plant pathogens in history — *Phytophthora infestans* (the causal agent of potato late blight, responsible for the Irish Potato Famine), *Phytophthora ramorum* (sudden oak death), *Plasmopara viticola* (downy mildew of grapevine), and *Pythium* species (root rot pathogens). Oomycetes are distinct from fungi in their cell wall composition (cellulose and β-glucans rather than chitin), their mitochondrial genomes, and their evolutionary history. This review synthesizes the biology, phylogeny, and evolutionary ecology of oomycetes, emphasizing their distinctness from fungi and their importance as plant pathogens.

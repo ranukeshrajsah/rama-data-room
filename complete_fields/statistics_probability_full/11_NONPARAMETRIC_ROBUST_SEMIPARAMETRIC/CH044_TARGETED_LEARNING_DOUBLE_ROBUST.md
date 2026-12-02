@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
 keywords: [targeted learning, TMLE, double robustness, orthogonal estimation, debiased estimation, influence function, efficient influence function, AIPW, one-step estimator, causal inference, nuisance parameters, rate conditions]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/11_NONPARAMETRIC_ROBUST_SEMIPARAMETRIC/CH044_TARGETED_LEARNING_DOUBLE_ROBUST.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Targeted Learning, Double Robustness, and Orthogonal Estimation

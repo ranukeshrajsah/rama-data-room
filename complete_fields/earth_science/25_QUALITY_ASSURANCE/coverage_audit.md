@@ -3,6 +3,10 @@ title: "Coverage Audit — Earth Sciences Corpus"
 authoring_agent: "QA-agent"
 date: 2026-11-25
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/25_QUALITY_ASSURANCE/coverage_audit.md
+document_type: meta
+last_reviewed: 2026-11-25
 ---
 
 # Coverage Audit — Earth Sciences Corpus

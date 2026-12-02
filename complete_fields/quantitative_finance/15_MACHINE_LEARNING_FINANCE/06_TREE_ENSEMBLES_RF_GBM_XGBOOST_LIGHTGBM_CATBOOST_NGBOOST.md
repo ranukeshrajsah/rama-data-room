@@ -1,3 +1,10 @@
+---
+title: "15.6 Tree Ensembles for Financial Prediction: Random Forests, Gradient Boosting, XGBoost, LightGBM, CatBoost, NGBoost"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/06_TREE_ENSEMBLES_RF_GBM_XGBOOST_LIGHTGBM_CATBOOST_NGBOOST.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.6 Tree Ensembles for Financial Prediction: Random Forests, Gradient Boosting, XGBoost, LightGBM, CatBoost, NGBoost
 
 ## 15.6.1 Overview

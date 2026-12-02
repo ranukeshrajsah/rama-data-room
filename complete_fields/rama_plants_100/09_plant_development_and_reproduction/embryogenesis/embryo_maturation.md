@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Graham et al. 2006 (Plant Development); Bewley et al. 2013; Le et al. 2010
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/embryogenesis/embryo_maturation.md
 ---
 
 **Embryo maturation** is the final phase of seed development, during which the embryo grows to full size, accumulates reserves, acquires desiccation tolerance, and enters dormancy. This phase transforms the embryo from a growing structure into a quiescent, stress-resistant propagule capable of surviving until conditions favor germination. Maturation involves coordinated gene expression, hormone signaling, and metabolic changes.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/perianth.md
 ---
 
 The **perianth** is the collective term for the outer whorls of a flower — the sepals and petals together. It is the non-reproductive part of the flower, enclosing and protecting the stamens and carpels. The perianth may be differentiated (distinct sepals and petals) or undifferentiated (tepals).

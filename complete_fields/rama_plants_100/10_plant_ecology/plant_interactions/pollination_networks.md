@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_interactions/pollination_networks.md
 ---
 
 **Pollination networks** are the web of interactions between plants and their pollinators in a community. They are among the most studied ecological networks, providing insights into community structure, coevolution, and ecosystem resilience. Network analysis reveals that pollination networks are typically **nested** (specialist species interact with subsets of generalist partners), **modular** (species cluster into interacting groups), and **robust** to some perturbations but vulnerable to targeted species loss (see `pollination_overview.md`, `pollination_syndromes.md`, `plant_herbivore_interactions.md`).

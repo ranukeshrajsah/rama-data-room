@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/chlorophycean_algae.md
 ---
 
 **Chlorophycean green algae** (class Chlorophyceae, sometimes split into Chlorophyceae s.s. and closely related classes) are the largest and most diverse class of green algae, encompassing unicellular, colonial, and multicellular forms. They are characterized by flagellated cells with a distinctive flagellar apparatus, pyrenoid-containing chloroplasts, and a wide range of life cycles. This class includes model organisms such as *Chlamydomonas reinhardtii* and *Volvox carteri*, as well as ecologically important genera like *Scenedesmus*, *Chlorella* (though *Chlorella* is now placed in Trebouxiophyceae), and *Oedogonium*. This document describes the classification, morphology, reproduction, and ecology of chlorophycean algae; see `chlorophyte_overview.md`, `ulvophycean_algae.md`, `trebouxiophycean_algae.md`, and `green_algal_reproduction_and_life_cycles.md`.

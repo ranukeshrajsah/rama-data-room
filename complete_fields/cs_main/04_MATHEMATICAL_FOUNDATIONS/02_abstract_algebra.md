@@ -14,6 +14,10 @@ abstract: "Abstract algebra essentials: groups, rings, fields, homomorphisms, po
 keywords: [abstract algebra, groups, rings, fields, homomorphism, polynomial rings, cryptography, coding theory]
 sources: [Dummit & Foote "Abstract Algebra", Artin "Algebra", Gallian "Contemporary Abstract Algebra"]
 related: [dm-algebraic-structures, dm-modular-arithmetic, mf-linear-algebra]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/02_abstract_algebra.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Abstract Algebra: Structures and Applications

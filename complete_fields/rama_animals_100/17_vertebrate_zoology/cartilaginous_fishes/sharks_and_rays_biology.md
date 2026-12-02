@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 taxonomic_rank: subclass Elasmobranchii
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/cartilaginous_fishes/sharks_and_rays_biology.md
 ---
 
 Sharks and rays (subclass Elasmobranchii) are the most diverse living group of cartilaginous fishes, comprising roughly 500–600 species of sharks, rays, and skates. They are characterized by a cartilaginous skeleton, five to seven pairs of gill slits opening on the sides of the head, placoid scales, and heterocercal (asymmetric) caudal fins. Elasmobranchs are among the most successful marine predators, with a body plan refined over more than 400 million years.

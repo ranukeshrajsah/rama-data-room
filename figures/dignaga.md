@@ -1,3 +1,10 @@
+---
+title: Dignaga
+corpus_id: figures
+corpus_path: figures/dignaga.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Dignaga
 
 Dignaga (c. 5th–6th century CE) was a Buddhist philosopher, logician, and epistemologist whose work transformed Buddhist thought and had a profound influence on Indian philosophy more broadly. He is traditionally associated with the Yogacara school and is often grouped with Dharmakirti as one of the two pillars of late Indian Buddhist logic and epistemology. Little is known of his personal life; the tradition attributes to him works composed in Nalanda and describes him as a student of Vasubandhu, though the details remain largely legendary. What is certain is that his contributions to logic, epistemology, and the philosophy of language were among the most sophisticated produced in classical India.

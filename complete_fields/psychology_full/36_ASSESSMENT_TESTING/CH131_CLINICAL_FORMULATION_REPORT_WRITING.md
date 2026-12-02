@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-131
 keywords: [clinical-formulation, report-writing, case-formulation, psychological-report, biopsychosocial-model, treatment-planning]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH131_CLINICAL_FORMULATION_REPORT_WRITING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical Formulation and Report Writing

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Bové 2006; Lee et al. 2015; CABI Compendium
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/citrus_greening.md
 ---
 
 **Huanglongbing** (HLB), also called **citrus greening**, is a devastating bacterial disease of citrus (*Citrus` spp.) caused by the fastidious, phloem-limited bacterium *Candidatus Liberibacter asiaticus` (CLas) and related species. It is the most serious disease of citrus worldwide, causing tree decline, unmarketable fruit, and eventual tree death; there is no known cure.

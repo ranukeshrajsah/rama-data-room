@@ -1,3 +1,10 @@
+---
+title: Cato the Younger
+corpus_id: figures
+corpus_path: figures/cato_the_younger.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Cato the Younger
 
 Marcus Porcius Cato Uticensis, known as Cato the Younger, was a Roman statesman and Stoic philosopher who became the most uncompromising defender of the Republic during its final decades. Born in 95 BC into a family of senatorial rank, he devoted his life to restoring what he believed were the traditional virtues of the Roman state: integrity, austerity, and devotion to the Senate and its institutions. His opposition to Julius Caesar, Pompey, and other powerful figures made him a symbol of republican resistance, and his death in 46 BC by suicide at Utica after Caesar's victory at Thapsus became one of the most famous acts of political martyrdom in Roman history.

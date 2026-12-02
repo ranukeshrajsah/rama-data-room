@@ -1,3 +1,10 @@
+---
+title: Riemann
+corpus_id: figures
+corpus_path: figures/riemann.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         BERNHARD RIEMANN
           A Comprehensive Scientific Biography

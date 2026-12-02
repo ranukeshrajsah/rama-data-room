@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-150
 keywords: [romantic-love, relationship-science, attachment-style, love-styles, relationship-satisfaction, long-term-relationships]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/33_RELATIONSHIPS_FAMILY/CH150_ROMANTIC_LOVE_RELATIONSHIP_SCIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Romantic Love and Relationship Science

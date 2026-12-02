@@ -13,6 +13,10 @@ sources: [Sedgewick & Wayne; Cormen et al.]
 evidence_class: mathematically_proven
 related: [ds.arrays_lists, ds.heaps]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/02_stacks_queues_deques.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Stacks, Queues, and Deques

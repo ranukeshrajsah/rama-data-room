@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/ecdysozoa.md
 ---
 
 Ecdysozoa is a major clade of protostome animals defined by the presence of a cuticle that is periodically shed (molted) during growth — a process called ecdysis. This clade includes the most diverse animal phylum (Arthropoda), the most abundant animal phylum (Nematoda), and several other groups. The evolution of ecdysis was a major innovation that allowed animals to grow while protected by an exoskeleton, and it underlies the remarkable success of arthropods and nematodes.

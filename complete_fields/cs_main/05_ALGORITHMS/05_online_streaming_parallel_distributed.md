@@ -13,6 +13,10 @@ sources: [Borodin & El-Yaniv, Online Computation and Competitive Analysis; Munro
 evidence_class: mathematically_proven
 related: [alg.randomized_approximation, alg.divide_conquer]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/05_online_streaming_parallel_distributed.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Online, Streaming, Parallel, and Distributed Algorithm Paradigms

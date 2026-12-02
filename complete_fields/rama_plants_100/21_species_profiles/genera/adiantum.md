@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/adiantum.md
 ---
 
 *Adiantum* L. is the maidenhair fern genus of Pteridaceae, containing roughly 200–250 species of delicate, often hair-thin ferns distributed worldwide. Maidenhairs are among the most ornamental of all ferns, prized for their wiry black stems and fan-shaped leaflets.

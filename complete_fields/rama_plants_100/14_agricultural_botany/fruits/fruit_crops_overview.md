@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/fruit_crops_overview.md
 ---
 
 **Fruit crops** are plants cultivated for their edible fruits, which are important for human nutrition, economic value, and cultural significance. They include temperate fruits (apple, pear, peach, grape), tropical fruits (banana, mango, pineapple, papaya), and subtropical fruits (citrus, avocado).

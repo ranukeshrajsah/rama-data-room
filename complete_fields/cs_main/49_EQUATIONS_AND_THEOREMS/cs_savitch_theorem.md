@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Savitch theorem, nondeterminism, space complexity, reachability]
 sources: [Savitch 1970, Sipser "Introduction to the Theory of Computation", Arora-Barak]
 related: [eq-hierarchy-theorems, eq-cook-levin, eq-big-o-definition]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_savitch_theorem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Savitch's Theorem

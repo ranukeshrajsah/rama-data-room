@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-01", "st-12-03", "st-12-13", "st-12-11"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/04_system_acceptance_regression.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # System, Acceptance, and Regression Testing

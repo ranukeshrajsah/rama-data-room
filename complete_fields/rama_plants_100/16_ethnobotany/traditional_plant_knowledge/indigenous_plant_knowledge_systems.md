@@ -12,6 +12,7 @@ authority_note: foundational review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/traditional_plant_knowledge/indigenous_plant_knowledge_systems.md
 ---
 
 **Traditional ecological knowledge (TEK)**, also called **indigenous knowledge**, **local ecological knowledge (LEK)**, or **traditional plant knowledge**, refers to the cumulative body of knowledge, practices, and beliefs about plants developed by indigenous and local communities through direct long-term interaction with their environments. This knowledge encompasses identification, classification, seasonal timing, ecological relationships, and uses. It is transmitted orally, through demonstration, and through participation in daily and ceremonial life.

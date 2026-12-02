@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/estuarine_and_intertidal_ecosystems.md
 ---
 
 Estuaries and intertidal zones are the most dynamic and arguably most productive habitats in the marine realm. They are places where freshwater meets seawater, where tides alternately flood and expose the land, and where salinity, temperature, oxygen, and sediment load fluctuate over hours and seasons. These conditions impose severe physiological challenges, and the animals that persist there have evolved a remarkable toolkit of adaptations. This document describes the physical structure of estuarine and intertidal systems, the animal communities they support, and the ecological processes that sustain them.

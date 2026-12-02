@@ -1,3 +1,10 @@
+---
+title: Hadrian
+corpus_id: figures
+corpus_path: figures/hadrian.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     HADRIAN, 76–138 CE
      A TREATISE ON THE LIFE, BUILDING PROGRAMS, AND

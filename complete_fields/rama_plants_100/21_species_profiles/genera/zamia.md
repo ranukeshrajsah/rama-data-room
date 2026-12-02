@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/zamia.md
 ---
 
 *Zamia` L. is the coontie genus of the cycad family Zamiaceae, containing ~80 species of cycad shrubs and small trees native to the Americas. Zamias are among the most diverse and widely distributed cycads in the New World.

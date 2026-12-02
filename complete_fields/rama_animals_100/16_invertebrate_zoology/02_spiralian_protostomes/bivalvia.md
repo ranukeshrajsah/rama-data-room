@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, digestive, nervous, skeletal, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/bivalvia.md
 ---
 
 Bivalvia (clams, mussels, oysters, scallops, and relatives) is the second-largest class of mollusks, containing roughly 20,000 described species. Bivalves are characterized by a shell of two hinged valves, a reduced head, and a muscular foot used for burrowing or attachment. They are primarily filter feeders and are among the most ecologically important marine invertebrates.

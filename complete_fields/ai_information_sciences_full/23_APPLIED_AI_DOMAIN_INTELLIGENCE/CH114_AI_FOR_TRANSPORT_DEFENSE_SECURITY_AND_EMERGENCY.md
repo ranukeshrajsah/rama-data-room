@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [autonomous vehicles, traffic optimization, smart logistics, defense AI, cybersecurity AI, critical infrastructure, disaster response, military AI, emergency management]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/23_APPLIED_AI_DOMAIN_INTELLIGENCE/CH114_AI_FOR_TRANSPORT_DEFENSE_SECURITY_AND_EMERGENCY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Transport, Defense, Security, and Emergency Response — Mobility, Safety, and Sovereignty

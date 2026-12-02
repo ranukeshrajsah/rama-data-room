@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-051
 keywords: [emotion-theory, james-lange, cannon-bard, schachter-singer, appraisal-theory, basic-emotions, constructivist-theory, dimensional-models]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH051_THEORIES_OF_EMOTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Theories of Emotion

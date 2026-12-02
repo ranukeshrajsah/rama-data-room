@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/pinus.md
 ---
 
 *Pinus* L. is the largest genus of the pine family (Pinaceae) and one of the most economically and ecologically significant conifer genera worldwide. Pines dominate forests across vast circumboreal and montane regions of the Northern Hemisphere.

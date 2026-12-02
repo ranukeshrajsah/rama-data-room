@@ -1,3 +1,10 @@
+---
+title: Emperor wu of han
+corpus_id: figures
+corpus_path: figures/emperor_wu_of_han.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    EMPEROR WU OF HAN
              A Comprehensive Historical Biography

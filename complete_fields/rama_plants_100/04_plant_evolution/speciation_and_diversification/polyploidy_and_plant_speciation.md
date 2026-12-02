@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/polyploidy_and_plant_speciation.md
 ---
 
 **Polyploidy** — the condition of having more than two sets of chromosomes — is one of the most important mechanisms of speciation in plants. It is estimated that 30–80% of all plant species have experienced polyploidy in their evolutionary history, and many important crop plants are polyploids (e.g., wheat, cotton, strawberries). This document explains how polyploidy drives speciation in plants.

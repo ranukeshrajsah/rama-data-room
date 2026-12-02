@@ -1,3 +1,10 @@
+---
+title: "06 — Topological Data Analysis for Financial Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/06_topological_data_analysis_markets.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06 — Topological Data Analysis for Financial Markets
 
 ## 6.1 What Is Topological Data Analysis?

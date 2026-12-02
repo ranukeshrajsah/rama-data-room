@@ -1,3 +1,10 @@
+---
+title: "D041 — Environmental Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D041_environmental_chemistry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D041 — Environmental Chemistry
 - Domain ID: D041
 - Department: IX — Environmental, Earth and Specialized Chemistry

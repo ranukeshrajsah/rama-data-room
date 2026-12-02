@@ -1,3 +1,11 @@
+---
+title: 09 seligman 1967 learned helplessness
+corpus_id: main
+corpus_path: main/03_research_papers/09_seligman_1967_learned_helplessness.md
+document_type: document
+last_reviewed: 2026-11-30
+learned_helplessness: "ON DEPRESSION, DEVELOPMENT, AND DEATH"
+---
 ================================================================================
 LEARNED HELPLESSNESS: ON DEPRESSION, DEVELOPMENT, AND DEATH
 A Comprehensive Treatise on Martin Seligman's Landmark Theory of Learned Helplessness

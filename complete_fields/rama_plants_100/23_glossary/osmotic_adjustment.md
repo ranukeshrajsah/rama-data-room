@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/osmotic_adjustment.md
 ---
 
 **Osmotic adjustment** is the accumulation of compatible solutes in cells to lower water potential and maintain turgor under stress (drought, salinity, cold). It allows plants to continue water uptake and cell expansion when external water potential is low.

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/jacaranda.md
 ---
 
 *Jacaranda* Juss. is a genus of flowering plants in the family Bignoniaceae, comprising roughly 50 species of trees and shrubs native to tropical and subtropical America. The genus is best known for *Jacaranda mimosifolia* — jacaranda — one of the world's most popular ornamental trees.

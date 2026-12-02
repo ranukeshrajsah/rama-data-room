@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/begoniaceae.md
 ---
 
 **Begoniaceae** (the begonia family) is a family of roughly **1,800–2,000 species** in 2 genera (primarily *Begonia*; *Hillebrandia* with 1–2 species) (POWO estimates). Members are predominantly **herbaceous perennials, shrubs, or small trees**, characterized by **asymmetric leaves** (often oblique at base), **unisexual flowers** with **two whorls of perianth parts** (petals absent or reduced; sepals petaloid), **inferior ovaries**, and **capsule or berry fruits**. The family includes the genus *Begonia*, one of the most popular ornamental genera in horticulture.

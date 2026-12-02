@@ -10,6 +10,7 @@ geographic_scope: global — culturally significant trees worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/arboriculture/heritage_and_veteran_trees.md
 ---
 
 **Heritage and veteran trees** are trees of exceptional age, size, or cultural significance that are valued for their ecological, historical, and cultural importance. **Veteran trees** are typically defined as trees that have survived to a great age relative to their species and show features associated with great age (hollow trunks, large deadwood, crown retrenchment). **Heritage trees** are trees with cultural or historical significance — they may be associated with events, people, or traditions. These trees require specialized management to preserve their unique values while ensuring safety.

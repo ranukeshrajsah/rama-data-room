@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/priority_rule.md
 ---
 
 The **priority rule** is the principle that the earliest validly published name has priority over later names — when two names refer to the same taxon, the earlier name is the correct one. Priority is a fundamental rule of botanical nomenclature.

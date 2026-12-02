@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/androecium_stamens_anthers.md
 ---
 
 The **androecium** is the collective term for all male reproductive structures in a flower — the stamens. Each stamen consists of an **anther** (producing pollen) and a **filament** (supporting stalk). This document covers stamen structure, anther development, and pollen production.

@@ -1,3 +1,12 @@
+---
+title: "PHYS-D49 NONLINEAR DYNAMICS AND CHAOS THEORY — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D49-nonlinear-dynamics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24"
+deviation_note_per_blueprint_13: "Part 10 receives +2% (chaos advanced topics: quantum chaos, control/synchronization, rigorous numerics); Part 2 history is compressed to 8% and Part 1 to 5% to fund it; Parts 14–15 kept at reference weight. Total = 75,000 exactly."
+---
 # PHYS-D49 NONLINEAR DYNAMICS AND CHAOS THEORY — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24

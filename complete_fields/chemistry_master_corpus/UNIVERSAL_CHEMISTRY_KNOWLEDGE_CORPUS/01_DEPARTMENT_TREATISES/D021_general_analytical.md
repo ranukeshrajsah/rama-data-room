@@ -1,3 +1,10 @@
+---
+title: "D021 — General Analytical Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D021_general_analytical.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D021 — General Analytical Chemistry
 - Domain ID: D021
 - Department: V — Analytical and Measurement Chemistry

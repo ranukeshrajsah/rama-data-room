@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_drought_tolerance_review.md
 ---
 
 Drought is one of the most important abiotic stresses affecting plant productivity and survival, particularly in arid and semi-arid regions where water availability is the primary limiting factor for plant growth. Plants have evolved a remarkable diversity of mechanisms to survive drought, from morphological and anatomical adaptations (e.g., succulence, deep roots, small leaves) to physiological and biochemical adaptations (e.g., osmotic adjustment, antioxidant systems, stomatal regulation). This review synthesizes the mechanisms of drought tolerance, the role of drought in plant ecology and evolution, and the adaptations that enable plants to survive extreme water stress.

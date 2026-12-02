@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [bioremediation, environmental biotechnology, hydrocarbon degradation, heavy metal remediation, phytoremediation, biosorption, bioaugmentation, biostimulation, microplastics, environmental cleanup]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/21_ENVIRONMENTAL_WATER_MICROBIOLOGY/CH105_bioremediation_and_environmental_biotechnology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bioremediation and Environmental Biotechnology

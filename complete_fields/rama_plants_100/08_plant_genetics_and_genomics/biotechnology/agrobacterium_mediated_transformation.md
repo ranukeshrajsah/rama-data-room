@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/agrobacterium_mediated_transformation.md
 ---
 
 Agrobacterium-mediated transformation is the natural gene-transfer system of the soil bacterium *Agrobacterium tumefaciens*, which causes crown gall disease by inserting a segment of its tumor-inducing (Ti) plasmid — the **T-DNA** — into the genome of susceptible plant cells. Scientists have harnessed this system for plant genetic engineering: replacing the T-DNA's native genes with genes of interest and using disarmed (non-oncogenic) *Agrobacterium* strains to deliver transgenes. It is the most widely used plant transformation method, producing the vast majority of transgenic plants (Gelvin 2003; see `plant_transformation.md`, `transgenic_plants.md`).

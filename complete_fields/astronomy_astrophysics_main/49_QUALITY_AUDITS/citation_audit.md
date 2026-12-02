@@ -1,3 +1,11 @@
+---
+title: "Citation Marker Audit — [UNVERIFIED] / [verify] markers"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/citation_audit.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** all `.md` files corpus-wide · **Rows in audit_findings.csv:** QA-040–QA-047"
+---
 # Citation Marker Audit — [UNVERIFIED] / [verify] markers
 
 **Date:** 2026-11-24 · **Scope:** all `.md` files corpus-wide · **Rows in audit_findings.csv:** QA-040–QA-047

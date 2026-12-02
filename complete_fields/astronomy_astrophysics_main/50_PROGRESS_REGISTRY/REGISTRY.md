@@ -1,3 +1,10 @@
+---
+title: "PROGRESS REGISTRY — ASTRONOMY & ASTROPHYSICS MASTER CORPUS"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/50_PROGRESS_REGISTRY/REGISTRY.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # PROGRESS REGISTRY — ASTRONOMY & ASTROPHYSICS MASTER CORPUS
 
 Live register. Status vocabulary:

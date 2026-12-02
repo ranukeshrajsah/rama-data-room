@@ -1,3 +1,10 @@
+---
+title: "15.10 Reinforcement Learning for Finance II: Market Making, Execution, and Portfolio Allocation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/10_REINFORCEMENT_LEARNING_MARKET_MAKING_EXECUTION_PORTFOLIO.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.10 Reinforcement Learning for Finance II: Market Making, Execution, and Portfolio Allocation
 
 ## 15.10.1 Overview

@@ -1,3 +1,10 @@
+---
+title: "15 — The Natural Rate of Interest (r*) and Its Measurement"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/15_natural_rate_rstar.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15 — The Natural Rate of Interest (r*) and Its Measurement
 
 ## 15.1 Why r* Matters

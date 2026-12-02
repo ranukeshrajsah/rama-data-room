@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [synthetic biology, metabolic engineering, genome editing, CRISPR, genetic circuits, chassis organisms, directed evolution, biomanufacturing, synthetic biology tools, microbial engineering]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/20_INDUSTRIAL_PHARMACEUTICAL_MICROBIOLOGY/CH101_synthetic_biology_and_microbial_engineering.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Synthetic Biology and Microbial Engineering

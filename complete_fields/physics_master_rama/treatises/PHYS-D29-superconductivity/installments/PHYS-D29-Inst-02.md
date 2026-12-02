@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~7,000 (this installment)"
+completion_status: "IN PROGRESS — Installment 2 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "As Installment 01; Installment 01 §§1.1–2.3 assumed read"
+primary_subjects: "BCS/Eliashberg theory, Abrikosov vortices, Josephson effects, unconventional superconductors, superfluid helium, BEC–BCS crossover, concepts and terminology"
+related_domains: As Installment 01
+mathematical_requirements: "Gap equations, Green's functions at survey level, GL theory at survey level"
+experimental_requirements: "None assumed; experiments documented with evidence levels per STANDARDS_ADDENDUM §S2"
+primary_sources: "BCS 1957; Gor'kov 1959; Eliashberg 1960; Abrikosov 1957; Giaever 1960; Deaver–Fairbank & Doll–Näbauer 1961; Josephson 1962/1964; Leggett 1975; Bednorz–Müller 1986; Kamihara 2008"
+secondary_sources: "Tinkham; Schrieffer; de Gennes; Orlando et al.; Leggett; Vollhardt & Wölfle; Tilley & Tilley"
+known_limitations: "Installments 3–10 pending; Parts 4–15 incomplete"
+next_installment: "PHYS-D29-Inst-03.md (Part 4 Mathematical Foundations + Part 5 Fundamental Laws, Equations & Data Standards)"
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

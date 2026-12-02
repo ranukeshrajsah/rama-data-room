@@ -1,3 +1,10 @@
+---
+title: Deprecation Policy and Compatibility Guarantees
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/43_VERSION_HISTORY/05_DEPRECATION_POLICY_COMPATIBILITY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Deprecation Policy and Compatibility Guarantees
 
 **Document type:** Policy · **Applies to:** all corpus versions · **Effective:** v0.2.0 onwards

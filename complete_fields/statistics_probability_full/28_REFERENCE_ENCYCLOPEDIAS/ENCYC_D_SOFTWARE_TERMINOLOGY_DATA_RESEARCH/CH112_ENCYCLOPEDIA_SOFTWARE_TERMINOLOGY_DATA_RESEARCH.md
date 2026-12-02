@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [encyclopedia, R, Python, Stan, PyMC, Julia, SAS, statistical software, terminology, datasets, benchmarks, intellectual history]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/28_REFERENCE_ENCYCLOPEDIAS/ENCYC_D_SOFTWARE_TERMINOLOGY_DATA_RESEARCH/CH112_ENCYCLOPEDIA_SOFTWARE_TERMINOLOGY_DATA_RESEARCH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Reference Encyclopedia D — Software and Algorithms, Terminology, Datasets and Benchmarks, Researchers
 

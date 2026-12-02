@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-044
 keywords: [intelligence-testing, iq, psychometrics, stanford-binet, wechsler, validity, reliability, cultural-bias, standardization, norm-referenced-tests]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/13_INTELLIGENCE_CREATIVITY/CH044_INTELLIGENCE_TESTING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Intelligence Testing and Psychometrics

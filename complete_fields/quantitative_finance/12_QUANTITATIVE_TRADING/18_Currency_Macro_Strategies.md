@@ -1,3 +1,10 @@
+---
+title: "18 — Systematic Currency and Macro Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/18_Currency_Macro_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18 — Systematic Currency and Macro Strategies
 
 ## 18.1 Currency Trading

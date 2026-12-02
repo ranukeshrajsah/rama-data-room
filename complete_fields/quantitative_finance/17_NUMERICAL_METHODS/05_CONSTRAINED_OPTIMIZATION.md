@@ -1,3 +1,11 @@
+---
+title: "05 — Constrained and Structured Optimization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/05_CONSTRAINED_OPTIMIZATION.md
+document_type: document
+last_reviewed: 2026-11-30
+active_set_qp: "maintain a working set of binding inequality constraints, solve the equality-constrained QP (a linear system), check KKT multipliers, add/drop constraints. Guaranteed finite convergence for convex QPs; efficient for small-to-medium problems and warm-starting."
+---
 # 05 — Constrained and Structured Optimization
 
 ## 5.1 The constrained optimization problem

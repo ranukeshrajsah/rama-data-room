@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/thyrse.md
 ---
 
 A **thyrse** (or **thyrsus**) is a mixed inflorescence — a determinate main axis with indeterminate lateral branches, or vice versa. It combines elements of both determinate and indeterminate growth. Thyrses are common in many families (e.g., Lamiaceae, Verbenaceae, some Asteraceae).

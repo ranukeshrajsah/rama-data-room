@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/pectoral_and_pelvic_girdles.md
 ---
 
 The **girdles** — the pectoral (shoulder) and pelvic (hip) girdles — are the skeletal frameworks that connect the paired appendages (fins or limbs) to the axial skeleton. They are among the most evolutionarily labile structures in vertebrates, undergoing dramatic modifications associated with the transition from aquatic to terrestrial locomotion, the origin of flight, and the evolution of diverse locomotor modes. Understanding girdle anatomy is essential for understanding how vertebrates support, move, and manipulate their appendages.

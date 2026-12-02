@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p17b
 keywords: [entropy estimation, information geometry, Fisher metric, dual connections, minimum description length, normalized maximum likelihood, switch codes, rate-distortion, information bottleneck, Kolmogorov complexity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/17_INFORMATION_THEORY_PROBABILITY/CH067_INFORMATION_THEORY_AND_STATISTICAL_INFERENCE_I.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Information Theory and Statistical Inference I — Entropy Estimation, Information Geometry, Minimum Description Length, Rate–Distortion Theory, and the Information Bottleneck
 

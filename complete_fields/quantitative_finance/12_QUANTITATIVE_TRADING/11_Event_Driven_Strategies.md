@@ -1,3 +1,10 @@
+---
+title: "11 — Event-Driven Quantitative Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/11_Event_Driven_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11 — Event-Driven Quantitative Strategies
 
 ## 11.1 The Event-Driven Paradigm

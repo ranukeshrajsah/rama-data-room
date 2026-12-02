@@ -13,6 +13,10 @@ sources: [Cormen et al. ch. 6; Sedgewick]
 evidence_class: mathematically_proven
 related: [ds.stacks_queues, ds.balanced_trees]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/07_heaps_and_priority_queues.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Heaps and Priority Queues

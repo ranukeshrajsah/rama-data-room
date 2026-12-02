@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Triassic through Cretaceous, approximately 252–66 million years ago
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/mesozoic/mesozoic_animal_evolution.md
 ---
 
 The Mesozoic Era spans the Triassic, Jurassic and Cretaceous periods. It is known as the Age of Reptiles because of the dominance of dinosaurs, marine reptiles, pterosaurs and other reptiles. It also saw the evolution of birds from dinosaurs and the rise of mammals. The Mesozoic ended with the Cretaceous–Paleogene extinction, which eliminated non-avian dinosaurs and many other groups.

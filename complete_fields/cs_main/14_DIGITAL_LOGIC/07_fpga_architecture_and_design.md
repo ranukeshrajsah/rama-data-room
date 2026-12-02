@@ -1,4 +1,4 @@
-\---
+---
 id: "14-07"
 title: "FPGA Architecture and Design: Programmable Logic Devices"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["14-08", "14-11", "15-01"]
 status: "IN PROGRESS"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/07_fpga_architecture_and_design.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # FPGA Architecture and Design
 

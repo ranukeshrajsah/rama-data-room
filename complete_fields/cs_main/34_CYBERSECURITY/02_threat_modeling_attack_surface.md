@@ -13,6 +13,10 @@ sources: ["Shostack — Threat Modeling: Designing for Security", "Microsoft STR
 evidence_class: widely_accepted_practice
 related: [cs-001, cs-005, cs-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/02_threat_modeling_attack_surface.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Threat Modeling and Attack Surface Analysis

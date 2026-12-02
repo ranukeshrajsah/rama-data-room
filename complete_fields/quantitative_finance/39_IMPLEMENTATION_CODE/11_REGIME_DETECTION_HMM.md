@@ -1,3 +1,11 @@
+---
+title: "Regime Detection: Hamilton Filter and Hidden Markov Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/11_REGIME_DETECTION_HMM.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, `statsmodels`, `hmmlearn`"
+---
 # Regime Detection: Hamilton Filter and Hidden Markov Models
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, `statsmodels`, `hmmlearn`

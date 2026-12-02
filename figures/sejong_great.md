@@ -1,3 +1,10 @@
+---
+title: Sejong the Great
+corpus_id: figures
+corpus_path: figures/sejong_great.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Sejong the Great
 
 Sejong the Great (세종대왕, 世宗大王), born Yi Do (이도) in 1397, was the fourth king of the Joseon Dynasty, reigning from 1418 to 1450. His reign is considered one of the most enlightened periods in Korean history, marked by significant cultural, scientific, and administrative achievements, most notably the creation of Hangul, the Korean alphabet.

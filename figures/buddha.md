@@ -1,3 +1,10 @@
+---
+title: Buddha
+corpus_id: figures
+corpus_path: figures/buddha.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               SIDDHARTHA GAUTAMA, THE BUDDHA, c. 563–483 BCE
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

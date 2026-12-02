@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5017
 status: draft-complete
 evidence_notes: "Standard environmental monitoring, analytical chemistry, and remediation practice. Case-site details are widely documented; specific figures labeled where approximate. No fabricated citations."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/12_ENVIRONMENTAL_EARTH_SCIENCE/monitoring_remediation/environmental_monitoring_and_remediation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Environmental Monitoring and Remediation

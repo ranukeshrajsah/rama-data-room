@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/syzygium.md
 ---
 
 *Syzygium* P.Browne ex Gaertn. is a genus of flowering plants in the family Myrtaceae, comprising roughly 1,000–1,200 species of trees and shrubs native to tropical Asia, Africa, and Australia. The genus is best known for *Syzygium aromaticum* — clove — one of the world's most important spices, and *Syzygium cumini* — java plum — a major food crop.

@@ -13,6 +13,10 @@ sources: ["Arora & Barak, 'Computational Complexity'", "Papadimitriou, 'Computat
 evidence_class: mathematically_proven
 related: [rf-001, rf-002]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-003_parallel_distributed_limits.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Parallel and Distributed Complexity: Lower Bounds and the NC Hierarchy

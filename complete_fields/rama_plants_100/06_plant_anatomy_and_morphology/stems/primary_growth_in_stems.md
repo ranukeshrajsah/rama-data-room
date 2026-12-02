@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/stems/primary_growth_in_stems.md
 ---
 
 **Primary growth** is the increase in length of stems produced by the shoot apical meristem (SAM). It establishes the basic tissue organization of the stem — epidermis, cortex, pith, and primary vascular bundles — that serves as the foundation for subsequent secondary growth in woody plants.

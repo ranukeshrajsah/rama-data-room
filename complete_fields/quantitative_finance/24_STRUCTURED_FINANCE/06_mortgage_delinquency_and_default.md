@@ -1,3 +1,10 @@
+---
+title: "06. Mortgage Delinquency and Default: The Credit Side of RMBS"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/06_mortgage_delinquency_and_default.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. Mortgage Delinquency and Default: The Credit Side of RMBS
 
 ## 6.1 Introduction

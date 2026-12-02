@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/deuterostome_diversity/hemichordata_tunicate_cephalochordate.md
 ---
 
 Chordata is the phylum that includes all animals with a notochord, a dorsal nerve cord, pharyngeal slits, and a post-anal tail at some stage of development. Chordata is divided into three subphyla: Urochordata (tunicates), Cephalochordata (lancelets), and Vertebrata (vertebrates). The non-vertebrate chordates — tunicates and lancelets — are crucial for understanding the early evolution of chordates and vertebrates, and they provide insights into the origin of the vertebrate body plan.

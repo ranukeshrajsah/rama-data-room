@@ -12,6 +12,7 @@ authority_note: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/traditional_plant_knowledge/knowledge_transmission_and_loss.md
 ---
 
 **Traditional plant knowledge** is transmitted primarily through oral instruction, demonstration, and participation in daily and ceremonial life. This mode of transmission is efficient for embedding knowledge in practice but fragile: it depends on intergenerational contact, intact communities, and continued use of the plants themselves. Across the globe, traditional plant knowledge is being lost at a rate that ethnobotanists describe as an ongoing crisis.

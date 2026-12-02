@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [dense retrieval, neural IR, bi-encoder, cross-encoder, embeddings, approximate nearest neighbor, HNSW, IVF, hybrid retrieval, reranking, ColBERT, learned sparse retrieval]
 evidence_labels: [EMERGING, ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/16_INFORMATION_RETRIEVAL_SEARCH/CH078_NEURAL_SEMANTIC_IR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neural and Semantic Information Retrieval

@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/genomics_omics_biotechnology/comparative_genomics_orthologs_paralogs.md
 ---
 
 # Comparative Genomics — Orthologs, Paralogs, and Gene Family Evolution

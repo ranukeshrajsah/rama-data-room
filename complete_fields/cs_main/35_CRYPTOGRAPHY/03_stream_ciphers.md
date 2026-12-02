@@ -13,6 +13,10 @@ sources: ["RFC 8439 ChaCha20-Poly1305", "DJB Salsa20/ChaCha specifications", "RF
 evidence_class: officially_specified
 related: [cr-002, cr-005, cr-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/03_stream_ciphers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Stream Ciphers

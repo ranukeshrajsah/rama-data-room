@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/vertebrate_skeletal_physiology_detail.md
 ---
 
 **Skeletal physiology** is the study of how the skeleton functions as a physiological system — supporting body structure, enabling locomotion, protecting organs, storing minerals, producing blood cells, and participating in endocrine regulation. This document provides detailed mechanistic coverage of vertebrate skeletal physiology — bone structure, bone remodeling, skeletal mechanics, and skeletal-endocrine interactions — complementing `skeletal_systems_comparative.md` and `vertebrate_skeletal_development_and_growth.md`.

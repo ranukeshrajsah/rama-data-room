@@ -14,6 +14,10 @@ sources: [Shneiderman Designing the User Interface, Card Moran Newell Psychology
 evidence_class: widely_accepted_practice
 related: [hci-07, hci-09, hci-05]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/08_input_output_devices.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Input and Output Devices: The Hardware of Interaction

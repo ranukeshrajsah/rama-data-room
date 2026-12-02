@@ -1,3 +1,10 @@
+---
+title: Askia Dawud
+corpus_id: figures
+corpus_path: figures/askia_dawud.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Askia Dawud
 
 Askia Dawud (also spelled Dawood or Daud) was the ruler of the Songhai Empire in West Africa, succeeding Askia Daoud in 1591 and reigning until 1598. His reign is notable for presiding over the empire's height of administrative sophistication and economic prosperity, even as the empire faced growing pressures from the Sahel's harsh environment and the expanding influence of the Moroccan Saadi dynasty.

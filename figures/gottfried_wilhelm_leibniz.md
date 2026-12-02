@@ -1,3 +1,10 @@
+---
+title: Gottfried wilhelm leibniz
+corpus_id: figures
+corpus_path: figures/gottfried_wilhelm_leibniz.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    GOTTFRIED WILHELM LEIBNIZ
             A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

@@ -767,6 +767,10 @@ source_note: >
   Generated comprehensive treatise for the Book of Names corpus;
   intended as parent topic record — sub-topics should become
   independent records.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/marrakech.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Marrakech
 

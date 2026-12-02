@@ -1,3 +1,10 @@
+---
+title: "20.07 — Continuous Integration and Deployment for Research Code"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/07_ci_cd.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.07 — Continuous Integration and Deployment for Research Code
 
 ## 1. Why CI/CD Matters for Quantitative Research

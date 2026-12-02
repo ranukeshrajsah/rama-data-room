@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/marine_biodiversity_and_species_richness.md
 ---
 
 Marine biodiversity—the variety of life in the ocean—is among the most important and valuable aspects of marine ecosystems. The ocean supports a huge diversity of species, from microscopic plankton to the largest animals on Earth, and it is home to some of the most diverse ecosystems on the planet. This document describes marine biodiversity, the patterns of species richness, and the threats to marine biodiversity.

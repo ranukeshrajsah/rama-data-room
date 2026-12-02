@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/aquatic_plant_ecology_macrophytes_algae_and_underwater_vegetation.md
 ---
 
 Aquatic plants—plants that live in water—are among the most important primary producers in freshwater and coastal ecosystems. They include submerged plants (e.g., pondweeds, watermilfoils), floating plants (e.g., water lilies, duckweeds), and emergent plants (e.g., reeds, cattails). Aquatic plants provide habitat, food, and shelter for diverse communities of animals, and they play critical roles in nutrient cycling and water quality. This document describes aquatic plant ecology, their animal communities, and their conservation challenges.

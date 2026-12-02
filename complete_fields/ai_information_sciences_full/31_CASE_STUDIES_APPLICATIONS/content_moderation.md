@@ -7,6 +7,10 @@ created: 2026-11-29
 last_updated: 2026-11-29
 keywords: [content moderation, trust and safety, Meta, classifier systems, human review]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/31_CASE_STUDIES_APPLICATIONS/content_moderation.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Case Study — Automated Content Moderation at Platform Scale

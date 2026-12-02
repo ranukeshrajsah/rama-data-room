@@ -1,15 +1,16 @@
 ---
-title: Animal Movement Modeling: Step Selection, Hidden Markov Models, and Migration Analysis
+title: "Animal Movement Modeling: Step Selection, Hidden Markov Models, and Migration Analysis"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/27_computational_zoology/computational_ecology/animal_movement_modeling.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 27_computational_zoology
 subdomain: computational_ecology
 topic: animal-movement-modeling
-document_type: methodology
 biological_scale: organismal
 geographic_scope: global
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

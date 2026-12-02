@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [evidence management, source policy, citations, provenance, evidence labels, tiered sources, verification]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/99_CORPUS_GOVERNANCE/CH143_evidence_and_source_management.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evidence and Source Management in the Microbiology Master Corpus

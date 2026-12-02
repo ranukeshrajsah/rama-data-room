@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bradbury & Vehrencamp 2011; Marler & Slabbekoorn 2004; Nemeth & Brumm 2010; Gil & McGregor 2007
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/acoustic_communication.md
+document_type: document
 ---
 
 Acoustic communication is the use of sound for signalling — animals producing and detecting sounds for communication, prey detection, predator avoidance, and navigation. Sound is used by insects, amphibians, birds, mammals, and fish — transmitting through air or water. This document examines acoustic communication in depth.

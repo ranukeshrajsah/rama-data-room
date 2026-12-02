@@ -1,3 +1,10 @@
+---
+title: John dewey
+corpus_id: figures
+corpus_path: figures/john_dewey.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JOHN DEWEY
        A Comprehensive Intellectual Biography

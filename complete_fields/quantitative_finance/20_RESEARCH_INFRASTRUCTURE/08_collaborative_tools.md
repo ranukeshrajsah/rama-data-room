@@ -1,3 +1,11 @@
+---
+title: "20.08 — Collaborative Research Tools: Git, DVC, Papers with Code"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/08_collaborative_tools.md
+document_type: document
+last_reviewed: 2026-11-30
+recommendation_for_quant_research: GitHub Flow or trunk-based for
+---
 # 20.08 — Collaborative Research Tools: Git, DVC, Papers with Code
 
 ## 1. Collaboration Challenges in Quantitative Research

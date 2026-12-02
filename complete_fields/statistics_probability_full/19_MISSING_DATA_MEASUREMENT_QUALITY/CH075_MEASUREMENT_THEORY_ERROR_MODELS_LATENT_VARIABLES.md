@@ -1,13 +1,17 @@
 ---
+title: "Measurement Theory: Error Models, Latent Variables, and Uncertainty"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/19_MISSING_DATA_MEASUREMENT_QUALITY/CH075_MEASUREMENT_THEORY_ERROR_MODELS_LATENT_VARIABLES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-19-075
-title: Measurement Theory: Error Models, Latent Variables, and Uncertainty
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p19-21
-keywords: [measurement theory, classical measurement error, Berkson error, errors-in-variables, reliability, validity, calibration, latent variables, metrology, measurement uncertainty, propagation of uncertainty, GUM]
-evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+keywords: "[measurement theory, classical measurement error, Berkson error, errors-in-variables, reliability, validity, calibration, latent variables, metrology, measurement uncertainty, propagation of uncertainty, GUM]"
+evidence_labels: "[ESTABLISHED, EMERGING, CONTESTED]"
 ---
 
 # Measurement Theory: Error Models, Latent Variables, and Uncertainty

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/cam_evolution_review.md
 ---
 
 Crassulacean acid metabolism (CAM) is the second great photosynthetic innovation in land plants after C4: a temporal separation of CO2 uptake (at night) from decarboxylation and refixation (during the day), achieved by storing CO2 overnight as malic acid in vacuoles. CAM has evolved independently dozens of times, predominantly in succulents of arid, saline, or otherwise water-stressed environments, and represents one of the most impressive convergent adaptations in plant evolution. This review synthesizes current knowledge of CAM's evolutionary origins, its ecological drivers, its molecular basis, and the genuine disagreements that persist.

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/oncidium.md
 ---
 
 *Oncidium* Sw. is a genus of orchids in the family Orchidaceae, containing roughly 300–400 species distributed in the Americas. Oncidium orchids are among the most popular of all orchid genera and are prized for their showy, long-lasting flowers.

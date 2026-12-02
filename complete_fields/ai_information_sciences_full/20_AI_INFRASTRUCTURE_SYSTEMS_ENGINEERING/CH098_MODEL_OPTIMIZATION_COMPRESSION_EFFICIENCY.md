@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [quantization, pruning, knowledge distillation, speculative decoding, model compression, efficient inference, low-rank adaptation, sparsity, compilation, KV cache optimization]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/20_AI_INFRASTRUCTURE_SYSTEMS_ENGINEERING/CH098_MODEL_OPTIMIZATION_COMPRESSION_EFFICIENCY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Model Optimization — Quantization, Pruning, Distillation, and Efficient Inference

@@ -13,6 +13,10 @@ sources: ["Parent — Computer Animation", "Lasseter SIGGRAPH 1987 principles", 
 evidence_class: widely_accepted_practice
 related: [cg-001, cg-010]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/09_animation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Animation: Keyframes, Skeletal Animation, and Motion

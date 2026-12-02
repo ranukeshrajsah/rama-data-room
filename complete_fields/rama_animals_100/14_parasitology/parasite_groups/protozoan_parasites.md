@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/parasite_groups/protozoan_parasites.md
 ---
 
 Protozoan parasites are single-celled eukaryotic organisms that live in or on animal hosts. They are not a natural taxonomic group—protozoa are scattered across the eukaryotic tree—but in parasitology the term remains useful for describing microscopic, usually unicellular parasites. This document covers the major protozoan parasite groups that affect domestic animals, wildlife, and humans (as zoonotic agents), organized by phylum.

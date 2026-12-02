@@ -1,3 +1,10 @@
+---
+title: "19. Market Making in Practice: Inventory, Queuing, and Multi-Venue Operations"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/19_Market_Making_Practice.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19. Market Making in Practice: Inventory, Queuing, and Multi-Venue Operations
 
 ## 19.1 The Market Maker's Problem in Practice

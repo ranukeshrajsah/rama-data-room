@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-032
 keywords: [attention, cognitive-control, executive-function, selective-attention, divided-attention, sustained-attention, attention-theories, cognitive-psychology]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/10_COGNITIVE_PSYCHOLOGY/CH032_ATTENTION_COGNITIVE_CONTROL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Attention and Cognitive Control

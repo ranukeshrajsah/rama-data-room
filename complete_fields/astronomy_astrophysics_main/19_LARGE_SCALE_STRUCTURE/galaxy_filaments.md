@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-lss
 keywords: ["galaxy filaments", "cosmic web", "large-scale structure", "galaxy distribution", "hydrodynamical simulations"]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, CONTESTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/19_LARGE_SCALE_STRUCTURE/galaxy_filaments.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galaxy Filaments

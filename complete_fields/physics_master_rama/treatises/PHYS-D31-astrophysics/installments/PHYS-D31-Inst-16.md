@@ -1,3 +1,28 @@
+---
+title: "PHYSICS DOMAIN 31 — ASTROPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D31-astrophysics/installments/PHYS-D31-Inst-16.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D31
+department: "VII — Astrophysics and Cosmology"
+domain_number: 31
+domain_title: Astrophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "<this installment; cumulative updated in 00_metadata.json and continuity record>"
+completion_status: "IN PROGRESS — Installment 16 (FINAL; all 15 parts covered)"
+academic_level: "Postgraduate / research monograph; assumes classical mechanics, electromagnetism, thermodynamics, and introductory GR at statement level"
+related_domains: "PHYS-D01, PHYS-D16, PHYS-D17, PHYS-D22, PHYS-D23, PHYS-D32, PHYS-D33, PHYS-D34, PHYS-D35, PHYS-D36, PHYS-D37, PHYS-D41, PHYS-D42, PHYS-D44, PHYS-D45, PHYS-D48, PHYS-D49"
+experimental_requirements: "None assumed; astronomical instrumentation documented at survey level in Part 8"
+primary_sources: "Historical anchors verified in plan/RECONNAISSANCE.md §2; foundational texts and primary papers keyed in plan/BIBLIOGRAPHY.md"
+secondary_sources: "All sources cited in Parts 1–12"
+known_limitations: "Audit not yet run (per S4, audit occurs after installments complete)"
+next_installment: "none — installments complete; audit pending"
+---
 # PHYSICS DOMAIN 31 — ASTROPHYSICS
 
 ```

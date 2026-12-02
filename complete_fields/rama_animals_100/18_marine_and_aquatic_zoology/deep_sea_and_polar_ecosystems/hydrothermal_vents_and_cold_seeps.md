@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/hydrothermal_vents_and_cold_seeps.md
 ---
 
 Hydrothermal vents and cold seeps are among the most extraordinary ecosystems on Earth: communities of animals that thrive without sunlight, powered instead by chemical energy extracted from Earth itself. These ecosystems are found at depths of 500–4,000 m on mid-ocean ridges, volcanic arcs, and continental margins, and they host communities of animals that are found nowhere else on the planet. This document describes the chemistry and geology of these systems, the chemosynthetic basis of their food webs, the animal communities they support, and the evolutionary and conservation significance of these remarkable habitats.

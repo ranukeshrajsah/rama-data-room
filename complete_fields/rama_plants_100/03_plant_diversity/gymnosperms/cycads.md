@@ -10,6 +10,7 @@ geographic_scope: tropical and subtropical regions worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/cycads.md
 ---
 
 **Cycads** are a group of gymnosperms in the order Cycadales, comprising ~300 species in ~11 genera. They are palm-like plants with compound leaves, unbranched trunks, and large cones. Cycads are among the most ancient seed plants, with fossil records extending back to the Carboniferous period (~300 million years ago). They are found in tropical and subtropical regions, especially in Australia, Southeast Asia, and the Americas.

@@ -1,4 +1,4 @@
-\---
+---
 id: "14-05"
 title: "Digital Arithmetic Circuits: Adders, Multipliers, and Dividers"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "mathematically_proven"
 related: ["14-02", "13-08"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/05_digital_arithmetic_circuits.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Digital Arithmetic Circuits
 

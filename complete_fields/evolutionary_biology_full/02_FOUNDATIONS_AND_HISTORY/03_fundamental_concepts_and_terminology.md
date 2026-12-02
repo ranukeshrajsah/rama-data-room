@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-found
 keywords: [evolution, natural-selection, genetic-drift, adaptation, speciation, phylogeny, homology, constraint, evolvability, terminology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/02_FOUNDATIONS_AND_HISTORY/03_fundamental_concepts_and_terminology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Fundamental Concepts and Terminology

@@ -20,6 +20,10 @@ evidence_class: widely_accepted_practice
 related: [db-06-storage-engines, db-04-query-processing, db-07-transactions]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/05_indexing.md
+document_type: index
+last_reviewed: 2026-11-25
 ---
 
 # Indexing Structures

@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 39 — CHEMICAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D39-chemical-physics/installments/PHYS-D39-Inst-07.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D39
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 39
+domain_title: Chemical Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000"
+actual_word_count: "6,812 (this installment; measured by wc -w 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 7 of 13 planned"
+academic_level: "Postgraduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics (D20), molecular physics (D19), statistical mechanics (D07), classical and analytical mechanics (D01–D02), thermodynamics (D06)"
+primary_subjects: "Reaction dynamics, spectroscopy, statistical mechanics of reactions, solvation dynamics, catalysis physics, atmospheric chemistry physics, combustion physics"
+related_domains: "PHYS-D07, PHYS-D19, PHYS-D20, PHYS-D21, PHYS-D26–D28, PHYS-D36–D38, PHYS-D40, PHYS-D42–D44, PHYS-D49–D50"
+mathematical_requirements: "Quantum dynamics, scattering theory, Fokker–Planck/Langevin stochastic theory, partition functions, group theory, nonlinear dynamics"
+experimental_requirements: "None assumed; instruments documented in Part 8"
+primary_sources: "Eyring–Polanyi–Wigner 1929; Wigner 1932; Eyring 1935; Kramers 1940; Marcus 1956; Levich–Dogonadze 1965; Grote–Hynes 1980; Tully 1990; Herschbach–Lee 1962; Schinke 1993; Nitzan 2006"
+secondary_sources: "Laidler; Steinfeld–Francisco–Hase; Levine; Bernstein; Child; Wilson; Truhlar–Garrett; Fernández-Ramos et al.; Pollak–Talkner–Hänggi; Bagchi; Israelachvili; Smale-group references in BIBLIOGRAPHY.md"
+known_limitations: "Installments 8–13 pending; Parts 7c–15 incomplete"
+next_installment: "PHYS-D39-Inst-08.md (Part 7c: Catalysis physics, chemical oscillations, atmospheric chemistry, combustion, complex fluids, Chs. 7.17–7.22)"
+---
 # PHYSICS DOMAIN 39 — CHEMICAL PHYSICS
 
 ```

@@ -18,6 +18,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["emb-003", "emb-004", "emb-006", "emb-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/37_EMBEDDED_SYSTEMS/05_interrupts_and_exceptions.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interrupts, Exceptions, and Event-Driven Architecture

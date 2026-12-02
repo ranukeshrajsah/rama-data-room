@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/phytogeography.md
 ---
 
 Phytogeography — plant geography — is the study of the geographic distribution of plants: where they occur, why they occur there, and how their distributions have changed through time. It sits at the intersection of taxonomy (`plant_taxonomy.md`), ecology (`plant_ecology.md`), evolution (`04_plant_evolution/`), and geology — asking how species came to inhabit particular places and regions. Phytogeography explains the patterns that produce Earth's vegetation: the biomes, the disjunctions (related species in widely separated areas), and the migrations that followed continental drift. For conservation applications see `conservation_botany.md`.

@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 region: Sahara and North Africa
 subject: geology, paleoclimate, hydrogeology, resources, hazards, archaeology
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/basins/sahara_africa.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Sahara and North Africa — Regional Earth Science Treatise

@@ -1,3 +1,10 @@
+---
+title: Thomas edison
+corpus_id: figures
+corpus_path: figures/thomas_edison.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               THOMAS EDISON, 1847–1931 CE
      A TREATISE ON THE LIFE, INVENTION, AND ENDURING

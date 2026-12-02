@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, centres in temperate N. hemisphere, s
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Rosales, Rosaceae); POWO; World Checklist of Rosaceae; Potter et al. 2007; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/rosaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Rosaceae (Rose/Apple/Cherry Family) — Major Genera Catalogue

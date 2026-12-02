@@ -13,6 +13,10 @@ sources: ["McCloskey & Cohen (1989) catastrophic forgetting", "Parisi et al., 'C
 evidence_class: empirically_measured
 related: [rf-015, rf-016]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-011_continual_learning.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Continual and Lifelong Learning

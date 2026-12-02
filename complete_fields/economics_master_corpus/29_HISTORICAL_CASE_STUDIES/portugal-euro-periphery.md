@@ -4,6 +4,10 @@ title: Portugal Euro Periphery Experience (1999–2014)
 status: DRAFT COMPLETE
 agent: economics-research-agent
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/29_HISTORICAL_CASE_STUDIES/portugal-euro-periphery.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Portugal Euro Periphery Experience (1999–2014)

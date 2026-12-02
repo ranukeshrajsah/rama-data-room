@@ -1,3 +1,10 @@
+---
+title: "20.12 — Research Data Pipelines: From Raw Feeds to Analysis-Ready Datasets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/12_data_pipelines.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.12 — Research Data Pipelines: From Raw Feeds to Analysis-Ready Datasets
 
 ## 1. The Research Data Pipeline Problem

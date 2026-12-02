@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [stochastic integral, Ito lemma, quadratic variation, Girsanov theorem, Feynman-Kac, SDE, Itô calculus, diffusion]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/04_ADVANCED_PROBABILITY/CH016_ADVANCED_STOCHASTIC_ANALYSIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Advanced Stochastic Analysis
 

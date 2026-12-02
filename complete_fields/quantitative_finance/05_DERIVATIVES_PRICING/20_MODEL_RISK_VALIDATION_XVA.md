@@ -1,3 +1,10 @@
+---
+title: "Model Risk, Validation, and xVA-Adjacent Pricing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/20_MODEL_RISK_VALIDATION_XVA.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Model Risk, Validation, and xVA-Adjacent Pricing
 
 ## 20.1 Model Risk: Definition and Sources

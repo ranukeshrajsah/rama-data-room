@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [stochastic processes, random processes, Markov chains, Brownian motion, Poisson process, noise, variability, time series, stochastic modeling]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/stochastic_processes.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Stochastic Processes in Astronomy

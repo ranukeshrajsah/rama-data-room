@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [origin of life, abiogenesis, RNA world, hydrothermal vents, protocells, Miller-Urey, metabolism-first, competing hypotheses]
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, SPECULATIVE, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/462_origin_of_life_research.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Origin-of-Life Research

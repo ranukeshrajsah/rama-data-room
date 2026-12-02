@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/plant_materials/plant_oils_and_fats.md
 ---
 
 **Plant oils and fats** are lipid-rich compounds extracted from seeds, fruits, nuts, and other plant parts. While many plant oils are consumed as food (see `food_plants/plant_oils_and_proteins.md`), a substantial fraction is used for industrial purposes: lubricants, biofuels, paints, cosmetics, pharmaceuticals, and oleochemicals. This document focuses on **non-food industrial uses** of plant oils and fats; food uses are covered in the food_plants domain.

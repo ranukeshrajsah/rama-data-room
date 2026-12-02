@@ -1,3 +1,10 @@
+---
+title: David ricardo
+corpus_id: figures
+corpus_path: figures/david_ricardo.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        DAVID RICARDO
             A Comprehensive Intellectual Biography

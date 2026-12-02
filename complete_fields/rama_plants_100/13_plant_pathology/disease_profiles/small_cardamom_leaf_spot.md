@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; cardamom pathology literature; Indian Council of Agricultural Research
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/small_cardamom_leaf_spot.md
 ---
 
 **Small cardamom leaf spot**, also called **chaone**, is a serious disease of small cardamom (*Elettaria cardamomum*) caused by the ascomycete fungus *Colletotrichum gloeosporioides* (and possibly other *Colletotrichum* species). It is one of the most important diseases of cardamom, causing severe yield losses and reducing seed quality, particularly in India, Nepal, and Bhutan where cardamom is a major spice crop. The disease is characterized by dark, sunken lesions on leaves and capsules.

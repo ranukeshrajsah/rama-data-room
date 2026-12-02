@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/identification_and_databases/dna_barcode_databases.md
 ---
 
 Two of the most important databases for animal taxonomy and identification are the Barcode of Life Data System (BOLD) and the World Register of Marine Species (WoRMS). BOLD is a DNA barcode database that provides standardized, sequence-based identification of animals, while WoRMS is an authoritative taxonomic database for marine species. Both are crucial for modern taxonomy, biodiversity assessment, and conservation. This document profiles these databases, their structure, coverage, and use in animal science.

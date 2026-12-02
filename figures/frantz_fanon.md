@@ -1,3 +1,10 @@
+---
+title: Frantz fanon
+corpus_id: figures
+corpus_path: figures/frantz_fanon.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    FRANTZ FANON
         A Comprehensive Biographical Study

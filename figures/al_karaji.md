@@ -1,3 +1,10 @@
+---
+title: Al karaji
+corpus_id: figures
+corpus_path: figures/al_karaji.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ABU BAKR AL-KARAJI, c. 953–1029
       A TREATISE ON THE LIFE, MATHEMATICAL WORK,

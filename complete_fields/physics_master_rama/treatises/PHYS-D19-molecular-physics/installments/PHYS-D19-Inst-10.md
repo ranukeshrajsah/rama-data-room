@@ -1,3 +1,21 @@
+---
+title: "PHYSICS DOMAIN 19 — MOLECULAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/installments/PHYS-D19-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D19
+department: "IV — Modern Physics and Relativity"
+domain_number: 19
+domain_title: Molecular Physics
+version: 1.9
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); this installment ~7,000–9,000"
+actual_word_count: "TBD (wc -w, includes markdown/metadata tokens)"
+completion_status: "INSTALLMENTS COMPLETE — AUDIT PENDING (prose finished"
+---
 # PHYSICS DOMAIN 19 — MOLECULAR PHYSICS
 
 ```

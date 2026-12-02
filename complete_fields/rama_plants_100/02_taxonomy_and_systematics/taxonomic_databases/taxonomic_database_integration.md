@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/taxonomic_databases/taxonomic_database_integration.md
 ---
 
 **Taxonomic database integration** is the process of reconciling names, classifications, and data across multiple databases that may use different taxonomic backbones, name authorities, and data standards. Because POWO, WFO, IPNI, GBIF, Tropicos, The Plant List, and regional databases each maintain their own taxonomic treatments, integrating their data requires mapping synonyms, resolving conflicts, and choosing an authoritative backbone. This document describes integration strategies, backbone taxonomies, and practical workflows; see `powo_wfo_ipni_overview.md`, `gbif_and_occurrence_data.md`, `plant_trait_databases.md`, and `nomenclatural_change_management.md`.

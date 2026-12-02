@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-161
 keywords: [early-childhood-intervention, developmental-cascade, executive-function, parenting, adversity]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/14_DEVELOPMENTAL_PSYCHOLOGY/CH161_EARLY_CHILDHOOD_INTERVENTION_SCIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Early Childhood Intervention and Developmental Science

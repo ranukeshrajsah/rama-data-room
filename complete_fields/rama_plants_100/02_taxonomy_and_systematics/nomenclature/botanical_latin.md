@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/botanical_latin.md
 ---
 
 **Botanical Latin** is the regulated, neo-Latin vocabulary used to form and interpret the names of algae, fungi, and plants under the *International Code of Nomenclature* (ICN). Although it is Latin in form, it is not classical Latin: it follows the grammar of Latin but uses vocabulary drawn from Greek, Latin, and modern scientific coinages. This document explains the construction of plant names — gender, declension, adjectival endings, compounds, eponyms, and pronunciation — and how to decode names accurately; see `binomial_nomenclature.md` for the two-word system and `infraspecific_nomenclature.md` for names below species rank.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [scientific AI, AI for science, drug discovery, medical imaging, clinical decision support, protein structure, AlphaFold, medical AI, digital twins, hypothesis generation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/23_APPLIED_AI_DOMAIN_INTELLIGENCE/CH110_SCIENTIFIC_AI_AND_AI_FOR_MEDICINE_HEALTH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Scientific AI and AI for Medicine and Health — Discovery, Prediction, and Clinical Deployment

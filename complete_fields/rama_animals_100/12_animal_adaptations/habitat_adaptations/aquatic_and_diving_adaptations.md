@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schmidt-Nielsen 1997; Ponganis 2015; Kooyman 1989; Wang & Russell 2006
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/aquatic_and_diving_adaptations.md
+document_type: document
 ---
 
 Aquatic life presents fundamental physiological challenges: respiration in water, osmoregulation across salinity gradients, buoyancy control, and — for divers — the management of oxygen stores and pressure. This document covers adaptations for life in water, including diving physiology, osmoregulation, and amphibious existence.

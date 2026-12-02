@@ -1,3 +1,10 @@
+---
+title: "Quantitative Finance Master Corpus — Master Blueprint"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/MASTER_BLUEPRINT.md
+document_type: meta
+last_reviewed: 2026-11-30
+---
 # Quantitative Finance Master Corpus — Master Blueprint
 
 **Rama Quantitative Finance Intelligence (RQFI)**

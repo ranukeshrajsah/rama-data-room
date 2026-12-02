@@ -1,3 +1,11 @@
+---
+title: "PHYS-D05 FOUNDATIONS AND PHILOSOPHY OF PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works. DOIs/ISBNs included where stable; no fabricated identifiers. Historical works cited in original-language editions where standard."
+---
 # PHYS-D05 FOUNDATIONS AND PHILOSOPHY OF PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works. DOIs/ISBNs included where stable; no fabricated identifiers. Historical works cited in original-language editions where standard.

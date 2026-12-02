@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/magnolia.md
 ---
 
 *Magnolia* L. is the magnolia genus of the magnolia family Magnoliaceae, containing ~300 species of trees and shrubs distributed through eastern Asia and the Americas. Magnolias are among the most ancient and iconic flowering plants, famous for their large, showy flowers and primitive floral structure.

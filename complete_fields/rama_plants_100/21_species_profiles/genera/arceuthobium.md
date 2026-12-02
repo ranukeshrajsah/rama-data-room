@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/arceuthobium.md
 ---
 
 *Arceuthobium* Bieb. ex Blume is a genus of hemiparasitic plants in the family Viscaceae (or Santalaceae in some treatments), containing roughly 15–20 species distributed in North America and Central America. Dwarf mistletoes are small, highly specialised parasites of conifers and are important agents of forest disease.

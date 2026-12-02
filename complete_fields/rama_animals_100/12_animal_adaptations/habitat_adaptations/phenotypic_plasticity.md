@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Pigliucci 2001; Pfennig et al. 2010; DeWitt & Scheiner 2004; West-Eberhard 2003
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/phenotypic_plasticity.md
+document_type: document
 ---
 
 Phenotypic plasticity is the ability of a single genotype to produce different phenotypes in response to environmental conditions. Plasticity enables animals to adapt to changing environments without evolutionary change — a rapid, flexible response to environmental variation. This document examines phenotypic plasticity and its ecological significance.

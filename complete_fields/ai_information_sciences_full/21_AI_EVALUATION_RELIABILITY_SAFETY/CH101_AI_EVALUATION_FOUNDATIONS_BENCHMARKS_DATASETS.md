@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [AI evaluation, benchmarks, datasets, validation, reproducibility, baselines, data contamination, evaluation methodology, statistical significance]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/21_AI_EVALUATION_RELIABILITY_SAFETY/CH101_AI_EVALUATION_FOUNDATIONS_BENCHMARKS_DATASETS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI Evaluation Foundations — Benchmarks, Datasets, and Methodology

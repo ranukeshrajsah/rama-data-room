@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/ungulate_browsing_ecology_and_forest_regeneration.md
 ---
 
 Ungulate browsing—the feeding of deer, elk, moose, and other ungulates on trees and shrubs—is a major ecological process in forest ecosystems. Ungulate browsing can influence forest structure, species composition, and regeneration, and it plays important roles in forest dynamics. This document describes ungulate browsing ecology, its effects on forests, and the conservation implications.

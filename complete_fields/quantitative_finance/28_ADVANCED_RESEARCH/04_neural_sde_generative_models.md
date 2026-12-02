@@ -1,3 +1,10 @@
+---
+title: "04 — Neural SDEs and Generative Models for Financial Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/04_neural_sde_generative_models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04 — Neural SDEs and Generative Models for Financial Markets
 
 ## 4.1 From Simulated Paths to Learned Dynamics

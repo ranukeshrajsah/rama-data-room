@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/wetland_reptile_and_amphibian_ecology.md
 ---
 
 Wetland reptiles and amphibians—lizards, snakes, turtles, frogs, salamanders, and other reptiles and amphibians that live in or depend on wetland habitats—are among the most diverse and specialized animals on Earth. Wetlands provide critical habitat for many reptile and amphibian species, and these animals play important roles in wetland ecosystems. This document describes wetland reptile and amphibian ecology, the animals that live in wetlands, and the conservation challenges they face.

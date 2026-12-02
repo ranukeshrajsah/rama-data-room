@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-136
 keywords: [cultural-dimensions, hofstede, schwartz-values, individualism-collectivism, power-distance, uncertainty-avoidance, cultural-values, etic-emic]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH136_CULTURAL_DIMENSIONS_VALUES_MEASUREMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cultural Dimensions, Values, and the Measurement of Culture

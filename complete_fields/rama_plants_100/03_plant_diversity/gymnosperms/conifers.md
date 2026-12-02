@@ -10,6 +10,7 @@ geographic_scope: global — boreal, montane, and tropical forests
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/conifers.md
 ---
 
 **Conifers** are a group of gymnosperms in the order Coniferales, comprising ~600 species of cone-bearing trees and shrubs. They are the most diverse and ecologically dominant gymnosperm group, dominating boreal and montane forests worldwide. Conifers are characterized by needle-like or scale-like leaves, cones, and resin-producing tissues. They include pines, spruces, firs, cedars, redwoods, and many other familiar trees.

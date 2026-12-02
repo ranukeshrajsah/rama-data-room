@@ -1,3 +1,10 @@
+---
+title: Stochastic Differential Equations in Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/04_STOCHASTIC_DIFFERENTIAL_EQUATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Stochastic Differential Equations in Quantitative Finance
 
 ## Definition

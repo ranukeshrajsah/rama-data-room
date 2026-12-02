@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [LLM capabilities, prompting, instruction following, tool use, agents, hallucination, reasoning, structured output, limitations]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/06_GENERATIVE_AI_FOUNDATION_MODELS/CH035_LLM_CAPABILITIES_PROMPTING_AGENTS_AND_LIMITATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # LLM Capabilities, Prompting, Agents, and Limitations

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/amphibian_reproduction_and_metamorphosis.md
 ---
 
 Amphibian reproduction and development are among the most complex and varied of any vertebrate group. Amphibians exhibit a wide range of reproductive strategies, from external fertilization in water to internal fertilization on land, and a wide range of developmental pathways, from direct development to complex metamorphosis. This document reviews the mechanisms, diversity, and evolutionary significance of amphibian reproduction and development.

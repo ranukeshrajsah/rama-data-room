@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-casea
 keywords: [antibiotic resistance, antibiotic stewardship, horizontal gene transfer, fitness costs, compensatory evolution, pesticide resistance, insecticide resistance, Culex, Helicoverpa, glyphosate, herbicide resistance, lactase persistence, lactase persistence selection, convergent evolution, ancient DNA, human evolution, cultural niche construction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/case_studies_resistance_and_human_adaptation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Case Studies in Resistance and Human Adaptation — Antibiotic Resistance, Pesticide Resistance, and Lactase Persistence

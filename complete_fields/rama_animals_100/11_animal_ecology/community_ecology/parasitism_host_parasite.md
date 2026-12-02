@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Anderson & May 1991; Poulin 2010; Schmid-Hempel 2011; Bush et al. 2001
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/parasitism_host_parasite.md
+document_type: document
 ---
 
 Parasitism is a symbiotic interaction where one organism (parasite) benefits at the expense of another (host) — parasites live on or in hosts, consuming resources without killing them (usually). Parasites include helminths, protozoa, arthropods, fungi — affecting host fitness, population dynamics, and community structure. This document examines parasitism and host-parasite interactions.

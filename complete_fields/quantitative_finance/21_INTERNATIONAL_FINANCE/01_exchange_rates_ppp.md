@@ -1,3 +1,10 @@
+---
+title: "21.01 — Exchange Rates and Purchasing Power Parity"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/01_exchange_rates_ppp.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.01 — Exchange Rates and Purchasing Power Parity
 
 ## 1. Exchange Rate Regimes and Definitions

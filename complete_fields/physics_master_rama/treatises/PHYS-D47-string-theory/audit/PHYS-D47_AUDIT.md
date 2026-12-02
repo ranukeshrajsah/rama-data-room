@@ -1,3 +1,12 @@
+---
+title: "PHYS-D47 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/audit/PHYS-D47_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor pass:** post-installment review per `standards/AUDIT_PROMPT.md` · **Scope:** all 12 installments (Inst-01–Inst-12), `plan/` files, `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`."
+caveat_on_independence: "the audit was performed by the same agent session that wrote the installments; it is a structured self-review against the audit rubric, not an external review. Findings should be re-checked by a fresh reviewer if one becomes available."
+---
 # PHYS-D47 — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor pass:** post-installment review per `standards/AUDIT_PROMPT.md` · **Scope:** all 12 installments (Inst-01–Inst-12), `plan/` files, `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`.

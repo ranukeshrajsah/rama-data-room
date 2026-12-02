@@ -12,6 +12,7 @@ authority_note: plant group review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/major_medicinal_plant_groups.md
 ---
 
 This document surveys major groups of medicinal plants organized by their dominant phytochemical classes. It provides an overview of each class and representative species; detailed pharmacology is covered in `pharmacognosy_and_phytochemistry.md`, and evidence evaluation in `evidence_evaluation_framework.md`. All claims are tagged by evidence level where applicable.

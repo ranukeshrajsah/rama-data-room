@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-160
 keywords: [nudging, choice-architecture, behavioral-economics, default-effects, libertarian-paternalism, behavioral-public-policy]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH160_BEHAVIORAL_PRICING_NUDGE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavioral Pricing, Nudging, and Choice Architecture

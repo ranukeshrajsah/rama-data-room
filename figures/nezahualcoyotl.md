@@ -1,3 +1,10 @@
+---
+title: Nezahualcoyotl
+corpus_id: figures
+corpus_path: figures/nezahualcoyotl.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    NEZAHUALCOYOTL
          A Comprehensive Biographical and Intellectual Study

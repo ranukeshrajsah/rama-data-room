@@ -6,6 +6,10 @@ date: 2026-11-25
 status: first_pass
 country: afghanistan
 region: Central Asia / Hindu Kush–Pamir
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/country_profiles/afghanistan.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Afghanistan — Regional Earth Science Profile

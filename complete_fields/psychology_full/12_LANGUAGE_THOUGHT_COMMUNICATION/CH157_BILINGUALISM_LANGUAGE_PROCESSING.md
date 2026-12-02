@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-157
 keywords: [bilingualism, multilingualism, language-control, code-switching, cognitive-reserve]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH157_BILINGUALISM_LANGUAGE_PROCESSING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bilingualism, Multilingualism, and Language Processing

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works; DOIs/ISBNs included where stable and certain. Nothing below is fabricated. Where an identifier is not included, it is because no stable one is conventionally cited — not because it was uncertain. Entries marked *(VERIFY)* carry residual verification flags (exact volume/page details or recent-catalog specifics) for the Stage-3 finalization pass."
+---
 # PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works; DOIs/ISBNs included where stable and certain. Nothing below is fabricated. Where an identifier is not included, it is because no stable one is conventionally cited — not because it was uncertain. Entries marked *(VERIFY)* carry residual verification flags (exact volume/page details or recent-catalog specifics) for the Stage-3 finalization pass.

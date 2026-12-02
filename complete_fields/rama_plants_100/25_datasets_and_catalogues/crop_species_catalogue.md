@@ -9,6 +9,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: FAO crop statistics; POWO; crop science literature
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/crop_species_catalogue.md
 ---
 
 # Major Crop Species Catalogue

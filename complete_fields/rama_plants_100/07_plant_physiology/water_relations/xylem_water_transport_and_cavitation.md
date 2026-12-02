@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/water_relations/xylem_water_transport_and_cavitation.md
 ---
 
 **Xylem water transport** is the ascent of water and dissolved minerals from roots to leaves through the vascular tissue called xylem, driven by the **cohesion–tension mechanism**: evaporation at leaf surfaces generates negative pressure (tension) that is transmitted through a continuous column of water molecules held together by hydrogen-bond cohesion. **Cavitation** is the formation of vapor or gas bubbles within xylem conduits, and **embolism** is the resulting blockage of water flow — the principal hydraulic vulnerability of tall plants and a central constraint on drought tolerance.

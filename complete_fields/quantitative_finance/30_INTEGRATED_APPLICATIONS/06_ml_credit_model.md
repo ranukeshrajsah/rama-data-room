@@ -1,3 +1,11 @@
+---
+title: "06 — Implementing an ML Credit Model: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/06_ml_credit_model.md
+document_type: document
+last_reviewed: 2026-11-30
+portfolio: "$10B in consumer loans — credit cards, personal loans, auto loans."
+---
 # 06 — Implementing an ML Credit Model: End-to-End Case Study
 
 ## 6.1 Situation and Mandate

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [archaea, chromosome, replication, histones, nucleosome, transcription, TBP, TFIIB, TATA box, RNA polymerase, translation, ribosome, initiator tRNA, information processing, operons, CRISPR]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/04_ARCHAEAL_BIOLOGY/CH029_ARCHAEAL_INFORMATION_PROCESSING_CHROMOSOMES_TRANSCRIPTION_TRANSLATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Archaeal Information Processing — Chromosomes, Replication, Transcription, Translation, and Regulatory Differences from Bacteria

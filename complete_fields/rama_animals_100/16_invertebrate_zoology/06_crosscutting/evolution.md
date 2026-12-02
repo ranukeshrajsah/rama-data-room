@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 time_period: Precambrian to present
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/evolution.md
 ---
 
 The evolutionary history of invertebrates spans over 600 million years, from the first multicellular animals in the late Precambrian to the extraordinary diversity of modern phyla. Understanding this history requires integrating molecular phylogenetics, developmental biology, paleontology, and comparative anatomy.

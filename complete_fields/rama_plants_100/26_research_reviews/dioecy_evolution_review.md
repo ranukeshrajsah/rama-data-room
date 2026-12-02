@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/dioecy_evolution_review.md
 ---
 
 Dioecy — the condition in which individual plants are either male (producing only stamens) or female (producing only pistils) — is found in approximately 6% of angiosperm species (~18,000 species) and is particularly common in wind-pollinated trees and shrubs of temperate forests. Dioecy represents one endpoint of the spectrum of plant sexual systems, which ranges from hermaphroditism (perfect flowers with both stamens and pistils) through monoecy (separate male and female flowers on the same plant) to dioecy. Understanding the evolution of dioecy is central to plant reproductive biology because it reveals how selection shapes mating systems, genetic diversity, and population dynamics. This review synthesizes the phylogenetic distribution of dioecy, the developmental mechanisms that produce unisexual flowers, the selective forces that favor or oppose dioecy, and the ecological and evolutionary consequences of separate sexes.

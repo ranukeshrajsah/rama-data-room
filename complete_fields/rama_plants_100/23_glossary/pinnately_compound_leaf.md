@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/pinnately_compound_leaf.md
 ---
 
 A **pinnately compound leaf** has leaflets arranged along a central axis called the **rachis**, resembling a feather. Each leaflet has its own petiolule (small stalk) or is sessile. Examples include roses, sumacs, walnuts, most legumes (e.g., pea, bean), and many trees (e.g., ash, walnut).

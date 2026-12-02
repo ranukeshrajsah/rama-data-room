@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 15 — MODERN AND QUANTUM OPTICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/installments/PHYS-D15-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D15
+department: "III — Electromagnetism and Optics"
+domain_number: 15
+domain_title: Modern and Quantum Optics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,277 (this installment; wc -w, 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 4 (see continuity record)"
+academic_level: "Postgraduate / research monograph; derivations carried where tractable"
+prerequisite_knowledge: "Parts 1–5a of this treatise; Maxwell's equations in media (PHYS-D11/D12); Fourier optics and paraxial beams (PHYS-D14); quantum mechanics at Hilbert-space level (PHYS-D20)"
+---
 # PHYSICS DOMAIN 15 — MODERN AND QUANTUM OPTICS
 
 ```

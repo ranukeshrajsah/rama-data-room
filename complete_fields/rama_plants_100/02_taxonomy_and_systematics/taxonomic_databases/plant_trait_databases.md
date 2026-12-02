@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/taxonomic_databases/plant_trait_databases.md
 ---
 
 **Plant trait databases** compile measurements of functional traits — leaf area, specific leaf area, wood density, seed mass, plant height, photosynthetic pathway — for thousands of species. Trait data link taxonomy to ecology, enabling functional ecology, ecosystem modeling, and trait-based conservation. This document describes the major trait databases, their coverage, and their applications; see `gbif_and_occurrence_data.md`, `powo_wfo_ipni_overview.md`, and `taxonomic_database_integration.md`.

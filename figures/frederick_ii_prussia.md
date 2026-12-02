@@ -1,3 +1,10 @@
+---
+title: Frederick II of Prussia
+corpus_id: figures
+corpus_path: figures/frederick_ii_prussia.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Frederick II of Prussia
 
 Frederick II (1712–1786), known as "the Great," was King of Prussia from 1740 to 1786 and one of the most influential rulers of the Enlightenment era. He transformed Prussia from a secondary German state into one of Europe's great powers through military reform, administrative modernization, and cultural patronage.

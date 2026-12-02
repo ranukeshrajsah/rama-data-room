@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-056
 keywords: [psychodynamic-personality, humanistic-personality, freud, maslow, rogers, self-actualization, unconscious, personality-psychology]
 evidence_labels: [ESTABLISHED, HISTORICAL, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/16_PERSONALITY_INDIVIDUAL_DIFFERENCES/CH056_PSYCHODYNAMIC_HUMANISTIC_PERSONALITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Psychodynamic and Humanistic Approaches to Personality

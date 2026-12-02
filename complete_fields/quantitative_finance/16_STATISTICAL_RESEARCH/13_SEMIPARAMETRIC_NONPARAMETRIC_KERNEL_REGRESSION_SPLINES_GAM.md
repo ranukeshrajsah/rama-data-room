@@ -1,3 +1,10 @@
+---
+title: "16.13 Semiparametric and Nonparametric Methods: Kernel Regression, Local Polynomial, Splines, GAMs, and Isotonic Regression"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/13_SEMIPARAMETRIC_NONPARAMETRIC_KERNEL_REGRESSION_SPLINES_GAM.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.13 Semiparametric and Nonparametric Methods: Kernel Regression, Local Polynomial, Splines, GAMs, and Isotonic Regression
 
 ## 16.13.1 Overview

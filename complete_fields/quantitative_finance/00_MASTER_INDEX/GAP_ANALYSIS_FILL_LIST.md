@@ -1,3 +1,11 @@
+---
+title: Gap Analysis and Prioritized Fill List
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/GAP_ANALYSIS_FILL_LIST.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Living register; reconciled against `42_PROGRESS_REGISTRY/OPEN_GAPS_REGISTER.md` (severity view) and `41_QUALITY_AUDITS/`."
+---
 # Gap Analysis and Prioritized Fill List
 
 **RQFI Corpus — Master Index Supplement**

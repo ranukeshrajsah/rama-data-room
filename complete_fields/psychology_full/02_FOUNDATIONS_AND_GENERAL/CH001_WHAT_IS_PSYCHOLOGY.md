@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-001
 keywords: [psychology, behavior, mental-processes, science, applied-psychology]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH001_WHAT_IS_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # What is Psychology?

@@ -1,3 +1,14 @@
+---
+title: "PHYS-D26 CONDENSED MATTER PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D26-RECON
+version: "1.1 — 2026-11-24 (v1.0 initial; v1.1 scope/history expansion per Stage-1 review)"
+target_treatise_length: "80,000 words (Blueprint §13 elevated band; ~10–11 installments)"
+research_cutoff: 2026-11-24
+---
 # PHYS-D26 CONDENSED MATTER PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D26-RECON

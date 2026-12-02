@@ -1,3 +1,10 @@
+---
+title: "05. Securitization Origination: The Originate-to-Distribute Model"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/05_securitization_origination.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05. Securitization Origination: The Originate-to-Distribute Model
 
 ## 5.1 Introduction

@@ -1,4 +1,4 @@
-\---
+---
 id: "15-07"
 title: "Hardware Security Mechanisms: TPM, Secure Boot, TrustZone, and PUFs"
 domain: "Hardware Design"
@@ -17,7 +17,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-16", "34"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/07_hardware_security_mechanisms.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Hardware Security Mechanisms
 

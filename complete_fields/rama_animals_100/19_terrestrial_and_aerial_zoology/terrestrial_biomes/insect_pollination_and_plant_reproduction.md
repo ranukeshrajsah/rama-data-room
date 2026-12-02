@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/insect_pollination_and_plant_reproduction.md
 ---
 
 Insects are the most important pollinators on Earth, responsible for pollinating the vast majority of flowering plants. Insect pollination is essential for the reproduction of many plants, including many crops, and it supports diverse communities of plants and animals. This document describes insect pollination ecology, the insects that pollinate plants, and the threats they face.

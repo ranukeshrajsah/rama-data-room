@@ -1,3 +1,10 @@
+---
+title: "D082 — Metabolic Chemistry and Metabolomics"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D082_metabolic_chemistry_metabolomics.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D082 — Metabolic Chemistry and Metabolomics
 - Domain ID: D082
 - Department: XVII — Specialized Biological and Medical Chemistry

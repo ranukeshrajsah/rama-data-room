@@ -1,3 +1,10 @@
+---
+title: Plutarch
+corpus_id: figures
+corpus_path: figures/plutarch.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       PLUTARCH OF CHAERONEA
                     A Comprehensive Intellectual Biography

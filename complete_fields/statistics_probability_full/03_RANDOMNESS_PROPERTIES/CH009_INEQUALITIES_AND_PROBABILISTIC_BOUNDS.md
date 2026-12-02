@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p03
 keywords: [Markov inequality, Chebyshev inequality, Cauchy-Schwarz, Holder inequality, Minkowski inequality, union bound, Chernoff bound, Hoeffding inequality, Bernstein inequality, McDiarmid inequality, Azuma-Hoeffding, concentration of measure, tail bounds]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/03_RANDOMNESS_PROPERTIES/CH009_INEQUALITIES_AND_PROBABILISTIC_BOUNDS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Inequalities and Probabilistic Bounds
 

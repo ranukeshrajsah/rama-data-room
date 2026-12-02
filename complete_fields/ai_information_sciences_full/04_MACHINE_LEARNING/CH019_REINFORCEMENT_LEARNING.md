@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04rem-05
 keywords: [reinforcement learning, MDP, Bellman equations, Q-learning, policy gradients, actor-critic, deep reinforcement learning, offline RL, safe RL, exploration]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/04_MACHINE_LEARNING/CH019_REINFORCEMENT_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Reinforcement Learning: Sequential Decision-Making, Value and Policy Optimization

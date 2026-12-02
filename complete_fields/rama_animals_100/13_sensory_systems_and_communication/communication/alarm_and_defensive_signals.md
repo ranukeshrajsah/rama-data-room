@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bradbury & Vehrencamp 2012; Seyfarth & Cheney 2010; Slobodchikoff et al. 2009; Manser et al. 2010
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/alarm_and_defensive_signals.md
+document_type: document
 ---
 
 Alarm signals warn conspecifics of danger, while defensive signals deter predators or competitors. These signals are among the most critical for survival — they allow animals to detect and respond to threats before being caught. This document covers the diversity of alarm and defensive signals, their honesty and deception, and their evolution.

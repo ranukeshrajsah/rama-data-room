@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mecha
 keywords: [genetic_drift, effective_population_size, founder_effect, bottleneck, nearly_neutral_theory, fixation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/04_MECHANISMS_OF_EVOLUTION/10_genetic_drift.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Genetic Drift

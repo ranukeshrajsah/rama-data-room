@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [PAC learning, VC dimension, Rademacher complexity, uniform convergence, sample complexity, conformal prediction, distribution-free, coverage guarantee]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/15_STATISTICAL_LEARNING/CH060_ML_THEORY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Machine Learning Theory — PAC, VC Dimension, Rademacher Complexity, and Conformal Prediction
 

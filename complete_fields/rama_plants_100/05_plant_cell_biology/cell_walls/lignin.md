@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_walls/lignin.md
 ---
 
 **Lignin** is a complex phenolic polymer deposited in the secondary cell walls of vascular plants — xylem vessels, tracheids, fibers, and sclerenchyma. It is the second most abundant biopolymer on Earth after cellulose and one of the most recalcitrant, giving wood its strength, impermeability, and resistance to decay. Lignin's irregular, cross-linked structure has made its biosynthesis and structure among the most studied — and most debated — problems in plant biochemistry.

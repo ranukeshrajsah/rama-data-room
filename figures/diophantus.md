@@ -1,3 +1,10 @@
+---
+title: Diophantus
+corpus_id: figures
+corpus_path: figures/diophantus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     DIOPHANTUS OF ALEXANDRIA
           A TREATISE ON THE LIFE AND WORK OF THE

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 46 — QUANTUM GRAVITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/installments/PHYS-D46-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D46
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 46
+domain_title: Quantum Gravity
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "12,874 (this installment; cumulative ~41,013 in continuity record)"
+completion_status: "IN PROGRESS — Installment 5 of 15 (see TOC_AND_ALLOCATION)"
+academic_level: "Postgraduate / research monograph; assumes GR and QFT at textbook level"
+prerequisite_knowledge: "General relativity (PHYS-D17), quantum mechanics (PHYS-D20),"
+---
 # PHYSICS DOMAIN 46 — QUANTUM GRAVITY
 
 ```

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D26 CONDENSED MATTER PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified as real publications; DOI/ISBN included where stable and known. Entries cited in-text as [D26-Bnn]. No fabricated citations."
+---
 # PHYS-D26 CONDENSED MATTER PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified as real publications; DOI/ISBN included where stable and known. Entries cited in-text as [D26-Bnn]. No fabricated citations.

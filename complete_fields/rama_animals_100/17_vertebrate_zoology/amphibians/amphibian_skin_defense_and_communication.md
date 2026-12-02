@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/amphibian_skin_defense_and_communication.md
 ---
 
 Amphibian skin is among the most multifunctional organs in the vertebrate world: it is simultaneously a respiratory surface, an osmoregulatory organ, a sensory organ, a thermoregulatory organ, and the primary site of chemical defense. This document reviews amphibian integumentary biology, the diversity and evolution of amphibian toxins, and the role of skin in amphibian communication.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/heading_back.md
 ---
 
 **Heading back** (or **heading**) is a pruning technique that removes the terminal portion of a branch or shoot — it promotes branching and can rejuvenate older plants. Heading back is used to control plant size, promote bushiness, and stimulate new growth.

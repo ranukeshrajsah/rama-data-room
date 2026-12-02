@@ -1,3 +1,10 @@
+---
+title: "20.14 — Reproducible Research Environments: Deep Dive on Containers, Nix, and Lockfiles"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/14_reproducible_environments.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.14 — Reproducible Research Environments: Deep Dive on Containers, Nix, and Lockfiles
 
 ## 1. Why Reproducibility Infrastructure Matters

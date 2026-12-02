@@ -1,3 +1,10 @@
+---
+title: Hippocrates
+corpus_id: figures
+corpus_path: figures/hippocrates.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  HIPPOCRATES, c. 460–370 BCE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

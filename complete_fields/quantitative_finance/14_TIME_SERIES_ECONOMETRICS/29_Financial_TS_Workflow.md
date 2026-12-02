@@ -1,3 +1,10 @@
+---
+title: "29. Financial Time Series: A Practical Workflow"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/29_Financial_TS_Workflow.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 29. Financial Time Series: A Practical Workflow
 
 ## 29.1 End-to-End Process

@@ -1,3 +1,10 @@
+---
+title: Ibn zuhr
+corpus_id: figures
+corpus_path: figures/ibn_zuhr.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         IBN ZUHR
             A TREATISE ON THE LIFE, WORK, AND ENDURING

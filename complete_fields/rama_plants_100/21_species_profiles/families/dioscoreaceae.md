@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/dioscoreaceae.md
 ---
 
 **Dioscoreaceae** (the yam family) is a moderate-size pantropical family with roughly **600–800 species** in ~4–6 genera (POWO estimates). Members are predominantly herbaceous vines characterized by **tubers or rhizomes** (often edible), **alternate leaves** (often cordate or sagittate), **small, inconspicuous flowers** (often dioecious — separate male and female plants), and **capsules** or **berries** as fruits. The family includes many important food crops and medicinal plants.

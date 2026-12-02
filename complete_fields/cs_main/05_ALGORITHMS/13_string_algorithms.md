@@ -13,6 +13,10 @@ sources: [Cormen et al.; Gusfield, Algorithms on Strings; Crochemore & Rytter]
 evidence_class: mathematically_proven
 related: [alg.sorting, alg.dynamic_programming, alg.graph_traversal]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/13_string_algorithms.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # String Algorithms

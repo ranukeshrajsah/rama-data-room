@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coral_reef_ecology.md
 ---
 
 Coral reefs are the most biodiverse marine ecosystems on Earth, occupying less than 0.1% of the ocean surface but supporting approximately 25% of all described marine species. They are built by colonial cnidarians—corals—in symbiotic association with photosynthetic dinoflagellates, and they provide habitat, food, and nursery grounds for an extraordinary range of animals. This document describes the biology of reef-building corals, the structure of reef ecosystems, the processes that sustain them, and the severe threats they face from climate change and human activity.

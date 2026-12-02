@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, with major centres in southern Africa
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Asparagales, Iridaceae); POWO; World Checklist of Iridaceae; Goldblatt et al. 2008; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/iridaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Iridaceae (Iris/Freesia/Gladiolus Family) — Major Genera Catalogue

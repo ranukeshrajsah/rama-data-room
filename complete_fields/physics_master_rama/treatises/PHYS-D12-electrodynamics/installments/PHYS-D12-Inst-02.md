@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 12 — ELECTRODYNAMICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/installments/PHYS-D12-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D12
+department: "III — Electromagnetism and Optics"
+domain_number: 12
+domain_title: Electrodynamics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); this installment ~7,000"
+actual_word_count: "8,044 (this installment; cumulative 14,962 in continuity record)"
+completion_status: "IN PROGRESS — Installment 2"
+academic_level: "Postgraduate/research monograph; prerequisites stated per section"
+primary_subjects: "Radiation theory, retarded potentials, moving charges, multipole radiation, antennas, waveguides, scattering, radiation sources"
+related_domains: "PHYS-D11 (Electromagnetism), PHYS-D13, PHYS-D14, PHYS-D15, PHYS-D16, PHYS-D20, PHYS-D21, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D44, PHYS-D45, PHYS-D49"
+mathematical_requirements: "Vector/tensor calculus, Green functions, Fourier analysis, spherical harmonics, asymptotic methods (developed in Parts 4–5)"
+experimental_requirements: "None assumed for Parts 1–2; experimental methods documented in Part 8"
+secondary_sources: "plan/BIBLIOGRAPHY.md (54 verified entries, keys [D12-B01]–[D12-B54])"
+known_limitations: "Installments 3–10 pending; Parts 3–15 incomplete; equations stated at historical level, derivations deferred to Parts 4–5"
+next_installment: "PHYS-D12-Inst-03.md (Part 3 §§3.5–3.12: scattering, source-mechanism, and terminology concepts; Part 4 §§4.1–4.5: vector/tensor calculus, Green functions, Fourier methods, multipole mathematics)"
+---
 # PHYSICS DOMAIN 12 — ELECTRODYNAMICS
 
 ```

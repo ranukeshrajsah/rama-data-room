@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: nervous
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/nervous_systems.md
 ---
 
 The nervous system is one of the most evolutionarily labile features of animals, ranging from a diffuse nerve net in sponges and cnidarians to a centralized brain with complex ganglia in arthropods and cephalopods. Understanding invertebrate nervous systems requires moving beyond vertebrate-centric models and recognizing diverse solutions to the same problems: sensing, integration, and coordination.

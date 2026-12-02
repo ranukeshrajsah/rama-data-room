@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-encb2
 keywords: [Hox, Pax6, FOXP2, lactase persistence, sickle-cell, EPAS1, transposons, selective sweep, synteny, mutation spectrum]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/23_REFERENCE_ENCYCLOPEDIAS/94_evolutionary_genes_and_genomes_encyclopedia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Genes and Genomes Encyclopedia — Genes, Gene Families, and Genomic Features

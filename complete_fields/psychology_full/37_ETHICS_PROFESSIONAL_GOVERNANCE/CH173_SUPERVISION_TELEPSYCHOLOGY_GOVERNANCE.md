@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-173
 keywords: [supervision, telepsychology, professional-governance, licensing, continuing-education, peer-review, quality-assurance]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH173_SUPERVISION_TELEPSYCHOLOGY_GOVERNANCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Supervision, Telepsychology, and Professional Governance

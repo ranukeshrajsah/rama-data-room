@@ -1,3 +1,10 @@
+---
+title: Dostoevsky
+corpus_id: figures
+corpus_path: figures/dostoevsky.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         FYODOR DOSTOEVSKY
                   A Comprehensive Literary Biography

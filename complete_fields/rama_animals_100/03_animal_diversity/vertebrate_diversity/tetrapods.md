@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/tetrapods.md
 ---
 
 Tetrapods are the four-limbed vertebrates — amphibians, reptiles, birds, and mammals — that evolved from lobe-finned fishes during the Devonian period (ca. 420–360 million years ago). Tetrapods are characterized by limbs with digits (fingers and toes), a neck, and a modified skull. They represent one of the most successful vertebrate radiations, colonizing virtually every habitat on Earth — from tropical rainforests to arctic tundra, from deserts to oceans, and from trees to the sky. This document provides an overview of tetrapod diversity, anatomy, physiology, ecology, and evolution.

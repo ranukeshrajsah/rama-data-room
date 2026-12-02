@@ -16,6 +16,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-02", "13-03", "13-05"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/01_computer_organization_overview.md
+document_type: document
+last_reviewed: 2026-12-01
 ---
 
 # Computer Organization: Levels of Abstraction and the Machine Model

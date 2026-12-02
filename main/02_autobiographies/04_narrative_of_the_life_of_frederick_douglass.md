@@ -1,3 +1,11 @@
+---
+title: 04 narrative of the life of frederick douglass
+corpus_id: main
+corpus_path: main/02_autobiographies/04_narrative_of_the_life_of_frederick_douglass.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE NARRATIVE AND ITS CONTEXT
+---
 ================================================================================
 NARRATIVE OF THE LIFE OF FREDERICK DOUGLASS, AN AMERICAN SLAVE
 Written by Himself

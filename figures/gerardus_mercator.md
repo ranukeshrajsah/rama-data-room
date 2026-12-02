@@ -1,3 +1,10 @@
+---
+title: Gerardus mercator
+corpus_id: figures
+corpus_path: figures/gerardus_mercator.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       GERARDUS MERCATOR
      A Comprehensive Biographical and Historical Study

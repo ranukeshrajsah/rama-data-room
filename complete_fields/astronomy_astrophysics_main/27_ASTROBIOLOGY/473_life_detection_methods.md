@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [life detection, biosignatures, in situ analysis, sample return, mass spectrometry, Raman spectroscopy, microscopy, Viking experiments]
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/473_life_detection_methods.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Life Detection Methods

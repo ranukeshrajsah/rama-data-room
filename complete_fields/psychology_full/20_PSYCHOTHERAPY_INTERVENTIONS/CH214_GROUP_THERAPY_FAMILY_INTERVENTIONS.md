@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-214
 keywords: [group-therapy, family-therapy, interpersonal-therapy, systemic-therapy, group-dynamics, family-systems, therapeutic-community]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH214_GROUP_THERAPY_FAMILY_INTERVENTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Group Therapy and Family Interventions

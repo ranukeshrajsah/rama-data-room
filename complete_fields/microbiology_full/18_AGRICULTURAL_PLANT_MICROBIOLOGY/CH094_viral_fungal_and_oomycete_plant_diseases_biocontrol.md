@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [plant virology, plant viruses, fungal plant pathogens, oomycetes, Phytophthora, biocontrol, Trichoderma, induced resistance, plant disease management, virus-resistant crops]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/18_AGRICULTURAL_PLANT_MICROBIOLOGY/CH094_viral_fungal_and_oomycete_plant_diseases_biocontrol.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Viral, Fungal, and Oomycete Plant Diseases and Biocontrol

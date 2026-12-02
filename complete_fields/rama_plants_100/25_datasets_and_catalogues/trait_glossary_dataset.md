@@ -9,6 +9,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: standard botany, physiology, and ecology texts
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/trait_glossary_dataset.md
 ---
 
 # Plant Trait Glossary Dataset

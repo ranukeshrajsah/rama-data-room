@@ -1,3 +1,11 @@
+---
+title: "De-dollarization: What the Evidence Actually Shows"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/de-dollarization_evidence.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — high political salience, weak causal evidence. Most claims exceed the data."
+---
 # De-dollarization: What the Evidence Actually Shows
 
 **Status:** Frontier dossier — high political salience, weak causal evidence. Most claims exceed the data.

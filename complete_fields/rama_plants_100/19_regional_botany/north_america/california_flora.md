@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/california_flora.md
 ---
 
 **California's flora** is among the most diverse and threatened in North America — ~6,000 native vascular plant species (estimates vary), ~30% endemic, concentrated in the California Floristic Province (CFP). The state's Mediterranean climate, complex geology, and varied topography have produced extraordinary biodiversity, including ~20% of US plant species in <2% of its land area.

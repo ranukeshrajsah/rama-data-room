@@ -10,6 +10,10 @@ evidence_notes: |
   environmental history, geomorphology, palynology, and political ecology.
   No fabricated citations; Further Reading lists only canonical published
   works and real events.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/societal_earth_sciences/human_environment_interactions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Human, Historical & Societal Earth Sciences: Human-Environment Interactions

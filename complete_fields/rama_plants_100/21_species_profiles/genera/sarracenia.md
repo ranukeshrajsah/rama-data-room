@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/sarracenia.md
 ---
 
 *Sarracenia* L. is the trumpet pitcher plant genus of the pitcher plant family Sarraceniaceae, containing ~11 species of carnivorous herbs native to North America. They are famous for their upright, trumpet-shaped leaves that trap insects.

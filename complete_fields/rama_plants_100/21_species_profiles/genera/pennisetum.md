@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/pennisetum.md
 ---
 
 *Pennisetum* Rich. is a genus of grasses in the family Poaceae, comprising roughly 80–100 species of annual and perennial grasses native to Africa and Asia. The genus is best known for *Pennisetum glaucum* — pearl millet — one of the world's most important drought-tolerant cereal crops and a staple food for millions of people in Africa and Asia.

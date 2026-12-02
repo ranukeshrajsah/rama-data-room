@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [db-05-indexing, db-07-transactions, db-13-olap-stores]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/06_storage_engines.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Storage Engines: Pages, Records, Buffering, and Column Stores

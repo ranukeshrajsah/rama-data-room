@@ -1,3 +1,10 @@
+---
+title: "20. Nonlinear Time Series: Threshold, Regime, and Beyond"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/20_Nonlinear_Time_Series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20. Nonlinear Time Series: Threshold, Regime, and Beyond
 
 ## 20.1 Nonlinearity in Financial Data

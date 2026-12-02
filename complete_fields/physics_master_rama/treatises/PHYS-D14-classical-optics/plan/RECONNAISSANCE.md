@@ -1,3 +1,13 @@
+---
+title: "PHYS-D14 CLASSICAL OPTICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D14-classical-optics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D14-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (~10 installments)"
+---
 # PHYS-D14 CLASSICAL OPTICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D14-RECON

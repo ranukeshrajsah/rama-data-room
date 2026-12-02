@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-theoryb
 keywords: [neutral theory, Kimura, molecular clock, genetic drift, nearly neutral, Ohta, effective population size, junk DNA, ENCODE]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/05_EVOLUTIONARY_THEORY_AND_MODELS/19_neutral_and_nearly_neutral_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Neutral and Nearly Neutral Evolution

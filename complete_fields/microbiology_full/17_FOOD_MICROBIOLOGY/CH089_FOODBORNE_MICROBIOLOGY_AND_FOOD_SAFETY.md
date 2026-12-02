@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-restore-ch089-090
 keywords: [foodborne illness, Salmonella, Campylobacter, Shiga toxin E. coli, Listeria monocytogenes, Staphylococcus aureus, Clostridium botulinum, norovirus, hepatitis A, Toxoplasma, Trichinella, HACCP, water activity, outbreak surveillance, PulseNet]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/17_FOOD_MICROBIOLOGY/CH089_FOODBORNE_MICROBIOLOGY_AND_FOOD_SAFETY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Foodborne Microbiology and Food Safety

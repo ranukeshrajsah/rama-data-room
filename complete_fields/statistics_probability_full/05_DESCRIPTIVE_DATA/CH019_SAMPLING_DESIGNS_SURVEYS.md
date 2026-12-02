@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [sampling design, SRS, stratified sampling, cluster sampling, PPS, inclusion probabilities, design effect, survey sampling, Horvitz-Thompson]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/05_DESCRIPTIVE_DATA/CH019_SAMPLING_DESIGNS_SURVEYS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Sampling Designs and Survey Sampling
 

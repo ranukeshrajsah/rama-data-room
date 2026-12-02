@@ -13,6 +13,10 @@ sources: ["Porter & Duff 1984 compositing paper", "SVG 2.0 specification (W3C)",
 evidence_class: officially_specified
 related: [cg-001, cg-004, cg-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/02_2d_graphics_rasterization.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # 2D Graphics: Rasterization, Vector Graphics, and Compositing

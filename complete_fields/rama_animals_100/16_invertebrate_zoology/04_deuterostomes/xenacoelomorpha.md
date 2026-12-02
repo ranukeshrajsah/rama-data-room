@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, nervous, digestive, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/04_deuterostomes/xenacoelomorpha.md
 ---
 
 Xenacoelomorpha is a phylum of simple, unsegmented marine worms—flatworms without a gut (a-coelomates) that includes Xenoturbella and the acoelomorph flatworms (Acoela and Nemertodermatida). Its position at the base of Bilateria makes it one of the most phylogenetically important invertebrate groups, directly bearing on the origin of bilateral symmetry, a through-gut, and the protostome–deuterostome split.

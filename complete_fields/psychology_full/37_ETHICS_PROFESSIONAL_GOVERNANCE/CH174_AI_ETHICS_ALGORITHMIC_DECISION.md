@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-174
 keywords: [ai-ethics, algorithmic-bias, machine-learning, automated-decision-making, ai-psychology, fairness]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH174_AI_ETHICS_ALGORITHMIC_DECISION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI Ethics and Algorithmic Decision-Making in Psychology

@@ -1,3 +1,10 @@
+---
+title: "02. Structural Credit Models: Merton, Black–Cox, and KMV"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/02_structural_credit_models_merton_kmv.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. Structural Credit Models: Merton, Black–Cox, and KMV
 
 ## 2.1 Introduction

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/pacific_northwest_rainforest.md
 ---
 
 **The Pacific Northwest rainforest** comprises the coniferous and mixed evergreen forests of the **Pacific Northwest of North America** — from northern California through Oregon and Washington into coastal British Columbia and southeastern Alaska — the largest temperate rainforest on Earth. It is characterized by mild, wet winters, cool summers, and enormous **Douglas-fir, Sitka spruce, western redcedar, and hemlock** trees, with a rich understory of ferns, shrubs, and mosses — see *western_montane_and_coastal.md* for the broader western North American context and *eastern_deciduous_forests.md* for the contrasting eastern forest type.

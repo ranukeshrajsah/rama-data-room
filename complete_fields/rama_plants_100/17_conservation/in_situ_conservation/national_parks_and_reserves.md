@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/in_situ_conservation/national_parks_and_reserves.md
 ---
 
 **National parks and nature reserves** are the most familiar form of protected area. They protect ecosystems, species, and natural processes while allowing public access and recreation. Globally, there are thousands of national parks and reserves, but their effectiveness for plant conservation varies enormously depending on size, management, funding, and the threats they face.

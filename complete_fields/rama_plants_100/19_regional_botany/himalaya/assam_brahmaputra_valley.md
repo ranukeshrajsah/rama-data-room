@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/assam_brahmaputra_valley.md
 ---
 
 **The Assam and Brahmaputra Valley flora** comprises the vascular plants of the lowland plains and adjoining hills of Assam, northeastern India — the **Brahmaputra Valley**, the **Barak Valley**, and the surrounding **Eastern Himalaya foothills** — a region of extraordinary botanical richness where the Indian, Sino-Himalayan, and Indochinese floristic elements meet. Despite being a lowland, this region is one of India's most diverse, with an estimated **8,000–10,000 vascular plant species** in Assam alone and high endemism in the surrounding hills.

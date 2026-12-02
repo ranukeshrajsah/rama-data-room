@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 23 — NUCLEAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/installments/PHYS-D23-Inst-03.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D23
+department: "V — Quantum and Fundamental Physics"
+domain_number: 23
+domain_title: Nuclear Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "(updated in continuity record at end of file)"
+completion_status: "IN PROGRESS — Installment 3 of 10 planned (see continuity record)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics (Hilbert space, angular momentum algebra), statistical mechanics (half-life/decay laws, branching), basic nuclear notation (Z, N, A); Parts 1–2 of this treatise"
+primary_subjects: "Nuclear quantities and data conventions, stability and decay modes, structure concepts, reaction concepts, terminology distinctions"
+related_domains: "PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D22, PHYS-D31, PHYS-D32, PHYS-D33, PHYS-D40, PHYS-D41, PHYS-D45"
+mathematical_requirements: "Mass-energy equivalence; separation-energy arithmetic; Coulomb barrier estimates; S-factor definition; angular-momentum coupling at introductory level"
+experimental_requirements: "None assumed; measurement methods documented in Part 8"
+primary_sources: "Mayer 1948–49; Jensen et al. 1949; Nilsson 1955; Bohr–Mottelson 1953–55; Gamow 1928; Gurney–Condon 1928; Fermi 1933; Hill–Wheeler 1953"
+secondary_sources: "Krane; Wong; Heyde; Bohr–Mottelson; Ring–Schuck; Preston–Bhaduri; Satchler; Vandenbosch–Huizenga; Blatt–Weisskopf; Caurier et al.; Sorlin–Porquet"
+known_limitations: "Installments 4–10 pending; Parts 4–15 incomplete; Part 3 coverage split across Inst-03 and Inst-04 remainder (see continuity record)"
+next_installment: "PHYS-D23-Inst-04.md (Part 4: Mathematical Foundations, §§4.1–4.7)"
+---
 # PHYSICS DOMAIN 23 — NUCLEAR PHYSICS
 
 ```

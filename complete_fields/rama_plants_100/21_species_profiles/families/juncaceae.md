@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/juncaceae.md
 ---
 
 **Juncaceae** (the rush family) is a moderate-size cosmopolitan family with roughly **400–500 species** in ~6–10 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely annuals) characterized by **cylindrical or flattened stems**, **linear leaves** with **parallel venation**, and **small, inconspicuous flowers** arranged in **heads or spikes**. The family is ecologically dominant in wetlands, grasslands, and other moist habitats worldwide.

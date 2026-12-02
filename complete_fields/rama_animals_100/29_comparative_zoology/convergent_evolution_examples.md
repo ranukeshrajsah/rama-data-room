@@ -1,15 +1,16 @@
 ---
-title: Convergent Evolution in Animals: Mechanisms and Examples
+title: "Convergent Evolution in Animals: Mechanisms and Examples"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/29_comparative_zoology/convergent_evolution_examples.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 29_comparative_zoology
 subdomain: comparative_morphology
 topic: convergent-evolution
-document_type: comparative
 biological_scale: organismal
 geographic_scope: global
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

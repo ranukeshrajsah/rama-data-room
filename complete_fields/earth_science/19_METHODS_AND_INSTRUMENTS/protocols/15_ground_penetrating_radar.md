@@ -3,6 +3,10 @@ title: "Protocol: Ground-Penetrating Radar (GPR)"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: ground_penetrating_radar
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/15_ground_penetrating_radar.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Ground-Penetrating Radar (GPR)

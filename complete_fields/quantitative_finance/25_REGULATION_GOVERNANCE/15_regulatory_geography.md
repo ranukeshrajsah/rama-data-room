@@ -1,3 +1,10 @@
+---
+title: "15. Regulatory Geography: Jurisdiction-by-Jurisdiction Implementation and Comparative Analysis"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/15_regulatory_geography.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15. Regulatory Geography: Jurisdiction-by-Jurisdiction Implementation and Comparative Analysis
 
 ## 15.1 Introduction

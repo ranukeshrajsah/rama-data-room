@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/soil_conservation_and_sustainable_land_management.md
 ---
 
 **Soil conservation** is the practice of preventing soil degradation and maintaining soil productivity. **Sustainable land management (SLM)** encompasses all practices that maintain or improve the productive capacity of land while conserving natural resources.

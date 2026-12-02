@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [ds-02-communication, ds-10-consistency-models, ds-14-distributed-databases]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/22_DISTRIBUTED_SYSTEMS/03_message_queues.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Message Queues and Event Streaming

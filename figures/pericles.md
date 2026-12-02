@@ -1,3 +1,10 @@
+---
+title: Pericles
+corpus_id: figures
+corpus_path: figures/pericles.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          PERICLES
        A Comprehensive Biography of the Athenian Statesman

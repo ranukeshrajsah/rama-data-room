@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-fronta
 keywords: [epigenetic_inheritance, transgenerational, dna_methylation, histone_modification, rna_inheritance, maternal_effects, niche_construction, cultural_inheritance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/21_EVOLUTIONARY_FRONTIERS/85_epigenetic_and_non_genetic_inheritance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Epigenetic and Non-Genetic Inheritance — Mechanisms, Evidence, and Evolutionary Significance

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/island_flora_biogeography.md
 ---
 
 **Island biogeography** is the study of how isolation, area, and distance shape species diversity on islands. Islands are natural laboratories for evolution: reduced competition, vacant niches, and isolation drive rapid adaptive radiation and high endemism. Island floras are disproportionately threatened — they hold a large fraction of Earth's plant extinctions.

@@ -1,3 +1,10 @@
+---
+title: Suleiman the magnificent
+corpus_id: figures
+corpus_path: figures/suleiman_the_magnificent.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
              SULEIMAN THE MAGNIFICENT, 1494–1566 CE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

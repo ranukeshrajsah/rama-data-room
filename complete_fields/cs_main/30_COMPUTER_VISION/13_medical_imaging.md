@@ -14,6 +14,10 @@ sources: [Litjens et al. 2017 survey, Shen et al. 2017 deep learning in medical 
 evidence_class: widely_accepted_practice
 related: [cv-03, cv-04, cv-05, cv-08]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/13_medical_imaging.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Medical Imaging and Computational Pathology

@@ -1,3 +1,10 @@
+---
+title: Hannah arendt
+corpus_id: figures
+corpus_path: figures/hannah_arendt.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    HANNAH ARENDT
         A Comprehensive Biographical and Intellectual Study

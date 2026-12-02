@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Alexopoulos et al. 1996; Savile 1984; Dean et al. 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/fungal_diseases/rust_fungi.md
 ---
 
 **Rust fungi** are obligate biotrophic pathogens in the order Pucciniales (Basidiomycota) that infect a wide range of plants, causing characteristic orange, yellow, or brown pustules on leaves, stems, and fruits. They are among the most economically important plant pathogens, causing billions of dollars in crop losses annually. Despite being obligate parasites that cannot be cultured on artificial media, rusts have been studied intensively because of their agricultural importance and their complex life cycles.

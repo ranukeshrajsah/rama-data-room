@@ -1,3 +1,10 @@
+---
+title: "D045 — Nuclear and Radiochemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D045_nuclear_radiochemistry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D045 — Nuclear and Radiochemistry
 - Domain ID: D045
 - Department: IX — Environmental, Earth and Specialized Chemistry

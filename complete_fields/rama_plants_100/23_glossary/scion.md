@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/scion.md
 ---
 
 A **scion** is the upper part of a grafted plant — the part that is grafted onto the rootstock. The scion determines the fruit or flower type, while the rootstock provides the root system and may influence vigor and adaptation.

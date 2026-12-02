@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coral_reef_predator_prey_dynamics_and_food_web_ecology.md
 ---
 
 Coral reef predator-prey dynamics—the interactions between predators and prey in coral reef ecosystems—are among the most complex and important ecological relationships on Earth. Coral reefs support diverse communities of predators and prey that interact in various ways, and these interactions are essential for reef ecosystem function. This document describes coral reef predator-prey dynamics, the food web ecology of coral reefs, and the conservation challenges they face.

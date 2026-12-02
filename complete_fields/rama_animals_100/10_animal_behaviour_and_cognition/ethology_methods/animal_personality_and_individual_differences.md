@@ -15,6 +15,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/ethology_methods/animal_personality_and_individual_differences.md
 ---
 
 # Animal Personality and Individual Differences in Behaviour

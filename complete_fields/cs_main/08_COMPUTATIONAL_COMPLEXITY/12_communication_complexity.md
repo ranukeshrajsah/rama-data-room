@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Yao (1979)", "Kushilevitz and Nisan, Communication Complexity", "Arora and Barak"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/12_communication_complexity.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Communication Complexity: Information Costs of Distributed Computation"

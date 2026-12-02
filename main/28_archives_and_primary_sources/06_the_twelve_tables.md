@@ -1,3 +1,11 @@
+---
+title: 06 the twelve tables
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/06_the_twelve_tables.md
+document_type: document
+last_reviewed: 2026-11-30
+the_twelve_tables: THE FOUNDATIONS OF ROMAN LAW
+---
 ================================================================================
 THE TWELVE TABLES: THE FOUNDATIONS OF ROMAN LAW
 A Comprehensive Treatise on the First Written Law of Rome

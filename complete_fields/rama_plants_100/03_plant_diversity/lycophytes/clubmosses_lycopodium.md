@@ -10,6 +10,7 @@ geographic_scope: global — temperate and tropical forests
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/lycophytes/clubmosses_lycopodium.md
 ---
 
 **Clubmosses** are a group of lycophytes in the family Lycopodiaceae, comprising roughly 400–700 species depending on classification. The traditional genus *Lycopodium* has been split into several genera, including *Lycopodium* sensu stricto, *Huperzia*, *Diphasiastrum*, *Lycopodiella*, and others. Clubmosses are small, herbaceous plants with erect or creeping stems, small spirally arranged leaves, and sporangia borne on specialized leaves (sporophylls) in strobili (cones). They are found worldwide, from Arctic tundra to tropical montane forests.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/botanical_science/herbarium_based_botany.md
 ---
 
 Herbarium-based botany is the practice of studying pressed, dried, labeled plant specimens preserved in collections — herbaria — which serve as the permanent physical record of plant diversity. Herbaria are simultaneously research libraries, identification tools, historical archives, and conservation infrastructure. Virtually every discipline in this corpus — taxonomy, systematics, ecology, conservation, ethnobotany, climate science — depends on herbarium specimens as primary evidence. For the nomenclatural significance of specimens (types), see `botanical_description_and_nomenclature_basics.md`; for collection methods, see `botanical_observation_and_experimentation.md`.

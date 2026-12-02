@@ -1,3 +1,10 @@
+---
+title: "Rama Plants Corpus (rama_plants_100)"
+corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Rama Plants Corpus (`rama_plants_100`)
 
 A comprehensive, source-grounded botanical knowledge corpus covering green plants (Viridiplantae) — from molecular and cellular foundations through organismal biology, evolution, ecology, genetics, applied plant sciences, and conservation.

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Sumpter 2010; Couzin 2009; Vicsek & Zafeiris 2012; Camazine et al. 2001
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/collective_behaviour_mechanisms.md
+document_type: document
 ---
 
 Collective behaviour is coordinated group action emerging from local interactions among individuals — without central control or leaders. Ant colonies, bird flocks, fish schools, bee swarms — all exhibit collective behaviour arising from simple rules. This document examines collective behaviour in depth.

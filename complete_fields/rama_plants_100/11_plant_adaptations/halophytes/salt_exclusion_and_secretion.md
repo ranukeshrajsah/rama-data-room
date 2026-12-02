@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Flowers & Colmer 2008; Munns & Tester 2008; Bennett et al. 2014; Breckle 2002
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/halophytes/salt_exclusion_and_secretion.md
 ---
 
 Halophytes manage salt through two contrasting strategies: **exclusion**, keeping salt out of sensitive tissues, and **secretion**, actively expelling salt that has entered. Both strategies involve specialized anatomical and physiological machinery, and many species combine elements of both.

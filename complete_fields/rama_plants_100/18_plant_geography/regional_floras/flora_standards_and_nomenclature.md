@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/regional_floras/flora_standards_and_nomenclature.md
 ---
 
 **Flora standards and nomenclature** govern how floras name, organize, and describe plant taxa. Because floras are the primary interface between taxonomy and application, consistency in nomenclature and format is essential — without it, the same species may appear under different names in different regions, undermining identification, conservation, and trade.

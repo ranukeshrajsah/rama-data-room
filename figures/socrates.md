@@ -1,3 +1,10 @@
+---
+title: Socrates
+corpus_id: figures
+corpus_path: figures/socrates.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         SOCRATES, c. 470–399 BCE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

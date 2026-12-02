@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/inbreeding_depression.md
 ---
 
 **Inbreeding depression** is the reduced fitness of inbred offspring — the decline in vigor, fertility, and survival resulting from mating between related individuals. It results from the expression of deleterious recessive alleles and the loss of heterozygosity.

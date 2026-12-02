@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/biogeographic_regions/australian_region.md
 ---
 
 The **Australian region** (or Australian kingdom) covers Australia, New Zealand, New Caledonia, and adjacent islands — a floristically distinctive region with ~27,000+ vascular plant species (estimates vary), characterized by Gondwanan heritage, extreme endemism, and adaptations to nutrient-poor soils and fire.

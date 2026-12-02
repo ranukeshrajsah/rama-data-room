@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schmidt-Nielsen 1997; Withers 1992; Block 1991; Priede 2011
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/aquatic_adaptations.md
+document_type: document
 ---
 
 Aquatic adaptations enable animals to survive, reproduce, and thrive in water — from freshwater streams to marine oceans to deep sea. Aquatic animals face unique challenges — breathing underwater, osmoregulation, buoyancy, locomotion in water — requiring specialized adaptations. This document examines aquatic adaptations and their mechanisms.

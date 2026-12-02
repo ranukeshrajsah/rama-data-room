@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/integument/integument_and_derivatives.md
+document_type: document
 ---
 
 The **integument** — the outer covering of an animal — is far more than a passive wrapper. It is the primary interface between the organism and its environment, serving as a permeability barrier, mechanical protection, sensory surface, thermoregulatory organ, and the source of an astonishing diversity of derivatives: scales, feathers, hair, claws, horns, spines, and glands. Because animal cells lack a cell wall, the integument is the animal's armor, skin, and sensory skin all at once. This document covers integumentary structure, its derivatives, and its functional significance across animal diversity.

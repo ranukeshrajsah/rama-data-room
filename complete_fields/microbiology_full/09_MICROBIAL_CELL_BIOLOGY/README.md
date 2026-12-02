@@ -1,3 +1,11 @@
+---
+title: 09_MICROBIAL_CELL_BIOLOGY
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+part: MICROBIAL CELL BIOLOGY AND STRUCTURAL BIOLOGY
+---
 # 09_MICROBIAL_CELL_BIOLOGY
 
 **Part:** MICROBIAL CELL BIOLOGY AND STRUCTURAL BIOLOGY

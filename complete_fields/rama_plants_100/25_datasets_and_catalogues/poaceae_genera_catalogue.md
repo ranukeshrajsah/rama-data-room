@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, dominant in grasslands and savannas
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Poaceae); POWO; GrassWorld (Clayton et al.); APG IV 2016; Soreng et al. 2015
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/poaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Poaceae (Grasses) — Major Genera Catalogue

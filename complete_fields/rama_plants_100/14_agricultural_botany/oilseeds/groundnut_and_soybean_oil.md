@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/oilseeds/groundnut_and_soybean_oil.md
 ---
 
 This document covers the processing and quality characteristics of **groundnut oil** and **soybean oil**, two of the world's major vegetable oils.

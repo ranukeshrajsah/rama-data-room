@@ -1,3 +1,10 @@
+---
+title: "Volatility Derivatives: Variance Swaps, VIX, and Volatility Surface Arbitrage"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/16_VOLATILITY_DERIVATIVES_VARIANCE_SWAPS_VIX.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Volatility Derivatives: Variance Swaps, VIX, and Volatility Surface Arbitrage
 
 ## 16.1 The Volatility Derivative Landscape

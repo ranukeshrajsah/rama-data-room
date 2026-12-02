@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; sunflower pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sunflower_rust.md
 ---
 
 **Sunflower rust** is a foliar disease of sunflower (*Helianthus annuus*) caused by the basidiomycete rust fungus *Puccinia helianthi*. It is one of the most important foliar diseases of sunflower, capable of causing severe defoliation and yield loss under favourable conditions. The disease is characterized by orange-brown pustules on leaves and stems and is part of the broader "sunflower rust complex" that may include related rusts on other hosts.

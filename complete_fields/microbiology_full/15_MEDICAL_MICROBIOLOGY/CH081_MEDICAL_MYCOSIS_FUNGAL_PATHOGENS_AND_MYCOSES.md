@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [mycology, fungal pathogens, candidiasis, aspergillosis, cryptococcosis, pneumocystis, dimorphic fungi, histoplasmosis, coccidioidomycosis, blastomycosis, sporotrichosis, dermatophytosis, antifungal therapy]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH081_MEDICAL_MYCOSIS_FUNGAL_PATHOGENS_AND_MYCOSES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Medical Mycology: Fungal Pathogens and Mycoses

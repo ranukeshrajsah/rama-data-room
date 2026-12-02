@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [fundamental theorem of calculus, differentiation, integration, antiderivative]
 sources: [Apostol "Mathematical Analysis", Rudin "Principles of Mathematical Analysis", Stewart "Calculus"]
 related: [eq-euler-formula, mf-real-analysis, mf-numerical-analysis]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_fundamental_theorem_calculus.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Fundamental Theorem of Calculus

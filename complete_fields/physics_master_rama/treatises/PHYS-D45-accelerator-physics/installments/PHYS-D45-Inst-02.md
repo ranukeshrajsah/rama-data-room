@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/installments/PHYS-D45-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D45
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 45
+domain_title: Accelerator Physics and Beam Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "4,878 (this installment; wc -w verified post-write)"
+completion_status: "IN PROGRESS — Installment 2"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Graduate electrodynamics, special relativity, Hamiltonian mechanics, basic RF/microwave concepts; notation per plan/RECONNAISSANCE.md §5"
+primary_subjects: "Resonance acceleration; cyclotron; betatron; synchrotron principle; first proton synchrotrons"
+related_domains: "PHYS-D11, D12, D16, D22, D23, D36, D40, D44"
+mathematical_requirements: "Cyclotron frequency and radius relations, magnetic rigidity, relativistic kinematics, flux-change induction, synchrotron resonance condition"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Citations keyed [D45-Bnn] to plan/BIBLIOGRAPHY.md (68 verified entries)"
+known_limitations: "Installments 03–11 pending; Parts 3–15 incomplete; design-report keys B25–B35 not yet used (archive-check flag stands)"
+next_installment: "PHYS-D45-Inst-03.md (Part 2 §§2.7–2.11: strong focusing → storage rings → colliders → FELs → plasma/frontiers)"
+---
 # PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS
 
 ```

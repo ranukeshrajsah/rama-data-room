@@ -11,6 +11,7 @@ evidence_type: historical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/history_of_botany/history_of_botaical_gardens_and_herbaria.md
 ---
 
 Botanical gardens and herbaria are the twin institutional foundations of botanical science: gardens cultivate living plants for study and display, while herbaria preserve pressed specimens as permanent records. Both emerged from the Renaissance and matured into the research infrastructure of modern botany. Gardens provided the material for classification and experimentation; herbaria provided the evidence base for nomenclature and distribution studies. This document traces their parallel histories; for the specimens' scientific role see `herbarium_based_botany.md`, and for the Renaissance context see `renaissance_herbals_and_exploration.md`.

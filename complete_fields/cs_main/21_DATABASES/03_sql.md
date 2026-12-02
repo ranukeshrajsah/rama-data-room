@@ -19,6 +19,10 @@ evidence_class: officially_specified
 related: [db-02-relational-model, db-04-query-processing, db-06-storage-engines]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/03_sql.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # SQL: The Structured Query Language

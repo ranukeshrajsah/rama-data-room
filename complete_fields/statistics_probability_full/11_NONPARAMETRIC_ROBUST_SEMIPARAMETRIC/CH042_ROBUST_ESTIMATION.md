@@ -1,13 +1,17 @@
 ---
+title: "Robust Estimation: Influence Functions, Breakdown Points, M-Estimators, and Robust Regression"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/11_NONPARAMETRIC_ROBUST_SEMIPARAMETRIC/CH042_ROBUST_ESTIMATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-11-042
-title: Robust Estimation: Influence Functions, Breakdown Points, M-Estimators, and Robust Regression
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
-keywords: [robust statistics, influence function, breakdown point, M-estimator, S-estimator, MM-estimator, robust regression, outliers, contamination, heavy tails, least median of squares, RANSAC]
-evidence_labels: [ESTABLISHED]
+keywords: "[robust statistics, influence function, breakdown point, M-estimator, S-estimator, MM-estimator, robust regression, outliers, contamination, heavy tails, least median of squares, RANSAC]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Robust Estimation: Influence Functions, Breakdown Points, M-Estimators, and Robust Regression

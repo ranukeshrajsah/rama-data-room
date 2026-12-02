@@ -1,3 +1,11 @@
+---
+title: 05 food inc
+corpus_id: main
+corpus_path: main/05_documentaries/05_food_inc.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: WHAT THE FILM IS
+---
 ================================================================================
 FOOD, INC.: THE INDUSTRIALIZATION OF THE AMERICAN
 FOOD SUPPLY

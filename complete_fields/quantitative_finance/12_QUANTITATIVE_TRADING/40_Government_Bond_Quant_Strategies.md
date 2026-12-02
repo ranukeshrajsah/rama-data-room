@@ -1,3 +1,10 @@
+---
+title: "43 — Quantitative Strategies for Government Bonds and Rates"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/40_Government_Bond_Quant_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 43 — Quantitative Strategies for Government Bonds and Rates
 
 ## 43.1 Government Bond Trading

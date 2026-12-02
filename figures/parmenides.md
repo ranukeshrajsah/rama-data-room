@@ -1,3 +1,10 @@
+---
+title: Parmenides
+corpus_id: figures
+corpus_path: figures/parmenides.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         PARMENIDES
             A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

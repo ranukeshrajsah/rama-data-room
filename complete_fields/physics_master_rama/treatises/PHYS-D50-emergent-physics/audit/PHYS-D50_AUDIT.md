@@ -1,3 +1,13 @@
+---
+title: "PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D50-emergent-physics/audit/PHYS-D50_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Protocol:** `standards/AUDIT_PROMPT.md` (S4) · **Auditor:** independent pass, did not author installments"
+scope: "all 11 installments (Parts 1–15), `plan/` files, `00_metadata.json`, `plan/BIBLIOGRAPHY.md` (B1–B136)"
+method: "full structural read of Inst-01–Inst-06 and Inst-11; section-level survey of Inst-07–Inst-10 with targeted verification of every worked example containing arithmetic, plus exhaustive citation-key resolution and bibliography cross-check. External verification of disputed values via literature search (Stauffer–Aharony class percolation tables, DP exponent compilations)."
+---
 # PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Protocol:** `standards/AUDIT_PROMPT.md` (S4) · **Auditor:** independent pass, did not author installments

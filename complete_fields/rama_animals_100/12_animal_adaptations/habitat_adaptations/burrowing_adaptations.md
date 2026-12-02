@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lanyon 2003; Hillegass et al. 2008; Qiu & Ji 2021; Louw & Geiser 2023
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/burrowing_adaptations.md
+document_type: document
 ---
 
 Burrowing adaptations enable animals to live underground — constructing and maintaining burrows for shelter, protection, reproduction, and resource access. Burrowing animals include mammals, reptiles, amphibians, insects, and many other groups. This document examines burrowing adaptations and their mechanisms.

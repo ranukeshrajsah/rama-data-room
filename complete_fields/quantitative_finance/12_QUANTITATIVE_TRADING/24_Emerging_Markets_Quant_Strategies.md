@@ -1,3 +1,10 @@
+---
+title: "24 — Emerging Markets and International Quantitative Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/24_Emerging_Markets_Quant_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 24 — Emerging Markets and International Quantitative Strategies
 
 ## 24.1 Emerging Markets Overview

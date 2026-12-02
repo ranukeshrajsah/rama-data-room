@@ -1,3 +1,14 @@
+---
+title: "PHYS-D48 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/audit/PHYS-D48_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+domain: "Dark Matter and Dark Energy Physics (PHYS-D48, Department X)"
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md`"
+scope: "`installments/PHYS-D48-Inst-01.md` … `PHYS-D48-Inst-10.md` (80,925 words),"
+prior_audit_artifact: "`audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` (gap-fill round 1,"
+---
 # PHYS-D48 — INDEPENDENT SCIENTIFIC AUDIT
 
 **Domain:** Dark Matter and Dark Energy Physics (PHYS-D48, Department X)

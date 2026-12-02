@@ -1,3 +1,10 @@
+---
+title: "Fluid Dynamics — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/fluid_dynamics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Fluid Dynamics — Corpus Notes
 
 > **record_id:** PHYS-ART-FLUID-001

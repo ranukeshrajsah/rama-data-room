@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Anagnostakis 1987; Rigling & Schueler 2002
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/chestnut_blight.md
 ---
 
 **Chestnut blight** is a devastating fungal disease of chestnut (*Castanea` spp.) caused by the ascomycete *Cryphonectria parasitica` (Murrill) Barr (syn. *Endothia parasitica`). It has caused the death of billions of American chestnut (*Castanea dentata`) trees in North America and remains one of the most important tree diseases in history.

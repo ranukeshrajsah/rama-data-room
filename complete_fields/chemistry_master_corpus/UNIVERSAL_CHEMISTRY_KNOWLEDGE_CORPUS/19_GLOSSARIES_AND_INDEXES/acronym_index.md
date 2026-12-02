@@ -1,3 +1,10 @@
+---
+title: "Acronym Index — Universal Chemistry Knowledge Corpus"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/19_GLOSSARIES_AND_INDEXES/acronym_index.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Acronym Index — Universal Chemistry Knowledge Corpus
 
 - Compiled: 2026-11-24 (agent GL)

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 48 — DARK MATTER AND DARK ENERGY PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/installments/PHYS-D48-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D48
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 48
+domain_title: Dark Matter and Dark Energy Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000 (treatise); 12,000 (this installment)"
+actual_word_count: "14,677 (this installment; wc -w verified)"
+completion_status: "INSTALLMENTS COMPLETE — prose-complete; audit pending"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–8 of this treatise (evidence history, vocabulary, math,"
+---
 # PHYSICS DOMAIN 48 — DARK MATTER AND DARK ENERGY PHYSICS
 
 ```

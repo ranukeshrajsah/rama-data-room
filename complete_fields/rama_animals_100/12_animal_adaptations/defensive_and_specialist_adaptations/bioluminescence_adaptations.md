@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Haddock, Moline & Case 2010; Davis, Binhowe & Owen 2010; Rees et al. 1998; Widder 2010
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/bioluminescence_adaptations.md
+document_type: document
 ---
 
 Bioluminescence — light produced by living organisms through chemical reactions — is one of nature's most spectacular adaptations. Found primarily in marine animals but also in some terrestrial organisms, bioluminescence serves functions ranging from predation to camouflage to communication. This document covers the chemistry, diversity, and ecological functions of bioluminescence.

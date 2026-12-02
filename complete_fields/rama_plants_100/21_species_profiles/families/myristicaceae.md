@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/myristicaceae.md
 ---
 
 **Myristicaceae** (the nutmeg family) is a family of roughly **500–600 species** in ~20–21 genera (POWO estimates; counts vary). Members are predominantly **woody trees**, characterized by **alternate, simple leaves** (often with entire margins and aromatic properties), **unisexual flowers** (dioecious or monoecious), **inferior ovaries**, and **fleshy fruits** (often with arillate seeds). The family includes *Myristica* (nutmegs), *Virola*, and *Knema*.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/introduction_to_plant_biology/green_plants_vs_other_photosynthetic_organisms.md
 ---
 
 Photosynthesis evolved multiple times and in multiple lineages, and the resulting organisms share a superficial similarity — green color, oxygen release — while differing in nearly every cellular detail. This document maps the major photosynthetic lineages outside Viridiplantae and explains how each can be distinguished from a true green plant.

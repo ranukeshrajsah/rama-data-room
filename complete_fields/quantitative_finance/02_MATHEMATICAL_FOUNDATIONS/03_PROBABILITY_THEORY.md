@@ -1,3 +1,10 @@
+---
+title: Probability Theory in Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/03_PROBABILITY_THEORY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Probability Theory in Quantitative Finance
 
 ## Definition

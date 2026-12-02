@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-159
 keywords: [early-childhood, intervention, school-readiness, head-start, preschool, developmental-intervention, family-support]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH159_EARLY_CHILDHOOD_INTERVENTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Early Childhood Intervention and School Readiness

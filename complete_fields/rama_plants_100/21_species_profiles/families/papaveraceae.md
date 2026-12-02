@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/papaveraceae.md
 ---
 
 **Papaveraceae** (the poppy family) is a family of roughly **770–800 species** in ~41–46 genera (POWO estimates; counts vary). Members are predominantly **herbs, shrubs, or small trees**, characterized by **alternate leaves** (often pinnately compound or lobed), **actinomorphic flowers** with **4 sepals and 4 petals** (often crinkled), **superior ovaries**, and **capsule fruits** (often with pores or valves). The family includes *Papaver* (poppies), *Chelidonium* (celandines), and *Meconopsis* (Himalayan blue poppies).

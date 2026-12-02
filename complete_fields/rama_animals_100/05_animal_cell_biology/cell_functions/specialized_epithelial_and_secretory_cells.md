@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/specialized_epithelial_and_secretory_cells.md
 ---
 
 Animal tissues are built from a limited number of cell types elaborated into enormous functional diversity. Among the most specialized are **epithelial cells** — which form boundary layers separating the animal from its environment and compartmentalizing internal organs — and **secretory cells**, which manufacture and release substances (enzymes, hormones, mucus, milk) on demand. This document covers the major epithelial cell types, the secretory machinery that makes them possible, and how their specialization reflects the endomembrane system's capacity (see `the_endomembrane_system.md`).

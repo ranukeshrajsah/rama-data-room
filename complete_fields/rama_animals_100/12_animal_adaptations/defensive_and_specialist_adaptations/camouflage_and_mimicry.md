@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Cott 1940; Endler 1986; Stevens & Merilaita 2009; Ruxton et al. 2004; Edmunds 1974
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/camouflage_and_mimicry.md
+document_type: document
 ---
 
 Camouflage and mimicry are antipredator strategies that reduce detection, recognition, or attack probability. They range from passive colour matching (crypsis) to active signals that mislead predators (mimicry). This document covers the mechanisms, diversity, and evolutionary dynamics of camouflage and mimicry.

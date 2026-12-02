@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-114
 keywords: [human-computer-interaction, user-experience, usability, cognitive-psychology, interface-design, digital-technology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH114_HUMAN_COMPUTER_INTERACTION_UX.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Human-Computer Interaction and User Experience

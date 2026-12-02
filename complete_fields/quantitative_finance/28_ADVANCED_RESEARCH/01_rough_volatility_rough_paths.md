@@ -1,3 +1,10 @@
+---
+title: "01 — Rough Volatility and Rough Paths in Financial Mathematics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/01_rough_volatility_rough_paths.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01 — Rough Volatility and Rough Paths in Financial Mathematics
 
 ## 1.1 Why Rough Volatility?

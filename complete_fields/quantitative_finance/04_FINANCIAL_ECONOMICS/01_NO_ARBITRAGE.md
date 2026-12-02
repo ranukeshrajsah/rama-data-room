@@ -1,3 +1,10 @@
+---
+title: No-Arbitrage Principles in Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/01_NO_ARBITRAGE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # No-Arbitrage Principles in Quantitative Finance
 
 ## Definition

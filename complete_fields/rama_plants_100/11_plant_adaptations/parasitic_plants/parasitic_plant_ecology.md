@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Press & Phoenix 2005; Kuijt 1969; Nickrent 2004; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/parasitic_plants/parasitic_plant_ecology.md
 ---
 
 Parasitic plants occupy a unique ecological niche: they obtain resources from other plants rather than directly from the environment. This makes them both fascinating subjects for studying plant-plant interactions and important agents of ecological change in many ecosystems.

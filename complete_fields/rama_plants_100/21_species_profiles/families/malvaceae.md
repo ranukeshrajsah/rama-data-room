@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/malvaceae.md
 ---
 
 **Malvaceae** (the mallow family; sensu lato) is a large cosmopolitan family with roughly **4,000–4,300 species** in ~240–260 genera (POWO estimates, including former Tiliaceae, Bombacaceae, and Sterculiaceae). Members are predominantly woody plants (trees and shrubs) and herbs characterized by **alternate leaves**, **stellate hairs**, **palmate venation**, and **monadelphous stamens** (stamens fused into a tube). The family includes many important fiber crops, food crops, and ornamental plants.

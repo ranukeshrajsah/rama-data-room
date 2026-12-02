@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [sequence alignment, genome assembly, annotation, comparative genomics, phylogenetics, functional annotation, metagenomic classification, strain identification, variant calling, quality control]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/23_MICROBIAL_BIOINFORMATICS/CH110_sequence_and_genome_analysis.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Microbial Sequence and Genome Analysis

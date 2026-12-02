@@ -1,3 +1,10 @@
+---
+title: "02 — Signature Methods for Financial Time Series"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/02_signature_methods.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02 — Signature Methods for Financial Time Series
 
 ## 2.1 The Signature of a Path

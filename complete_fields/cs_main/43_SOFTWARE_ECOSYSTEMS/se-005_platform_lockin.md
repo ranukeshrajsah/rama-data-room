@@ -13,6 +13,10 @@ sources: ["Shapiro & Varian, 'Information Rules' (1999)", "Klemperer, switching 
 evidence_class: strongly_supported
 related: [se-001, se-003, se-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-005_platform_lockin.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Platform Lock-in, Vendor Dependence, and Ecosystem Strategy

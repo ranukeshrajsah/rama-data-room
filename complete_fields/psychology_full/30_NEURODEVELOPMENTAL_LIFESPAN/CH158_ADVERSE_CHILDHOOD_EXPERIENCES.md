@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-158
 keywords: [adverse-childhood-experiences, childhood-adversity, toxic-stress, resilience, lifespan-health, trauma-informed-care]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH158_ADVERSE_CHILDHOOD_EXPERIENCES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Adverse Childhood Experiences and Lifespan Health

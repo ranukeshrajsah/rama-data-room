@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/pathogen.md
 ---
 
 A **pathogen** is any organism that causes disease in plants — it includes fungi, oomycetes, bacteria, viruses, viroids, nematodes, and parasitic plants. Pathogens are a major constraint on plant growth and crop production.

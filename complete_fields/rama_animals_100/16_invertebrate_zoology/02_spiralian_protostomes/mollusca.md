@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, skeletal
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/mollusca.md
 ---
 
 Mollusca (snails, slugs, clams, oysters, squid, octopus, and relatives) are coelomate, unsegmented animals with a soft body typically protected by a calcareous shell, a muscular foot for locomotion, a mantle that secretes the shell, and—uniquely—a radula, a chitinous feeding structure. Mollusks are among the most diverse and ecologically important invertebrate phyla, occupying marine, freshwater, and terrestrial habitats.

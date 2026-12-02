@@ -1,3 +1,11 @@
+---
+title: 08 engels the condition of the working class in england
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/08_engels_the_condition_of_the_working_class_in_england.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: WHAT THE BOOK IS
+---
 ================================================================================
 THE CONDITION OF THE WORKING CLASS IN ENGLAND
 A Comprehensive Treatise on Friedrich Engels' Landmark Study of

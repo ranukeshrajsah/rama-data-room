@@ -1,3 +1,10 @@
+---
+title: PHYS-D44-amo-experimental
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D44-amo-experimental
 
 PHYS-D44-amo-experimental — part of the Rama platform.

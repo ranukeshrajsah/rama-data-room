@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-behav
 keywords: [social evolution, kin selection, reciprocal altruism, eusociality, cooperation, dominance, social learning]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/13_EVOLUTION_OF_BEHAVIOR/54_social_behavior_and_cooperation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Social Behavior and Cooperation

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-compphil
 keywords: [philosophy of science, evolutionary explanation, scientific realism, models, idealization, adaptationism, reductionism, population thinking, contingency, levels of explanation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/20_EVOLUTIONARY_PHILOSOPHY_AND_SCIENCE/80_philosophy_of_evolutionary_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Philosophy of Evolutionary Biology

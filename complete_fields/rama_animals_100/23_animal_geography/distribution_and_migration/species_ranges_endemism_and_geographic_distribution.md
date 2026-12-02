@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: species
 time_period: contemporary distributions with historical context
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/distribution_and_migration/species_ranges_endemism_and_geographic_distribution.md
 ---
 
 A species range is the geographic area over which a species occurs or has occurred. Ranges may be continuous or discontinuous, large or small, stable or changing. Endemism is the restriction of a species or higher taxon to a particular geographic area. Understanding ranges and endemism is essential for conservation because it determines where species are found, how vulnerable they are to localized threats and how populations are connected.

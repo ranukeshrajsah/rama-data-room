@@ -10,6 +10,7 @@ geographic_scope: China — native; cultivated worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/ginkgo.md
 ---
 
 **Ginkgo biloba** (maidenhair tree) is a deciduous tree in the order Ginkgoales, the sole living species of its genus and family. It is one of the most distinctive gymnosperms, with fan-shaped leaves, dioecious reproduction, and a unique reproductive biology. Ginkgo is native to China but is widely cultivated worldwide as an ornamental tree and for its medicinal properties. It is a "living fossil" — a species that has changed little over millions of years.

@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5226
 status: draft-complete
 evidence_notes: "Standard soil/rock mechanics, classification, and geotechnical practice. Specific code references (e.g., Eurocode, IBC) are general; project-specific standards vary by jurisdiction."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/engineering_geology/engineering_geology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Engineering Geology

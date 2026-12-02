@@ -1,3 +1,13 @@
+---
+title: "PHYS-D07 STATISTICAL MECHANICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D07-statistical-mechanics/audit/PHYS-D07_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent review pass (post-installments)"
+scope: "installments/PHYS-D07-Inst-01..09.md (53,271 words, `wc -w`), plan/ files, 00_metadata.json"
+standard: "standards/AUDIT_PROMPT.md — 20 investigation areas, severity scale CRITICAL/MAJOR/MODERATE/MINOR"
+---
 # PHYS-D07 STATISTICAL MECHANICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent review pass (post-installments)

@@ -1,3 +1,10 @@
+---
+title: Hedy lamarr
+corpus_id: figures
+corpus_path: figures/hedy_lamarr.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         HEDY LAMARR
           A Comprehensive Biographical Study

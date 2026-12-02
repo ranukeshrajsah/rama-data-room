@@ -1,3 +1,10 @@
+---
+title: "14. Regulatory Implementation and Case Studies: Basel in Practice, Resolution in Action, and Enforcement"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/14_implementation_and_case_studies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14. Regulatory Implementation and Case Studies: Basel in Practice, Resolution in Action, and Enforcement
 
 ## 14.1 Introduction

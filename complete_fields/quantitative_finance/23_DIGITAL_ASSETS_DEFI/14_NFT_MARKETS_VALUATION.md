@@ -1,3 +1,10 @@
+---
+title: "23.14 NFT Markets and Valuation: From JPEGs to On-Chain Assets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/14_NFT_MARKETS_VALUATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.14 NFT Markets and Valuation: From JPEGs to On-Chain Assets
 
 ## 1. Introduction and Notation

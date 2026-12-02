@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/gene_silencing.md
 ---
 
 **Gene silencing** is the suppression of gene expression — a gene is present but not expressed, or its expression is reduced. It occurs at transcriptional (transcriptional gene silencing, TGS) or post-transcriptional (post-transcriptional gene silencing, PTGS) levels. Gene silencing is a key mechanism of gene regulation and defense against transposons and viruses.

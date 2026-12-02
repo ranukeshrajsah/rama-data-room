@@ -10,6 +10,7 @@ geographic_scope: global — freshwater and marsh habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/aquatic_and_marsh_ferns.md
 ---
 
 **Aquatic and marsh ferns** are a diverse group of ferns that grow in or near water, comprising several hundred species in families such as Salviniaceae, Marsileaceae, and others. They include both free-floating and rooted aquatic ferns, as well as ferns that grow in marshes, swamps, and along stream banks. Aquatic ferns have evolved remarkable adaptations to their wet habitats, including floating leaves, specialized root systems, and heterosporous reproduction.

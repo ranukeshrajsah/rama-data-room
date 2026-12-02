@@ -10,6 +10,7 @@ geographic_scope: global — diverse plant groups
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/leaves/modified_leaves_needles_succulent_carnivorous.md
 ---
 
 Leaves are modified in many ways to perform functions beyond photosynthesis: water storage, insect trapping, climbing, defense, and photosynthetic stems. This document covers the major categories of modified leaves.

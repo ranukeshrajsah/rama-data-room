@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, nervous, locomotory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/01_nonbilaterians/ctenophora.md
 ---
 
 Ctenophores (comb jellies) are gelatinous, biradially symmetric marine animals that swim using rows of ciliary combs. They are among the earliest-diverging animal lineages and, despite superficial resemblance to jellyfish, are not closely related to cnidarians; their position relative to other animals remains debated.

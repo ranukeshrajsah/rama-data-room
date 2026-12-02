@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Whittaker 1975; Ricklefs & Miller 2014; Begon, Townsend & Harper 2006
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/terrestrial_biomes.md
+document_type: document
 ---
 
 A **biome** is a large-scale ecological community defined by characteristic climate, vegetation, and animal assemblages. Terrestrial biomes range from tropical rainforests to polar tundra, with grasslands, deserts, and forests between. This document surveys the major terrestrial biomes and the animal communities that characterise them. For adaptation-level mechanisms (how animals survive specific conditions), see `12_animal_adaptations`.

@@ -1,3 +1,10 @@
+---
+title: "10 — Volatility Trading Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/10_Volatility_Trading_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10 — Volatility Trading Strategies
 
 ## 10.1 Volatility as an Asset Class

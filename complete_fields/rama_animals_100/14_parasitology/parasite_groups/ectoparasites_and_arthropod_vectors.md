@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/parasite_groups/ectoparasites_and_arthropod_vectors.md
 ---
 
 Arthropods are the most diverse animal phylum and also the most important group of ectoparasites and disease vectors. Unlike most endoparasites, ectoparasites live on the host's external surface, often attaching to skin, feathers, fur, or scales. Many are also vectors of bacterial, viral, protozoan, and helminth parasites. This document covers the major ectoparasite groups, their biology, and their role in disease transmission.

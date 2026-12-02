@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/amphibian_disease_chytrid_and_conservation.md
 ---
 
 Amphibians are experiencing the most severe conservation crisis of any vertebrate group. This document reviews the major diseases affecting amphibians—especially chytridiomycosis and ranavirus—and the broader conservation challenges facing amphibian populations worldwide.

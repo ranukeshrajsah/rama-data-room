@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/installments/PHYS-D47-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D47
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 47
+domain_title: String Theory and Higher-Dimensional Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "90,000"
+actual_word_count: "6,368 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 4 of ~12 (Part 4 §§4.7–4.12; Part 4 completes)"
+academic_level: "Research-level monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–3 of this treatise; Lie algebra and representation theory; integrable systems basics; general relativity at the level of asymptotically AdS geometries"
+primary_subjects: "String theory, superstring theory, D-branes, M-theory, F-theory, dualities, compactification, AdS/CFT, holography, string phenomenology"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D24, PHYS-D25, PHYS-D26, PHYS-D33, PHYS-D34, PHYS-D46, PHYS-D48, PHYS-D49, PHYS-D50"
+mathematical_requirements: "Conformal field theory, differential geometry, representation theory, integrable systems, amplitudes, random matrix theory"
+experimental_requirements: "None assumed; constraints documented in Part 8"
+primary_sources: "Polchinski String Theory; Becker–Becker–Schwarz; Green–Schwarz–Witten; Kiritsis; Tong; Ginsparg; Di Francesco et al.; Arkani-Hamed & Trnka; Cachazo–He–Yuan; Kitaev; Saad–Shenker–Stanford"
+secondary_sources: "Di Francesco–Mathieu–Sénéchal; Hori et al.; Moore; Cappelli–Itzykson–Zuber; Frenkel–Ben-Zvi; Ginsparg; Freedman–Van Proeyen; Maldacena; Aharony et al."
+known_limitations: "Installments 5–12 pending; Parts 5–15 pending"
+next_installment: "PHYS-D47-Inst-05.md (Part 5 — Fundamental laws, principles & equations, §§5.1–5.10)"
+---
 # PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS
 
 ```

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/diversity_and_classification/parasite_evolution_and_adaptation.md
 ---
 
 Parasites evolve rapidly because of their short generation times, high reproductive rates, large population sizes, and intense selection pressures imposed by hosts. Evolutionary parasitology studies how parasites adapt to hosts, how hosts adapt to parasites, and how these interactions shape biodiversity. This document covers major evolutionary patterns in parasitism.

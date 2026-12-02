@@ -10,6 +10,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: POWO; APG IV 2016; USDA FAS crop data; narrative corpus 14_agricultural_botany, 21_species_profiles
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/sunflower_asteraceae.md
 ---
 
 # Sunflower: Domestication, Taxonomy, and Economic Use

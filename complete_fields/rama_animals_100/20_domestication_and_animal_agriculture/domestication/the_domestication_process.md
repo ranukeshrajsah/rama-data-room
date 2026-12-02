@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/domestication/the_domestication_process.md
 ---
 
 Domestication is the process by which wild animals are brought under human control for food, labour, companionship, and other purposes. It involves genetic and behavioural changes that make animals more suitable for human use. Domestication has shaped human civilization and continues to influence modern agriculture. This document covers the process, mechanisms, and consequences of domestication.

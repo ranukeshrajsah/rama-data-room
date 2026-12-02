@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_fish_behavior_and_cognition.md
 ---
 
 Marine fish—fish that live in the ocean—exhibit complex behaviors and cognitive abilities that have fascinated scientists for decades. This document describes marine fish behavior and cognition, the research methods used to study them, and the implications of their cognitive abilities for conservation.

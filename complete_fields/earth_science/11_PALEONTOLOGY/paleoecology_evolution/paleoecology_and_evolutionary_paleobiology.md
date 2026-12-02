@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5018
 status: completed
 evidence_notes: "Synthesized from established paleoecology, evolutionary paleobiology, taphonomy, and petroleum geology. Mass-extinction ages and mechanisms are conventional interpretations; unresolved debates are marked as such. No fabricated citations."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/11_PALEONTOLOGY/paleoecology_evolution/paleoecology_and_evolutionary_paleobiology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Paleoecology and Evolutionary Paleobiology: Communities, Diversity, Extinction, Development, and Fossil Fuels

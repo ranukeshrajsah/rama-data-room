@@ -9,6 +9,7 @@ evidence_type: comparative
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/crop_wild_relatives.md
 ---
 
 # Crop Wild Relatives — The Wild Side of Domestication

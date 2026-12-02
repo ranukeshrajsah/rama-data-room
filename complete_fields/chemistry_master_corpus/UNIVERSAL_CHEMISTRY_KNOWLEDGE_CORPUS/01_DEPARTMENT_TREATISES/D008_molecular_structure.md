@@ -1,3 +1,10 @@
+---
+title: "D008 — Molecular Structure and Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D008_molecular_structure.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D008 — Molecular Structure and Chemistry
 - Domain ID: D008
 - Department: II — Atomic, Molecular and Quantum Chemistry

@@ -11,6 +11,7 @@ evidence_type: methodology
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/27_evaluation/evaluation_protocol.md
 ---
 
 This document defines how the Rama Plants corpus is evaluated: which question sets are used, how answers are generated and graded, how citations are checked, and how results feed back into corpus improvement. It complements `question_bank.md`, `quality_metrics.md`, `coverage_matrix.md`, and `known_limitations.md`.

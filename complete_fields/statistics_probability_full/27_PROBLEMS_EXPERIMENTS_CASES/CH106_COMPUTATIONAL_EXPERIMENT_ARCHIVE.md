@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p27
 keywords: [computational experiments, Monte Carlo simulation, sampling distributions, central limit theorem demonstration, MCMC convergence, bootstrap, regression diagnostics, causal inference simulation, time series simulation, Python, R]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/27_PROBLEMS_EXPERIMENTS_CASES/CH106_COMPUTATIONAL_EXPERIMENT_ARCHIVE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Computational Experiment Archive — Randomness, Sampling Distributions, Monte Carlo, Bayesian Posteriors, MCMC, Diagnostics, Bootstrap, Causal and Time-Series Simulations

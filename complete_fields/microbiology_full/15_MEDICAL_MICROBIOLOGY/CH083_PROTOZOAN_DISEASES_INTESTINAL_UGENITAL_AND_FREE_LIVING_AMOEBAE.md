@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [amoebiasis, Entamoeba histolytica, giardiasis, Giardia lamblia, cryptosporidiosis, Cryptosporidium, trichomoniasis, Trichomonas vaginalis, microsporidia, free-living amoebae, Naegleria, Acanthamoeba, Blastocystis, waterborne parasites]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH083_PROTOZOAN_DISEASES_INTESTINAL_UGENITAL_AND_FREE_LIVING_AMOEBAE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Protozoan Diseases II: Amoebiasis, Giardiasis, Cryptosporidiosis, and Other Parasitic Infections

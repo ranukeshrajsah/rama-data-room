@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_defense/antifeedant_compounds.md
 ---
 
 **Antifeedant compounds** are plant secondary metabolites that deter herbivores from feeding — bitter, toxic, or otherwise unpalatable substances that reduce feeding damage. They are a major component of plant chemical defense against herbivores, ranging from bitter alkaloids and tannins to toxic cyanogenic glycosides and cardiac glycosides. Antifeedants work through taste aversion, toxicity, digestibility reduction, and other mechanisms.

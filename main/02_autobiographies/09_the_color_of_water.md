@@ -1,3 +1,11 @@
+---
+title: 09 the color of water
+corpus_id: main
+corpus_path: main/02_autobiographies/09_the_color_of_water.md
+document_type: document
+last_reviewed: 2026-11-30
+the_color_of_water: "A BLACK MAN'S TRIBUTE TO HIS WHITE MOTHER"
+---
 ================================================================================
 THE COLOR OF WATER: A BLACK MAN'S TRIBUTE TO HIS WHITE MOTHER
 By James McBride

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/facilitation.md
 ---
 
 **Facilitation** is a positive interaction between species — one species benefits another without being harmed. In plant ecology, facilitation includes nurse plants that provide shade and protection for seedlings, mycorrhizal associations that enhance nutrient uptake, and nitrogen-fixing plants that enrich soil.

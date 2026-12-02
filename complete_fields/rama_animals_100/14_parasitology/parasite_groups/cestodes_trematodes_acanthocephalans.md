@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/parasite_groups/cestodes_trematodes_acanthocephalans.md
 ---
 
 Platyhelminthes (flatworms) include two major parasitic groups—the cestodes (tapeworms) and trematodes (flukes)—while Acanthocephala (thorny-headed worms) is a separate phylum of spiny-headed intestinal parasites. All three are macroscopic helminths with complex life cycles, often involving multiple host species. This document covers their biology, major genera, and veterinary/medical significance.

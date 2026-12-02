@@ -1,3 +1,10 @@
+---
+title: Democritus
+corpus_id: figures
+corpus_path: figures/democritus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         DEMOCRITUS OF ABDERA
                     A Comprehensive Intellectual Biography

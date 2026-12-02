@@ -1,3 +1,10 @@
+---
+title: "25 — Pension Fund Risk Management and Liability Hedging"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/22_Pension_Fund_Risk_Management.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 25 — Pension Fund Risk Management and Liability Hedging
 
 ## 25.1 Pension Fund Risk Framework

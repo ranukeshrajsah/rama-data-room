@@ -1,3 +1,10 @@
+---
+title: Al khwarizmi
+corpus_id: figures
+corpus_path: figures/al_khwarizmi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  AL-KHWARIZMI, c. 780–850 CE
      A TREATISE ON THE LIFE, MATHEMATICAL WORK, AND

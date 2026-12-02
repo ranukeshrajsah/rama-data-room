@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div13-15
 keywords: [entropy, Shannon entropy, conditional entropy, mutual information, source coding, Huffman coding, arithmetic coding, compression, Kraft inequality, source coding theorem]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/14_INFORMATION_THEORY_INFORMATION_SCIENCE/CH067_ENTROPY_SOURCE_CODING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Classical Information Theory I — Entropy, Source Coding, and Compression Limits

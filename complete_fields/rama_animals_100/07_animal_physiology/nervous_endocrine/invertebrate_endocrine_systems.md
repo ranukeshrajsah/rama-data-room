@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/invertebrate_endocrine_systems.md
 ---
 
 Invertebrates lack discrete endocrine glands like vertebrates but possess sophisticated **neuroendocrine systems** — networks of neurosecretory cells that release hormones into the blood or hemolymph to coordinate growth, reproduction, molting, osmoregulation, and behavior. These systems are deeply conserved at the molecular level — many invertebrate hormones are peptides or steroids related to vertebrate hormones — and their study illuminates both invertebrate biology and the evolution of endocrine systems. This document covers neuroendocrine organization, major hormone classes, and endocrine control of key invertebrate functions.

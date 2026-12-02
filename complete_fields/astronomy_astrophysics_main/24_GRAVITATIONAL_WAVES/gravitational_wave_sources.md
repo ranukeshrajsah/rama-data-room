@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: gravitational_waves_specialist
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, SPECULATIVE, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, PRELIMINARY]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/24_GRAVITATIONAL_WAVES/gravitational_wave_sources.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gravitational-Wave Sources

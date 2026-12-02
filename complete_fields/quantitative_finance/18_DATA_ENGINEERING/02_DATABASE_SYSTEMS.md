@@ -1,3 +1,11 @@
+---
+title: "02 — Database Systems for Financial Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/02_DATABASE_SYSTEMS.md
+document_type: document
+last_reviewed: 2026-11-30
+normalization: "organizing data to eliminate redundancy — Boyce–Codd normal form (BCNF) for most cases. **Denormalization:** intentionally duplicating data for query performance — common in data warehouses."
+---
 # 02 — Database Systems for Financial Data
 
 ## 2.1 Database taxonomy

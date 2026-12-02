@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-09.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.8
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~40,000 cumulative (this installment ~4,900)"
+completion_status: "IN PROGRESS — Installment 9 (Parts 9 applications)"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–8 of this treatise"
+primary_subjects: "Applications and technological implementations of classical mechanics (Part 9)"
+related_domains: "PHYS-D04, PHYS-D09, PHYS-D16, PHYS-D35, PHYS-D38, PHYS-D43, PHYS-D44, PHYS-D45"
+mathematical_requirements: "ODEs, multi-body dynamics, eigenvalue problems, tensor basics"
+experimental_requirements: "None assumed; mission/engineering data cited where relevant"
+primary_sources: "Newton 1687; Kepler 1609; Huygens 1673/1684; standard texts"
+secondary_sources: "Goldstein et al.; Landau–Lifshitz Mechanics; Kleppner & Kolenkow; Shapiro Mechanics & Relativity; engineering references"
+known_limitations: "Installments 10–15 pending; Parts 10–15 incomplete"
+next_installment: "PHYS-D01-Inst-10.md (Part 10 — Advanced Topics)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

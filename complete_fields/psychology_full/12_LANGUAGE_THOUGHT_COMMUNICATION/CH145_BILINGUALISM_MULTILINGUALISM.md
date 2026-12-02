@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-145
 keywords: [bilingualism, multilingualism, language-acquisition, code-switching, cognitive-advantages, heritage-language]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH145_BILINGUALISM_MULTILINGUALISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bilingualism and Multilingualism

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/parasite_groups/nematode_parasites.md
 ---
 
 Nematodes (roundworms) are among the most abundant and ecologically important animals on Earth. Most nematodes are free-living in soil, water, or sediments, but a large number are parasites of plants and animals. Parasitic nematodes infect virtually every vertebrate class and many invertebrates; they are major causes of disease, production loss, and mortality in domestic animals and wildlife. This document covers the major parasitic nematode groups relevant to animal health.

@@ -19,6 +19,10 @@ evidence_class: officially_specified
 related: [db-07-transactions, db-10-mvcc, db-04-query-processing]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/08_isolation_levels.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Isolation Levels and Concurrency Anomalies

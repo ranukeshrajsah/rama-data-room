@@ -1,3 +1,10 @@
+---
+title: "D054 — Reaction Dynamics and Transition State Theory"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D054_reaction_dynamics_tst.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D054 — Reaction Dynamics and Transition State Theory
 - Domain ID: D054
 - Department: XI — Chemical Structure and Advanced Physical Theory

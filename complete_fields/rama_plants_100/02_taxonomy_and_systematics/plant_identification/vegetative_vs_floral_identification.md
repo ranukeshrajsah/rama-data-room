@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/vegetative_vs_floral_identification.md
 ---
 
 **Vegetative identification** uses non-reproductive characters — leaves, stems, roots, growth form — while **floral identification** uses reproductive characters — flowers, inflorescences, and fruits. The choice between them is dictated by the specimen's available material, the season, the taxonomic group, and the reliability of the characters available. This document explains when each approach works, their relative strengths and weaknesses, and how to combine them; see `morphological_identification.md`, `fruit_and_seed_identification.md`, `microscopic_identification.md`, and `identification_uncertainty.md`.

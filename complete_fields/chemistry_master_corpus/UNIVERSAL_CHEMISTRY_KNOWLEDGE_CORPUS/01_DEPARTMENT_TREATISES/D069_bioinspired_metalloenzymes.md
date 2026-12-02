@@ -1,3 +1,10 @@
+---
+title: "D069 — Bioinspired and Artificial Metalloenzymes"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D069_bioinspired_metalloenzymes.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D069 — Bioinspired and Artificial Metalloenzymes
 - Domain ID: D069
 - Department: XIV — Advanced Inorganic and Materials Science

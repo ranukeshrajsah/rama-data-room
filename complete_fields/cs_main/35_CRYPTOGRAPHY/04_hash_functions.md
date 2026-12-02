@@ -13,6 +13,10 @@ sources: ["FIPS 180-4 SHA family", "FIPS 202 SHA-3", "Merkle-Damgard 1989", "Wan
 evidence_class: officially_specified
 related: [cr-002, cr-005, cr-006]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/04_hash_functions.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cryptographic Hash Functions

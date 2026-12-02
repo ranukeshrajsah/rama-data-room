@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/genetic_basis_of_evolution.md
 ---
 
 Evolution is change in the genetic composition of populations over time. At its core, evolution is a population-genetic process: mutations create new genetic variants, natural selection favors some variants over others, genetic drift causes random changes in allele frequencies, and gene flow exchanges genes between populations. This document reviews the genetic mechanisms of evolution, their interactions, and their consequences for animal diversity.

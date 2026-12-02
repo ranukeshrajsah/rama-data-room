@@ -1,3 +1,10 @@
+---
+title: "Instrumentation Archive — Electrochemical, Thermal, and Vacuum Instruments (Part 4)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/10_INSTRUMENTATION/instruments_electrochem_thermal_vacuum.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Instrumentation Archive — Electrochemical, Thermal, and Vacuum Instruments (Part 4)
 - Archive ID: INST-
 - Authoring agent: Z

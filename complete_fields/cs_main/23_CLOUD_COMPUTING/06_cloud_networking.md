@@ -18,6 +18,10 @@ evidence_class: officially_specified
 related: [cl-07-security, cl-09-hybrid-multi-cloud, cl-03-containers]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/23_CLOUD_COMPUTING/06_cloud_networking.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cloud Networking

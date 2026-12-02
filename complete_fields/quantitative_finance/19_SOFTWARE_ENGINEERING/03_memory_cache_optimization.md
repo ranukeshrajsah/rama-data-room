@@ -1,3 +1,10 @@
+---
+title: "19.03 — Memory Management and Cache Optimization for Quantitative Code"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/03_memory_cache_optimization.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.03 — Memory Management and Cache Optimization for Quantitative Code
 
 ## 1. The Memory Hierarchy as the Real Performance Model

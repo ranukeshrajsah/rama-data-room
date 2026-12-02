@@ -1,3 +1,10 @@
+---
+title: "16.16 Survival Analysis for Financial Applications: Hazard Models, Cox Proportional Hazards, Competing Risks, and Duration Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/16_SURVIVAL_ANALYSIS_HAZARD_MODELS_COX_COMPETING_RISKS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.16 Survival Analysis for Financial Applications: Hazard Models, Cox Proportional Hazards, Competing Risks, and Duration Models
 
 ## 16.16.1 Overview

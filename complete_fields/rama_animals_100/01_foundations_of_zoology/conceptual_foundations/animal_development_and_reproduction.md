@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/conceptual_foundations/animal_development_and_reproduction.md
 ---
 
 Development is the process by which an animal grows from a single cell — the fertilized egg — into a complex multicellular organism with differentiated tissues and organs. Reproduction is the process by which animals produce new individuals. Together, development and reproduction are the mechanisms by which animal life perpetuates itself and generates the diversity on which evolution acts. This document provides an overview of the major modes of reproduction, the developmental processes that shape animal bodies, and the evolutionary significance of developmental variation.

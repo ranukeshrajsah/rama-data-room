@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/phalaenopsis.md
 ---
 
 *Phalaenopsis* Blume is a genus of orchids in the family Orchidaceae, containing roughly 70–80 species distributed in tropical Asia and the Pacific. Moth orchids are among the most popular of all houseplants and are prized for their long-lasting, elegant flowers.

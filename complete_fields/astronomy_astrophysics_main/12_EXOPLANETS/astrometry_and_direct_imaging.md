@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [astrometry, direct imaging, exoplanet detection, Gaia, coronagraph, adaptive optics, reflected light, thermal emission]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/astrometry_and_direct_imaging.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Astrometry and Direct Imaging — Spatial Detection of Exoplanets

@@ -10,6 +10,7 @@ geographic_scope: global — northern hemisphere family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/betulaceae.md
 ---
 
 **Betulaceae** (the birch family) is a small family with roughly **170–200 species** in ~6 genera (POWO estimates). Members are predominantly deciduous trees and shrubs characterized by **alternate leaves** with **serrate margins**, **unisexual flowers** (monoecious — separate male and female flowers on the same plant), **catkins** (pendulous inflorescences), and **winged nuts** (samaroid fruits). The family is ecologically dominant in temperate and boreal forests worldwide.

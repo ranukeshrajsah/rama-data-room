@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [encyclopedia, statistical models, regression models, GLM, mixed models, survival models, Bayesian models, estimators, ridge, lasso, Stein, empirical Bayes, UMVUE]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/28_REFERENCE_ENCYCLOPEDIAS/ENCYC_C_MODELS_ESTIMATORS/CH111_ENCYCLOPEDIA_MODELS_ESTIMATORS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Reference Encyclopedia C — Statistical Models and Statistical Estimators
 

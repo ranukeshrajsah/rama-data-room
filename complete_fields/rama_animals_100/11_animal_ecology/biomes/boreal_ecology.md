@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bonan & Shaw 2000; Pastor et al. 2000; Wikelski et al. 1997; Gauthier et al. 2005
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/boreal_ecology.md
+document_type: document
 ---
 
 The boreal forest (taiga) is Earth's largest terrestrial biome — a circumpolar belt of coniferous forest stretching across North America, Europe, and Asia between ~50–70°N. It covers ~17% of Earth's land surface and stores ~30–40% of terrestrial carbon. This document covers boreal ecosystem ecology, animal communities, disturbance dynamics, and the impacts of climate change.

@@ -1,3 +1,10 @@
+---
+title: "D044 — Aquatic and Marine Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D044_aquatic_marine_chemistry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D044 — Aquatic and Marine Chemistry
 - Domain ID: D044
 - Department: IX — Environmental, Earth and Specialized Chemistry

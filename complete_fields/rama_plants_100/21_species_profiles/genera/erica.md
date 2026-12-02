@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/erica.md
 ---
 
 *Erica* L. is one of the largest genera of flowering shrubs in the family Ericaceae, containing roughly 800–900 species distributed in Africa, Europe, and the Mediterranean. Heathers are among the most popular of all garden shrubs and are prized for their showy, colourful flowers.

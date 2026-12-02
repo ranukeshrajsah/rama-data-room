@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/wetland_bird_migration_and_flyway_conservation.md
 ---
 
 Wetland bird migration—the seasonal movements of wetland birds between breeding and wintering grounds—is among the most impressive animal movements on Earth. Many wetland birds migrate thousands of kilometres each year, following established migration routes ("flyways") that connect breeding and wintering grounds. This document describes wetland bird migration, the flyways that birds follow, and the conservation challenges they face.

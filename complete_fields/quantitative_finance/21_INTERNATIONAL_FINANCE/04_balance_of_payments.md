@@ -1,3 +1,10 @@
+---
+title: "21.04 — The Balance of Payments: Accounting, Sustainability, and Adjustment"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/04_balance_of_payments.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.04 — The Balance of Payments: Accounting, Sustainability, and Adjustment
 
 ## 1. The Balance of Payments Framework

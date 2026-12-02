@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-140
 keywords: [substance-use-disorders, addiction, dependence, withdrawal, relapse-prevention, harm-reduction, motivational-interviewing, reward-pathways]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH140_SUBSTANCE_USE_DISORDERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Substance Use Disorders and Addiction

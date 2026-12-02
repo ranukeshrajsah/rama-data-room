@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/essential_oils_and_resins.md
 ---
 
 **Essential oils** are volatile aromatic compounds — primarily monoterpenes and sesquiterpenes — responsible for the characteristic scents of plants (lavender, mint, eucalyptus, citrus). **Resins** are non-volatile, solid or semi-solid mixtures of terpenoids and phenolics produced by specialized cells (resin ducts, glandular trichomes) for defense and sealing wounds. Both are important secondary metabolites with economic and ecological significance.

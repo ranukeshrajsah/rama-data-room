@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/terrestrialization/origin_of_land_plants.md
 ---
 
 The **origin of land plants** is the transition in which a streptophyte-green-algal lineage, likely a charophyte-grade ancestor, gave rise to the **embryophytes** — organisms whose life cycle is dominated by a terrestrial sporophyte embryo protected by parental tissue. This single transition, occurring roughly 450–500 million years ago (with fossil evidence possibly pushing it earlier), created the clade that contains all mosses, liverworts, hornworts, ferns, gymnosperms, and angiosperms. It is one of the most consequential evolutionary events in Earth history, because the radiation of land plants transformed the atmosphere, soils, and climate for hundreds of millions of years.

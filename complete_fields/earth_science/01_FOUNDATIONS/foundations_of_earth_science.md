@@ -10,6 +10,10 @@ evidence_notes: |
   science history (Steno, Hutton, Lyell, Wegener, the plate-tectonics
   revolution) and standard philosophy-of-science treatments. No fabricated
   citations; Further Reading lists only canonical published works.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/foundations_of_earth_science.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Foundations of Earth Science

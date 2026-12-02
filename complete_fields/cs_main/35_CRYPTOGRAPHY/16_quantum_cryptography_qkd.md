@@ -13,6 +13,10 @@ sources: ["Bennett & Brassard 1984 BB84", "Ekert 1991 E91", "Lo et al. decoy sta
 evidence_class: experimentally_demonstrated
 related: [cr-011, cr-015]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/16_quantum_cryptography_qkd.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quantum Cryptography

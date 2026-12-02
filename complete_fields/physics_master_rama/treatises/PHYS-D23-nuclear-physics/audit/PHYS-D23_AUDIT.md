@@ -1,3 +1,12 @@
+---
+title: "PHYS-D23 NUCLEAR PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/audit/PHYS-D23_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass (did not write the installments) · **Scope:** all 10 installments, plan files, 00_metadata.json, AUDIT_PROMPT.md protocol."
+method: "full read of Inst-01–06 and Inst-07 §6.2–7.1; targeted verification of every worked example, all equations, all `[D23-Bnn]` citation keys, the §13.5 data tables, and the six self-declared bibliography gaps in Inst-08–10."
+---
 # PHYS-D23 NUCLEAR PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass (did not write the installments) · **Scope:** all 10 installments, plan files, 00_metadata.json, AUDIT_PROMPT.md protocol.

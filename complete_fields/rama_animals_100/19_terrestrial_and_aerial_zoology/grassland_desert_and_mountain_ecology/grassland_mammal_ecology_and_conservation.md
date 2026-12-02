@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/grassland_mammal_ecology_and_conservation.md
 ---
 
 Grassland mammals—mammals that live in grassland ecosystems—are among the most diverse and important mammal groups on Earth. Grasslands support large herbivores (e.g., ungulates) and their predators, as well as smaller mammals (e.g., rodents, hares) that play important roles in grassland ecosystems. This document describes grassland mammal ecology, the mammals that live in grasslands, and the conservation challenges they face.

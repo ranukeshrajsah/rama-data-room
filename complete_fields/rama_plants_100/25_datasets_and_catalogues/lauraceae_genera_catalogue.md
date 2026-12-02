@@ -9,6 +9,8 @@ geographic_scope: global — pantropical, overwhelmingly tropical/subtropical wi
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Laurales, Lauraceae); POWO; World Checklist of Lauraceae; Chanderbali et al. 2001; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/lauraceae_genera_catalogue.md
+document_type: document
 ---
 
 # Lauraceae (Laurel/Cinnamon/Avocado Family) — Major Genera Catalogue

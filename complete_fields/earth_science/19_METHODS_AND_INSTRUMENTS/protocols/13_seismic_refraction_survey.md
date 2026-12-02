@@ -3,6 +3,10 @@ title: "Protocol: Seismic Refraction Survey"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: seismic_refraction_survey
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/13_seismic_refraction_survey.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Seismic Refraction Survey

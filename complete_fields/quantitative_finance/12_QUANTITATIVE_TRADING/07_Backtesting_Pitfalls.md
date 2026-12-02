@@ -1,3 +1,10 @@
+---
+title: "07 — Backtesting Pitfalls: Overfitting, Lookahead, and Survivorship Bias"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/07_Backtesting_Pitfalls.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07 — Backtesting Pitfalls: Overfitting, Lookahead, and Survivorship Bias
 
 ## 7.1 The Backtesting Problem

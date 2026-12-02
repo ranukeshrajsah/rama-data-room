@@ -1,3 +1,10 @@
+---
+title: Ida B. Wells
+corpus_id: figures
+corpus_path: figures/ida_b_wells.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ida B. Wells
 
 ## Early Life and Career

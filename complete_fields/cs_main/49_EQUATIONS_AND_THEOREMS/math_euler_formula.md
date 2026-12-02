@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Euler formula, complex exponentials, trigonometry, Fourier analysis]
 sources: [Ahlfors "Complex Analysis", Brown & Churchill "Complex Variables and Applications"]
 related: [eq-fundamental-theorem-calculus, mf-complex-analysis, mf-information-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_euler_formula.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Euler's Formula

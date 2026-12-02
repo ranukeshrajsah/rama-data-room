@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-molb
 keywords: [horizontal gene transfer, transformation, transduction, conjugation, endosymbiotic gene transfer, mobile genetic elements, web of life, phylogenetic incongruence, antibiotic resistance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/09_MOLECULAR_AND_GENOMIC_EVOLUTION/36_horizontal_gene_transfer.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Horizontal Gene Transfer: Definition, Mechanisms, Detection, and Evolutionary Significance

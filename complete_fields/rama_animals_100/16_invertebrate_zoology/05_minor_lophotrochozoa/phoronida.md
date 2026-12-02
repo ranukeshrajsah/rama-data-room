@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/phoronida.md
 ---
 
 Phoronids (horseshoe worms) are marine, sessile, unsegmented worms with a lophophore for feeding and a U-shaped gut. They are among the smallest animal phyla, with only about 20 described species, and are found in shallow marine sediments worldwide.

@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: MacArthur & Wilson 1963; MacArthur & Wilson 1967; Lomolino et al. 2010; Losos & Ricklefs 2010
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biogeography/island_biogeography_theory.md
+document_type: document
 ---
 
 Island biogeography theory, developed by MacArthur & Wilson (1963, 1967), proposes that island species richness is determined by a balance between immigration (colonization) and extinction. Species richness on islands is predicted by island area (larger islands have more species) and isolation (closer islands have more species). This document examines the theory and its legacy.

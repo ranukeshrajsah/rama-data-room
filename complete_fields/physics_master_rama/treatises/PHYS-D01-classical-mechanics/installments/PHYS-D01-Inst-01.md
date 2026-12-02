@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "2,058 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 1 (of variable count; see continuity record)"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Algebra, trigonometry, elementary calculus, basic vectors, elementary differential equations"
+primary_subjects: "Newtonian mechanics, kinematics, dynamics, rigid bodies, gravitation, oscillations, celestial mechanics"
+related_domains: "PHYS-D02 (Analytical Mechanics), PHYS-D03 (Mathematical Physics), PHYS-D08, PHYS-D09, PHYS-D16, PHYS-D20, PHYS-D31, PHYS-D49"
+mathematical_requirements: "Vector calculus, ODEs, variational calculus (introductory), curvilinear coordinates"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Newton Principia (1687); Kepler Astronomia Nova (1609); Galileo Discorsi (1638); Lagrange (1788); Hamilton papers (1833–34)"
+secondary_sources: "Goldstein et al.; Landau–Lifshitz Mechanics; Arnold; Whittaker; Morin; Greiner"
+known_limitations: "Installments 2–8 pending; Parts 2–15 incomplete"
+next_installment: "PHYS-D01-Inst-02.md (Part 2 continued + Part 3)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

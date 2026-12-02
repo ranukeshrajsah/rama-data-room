@@ -9,6 +9,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: POWO; APG IV; genus monographs
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_genera_catalogue.md
 ---
 
 # Major Plant Genera Catalogue

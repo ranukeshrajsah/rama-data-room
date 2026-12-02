@@ -1,3 +1,10 @@
+---
+title: "Element Archive — Elements Z = 1–12 (H through Mg)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/elements_001_012.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Element Archive — Elements Z = 1–12 (H through Mg)
 - Archive: Element archive (U1)
 - Range: Z = 1–12 (Hydrogen through Magnesium)

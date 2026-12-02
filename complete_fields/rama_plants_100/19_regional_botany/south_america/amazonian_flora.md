@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/amazonian_flora.md
 ---
 
 **Amazonian flora** is the most species-rich on Earth — ~16,000 tree species and ~40,000+ vascular plant species in the Amazon Basin (estimates vary) — distributed across ~6 million km² of tropical rainforest in nine South American countries. The Amazon is the largest rainforest and most biodiverse ecosystem on Earth.

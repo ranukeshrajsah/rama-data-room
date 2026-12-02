@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial and aquatic habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/fern_overview.md
 ---
 
 **Ferns** are a paraphyletic assemblage of vascular plants that reproduce by spores rather than seeds. They include both **leptosporangiate ferns** (the true ferns, Polypodiopsida) and several **eusporangiate ferns** (Ophioglossaceae, Psilotaceae, Marattiaceae, and a few others). Together they comprise roughly 11,000–12,000 species — by far the most diverse group of seedless vascular plants. Ferns are found worldwide, from tropical rainforests to arctic tundra, and include some of the most ancient and morphologically diverse plants on Earth.

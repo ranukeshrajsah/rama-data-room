@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI; Animal Genome Size Database
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/genome_structure/c_value_paradox_genome_size.md
 ---
 
 # Genome Size, the C-Value Paradox, and Genome Evolution in Animals

@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [big-O, asymptotic notation, complexity, algorithm analysis]
 sources: [Cormen "Introduction to Algorithms", Sipser "Introduction to the Theory of Computation"]
 related: [eq-master-theorem, dm-recurrence-relations]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_big_o_definition.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Big-O Notation

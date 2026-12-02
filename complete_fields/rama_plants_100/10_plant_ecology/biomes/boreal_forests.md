@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/boreal_forests.md
 ---
 
 **Boreal forests** (taiga) are coniferous forests in high northern latitudes, characterized by cold winters, short growing seasons, and conifer-dominated vegetation. They are the largest terrestrial biome, covering ~17% of Earth's land surface, and store enormous amounts of carbon in biomass and soils. Boreal forests are critical for global climate regulation and support unique biodiversity (see `temperate_forests.md`, `tundra_and_alpine_vegetation.md`, `mediterranean_vegetation.md`).

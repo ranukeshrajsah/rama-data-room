@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: nervous, digestive, skeletal, integumentary, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/cephalopoda.md
 ---
 
 Cephalopoda is the class of mollusks that includes squid, octopus, cuttlefish, and nautilus—active, predatory animals with the most sophisticated nervous systems and behavioral complexity of any invertebrates. With roughly 800 described species, cephalopods are among the most studied and culturally significant invertebrates.

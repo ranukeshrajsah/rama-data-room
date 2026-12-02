@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; coconut pathology literature; EMBRAPA and CIAT reports
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/coconut_yellowing.md
 ---
 
 **Coconut yellowing disease** is a decline disease of coconut palm (*Cocos nucifera*) associated with phytoplasmas — wall-less bacteria transmitted by insect vectors (planthoppers). It is one of the most serious diseases of coconut in Latin America, particularly in Brazil, Ecuador, Colombia, and parts of the Caribbean, causing significant yield losses and tree death. The disease is characterized by yellowing of leaves, stunting, and eventual death of the palm.

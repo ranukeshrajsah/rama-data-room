@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/anurans_frogs_and_toads.md
 ---
 
 Anurans (order Anura) are the most diverse group of amphibians, comprising roughly 6,500–7,000 species of frogs and toads. They are characterized by a short body, long hind limbs, and no tail in adults. Anurans are found in virtually every habitat on Earth, from rainforests to deserts, from Arctic tundra to tropical islands.

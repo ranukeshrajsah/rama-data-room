@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/somatic_embryogenesis.md
 ---
 
 Somatic embryogenesis is the development of embryos from somatic (non-reproductive) plant cells in vitro, without fertilization. It is an alternative to organogenesis for plant regeneration and produces embryos that — unlike callus-derived shoots — develop through stages resembling zygotic embryogenesis (globular, heart, torpedo). Somatic embryogenesis is used for mass propagation, genetic transformation, synthetic seed production, and secondary metabolite production (Buchanan et al.; George et al.; see `plant_tissue_culture.md`, `micropropagation.md`).

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/community_ecology/species_richness_and_evenness.md
 ---
 
 **Species richness** is the number of species in a community; **species evenness** is the relative abundance of those species. Together they define community diversity and are measured by a suite of indices that capture different aspects of diversity. These metrics are fundamental tools in ecology, conservation, and biodiversity assessment (see `community_composition_and_diversity.md`, `community_assembly.md`).

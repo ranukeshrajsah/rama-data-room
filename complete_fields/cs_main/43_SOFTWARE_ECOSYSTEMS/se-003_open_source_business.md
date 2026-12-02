@@ -1,17 +1,21 @@
 ---
+title: Open Source Business Models and Sustainability
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-003_open_source_business.md
+document_type: document
+last_reviewed: 2026-11-25
 id: se-003
-title: "Open Source Business Models and Sustainability"
 domain: software_ecosystems
 subdomain: open_source_business_models
-abstract: "Open source software is both a development methodology and a business model challenge. This treatise examines how companies build sustainable businesses around open source—open core, hosted services, dual licensing, support/subscription, foundation governance—and analyzes the sustainability crisis facing critical open source infrastructure. It covers the economics of open source, the role of foundations (Apache, CNCF, Linux Foundation), and emerging models for funding critical infrastructure."
-keywords: [open source, business models, open core, dual licensing, foundations, sustainability, CNCF, Apache, GitHub Sponsors]
+abstract: "Open source software is both a development methodology and a business model challenge. This treatise examines how companies build sustainable businesses around open source—open core, hosted services, dual licensing, support/subscription, foundation governance—and analyzes the sustainability crisis facing critical open source infrastructure. It covers the economics of open source, the role of found"
+keywords: "[open source, business models, open core, dual licensing, foundations, sustainability, CNCF, Apache, GitHub Sponsors]"
 agent: agent_society_history
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: ["Fitzgerald, 'The Business of Software" (2012)", "Bonaccorsi & Rossi, 'Why Open Source Software Can Succeed' (2003)", "CNCF annual surveys", "Open Source Initiative definitions"]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[\"Fitzgerald, 'The Business of Software\" (2012)\", \"Bonaccorsi & Rossi, 'Why Open Source Software Can Succeed' (2003)\", \"CNCF annual surveys\", \"Open Source Initiative definitions\"]"
 evidence_class: widely_accepted_practice
-related: [se-001, se-002, se-006]
+related: "[se-001, se-002, se-006]"
 status: DRAFT COMPLETE
 ---
 

@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Carnivorous Plants: Byblis, Drosophyllum, Genlisea
+title: "Relationship Records — Carnivorous Plants: Byblis, Drosophyllum, Genlisea"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/carnivorous_byblis_drosophyllum_genlisea.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: carnivorous_byblis_drosophyllum_genlisea
-document_type: dataset
 evidence_type: direct-experimental
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

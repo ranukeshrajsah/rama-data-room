@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-141
 keywords: [causal-inference, experimental-design, potential-outcomes, mediation, moderation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/04_RESEARCH_METHODS/CH141_ADVANCED_EXPERIMENTAL_CAUSAL_INFERENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Advanced Experimental Design and Causal Inference

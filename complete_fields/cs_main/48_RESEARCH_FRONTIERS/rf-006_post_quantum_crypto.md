@@ -13,6 +13,10 @@ sources: ["Shor (1994) 'Algorithms for quantum computation'", "NIST PQC standard
 evidence_class: mathematically_proven
 related: [rf-005, rf-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-006_post_quantum_crypto.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Post-Quantum Cryptography and the Quantum Threat

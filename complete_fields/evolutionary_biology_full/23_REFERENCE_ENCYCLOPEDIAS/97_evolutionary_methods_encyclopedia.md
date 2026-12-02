@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-encc
 keywords: [research methods, sequencing, phylogenetics, population genomics, selection tests, geometric morphometrics, stable isotopes, radiometric dating, experimental evolution, bioinformatics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/23_REFERENCE_ENCYCLOPEDIAS/97_evolutionary_methods_encyclopedia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Methods Encyclopedia

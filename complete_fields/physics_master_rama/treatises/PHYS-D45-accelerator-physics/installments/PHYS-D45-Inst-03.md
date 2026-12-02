@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/installments/PHYS-D45-Inst-03.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D45
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 45
+domain_title: Accelerator Physics and Beam Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "5,964 (this installment; wc -w verified post-write)"
+completion_status: "IN PROGRESS — Installment 3"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Graduate electrodynamics, special relativity, Hamiltonian mechanics, basic RF/microwave concepts; notation per plan/RECONNAISSANCE.md §5"
+primary_subjects: "Strong focusing; alternating-gradient optics; storage rings; colliders; synchrotron light sources; free-electron lasers; plasma wakefields; post-2020 collider proposals"
+related_domains: "PHYS-D11, D12, D16, D21, D22, D23, D24, D29, D36, D40, D41, D42, D43, D44"
+mathematical_requirements: "Twiss optics and phase advance, dispersion and momentum compaction, synchrotron-radiation scaling, luminosity formalism, FEL gain parameter, wakefield dephasing scalings"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Citations keyed [D45-Bnn] to plan/BIBLIOGRAPHY.md (68 verified entries)"
+known_limitations: "Installments 04–11 pending; Parts 3–15 incomplete; design-report keys B25–B35 remain flagged for archive-check — used only for headline claims corroborated by Tier-2/3 sources"
+next_installment: "PHYS-D45-Inst-04.md (Part 3: Fundamental Concepts & Terminology, §§3.1–3.17)"
+---
 # PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS
 
 ```

@@ -1,3 +1,10 @@
+---
+title: "ADVaita VEDANTA: A COMPREHENSIVE REPORT"
+corpus_id: advaita_vedanta_main_md
+corpus_path: advaita_vedanta_main.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # ADVaita VEDANTA: A COMPREHENSIVE REPORT
 
 ## Part I — Origins, Sources, and Intellectual Context

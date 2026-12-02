@@ -1,3 +1,10 @@
+---
+title: Clara Zetkin
+corpus_id: figures
+corpus_path: figures/clara_zetkin.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Clara Zetkin
 
 ## Early Life and Political Formation

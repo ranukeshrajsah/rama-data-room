@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_science_foundations.md
 ---
 
 Crop science is the applied science of producing and improving crop plants for food, feed, fibre, fuel, and other uses. It integrates genetics, physiology, agronomy, soil science, plant pathology, and entomology into a discipline concerned with how a cultivated plant is bred, grown, managed, harvested, and processed.

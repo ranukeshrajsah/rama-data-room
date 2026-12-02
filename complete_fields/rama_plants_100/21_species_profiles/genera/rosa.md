@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/rosa.md
 ---
 
 *Rosa* L. is the rose genus of the rose family Rosaceae, containing wild roses and the ancestors of modern garden roses. It is one of the most economically and culturally important genera of flowering plants, with hundreds of wild species and thousands of cultivars.

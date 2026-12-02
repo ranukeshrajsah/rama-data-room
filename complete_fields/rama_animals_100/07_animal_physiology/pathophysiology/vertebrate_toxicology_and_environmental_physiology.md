@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/pathophysiology/vertebrate_toxicology_and_environmental_physiology.md
 ---
 
 **Toxicology** is the study of how chemicals and environmental stressors affect animal physiology. This document covers major classes of toxicants — heavy metals, pesticides, industrial chemicals, natural toxins — their mechanisms of toxicity, and how vertebrates respond physiologically. It also covers environmental physiology: how animals cope with temperature extremes, hypoxia, altitude, pollution, and other environmental challenges.

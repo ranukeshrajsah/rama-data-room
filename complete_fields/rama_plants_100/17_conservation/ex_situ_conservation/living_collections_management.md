@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/ex_situ_conservation/living_collections_management.md
 ---
 
 **Living collections** are curated assemblies of living plants maintained by botanic gardens, arboreta, universities, and research institutions. Effective management ensures collections remain genetically diverse, healthy, and useful for conservation, research, and education.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/pelagic_fauna_and_open_ocean_ecology.md
 ---
 
 The pelagic zone—the water column away from the seafloor and shore—supports a food web of extraordinary biomass and spatial scale, organized around the daily and seasonal movement of plankton, micronekton, and nekton (freely swimming animals). Understanding pelagic fauna requires grasping the structure of the oceanic food web, the vertical migration behaviour that dominates it, and the physiological adaptations that permit life in a medium that is cold, dark, pressurized, and nutritionally dilute. This document covers the major pelagic groups, their ecological roles, and the processes that structure their communities.

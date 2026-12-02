@@ -1,3 +1,10 @@
+---
+title: Hans christian orsted
+corpus_id: figures
+corpus_path: figures/hans_christian_orsted.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
          HANS CHRISTIAN ØRSTED, 1777–1851
      A COMPREHENSIVE BIOGRAPHY OF THE DANISH PHYSICIST

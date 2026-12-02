@@ -1,3 +1,13 @@
+---
+title: "Case Study — LTCM Collapse (1998)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/02_LTCM_COLLAPSE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+period: "1997–1998"
+theme: "Nobel laureates, leverage, convergence trades, and liquidity spirals."
+---
 # Case Study — LTCM Collapse (1998)
 
 **Status:** Deep

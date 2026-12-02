@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/plant_materials/bioplastics_and_bio-based_materials.md
 ---
 
 **Bioplastics** are plastics made from renewable biological sources (plants, algae, microorganisms) or designed to be biodegradable/compostable. **Bio-based materials** are materials derived from biological sources, which may or may not be biodegradable. This document covers plant-derived bioplastics and bio-based materials as alternatives to petroleum-based plastics.

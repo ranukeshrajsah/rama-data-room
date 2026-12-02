@@ -1,3 +1,10 @@
+---
+title: Heron of alexandria
+corpus_id: figures
+corpus_path: figures/heron_of_alexandria.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    HERON OF ALEXANDRIA
        A Comprehensive Biography of the Father of

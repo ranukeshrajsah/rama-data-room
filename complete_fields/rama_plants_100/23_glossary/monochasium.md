@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/monochasium.md
 ---
 
 A **monochasium** is a determinate inflorescence where each flower produces only one lateral branch, which bears the next flower — creating a single, often curved or zigzag chain of flowers. The central flower blooms first, followed by flowers along the single lateral axis. Monochasiums are common in Boraginaceae (borage family) and other families.

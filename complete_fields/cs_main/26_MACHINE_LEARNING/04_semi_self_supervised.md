@@ -16,6 +16,10 @@ sources:
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/26_MACHINE_LEARNING/04_semi_self_supervised.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Semi-Supervised, Self-Supervised, and Weakly-Supervised Learning

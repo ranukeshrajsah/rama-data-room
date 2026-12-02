@@ -1,3 +1,10 @@
+---
+title: Albrecht durer
+corpus_id: figures
+corpus_path: figures/albrecht_durer.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      ALBRECHT DÜRER
              A Comprehensive Biography

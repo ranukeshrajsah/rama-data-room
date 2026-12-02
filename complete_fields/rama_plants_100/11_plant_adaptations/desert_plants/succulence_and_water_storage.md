@@ -10,6 +10,7 @@ geographic_scope: global — all arid regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: Nobel 2009; Owow 2010; Eggli & Nyffeler 2010
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/desert_plants/succulence_and_water_storage.md
 ---
 
 **Succulence** is the accumulation of water in specialized parenchyma cells, typically in leaves, stems, or roots, allowing plants to buffer water supply across intervals of drought. It is the most recognizable desert adaptation, though it is energetically expensive and occurs in only a minority of desert species.

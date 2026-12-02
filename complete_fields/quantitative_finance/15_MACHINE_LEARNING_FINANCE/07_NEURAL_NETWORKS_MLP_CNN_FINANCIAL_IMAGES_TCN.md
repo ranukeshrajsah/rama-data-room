@@ -1,3 +1,10 @@
+---
+title: "15.7 Neural Networks for Financial Prediction I: MLPs, CNNs on Financial Images, and Temporal Convolutional Networks"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/07_NEURAL_NETWORKS_MLP_CNN_FINANCIAL_IMAGES_TCN.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.7 Neural Networks for Financial Prediction I: MLPs, CNNs on Financial Images, and Temporal Convolutional Networks
 
 ## 15.7.1 Overview and Motivation

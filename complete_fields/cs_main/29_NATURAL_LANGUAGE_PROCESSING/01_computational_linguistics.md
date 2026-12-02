@@ -14,6 +14,10 @@ sources: [Chomsky 1956 Syntactic Structures, Chomsky 1965 Aspects of the Theory 
 evidence_class: widely_accepted_practice
 related: [nlp-02, nlp-05, nlp-14]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/01_computational_linguistics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Computational Linguistics: Theory and Practice

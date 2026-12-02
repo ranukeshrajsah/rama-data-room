@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-42
 keywords: [electron microscopy, cryo-EM, atomic force microscopy, fluorescence microscopy, super-resolution microscopy, confocal microscopy, live-cell imaging, correlative microscopy, cryo-electron tomography, three-dimensional reconstruction, bacterial ultrastructure, microbial cell biology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/042_microbial_structural_and_imaging_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Microbial Structural and Imaging Biology

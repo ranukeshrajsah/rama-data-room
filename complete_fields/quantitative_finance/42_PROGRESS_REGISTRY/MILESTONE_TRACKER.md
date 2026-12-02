@@ -1,3 +1,11 @@
+---
+title: "Milestone Tracker — v0.1 / v0.2 / v1.0"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/42_PROGRESS_REGISTRY/MILESTONE_TRACKER.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Living tracker; milestone definitions per `VERSIONING_AND_QUALITY_GATES.md`."
+---
 # Milestone Tracker — v0.1 / v0.2 / v1.0
 
 **RQFI — Progress Registry**

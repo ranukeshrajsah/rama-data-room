@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/acid_base_balance_and_water_homeostasis.md
 ---
 
 **Acid–base balance** — maintaining blood and tissue pH within a narrow range (~7.35–7.45 in mammals) — and **water homeostasis** — maintaining body water content — are coupled physiological challenges that animals solve through coordinated respiratory, renal, and behavioral mechanisms. pH disturbances affect every enzyme and protein in the body; water imbalance affects every cell's volume and function. This document covers the chemistry of acid–base balance, the buffer systems that provide first-line defense, the respiratory and renal compensation mechanisms, and how these systems vary across animal taxa.

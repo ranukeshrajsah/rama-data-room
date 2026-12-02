@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/grafting.md
 ---
 
 **Grafting** is the joining of two plant parts — a scion (upper part) and a rootstock (lower part) — so they grow as one plant. Grafting combines the desirable traits of two plants — e.g., disease-resistant rootstock with high-quality scion.

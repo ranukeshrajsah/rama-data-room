@@ -1,3 +1,10 @@
+---
+title: "PHYS-D23 NUCLEAR PHYSICS — BIBLIOGRAPHY GAP RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+---
 # PHYS-D23 NUCLEAR PHYSICS — BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 Date: 2026-11-24. Scope: `plan/BIBLIOGRAPHY.md` only (metadata and installments untouched). All entries verified via web search; nothing fabricated.

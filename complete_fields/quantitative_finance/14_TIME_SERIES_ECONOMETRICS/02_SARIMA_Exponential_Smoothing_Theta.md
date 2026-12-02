@@ -1,3 +1,10 @@
+---
+title: "02. SARIMA, Exponential Smoothing, and the Theta Method"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/02_SARIMA_Exponential_Smoothing_Theta.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. SARIMA, Exponential Smoothing, and the Theta Method
 
 ## 2.1 SARIMA: Seasonal ARIMA

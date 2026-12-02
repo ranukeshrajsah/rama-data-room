@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/brassica.md
 ---
 
 *Brassica* L. is the cabbage genus of the mustard family Brassicaceae, containing some of the world's most important vegetable and oilseed crops and serving as a foundational model in plant genetics (notably the *B. rapa*–*B. oleracea*–*B. nigra* complex).

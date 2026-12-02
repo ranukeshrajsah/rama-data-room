@@ -10,6 +10,7 @@ geographic_scope: global — landscape and garden plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/landscape_plants/climbers_and_groundcovers.md
 ---
 
 **Climbers and groundcovers** are plant growth forms that fill specific ecological and aesthetic niches in landscapes and gardens. **Climbers** (vines) are plants that grow by twining, tendrils, or other mechanisms to ascend supports; they are used for vertical interest, screening, and covering walls and fences. **Groundcovers** are low-growing plants that spread horizontally to cover bare soil; they are used for erosion control, weed suppression, and aesthetic appeal. Both are essential components of landscape design.

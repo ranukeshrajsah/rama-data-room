@@ -1,3 +1,11 @@
+---
+title: "05 — Designing a Risk Parity Fund: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/05_risk_parity_fund.md
+document_type: document
+last_reviewed: 2026-11-30
+strategy: "risk parity allocates capital so that each asset class contributes equally to portfolio risk. This is achieved by weighting each asset class by inverse volatility, then leveraging the portfolio to target a desired volatility."
+---
 # 05 — Designing a Risk Parity Fund: End-to-End Case Study
 
 ## 5.1 Situation and Mandate

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/34_evaluation/question_bank_comparative_systematics.md
 ---
 
 # Evaluation Question Bank — Comparative Zoology and Systematics

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/invertebrate_circulatory_systems.md
 ---
 
 **Invertebrate circulatory systems** range from simple diffusion-based transport to complex closed systems with hearts, vessels, and specialized blood cells. This document covers circulatory diversity across invertebrate phyla — open vs closed systems, hearts, vessels, blood composition, and functional adaptation.

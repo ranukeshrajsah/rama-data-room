@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/mineral_nutrition/phosphorus_and_potassium_physiology.md
 ---
 
 **Phosphorus (P)** and **potassium (K)** are macronutrients whose physiology differs fundamentally: P is a structural and energetic element incorporated into organic molecules (ATP, nucleic acids, phospholipids), while K is a soluble cation that regulates cellular processes without being covalently incorporated. Both are frequently limiting in agriculture — P because of soil fixation chemistry, K because of leaching and crop removal — and both have characteristic deficiency symptoms and physiological roles detailed here.

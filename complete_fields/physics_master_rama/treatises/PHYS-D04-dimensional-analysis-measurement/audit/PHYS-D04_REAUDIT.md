@@ -1,3 +1,11 @@
+---
+title: "PHYS-D04 — REAUDIT (disposition confirmation)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D04-dimensional-analysis-measurement/audit/PHYS-D04_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Follows:** `audit/PHYS-D04_AUDIT.md` · **Corrections applied:** `installments/PHYS-D04-ERRATA-01.md` (ERR-01…ERR-14) + `plan/BIBLIOGRAPHY.md` append (B47–B54)"
+---
 # PHYS-D04 — REAUDIT (disposition confirmation)
 
 **Date:** 2026-11-24 · **Follows:** `audit/PHYS-D04_AUDIT.md` · **Corrections applied:** `installments/PHYS-D04-ERRATA-01.md` (ERR-01…ERR-14) + `plan/BIBLIOGRAPHY.md` append (B47–B54)

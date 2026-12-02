@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-144
 keywords: [autobiographical-memory, collective-memory, life-narratives, cultural-memory, flashbulb-memory, memory-social-functions]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/11_MEMORY_FORGETTING/CH144_AUTOBIOGRAPHICAL_COLLECTIVE_MEMORY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Autobiographical and Collective Memory

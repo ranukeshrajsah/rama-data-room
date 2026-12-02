@@ -14,6 +14,10 @@ abstract: "Relations and functions: definitions, properties (reflexive, symmetri
 keywords: [relations, functions, equivalence relations, partial order, injective, surjective, bijective, composition]
 sources: [Enderton "Elements of Set Theory", Rosen "Discrete Mathematics", Halmos "Naive Set Theory"]
 related: [dm-set-theory-basics, dm-graph-theory, dm-order-theory-lattices]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/04_relations_and_functions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Relations and Functions

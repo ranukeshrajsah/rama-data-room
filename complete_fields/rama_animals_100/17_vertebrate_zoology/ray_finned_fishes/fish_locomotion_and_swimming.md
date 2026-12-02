@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/ray_finned_fishes/fish_locomotion_and_swimming.md
 ---
 
 Fish locomotion is a remarkable example of evolutionary optimization: fishes have evolved a wide range of swimming modes, body shapes, and fin configurations that allow them to move efficiently through water. This document reviews the biomechanics, hydrodynamics, and evolutionary significance of fish locomotion, with emphasis on the role of fins and the transition from water to land in tetrapods.

@@ -1,3 +1,10 @@
+---
+title: "30. Conclusion: The State of Financial Econometrics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/30_Conclusion_Synthesis.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 30. Conclusion: The State of Financial Econometrics
 
 ## 30.1 What We've Covered

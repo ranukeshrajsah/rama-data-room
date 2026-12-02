@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/aquatic_invasive_species_and_disease.md
 ---
 
 Invasive species and diseases are major threats to aquatic ecosystems worldwide. Invasive species are non-native species that establish populations and spread in new areas, often with negative impacts on native species and ecosystems. Aquatic diseases—including parasites, viruses, bacteria, and fungi—can cause mass mortality and ecosystem disruption. This document describes aquatic invasive species and diseases, their impacts, and their management.

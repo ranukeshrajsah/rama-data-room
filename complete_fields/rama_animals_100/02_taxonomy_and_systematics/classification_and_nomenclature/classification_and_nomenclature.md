@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/classification_and_nomenclature/classification_and_nomenclature.md
 ---
 
 Classification is the ordering of organisms into groups that reflect their relationships; nomenclature is the system of names used to label those groups. Together they form the infrastructure of zoological science: without a stable classification, comparisons across taxa are meaningless; without a consistent nomenclature, names cannot be communicated reliably across languages, centuries, and institutions. This document explains how animals are classified, how they are named, and the rules and codes that govern both.

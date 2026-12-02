@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Kamoun et al. 2015; Gisi 2002; Ellis 1977
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/oomycete_diseases/downy_mildews.md
 ---
 
 **Downy mildews** are plant diseases caused by oomycete pathogens in the genera *Plasmopara*, *Peronospora*, *Pseudoperonospora*, and others. They produce characteristic downy, grayish-white growth on the underside of infected leaves and are among the most important plant diseases in agriculture.

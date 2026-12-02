@@ -1,3 +1,10 @@
+---
+title: "DEPARTMENT 02 — FOUNDATIONS OF ASTRONOMY"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/02_FOUNDATIONS_OF_ASTRONOMY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # DEPARTMENT 02 — FOUNDATIONS OF ASTRONOMY
 
 Index of treatises. All files follow `../01_CORPUS_ARCHITECTURE/STANDARDS.md`

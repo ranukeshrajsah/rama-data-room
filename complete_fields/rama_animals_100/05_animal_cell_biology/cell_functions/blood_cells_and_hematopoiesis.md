@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/blood_cells_and_hematopoiesis.md
 ---
 
 **Blood cells** are specialized cells suspended in plasma that perform essential functions — oxygen transport, immune defense, clotting, and tissue repair. **Hematopoiesis** is the process by which blood cells are produced from hematopoietic stem cells in bone marrow. This document covers blood cell types, their functions, development, and regulation across vertebrates.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p16-18-v2
 keywords: [PRNG, Mersenne Twister, PCG, cryptographic RNG, uniform variates, inverse transform, rejection sampling, importance sampling, quasi-Monte Carlo, variance reduction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/16_COMPUTATIONAL_STATISTICS/CH062_RNG_AND_MONTE_CARLO_GENERATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Random Number Generation and Monte Carlo Variate Generation
 

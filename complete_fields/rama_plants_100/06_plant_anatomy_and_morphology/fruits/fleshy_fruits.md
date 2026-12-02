@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/fruits/fleshy_fruits.md
 ---
 
 **Fleshy fruits** have a fleshy, succulent pericarp at maturity. They are typically animal-dispersed, attracting animals that eat the fruit and disperse seeds in their droppings or by caching.

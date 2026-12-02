@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/00_overview/invertebrate_zoology_overview.md
 ---
 
 Invertebrate zoology is the comparative study of animals that lack a vertebral column — a descriptive rather than phylogenetic grouping, since invertebrates together represent the vast majority of animal diversity and include many unrelated lineages. This folder surveys the major invertebrate phyla and clades, emphasizing anatomy, physiology, reproduction and development, ecology, evolution, and representative species.

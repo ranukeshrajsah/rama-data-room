@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/branches_and_methods/zoological_collections_and_museums.md
 ---
 
 Zoological collections — the preserved specimens, skeletons, skins, tissues, and associated data held by museums, universities, and research institutes — are the physical and intellectual foundation of zoological science. Every species description, every taxonomic revision, and every phylogenetic analysis ultimately depends on specimens that can be examined, measured, and compared. This document describes what collections contain, how they are organized and curated, how they support research, and the challenges they face.

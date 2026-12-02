@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Geiser 2013; Storey & Storey 2015; Ruf & Geiser 2015; Humphries et al. 2003
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/hibernation_torpor_and_aestivation.md
+document_type: document
 ---
 
 Hibernation, torpor, and aestivation are strategies for surviving periods of environmental stress — cold, drought, or food scarcity — by reducing metabolic rate and activity. These states range from deep, prolonged hibernation in bears and ground squirrels to brief daily torpor in small mammals and hummingbirds. This document covers the physiology, diversity, and ecological functions of dormancy strategies.

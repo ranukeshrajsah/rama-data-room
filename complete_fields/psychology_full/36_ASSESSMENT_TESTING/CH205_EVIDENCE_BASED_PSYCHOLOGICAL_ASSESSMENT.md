@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-205
 keywords: [psychological-assessment, clinical-decision-making, evidence-based-assessment, formulation, bias]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH205_EVIDENCE_BASED_PSYCHOLOGICAL_ASSESSMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evidence-Based Psychological Assessment and Clinical Decision-Making

@@ -1,3 +1,13 @@
+---
+title: "PHYS-D20 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D20-quantum-mechanics/audit/PHYS-D20_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor pass:** post-installment independent review"
+scope: "27 installments (Inst-01–Inst-27), ~80,400 words, Parts 1–15 + 9 supplements."
+method: "Full read of TOC/plan, spot re-computation of every worked example, citation-key verification against plan/BIBLIOGRAPHY.md, coverage mapping against TOC_AND_ALLOCATION.md."
+---
 # PHYS-D20 — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor pass:** post-installment independent review

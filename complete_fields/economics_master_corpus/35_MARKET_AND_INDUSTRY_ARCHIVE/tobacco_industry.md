@@ -1,3 +1,11 @@
+---
+title: Tobacco Industry
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/tobacco_industry.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the global tobacco industry — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Tobacco Industry
 
 **Purpose:** Sector reference for the global tobacco industry — structure, key firms, economic drivers, regulation, trends, and data sources.

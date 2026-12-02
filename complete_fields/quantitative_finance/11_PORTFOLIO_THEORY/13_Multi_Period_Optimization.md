@@ -1,3 +1,10 @@
+---
+title: "13 — Multi-Period Portfolio Optimization and Dynamic Programming"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/13_Multi_Period_Optimization.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13 — Multi-Period Portfolio Optimization and Dynamic Programming
 
 ## 13.1 From Static to Dynamic

@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 15 — MODERN AND QUANTUM OPTICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/installments/PHYS-D15-Inst-11.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D15
+department: "III — Electromagnetism and Optics"
+domain_number: 15
+domain_title: Modern and Quantum Optics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~3,000 (this installment; wc -w, 2026-11-24)"
+completion_status: "INSTALLMENTS COMPLETE — see audit status"
+academic_level: "Postgraduate / research monograph; synthesis and bibliography"
+prerequisite_knowledge: "Parts 1–13 of this treatise"
+related_domains: "PHYS-D03, PHYS-D11, PHYS-D14, PHYS-D18, PHYS-D20, PHYS-D21, PHYS-D24, PHYS-D25, PHYS-D27, PHYS-D35, PHYS-D40, PHYS-D44, PHYS-D49"
+mathematical_requirements: "None new — synthesis draws on Parts 4–12"
+experimental_requirements: None assumed
+primary_sources: "All bibliography keys [D15-B01]–[D15-B95] (plan/BIBLIOGRAPHY.md)"
+secondary_sources: "All bibliography keys [D15-B01]–[D15-B95] (plan/BIBLIOGRAPHY.md)"
+known_limitations: "Bibliography contains entries flagged [verify] pending Stage-2 check; Part 15 is the formal bibliography — Part 13 §13.11 landmark publications table is the quick-reference version"
+next_installment: "None — installments complete; audit pending"
+---
 # PHYSICS DOMAIN 15 — MODERN AND QUANTUM OPTICS
 
 ```

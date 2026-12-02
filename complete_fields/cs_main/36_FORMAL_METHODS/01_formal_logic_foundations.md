@@ -13,6 +13,10 @@ sources: ["Enderton â€” A Mathematical Introduction to Logic", "Clarke et al. â€
 evidence_class: mathematically_proven
 related: [fm-003, fm-006]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/01_formal_logic_foundations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Formal Logic for Computing

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Kurose & Ross, Computer Networking: A Top-Down Approach", "RFC 6349, Framework for IP Performance Assessment", "RFC 2544, Benchmarking Methodology for LAN Interconnection Equipment", "Google SRE Book, 'Service Level Objectives' chapter"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/19_performance_engineering.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Network Performance Engineering

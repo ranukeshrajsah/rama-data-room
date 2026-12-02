@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/salt_marshes_and_coastal_wetlands.md
 ---
 
 Salt marshes are coastal wetlands that are flooded and drained by tides, supporting vegetation adapted to saline conditions. They occur along temperate and subtropical coasts and are among the most productive ecosystems on Earth. Salt marshes provide critical habitat for fish, crustaceans, birds, and mammals, and they play important roles in coastal protection, nutrient cycling, and carbon sequestration. This document describes salt marsh ecology, their animal communities, and their importance.

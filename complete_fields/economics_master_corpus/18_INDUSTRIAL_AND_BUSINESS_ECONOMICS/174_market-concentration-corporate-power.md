@@ -5,6 +5,10 @@ department: Industrial and Business Economics
 status: DRAFT COMPLETE
 agent: economics-corpus-worker-labor17-18
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/18_INDUSTRIAL_AND_BUSINESS_ECONOMICS/174_market-concentration-corporate-power.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 174 — Market Concentration and Corporate Power

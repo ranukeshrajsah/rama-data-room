@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/ISR.md
 ---
 
 **Induced systemic resistance (ISR)** is a broad-spectrum, long-lasting defense response in plants triggered by beneficial microbes (e.g., rhizobacteria, mycorrhizal fungi) — it provides protection against a wide range of pathogens. ISR is mediated by jasmonic acid and ethylene.

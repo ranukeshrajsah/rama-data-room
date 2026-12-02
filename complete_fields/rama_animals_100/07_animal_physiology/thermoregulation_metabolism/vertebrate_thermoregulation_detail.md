@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/thermoregulation_metabolism/vertebrate_thermoregulation_detail.md
 ---
 
 **Vertebrate thermoregulation** is the ability to maintain body temperature within a narrow range despite environmental fluctuations. Endotherms (birds, mammals) generate internal heat; ectotherms (fish, amphibians, reptiles) rely on environmental heat. This document covers thermoregulatory mechanisms — heat production, heat loss, insulation, behavioral strategies — across vertebrate groups.

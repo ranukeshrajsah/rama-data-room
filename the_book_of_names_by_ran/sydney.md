@@ -618,6 +618,10 @@ source_note: >
   should be refreshed from ABS sources on revision. This is the parent
   topic record for Sydney; sub-topics (harbour, beaches, economy, transport,
   Aboriginal Sydney, governance) should become independent records.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/sydney.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Sydney
 

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p1-3
 keywords: [random variable, CDF, PMF, PDF, quantile function, transformation of random variables, order statistics, random vector, joint distribution, marginal distribution, conditional distribution]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/02_PROBABILITY_THEORY/CH007_RANDOM_VARIABLES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Random Variables
 

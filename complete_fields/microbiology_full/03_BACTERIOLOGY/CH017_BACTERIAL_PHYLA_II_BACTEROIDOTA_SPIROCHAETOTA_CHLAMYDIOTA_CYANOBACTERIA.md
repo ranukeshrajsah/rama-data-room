@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [Bacteroidota, Bacteroidetes, Spirochaetes, Chlamydia, Cyanobacteria, Planctomycetes, Mycoplasma, Mollicutes, Verrucomicrobia, Deinococcus, cell wall, LPS, atypical bacteria]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH017_BACTERIAL_PHYLA_II_BACTEROIDOTA_SPIROCHAETOTA_CHLAMYDIOTA_CYANOBACTERIA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Phyla II — Bacteroidota, Spirochaetota, Chlamydiota, Cyanobacteria, Planctomycetota, and Cell-Wall-Deficient Lineages

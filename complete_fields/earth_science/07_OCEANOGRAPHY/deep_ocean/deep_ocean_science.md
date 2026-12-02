@@ -8,6 +8,10 @@ word_count: ~6200
 status: first_pass
 status_note: Comprehensive treatise on deep-ocean science; no fabricated citations; open questions flagged.
 evidence_notes: Values drawn from standard oceanographic literature (WOCE/CLIVAR hydrographic syntheses, GO-SHIP procedures, deep-ocean submersible records, IUCN/ISA deep-sea mining assessments). Numerical figures are order-of-magnitude accurate but should be cross-checked against primary sources before formal publication.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/07_OCEANOGRAPHY/deep_ocean/deep_ocean_science.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Deep-Ocean Science

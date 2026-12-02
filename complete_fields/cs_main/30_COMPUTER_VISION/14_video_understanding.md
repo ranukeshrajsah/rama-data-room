@@ -14,6 +14,10 @@ sources: [Simonyan & Zisserman 2014 two-stream, Carreira & Zisserman 2017 I3D, A
 evidence_class: widely_accepted_practice
 related: [cv-07, cv-12, cv-15]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/14_video_understanding.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Video Understanding: Action Recognition, Temporal Reasoning, and Video-Language Models

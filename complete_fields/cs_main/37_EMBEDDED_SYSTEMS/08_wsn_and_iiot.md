@@ -18,6 +18,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["emb-007", "emb-006", "emb-009", "emb-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/37_EMBEDDED_SYSTEMS/08_wsn_and_iiot.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Wireless Sensor Networks and Industrial IoT

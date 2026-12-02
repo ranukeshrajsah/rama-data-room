@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Wiltschko & Wiltschko 2019; Mouritsen 2018; Solov'yov et al. 2017; Hore & Mouritsen 2016
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/magnetoreception_deep.md
+document_type: document
 ---
 
 Magnetoreception is the ability to detect Earth's magnetic field — used by animals for navigation, orientation, and migration. Many animals — birds, turtles, fish, insects, mammals — can sense magnetic fields, though the mechanisms remain incompletely understood. This document examines magnetoreception in depth.

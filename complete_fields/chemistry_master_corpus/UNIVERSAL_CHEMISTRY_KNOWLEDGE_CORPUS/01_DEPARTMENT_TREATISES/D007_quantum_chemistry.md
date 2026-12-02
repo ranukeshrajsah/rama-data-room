@@ -1,3 +1,10 @@
+---
+title: "D007 — Quantum Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D007_quantum_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D007 — Quantum Chemistry
 - Domain ID: D007
 - Department: II — Atomic, Molecular and Quantum Chemistry

@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Marshall 1971; Widder 2010; Herring et al. 2002; Collins et al. 2013
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/deep_sea_sensory_world.md
+document_type: document
 ---
 
 The deep sea is the largest habitat on Earth — and one of the most extreme sensory environments. Below ~1000 m there is no sunlight; pressure reaches hundreds of atmospheres; temperature hovers near freezing; food is scarce and unpredictable. Animals living there have evolved sensory systems adapted to darkness, pressure, and chemical cues. This document explores how deep-sea animals sense their world.

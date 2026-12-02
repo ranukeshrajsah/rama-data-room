@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-07.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.6
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "3,789 (this installment, wc -w; cumulative ~33,016)"
+completion_status: "IN PROGRESS — Installment 7 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01; Part 4 toolkit; Parts 5–6 §§6.1–6.3 (Inst-04–06)"
+primary_subjects: "Routhian reduction, constrained dynamics framework, geometric mechanics, integrable systems framework, model hierarchy, canonical integrable systems (oscillator, Kepler, rigid body)"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D27, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D49"
+mathematical_requirements: "Lie groups (SO(3), SE(3)), Euler angles, effective potentials, action–angle variables, perturbation awareness"
+experimental_requirements: None assumed
+primary_sources: "Routh (1860–77); Dirac (1950); Liouville (1849/1855); Lagrange (1788); Hamilton (1833–35); Jacobi (1866)"
+known_limitations: "Installments 8+ pending; Part 7 §§7.2–7.5 pending; Parts 8–15 incomplete"
+next_installment: "PHYS-D02-Inst-08.md (Part 7 §§7.2–7.5 complete)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

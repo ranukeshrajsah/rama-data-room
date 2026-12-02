@@ -1,3 +1,10 @@
+---
+title: Mahavira
+corpus_id: figures
+corpus_path: figures/mahavira.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       MAHAVIRA, c. 599–527 BCE
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

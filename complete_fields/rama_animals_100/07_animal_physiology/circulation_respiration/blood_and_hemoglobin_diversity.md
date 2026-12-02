@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/blood_and_hemoglobin_diversity.md
 ---
 
 **Blood** is the animal's transport medium — a fluid tissue that carries respiratory gases, nutrients, wastes, hormones, immune cells, and heat throughout the body. The composition and properties of blood vary enormously across animals, reflecting different solutions to the same problem: how to move materials efficiently through a body. The most remarkable variation is in **oxygen carriers** — the molecules that bind and transport oxygen — which have evolved at least four independent times using different metals and proteins. This document covers blood composition, oxygen-carrier diversity, and the functional significance of blood variation across animals.

@@ -6,6 +6,9 @@ date: 2026-11-24
 authoring_agent: AG-W3J
 status: proposal
 language: en
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/23_KNOWLEDGE_GRAPH/graph_expansion/graph_expansion_plan.md
+last_reviewed: 2026-11-24
 ---
 
 # Earth Sciences Knowledge Graph — Expansion Plan

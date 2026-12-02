@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cryptomeria.md
 ---
 
 *Cryptomeria* D.Don is a genus of coniferous trees in the family Cupressaceae, containing a single species (*C. japonica*) distributed in Japan and China. Japanese cedars are large, fast-growing trees that are important components of Japanese forests and are widely cultivated worldwide.

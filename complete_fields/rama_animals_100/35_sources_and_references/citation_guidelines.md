@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/35_sources_and_references/citation_guidelines.md
 ---
 
 # Citation Guidelines and Reference Management for the Corpus

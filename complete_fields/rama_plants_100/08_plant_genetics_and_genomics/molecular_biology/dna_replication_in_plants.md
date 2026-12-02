@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/molecular_biology/dna_replication_in_plants.md
 ---
 
 DNA replication in plants follows the same fundamental mechanism as in other eukaryotes — semiconservative copying of the double helix by a replisome complex — but is embedded in plant-specific contexts: large repetitive genomes, multiple genome copies per cell (polyploidy, endoreduplication), three distinct genome compartments (nucleus, plastids, mitochondria), and regulation tied to the cell cycle and developmental programs. Replication occurs during S phase of the cell cycle and during **endoreduplication**, a plant-prominent process where DNA replicates without mitosis, producing polyploid cells common in endosperm, roots, and trichomes (Buchanan et al., *Biochemistry and Molecular Biology of Plants*).

@@ -1,3 +1,11 @@
+---
+title: 05 robin lane fox alexander the great
+corpus_id: main
+corpus_path: main/07_biographies_and_memoirs/05_robin_lane_fox_alexander_the_great.md
+document_type: document
+last_reviewed: 2026-11-30
+alexander_the_great: THE CONQUESTS OF PERSIA
+---
 ================================================================================
 ALEXANDER THE GREAT: THE CONQUESTS OF PERSIA
 Alexander the Great: The Pretext for Revolution by Robin Lane Fox

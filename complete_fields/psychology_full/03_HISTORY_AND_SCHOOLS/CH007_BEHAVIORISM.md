@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-007
 keywords: [behaviorism, john-watson, b-f-skinner, operant-conditioning, classical-conditioning, radical-behaviorism, methodological-behaviorism, learning-theory]
 evidence_labels: [ESTABLISHED, HISTORICAL, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH007_BEHAVIORISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behaviorism

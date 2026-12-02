@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/animal_cognition_and_intelligence.md
 ---
 
 Animal cognition — the mental processes by which animals perceive, learn, remember, and solve problems — has been a central topic in animal behavior and evolution for decades. The study of animal intelligence raises profound questions about the evolution of mind and the nature of consciousness. This document reviews the major findings of animal cognition research, the evolution of cognitive abilities, and the evidence for sentience in different animal groups.

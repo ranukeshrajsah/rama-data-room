@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/floristic_provinces_and_districts.md
 ---
 
 **Floristic provinces and districts** are hierarchically nested units used to subdivide the Earth's flora on the basis of shared species composition, endemism, and evolutionary history. The concept — developed by Engler, Drude, and later refined by Good, Takhtajan, and Thorne — partitions the world into **floristic kingdoms** (the largest units), **regions or subkingdoms**, **provinces**, and smaller **districts**. It provides the scaffolding on which regional floras, evolutionary histories, and conservation priorities are organized.

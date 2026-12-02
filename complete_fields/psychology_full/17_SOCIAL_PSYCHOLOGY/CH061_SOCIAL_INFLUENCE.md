@@ -1,13 +1,17 @@
 ---
+title: "Social Influence: Conformity, Compliance, and Obedience"
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/17_SOCIAL_PSYCHOLOGY/CH061_SOCIAL_INFLUENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: PSY-17-061
-title: Social Influence: Conformity, Compliance, and Obedience
 version: 0.1
 status: DRAFT
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: psych-agent-061
-keywords: [social-influence, conformity, compliance, obedience, asch, milgram, social-psychology, group-pressure]
-evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+keywords: "[social-influence, conformity, compliance, obedience, asch, milgram, social-psychology, group-pressure]"
+evidence_labels: "[ESTABLISHED, CONTESTED, EMERGING]"
 ---
 
 # Social Influence: Conformity, Compliance, and Obedience

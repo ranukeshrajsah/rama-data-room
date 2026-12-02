@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/sulfur_metabolism.md
 ---
 
 **Sulfur metabolism** encompasses the uptake, assimilation, and utilization of sulfur in plants — an essential element required for protein synthesis (cysteine, methionine), cofactor production (iron-sulfur clusters, lipoic acid), and defense compounds (glucosinolates, thiols). Plants obtain sulfur primarily as sulfate (SO₄²⁻) from soil; it must be reduced and assimilated into organic forms before it can be used in biosynthesis.

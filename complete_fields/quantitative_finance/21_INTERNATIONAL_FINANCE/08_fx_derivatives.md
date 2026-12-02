@@ -1,3 +1,10 @@
+---
+title: "21.08 — Currency Swaps, Forwards, and the Cross-Currency Basis"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/08_fx_derivatives.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.08 — Currency Swaps, Forwards, and the Cross-Currency Basis
 
 ## 1. FX Derivatives: The Infrastructure of International Finance

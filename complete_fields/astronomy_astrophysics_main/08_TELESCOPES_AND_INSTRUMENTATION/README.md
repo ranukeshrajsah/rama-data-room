@@ -1,3 +1,10 @@
+---
+title: "Department 08 — Telescopes & Instrumentation"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/08_TELESCOPES_AND_INSTRUMENTATION/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 08 — Telescopes & Instrumentation
 
 Treatises covering the design, physics, and engineering of astronomical

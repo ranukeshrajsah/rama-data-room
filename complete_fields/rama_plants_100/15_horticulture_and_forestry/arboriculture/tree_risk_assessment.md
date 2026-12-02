@@ -10,6 +10,7 @@ geographic_scope: global — managed tree populations
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/arboriculture/tree_risk_assessment.md
 ---
 
 **Tree risk assessment** is the systematic evaluation of the likelihood that a tree or its parts will fail and the potential consequences of that failure — including injury to people, damage to property, or disruption of services. It is a critical component of urban and landscape tree management, helping prioritize maintenance, mitigation, and removal decisions. Risk assessment is not about eliminating all risk (which is impossible) but about managing risk to acceptable levels.

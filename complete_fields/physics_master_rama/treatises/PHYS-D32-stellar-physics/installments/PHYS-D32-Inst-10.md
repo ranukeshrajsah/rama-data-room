@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 32 — STELLAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/installments/PHYS-D32-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D32
+department: "VII — Astrophysics and Cosmology"
+domain_number: 32
+domain_title: Stellar Physics
+version: 1.9
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "84,000"
+actual_word_count: "~8,500 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 10 (of 10 planned); Parts 1–15 draft-complete"
+academic_level: Postgraduate / research monograph
+prerequisite_knowledge: "Parts 1–10 (Installments 1–9)"
+primary_subjects: "comparative analysis vs neighboring domains, open problems synthesis, reference & technical archive, critical scientific synthesis, annotated bibliography"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D06, PHYS-D07, PHYS-D08, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D23, PHYS-D31, PHYS-D33, PHYS-D34, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D48, PHYS-D49"
+primary_sources: "As previous installments; keys per plan/BIBLIOGRAPHY.md (B01–B546)"
+secondary_sources: "Kippenhahn, Weigert & Weiss [D32-B01]; Hansen, Kawaler & Trimble [D32-B02]; Salaris & Cassisi [D32-B14]; Aerts et al. [D32-B09]; Hubeny & Mihalas [D32-B11]"
+known_limitations: "Independent audit pending (per S4)"
+next_installment: "none — audit pass next"
+---
 # PHYSICS DOMAIN 32 — STELLAR PHYSICS
 
 ```

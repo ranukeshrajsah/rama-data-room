@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [contingency table, chi-square test, odds ratio, log-linear model, association, exact test, sparse table, survey-weighted]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/14_CATEGORICAL_COUNT_DATA/CH053_CONTINGENCY_TABLES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Contingency Tables, Categorical Association, and Log-Linear Models
 

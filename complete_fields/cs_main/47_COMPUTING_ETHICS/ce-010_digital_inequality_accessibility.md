@@ -13,6 +13,10 @@ sources: ["Van Dijk, 'The Deepening Divide' (2005)", "ITU ICT Facts and Figures"
 evidence_class: empirically_measured
 related: [ce-001, ce-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-010_digital_inequality_accessibility.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Digital Inequality, Accessibility, and the Digital Divide

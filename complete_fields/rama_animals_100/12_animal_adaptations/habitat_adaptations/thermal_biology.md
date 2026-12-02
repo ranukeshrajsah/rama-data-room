@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Angilletta 2009; Huey & Kingsolver 2011; Seebacher et al. 2015; Sunday et al. 2014
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/thermal_biology.md
+document_type: document
 ---
 
 Thermal biology examines how animals respond to temperature — thermoregulation, thermal tolerance, thermal preferences, and the effects of temperature on physiology and ecology. Temperature affects virtually every aspect of animal biology — metabolism, development, behaviour, reproduction, and survival. This document examines thermal biology in depth.

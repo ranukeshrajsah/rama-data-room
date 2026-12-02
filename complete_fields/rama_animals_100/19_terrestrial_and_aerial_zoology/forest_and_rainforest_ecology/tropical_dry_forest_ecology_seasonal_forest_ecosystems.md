@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_dry_forest_ecology_seasonal_forest_ecosystems.md
 ---
 
 Tropical dry forests—forests in tropical regions with a pronounced dry season—are among the most biodiverse and threatened forest ecosystems on Earth. They are characterized by deciduous trees that shed their leaves during the dry season and support diverse communities of plants and animals. This document describes tropical dry forest ecology, its animal communities, and its conservation challenges.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-162
 keywords: [virtual-reality, augmented-reality, presence, immersion, cybersickness, vr-therapy, spatial-computing]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH162_VIRTUAL_REALITY_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Virtual and Augmented Reality Psychology

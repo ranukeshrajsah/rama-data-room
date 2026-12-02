@@ -14,6 +14,10 @@ sources: [Siciliano & Khatib Handbook of Robotics, Spong Robot Modeling and Cont
 evidence_class: mathematically_proven
 related: [rob-02, rob-04, rob-05]
 status: IN PROGRESS
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/03_dynamics_control.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Robot Dynamics and Control Theory

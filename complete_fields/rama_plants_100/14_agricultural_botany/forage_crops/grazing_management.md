@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/forage_crops/grazing_management.md
 ---
 
 **Grazing management** is the practice of controlling livestock grazing to optimize forage production, animal performance, and ecosystem health. **Rangeland ecology** is the study of the interactions between plants, animals, soil, and climate in grazed ecosystems.

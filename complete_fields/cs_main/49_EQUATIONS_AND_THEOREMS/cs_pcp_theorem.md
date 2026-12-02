@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [PCP theorem, NP, proof verification, hardness of approximation]
 sources: [Arora-Safra 1998, Arora-Barak "Computational Complexity"]
 related: [eq-cook-levin, eq-hierarchy-theorems]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_pcp_theorem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # PCP Theorem

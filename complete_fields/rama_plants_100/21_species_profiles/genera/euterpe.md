@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/euterpe.md
 ---
 
 *Euterpe* Mart. is a genus of palms in the family Arecaceae, comprising roughly 8–10 species of slender, clustering palms native to the Neotropics. The genus is best known for *Euterpe oleracea* — the açaí palm — whose fruit underpins a major agricultural and export industry in the Brazilian Amazon.

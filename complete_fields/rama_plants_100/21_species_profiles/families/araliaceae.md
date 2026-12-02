@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/araliaceae.md
 ---
 
 **Araliaceae** (the ginseng family; including former Apiaceae) is a moderate-size cosmopolitan family with roughly **1,400–1,700 species** in ~45–50 genera (POWO estimates). Members are predominantly woody plants (trees, shrubs, lianas) and some herbs characterized by **alternate or whorled leaves** (often compound), **small, inconspicuous flowers** arranged in **umbels or panicles**, and **berries** or **drupes** as fruits. The family includes many important ornamental plants, medicinal plants, and timber species.

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gloss
 keywords: [acronyms, notation, symbols, conventions, evolutionary biology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/25_GLOSSARY_AND_TERMINOLOGY/ACRONYMS_ABBREVIATIONS_AND_NOTATION.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Acronyms, Abbreviations, and Notation in Evolutionary Biology

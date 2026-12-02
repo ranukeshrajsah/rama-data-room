@@ -1,3 +1,11 @@
+---
+title: "05 — Streaming Data Architectures"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/05_STREAMING_DATA_ARCHITECTURES.md
+document_type: document
+last_reviewed: 2026-11-30
+in_finance: "Kafka for market data distribution, order events, audit logs, microservice communication."
+---
 # 05 — Streaming Data Architectures
 
 ## 5.1 Streaming fundamentals

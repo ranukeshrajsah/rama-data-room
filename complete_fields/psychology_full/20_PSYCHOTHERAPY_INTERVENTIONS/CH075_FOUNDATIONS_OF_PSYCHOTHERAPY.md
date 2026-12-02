@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-075
 keywords: [psychotherapy, therapeutic-alliance, common-factors, treatment-efficacy, ethical-practice]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH075_FOUNDATIONS_OF_PSYCHOTHERAPY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Foundations of Psychotherapy

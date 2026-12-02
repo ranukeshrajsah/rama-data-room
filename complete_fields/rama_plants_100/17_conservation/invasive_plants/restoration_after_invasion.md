@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/invasive_plants/restoration_after_invasion.md
 ---
 
 Removing invasive plants is only the first step. **Restoration** — reestablishing native vegetation and ecosystem function — is essential to prevent reinvasion and recover biodiversity. Without restoration, disturbed sites are often recolonized by invasives or other weedy species, and native communities may not recover for decades.

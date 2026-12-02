@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-humanb
 keywords: [human population genetics, African origins, out-of-Africa, ancient DNA, archaic admixture, Neanderthal introgression, Denisovan, high-altitude adaptation, lactase persistence, skin pigmentation, disease resistance, HLA, recent human evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/14_HUMAN_EVOLUTION/61_human_population_genetics_and_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Human Population Genetics and Evolution

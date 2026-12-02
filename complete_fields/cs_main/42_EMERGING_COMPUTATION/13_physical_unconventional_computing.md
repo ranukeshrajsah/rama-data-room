@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["em-002", "em-003", "em-004", "em-007"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/42_EMERGING_COMPUTATION/13_physical_unconventional_computing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Physical and Unconventional Computing Paradigms

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-204
 keywords: [political-polarization, civic-psychology, ideology, trust, misinformation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH204_POLITICAL_POLARIZATION_CIVIC_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Political Polarization and Civic Psychology

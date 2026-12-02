@@ -1,3 +1,10 @@
+---
+title: "23.5 Consensus Protocols: Proof-of-Work, Proof-of-Stake, BFT, and DPoS"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/05_CONSENSUS_PROTOCOLS_POW_POS_BFT_DPOS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.5 Consensus Protocols: Proof-of-Work, Proof-of-Stake, BFT, and DPoS
 
 ## 1. Introduction and Notation

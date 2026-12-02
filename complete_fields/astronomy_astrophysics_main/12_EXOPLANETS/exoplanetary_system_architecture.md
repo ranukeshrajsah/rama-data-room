@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [exoplanet systems, orbital architecture, multi-planet systems, resonant chains, system stability, dynamical packing]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/exoplanetary_system_architecture.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Exoplanetary System Architecture — Orbital Configurations, Multiplicity, and Dynamical Structure

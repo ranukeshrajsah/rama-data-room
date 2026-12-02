@@ -3,6 +3,10 @@ title: "Protocol: X-Ray Diffraction (XRD) Analysis"
 authoring_agent: AG-W2D
 date: 2026-11-24
 method: x_ray_diffraction
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/04_x_ray_diffraction.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Protocol: X-Ray Diffraction (XRD) Analysis

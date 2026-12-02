@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bradbury & Vehrencamp 2012; Endler 1992; Ydenberg & Zeh 2017; Bradbury et al. 2015
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/animal_communication.md
+document_type: document
 ---
 
 Animal communication is the transfer of information between individuals through signals — chemical, auditory, visual, tactile, or electrical. Signals convey information about species identity, sex, reproductive state, territory, alarm, food, or other ecologically relevant information. This document covers the diversity of communication systems, their mechanisms, and their evolutionary dynamics.

@@ -1,4 +1,4 @@
-\---
+---
 id: "14-03"
 title: "Sequential Circuits and Flip-Flops: Latches, Registers, and Counters"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "mathematically_proven"
 related: ["14-02", "14-04", "14-05"]
 status: "IN PROGRESS"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/03_sequential_circuits_and_flip_flops.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Sequential Circuits and Flip-Flops
 

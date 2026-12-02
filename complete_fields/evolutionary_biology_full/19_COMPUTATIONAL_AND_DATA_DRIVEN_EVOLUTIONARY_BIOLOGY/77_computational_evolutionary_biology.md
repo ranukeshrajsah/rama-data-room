@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-compphil
 keywords: [simulation, forward simulators, coalescent, individual-based models, agent-based models, phylogenetics, molecular evolution, inference, HPC, reproducibility]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/19_COMPUTATIONAL_AND_DATA_DRIVEN_EVOLUTIONARY_BIOLOGY/77_computational_evolutionary_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Computational Evolutionary Biology

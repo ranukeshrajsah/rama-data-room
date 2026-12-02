@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 37 — GEOPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/installments/PHYS-D37-Inst-17.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D37
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 37
+domain_title: Geophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000 (treatise total; per TOC_AND_ALLOCATION.md)"
+actual_word_count: "~2,700 (this installment; wc -w 2026-11-24)"
+completion_status: "COMPLETE — Installment 17; ALL PARTS COMPLETE (Parts 13–15 finish the corpus)"
+academic_level: "Postgraduate / research monograph; reference and synthesis level"
+prerequisite_knowledge: "Parts 1–12 (full corpus); research-level geophysics"
+primary_subjects: "Reference archive (glossary, equation/symbol/constant indices, tables, timeline, scientists, missions, cross-domain map, recommended texts), critical synthesis, bibliography and source archive"
+related_domains: "PHYS-D08, D09, D10, D11, D14, D16, D17, D35, D36, D39, D42, D44, D48"
+mathematical_requirements: "none (reference material)"
+experimental_requirements: none
+primary_sources: "All B-bibliography keys cited across Inst-01..16; institutional resources (IRIS DMC, INTERMAGNET, IERS, CTBTO IMS, GRACE Tellus, NOAA, WMO, GEM, USGS)"
+secondary_sources: "plan/BIBLIOGRAPHY.md (148 staged entries); standards/AUDIT_PROMPT.md; standards/STANDARDS_ADDENDUM.md"
+known_limitations: "entries B07, B13, B32, B33, B35 remain \"(verify)\"-flagged; audit phase pending (AUDIT_PROMPT.md); planetary-seismology bibliography gap remains flagged"
+next_step: "AUDIT PHASE — run standards/AUDIT_PROMPT.md against full corpus; write audit/PHYS-D37_AUDIT.md; apply corrections as dated errata; write audit/PHYS-D37_REAUDIT.md; set status complete_audited"
+---
 # PHYSICS DOMAIN 37 — GEOPHYSICS
 
 ```

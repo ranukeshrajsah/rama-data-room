@@ -1,3 +1,26 @@
+---
+title: "PHYSICS DOMAIN 43 — APPLIED PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/installments/PHYS-D43-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D43
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 43
+domain_title: Applied Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,879 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 4 (of 12 planned; see continuity record)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Undergraduate mechanics, thermodynamics, and materials science at statement level (D01, D06, D26–D28); vector and ODE fluency; statistics awareness"
+related_domains: "PHYS-D01–D05, D06, D08–D11, D13, D26–D30, D36–D42, D44, D45"
+mathematical_requirements: "ODEs/PDEs at usage level; vector/matrix algebra; Fourier analysis; probability and statistics; dimensional analysis; FEA usage-level literacy (theory → PHYS-D42)"
+experimental_requirements: "Testing practice at engineering level (fatigue rigs, material characterization, NDE); foundational experiment → PHYS-D41"
+---
 # PHYSICS DOMAIN 43 — APPLIED PHYSICS
 
 ```

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Vegetable Diseases; Dixon 2009
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cabbage_clubroot.md
 ---
 
 **Cabbage clubroot** is a soil-borne disease of cabbage (*Brassica oleracea*) and other crucifers caused by the plasmodiophorid *Plasmodiophora brassicae*. It is one of the most important diseases of crucifers, causing severe yield losses and making fields unsuitable for crucifer production for many years. The disease is characterized by swollen, distorted roots (clubs) that impair water and nutrient uptake. The pathogen is not a fungus or oomycete but a **plasmodiophorid** — a unique group of obligate intracellular parasites.

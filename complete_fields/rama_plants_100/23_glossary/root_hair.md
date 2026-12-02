@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/root_hair.md
 ---
 
 **Root hairs** are tubular extensions of epidermal cells (trichoblasts) that greatly increase the surface area of roots for water and nutrient absorption. They are short-lived, typically surviving only a few days, and are concentrated in the **zone of maturation** behind the root tip.

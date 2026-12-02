@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/bordered_pit.md
 ---
 
 A **bordered pit** is a pit in a xylem cell wall where the cell wall is thickened around the pit opening, forming a border or rim. Bordered pits are the most common type in tracheids and allow lateral water movement between adjacent cells while maintaining cell wall strength.

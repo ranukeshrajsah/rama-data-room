@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_interactions/seed_dispersal_ecology.md
 ---
 
 **Seed dispersal** is the movement of seeds away from the parent plant, a critical process for plant reproduction, gene flow, and colonization. Dispersal determines where seeds land, whether they reach suitable sites, and how far they move between populations. Seeds are dispersed by wind, water, animals, and explosive mechanisms, each with distinct ecological consequences (see `seed_development.md`, `plant_herbivore_interactions.md`, `plant_population_dynamics.md`).

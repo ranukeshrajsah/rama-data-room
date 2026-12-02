@@ -1,3 +1,13 @@
+---
+title: "PHYS-D36 PLASMA PHYSICS — FINAL RE-AUDIT OF ERRATA-02"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/audit/PHYS-D36_REAUDIT2.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Re-auditor:** independent pass per `standards/AUDIT_PROMPT.md` (post-errata verification, second round)"
+scope: "`installments/PHYS-D36-ERRATA-02.md` (E-02-1, E-02-2) dispositioned against `audit/PHYS-D36_REAUDIT.md`'s residual MAJOR finding; independent re-derivation of the Appleton–Hartree quartic and its limiting cases; numerical verification against the full Stix cold-plasma ε-tensor at θ ∈ {0, π/4, π/2}; spot re-verification of ERRATA-01 items E-1, E-2, E-4; confirmation of the E-5j location correction."
+method: "independent numerical re-derivation; full 3×3 cold-plasma dielectric tensor det[x(I − n̂n̂) − ε] = 0 (Stix ε-tensor, propagation angle θ) used as ground truth."
+---
 # PHYS-D36 PLASMA PHYSICS — FINAL RE-AUDIT OF ERRATA-02
 
 **Re-audit date:** 2026-11-24 · **Re-auditor:** independent pass per `standards/AUDIT_PROMPT.md` (post-errata verification, second round)

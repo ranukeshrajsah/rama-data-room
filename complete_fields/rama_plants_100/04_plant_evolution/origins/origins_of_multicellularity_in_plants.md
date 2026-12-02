@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/origins/origins_of_multicellularity_in_plants.md
 ---
 
 **Multicellularity** is the evolution of individuals composed of many cells that differ in form and function. In green plants and their algal relatives, multicellular lineages arose independently at least three times — in the prasinophyte-related green algae, in the volvocine algae (the "evolution of multicellularity" model), and among land plants — making the history a set of parallel experiments in solving the same engineering problem. This document traces how simple colonial aggregation became the complex developmental architectures of land plants.

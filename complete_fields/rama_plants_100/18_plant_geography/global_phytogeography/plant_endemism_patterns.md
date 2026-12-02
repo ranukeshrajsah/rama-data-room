@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/plant_endemism_patterns.md
 ---
 
 **Endemism** is the restriction of a taxon to a particular geographic area. In phytogeography, endemic species and genera are the signature of long isolation, in-situ diversification, and irreplaceable evolutionary heritage. Endemism is the basis of most biodiversity hotspots and is disproportionately concentrated in mountains, islands, and ancient refugia.

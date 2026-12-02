@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/infectious_diseases/equine_health_and_disease_overview.md
 ---
 
 Horses are susceptible to a wide range of infectious and noninfectious diseases. Equine health is important for horse welfare, performance, and the horse industry. This document provides an overview of major equine diseases at an educational level.

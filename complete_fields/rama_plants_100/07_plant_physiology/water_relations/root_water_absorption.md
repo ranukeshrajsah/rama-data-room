@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/water_relations/root_water_absorption.md
 ---
 
 Root water absorption is the entry of soil water into the plant through the root system, driven by a water-potential gradient between soil solution and root xylem and regulated at the level of the endodermis and individual root cells. Understanding it requires following water through the concentric tissue layers of the root — epidermis, cortex, endodermis, and stele — each of which poses a different hydraulic and selective barrier.

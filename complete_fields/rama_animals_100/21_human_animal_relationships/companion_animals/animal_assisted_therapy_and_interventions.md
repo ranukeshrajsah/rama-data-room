@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/companion_animals/animal_assisted_therapy_and_interventions.md
 ---
 
 Animal-assisted therapy (AAT) and animal-assisted interventions (AAI) use animals to improve human physical, psychological, and social well-being. This document covers the types, mechanisms, evidence, and ethical considerations of animal-assisted interventions.

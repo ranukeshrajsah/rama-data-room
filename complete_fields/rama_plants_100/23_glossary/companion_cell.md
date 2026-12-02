@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/companion_cell.md
 ---
 
 **Companion cells** are nucleated cells adjacent to sieve tube elements in phloem — they provide metabolic support, load and unload sugars, and maintain sieve tube function. They are connected to sieve elements by plasmodesmata and are essential for phloem function in angiosperms.

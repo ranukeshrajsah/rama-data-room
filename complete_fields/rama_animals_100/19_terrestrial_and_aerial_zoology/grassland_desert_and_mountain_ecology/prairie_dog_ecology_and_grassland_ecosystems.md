@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/prairie_dog_ecology_and_grassland_ecosystems.md
 ---
 
 Prairie dogs—social rodents that live in large colonies ("towns") in North American grasslands—are among the most important and charismatic grassland animals on Earth. They are considered keystone species because they create and maintain grassland habitats that support diverse communities of plants and animals. This document describes prairie dog ecology, their role in grassland ecosystems, and the conservation challenges they face.

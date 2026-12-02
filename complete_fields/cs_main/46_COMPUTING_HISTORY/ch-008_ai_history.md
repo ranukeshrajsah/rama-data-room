@@ -13,6 +13,10 @@ sources: ["McCorduck, 'Machines Who Think' (1979)", "Russell & Norvig, 'Artifici
 evidence_class: historically_documented
 related: [ch-007, ch-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-008_ai_history.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Artificial Intelligence: From Early Dreams to Deep Learning

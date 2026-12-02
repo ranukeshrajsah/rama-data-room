@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [isotopic abundances, isotope ratios, deuterium, 13C, 15N, 18O, fractionation, isotopologues, isotopic chemistry, nucleosynthesis]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/isotopic_abundances.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Isotopic Abundances in Astrochemistry

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [germ theory, Robert Koch, Koch's postulates, bacteriology, virology, immunology, Pasteur, vaccines, antitoxins, phages, tissue culture]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/CH005_germ_theory_and_the_rise_of_bacteriology_virology_immunology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Germ Theory, Koch's Postulates, and the Rise of Bacteriology, Virology, and Immunology

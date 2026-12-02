@@ -1,3 +1,10 @@
+---
+title: Robert koch
+corpus_id: figures
+corpus_path: figures/robert_koch.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  ROBERT KOCH, 1843–1910 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

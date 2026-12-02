@@ -1,3 +1,11 @@
+---
+title: "16. Structured Finance in Practice: Deal Case Studies, Cash Flow Walkthroughs, and Market Dynamics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/16_practice_case_studies.md
+document_type: document
+last_reviewed: 2026-11-30
+credit_enhancement: "subordination 30% (B+C+equity); OC built via excess spread (pool WAC 225bp vs. weighted tranche coupon ~140bp → ~85bp excess spread); reserve account $5mm (1%)."
+---
 # 16. Structured Finance in Practice: Deal Case Studies, Cash Flow Walkthroughs, and Market Dynamics
 
 ## 16.1 Introduction

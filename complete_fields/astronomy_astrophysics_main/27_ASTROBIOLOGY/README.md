@@ -1,3 +1,10 @@
+---
+title: "Department 27 — Astrobiology"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 27 — Astrobiology
 
 Master-corpus treatises on astrobiology — the scientific foundations

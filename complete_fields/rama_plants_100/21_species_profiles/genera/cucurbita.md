@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cucurbita.md
 ---
 
 *Cucurbita* L. is the squash/pumpkin genus of the gourd family Cucurbitaceae, containing five domesticated species that are among the oldest and most important crops of the Americas. The genus also includes wild relatives and free-living species of the Neotropics.

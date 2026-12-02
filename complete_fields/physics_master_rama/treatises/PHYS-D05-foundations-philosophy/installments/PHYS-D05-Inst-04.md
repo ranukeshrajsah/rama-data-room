@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 05 — FOUNDATIONS AND PHILOSOPHY OF PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/installments/PHYS-D05-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D05
+department: "I — Foundations of Physics"
+domain_number: 05
+domain_title: Foundations and Philosophy of Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); ~8,000 allocated to this installment (Part 3 Part B §§3.5–3.9 + Part 4 §§4.1–4.7; TOC installment table estimated ~10,000 for 3b+4)"
+actual_word_count: "FILLED AFTER MEASUREMENT (wc -w; see continuity record)"
+completion_status: "IN PROGRESS — Installment 4 of 8 planned"
+academic_level: "Postgraduate/research monograph; no formal prerequisites (Part 4 develops the minimal formal toolkit from scratch)"
+prerequisite_knowledge: "Elementary logic and set notation (developed here in Part 4); no physics prerequisites — physics content is the object of study, not a prerequisite"
+primary_subjects: "Philosophy of physics; semantics of theories; meta-science; formal foundations (logic, probability, model theory, information, simulation, dimensional analysis)"
+related_domains: "PHYS-D01, PHYS-D02, PHYS-D03, PHYS-D04, PHYS-D06, PHYS-D07, PHYS-D17, PHYS-D20, PHYS-D24, PHYS-D25, PHYS-D26, PHYS-D41, PHYS-D42, PHYS-D46, PHYS-D49, PHYS-D50, SUP-01"
+mathematical_requirements: "Part 4 supplies the formal toolkit: propositional/first-order logic, probability and Bayes's theorem, elementary set/model theory, Shannon and algorithmic information, dimensional analysis"
+experimental_requirements: "None assumed; experiments, simulations, and AI systems discussed as objects of epistemological analysis"
+---
 # PHYSICS DOMAIN 05 — FOUNDATIONS AND PHILOSOPHY OF PHYSICS
 
 ```

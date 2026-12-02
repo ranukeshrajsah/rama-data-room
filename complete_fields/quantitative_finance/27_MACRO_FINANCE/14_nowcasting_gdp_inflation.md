@@ -1,3 +1,11 @@
+---
+title: "14 — Nowcasting GDP and Inflation: Mixed-Frequency Models and Real-Time Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/14_nowcasting_gdp_inflation.md
+document_type: document
+last_reviewed: 2026-11-30
+performance: "the NY Fed nowcast uses a DFM with ~30 indicators; it has been accurate within ~0.5 pp of final GDP growth on average."
+---
 # 14 — Nowcasting GDP and Inflation: Mixed-Frequency Models and Real-Time Data
 
 ## 14.1 What Nowcasting Is

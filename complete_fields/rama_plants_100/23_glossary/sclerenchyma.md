@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/sclerenchyma.md
 ---
 
 **Sclerenchyma** is a ground tissue that provides rigid support — cells are dead at maturity with thick, lignified secondary walls. It includes **fibers** (long, slender cells) and **sclereids** (short, irregular cells). Sclerenchyma provides mechanical strength in stems, leaves, and fruits.

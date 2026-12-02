@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/seed_bank.md
 ---
 
 A **seed bank** is the reservoir of viable seeds in the soil or sediment — seeds that are dormant but capable of germinating when conditions are favorable. Seed banks buffer plant populations against bad years and allow rapid response to disturbance.

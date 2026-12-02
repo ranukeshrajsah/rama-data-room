@@ -1,3 +1,10 @@
+---
+title: "15.16 Data Leakage and Overfitting in Financial Machine Learning: Pitfalls, Detection, and Prevention"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/16_LEAKAGE_OVERFITTING_PITFALLS_FINANCIAL_ML.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.16 Data Leakage and Overfitting in Financial Machine Learning: Pitfalls, Detection, and Prevention
 
 ## 15.16.1 Overview

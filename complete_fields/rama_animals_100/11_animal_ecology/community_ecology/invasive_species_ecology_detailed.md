@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Elton 1958; Vitousek et al. 1997; Sax & Gaines 2008; Simberloff et al. 2013
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/invasive_species_ecology_detailed.md
+document_type: document
 ---
 
 Invasive species are non-native species that spread rapidly and cause ecological or economic harm. Invasive species alter community structure, food webs, ecosystem function, and biodiversity — often displacing native species. This document examines invasive species ecology and their impacts.

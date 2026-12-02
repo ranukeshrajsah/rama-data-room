@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [data types, scales of measurement, missing data, censoring, truncation, measurement error, data provenance, data quality]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/05_DESCRIPTIVE_DATA/CH017_DATA_STRUCTURES_MEASUREMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Data Structures and Measurement
 

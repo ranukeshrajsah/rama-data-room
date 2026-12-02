@@ -1,3 +1,10 @@
+---
+title: Epictetus
+corpus_id: figures
+corpus_path: figures/epictetus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         EPICTETUS
             A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

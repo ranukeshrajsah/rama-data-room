@@ -10,6 +10,7 @@ geographic_scope: global — freshwater and marine habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: Evert & Bar 2022; Lambers et al. 2014; Sculthorpe 1967
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/aquatic_plants/hydrophyte_anatomy_and_gas_exchange.md
 ---
 
 Aquatic plants (**hydrophytes**) have anatomical and physiological adaptations for gas exchange that differ fundamentally from terrestrial plants. The medium of exchange — water vs air — determines diffusion rates, and the physical constraints of buoyancy, drag, and light attenuation shape tissue organization.

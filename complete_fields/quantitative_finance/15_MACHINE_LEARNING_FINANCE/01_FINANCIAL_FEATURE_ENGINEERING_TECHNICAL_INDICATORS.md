@@ -1,3 +1,10 @@
+---
+title: "15.1 Financial Feature Engineering I: Technical Indicators and Price–Volume Features"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/01_FINANCIAL_FEATURE_ENGINEERING_TECHNICAL_INDICATORS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.1 Financial Feature Engineering I: Technical Indicators and Price–Volume Features
 
 ## 1.1.1 Overview and Scope

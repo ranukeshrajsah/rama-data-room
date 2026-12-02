@@ -13,6 +13,10 @@ sources: ["Pierce et al. — Software Foundations", "Bertot & Castéran — Inte
 evidence_class: formally_verified
 related: [fm-001, fm-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/04_theorem_proving_proof_assistants.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Theorem Proving and Proof Assistants

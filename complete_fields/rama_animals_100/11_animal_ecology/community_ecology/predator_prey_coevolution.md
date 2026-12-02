@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Vermeij 1994; Brodie & Brodie 1999; Endler 1991; Abrams 2000
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/predator_prey_coevolution.md
+document_type: document
 ---
 
 Predator-prey coevolution is the reciprocal evolutionary change between predators and prey — each driving adaptation in the other. Predators evolve better hunting; prey evolve better defences — an evolutionary arms race. This document examines predator-prey coevolution in depth.

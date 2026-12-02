@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/infectious_diseases/fungal_mycoses_in_animals.md
 ---
 
 Fungal diseases (mycoses) and fungal toxin poisoning (mycotoxicoses) affect animals worldwide. Fungi are eukaryotic organisms that include yeasts, molds, and mushrooms; they reproduce by spores. Fungal diseases range from superficial skin infections to life-threatening systemic infections. Mycotoxicoses are caused by toxic metabolites produced by fungi growing on feed and food. This document covers major fungal diseases and mycotoxicoses in animals.

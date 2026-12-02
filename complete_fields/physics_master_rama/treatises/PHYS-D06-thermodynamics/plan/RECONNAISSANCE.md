@@ -1,3 +1,15 @@
+---
+title: "PHYS-D06 THERMODYNAMICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D06-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (standard per BLUEPRINT §13; ~8–9 installments)"
+prerequisites: "D01 Classical Mechanics, D03 Mathematical Physics, D04 Dimensional Analysis & Measurement"
+generation_position: "#7 in the BLUEPRINT §6 order (after D01, D03, D04, D02, D11, D16)"
+---
 # PHYS-D06 THERMODYNAMICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D06-RECON

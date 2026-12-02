@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/diversification_and_innovations/adaptive_radiation.md
 ---
 
 Adaptive radiation is the rapid diversification of a single ancestral lineage into many species that occupy a wide range of ecological niches. It is one of the most spectacular patterns in evolutionary biology and a major source of animal diversity. Adaptive radiations have produced iconic examples such as Darwin's finches, Hawaiian honeycreepers, cichlid fishes, and marsupial mammals, and they have occurred repeatedly throughout animal evolution. This document reviews the causes, patterns, and consequences of adaptive radiation.

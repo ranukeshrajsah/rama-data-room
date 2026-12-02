@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/body_plan/germ_layers_and_body_cavities.md
 ---
 
 Animal bodies are constructed from three primary **germ layers** — ectoderm, mesoderm, and endoderm — that arise during gastrulation and give rise to all adult tissues. These layers are organized into **tissues** — groups of cells with shared structure and function — which are in turn organized into **organs** and **organ systems**. The space between the gut and body wall — the **body cavity** — may be absent, pseudocoelomic, or truly coelomic, and its type correlates with tissue organization and functional complexity. This document covers the germ-layer system, tissue types, and body-cavity organization as the foundation of animal anatomy.

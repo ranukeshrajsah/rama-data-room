@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/senescence/leaf_senescence.md
 ---
 
 **Leaf senescence** is the programmed aging and death of leaves, involving the coordinated breakdown of cellular components, remobilization of nutrients to other plant parts, and eventual abscission or death. It is not merely passive deterioration but an active, genetically programmed process essential for nutrient recycling, seasonal adaptation, and plant fitness. Leaf senescence is one of the most studied forms of programmed cell death in plants, with implications for crop yield, forest productivity, and global carbon cycling (see `flower_and_fruit_senescence.md`, `programmed_cell_death_in_development.md`).

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Chickpea Diseases
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/ascochyta_blight.md
 ---
 
 **Chickpea ascochyta blight** is the most important disease of chickpea (*Cicer arietinum*), caused by the ascomycete fungus *Ascochyta rabiei* (teleomorph *Didymella rabiei*). It is a devastating foliar and stem disease that can cause complete crop failure under favourable conditions. The disease is present in all chickpea-growing regions and is a major constraint to chickpea production worldwide. The pathogen has evolved to overcome major-gene resistance, making it a model system for studying resistance durability in legume crops.

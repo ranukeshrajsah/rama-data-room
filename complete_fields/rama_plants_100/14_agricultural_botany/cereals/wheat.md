@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/wheat.md
 ---
 
 **Wheat** (*Triticum* spp.) is one of the world's most important cereal crops, providing roughly 20% of human calories and protein. It is grown on more land than any other food crop and is a staple in many temperate and Mediterranean regions.

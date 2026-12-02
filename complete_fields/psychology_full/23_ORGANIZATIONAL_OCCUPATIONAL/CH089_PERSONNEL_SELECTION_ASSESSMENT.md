@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch089
 keywords: [personnel-selection, assessment, job-analysis, cognitive-ability, structured-interview, validity, adverse-impact, personnel-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH089_PERSONNEL_SELECTION_ASSESSMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Personnel Selection and Assessment

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/centers_of_origin.md
 ---
 
 **Centers of origin** are the geographic regions where crops were domesticated from wild ancestors and where the greatest genetic diversity of those crops is now found. Identifying centers of origin matters for plant breeding, conservation, and understanding the evolutionary history of agriculture.

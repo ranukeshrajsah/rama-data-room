@@ -1,3 +1,11 @@
+---
+title: "07 — Deploying a Derivatives Pricing Library: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/07_derivatives_pricing_library.md
+document_type: document
+last_reviewed: 2026-11-30
+current_situation: "the fund pays $2M/year for vendor licenses; pricing takes 10–100ms per option; limited customization."
+---
 # 07 — Deploying a Derivatives Pricing Library: End-to-End Case Study
 
 ## 7.1 Situation and Mandate

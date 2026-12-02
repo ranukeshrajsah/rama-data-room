@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Wetzel 2001; Allan & Castillo 2007; Dodds et al. 2004; Balian et al. 2008
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/freshwater_ecosystems_lakes_rivers_streams.md
+document_type: document
 ---
 
 Freshwater ecosystems — lakes, ponds, rivers, streams, wetlands — support diverse animal communities and provide critical ecosystem services. Freshwater habitats cover <1% of Earth's surface but support ~10% of known species. This document examines freshwater ecosystems and their animal ecology.

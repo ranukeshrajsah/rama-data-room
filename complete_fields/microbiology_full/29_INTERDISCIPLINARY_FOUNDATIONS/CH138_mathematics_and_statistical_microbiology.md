@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [mathematical microbiology, growth kinetics, population dynamics, epidemiology models, statistics, bioinformatics, modeling]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/29_INTERDISCIPLINARY_FOUNDATIONS/CH138_mathematics_and_statistical_microbiology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Mathematics and Statistical Microbiology

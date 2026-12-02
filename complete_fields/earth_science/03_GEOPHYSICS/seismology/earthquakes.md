@@ -11,6 +11,9 @@ status: draft
 last_reviewed: null
 source_mix: "established physics + instrumental records; no fabricated citations"
 notes: "Treatise companion to 13_NATURAL_HAZARDS/earthquakes; covers source physics, scales, GMPEs, site effects, secondary hazards, statistics, induced seismicity, EEW, paleoseismology, PSHA/DSHA, and instrumentation. Further Reading lists canonical references only."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/03_GEOPHYSICS/seismology/earthquakes.md
+document_type: document
 ---
 
 # Earthquakes: Generation, Measurement, and Societal Impact

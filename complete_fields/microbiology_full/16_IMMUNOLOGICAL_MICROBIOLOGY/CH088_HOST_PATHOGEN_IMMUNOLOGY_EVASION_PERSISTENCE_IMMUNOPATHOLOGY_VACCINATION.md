@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [immune evasion, immune modulation, persistence, latency, immunopathology, molecular mimicry, vaccination, vaccine types, adjuvants, herd immunity, correlates of protection]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/16_IMMUNOLOGICAL_MICROBIOLOGY/CH088_HOST_PATHOGEN_IMMUNOLOGY_EVASION_PERSISTENCE_IMMUNOPATHOLOGY_VACCINATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Host-Pathogen Immunology: Immune Evasion, Persistence, Immunopathology, and Vaccination

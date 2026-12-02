@@ -1,3 +1,10 @@
+---
+title: "07. Embedded Options: Callable and Puttable Bonds, Mortgage-Backed Securities, and Inflation-Linked Bonds"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/07_embedded_options_mbs_and_inflation_linked_bonds.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. Embedded Options: Callable and Puttable Bonds, Mortgage-Backed Securities, and Inflation-Linked Bonds
 
 ## 7.1 Introduction

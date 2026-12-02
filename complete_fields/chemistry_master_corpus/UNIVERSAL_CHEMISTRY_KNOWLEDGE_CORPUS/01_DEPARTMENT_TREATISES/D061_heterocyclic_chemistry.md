@@ -1,3 +1,10 @@
+---
+title: "D061 — Heterocyclic Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D061_heterocyclic_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D061 — Heterocyclic Chemistry
 - Domain ID: D061
 - Department: XIII — Advanced Organic and Synthetic Science

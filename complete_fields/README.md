@@ -1,3 +1,10 @@
+---
+title: complete_fields
+corpus_id: readme_md
+corpus_path: complete_fields/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # complete_fields
 
 Complete-fields corpus collection — domain-organized markdown corpora ingested into the knowledge index.

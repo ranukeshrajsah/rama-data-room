@@ -1,3 +1,10 @@
+---
+title: "PHYS-D48 — Bibliography Gap-Fill Round 2 (Audit Errata E-02 / E-03 / E-04)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/audit/BIBLIOGRAPHY_GAPS_RESOLVED_2.md
+document_type: treatise
+last_reviewed: 2026-11-24
+---
 # PHYS-D48 — Bibliography Gap-Fill Round 2 (Audit Errata E-02 / E-03 / E-04)
 
 Date: 2026-11-24. Scope: `audit/PHYS-D48_AUDIT.md` MODERATE issues E-02 ([D48-B92] statistics/inference mis-key), E-03 (MACS J0025.4−1222 primary lensing keys), E-04 (review-level-only citations: axion haloscopes, SKA, IceCube-Gen2/P-ONE/TTT, MillenniumTNG/IllustrisTNG, swampland/axiverse, Verlinde).

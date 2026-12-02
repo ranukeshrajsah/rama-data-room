@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-187
 keywords: [meaning, purpose, well-being, eudaimonia, flourishing]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/27_POSITIVE_PSYCHOLOGY/CH187_MEANING_PURPOSE_WELLBEING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Meaning, Purpose, and Psychological Well-Being

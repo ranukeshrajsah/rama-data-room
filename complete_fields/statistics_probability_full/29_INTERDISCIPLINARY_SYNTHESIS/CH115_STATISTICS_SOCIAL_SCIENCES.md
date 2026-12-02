@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [econometrics, sociology, political science, psychology, psychometrics, education, demography, survey methodology, causal inference, public policy, behavioral economics]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/29_INTERDISCIPLINARY_SYNTHESIS/CH115_STATISTICS_SOCIAL_SCIENCES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistics and the Social Sciences — Economics, Sociology, Political Science, Psychology, Education, Demography, and Public Policy
 

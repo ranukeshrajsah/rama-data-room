@@ -1,3 +1,11 @@
+---
+title: "PHYS-D21 QUANTUM FIELD THEORY — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. Entries are cited in-text as [D21-Bnn]. Only real, verifiable publications are listed; journal volume/page detail is omitted where a stable citation cannot be guaranteed. DOI/ISBN values are intentionally not reproduced here; catalog verification is deferred to treatise completion."
+---
 # PHYS-D21 QUANTUM FIELD THEORY — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. Entries are cited in-text as [D21-Bnn]. Only real, verifiable publications are listed; journal volume/page detail is omitted where a stable citation cannot be guaranteed. DOI/ISBN values are intentionally not reproduced here; catalog verification is deferred to treatise completion.

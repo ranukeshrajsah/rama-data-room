@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/mangrove_fish_nursery_function_and_coastal_fish_production.md
 ---
 
 Mangroves serve as critical nursery habitats for many fish and invertebrate species, supporting coastal fisheries and marine biodiversity. The complex root systems of mangrove trees provide shelter from predators, abundant food resources, and protection from wave action, making mangroves ideal nursery grounds for young marine animals. This document describes mangrove nursery function, the species that use mangroves as nurseries, and the importance of mangroves for coastal fisheries.

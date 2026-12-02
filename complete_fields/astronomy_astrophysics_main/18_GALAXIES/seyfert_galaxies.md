@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [Seyfert galaxies, Type 1 Seyfert, Type 2 Seyfert, narrow-line region, broad-line region, dust torus, NGC 4151, NGC 1068, unified model]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/seyfert_galaxies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Seyfert Galaxies

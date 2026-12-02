@@ -1,3 +1,11 @@
+---
+title: "PHYS-D06 THERMODYNAMICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/audit/PHYS-D06_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent review pass (standards/AUDIT_PROMPT.md protocol) · **Scope:** all 10 installments (61,401 words), plan/ files, 00_metadata.json."
+---
 # PHYS-D06 THERMODYNAMICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent review pass (standards/AUDIT_PROMPT.md protocol) · **Scope:** all 10 installments (61,401 words), plan/ files, 00_metadata.json.

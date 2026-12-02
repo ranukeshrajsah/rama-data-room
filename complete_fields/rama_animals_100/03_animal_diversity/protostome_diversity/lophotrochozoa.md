@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/lophotrochozoa.md
 ---
 
 Lophotrochozoa is a major clade of protostome animals that includes molluscs, annelids, brachiopods, bryozoans, entoprocts, phoronids, nemerteans, and several other phyla. The name combines "lophophore" (a crown of ciliated tentacles used for feeding) and "trochophore" (a ciliated larval form), reflecting features found in different members of the clade. Lophotrochozoans are among the most diverse and ecologically important animals, including everything from garden snails to giant squids to earthworms.

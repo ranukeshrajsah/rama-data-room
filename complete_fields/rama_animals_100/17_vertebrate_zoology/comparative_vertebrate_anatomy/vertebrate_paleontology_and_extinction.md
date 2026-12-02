@@ -11,6 +11,7 @@ evidence_type: fossil
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_paleontology_and_extinction.md
 ---
 
 Vertebrate paleontology documents over 500 million years of vertebrate evolution, from the earliest chordates to the present. This document reviews the major fossil groups, extinction events, and evolutionary transitions that have shaped vertebrate diversity.

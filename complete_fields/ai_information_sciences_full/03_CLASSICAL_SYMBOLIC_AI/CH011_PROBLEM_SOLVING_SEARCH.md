@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [search algorithms, state-space, BFS, DFS, uniform-cost search, A*, heuristics, IDA*, local search, adversarial search, minimax, alpha-beta pruning]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/03_CLASSICAL_SYMBOLIC_AI/CH011_PROBLEM_SOLVING_SEARCH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Problem Solving and Search

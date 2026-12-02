@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/cognition/animal_culture_and_communication.md
 ---
 
 Animals communicate through various signals—vocalizations, body language, chemical signals, and other modalities. Some animals also exhibit cultural behaviour, where knowledge and behaviours are transmitted socially across generations. This document covers animal communication and culture, with emphasis on the diversity of communication systems and the evidence for animal culture.

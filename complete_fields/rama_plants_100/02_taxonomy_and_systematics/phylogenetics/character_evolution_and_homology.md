@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/phylogenetics/character_evolution_and_homology.md
 ---
 
 **Character evolution** is the study of how traits change over evolutionary time and how those changes inform phylogenetic relationships. **Homology** — similarity due to shared ancestry — is the fundamental concept underlying phylogenetic inference: shared derived characters (synapomorphies) indicate common ancestry, while similar characters arising independently (homoplasy) can mislead. This document explains homology, character coding, evolutionary models, and the challenges of inferring character evolution; see `cladistics.md`, `phylogenetic_trees.md`, `monophyly_paraphyly_polyphyly.md`, and `species_tree_vs_gene_tree.md`.

@@ -14,6 +14,10 @@ sources: [Krizhevsky et al. 2012 AlexNet, He et al. 2016 ResNet, Dosovitskiy et 
 evidence_class: widely_accepted_practice
 related: [cv-03, cv-04, cv-15]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/05_image_classification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Image Classification and Recognition

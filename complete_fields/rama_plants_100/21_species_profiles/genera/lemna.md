@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/lemna.md
 ---
 
 *Lemna* L. is the duckweed genus of the duckweed family Lemnaceae, containing ~13 species of tiny aquatic plants distributed worldwide. Duckweeds are among the smallest flowering plants and are famous for their rapid growth and use in wastewater treatment.

@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/endocrine_systems_and_hormone_action.md
 ---
 
 The **endocrine system** coordinates animal physiology through **hormones** — chemical messengers secreted into the bloodstream (or other fluids) that act on distant target cells. Endocrine signaling is slower and longer-lasting than neural signaling but provides system-wide coordination of metabolism, growth, reproduction, osmoregulation, and stress responses. This document covers hormone classes, mechanisms of action, major endocrine axes, and the diversity of endocrine systems across animals.

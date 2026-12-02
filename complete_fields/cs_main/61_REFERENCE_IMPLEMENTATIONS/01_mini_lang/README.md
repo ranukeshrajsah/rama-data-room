@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["minilang.py", "tests/test_minilang.py"]
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/61_REFERENCE_IMPLEMENTATIONS/01_mini_lang/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # minilang — toy compiler → stack VM

@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [dsci-02-collection, dsci-10-quality-governance, dsci-09-big-data]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/24_DATA_SCIENCE/07_pipelines.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Data Pipelines: ETL, ELT, and Orchestration

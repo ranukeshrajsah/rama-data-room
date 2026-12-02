@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [host-microbe relations, symbiosis, mutualism, commensalism, parasitism, pathogenesis, microbiome, microbial communities, biotechnology, fermentation, antibiotics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/CH009_host_microbe_relations_communities_and_biotechnology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Host–Microbe Relations, Communities, and Microbial Biotechnology

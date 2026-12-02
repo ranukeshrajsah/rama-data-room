@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/thermoregulation_metabolism/metabolic_rate_and_allometric_scaling.md
 ---
 
 **Metabolic rate** — the rate at which an animal converts food into energy — is the single most important physiological variable linking biochemistry to ecology. It determines feeding requirements, activity capacity, growth rate, lifespan, and ecological niche. **Allometric scaling** — how metabolic rate changes with body size — is one of the most remarkable regularities in biology: across 27 orders of magnitude in body mass, from bacteria to whales, metabolic rate follows predictable power-law relationships. This document covers metabolic rate measurement, scaling laws, and their mechanistic and ecological implications.

@@ -1,3 +1,11 @@
+---
+title: "03 — Data Lakes, Warehouses, and the Lakehouse Architecture"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/03_DATA_LAKES_WAREHOUSES_LAKEHOUSE.md
+document_type: document
+last_reviewed: 2026-11-30
+characteristics: "schema-on-write, ACID transactions, optimized for SQL queries, high data quality, limited flexibility for raw/unstructured data."
+---
 # 03 — Data Lakes, Warehouses, and the Lakehouse Architecture
 
 ## 3.1 Data lake vs. data warehouse

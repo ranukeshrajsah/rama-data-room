@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [chemical networks, UMIST, KIDA, reaction rates, rate equations, astrochemical modeling, gas-grain chemistry, chemical kinetics, network validation, rate databases]
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/interstellar_chemical_networks.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Interstellar Chemical Networks

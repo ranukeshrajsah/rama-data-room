@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/sargassum_and_pelagic_sargassum_seaweed_ecosystems.md
 ---
 
 Sargassum—a genus of brown algae that floats on the ocean surface—forms unique pelagic ecosystems in the tropical and subtropical Atlantic and Caribbean. Sargassum provides habitat for diverse communities of animals, including fish, invertebrates, and sea turtles, and it plays important roles in nutrient cycling and coastal protection. This document describes Sargassum ecosystems, their animal communities, and their ecological significance.

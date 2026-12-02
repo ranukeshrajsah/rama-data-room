@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-32
 keywords: [protozoa, protists, amoebae, flagellates, ciliates, locomotion, feeding, encystment, life cycles, protist evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/07_PROTOZOOLOGY/032_general_protozoology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # General Protozoology

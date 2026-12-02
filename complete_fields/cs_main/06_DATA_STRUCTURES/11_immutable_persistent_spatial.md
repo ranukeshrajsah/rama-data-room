@@ -13,6 +13,10 @@ sources: [Driscoll, Sarnak & Sleator 1989; Bentley "Multidimensional Binary Sear
 evidence_class: mathematically_proven
 related: [ds.tries, ds.graph_representations, ds.b_trees]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/11_immutable_persistent_spatial.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Immutable, Persistent, and Spatial Data Structures

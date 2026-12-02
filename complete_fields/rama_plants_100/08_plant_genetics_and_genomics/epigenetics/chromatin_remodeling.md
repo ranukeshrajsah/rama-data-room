@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/epigenetics/chromatin_remodeling.md
 ---
 
 Chromatin remodeling in plants refers to ATP-dependent repositioning, ejection, or restructuring of nucleosomes by multi-protein complexes, changing DNA accessibility to transcription factors, RNA polymerases, and DNA repair machinery. Remodellers are classified into families — SWI/SNF, ISWI, CHD, INO80, and SWR1 — and they interact with histone modifications, DNA methylation, and noncoding RNAs to establish and maintain chromatin states (Buchanan et al.; Pikaard & Mittelsten Scheid 2014; see `histone_modifications.md`, `dna_methylation_in_plants.md`).

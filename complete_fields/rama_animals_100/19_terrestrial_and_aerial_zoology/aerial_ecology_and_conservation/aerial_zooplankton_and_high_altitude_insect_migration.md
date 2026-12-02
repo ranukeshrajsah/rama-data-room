@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/aerial_zooplankton_and_high_altitude_insect_migration.md
 ---
 
 Aerial zooplankton—small animals that are carried by wind in the atmosphere—are among the most numerous and widely dispersed animals on Earth. Many insects, spiders, and other small animals are carried by wind currents over long distances, forming a "aerial plankton" that can reach high altitudes and cross continents and oceans. This document describes aerial zooplankton, insect migration, and the ecological significance of aerial dispersal.

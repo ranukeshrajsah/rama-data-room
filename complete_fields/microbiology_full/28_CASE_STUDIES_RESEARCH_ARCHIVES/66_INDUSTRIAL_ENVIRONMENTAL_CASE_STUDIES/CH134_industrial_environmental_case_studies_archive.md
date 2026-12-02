@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [industrial microbiology, fermentation, wastewater treatment, activated sludge, bioremediation, antibiotics production, single-cell protein, synthetic biology, environmental case studies, biogeochemistry, bioleaching, biogas]
 evidence_labels: [ESTABLISHED, HISTORICAL, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/28_CASE_STUDIES_RESEARCH_ARCHIVES/66_INDUSTRIAL_ENVIRONMENTAL_CASE_STUDIES/CH134_industrial_environmental_case_studies_archive.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Industrial and Environmental Case Studies Archive: Fermentation, Wastewater, Bioremediation, and Biotechnology Milestones

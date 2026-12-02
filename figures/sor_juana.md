@@ -1,3 +1,10 @@
+---
+title: "Sor Juana Inés de la Cruz"
+corpus_id: figures
+corpus_path: figures/sor_juana.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Sor Juana Inés de la Cruz
 
 ## Early Life and Intellectual Formation

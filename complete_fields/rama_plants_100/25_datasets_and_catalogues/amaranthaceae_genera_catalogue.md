@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, centres in tropical Americas, Africa,
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Caryophyllales, Amaranthaceae s.l.); POWO; World Checklist of Amaranthaceae; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/amaranthaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Amaranthaceae (Amaranth/Spinach Family) — Major Genera Catalogue

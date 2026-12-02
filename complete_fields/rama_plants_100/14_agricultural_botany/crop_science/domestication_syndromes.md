@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/domestication_syndromes.md
 ---
 
 The **domestication syndrome** is the recurring suite of phenotypic traits that distinguish cultivated crops from their wild progenitors. First catalogued systematically in cereals and pulses, the syndrome is now recognised across most domesticated seed crops, though its expression varies by crop type and by which plant part is harvested.

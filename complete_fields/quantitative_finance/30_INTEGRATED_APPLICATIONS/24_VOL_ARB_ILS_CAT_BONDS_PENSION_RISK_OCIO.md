@@ -1,3 +1,10 @@
+---
+title: "30.24 Advanced Case Studies: Volatility Arbitrage Desk, Insurance-Linked Securities, Catastrophe Bonds, Pension Risk Transfer, and OCIO Platform"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/24_VOL_ARB_ILS_CAT_BONDS_PENSION_RISK_OCIO.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 30.24 Advanced Case Studies: Volatility Arbitrage Desk, Insurance-Linked Securities, Catastrophe Bonds, Pension Risk Transfer, and OCIO Platform
 
 ## 1. Introduction

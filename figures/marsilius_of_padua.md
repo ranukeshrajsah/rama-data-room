@@ -1,3 +1,10 @@
+---
+title: Marsilius of Padua
+corpus_id: figures
+corpus_path: figures/marsilius_of_padua.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Marsilius of Padua
 
 Marsilius of Padua (c. 1275/1280–1343) was an Italian political philosopher

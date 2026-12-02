@@ -1,3 +1,12 @@
+---
+title: "Knowledge Graph — Corpus Entity-Relationship Map"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/00_MASTER_KNOWLEDGE_GRAPH.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Entity-relationship map of the quantitative finance corpus — concepts, models, instruments, regulations, datasets, and their connections."
+---
 # Knowledge Graph — Corpus Entity-Relationship Map
 
 **Status:** Deep (first pass)

@@ -1,3 +1,10 @@
+---
+title: Imhotep
+corpus_id: figures
+corpus_path: figures/imhotep.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                             IMHOTEP
                  A Comprehensive Biographical Study

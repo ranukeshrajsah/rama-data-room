@@ -1,18 +1,19 @@
 ---
-title: Porifera — Sponges: Taxonomy, Body Plan, and Anatomy
+title: "Porifera — Sponges: Taxonomy, Body Plan, and Anatomy"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/01_nonbilaterians/porifera_taxonomy_anatomy.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 16_invertebrate_zoology
 subdomain: 01_nonbilaterians
 topic: porifera-taxonomy-anatomy
-document_type: taxonomy
 biological_scale: organismal
-geographic_scope: global — marine and freshwater habitats worldwide
+geographic_scope: "global — marine and freshwater habitats worldwide"
 evidence_type: taxonomy
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
-anatomical_system: integumentary, digestive, skeletal
+anatomical_system: "integumentary, digestive, skeletal"
 ---
 
 Sponges (phylum Porifera) are sessile, filter-feeding animals whose body is built around a system of water canals and choanocyte chambers rather than a true gut. They are among the earliest-diverging animal lineages and their simplicity is primitive rather than degenerate: they possess differentiated cell types but lack true tissues and organs.

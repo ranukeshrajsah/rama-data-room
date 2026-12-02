@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/palmate_venation.md
 ---
 
 **Palmately venation** is a reticulate venation pattern where several main veins radiate from the leaf base (or near it) toward the margin, like fingers from a palm. The veins rejoin to form a network of areolae. Examples include maple (*Acer*), ivy (*Hedera*), and many tropical trees with broad leaves.

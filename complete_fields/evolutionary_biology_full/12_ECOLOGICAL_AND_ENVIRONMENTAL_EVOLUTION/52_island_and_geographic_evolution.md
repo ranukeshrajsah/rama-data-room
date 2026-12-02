@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-eco
 keywords: [island biogeography, isolation, founder effect, dwarfism, gigantism, vicariance, dispersal, endemism, historical biogeography]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/12_ECOLOGICAL_AND_ENVIRONMENTAL_EVOLUTION/52_island_and_geographic_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Island and Geographic Evolution

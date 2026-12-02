@@ -1,3 +1,10 @@
+---
+title: "Statistics and Probability — Full Corpus"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Statistics and Probability — Full Corpus
 
 Research-grade corpus covering probability theory, mathematical statistics, computation, applications, philosophy, and research frontiers.

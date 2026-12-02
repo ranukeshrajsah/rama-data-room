@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/domestication_review.md
 ---
 
 **Domestication** is the process by which wild plants are transformed into cultivated crops through artificial selection, resulting in genetic, morphological, physiological, and ecological changes that make them dependent on human management. This review synthesizes current understanding of plant domestication: its mechanisms, the genetic and phenotypic changes involved, its geographic and temporal patterns, and the ongoing debates about its pace, drivers, and consequences.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [MLOps, LLMOps, model lifecycle, experiment tracking, model registry, drift detection, distributed inference, cost optimization, sustainability, AI economics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/20_AI_INFRASTRUCTURE_SYSTEMS_ENGINEERING/CH100_MLOPS_LLMOPS_DISTRIBUTED_INFERENCE_AND_AI_ECONOMICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # MLOps, LLMOps, Distributed Inference, and AI Economics

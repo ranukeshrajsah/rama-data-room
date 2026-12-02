@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Nybakken 2001; Castro & Huber 2019; Hoegh-Guldberg 1999
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/marine_biomes.md
+document_type: document
 ---
 
 The ocean covers ~71% of Earth's surface and contains the largest continuous habitat on the planet. Marine biomes range from sunlit coastal waters to the deep sea, polar seas, and hydrothermal vents. Marine ecosystems support extraordinary biodiversity — estimates suggest 50–90% of all animal species are marine — though most marine species remain undescribed. This document surveys the major marine biomes and their animal communities.

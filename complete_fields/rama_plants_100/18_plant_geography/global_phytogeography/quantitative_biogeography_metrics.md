@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/quantitative_biogeography_metrics.md
 ---
 
 **Quantitative biogeography metrics** are the numerical measures used to describe, compare, and model the geographic distribution of taxa and floras. They range from simple counts (species richness) to sophisticated spatial statistics (range-size distributions, endemism indices, beta diversity), and form the quantitative backbone of phytogeography — see *phytogeography_overview.md* for the conceptual framework and *phytogeographic_element_analysis.md* for the workflow of decomposing floras into elements.

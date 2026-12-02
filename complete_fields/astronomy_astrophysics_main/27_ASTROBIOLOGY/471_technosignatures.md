@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [technosignatures, SETI, radio signals, Dyson spheres, astroengineering, artificial structures, technosignature detection]
 evidence_labels: [SPECULATIVE, UNKNOWN, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/471_technosignatures.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Technosignatures

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/origins/archaeplastida_phylogeny.md
 ---
 
 **Archaeplastida** is the clade of eukaryotes whose plastids descend from a single primary endosymbiotic event — the engulfment of a cyanobacterium that became the ancestor of all plastids in this group. It comprises three major lineages: **Glaucophyta** (glaucophyte algae), **Rhodophyta** (red algae), and **Viridiplantae** (green algae plus land plants). Archaeplastida phylogeny is the backbone against which all plant evolution is mapped; understanding its branching order is essential for identifying which traits were inherited from the photosynthetic common ancestor versus acquired independently in different lineages.

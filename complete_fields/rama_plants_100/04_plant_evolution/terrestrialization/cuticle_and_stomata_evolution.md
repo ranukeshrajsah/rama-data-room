@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/terrestrialization/cuticle_and_stomata_evolution.md
 ---
 
 The **cuticle** and **stomata** are the two complementary innovations that solved the fundamental paradox of land life: how to prevent water loss while still taking in CO₂. They evolved together (or nearly so) in early land plants and remain the defining features of the embryophyte body plan. This document traces their structure, function, and evolutionary history.

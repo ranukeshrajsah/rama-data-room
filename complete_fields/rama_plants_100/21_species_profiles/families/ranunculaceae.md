@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/ranunculaceae.md
 ---
 
 **Ranunculaceae** (the buttercup family) is a large cosmopolitan family with roughly **2,200–2,500 species** in ~60–65 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **alternate or basal leaves** (often compound or deeply lobed), **5-merous flowers** with numerous stamens and carpels, and **achene or follicle fruits**. The family includes many important medicinal plants, ornamental plants, and toxic species.

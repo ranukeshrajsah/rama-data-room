@@ -14,6 +14,10 @@ abstract: "Real analysis essentials: limits, continuity, differentiation, integr
 keywords: [real analysis, limits, continuity, differentiation, integration, sequences, series, numerical computing]
 sources: [Rudin "Principles of Mathematical Analysis", Apostol "Mathematical Analysis", Stewart "Calculus"]
 related: [mf-linear-algebra, mf-numerical-analysis, mf-probability-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/03_real_analysis_for_cs.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Real Analysis: Foundations for Computing

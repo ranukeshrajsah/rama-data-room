@@ -1,3 +1,10 @@
+---
+title: Mary wollstonecraft
+corpus_id: figures
+corpus_path: figures/mary_wollstonecraft.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
            MARY WOLLSTONECRAFT, 1759–1797 CE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

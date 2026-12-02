@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/flight_evolution_and_aerodynamics.md
 ---
 
 Flight has evolved independently in animals at least four times: in insects (more than 300 million years ago), in pterosaurs (about 230 million years ago), in birds (about 150 million years ago), and in bats (about 50 million years ago). Flight is one of the most energetically demanding and evolutionarily significant adaptations in the animal kingdom, enabling animals to exploit aerial habitats, escape predators, migrate over vast distances, and colonize new areas. This document describes the evolution of flight in animals, the aerodynamics of animal flight, the adaptations that enable flight, and the ecological significance of aerial life.

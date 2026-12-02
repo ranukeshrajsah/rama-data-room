@@ -1,3 +1,10 @@
+---
+title: Leonardo fibonacci
+corpus_id: figures
+corpus_path: figures/leonardo_fibonacci.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               LEONARDO FIBONACCI, c. 1170–1250 CE
      A TREATISE ON THE LIFE, MATHEMATICAL WORK, AND

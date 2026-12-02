@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/binomial_nomenclature.md
 ---
 
 **Binomial nomenclature** is the system of naming species with two Latin words — a genus name and a specific epithet (e.g., *Quercus robur*). Introduced by Linnaeus in *Species Plantarum* (1753), it is the universal standard for naming species.

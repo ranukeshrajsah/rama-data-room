@@ -1,3 +1,21 @@
+---
+title: "PHYS-D09 — CONTINUUM MECHANICS & ELASTICITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D09-continuum-mechanics/installments/PHYS-D09-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D09
+department: "II — Classical and Continuum Physics"
+domain_number: 09
+domain_title: "Continuum Mechanics & Elasticity"
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~6,300 (this installment, per wc -w; cumulative ~77,200)"
+completion_status: "INSTALLMENTS COMPLETE — Parts 1–15 all covered;"
+---
 # PHYS-D09 — CONTINUUM MECHANICS & ELASTICITY
 
 ```

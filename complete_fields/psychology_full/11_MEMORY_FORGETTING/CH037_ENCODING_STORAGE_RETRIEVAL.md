@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-037
 keywords: [encoding, storage, retrieval, consolidation, retrieval-cues, transfer-appropriate-processing, encoding-specificity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/11_MEMORY_FORGETTING/CH037_ENCODING_STORAGE_RETRIEVAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Encoding, Storage, and Retrieval

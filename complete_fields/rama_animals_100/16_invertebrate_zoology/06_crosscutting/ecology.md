@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 habitat: all
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/ecology.md
 ---
 
 Invertebrates dominate animal biodiversity and perform essential ecosystem functions: they are primary consumers, predators, decomposers, pollinators, soil engineers, and ecosystem engineers. Understanding their ecological roles is essential for conservation, agriculture, and understanding global biogeochemical cycles.

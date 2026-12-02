@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_ecology.md
 ---
 
 Tropical rainforests are the most biodiverse terrestrial ecosystems on Earth, occupying less than 7% of Earth's land surface but supporting approximately 50% of all described species. They are found in the equatorial belt (roughly 10° north to 10° south latitude) and are characterized by high temperatures (25–30°C year-round), high rainfall (over 2,000 mm per year), and no dry season. This document describes the structure and ecology of tropical rainforests, the extraordinary diversity of animals they support, and the ecological processes that sustain them.

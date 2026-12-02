@@ -1,3 +1,10 @@
+---
+title: "Derivatives Instruments Catalog: Forwards, Futures, Swaps, Options, and Structured Derivatives"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/04_DERIVATIVES_CATALOG.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Derivatives Instruments Catalog: Forwards, Futures, Swaps, Options, and Structured Derivatives
 
 ## 1. Overview

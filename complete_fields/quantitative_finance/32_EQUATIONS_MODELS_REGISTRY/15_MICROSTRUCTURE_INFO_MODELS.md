@@ -1,3 +1,12 @@
+---
+title: "Market Microstructure Models — Information, Adverse Selection, and Price Discovery"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/15_MICROSTRUCTURE_INFO_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Sequential-trade models (Glosten–Milgrom, Kyle), spread decomposition (Roll, Hasbrouck), and the theoretical foundation of bid–ask spreads. Extends `06_TRADING_MICROSTRUCTURE_MODELS.md` and `13/14_MARKET_MICROSTRUCTURE`."
+---
 # Market Microstructure Models — Information, Adverse Selection, and Price Discovery
 
 **Status:** Deep (expanded)

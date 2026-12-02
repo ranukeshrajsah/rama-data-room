@@ -14,6 +14,10 @@ abstract: "Coding theory essentials: error-correcting codes, Hamming codes, Reed
 keywords: [coding theory, error correction, Hamming codes, Reed-Solomon, linear codes, cyclic codes, communication]
 sources: [MacWilliams & Sloane "The Theory of Error-Correcting Codes", Cover & Thomas "Elements of Information Theory", Roth "Introduction to Coding Theory"]
 related: [mf-information-theory, mf-abstract-algebra, mf-linear-algebra]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/10_coding_theory.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Coding Theory: Error Correction and Detection

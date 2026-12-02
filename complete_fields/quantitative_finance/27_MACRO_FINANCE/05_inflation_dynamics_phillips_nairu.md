@@ -1,3 +1,11 @@
+---
+title: "05 — Inflation Dynamics: The Phillips Curve, NAIRU, and Inflation Expectations"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/05_inflation_dynamics_phillips_nairu.md
+document_type: document
+last_reviewed: 2026-11-30
+flattening_puzzle: "estimated $\\kappa$ values imply a very flat Phillips curve — a 1 pp output gap raises inflation only ~0.02–0.05 pp per quarter. This \"missing disinflation\" during 2008–09 (output collapsed but inflation did not fall much) and \"missing inflation\" during 2010–2020 (low unemployment, low inflation) motivated debates about whether the NKPC has broken down."
+---
 # 05 — Inflation Dynamics: The Phillips Curve, NAIRU, and Inflation Expectations
 
 ## 5.1 The Phillips Curve: From Empirical Regularity to Structural Model

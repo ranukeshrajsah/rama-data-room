@@ -13,6 +13,10 @@ sources: ["AWS Security Best Practices", "Azure Security Benchmark", "GCP Securi
 evidence_class: widely_accepted_practice
 related: [cs-007, cs-006, cs-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/09_cloud_security.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cloud Security

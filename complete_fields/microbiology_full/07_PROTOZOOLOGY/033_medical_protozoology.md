@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-33
 keywords: [protozoa, parasitology, Entamoeba, Plasmodium, Leishmania, Trypanosoma, Toxoplasma, Giardia, Cryptosporidium, trichomoniasis, host-parasite, immunology, diagnosis, drug resistance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/07_PROTOZOOLOGY/033_medical_protozoology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Medical Protozoology

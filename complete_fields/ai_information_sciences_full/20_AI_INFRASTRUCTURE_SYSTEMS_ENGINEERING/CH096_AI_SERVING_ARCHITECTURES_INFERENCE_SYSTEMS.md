@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [AI serving, inference architecture, model serving, load balancing, autoscaling, multi-tenancy, latency, throughput, gateway, orchestration]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/20_AI_INFRASTRUCTURE_SYSTEMS_ENGINEERING/CH096_AI_SERVING_ARCHITECTURES_INFERENCE_SYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI Serving Architectures and Inference Systems

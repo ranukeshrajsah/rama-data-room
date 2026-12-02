@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Chapman 2006; Wyatt 2014; Ache & Young 2005; Hallem & Carlson 2006
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/olfaction_and_chemical_sensing.md
+document_type: document
 ---
 
 Olfaction — the sense of smell — detects chemical cues in the environment. It is one of the most ancient and widespread sensory modalities, used for finding food, avoiding predators, recognizing mates, navigating, and communicating. This document covers the diversity of olfactory systems, their anatomy and physiology, and their ecological functions.

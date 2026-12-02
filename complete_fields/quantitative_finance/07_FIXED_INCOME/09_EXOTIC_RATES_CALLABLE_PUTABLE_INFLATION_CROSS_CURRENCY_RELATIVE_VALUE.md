@@ -1,3 +1,10 @@
+---
+title: "07.9 Exotic Interest-Rate Products: Callable, Putable, Inflation-Linked, Cross-Currency Basis, and Bond Relative Value"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/09_EXOTIC_RATES_CALLABLE_PUTABLE_INFLATION_CROSS_CURRENCY_RELATIVE_VALUE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07.9 Exotic Interest-Rate Products: Callable, Putable, Inflation-Linked, Cross-Currency Basis, and Bond Relative Value
 
 ## 1. Introduction and Notation

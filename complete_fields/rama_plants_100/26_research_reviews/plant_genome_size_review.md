@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_genome_size_review.md
 ---
 
 The **C-value paradox** is the observation that genome size does not correlate with organismal complexity: some plants have genomes orders of magnitude larger than humans despite having far fewer genes. Plant genome sizes range from ~0.06 picograms (pg) in *Utricularia gibba* (bladderwort) to ~150 pg in *Paris japonica* (Paris flower), a ~2,500-fold variation. This variation is driven primarily by differences in the amount of non-coding DNA — repetitive elements, transposons, and other sequences that do not encode genes — rather than by differences in gene number. This review synthesizes the mechanisms that generate genome size variation, the evolutionary consequences of large and small genomes, and the implications for plant biology and genomics.

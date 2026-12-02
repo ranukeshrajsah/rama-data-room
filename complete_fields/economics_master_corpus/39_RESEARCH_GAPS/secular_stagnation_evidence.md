@@ -1,3 +1,11 @@
+---
+title: "Secular Stagnation: Evidence, Counter-Evidence, and the r* Debate"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/secular_stagnation_evidence.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — the post-2008 growth slowdown is measured; its causes and permanence are contested."
+---
 # Secular Stagnation: Evidence, Counter-Evidence, and the r* Debate
 
 **Status:** Frontier dossier — the post-2008 growth slowdown is measured; its causes and permanence are contested.

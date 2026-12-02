@@ -1,3 +1,10 @@
+---
+title: Qin shi huang
+corpus_id: figures
+corpus_path: figures/qin_shi_huang.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    QIN SHI HUANG
                     A Comprehensive Historical Biography

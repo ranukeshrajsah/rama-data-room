@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/phylogenetics_and_cladistics/molecular_systematics.md
 ---
 
 Molecular systematics uses DNA, RNA, and protein sequences to infer evolutionary relationships. It has transformed animal taxonomy over the past four decades, resolving relationships that morphology alone could not, and revealing cryptic diversity invisible to traditional methods. Phylogenomics — the use of genome-scale data — has pushed this further, enabling the resolution of deep divergences and the reconstruction of the animal tree of life with unprecedented detail. This document explains how molecular data are used in systematics, what it has revealed about animal relationships, and the challenges it faces.

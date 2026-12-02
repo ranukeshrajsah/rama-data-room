@@ -1,3 +1,10 @@
+---
+title: Migration Notes for Corpus Consumers
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/43_VERSION_HISTORY/04_MIGRATION_NOTES_CONSUMERS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Migration Notes for Corpus Consumers
 
 **Document type:** Migration guide · **Applies to:** v0.1.0 → v0.2.0 and future versions · **Audience:** corpus users, integrators, downstream applications

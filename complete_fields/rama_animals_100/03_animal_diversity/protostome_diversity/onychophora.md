@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/onychophora.md
 ---
 
 Onychophorans (phylum Onychophora), commonly called velvet worms, are terrestrial worm-like animals with soft, velvety bodies and stubby, unjointed legs ending in claws. With roughly 200 described species found in tropical and subtropical forests of the Southern Hemisphere and Southeast Asia, onychophorans occupy a pivotal position in animal evolution: together with tardigrades, they form the pan-arthropod clade (with arthropods), and their soft-bodied ancestors — the lobopodians — are among the most important fossils of the early evolution of arthropods. This document profiles onychophoran biology, ecology, and evolutionary significance.

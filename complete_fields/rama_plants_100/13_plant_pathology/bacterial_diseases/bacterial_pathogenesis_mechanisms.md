@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Mansfield et al. 2012; Nomura et al. 2005; Boller & Felix 2009
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/bacterial_diseases/bacterial_pathogenesis_mechanisms.md
 ---
 
 Bacterial plant pathogens have evolved sophisticated mechanisms to infect plants, suppress host defenses, and extract nutrients. Understanding these mechanisms is essential for developing effective disease control strategies.

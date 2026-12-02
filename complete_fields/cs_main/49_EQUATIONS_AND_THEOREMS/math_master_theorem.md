@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [master theorem, recurrence, divide and conquer, algorithm analysis, asymptotics]
 sources: [Cormen "Introduction to Algorithms" Ch. 4, Bentley "Programming Pearls", Leighton "Notes on Better Programming]
 related: [eq-big-o-definition, dm-recurrence-relations]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_master_theorem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Master Theorem

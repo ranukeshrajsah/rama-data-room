@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/31_knowledge_graph/schema_and_record_format.md
 ---
 
 # Knowledge Graph Schema and Record Format for Zoological Entities

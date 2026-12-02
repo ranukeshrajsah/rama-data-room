@@ -1,3 +1,10 @@
+---
+title: Jose de san martin
+corpus_id: figures
+corpus_path: figures/jose_de_san_martin.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JOSE DE SAN MARTIN
           A Comprehensive Historical Biography

@@ -12,6 +12,10 @@ evidence_notes: |
   presented as current scientific syntheses; several debates remain open,
   especially the relative importance of uplift, ocean gateways, greenhouse
   gases, biological feedbacks, and mass-extinction triggers.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/earth_system_cycles/tectonics_climate_biosphere_human.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Tectonics, Climate, the Biosphere, and Human Agency

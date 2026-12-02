@@ -1,3 +1,10 @@
+---
+title: "Jumps, Semimartingales, and Volatility"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/09_JUMPS_AND_SEMIMARTINGALES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Jumps, Semimartingales, and Volatility
 
 ## 1. Introduction

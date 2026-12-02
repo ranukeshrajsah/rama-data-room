@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/asteraceae.md
 ---
 
 **Asteraceae** (the aster or sunflower family; synonym *Compositae*) is the largest flowering-plant family, containing roughly 32,000–34,000 species in ~1,900–2,000 genera depending on circumscription (POWO estimates). Members are herbs, shrubs, and trees defined by a compressed inflorescence (the **capitulum**, or flower head) in which many small flowers are borne on a receptacle subtended by bracts (involucral bracts), and by a **cypsela** fruit topped by a pappus. The family dominates open habitats worldwide and supplies staple crops, ornamentals, medicinal plants, and weedy invasives.

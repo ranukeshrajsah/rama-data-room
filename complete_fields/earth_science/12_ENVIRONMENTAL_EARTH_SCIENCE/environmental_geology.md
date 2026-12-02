@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5071
 status: draft-complete
 evidence_notes: "Established geochemical and engineering principles throughout; specific case-site details labeled where approximate or debated. No fabricated citations."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/12_ENVIRONMENTAL_EARTH_SCIENCE/environmental_geology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Environmental Geology

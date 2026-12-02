@@ -1,3 +1,10 @@
+---
+title: 15_MACHINE_LEARNING_FINANCE
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 15_MACHINE_LEARNING_FINANCE
 
 15_MACHINE_LEARNING_FINANCE — part of the Rama platform.

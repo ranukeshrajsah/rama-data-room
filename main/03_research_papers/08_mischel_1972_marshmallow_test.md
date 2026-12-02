@@ -1,3 +1,11 @@
+---
+title: 08 mischel 1972 marshmallow test
+corpus_id: main
+corpus_path: main/03_research_papers/08_mischel_1972_marshmallow_test.md
+document_type: document
+last_reviewed: 2026-11-30
+the_marshmallow_test: DELAY OF GRATIFICATION
+---
 ================================================================================
 THE MARSHMALLOW TEST: DELAY OF GRATIFICATION
 A Comprehensive Treatise on Walter Mischel's Landmark Study of Self-Control

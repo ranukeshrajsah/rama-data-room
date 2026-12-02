@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Woolf 1983; Basbaum et al. 2009; Costigan et al. 2010; Walters et al. 2019
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/nociception.md
+document_type: document
 ---
 
 Nociception is the detection of potentially harmful stimuli — tissue damage, inflammation, extreme temperatures, chemicals. Nociception triggers protective behaviours — withdrawal, avoidance, guarding — essential for survival. Whether animals experience pain as a subjective feeling is debated — but nociceptive responses are universal. This document examines nociception — its mechanisms, functions, and the question of pain.

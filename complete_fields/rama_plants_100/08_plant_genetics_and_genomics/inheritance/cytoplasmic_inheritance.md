@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/inheritance/cytoplasmic_inheritance.md
 ---
 
 Cytoplasmic inheritance in plants refers to the transmission of traits through genetic material located in the cytoplasm — principally the circular genomes of mitochondria and chloroplasts — rather than in the nucleus. Because the egg cell contributes almost all cytoplasm to the fertilized egg while the sperm contributes essentially none (in most angiosperms), organellar genes are typically transmitted maternally, a pattern called **uniparental (maternal) inheritance**. Cytoplasmic inheritance violates Mendelian ratios: offspring resemble the seed parent for organellar traits regardless of the pollen parent's nuclear genotype (Buchanan et al., *Biochemistry and Molecular Biology of Plants*; Birky 2001).

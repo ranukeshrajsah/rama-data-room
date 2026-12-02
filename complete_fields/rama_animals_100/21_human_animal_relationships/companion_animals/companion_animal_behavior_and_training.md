@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/companion_animals/companion_animal_behavior_and_training.md
 ---
 
 Companion animal behaviour and training are essential for harmonious human–animal relationships. Understanding species-typical behaviour and using evidence-based training methods improves animal welfare and owner satisfaction. This document covers behaviour and training of common companion animals.

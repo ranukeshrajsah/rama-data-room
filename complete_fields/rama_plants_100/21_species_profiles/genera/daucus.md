@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/daucus.md
 ---
 
 *Daucus` L. is the carrot genus of the carrot family Apiaceae, containing the cultivated carrot (*D. carota`) and its wild relatives — one of the most important vegetable crops in the world. Daucus is native to the Mediterranean and western Asia and is cultivated worldwide.

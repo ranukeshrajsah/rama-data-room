@@ -5,6 +5,10 @@ department: Urban, Regional & Spatial Economics
 status: DRAFT COMPLETE
 agent: spatial-econ-researcher
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/21_URBAN_AND_REGIONAL_ECONOMICS/204_metropolitan-governance-local-public-finance.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Metropolitan Governance and Local Public Finance

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/latex.md
 ---
 
 **Latex** is a milky fluid produced by **laticifers** — specialized cells or cell networks found in ~10% of flowering plant species. It contains rubber, alkaloids, terpenoids, proteins, and other compounds, and serves functions in defense against herbivores and pathogens, wound sealing, and—importantly for humans—economic production of natural rubber and medicinal compounds.

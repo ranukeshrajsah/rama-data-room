@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/evolution_of_sociality.md
 ---
 
 Sociality — the tendency of animals to live in groups and interact with conspecifics — is one of the most important and widespread adaptations in animal evolution. From solitary hunters to eusocial insect colonies, animal social systems range from simple aggregations to complex societies with division of labor, cooperative breeding, and communication. This document reviews the evolution of animal sociality, the major forms of social organization, and the evolutionary mechanisms that drive social behavior.

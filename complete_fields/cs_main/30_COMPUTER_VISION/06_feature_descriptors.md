@@ -14,6 +14,10 @@ sources: [Lowe 2004 SIFT, Rublee et al. 2011 ORB, Bay et al. 2006 SURF, Harris &
 evidence_class: widely_accepted_practice
 related: [cv-01, cv-08, cv-11]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/06_feature_descriptors.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Feature Descriptors and Local Features in Computer Vision

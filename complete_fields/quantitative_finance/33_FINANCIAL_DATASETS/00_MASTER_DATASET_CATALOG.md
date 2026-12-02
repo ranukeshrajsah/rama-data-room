@@ -1,3 +1,12 @@
+---
+title: "Financial Datasets — Master Catalog"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/00_MASTER_DATASET_CATALOG.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Catalog of major financial datasets used in quantitative research: coverage, frequency, cost, access method, and typical uses."
+---
 # Financial Datasets — Master Catalog
 
 **Status:** Deep (first pass)

@@ -13,6 +13,10 @@ sources: ["Katz & Lindell — Introduction to Modern Cryptography", "Boneh & Sho
 evidence_class: mathematically_proven
 related: [cr-002, cr-006, cr-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/01_foundations_formal_security_models.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cryptographic Foundations: Formal Security Models

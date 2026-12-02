@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bullock, Hopkins & Popper 2005; Bullock & Heiligenberg 1986; Montgomery & Bodznick 1999; Carr & Miles 1984
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/electroreception.md
+document_type: document
 ---
 
 Electroreception is the sense of detecting electric fields or electric currents. It is found primarily in aquatic animals — fish, amphibians, and some invertebrates — where water conducts electricity. This document covers the types of electroreception, their anatomical basis, and their ecological functions.

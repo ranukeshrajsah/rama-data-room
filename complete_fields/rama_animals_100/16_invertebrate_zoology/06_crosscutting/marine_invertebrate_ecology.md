@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 habitat: marine
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/marine_invertebrate_ecology.md
 ---
 
 Marine invertebrates dominate ocean biodiversity and perform essential ecosystem functions: they build reefs, process nutrients, support fisheries, and drive biogeochemical cycles. This document surveys the major marine invertebrate habitats and the ecological roles of their inhabitants.

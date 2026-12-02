@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/comparative_anatomy_and_serial_homology.md
 ---
 
 **Comparative anatomy** is the study of anatomical similarities and differences across animal species — the discipline that, since Cuvier, Owen, and Darwin, has been central to reconstructing evolutionary relationships and understanding functional design. Its core concepts — **homology**, **analogy**, **serial homology**, and **evolutionary novelty** — provide the vocabulary for comparing bodies across 600+ million years of animal evolution. This document covers the principles and methods of comparative anatomy.

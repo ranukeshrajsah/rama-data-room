@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/pollination_related_floral_traits.md
 ---
 
 Floral traits are adaptations for pollination — the transfer of pollen from anther to stigma. These traits reflect coevolution between plants and pollinators and determine reproductive success.

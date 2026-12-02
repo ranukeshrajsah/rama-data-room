@@ -1,3 +1,11 @@
+---
+title: 10 rwandan genocide
+corpus_id: main
+corpus_path: main/01_important_events/10_rwandan_genocide.md
+document_type: document
+last_reviewed: 2026-11-30
+the_rwandan_genocide: THE HUNDRED DAYS THAT SHOCKED THE WORLD
+---
 ================================================================================
 THE RWANDAN GENOCIDE: THE HUNDRED DAYS THAT SHOCKED THE WORLD
 A Comprehensive Treatise on the Genocide That Revealed the Failure of the International Community

@@ -5,6 +5,10 @@ department: "05_GEOMORPHOLOGY"
 authoring_agent: "AG-09"
 date: 2026-11-24
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/05_GEOMORPHOLOGY/glacial_coastal_aeolian/glacial_coastal_aeolian_geomorphology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Glacial, Coastal, and Aeolian Geomorphology — Ice, Sea, and Wind Systems

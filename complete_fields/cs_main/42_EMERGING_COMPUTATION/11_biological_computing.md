@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "experimentally_demonstrated"
 related: ["em-001", "em-004", "em-012"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/42_EMERGING_COMPUTATION/11_biological_computing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Biological and Bio-Inspired Computing

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Stearns 1992; Roff 2002; Begon, Townsend & Harper 2006; Ricklefs & Miller 2014
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/life_history_strategies.md
 ---
 
 Life-history strategy describes how an animal allocates its limited energy and time among growth, reproduction, survival, and dispersal across its lifetime. Life histories vary enormously — from mayflies that live for hours as adults to tortoises that live for centuries — and these differences reflect evolutionary trade-offs shaped by mortality, resource availability, and environmental predictability. This document covers the major life-history axes, the theory explaining them, and their population-level consequences.

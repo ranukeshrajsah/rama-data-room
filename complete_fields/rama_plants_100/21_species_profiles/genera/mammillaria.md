@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/mammillaria.md
 ---
 
 *Mammillaria* Haw. is a genus of cacti in the family Cactaceae, comprising roughly 200 species of small, globose to cylindrical cacti native to Mexico and the southwestern United States. The genus is best known for its "nipple cactus" name (from the Latin *mammilla*, nipple) and its importance in cactus horticulture.

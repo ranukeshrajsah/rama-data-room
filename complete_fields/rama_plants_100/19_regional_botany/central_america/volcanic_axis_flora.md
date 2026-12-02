@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/central_america/volcanic_axis_flora.md
 ---
 
 **The Central American Volcanic Axis** (also called the **Central American Volcanic Arc** or **Central American Volcanic Belt**) is the chain of active and dormant volcanoes running roughly north–south through Guatemala, El Salvador, Honduras, Nicaragua, and Costa Rica — a ~1,500-km volcanic spine that has shaped the region's flora through its **volcanic soils, elevation gradients, and disturbance regimes**. The volcanic axis is the geologic backbone of Central America and a major determinant of its plant distribution — see *central_american_flora.md* for the broader regional context and *isthmus_biogeography.md* for the biogeographic significance of the isthmus.

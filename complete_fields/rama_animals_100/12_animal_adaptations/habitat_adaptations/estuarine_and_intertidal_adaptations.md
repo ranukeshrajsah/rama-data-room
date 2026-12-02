@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Barnes 1980; Denny & Wethey 2001; Ragazzola et al. 2013; Little 2000
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/estuarine_and_intertidal_adaptations.md
+document_type: document
 ---
 
 Estuaries and intertidal zones are among the most physically challenging habitats on Earth — alternating submersion and exposure, fluctuating salinity, temperature extremes, wave action, and desiccation risk. Animals living in these environments have evolved remarkable adaptations to survive the constant change. This document covers the physiological, morphological, and behavioural adaptations of estuarine and intertidal animals.

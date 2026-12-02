@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [nutrition, energy metabolism, autotroph, heterotroph, chemolithotroph, phototroph, respiration, fermentation, electron acceptor, oxygen requirement, obligate anaerobe, facultative anaerobe, microaerophile, growth factor, essential elements]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/10_MICROBIAL_METABOLISM/CH050_MICROBIAL_NUTRITION_AND_ENERGY_METABOLISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Nutrition and Energy Metabolism — Growth Requirements, Trophic Classifications, and Respiratory Strategies

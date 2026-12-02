@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/sequoia.md
 ---
 
 *Sequoia* Endl. is a monotypic genus of the cypress family Cupressaceae containing the coast redwood (*S. sempervirens*), the tallest tree on Earth. It is restricted to a narrow coastal strip of northern California and southern Oregon.

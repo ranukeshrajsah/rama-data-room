@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/monstera.md
 ---
 
 *Monstera* Adans. is a genus of flowering plants in the family Araceae, comprising roughly 45–50 species of epiphytic and lithophytic aroids native to the Neotropics. The genus is best known for its large, showy leaves with natural perforations and splits, and its importance as a houseplant and landscape plant.

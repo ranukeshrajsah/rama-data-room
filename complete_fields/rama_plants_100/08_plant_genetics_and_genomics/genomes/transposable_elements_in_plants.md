@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/genomes/transposable_elements_in_plants.md
 ---
 
 **Transposable elements (TEs)** — also called **transposons** or **jumping genes** — are DNA sequences that can move from one location in the genome to another, or that can replicate themselves within the genome. In plants, TEs constitute the majority of nuclear DNA in most species — often 50–90% of the genome — and are the primary drivers of genome size variation, a major source of mutation, and important agents of evolutionary innovation.

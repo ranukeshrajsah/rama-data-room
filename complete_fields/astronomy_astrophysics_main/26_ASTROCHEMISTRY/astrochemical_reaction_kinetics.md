@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [reaction kinetics, rate coefficients, activation barriers, tunneling, Arrhenius, capture theory, transition state theory, dissociative recombination, low-temperature chemistry]
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/astrochemical_reaction_kinetics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Astrochemical Reaction Kinetics

@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Market Microstructure Classics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/08_MARKET_MICROSTRUCTURE_CLASSICS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The foundational literature on asymmetric information, price formation, order flow, liquidity, market making, and empirical market microstructure. The annotations emphasize the theory-to-evidence pipeline from Kyle (1985) and Glosten–Milgrom (1985) through Hasbrouck and O’Hara’s syntheses and the modern empirical literature."
+---
 # Annotated Bibliography — Market Microstructure Classics
 
 **Status:** Deep  

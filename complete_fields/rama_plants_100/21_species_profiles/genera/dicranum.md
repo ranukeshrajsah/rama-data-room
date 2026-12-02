@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/dicranum.md
 ---
 
 *Dicranum* Hedw. is the sword moss genus of the family Dicranaceae, containing roughly 100–200 species distributed worldwide. Sword mosses are small to medium mosses that are among the most common and widespread of all mosses, often found in forest habitats and on tree trunks.

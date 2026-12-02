@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 3022, Traditional IP Network Address Translator", "RFC 2663, IP Network Address Translator (NAT) Terminology and Considerations", "RFC 2973, IPv6 Router Alert Option", "NIST SP 800-41 Rev.1, Guidelines on Firewalls and Firewall Policy", "Kindervag, 'No More Chewy Centers', Forrester, 2010"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/13_nat_firewalls.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # NAT, Firewalls, and Perimeter Defense

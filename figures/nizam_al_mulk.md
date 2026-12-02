@@ -1,3 +1,10 @@
+---
+title: Nizam al-Mulk
+corpus_id: figures
+corpus_path: figures/nizam_al_mulk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Nizam al-Mulk
 
 Nizam al-Mulk (literally "Regulator of the Kingdom"), whose personal name was Abu Ali Hasan ibn Ali ibn Ishaq al-Tusi, was the powerful vizier who effectively governed the Seljuk Empire during the second half of the eleventh century. Born in Tus in Khorasan around 1018, he entered Seljuk service and rose through the ranks to become the chief minister to two sultans, Alp Arslan and later Malik-Shah I. Alongside the sultan he coordinated the empire's military campaigns, administered its vast territories stretching from Syria to the Oxus River, and left behind the most influential treatise on statecraft written in the Islamic world, the *Siyasatnama* ("Book of Government"). He was assassinated in 1092, a victim of the intersection between court politics and an emergent Ismaili movement, and his legacy endures both in the durability of Seljuk institutions and in the history of political thought.

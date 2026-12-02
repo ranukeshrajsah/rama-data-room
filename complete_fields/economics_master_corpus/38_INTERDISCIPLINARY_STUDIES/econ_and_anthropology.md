@@ -1,3 +1,11 @@
+---
+title: "Economics × Anthropology — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_anthropology.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Cultural economics, economic anthropology, and the anthropological critique of economic universalism — where cultural variation enriches economic theory and where it challenges its foundations."
+---
 # Economics × Anthropology — Method Transfer Notes
 
 **Scope:** Cultural economics, economic anthropology, and the anthropological critique of economic universalism — where cultural variation enriches economic theory and where it challenges its foundations.

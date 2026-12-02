@@ -15,6 +15,7 @@ evidence_type: mixed
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/learning_cognition_sentience/cognitive_bias_and_affective_states.md
 ---
 
 # Cognitive Bias and Affective States in Animals

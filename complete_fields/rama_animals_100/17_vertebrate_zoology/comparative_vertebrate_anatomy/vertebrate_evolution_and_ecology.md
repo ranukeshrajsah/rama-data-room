@@ -9,6 +9,8 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_evolution_and_ecology.md
+document_type: document
 ---
 
 Vertebrate evolution spans over 500 million years and encompasses the origin of chordates, the rise of fishes, the conquest of land by tetrapods, the evolution of amniotes, the rise of dinosaurs and birds, the Cenozoic radiation of mammals, and the ongoing diversification of modern vertebrates. This document reviews the major evolutionary transitions, ecological patterns, and conservation challenges facing vertebrates.

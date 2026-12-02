@@ -1,3 +1,10 @@
+---
+title: "D030 — Photochemistry and Radiation Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D030_photochemistry_radiation.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D030 — Photochemistry and Radiation Chemistry
 - Domain ID: D030
 - Department: VI — Reaction Chemistry and Chemical Dynamics

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/biogeographic_realm_boundaries.md
 ---
 
 **Biogeographic realms** are the eight largest-scale units of terrestrial biodiversity recognized by conservation biologists (Olson et al. 2001; Dinerstein et al. 2017), each characterized by distinct assemblages of species reflecting continental history. They differ from floristic kingdoms in scale and purpose: realms cover all taxa and are used for conservation planning, whereas floristic kingdoms describe plant patterns specifically. This document maps the major realm boundaries as they affect plant distribution.

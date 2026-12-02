@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/epigenetics/histone_modifications.md
 ---
 
 Histone modifications in plants are covalent chemical changes to histone proteins — methylation, acetylation, phosphorylation, ubiquitination, and others — that alter chromatin structure and gene accessibility without changing DNA sequence. They constitute the second major layer of epigenetic regulation (with DNA methylation, see `dna_methylation_in_plants.md`), marking genes and chromatin domains as active, repressed, or poised. Plant histone modifications regulate development (floral transition, meristem maintenance), stress responses, transposon silencing, and are increasingly implicated in heritable epigenetic phenomena (Buchanan et al.; Pikaard & Mittelsten Scheid 2014; see `chromatin_remodeling.md`).

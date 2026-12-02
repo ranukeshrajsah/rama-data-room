@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Volatility and Stochastic Volatility Literature"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/07_VOLATILITY_RESEARCH_STOCHASTIC_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The econometric and mathematical literature on volatility clustering, GARCH-family models, stochastic volatility, realized volatility, rough volatility, and volatility derivatives. Entries emphasize how empirical regularities became implementable pricing and risk models."
+---
 # Annotated Bibliography — Volatility and Stochastic Volatility Literature
 
 **Status:** Deep  

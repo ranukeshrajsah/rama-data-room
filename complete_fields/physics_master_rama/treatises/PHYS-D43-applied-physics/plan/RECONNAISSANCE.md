@@ -1,3 +1,13 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D43-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (10 installments planned; blueprint standard tier, §13)"
+---
 # PHYS-D43 APPLIED PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D43-RECON

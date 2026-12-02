@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-202
 keywords: [lgbtq-mental-health, minority-stress, stigma, resilience, disparities]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/34_IDENTITY_DIVERSITY/CH202_LGBTQ_MENTAL_HEALTH_MINORITY_STRESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # LGBTQ+ Mental Health and Minority Stress

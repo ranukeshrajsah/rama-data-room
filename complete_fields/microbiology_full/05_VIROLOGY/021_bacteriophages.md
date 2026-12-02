@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-21
 keywords: [bacteriophage, lytic cycle, lysogenic cycle, prophage, transduction, phage therapy, CRISPR, phage display, lytic enzymes, phage ecology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/021_bacteriophages.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bacteriophages

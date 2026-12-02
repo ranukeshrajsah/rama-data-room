@@ -1,3 +1,12 @@
+---
+title: "PHYS-D12 ELECTRODYNAMICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works; DOIs/ISBNs are included where stable. No fabricated sources."
+citation_convention: "entries may be cited in-text as [D12-Bnn]."
+---
 # PHYS-D12 ELECTRODYNAMICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works; DOIs/ISBNs are included where stable. No fabricated sources.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/morphological_identification.md
 ---
 
 **Morphological identification** is the process of naming a plant specimen by comparing its observable structural characters — habit, leaves, stems, flowers, fruits, and microscopic features — against the diagnostic characters of known taxa. Morphology remains the primary basis of plant identification: it requires no special equipment for most groups, works in the field, and is the foundation of herbarium curation and most taxonomic revisions. This document describes the characters used, the organs examined, and the practical approach to morphological identification; see `vegetative_vs_floral_identification.md`, `fruit_and_seed_identification.md`, `microscopic_identification.md`, and `identification_uncertainty.md`.

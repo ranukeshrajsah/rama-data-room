@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["idc-004", "idc-006", "idc-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/40_INTERDISCIPLINARY_COMPUTING/09_edtech_learning_analytics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Educational Technology and Learning Analytics

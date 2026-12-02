@@ -10,6 +10,7 @@ geographic_scope: global — lawns and turf areas worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/landscape_plants/lawn_and_turf_grasses.md
 ---
 
 **Lawn and turf grasses** are grass species cultivated for ground cover in lawns, sports fields, parks, golf courses, and other managed turf areas. Turf grasses are selected for their ability to form dense, uniform stands that tolerate mowing, traffic, and environmental stress. Turf management is a major component of landscape horticulture, requiring knowledge of grass physiology, soil science, irrigation, and pest management.

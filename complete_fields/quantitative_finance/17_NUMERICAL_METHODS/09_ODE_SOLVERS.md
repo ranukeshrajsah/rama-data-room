@@ -1,3 +1,10 @@
+---
+title: "09 — Ordinary Differential Equations: IVP Solvers"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/09_ODE_SOLVERS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09 — Ordinary Differential Equations: IVP Solvers
 
 ## 9.1 Problem formulation

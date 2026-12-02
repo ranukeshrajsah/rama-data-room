@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: skeletal, digestive, integumentary
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/04_deuterostomes/echinoderm_regeneration.md
 ---
 
 Echinoderms are among the most regenerative animals, capable of replacing lost arms, body parts, and even entire body discs. This document examines the mechanisms, diversity, and ecological significance of regeneration and autotomy in echinoderms.

@@ -981,6 +981,10 @@ source_note: >
   bhakti, Vedanta schools) and geography-specific (Mathura, Vrindavan,
   Dwarka) records should become independent knowledge.topic records linked
   via related_topics/related_record_ids.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/shree_krishna.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Shree Krishna
 

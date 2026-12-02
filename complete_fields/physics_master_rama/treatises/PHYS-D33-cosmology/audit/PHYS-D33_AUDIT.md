@@ -1,3 +1,11 @@
+---
+title: "PHYS-D33 COSMOLOGY — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D33-cosmology/audit/PHYS-D33_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor pass:** post-installment verification per standards/AUDIT_PROMPT.md · **Scope:** all 10 installments + errata, plan/, 00_metadata.json."
+---
 # PHYS-D33 COSMOLOGY — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor pass:** post-installment verification per standards/AUDIT_PROMPT.md · **Scope:** all 10 installments + errata, plan/, 00_metadata.json.

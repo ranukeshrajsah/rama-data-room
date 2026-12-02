@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p1-3
 keywords: [real analysis, sequences, series, limits, calculus, multivariable calculus, linear algebra, optimization, measure theory]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/01_FOUNDATIONS/CH003_MATHEMATICAL_PREREQUISITES_II_ANALYSIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Mathematical Prerequisites II — Analysis for Statistics
 

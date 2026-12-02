@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [multi-omics, metatranscriptomics, metaproteomics, metabolomics, lipidomics, network analysis, metabolic modeling, constraint-based modeling, flux balance analysis, microbial communities, artificial intelligence, machine learning]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/23_MICROBIAL_BIOINFORMATICS/CH112_omics_and_computational_systems_biology.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Multi-Omics and Computational Systems Biology in Microbiology

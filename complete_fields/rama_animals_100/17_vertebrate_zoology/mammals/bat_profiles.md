@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/bat_profiles.md
 ---
 
 Bats (order Chiroptera) are the second-most diverse order of mammals, with ~1,400 species found worldwide (except Antarctica and some oceanic islands). They are the only mammals capable of true powered flight, and they have evolved a remarkable diversity of ecological roles, from insectivores to frugivores to nectarivores to carnivores. This document provides detailed profiles of major bat families and species.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/glucosinolates_and_sulfur_compounds.md
 ---
 
 **Glucosinolates** are sulfur-containing defense compounds characteristic of the Brassicaceae family (mustard, cabbage, broccoli, radish) and related families — over 130 identified structures. They are stored in vacuoles and hydrolyzed by **myrosinase** upon tissue disruption to produce **isothiocyanates**, **nitriles**, and other bioactive compounds that deter herbivores and pathogens. This document covers glucosinolate biosynthesis, hydrolysis, and ecological functions.

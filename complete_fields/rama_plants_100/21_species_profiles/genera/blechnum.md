@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/blechnum.md
 ---
 
 *Blechnum* L. is the deer fern genus of the family Blechnaceae, containing roughly 150–250 species distributed worldwide but especially diverse in Australasia, the Pacific, and tropical mountains. Blechnums range from small rock ferns to large tree-like species of rainforest understoreys.

@@ -1,14 +1,15 @@
 ---
-title: C3 Photosynthesis: Pathway, Ecology, and Physiology
+title: "C3 Photosynthesis: Pathway, Ecology, and Physiology"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/photosynthesis/c3_photosynthesis.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_plant_physiology
 subdomain: photosynthesis
 topic: c3_photosynthesis
-document_type: mechanism
-biological_scale: organismal — ecosystem
+biological_scale: "organismal — ecosystem"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

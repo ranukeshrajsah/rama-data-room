@@ -1,3 +1,10 @@
+---
+title: Olympe de gouges
+corpus_id: figures
+corpus_path: figures/olympe_de_gouges.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          OLYMPE DE GOUGES
               A Comprehensive Historical Biography

@@ -1,3 +1,11 @@
+---
+title: "Shipping & Logistics"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/shipping_logistics.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for maritime shipping and logistics — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Shipping & Logistics
 
 **Purpose:** Sector reference for maritime shipping and logistics — structure, key firms, economic drivers, regulation, trends, and data sources.

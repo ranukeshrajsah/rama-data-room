@@ -1,3 +1,10 @@
+---
+title: "Department 03 — History & Philosophy of Astronomy"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/03_HISTORY_AND_PHILOSOPHY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 03 — History & Philosophy of Astronomy
 
 Master-corpus treatises on the history and philosophy of astronomy —

@@ -1,3 +1,10 @@
+---
+title: 15.14 Conformal Prediction and Uncertainty Quantification for Financial Forecasts
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/14_CONFORMAL_PREDICTION_UNCERTAINTY_QUANTIFICATION_FINANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.14 Conformal Prediction and Uncertainty Quantification for Financial Forecasts
 
 ## 15.14.1 Overview

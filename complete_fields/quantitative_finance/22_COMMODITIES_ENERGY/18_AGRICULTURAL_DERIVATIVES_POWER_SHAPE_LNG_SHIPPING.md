@@ -1,3 +1,10 @@
+---
+title: "22.18 Agricultural Derivatives Deep Dive, Power Derivatives/Shape Risk, and LNG Shipping Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/18_AGRICULTURAL_DERIVATIVES_POWER_SHAPE_LNG_SHIPPING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.18 Agricultural Derivatives Deep Dive, Power Derivatives/Shape Risk, and LNG Shipping Markets
 
 ## 1. Introduction

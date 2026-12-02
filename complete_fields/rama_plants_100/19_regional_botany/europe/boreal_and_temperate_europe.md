@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/europe/boreal_and_temperate_europe.md
 ---
 
 **Boreal and temperate Europe** covers northern and central Europe — Scandinavia, the British Isles, Germany, Poland, and eastern Europe — a region of temperate deciduous forest, boreal taiga, and tundra, with ~8,000–10,000 vascular plant species (estimates vary). The flora is characterized by circumboreal species, Holarctic disjunctions, and post-glacial recolonization.

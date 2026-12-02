@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/rafflesia.md
 ---
 
 *Rafflesia* R.Br. is a genus of flowering plants in the family Rafflesiaceae, comprising roughly 40 species of parasitic plants native to tropical Southeast Asia. The genus is best known for *Rafflesia arnoldii* — the largest flower in the world — and its importance as a biological curiosity and conservation flagship.

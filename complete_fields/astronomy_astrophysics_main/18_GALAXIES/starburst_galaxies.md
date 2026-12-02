@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [starburst galaxies, star formation rate, Schmidt law, superwind, M82, Antennae, ULIRGs, LIRGs, nuclear starburst, feedback]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/starburst_galaxies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Starburst Galaxies

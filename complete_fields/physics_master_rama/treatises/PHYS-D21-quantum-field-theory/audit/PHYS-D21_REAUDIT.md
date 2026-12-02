@@ -1,3 +1,11 @@
+---
+title: "PHYS-D21 QUANTUM FIELD THEORY — REAUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/audit/PHYS-D21_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** disposition of all findings in `audit/PHYS-D21_AUDIT.md`."
+---
 # PHYS-D21 QUANTUM FIELD THEORY — REAUDIT
 
 **Date:** 2026-11-24 · **Scope:** disposition of all findings in `audit/PHYS-D21_AUDIT.md`.

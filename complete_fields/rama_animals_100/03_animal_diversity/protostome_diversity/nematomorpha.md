@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/nematomorpha.md
 ---
 
 Nematomorphs (phylum Nematomorpha), commonly called horsehair worms or Gordian worms, are long, thin, unsegmented worms — typically 5–100 cm long and only 1–3 mm thick — that are best known for their bizarre life cycle, in which adult worms live in water but their larvae parasitize terrestrial arthropods, often killing their hosts. With roughly 350 described species found worldwide, nematomorphs are ecdysozoans — relatives of nematodes and arthropods — and their life cycle is one of the most remarkable in the animal kingdom. This document profiles nematomorph biology, life cycle, ecology, and evolutionary significance.

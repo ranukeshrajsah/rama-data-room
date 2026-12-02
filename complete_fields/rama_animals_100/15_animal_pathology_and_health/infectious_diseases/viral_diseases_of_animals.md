@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/infectious_diseases/viral_diseases_of_animals.md
 ---
 
 Viruses are obligate intracellular parasites that replicate using host cell machinery. They are classified by their nucleic acid type (DNA or RNA), genome structure, and replication strategy. Viral diseases affect all animals and range from mild, self-limiting infections to severe, often fatal diseases. This document covers major viral diseases of animals, organized by virus family and host species. Treatment protocols are not provided; this is educational content.

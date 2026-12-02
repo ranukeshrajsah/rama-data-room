@@ -1,3 +1,10 @@
+---
+title: Mary Seacole
+corpus_id: figures
+corpus_path: figures/mary_seacole.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Mary Seacole
 
 ## Early Life and Medical Training

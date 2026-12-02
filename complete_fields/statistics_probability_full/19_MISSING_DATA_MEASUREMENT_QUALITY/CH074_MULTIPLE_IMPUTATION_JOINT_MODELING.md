@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p19-21
 keywords: [multiple imputation, MI, joint modeling, FCS, MICE, data augmentation, EM algorithm, Rubin's rules, sensitivity analysis, monotone missingness, nonignorable missingness]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/19_MISSING_DATA_MEASUREMENT_QUALITY/CH074_MULTIPLE_IMPUTATION_JOINT_MODELING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Multiple Imputation, Joint Modeling, and Sensitivity Analysis

@@ -1,3 +1,10 @@
+---
+title: "Samori Touré"
+corpus_id: figures
+corpus_path: figures/samori_ture.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Samori Touré
 
 Samori Touré (also spelled Samory Touré or Samory Toure) was a West African military leader and state-builder who founded the Wassoulou Empire in what is now Guinea, Mali, and Côte d'Ivoire. Born around 1830 or 1832 into the Dyula merchant class, he rose to power through military genius and political skill, and he became one of the most formidable opponents of French colonial expansion in West Africa.

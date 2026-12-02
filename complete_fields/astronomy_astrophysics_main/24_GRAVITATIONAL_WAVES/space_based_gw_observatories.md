@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: gravitational_waves_specialist
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/24_GRAVITATIONAL_WAVES/space_based_gw_observatories.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Space-Based Gravitational-Wave Observatories

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; pepper pathology literature; Indian Council of Agricultural Research
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/black_pepper_wilt.md
 ---
 
 **Black pepper wilt** is a vascular wilt disease of black pepper (*Piper nigrum*) caused by the soil-borne oomycete *Phytophthora capsici*. It is one of the most important diseases of black pepper, causing severe losses in plantations, particularly in India, Indonesia, and other Southeast Asian countries where pepper is a major spice crop. The disease is characterized by wilting and death of vines and is a major constraint to pepper production.

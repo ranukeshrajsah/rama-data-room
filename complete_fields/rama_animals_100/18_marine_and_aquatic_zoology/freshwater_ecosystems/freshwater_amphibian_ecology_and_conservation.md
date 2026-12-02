@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_amphibian_ecology_and_conservation.md
 ---
 
 Freshwater amphibians—frogs, toads, salamanders, and other amphibians that live in or depend on freshwater habitats—are among the most diverse and important vertebrate groups in freshwater ecosystems. Amphibians play critical roles in freshwater food webs and are important indicators of freshwater ecosystem health. This document describes freshwater amphibian ecology, the amphibians that live in freshwater, and the conservation challenges they face.

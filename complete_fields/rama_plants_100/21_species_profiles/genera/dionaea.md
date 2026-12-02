@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/dionaea.md
 ---
 
 *Dionaea* J.Ellis is a monotypic genus of the sundew family Droseraceae, containing only the Venus flytrap (*D. muscipula*) — the most famous carnivorous plant in the world. It is endemic to a small region of the southeastern United States.

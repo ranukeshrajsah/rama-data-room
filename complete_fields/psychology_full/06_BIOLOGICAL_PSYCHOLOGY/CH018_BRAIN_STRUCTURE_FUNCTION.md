@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-018
 keywords: [brain-anatomy, brain-structure, brain-function, cerebral-cortex, subcortical-structures, neuroimaging]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/06_BIOLOGICAL_PSYCHOLOGY/CH018_BRAIN_STRUCTURE_FUNCTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Brain Structure and Function

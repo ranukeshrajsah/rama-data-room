@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [innate immunity, barriers, pattern recognition receptors, TLR, NLR, phagocytosis, complement, inflammation, neutrophils, macrophages, NK cells, antimicrobial peptides, trained immunity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/16_IMMUNOLOGICAL_MICROBIOLOGY/CH086_INNATE_IMMUNITY_BARRIERS_PRRS_PHAGOCYTOSIS_COMPLEMENT_INFLAMMATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Innate Immunity Against Microbes: Barriers, Pattern Recognition, Phagocytosis, Complement, and Inflammation

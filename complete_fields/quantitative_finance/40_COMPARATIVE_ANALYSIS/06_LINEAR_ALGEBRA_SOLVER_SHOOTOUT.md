@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Linear Algebra Solver Shootout: LU vs QR vs Iterative Methods"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/06_LINEAR_ALGEBRA_SOLVER_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of linear system solvers for quantitative finance: LU decomposition, QR factorization, and iterative methods (CG, GMRES, multigrid) for dense and sparse systems in portfolio optimization, PDE solvers, and large-scale factor models."
+---
 # Comparative Analysis — Linear Algebra Solver Shootout: LU vs QR vs Iterative Methods
 
 **Status:** Deep (expanded)

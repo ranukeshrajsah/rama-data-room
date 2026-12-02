@@ -1,3 +1,12 @@
+---
+title: "PHYS-D21 QUANTUM FIELD THEORY — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24"
+target_justification: "Blueprint §13 assigns D21 the elevated 80k band. The deviation from the standard 75k baseline is documented here: QFT is the corpus's principal method domain for relativistic quantum physics and supplies formalism consumed by D22, D26–D30, D33, D42, D46, and D47. Allocation therefore increases Parts 3–7 (concepts, mathematics, equations, frameworks, phenomena) and Part 10 (advanced methods) relative to the blueprint percentage table; Parts 11–15 remain compact because comparative, reference, and"
+---
 # PHYS-D21 QUANTUM FIELD THEORY — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24

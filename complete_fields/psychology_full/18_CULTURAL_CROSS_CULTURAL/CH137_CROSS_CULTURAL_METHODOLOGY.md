@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-137
 keywords: [cross-cultural-methodology, measurement-invariance, emic-etic, translation-equivalence, sampling-bias, construct-validity, comparative-research]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH137_CROSS_CULTURAL_METHODOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cross-Cultural Methodology and Measurement Validity

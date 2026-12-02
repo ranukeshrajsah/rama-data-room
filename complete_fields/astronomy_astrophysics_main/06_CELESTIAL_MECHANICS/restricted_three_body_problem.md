@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: celestial_mechanics_specialist
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/06_CELESTIAL_MECHANICS/restricted_three_body_problem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Restricted Three-Body Problem

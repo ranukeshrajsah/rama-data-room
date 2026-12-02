@@ -1,3 +1,10 @@
+---
+title: PHYS-D43-applied-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D43-applied-physics
 
 PHYS-D43-applied-physics — part of the Rama platform.

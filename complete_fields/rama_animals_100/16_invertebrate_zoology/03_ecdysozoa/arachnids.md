@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/arachnids.md
 ---
 
 Arachnida is a class of chelicerate arthropods containing spiders, scorpions, mites, ticks, harvestmen, pseudoscorpions, and related groups. With over 100,000 described species, arachnids are among the most diverse arthropod groups and occupy nearly every terrestrial habitat, with some species in freshwater and marine environments.

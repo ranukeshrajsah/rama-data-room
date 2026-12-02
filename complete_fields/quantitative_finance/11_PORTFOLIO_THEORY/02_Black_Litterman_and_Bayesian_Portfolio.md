@@ -1,3 +1,10 @@
+---
+title: "02 — Black-Litterman Model and Bayesian Portfolio Optimization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/02_Black_Litterman_and_Bayesian_Portfolio.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02 — Black-Litterman Model and Bayesian Portfolio Optimization
 
 ## 2.1 The Problem Black-Litterman Solves

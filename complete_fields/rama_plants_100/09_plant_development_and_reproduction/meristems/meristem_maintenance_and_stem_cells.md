@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Graham et al. 2006 (Plant Development); Laux et al. 2010; Heidstra & Escrihuela 2017
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/meristems/meristem_maintenance_and_stem_cells.md
 ---
 
 Plant meristems are sustained by populations of **stem cells** — undifferentiated cells that divide asymmetrically, producing one daughter that remains a stem cell and one that differentiates into a specialized cell. This process allows meristems to grow indefinitely while continuously generating new tissues. Stem-cell biology in plants is fundamentally different from that in animals: plant stem cells are not confined to a fixed niche, are surrounded by differentiated cells that can re-specify as stem cells after damage, and have no equivalent of senescence.

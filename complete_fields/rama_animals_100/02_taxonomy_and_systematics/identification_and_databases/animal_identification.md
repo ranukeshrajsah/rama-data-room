@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/identification_and_databases/animal_identification.md
 ---
 
 Identifying animals — determining which species an individual belongs to — is a fundamental task in zoology, conservation, agriculture, medicine, and everyday life. It requires knowledge of diagnostic characters, familiarity with identification tools, and awareness of the limitations and uncertainties of identification. This document explains how animal identification works, the tools used, the challenges involved, and the role of modern technology in the process.

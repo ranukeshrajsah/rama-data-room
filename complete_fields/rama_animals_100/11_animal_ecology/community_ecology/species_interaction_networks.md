@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bascompte 2009; Jordano et al. 2003; Poulin et al. 2008; Blüthgen et al. 2008
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/species_interaction_networks.md
+document_type: document
 ---
 
 Species interaction networks map who interacts with whom in a community — pollinators and flowers, parasites and hosts, predators and prey, seed dispersers and plants. Network analysis has transformed community ecology by revealing emergent properties of complex interaction webs that cannot be understood from pairwise studies alone. This document covers the structure, dynamics, and ecological significance of species interaction networks, with emphasis on pollination and host–parasite networks.

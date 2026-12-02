@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "experimentally_demonstrated"
 related: ["qc-001", "qc-004", "qc-006", "qc-009", "qc-007"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/38_QUANTUM_COMPUTING/13_quantum_simulation_and_networking.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quantum Simulation and Quantum Networking

@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [backpropagation, chain rule, neural networks, automatic differentiation]
 sources: [Rumelhart-Hinton-Williams 1986, Goodfellow "Deep Learning"]
 related: [eq-gradient-descent, eq-attention-softmax]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_backpropagation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Backpropagation

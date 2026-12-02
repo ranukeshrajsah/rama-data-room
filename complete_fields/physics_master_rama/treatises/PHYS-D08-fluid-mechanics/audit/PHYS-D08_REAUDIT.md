@@ -1,3 +1,12 @@
+---
+title: "PHYS-D08 — RE-AUDIT (post-errata verification)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/audit/PHYS-D08_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** `audit/PHYS-D08_AUDIT.md` (verdict audited_with_flags), `installments/PHYS-D08-ERRATA-01.md`, `installments/PHYS-D08-ERRATA-02.md`, `plan/BIBLIOGRAPHY.md` (B01–B123), `standards/STANDARDS_ADDENDUM.md` §S4, `standards/AUDIT_PROMPT.md`."
+method: "re-verified every errata entry E1–E7 against the cited installment locations; re-derived the E7 friction-factor recomputation and the ERRATA-02 CHF estimate; spot-checked new bibliography keys B120–B123 for realness."
+---
 # PHYS-D08 — RE-AUDIT (post-errata verification)
 
 **Date:** 2026-11-24 · **Basis:** `audit/PHYS-D08_AUDIT.md` (verdict audited_with_flags), `installments/PHYS-D08-ERRATA-01.md`, `installments/PHYS-D08-ERRATA-02.md`, `plan/BIBLIOGRAPHY.md` (B01–B123), `standards/STANDARDS_ADDENDUM.md` §S4, `standards/AUDIT_PROMPT.md`.

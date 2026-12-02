@@ -18,6 +18,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["emb-002", "emb-007", "emb-010", "emb-012"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/37_EMBEDDED_SYSTEMS/09_edge_ai_tinyml.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Edge AI and TinyML

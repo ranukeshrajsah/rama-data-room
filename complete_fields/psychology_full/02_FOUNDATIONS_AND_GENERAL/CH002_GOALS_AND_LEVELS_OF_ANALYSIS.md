@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-002
 keywords: [levels-of-analysis, biological-psychology, cognitive-psychology, social-psychology, biopsychosocial]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH002_GOALS_AND_LEVELS_OF_ANALYSIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Goals and Levels of Psychological Analysis

@@ -1,3 +1,13 @@
+---
+title: "Case Study — Silicon Valley Bank Failure (2023)"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/06_SVB_FAILURE_2023.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+date: "March 8–12, 2023"
+theme: "Duration mismatch, uninsured deposits, social media bank run, and regulatory capture."
+---
 # Case Study — Silicon Valley Bank Failure (2023)
 
 **Status:** Deep

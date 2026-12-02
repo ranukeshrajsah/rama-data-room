@@ -1,3 +1,10 @@
+---
+title: Trajan
+corpus_id: figures
+corpus_path: figures/trajan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       TRAJAN, 53–117 CE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

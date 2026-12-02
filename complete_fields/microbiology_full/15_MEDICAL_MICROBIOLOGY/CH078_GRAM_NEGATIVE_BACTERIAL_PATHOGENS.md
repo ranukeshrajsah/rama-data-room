@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [Gram-negative bacteria, Enterobacterales, Escherichia coli, Salmonella, Shigella, Vibrio cholerae, Pseudomonas aeruginosa, Neisseria, Haemophilus, Legionella, Bordetella, Campylobacter, outer membrane, LPS]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH078_GRAM_NEGATIVE_BACTERIAL_PATHOGENS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Gram-Negative Bacterial Pathogens

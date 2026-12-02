@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/reproduction_development.md
 ---
 
 Invertebrate reproduction is extraordinarily diverse, reflecting adaptations to every conceivable habitat and life history. This document examines the mechanisms of gamete production, fertilization, and embryonic development across major invertebrate groups.

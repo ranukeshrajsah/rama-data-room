@@ -1,3 +1,10 @@
+---
+title: "14 — Building a Personal Brand and Public Track Record"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/14_personal_brand_public_track_record.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14 — Building a Personal Brand and Public Track Record
 
 ## 14.1 Why Personal Brand Matters

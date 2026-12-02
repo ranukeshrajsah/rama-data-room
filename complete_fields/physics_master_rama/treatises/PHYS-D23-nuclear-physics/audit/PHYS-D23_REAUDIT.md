@@ -1,3 +1,11 @@
+---
+title: "PHYS-D23 NUCLEAR PHYSICS — RE-AUDIT OF ERRATA"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/audit/PHYS-D23_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Auditor:** independent re-audit pass · **Scope:** `installments/PHYS-D23-ERRATA-01.md` (E-1–E-13), `audit/PHYS-D23_AUDIT.md` errata list, `plan/BIBLIOGRAPHY.md` B127–B143, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` rounds 1–3, `00_metadata.json`, and spot-checks of every installment location cited by the errata."
+---
 # PHYS-D23 NUCLEAR PHYSICS — RE-AUDIT OF ERRATA
 
 **Re-audit date:** 2026-11-24 · **Auditor:** independent re-audit pass · **Scope:** `installments/PHYS-D23-ERRATA-01.md` (E-1–E-13), `audit/PHYS-D23_AUDIT.md` errata list, `plan/BIBLIOGRAPHY.md` B127–B143, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` rounds 1–3, `00_metadata.json`, and spot-checks of every installment location cited by the errata.

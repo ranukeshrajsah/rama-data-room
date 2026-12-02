@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-060
 keywords: [attitudes, persuasion, attitude-change, cognitive-dissonance, elaboration-likelihood-model, social-psychology, attitude-formation]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/17_SOCIAL_PSYCHOLOGY/CH060_ATTITUDES_PERSUASION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Attitudes and Persuasion

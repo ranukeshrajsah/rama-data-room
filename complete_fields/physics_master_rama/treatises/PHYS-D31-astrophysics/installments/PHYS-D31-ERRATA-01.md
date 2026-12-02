@@ -1,3 +1,14 @@
+---
+title: "PHYS-D31 ASTROPHYSICS — ERRATA 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D31-astrophysics/installments/PHYS-D31-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+location: "Installment 05, §4.14.1, \"Worked example. Tully–Fisher for M31\"."
+problem: "The example uses approximate coefficients M_I ≈ −8.5 log v_rot − 3.2, which yields M_I ≈ −23.7 for v_rot ≈ 257 km/s — about 2 mag brighter than M31's actual M_I ≈ −21.5. The coefficients are too steep/offset; the illustrative conclusion (TF reproduces M31's distance to ~20%) is qualitatively right but the arithmetic is internally inconsistent."
+corrected_treatment: "The modern I-band Tully–Fisher relation is approximately"
+disposition: "The level-B flag in the original text is retained; readers should use the L ∝ v^4 slope relation and treat absolute zero-points as calibration-dependent. No prose rewrite; this note supersedes the numeric example."
+---
 # PHYS-D31 ASTROPHYSICS — ERRATA 01
 
 *Date: 2026-11-24. Issued per STANDARDS_ADDENDUM S4 following audit/PHYS-D31_AUDIT.md findings F1 and F3. Per protocol, original installment prose is NOT silently rewritten; corrections are recorded here.*

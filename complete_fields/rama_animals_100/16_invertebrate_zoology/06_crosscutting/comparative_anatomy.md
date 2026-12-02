@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: multi
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/comparative_anatomy.md
 ---
 
 Comparative anatomy asks how animal body plans are built and how they evolved. For invertebrates, this means comparing body symmetry, germ layers, body cavities, segmentation, and organ systems across phyla that diverged hundreds of millions of years ago. This document provides the anatomical framework used throughout the corpus.

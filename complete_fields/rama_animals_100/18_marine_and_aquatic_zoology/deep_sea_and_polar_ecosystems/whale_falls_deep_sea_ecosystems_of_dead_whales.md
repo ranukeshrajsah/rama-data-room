@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/whale_falls_deep_sea_ecosystems_of_dead_whales.md
 ---
 
 Whale falls—the carcasses of dead whales that sink to the deep seafloor—create unique and highly productive ecosystems in the deep ocean. A single whale fall can support a diverse community of organisms for decades, providing a concentrated food source in the food-poor deep sea. This document describes whale fall ecology, the organisms that colonize them, and their importance for deep-sea biodiversity.

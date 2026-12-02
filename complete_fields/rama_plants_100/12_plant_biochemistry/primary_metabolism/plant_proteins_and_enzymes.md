@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/primary_metabolism/plant_proteins_and_enzymes.md
 ---
 
 **Plant proteins** are the functional molecules of the cell — enzymes, structural proteins, transport proteins, signaling proteins, and storage proteins. Plants encode tens of thousands of proteins (the *Arabidopsis* genome encodes ~27,000 proteins; larger genomes encode more), and protein synthesis and regulation are central to plant growth, development, and responses to the environment. This document covers protein structure, synthesis, modification, and regulation; amino acid metabolism is detailed in `05_plant_cell_biology/cellular_metabolism/amino_acid_and_protein_metabolism.md`.

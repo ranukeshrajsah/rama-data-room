@@ -1,3 +1,10 @@
+---
+title: "Economic Indicators — Sectoral Output, Energy, and Environment"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/27_ECONOMIC_INDICATORS/sectoral_environmental.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Economic Indicators — Sectoral Output, Energy, and Environment
 
 ## Overview

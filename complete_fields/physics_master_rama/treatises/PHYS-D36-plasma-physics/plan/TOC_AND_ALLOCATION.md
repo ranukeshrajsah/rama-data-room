@@ -1,3 +1,12 @@
+---
+title: "PHYS-D36 PLASMA PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+word_allocation_deviation_note: "standard blueprint percentages are adjusted because plasma physics concentrates weight in kinetic theory, MHD, and fusion/instability phenomenology (Parts 4–7 receive ~52% of total). Parts 11–14 follow blueprint percentages. This is documented justification per Blueprint §13."
+---
 # PHYS-D36 PLASMA PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

@@ -11,6 +11,7 @@ evidence_type: historical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/history_of_botany/birth_of_modern_taxonomy_linnaeus.md
 ---
 
 The period roughly 1700–1850 saw the transformation of plant classification from Renaissance systems based on practical characters to the modern framework of binomial nomenclature, hierarchical ranks, and — eventually — evolutionary thinking. Carl Linnaeus (1707–1778) stands at the center: his *Species Plantarum* (1753) fixed the starting point of botanical nomenclature, and his *Systema Naturae* (1735) introduced the hierarchical classification still in use. The century after Linnaeus saw taxonomy professionalized, globalized, and — through Darwin — naturalized. This document covers that arc; for the Renaissance background see `renaissance_herbals_and_exploration.md`, and for the phylogenetic revolution see `molecular_systematics_and_modern_botany.md`.

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D03 MATHEMATICAL PHYSICS — RE-AUDIT (post-errata)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/audit/PHYS-D03_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** disposition of all findings in `audit/PHYS-D03_AUDIT.md` (same date)."
+---
 # PHYS-D03 MATHEMATICAL PHYSICS — RE-AUDIT (post-errata)
 
 **Date:** 2026-11-24 · **Scope:** disposition of all findings in `audit/PHYS-D03_AUDIT.md` (same date).

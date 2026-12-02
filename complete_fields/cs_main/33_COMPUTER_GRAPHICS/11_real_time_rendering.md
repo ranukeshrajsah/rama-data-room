@@ -13,6 +13,10 @@ sources: ["Akenine-Möller — Real-Time Rendering 4th ed.", "Engel et al. — S
 evidence_class: widely_accepted_practice
 related: [cg-004, cg-007, cg-008, cg-012]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/11_real_time_rendering.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Real-Time Rendering

@@ -13,6 +13,10 @@ sources: [Cormen et al.; Database System Implementation (Garcia-Molina et al.)]
 evidence_class: mathematically_proven
 related: [ds.balanced_trees, ds.binary_search_trees]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/06_b_trees_and_bplus.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # B-Trees and B+ Trees

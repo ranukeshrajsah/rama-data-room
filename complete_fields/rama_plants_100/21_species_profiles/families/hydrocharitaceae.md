@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/hydrocharitaceae.md
 ---
 
 **Hydrocharitaceae** (the frog's-bit family) is a family of roughly **100–120 species** in ~15–18 genera (POWO estimates; counts vary). Members are predominantly **aquatic herbs**, characterized by **submerged or floating leaves**, **actinomorphic flowers** with **3 sepals and 3 petals** (often showy), **inferior ovaries**, and **capsule or berry fruits**. The family includes *Hydrocharis* (frog's-bits), *Elodea* (waterweeds), *Vallisneria* (tape grasses), and *Najas* (water nymphs).

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-156
 keywords: [eyewitness-memory, misinformation-effect, lineup-procedures, confidence, legal-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/11_MEMORY_FORGETTING/CH156_EYEWITNESS_MEMORY_SCIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Eyewitness Memory Science and Legal Applications

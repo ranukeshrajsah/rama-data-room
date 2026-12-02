@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-100
 keywords: [community-psychology, social-capital, community-empowerment, ecological-model, social-support]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH100_COMMUNITY_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Community Psychology and Social Capital

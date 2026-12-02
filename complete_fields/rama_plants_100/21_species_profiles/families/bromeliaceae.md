@@ -10,6 +10,7 @@ geographic_scope: global — neotropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/bromeliaceae.md
 ---
 
 **Bromeliaceae** (the pineapple family) is a large neotropical family with roughly **3,000–3,500 species** in ~55–60 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **rosettes of leaves** with **spiny margins**, **tank-like leaf bases** (in many genera), **showy inflorescences** (often with colorful bracts), and often **capsules** or **berries** as fruits. The family is especially diverse in tropical and subtropical regions, with major centers of diversity in the Neotropics.

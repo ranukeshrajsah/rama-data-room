@@ -1,3 +1,10 @@
+---
+title: Tokugawa ieyasu
+corpus_id: figures
+corpus_path: figures/tokugawa_ieyasu.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    TOKUGAWA IEYASU
                     A Comprehensive Biography

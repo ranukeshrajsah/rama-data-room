@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/introduction_to_plant_biology/plant_life_cycles_overview.md
 ---
 
 All green plants reproduce through an **alternation of generations**: a haploid (**n**) gametophyte generation produces gametes by mitosis, and a diploid (**2n**) sporophyte generation produces spores by meiosis. The sporophyte and gametophyte are not merely different ploidy levels of the same organism — they are distinct developmental forms with different morphology, physiology, and ecological roles. The relative prominence of the two generations, and how the embryo is protected between them, define the major lineages of plant life cycles.

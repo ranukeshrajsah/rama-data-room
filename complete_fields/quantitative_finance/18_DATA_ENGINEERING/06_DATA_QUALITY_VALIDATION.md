@@ -1,3 +1,10 @@
+---
+title: "06 — Data Quality and Validation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/06_DATA_QUALITY_VALIDATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06 — Data Quality and Validation
 
 ## 6.1 Data quality framework

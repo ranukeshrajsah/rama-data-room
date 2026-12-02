@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/jellyfish_and_gelatinous_zooplankton.md
 ---
 
 Gelatinous zooplankton—jellyfish, siphonophores, ctenophores, salps, and other gelatinous animals—are among the most abundant and least understood animals in the ocean. They have been largely ignored in marine ecology for decades because of their fragility and difficulty of study, but recent research has revealed that they play critical roles in pelagic food webs, nutrient cycling, and ecosystem dynamics. This document describes the biology of gelatinous zooplankton, their ecological roles, the processes that control their populations, and the increasing recognition of their importance in a changing ocean.

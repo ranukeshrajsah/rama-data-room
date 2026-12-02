@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 17, Tjong Kim Sang & De Meulder 2003 CoNLL-2
 evidence_class: widely_accepted_practice
 related: [nlp-03, nlp-04, nlp-08]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/07_information_extraction_ner.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Information Extraction and Named Entity Recognition

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/veterinary_science/veterinary_science_and_professional_ethics.md
 ---
 
 Veterinary science is the application of scientific knowledge to the health, welfare, and disease management of animals. It encompasses basic science, clinical practice, public health, food safety, and research. Veterinary professionals work with companion animals, livestock, wildlife, and laboratory animals. This document covers the scope of veterinary science and the ethical principles that guide veterinary practice.

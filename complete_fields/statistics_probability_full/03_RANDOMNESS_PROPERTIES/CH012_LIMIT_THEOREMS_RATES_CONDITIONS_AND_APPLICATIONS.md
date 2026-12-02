@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p03
 keywords: [Lindeberg-Feller condition, Lyapunov condition, Berry-Esseen bound, infinite divisibility, stable laws, Kolmogorov three-series theorem, domains of attraction, Wilks theorem, chi-square approximation, Wald test, asymptotic inference, Edgeworth expansion]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/03_RANDOMNESS_PROPERTIES/CH012_LIMIT_THEOREMS_RATES_CONDITIONS_AND_APPLICATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Limit Theorems in Practice — Rates, Conditions, and Statistical Applications

@@ -1,3 +1,10 @@
+---
+title: "19.07 — Testing Strategies for Financial Software"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/07_testing_financial_code.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.07 — Testing Strategies for Financial Software
 
 ## 1. Why Financial Code Demands Unusual Testing Rigor

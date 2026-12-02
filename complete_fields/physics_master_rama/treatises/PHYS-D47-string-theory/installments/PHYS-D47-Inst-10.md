@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/installments/PHYS-D47-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D47
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 47
+domain_title: String Theory and Higher-Dimensional Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "90,000"
+actual_word_count: "4079 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 10 of ~13 (Part 11 §§11.1–11.10 + Part 12 §§12.1–12.12)"
+academic_level: "Research-level monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–10 of this treatise"
+primary_subjects: "String theory, superstring theory, D-branes, M-theory, F-theory, dualities, compactification, AdS/CFT, holography, string phenomenology"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D24, PHYS-D25, PHYS-D26, PHYS-D33, PHYS-D34, PHYS-D46, PHYS-D48, PHYS-D49, PHYS-D50"
+mathematical_requirements: Comparative analysis across physics domains
+experimental_requirements: "None assumed; constraints documented in Part 8"
+primary_sources: "Polchinski String Theory; Becker–Becker–Schwarz; Green–Schwarz–Witten; Kiritsis; Tong; Ginsparg; Di Francesco et al."
+secondary_sources: "Di Francesco–Mathieu–Sénéchal; Hori et al.; Moore; Cappelli–Itzykson–Zuber; Frenkel–Ben-Zvi; Ginsparg; Freedman–Van Proeyen; Maldacena; Aharony et al."
+known_limitations: "Installments 11–13 pending; Parts 13–15 pending"
+next_installment: "PHYS-D47-Inst-11.md (Part 13 §§13.1–13.12 — Reference archive)"
+---
 # PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS
 
 ```

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D27 SOLID STATE PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/audit/PHYS-D27_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** 12 installments (PHYS-D27-Inst-01 … Inst-12), plan files, 00_metadata.json"
+---
 # PHYS-D27 SOLID STATE PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** 12 installments (PHYS-D27-Inst-01 … Inst-12), plan files, 00_metadata.json

@@ -1,3 +1,10 @@
+---
+title: Paracelsus
+corpus_id: figures
+corpus_path: figures/paracelsus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             PARACELSUS, 1493–1541 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

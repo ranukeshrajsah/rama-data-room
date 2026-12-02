@@ -1,3 +1,11 @@
+---
+title: "Economics × Mathematics — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_mathematics.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "How mathematical tools move between mathematics proper and economic theory, where the transfer is productive, and where it breaks down."
+---
 # Economics × Mathematics — Method Transfer Notes
 
 **Scope:** How mathematical tools move between mathematics proper and economic theory, where the transfer is productive, and where it breaks down.

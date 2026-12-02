@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/immune_defense/vertebrate_adaptive_immunity.md
 ---
 
 **Adaptive immunity** — the vertebrate immune system's ability to generate specific responses to antigens and remember them — is one of evolution's most remarkable innovations. Found in jawed vertebrates (cartilaginous fish, bony fish, amphibians, reptiles, birds, mammals), adaptive immunity provides specific, memory-based defense that complements the ancient innate immune system. This document covers the cellular and molecular basis of adaptive immunity, the generation of receptor diversity, the mechanisms of self-tolerance, immunological memory, and the clinical significance of vaccination.

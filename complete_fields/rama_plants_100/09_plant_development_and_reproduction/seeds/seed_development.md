@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/seeds/seed_development.md
 ---
 
 **Seed development** is the process by which a fertilized ovule develops into a mature seed containing an embryo, endosperm or perisperm, and a protective seed coat. It begins with double fertilization (see `double_fertilization.md`) and proceeds through coordinated growth of the embryo, endosperm, and maternal tissues (integuments forming the seed coat). Seed development is a tightly orchestrated developmental program that determines seed size, composition, dormancy, and viability — traits critical for plant fitness, crop yield, and seed banking (see `seed_dormancy.md`, `seed_viability_and_longevity.md`).

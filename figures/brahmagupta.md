@@ -1,3 +1,10 @@
+---
+title: Brahmagupta
+corpus_id: figures
+corpus_path: figures/brahmagupta.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  BRAHMAGUPTA, c. 598–670 CE
      A TREATISE ON THE LIFE, MATHEMATICAL WORK, AND

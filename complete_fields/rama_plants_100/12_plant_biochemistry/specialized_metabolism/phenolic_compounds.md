@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/phenolic_compounds.md
 ---
 
 **Phenolic compounds** are a large class of plant secondary metabolites characterized by aromatic rings with hydroxyl groups — including simple phenolics, flavonoids, lignin, tannins, coumarins, and many others. They are synthesized primarily from phenylalanine via the **shikimate pathway** and **phenylpropanoid pathway**, and serve functions in defense, UV protection, pigmentation, and structural support. Phenolics are among the most abundant and diverse plant metabolites.

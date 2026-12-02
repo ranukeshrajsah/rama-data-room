@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/medicago.md
 ---
 
 *Medicago* L. is the medick/alfalfa genus of the legume family Fabaceae, containing ~90 species of herbs distributed through temperate and subtropical regions worldwide. Medics are among the most important forage crops and are famous for their spiral or coiled fruits (pods).

@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [dynamical systems, chaos, three-body problem, Poincaré, Lyapunov, phase space, bifurcations, orbital dynamics, stability]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/dynamical_systems_chaos.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Dynamical Systems and Chaos in Astronomy

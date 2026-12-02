@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div13-15
 keywords: [channel capacity, noisy channel, Shannon limit, error correction, mutual information, rate-distortion theory, channel coding theorem, data processing inequality]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/14_INFORMATION_THEORY_INFORMATION_SCIENCE/CH068_CHANNEL_CAPACITY_RATE_DISTORTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Classical Information Theory II — Channels, Capacity, and Rate-Distortion

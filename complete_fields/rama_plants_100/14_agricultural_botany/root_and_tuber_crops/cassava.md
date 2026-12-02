@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/root_and_tuber_crops/cassava.md
 ---
 
 **Cassava** (*Manihot esculenta* Crantz), also called **manioc** or **yuca**, is a major root and tuber crop grown on about 30 million hectares worldwide, primarily in tropical Africa and Asia. It is valued for its drought tolerance, resilience to poor soils, and high carbohydrate content.

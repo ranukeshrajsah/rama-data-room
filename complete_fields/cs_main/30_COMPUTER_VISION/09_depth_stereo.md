@@ -14,6 +14,10 @@ sources: [Szeliski Computer Vision, Hartley & Zisserman, Godard et al. 2019 Mono
 evidence_class: widely_accepted_practice
 related: [cv-08, cv-01, cv-11]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/09_depth_stereo.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Depth Estimation, Stereo Vision, and 3D Sensing

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Wickler 1968; Ruxton et al. 2004; Stevens & Merilaita 2009; Poulton 1890
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/mimicry_and_camouflage.md
+document_type: document
 ---
 
 Mimicry and camouflage are defensive adaptations — animals resembling other objects, species, or patterns to avoid detection or predation. Camouflage hides animals from predators; mimicry deceives predators by resembling dangerous, unpalatable, or different species. This document examines mimicry and camouflage in depth.

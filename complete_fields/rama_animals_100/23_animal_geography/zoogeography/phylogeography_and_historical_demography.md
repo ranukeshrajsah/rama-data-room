@@ -15,6 +15,7 @@ taxonomic_rank: species
 time_period: contemporary genetic and fossil data
 taxonomic_scope: species and populations
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/zoogeography/phylogeography_and_historical_demography.md
 ---
 
 Phylogeography is the study of how historical processes—such as climate change, glaciation, sea-level change and habitat fragmentation—have shaped the geographic distribution of genetic diversity. It combines phylogenetics, population genetics and biogeography to infer past population sizes, migration patterns and divergence times. Understanding phylogeography is essential for conservation because it reveals hidden population structure, historical refugia and evolutionary distinctiveness.

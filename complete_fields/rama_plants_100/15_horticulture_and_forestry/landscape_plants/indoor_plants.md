@@ -10,6 +10,7 @@ geographic_scope: global — houseplants worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/landscape_plants/indoor_plants.md
 ---
 
 **Indoor plants** (houseplants) are plants grown indoors for aesthetic appeal, air purification, and psychological benefits. They are a major component of the houseplant industry, with millions of households worldwide growing plants indoors. Indoor plants must tolerate the unique conditions of indoor environments: low light, controlled temperature, limited space, and dry air. Successful indoor plant care requires understanding plant physiology and the specific needs of different species.

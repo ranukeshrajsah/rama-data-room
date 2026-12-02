@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Parasitic Plants: Orobanche and Striga
+title: "Relationship Records — Parasitic Plants: Orobanche and Striga"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/parasitic_orebanche_striga.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: parasitic_orebanche_striga
-document_type: dataset
 evidence_type: direct-experimental
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

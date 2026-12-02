@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/pollination_syndromes.md
 ---
 
 **Pollination syndromes** are suites of floral traits — color, shape, scent, reward type, anthesis timing, and structural features — that are statistically associated with particular pollinator groups. The concept, formalized by Faegri and van der Pijl (1979), posits that flowers evolve convergent trait combinations that match the sensory, morphological, and behavioral capabilities of their primary pollinators. Syndromes are not rigid categories but statistical tendencies: many flowers are generalist, receiving visits from multiple vector types, and some syndromes are weakly defined or transitional.

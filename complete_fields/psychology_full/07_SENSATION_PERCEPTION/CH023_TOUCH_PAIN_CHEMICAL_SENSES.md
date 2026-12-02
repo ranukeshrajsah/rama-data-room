@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-023
 keywords: [touch, pain, somatosensation, taste, smell, chemical-senses, proprioception]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/07_SENSATION_PERCEPTION/CH023_TOUCH_PAIN_CHEMICAL_SENSES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Touch, Pain, and Chemical Senses

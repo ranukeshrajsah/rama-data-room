@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/endocytosis_exocytosis_and_membrane_trafficking.md
 ---
 
 **Endocytosis** is the process by which cells internalize extracellular material — nutrients, signaling molecules, pathogens, membrane components — by engulfing them in membrane vesicles. **Exocytosis** is the reverse process: release of intracellular vesicle contents to the extracellular space. Together they form the membrane trafficking system that maintains plasma membrane homeostasis, enables cell signaling, nutrient uptake, and secretion.

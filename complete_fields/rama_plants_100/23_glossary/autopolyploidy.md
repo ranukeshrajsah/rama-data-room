@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/autopolyploidy.md
 ---
 
 **Autopolyploidy** is polyploidy arising from chromosome doubling within a single species — e.g., a diploid (2n) produces a tetraploid (4n) by failure of meiosis or chromosome segregation. It is a form of whole-genome duplication.

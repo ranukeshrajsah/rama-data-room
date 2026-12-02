@@ -1,3 +1,10 @@
+---
+title: Martin luther
+corpus_id: figures
+corpus_path: figures/martin_luther.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   MARTIN LUTHER, 1483–1546 CE
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

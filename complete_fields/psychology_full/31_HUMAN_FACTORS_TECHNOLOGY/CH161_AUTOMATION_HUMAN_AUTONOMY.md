@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-161
 keywords: [automation, human-autonomy, technology-dependence, skill-degradation, complacency, out-of-the-loop, algorithm-aversion]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH161_AUTOMATION_HUMAN_AUTONOMY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Automation, Human Autonomy, and Technology Dependence

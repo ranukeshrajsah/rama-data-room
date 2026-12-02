@@ -1,3 +1,10 @@
+---
+title: "Credit Derivatives II: CDO Tranches, nth-to-Default, Total Return Swaps, and Structured Credit"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/12_CREDIT_DERIVATIVES_CDO_TRS_NTH_TO_DEFAULT.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Credit Derivatives II: CDO Tranches, nth-to-Default, Total Return Swaps, and Structured Credit
 
 ## 12.1 The Structured Credit Landscape

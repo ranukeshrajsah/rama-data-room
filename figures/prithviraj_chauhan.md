@@ -1,3 +1,10 @@
+---
+title: Prithviraj chauhan
+corpus_id: figures
+corpus_path: figures/prithviraj_chauhan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       PRITHVIRAJ CHAUHAN
               A TREATISE ON THE LIFE, WARS, AND

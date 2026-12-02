@@ -1,4 +1,4 @@
-\---
+---
 id: "13-09"
 title: "Memory Hierarchy and Cache Design: Exploiting Locality"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-10", "13-11", "13-14"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/09_memory_hierarchy_and_cache_design.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Memory Hierarchy and Cache Design
 

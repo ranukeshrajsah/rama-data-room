@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 27 — SOLID STATE PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/installments/PHYS-D27-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D27
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 27
+domain_title: Solid State Physics
+version: 1.9
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "6,000 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 10 of 12"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–8 of this treatise; quantum mechanics (PHYS-D20); statistical mechanics (PHYS-D07); electromagnetism (PHYS-D11)"
+---
 # PHYSICS DOMAIN 27 — SOLID STATE PHYSICS
 
 ```

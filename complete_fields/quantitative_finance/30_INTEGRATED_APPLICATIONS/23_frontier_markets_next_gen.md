@@ -1,3 +1,10 @@
+---
+title: "23 — Frontier Markets and Next-Generation Quantitative Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/23_frontier_markets_next_gen.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23 — Frontier Markets and Next-Generation Quantitative Strategies
 
 ## 23.1 Frontier Markets

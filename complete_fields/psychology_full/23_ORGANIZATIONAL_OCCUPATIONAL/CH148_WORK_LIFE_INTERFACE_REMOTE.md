@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-148
 keywords: [work-life-balance, remote-work, telecommuting, boundary-management, burnout, flexible-work, always-on-culture, career]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH148_WORK_LIFE_INTERFACE_REMOTE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Work-Life Interface and Remote Work

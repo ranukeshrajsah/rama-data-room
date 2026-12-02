@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-189
 keywords: [human-behavioral-ecology, evolutionary-mismatch, subsistence, social-organization, adaptation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH189_HUMAN_BEHAVIORAL_ECOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Human Behavioral Ecology and Evolutionary Mismatch

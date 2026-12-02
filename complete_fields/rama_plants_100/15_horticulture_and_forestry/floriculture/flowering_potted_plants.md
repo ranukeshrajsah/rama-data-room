@@ -10,6 +10,7 @@ geographic_scope: global — floriculture industry
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/floriculture/flowering_potted_plants.md
 ---
 
 **Flowering potted plants** are ornamental plants grown in containers for their flowers, produced commercially for sale as finished products or for use in interior and exterior landscaping. The potted plant industry is a major component of floriculture, with major crops including poinsettia, chrysanthemum, cyclamen, azalea, hydrangea, kalanchoe, orchid, and African violet.

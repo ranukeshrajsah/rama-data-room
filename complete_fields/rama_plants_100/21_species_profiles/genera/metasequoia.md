@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/metasequoia.md
 ---
 
 *Metasequoia* Hu & W.C.Cheng is a monotypic genus of coniferous trees in the cypress family (Cupressaceae), and one of the most celebrated "living fossil" discoveries in botany. Its sole living species, *Metasequoia glyptostroboides* Hu & W.C.Cheng, is a large deciduous conifer native to a small region of Hubei and Hunan provinces in China.

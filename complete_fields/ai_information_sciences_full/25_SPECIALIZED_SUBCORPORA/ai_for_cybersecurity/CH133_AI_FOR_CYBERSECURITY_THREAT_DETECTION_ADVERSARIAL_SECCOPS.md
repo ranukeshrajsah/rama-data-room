@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [AI for cybersecurity, threat detection, adversarial ML, prompt injection, SecOps, malware detection, LLM security, deepfake detection]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/ai_for_cybersecurity/CH133_AI_FOR_CYBERSECURITY_THREAT_DETECTION_ADVERSARIAL_SECCOPS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Cybersecurity — Threat Detection, Adversarial Defense, LLM Security and SecOps

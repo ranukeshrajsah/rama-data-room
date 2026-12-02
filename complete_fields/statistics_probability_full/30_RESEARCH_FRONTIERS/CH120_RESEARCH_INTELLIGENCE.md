@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [research intelligence, scientometrics, research trends, statistical communities, bottlenecks, future directions, open problems, research agenda]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/30_RESEARCH_FRONTIERS/CH120_RESEARCH_INTELLIGENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Research Intelligence — Trends, Communities, Bottlenecks, Applications, and Future Directions in Statistics and Probability
 

@@ -13,6 +13,10 @@ sources: ["Herlihy & Shavit — The Art of Multiprocessor Programming", "C++ Con
 evidence_class: widely_accepted_practice
 related: ["conc-006", "conc-007", "conc-013"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/14_concurrent_data_structures.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Concurrent Data Structures

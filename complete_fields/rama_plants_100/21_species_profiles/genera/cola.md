@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cola.md
 ---
 
 *Cola* Schott & Endl. is a genus of flowering plants in the family Malvaceae, comprising roughly 100–125 species of trees and shrubs native to tropical Africa. The genus is best known for *Cola nitida* and *Cola acuminata* — the cola nuts that are the source of caffeine in cola drinks and a major cash crop in West Africa.

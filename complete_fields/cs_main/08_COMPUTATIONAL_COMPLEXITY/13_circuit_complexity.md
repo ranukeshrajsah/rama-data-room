@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Arora and Barak", "Jukna, Boolean Function Complexity", "Razborov and Rudich"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/13_circuit_complexity.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Circuit Complexity: Non-Uniform Computation and Lower Bounds"

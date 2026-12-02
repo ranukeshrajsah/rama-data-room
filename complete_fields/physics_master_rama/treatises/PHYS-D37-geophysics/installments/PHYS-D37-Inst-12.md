@@ -1,3 +1,26 @@
+---
+title: "PHYSICS DOMAIN 37 — GEOPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/installments/PHYS-D37-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D37
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 37
+domain_title: Geophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000 (treatise total; per TOC_AND_ALLOCATION.md)"
+actual_word_count: "~5,000 (this installment; wc -w 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 12; Part 7 Part B complete (Chs. 7.4–7.7; Chs. 7.8–7.10 scheduled Inst-13)"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+primary_subjects: "Geomagnetic, gravity/geodetic, tectonic/geodynamic, and atmospheric phenomena"
+related_domains: "PHYS-D08, D09, D10, D11, D14, D16, D17, D35, D36, D39, D42, D44, D48"
+mathematical_requirements: "Spherical harmonics, potential theory, paleomagnetism, plate kinematics, general circulation, wave dynamics, atmospheric chemistry"
+experimental_requirements: "Magnetic observatories/satellites, gravity satellites, GNSS networks, weather satellites, radiosondes"
+---
 # PHYSICS DOMAIN 37 — GEOPHYSICS
 
 ```

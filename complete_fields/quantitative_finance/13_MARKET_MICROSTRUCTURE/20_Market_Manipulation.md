@@ -1,3 +1,10 @@
+---
+title: "20. Market Manipulation, Spoofing, and Layering"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/20_Market_Manipulation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20. Market Manipulation, Spoofing, and Layering
 
 ## 20.1 Definition and Legal Framework

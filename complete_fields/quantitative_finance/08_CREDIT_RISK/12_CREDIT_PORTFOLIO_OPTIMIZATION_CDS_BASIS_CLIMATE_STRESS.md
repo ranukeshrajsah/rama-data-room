@@ -1,3 +1,10 @@
+---
+title: "08.12 Credit Portfolio Optimization, CDS Basis, Wrong-Way Risk Deep Dive, and Climate Stress Testing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/12_CREDIT_PORTFOLIO_OPTIMIZATION_CDS_BASIS_CLIMATE_STRESS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08.12 Credit Portfolio Optimization, CDS Basis, Wrong-Way Risk Deep Dive, and Climate Stress Testing
 
 ## 1. Introduction

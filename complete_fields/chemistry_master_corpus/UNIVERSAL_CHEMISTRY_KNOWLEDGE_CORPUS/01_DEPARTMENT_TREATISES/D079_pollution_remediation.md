@@ -1,3 +1,10 @@
+---
+title: "D079 — Pollution and Remediation Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D079_pollution_remediation.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D079 — Pollution and Remediation Chemistry
 
 - Domain ID: D079

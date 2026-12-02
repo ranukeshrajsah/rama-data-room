@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/ocean_acidification_and_climate_impacts.md
 ---
 
 Ocean acidification is the ongoing decrease in the pH of the world's oceans, caused primarily by the absorption of atmospheric carbon dioxide (CO₂). As CO₂ dissolves in seawater, it reacts with water to form carbonic acid, which lowers pH and reduces the availability of carbonate ions needed for shell and skeleton formation. Ocean acidification is one of the most serious threats to marine life, particularly to calcifying organisms such as corals, molluscs, and some plankton. This document describes the chemistry of ocean acidification, its impacts on marine organisms, and the implications for marine ecosystems.

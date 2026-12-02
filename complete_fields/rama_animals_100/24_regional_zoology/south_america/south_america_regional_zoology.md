@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: rainforest, savanna, montane forest, desert, wetland and coastal ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/south_america/south_america_regional_zoology.md
 ---
 
 South America is one of the most biologically diverse continents, with distinct faunas shaped by Gondwanan history, the uplift of the Andes, the formation of the Isthmus of Panama and intense human influence. Its animals include iconic species such as jaguars, tapirs, monkeys, sloths, caimans, anacondas, macaws and many endemic species. South American zoogeography reflects the Neotropical realm, with connections to North America through Central America.

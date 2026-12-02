@@ -1,3 +1,10 @@
+---
+title: PHYS-D41-experimental-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D41-experimental-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D41-experimental-physics
 
 PHYS-D41-experimental-physics — part of the Rama platform.

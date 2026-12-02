@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-lss
 keywords: ["gravitational clustering", "hierarchical clustering", "halo model", "mass function", "two-point correlation"]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/19_LARGE_SCALE_STRUCTURE/gravitational_clustering.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gravitational Clustering

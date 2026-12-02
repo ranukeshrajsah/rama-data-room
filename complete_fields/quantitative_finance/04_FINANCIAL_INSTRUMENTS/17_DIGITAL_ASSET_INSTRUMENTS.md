@@ -1,3 +1,10 @@
+---
+title: "Digital Asset Instruments: Cryptocurrencies, Stablecoins, Tokenized Securities, and DeFi Instruments"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/17_DIGITAL_ASSET_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Digital Asset Instruments: Cryptocurrencies, Stablecoins, Tokenized Securities, and DeFi Instruments
 
 ## 1. Overview

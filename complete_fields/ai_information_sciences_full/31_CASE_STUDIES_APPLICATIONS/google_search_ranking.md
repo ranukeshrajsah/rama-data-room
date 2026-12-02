@@ -1,12 +1,16 @@
 ---
+title: "Case Study — Google Search: From PageRank to BERT"
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/31_CASE_STUDIES_APPLICATIONS/google_search_ranking.md
+document_type: document
+last_reviewed: 2026-11-29
 domain_id: AIIS-31-CASE-05
-title: Case Study — Google Search: From PageRank to BERT
 author_agent: agent-support-collections
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
-keywords: [search engine, PageRank, BERT, ranking, information retrieval]
-evidence_labels: [ESTABLISHED]
+keywords: "[search engine, PageRank, BERT, ranking, information retrieval]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Case Study — Google Search: From PageRank to BERT

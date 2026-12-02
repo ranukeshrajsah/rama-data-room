@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/rivers_and_streams_ecology.md
 ---
 
 Rivers and streams are flowing freshwater ecosystems that range from small headwater streams to great rivers like the Amazon, Nile, and Yangtze. They are among the most productive and biologically diverse ecosystems on Earth, supporting a wide range of plants, animals, and microorganisms. Rivers and streams are also critical for human well-being, providing water for drinking, agriculture, industry, and transportation. This document describes the structure and ecology of river and stream ecosystems, the animal communities they support, the ecological processes that sustain them, and the threats they face.

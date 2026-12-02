@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Bernstein and Vazirani (1993)", "Arora and Barak", "Nielsen and Chuang"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/14_quantum_complexity.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quantum Complexity: BQP, Quantum NP, and the Limits of Quantum Speedup"

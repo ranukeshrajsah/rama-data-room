@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/iridaceae.md
 ---
 
 **Iridaceae** (the iris family) is a large cosmopolitan family with roughly **2,000–2,300 species** in ~70–80 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **sword-shaped or linear leaves** with **parallel venation**, **3-merous flowers** with **fused tepals** (undifferentiated sepals and petals), **superior ovaries**, and often **capsules** that dehisce by valves. The family includes many important ornamental plants, medicinal plants, and alpine species.

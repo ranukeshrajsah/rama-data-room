@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [habitability, habitable zone, climate, greenhouse effect, atmospheric retention, biosignatures, M-dwarf planets]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/exoplanet_climate_and_habitability.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Exoplanet Climate and Habitability — The Conditions for Life on Other Worlds

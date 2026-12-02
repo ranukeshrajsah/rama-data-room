@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [grain-surface chemistry, dust grains, H2 formation, ice mantles, surface reactions, desorption, Langmuir-Hinshelwood, Eley-Rideal, catalytic chemistry, COMs]
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/grain_surface_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Grain-Surface Chemistry

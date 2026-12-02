@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/seeds/seed_viability_and_longevity.md
 ---
 
 **Seed viability** is the capacity of a seed to germinate and produce a normal seedling under favorable conditions. **Seed longevity** is the duration over which a seed remains viable. Together, these properties determine the persistence of seed banks, the feasibility of seed storage for agriculture and conservation, and the survival of plant populations through unfavorable periods. Seed viability is lost through aging — cumulative damage from oxidative stress, membrane deterioration, and DNA damage — and can be preserved through proper storage conditions (see `seed_banks.md`, `seed_dormancy.md`).

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Kuijt 1969; Joel & Rines 1996; Yoder 1997; Press & Phoenix 2005
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/parasitic_plants/haustoria_and_host_parasitism.md
 ---
 
 The **haustorium** is the specialized organ through which parasitic plants connect to their hosts. It is one of the most remarkable structures in the plant kingdom — an organ that penetrates host tissues and establishes a vascular bridge for bidirectional movement of water, nutrients, and signals.

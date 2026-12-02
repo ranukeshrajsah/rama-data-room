@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-022
 keywords: [auditory-perception, hearing, auditory-system, pitch-perception, sound-localization, speech-perception]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/07_SENSATION_PERCEPTION/CH022_AUDITORY_PERCEPTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Auditory Perception

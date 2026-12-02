@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [information retrieval, relevance, query formulation, document representation, indexing, retrieval models, search behavior, user satisfaction, specialized IR]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/16_INFORMATION_RETRIEVAL_SEARCH/CH076_IR_FOUNDATIONS_AND_RETRIEVAL_PROCESS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Information Retrieval Foundations and the Retrieval Process

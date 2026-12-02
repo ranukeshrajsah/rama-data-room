@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_microbial_symbiosis_review.md
 ---
 
 Plants do not live alone. Every plant is a **holobiont** — a host associated with a complex community of bacteria, fungi, and other microbes that collectively influence its health, growth, and evolution. This review synthesizes current understanding of plant microbial symbiosis: the types of interactions, the mechanisms by which microbes benefit or harm plants, the evolutionary dynamics of these relationships, and the implications for agriculture, conservation, and ecosystem function.

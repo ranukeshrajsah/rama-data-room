@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-126
 keywords: [moral-development, moral-reasoning, ethics, moral-judgment, moral-psychology, prosocial-behavior]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH126_MORAL_DEVELOPMENT_REASONING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Moral Development and Reasoning

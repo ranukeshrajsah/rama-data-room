@@ -1,3 +1,10 @@
+---
+title: Christiaan huygens
+corpus_id: figures
+corpus_path: figures/christiaan_huygens.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
              CHRISTIAAN HUYGENS, 1629–1695
      A COMPREHENSIVE BIOGRAPHY OF THE DUTCH

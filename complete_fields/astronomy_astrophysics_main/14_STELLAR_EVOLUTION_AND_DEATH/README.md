@@ -1,3 +1,10 @@
+---
+title: "Department 14 — Stellar Evolution and Death"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/14_STELLAR_EVOLUTION_AND_DEATH/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 14 — Stellar Evolution and Death
 
 Master-corpus treatises on how stars end their lives and what they

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 8446, The Transport Layer Security (TLS) Protocol Version 1.3", "RFC 5280, Internet X.509 Public Key Infrastructure — Certificate and CRL Profile", "RFC 6797, HTTP Strict Transport Security (HSTS)", "RFC 6962, Certificate Transparency", "Rescorla, 'The Transport Layer Security (TLS) Protocol Version 1.3', RFC 8446"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/12_https_tls.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # HTTPS and TLS

@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/nervous_system_organization.md
 ---
 
 The **nervous system** is the animal's information-processing network — the system that senses the environment, integrates information, and coordinates responses. Its organization varies enormously across animals, from the diffuse nerve nets of cnidarians to the centralized brains of vertebrates and cephalopods, reflecting different solutions to the problem of rapid, coordinated response. This document covers nervous-system architecture, neuron types, signaling mechanisms, and the evolution of neural complexity.

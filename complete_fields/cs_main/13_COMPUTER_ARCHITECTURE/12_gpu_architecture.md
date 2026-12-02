@@ -1,4 +1,4 @@
-\---
+---
 id: "13-12"
 title: "GPU Architecture: SIMT Execution, Memory Hierarchy, and Compute Models"
 domain: "Computer Architecture"
@@ -17,7 +17,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-11", "13-13"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/12_gpu_architecture.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # GPU Architecture
 

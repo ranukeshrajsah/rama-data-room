@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Volatility Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/04_VOLATILITY_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "GARCH family, stochastic volatility, realized volatility, rough volatility, and econometric volatility models."
+---
 # Equations and Models Registry — Volatility Models
 
 **Status:** Deep

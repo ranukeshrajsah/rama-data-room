@@ -1,3 +1,11 @@
+---
+title: "Economics × Operations Research & Management Science — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_operations_research.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "OR/MS techniques — optimization, queueing, inventory, scheduling — applied to economic problems, and the limits of importing optimization frameworks into strategic economic contexts."
+---
 # Economics × Operations Research & Management Science — Method Transfer Notes
 
 **Scope:** OR/MS techniques — optimization, queueing, inventory, scheduling — applied to economic problems, and the limits of importing optimization frameworks into strategic economic contexts.

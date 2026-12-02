@@ -1,14 +1,15 @@
 ---
-title: CAM Photosynthesis: Temporal CO₂ Concentration
+title: "CAM Photosynthesis: Temporal CO₂ Concentration"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/photosynthesis/cam_photosynthesis.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_plant_physiology
 subdomain: photosynthesis
 topic: cam_photosynthesis
-document_type: mechanism
-biological_scale: cellular — organismal
+biological_scale: "cellular — organismal"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/pollinator_decline_and_plants_review.md
 ---
 
 Approximately 75–90% of flowering plants depend on animal pollinators for reproduction, and pollination services underpin a large fraction of global food production and ecosystem function. Yet pollinator populations — bees, butterflies, moths, flies, beetles, birds, bats — are declining in many regions due to habitat loss, pesticides, climate change, disease, and other stressors. This review synthesizes current understanding of pollinator decline, its mechanisms, its impacts on plant reproduction, and the conservation and management strategies being developed to mitigate it.

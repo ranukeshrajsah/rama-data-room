@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/forest_fragmentation_and_edge_effects.md
 ---
 
 Forest fragmentation—the breaking of large forest areas into smaller, isolated patches—is one of the most significant threats to forest biodiversity worldwide. Fragmentation affects forest ecosystems through edge effects, isolation, and habitat loss. This document describes forest fragmentation, its ecological effects, and its conservation implications.

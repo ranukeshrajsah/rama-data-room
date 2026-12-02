@@ -14,6 +14,10 @@ abstract: "Complex analysis essentials: complex numbers, analytic functions, Cau
 keywords: [complex analysis, complex numbers, analytic functions, Cauchy's theorem, residues, contour integration, signal processing]
 sources: [Ahlfors "Complex Analysis", Stein & Shakarchi "Complex Analysis", Brown & Churchill "Complex Variables"]
 related: [mf-real-analysis, mf-numerical-analysis, mf-information-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/04_complex_analysis_for_cs.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Complex Analysis: Essentials for Computing

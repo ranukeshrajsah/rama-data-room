@@ -1,3 +1,10 @@
+---
+title: "04. Tranche Pricing and Correlation: The Gaussian Copula and Its Discontents"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/04_tranche_pricing_and_correlation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04. Tranche Pricing and Correlation: The Gaussian Copula and Its Discontents
 
 ## 4.1 Introduction

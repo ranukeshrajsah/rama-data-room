@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/primulaceae.md
 ---
 
 **Primulaceae** (the primrose family; including former Myrsinaceae) is a large cosmopolitan family with roughly **2,200–2,500 species** in ~55–65 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **opposite or whorled leaves**, **5-merous flowers** with a **fused corolla** (often tubular or funnel-shaped), **superior ovaries**, and often **capsules** or **berries**. The family includes many important ornamental plants, medicinal plants, and alpine species.

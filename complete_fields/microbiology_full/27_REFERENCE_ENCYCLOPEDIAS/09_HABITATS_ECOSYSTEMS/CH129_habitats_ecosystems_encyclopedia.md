@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [habitats, ecosystems, soil microbiome, rhizosphere, phyllosphere, marine microbiome, human microbiome, extreme environments, built environment, subsurface, hydrothermal vents, Earth Microbiome Project, SILVA]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/09_HABITATS_ECOSYSTEMS/CH129_habitats_ecosystems_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Habitats and Ecosystems Encyclopedia: Microbial Habitats, Microbiomes, and Environmental Records

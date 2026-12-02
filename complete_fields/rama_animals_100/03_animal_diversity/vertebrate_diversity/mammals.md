@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/mammals.md
 ---
 
 Mammals are the most familiar and ecologically diverse group of vertebrates, with over 6,500 described species ranging from the 1.5-gram bumblebee bat to the 180-tonne blue whale. Mammals are characterized by hair, mammary glands, and a neocortex — a region of the brain associated with higher cognitive functions. They are found in virtually every habitat on Earth and play crucial roles in ecosystems as predators, herbivores, pollinators, seed dispersers, and ecosystem engineers. This document provides an overview of mammalian diversity, anatomy, physiology, ecology, and evolution.

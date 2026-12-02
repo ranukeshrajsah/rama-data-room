@@ -1,3 +1,13 @@
+---
+title: "PHYS-D48 DARK MATTER AND DARK ENERGY PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D48-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "85,000 words (10 installments; elevated allocation justified in TOC_AND_ALLOCATION.md — the domain synthesizes evidence and methods from nearly all of physics)"
+---
 # PHYS-D48 DARK MATTER AND DARK ENERGY PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D48-RECON

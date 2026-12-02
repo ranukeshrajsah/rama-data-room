@@ -1,3 +1,10 @@
+---
+title: "04 — Taylor Rules and Monetary Policy Reaction Functions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/04_policy_rules_taylor_and_beyond.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04 — Taylor Rules and Monetary Policy Reaction Functions
 
 ## 4.1 The Original Taylor Rule

@@ -1,3 +1,10 @@
+---
+title: Genghis khan
+corpus_id: figures
+corpus_path: figures/genghis_khan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  GENGHIS KHAN, c. 1162–1227 CE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

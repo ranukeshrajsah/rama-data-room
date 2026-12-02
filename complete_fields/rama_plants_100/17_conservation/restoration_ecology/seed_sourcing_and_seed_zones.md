@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/restoration_ecology/seed_sourcing_and_seed_zones.md
 ---
 
 **Seed sourcing** — obtaining seed for restoration — and **seed zones** — geographic areas within which seed is considered genetically suitable for planting — are critical for restoration success. Using appropriate seed ensures that restored plants are adapted to local conditions and maintains genetic integrity.

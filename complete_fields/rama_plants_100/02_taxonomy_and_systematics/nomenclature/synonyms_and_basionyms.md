@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/synonyms_and_basionyms.md
 ---
 
 **Synonymy** is the accumulation of alternative names for the same biological taxon; a **basionym** is the original name on which a new combination is based; a **replacement name** (*nomen novum*) substitutes for an illegitimate name. Plant nomenclature is remarkably rich in synonyms — some species have dozens — because of the priority rule, widespread misidentification, and repeated taxonomic revision. This document defines the types of synonyms, explains how basionyms and combinations work, and describes how synonymy is managed in practice; see `valid_publication_and_legitimacy.md`, `author_citations.md`, `homonyms.md`, and `nomenclatural_change_management.md`.

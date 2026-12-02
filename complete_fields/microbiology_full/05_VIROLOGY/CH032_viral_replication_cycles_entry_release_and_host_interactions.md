@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [viral replication, entry, endocytosis, membrane fusion, replication cycle, lytic cycle, lysogeny, latency, assembly, release, host-virus interactions, restriction factors]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/CH032_viral_replication_cycles_entry_release_and_host_interactions.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Viral Replication Cycles, Entry, Release, and Host Interactions

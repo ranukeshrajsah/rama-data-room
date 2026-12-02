@@ -1,3 +1,10 @@
+---
+title: "12. Order Flow, Queue Position, and Adverse Selection Dynamics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/12_Order_Flow_Queue_Position.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12. Order Flow, Queue Position, and Adverse Selection Dynamics
 
 ## 12.1 The Anatomy of Order Flow

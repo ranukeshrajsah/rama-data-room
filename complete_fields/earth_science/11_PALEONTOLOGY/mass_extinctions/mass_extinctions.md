@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5300
 status: first_pass
 evidence_notes: "Established paleontological, geochemical, and geochronological results throughout; debated hypotheses (e.g., end-Eocene extinction, end-Guadalupian severity) labeled as such. No fabricated citations."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/11_PALEONTOLOGY/mass_extinctions/mass_extinctions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Mass Extinctions

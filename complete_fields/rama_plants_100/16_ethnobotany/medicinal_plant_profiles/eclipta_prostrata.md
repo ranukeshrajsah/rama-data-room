@@ -12,6 +12,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plant_profiles/eclipta_prostrata.md
 ---
 
 # *Eclipta prostrata* (L.) L. / *E. alba* (L.) Hassk. — Bhringraj

@@ -4,6 +4,10 @@ title: Argentina Peso Crisis (2023) — Milei Shock Therapy
 status: DRAFT COMPLETE
 agent: economics-research-agent
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/29_HISTORICAL_CASE_STUDIES/argentina_peso_2023.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Argentina Peso Crisis (2023) — Milei Shock Therapy

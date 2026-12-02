@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Alfalfa Diseases; alfalfa pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/alfalfa_downy_mildew.md
 ---
 
 **Alfalfa downy mildew** is an oomycete disease of alfalfa (*Medicago sativa*) caused by *Peronospora trifoliorum* f.sp. *medicaginis*. It is one of the most important diseases of alfalfa, causing severe yield losses in susceptible cultivars, particularly in cool, humid conditions. The disease is characterized by chlorotic leaf patches with greyish-white downy growth on the underside and is particularly severe in seedling stands and new seedings.

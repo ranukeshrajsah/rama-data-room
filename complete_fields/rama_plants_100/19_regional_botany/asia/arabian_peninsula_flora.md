@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/arabian_peninsula_flora.md
 ---
 
 **The Arabian Peninsula flora** comprises the vascular plants of the **Arabian Peninsula** — a vast arid region (~3 million km²) comprising Saudi Arabia, Yemen, Oman, the United Arab Emirates, Qatar, Bahrain, Kuwait, and parts of Jordan and Iraq — characterized by an exceptionally diverse flora of roughly **3,500–4,500 vascular plant species** (with high endemism in the southern mountains and coastal areas), and a flora shaped by its extreme aridity, complex topography (mountains, deserts, coastlines), and position at the junction of African, Asian, and Mediterranean floristic elements — see *central_asian_flora.md* for the adjacent Asian arid flora and *saharo_sindian* if covered elsewhere.

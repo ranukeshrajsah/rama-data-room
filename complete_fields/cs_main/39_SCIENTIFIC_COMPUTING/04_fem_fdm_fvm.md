@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["sc-001", "sc-002", "sc-003", "sc-005"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/39_SCIENTIFIC_COMPUTING/04_fem_fdm_fvm.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # FEM, FDM, and FVM Methods

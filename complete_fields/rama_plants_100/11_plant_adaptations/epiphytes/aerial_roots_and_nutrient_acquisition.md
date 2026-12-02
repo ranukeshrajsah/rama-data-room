@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Zotz 2013; Benzing 1990; Lambers et al. 2014; Schimper 1903
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/epiphytes/aerial_roots_and_nutrient_acquisition.md
 ---
 
 **Aerial roots** are roots that grow above ground, exposed to air rather than soil. They are a hallmark of epiphytes and other plants that grow on surfaces (e.g., mangroves, some climbers). Aerial roots solve two problems simultaneously: anchoring the plant to its substrate and acquiring water and nutrients from the atmosphere and accumulated organic matter.

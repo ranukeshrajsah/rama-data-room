@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/traditional_knowledge_in_the_himalaya.md
 ---
 
 **Traditional knowledge** in the Himalaya encompasses the accumulated botanical, ecological, and medicinal knowledge of indigenous and local communities — including Nepalese, Bhutanese, Indian, Tibetan, and Pakistani peoples. This knowledge system has developed over millennia and remains vital for local livelihoods, medicine, and conservation.

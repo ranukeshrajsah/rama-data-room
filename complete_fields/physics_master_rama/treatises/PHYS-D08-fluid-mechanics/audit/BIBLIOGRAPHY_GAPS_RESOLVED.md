@@ -1,3 +1,12 @@
+---
+title: "PHYS-D08 — BIBLIOGRAPHY GAP RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` gap-fill pass for PHYS-D08 Fluid Mechanics and Hydrodynamics."
+action: "Appended 29 verified entries (B91–B119) under new \"Tier 4 — Gap-fill additions\" section. No installment, metadata, or plan files other than `plan/BIBLIOGRAPHY.md` were modified."
+---
 # PHYS-D08 — BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 **Date:** 2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` gap-fill pass for PHYS-D08 Fluid Mechanics and Hydrodynamics.

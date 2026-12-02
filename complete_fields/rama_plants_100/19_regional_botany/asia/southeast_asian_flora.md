@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/southeast_asian_flora.md
 ---
 
 **Southeast Asian flora** covers mainland Southeast Asia (Myanmar, Thailand, Laos, Vietnam, Cambodia) and the Malesian archipelagos (Malay Peninsula, Sumatra, Java, Borneo, Sulawesi, Philippines) up to Wallace's Line — arguably the most species-rich region on Earth, with ~40,000–50,000 vascular plant species (estimates vary).

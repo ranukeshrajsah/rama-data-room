@@ -1,3 +1,13 @@
+---
+title: "PHYS-D36 PLASMA PHYSICS — STAGE-4 RE-AUDIT OF ERRATA-01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/audit/PHYS-D36_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Re-auditor:** independent pass per `standards/AUDIT_PROMPT.md` (post-errata verification)"
+scope: "`installments/PHYS-D36-ERRATA-01.md` (E-1…E-5k) dispositioned against `audit/PHYS-D36_AUDIT.md` findings A-1–A-14; spot-checks of the affected installment sections (`Inst-01` §2.2.3, `Inst-02`, `Inst-03` §4.5.6, `Inst-04` §§5.3.3/5.3.4/5.5.4, `Inst-05` §§6.2.3/6.4.4/6.5.4/6.6, `Inst-06` §7.5, `Inst-08` worked example, `Inst-09` conclusion, `Inst-10` §§12.1/13.4/13.6/15.5), `plan/BIBLIOGRAPHY.md` B81–B98, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`."
+method: "independent numerical re-derivation of every corrected quantity; for ERRATA-3, numerical solution of the full 3×3 cold-plasma dielectric-tensor dispersion (Stix ε-tensor, propagation angle θ ∈ {0, π/4, π/2}) used as ground truth against which both the original and errata dispersion relations were tested."
+---
 # PHYS-D36 PLASMA PHYSICS — STAGE-4 RE-AUDIT OF ERRATA-01
 
 **Re-audit date:** 2026-11-24 · **Re-auditor:** independent pass per `standards/AUDIT_PROMPT.md` (post-errata verification)

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/forest_ecology_and_canopy_zoology.md
 ---
 
 Forests are the most structurally complex terrestrial ecosystems on Earth, supporting a disproportionate share of global biodiversity. They range from tropical rainforests with canopies 60 m high to boreal forests dominated by conifers, and they provide habitat for a vast array of animals adapted to life in the trees, on the forest floor, and in the soil. This document describes the structure and ecology of forests, the animal communities they support, and the processes that sustain them.

@@ -1,3 +1,10 @@
+---
+title: "22.17 — LNG Markets and Natural Gas Trading Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/17_lng_markets.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.17 — LNG Markets and Natural Gas Trading Strategies
 
 ## 1. The Global LNG Market

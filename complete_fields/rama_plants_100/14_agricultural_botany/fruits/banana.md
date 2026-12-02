@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/fruits/banana.md
 ---
 
 **Banana** (*Musa* spp.) is the world's most widely grown tropical fruit, produced on about 12 million hectares worldwide and consumed by hundreds of millions of people. It is valued for its nutritional content, convenience, and cultural importance.

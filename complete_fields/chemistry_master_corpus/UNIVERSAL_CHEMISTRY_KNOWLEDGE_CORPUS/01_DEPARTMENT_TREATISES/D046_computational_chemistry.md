@@ -1,3 +1,10 @@
+---
+title: "D046 — Computational Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D046_computational_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D046 — Computational Chemistry
 - Domain ID: D046
 - Department: X — Computational, Advanced and Emerging Chemistry

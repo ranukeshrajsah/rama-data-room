@@ -13,6 +13,10 @@ sources: [Cormen et al.; Russell & Norvig, Artificial Intelligence: A Modern App
 evidence_class: mathematically_proven
 related: [alg.greedy_dp, alg.randomized_approximation, alg.online_streaming]
 status: COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/03_backtracking_and_branch_bound.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Backtracking, Branch and Bound, and Search-Based Problem Solving

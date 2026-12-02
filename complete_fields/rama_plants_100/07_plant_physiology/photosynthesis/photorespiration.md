@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/photosynthesis/photorespiration.md
 ---
 
 **Photorespiration** is the metabolic pathway initiated by the oxygenase activity of RuBisCO — the competitive reaction in which O₂, rather than CO₂, is added to ribulose-1,5-bisphosphate (RuBP). Because photorespiration consumes energy and releases previously fixed CO₂ without producing carbohydrate, it is considered a wasteful side reaction that reduces photosynthetic efficiency, particularly in C3 plants under warm, dry conditions. However, photorespiration also serves essential functions: it recycles carbon and nitrogen, prevents toxic metabolite accumulation, and provides metabolic intermediates for other pathways.

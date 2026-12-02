@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/author_citations.md
 ---
 
 **Author citations** are the abbreviated names of the people responsible for validly publishing or otherwise establishing a botanical name, appended to the binomial or higher-rank name — e.g. *Quercus robur* L., *Acer platanoides* L., *Rosa canina* L., *Hedera helix* L. They form a historical audit trail: who first established the name, who made a required new combination, or who validated it. This document explains the grammar of citations, how authors are abbreviated, when citations change, and why citing authorities matters in practice; see `binomial_nomenclature.md`, `synonyms_and_basionyms.md`, and `nomenclatural_change_management.md`.

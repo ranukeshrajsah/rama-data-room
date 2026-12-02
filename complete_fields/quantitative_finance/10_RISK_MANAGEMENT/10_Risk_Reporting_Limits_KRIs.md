@@ -1,3 +1,10 @@
+---
+title: "10 — Risk Reporting, Limits, Key Risk Indicators, and Risk Governance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/10_Risk_Reporting_Limits_KRIs.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10 — Risk Reporting, Limits, Key Risk Indicators, and Risk Governance
 
 ## 10.1 The Risk Reporting Stack

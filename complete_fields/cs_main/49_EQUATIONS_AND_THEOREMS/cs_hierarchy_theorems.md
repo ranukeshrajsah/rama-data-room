@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [time hierarchy, space hierarchy, determinism, resource bounds]
 sources: [Sipser "Introduction to the Theory of Computation", Arora-Barak "Computational Complexity"]
 related: [eq-cook-levin, eq-savitch-theorem, eq-big-o-definition]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_hierarchy_theorems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Time and Space Hierarchy Theorems

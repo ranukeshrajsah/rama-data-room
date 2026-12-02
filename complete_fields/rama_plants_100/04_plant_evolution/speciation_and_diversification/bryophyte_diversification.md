@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/bryophyte_diversification.md
 ---
 
 **Bryophytes** — liverworts, mosses, and hornworts — are the earliest-diverging lineages of land plants and represent the gametophyte-dominant life cycle. They diversified after land plants colonized terrestrial habitats, exploiting moist, shaded niches where their dependence on water for fertilization is not a liability. This document summarizes their evolutionary history and diversification.

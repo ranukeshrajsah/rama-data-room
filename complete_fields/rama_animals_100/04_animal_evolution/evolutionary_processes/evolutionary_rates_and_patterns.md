@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/evolutionary_rates_and_patterns.md
 ---
 
 Evolution does not proceed at a constant rate. Some lineages diversify explosively; others remain static for millions of years; still others evolve slowly and steadily. Understanding the tempo and mode of evolution — how fast and how it occurs — is one of the central problems of evolutionary biology. This document reviews the major patterns of evolutionary rates, the factors that influence them, and the evidence from the fossil record and molecular data.

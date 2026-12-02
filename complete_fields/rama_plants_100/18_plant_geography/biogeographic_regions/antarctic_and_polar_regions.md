@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/biogeographic_regions/antarctic_and_polar_regions.md
 ---
 
 The **Antarctic and polar regions** encompass Antarctica, the subantarctic islands, and the Arctic — Earth's most extreme environments for plant life. Vascular plant diversity is extremely low in Antarctica proper (only 2 native flowering plants), while the Arctic and subantarctic islands support richer floras of cold-adapted species.

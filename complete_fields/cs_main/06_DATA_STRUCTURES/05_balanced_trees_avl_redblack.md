@@ -1,17 +1,21 @@
 ---
+title: "Self-Balancing Trees: AVL, Red-Black, Treap, Splay"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/05_balanced_trees_avl_redblack.md
+document_type: document
+last_reviewed: 2026-11-25
 id: ds.balanced_trees
-title: Self-Balancing Trees: AVL, Red-Black, Treap, Splay
 domain: computer_science
 subdomain: data-structures
-abstract: Self-balancing binary search trees that maintain O(log n) height — AVL trees (height balance), red-black trees (color balance), treaps (heap priority), and splay trees (amortized restructuring) — with rotation mechanics, invariants, and trade-offs.
-keywords: [avl-tree, red-black-tree, treap, splay-tree, tree-rotation, balanced-bst, height-balance]
+abstract: "Self-balancing binary search trees that maintain O(log n) height — AVL trees (height balance), red-black trees (color balance), treaps (heap priority), and splay trees (amortized restructuring) — with rotation mechanics, invariants, and trade-offs."
+keywords: "[avl-tree, red-black-tree, treap, splay-tree, tree-rotation, balanced-bst, height-balance]"
 agent: agent_algorithms_ds
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: [Cormen et al. ch. 13-14; Sedgewick]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[Cormen et al. ch. 13-14; Sedgewick]"
 evidence_class: mathematically_proven
-related: [ds.binary_search_trees, ds.b_trees]
+related: "[ds.binary_search_trees, ds.b_trees]"
 status: DRAFT COMPLETE
 ---
 

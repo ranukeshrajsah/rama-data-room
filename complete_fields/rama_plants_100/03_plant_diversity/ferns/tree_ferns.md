@@ -10,6 +10,7 @@ geographic_scope: tropical and subtropical regions worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/tree_ferns.md
 ---
 
 **Tree ferns** are a group of large, arborescent ferns in the order Cyatheales, comprising roughly 500–600 species in ~10 families. They are the largest ferns, reaching heights of 10–20 meters (some species up to 30 meters), and are among the most iconic plants of tropical and subtropical forests. Tree ferns are characterized by a thick, woody trunk (caudex) that bears a crown of large, pinnate fronds.

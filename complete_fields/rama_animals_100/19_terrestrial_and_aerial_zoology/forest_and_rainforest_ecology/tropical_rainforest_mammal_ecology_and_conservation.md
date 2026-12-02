@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_mammal_ecology_and_conservation.md
 ---
 
 Tropical rainforest mammals—mammals that live in tropical rainforests—are among the most diverse and important mammal groups on Earth. Tropical rainforests support diverse communities of mammals, including primates, large herbivores, predators, and many smaller species. This document describes tropical rainforest mammal ecology, the mammals that live in rainforests, and the conservation challenges they face.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [algorithmic fairness, discrimination, disparate impact, demographic parity, equalized odds, bias mitigation, intersectionality, fairness metrics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/22_AI_ETHICS_LAW_GOVERNANCE_SOCIETY/CH107_FAIRNESS_ALGORITHMIC_DISCRIMINATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Fairness and Algorithmic Discrimination — Metrics, Mechanisms, and Mitigation

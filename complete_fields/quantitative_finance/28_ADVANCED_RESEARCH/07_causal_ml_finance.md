@@ -1,3 +1,10 @@
+---
+title: "07 — Causal Machine Learning for Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/07_causal_ml_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07 — Causal Machine Learning for Finance
 
 ## 7.1 Why Causal ML?

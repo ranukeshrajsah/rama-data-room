@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/genomes/gene_families_and_genome_evolution.md
 ---
 
 **Gene families** are groups of genes that share sequence similarity and often related functions. They arise by duplication and divergence, and their size and composition reflect the evolutionary history of a genome. In plants, gene families are unusually large and dynamic — whole-genome duplications, tandem duplications, and retrotransposition have created families with hundreds of members that underlie key biological innovations, from disease resistance to specialized metabolism.

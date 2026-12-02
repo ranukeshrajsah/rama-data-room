@@ -1,3 +1,10 @@
+---
+title: Christine de Pizan
+corpus_id: figures
+corpus_path: figures/christine_de_pizan.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Christine de Pizan
 
 Christine de Pizan (1364–c. 1430) was the first professional woman of letters

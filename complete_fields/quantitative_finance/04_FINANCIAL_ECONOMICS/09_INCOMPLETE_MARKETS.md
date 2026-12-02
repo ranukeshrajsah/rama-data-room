@@ -1,3 +1,10 @@
+---
+title: "Incomplete Markets: Missing Contingent Claims and Their Consequences"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/09_INCOMPLETE_MARKETS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Incomplete Markets: Missing Contingent Claims and Their Consequences
 
 ## 1. Why Markets Are Incomplete

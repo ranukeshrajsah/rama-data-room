@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Odum 1971; Ricklefs & Miller 2014; Begon, Townsend & Harper 2006; Field, Behrenfeld, Randerson & Falkowski 1998
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/primary_production_and_energy_flow.md
+document_type: document
 ---
 
 Primary production — the conversion of inorganic energy (usually sunlight) into organic matter by producers — is the foundation of all ecosystems. It determines the energy available to consumers and shapes the structure and function of food webs. This document covers primary production, energy flow through ecosystems, and the role of animals in transferring and transforming energy.

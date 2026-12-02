@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/anthropogenic_land_use_and_urban_ecology.md
 ---
 
 Human activities have fundamentally transformed Earth's terrestrial and aquatic habitats. Urbanization, agriculture, forestry, mining, and other land uses have created a mosaic of human-modified ecosystems that now cover much of the Earth's surface. These ecosystems support a unique community of animals that have adapted to life in human-dominated landscapes, and they play important roles in biodiversity conservation, ecosystem services, and human well-being. This document describes the major types of human-modified habitats, the animal communities they support, the ecological processes that sustain them, and the challenges of conserving biodiversity in human-dominated landscapes.

@@ -10,6 +10,7 @@ geographic_scope: global — all harvested plant products
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/post_harvest_physiology.md
 ---
 
 **Post-harvest physiology** is the study of the biological and physical processes that determine the quality, safety, and storage life of harvested plant products — fruits, vegetables, flowers, foliage, and other plant materials after removal from the plant. Unlike animal products, harvested plant tissues remain metabolically active after harvest: they respire, transpire, synthesize and degrade pigments and flavors, and respond to ethylene and other hormones. Understanding and managing these processes is essential for reducing losses in the food and ornamental supply chains.

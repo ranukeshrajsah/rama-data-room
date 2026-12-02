@@ -1,3 +1,11 @@
+---
+title: "PHYS-D23 NUCLEAR PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified as real publications; DOI/ISBN included where stable. Entries cited in-text as [D23-Bnn]."
+---
 # PHYS-D23 NUCLEAR PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified as real publications; DOI/ISBN included where stable. Entries cited in-text as [D23-Bnn].

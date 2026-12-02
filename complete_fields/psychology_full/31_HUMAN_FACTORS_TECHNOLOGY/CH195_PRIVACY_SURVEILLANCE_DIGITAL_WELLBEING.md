@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-195
 keywords: [privacy, surveillance, digital-well-being, algorithms, mental-health]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH195_PRIVACY_SURVEILLANCE_DIGITAL_WELLBEING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Privacy, Surveillance, and Digital Well-Being

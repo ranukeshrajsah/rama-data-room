@@ -1,3 +1,10 @@
+---
+title: Toyotomi Hideyoshi
+corpus_id: figures
+corpus_path: figures/toyotomi_hideyoshi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Toyotomi Hideyoshi
 
 Toyotomi Hideyoshi (豊臣秀吉, 1537–1598) was a Japanese military leader and statesman who completed the unification of Japan begun by Oda Nobunaga. Born as a peasant farmer's son in Owari Province, Hideyoshi rose through the ranks to become one of the most powerful figures in Japanese history, and his policies laid the foundation for the Tokugawa shogunate that followed.

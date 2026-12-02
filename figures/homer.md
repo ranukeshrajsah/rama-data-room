@@ -1,3 +1,10 @@
+---
+title: Homer
+corpus_id: figures
+corpus_path: figures/homer.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         HOMER, c. 800 BCE
      A TREATISE ON THE LIFE, POETRY, AND ENDURING

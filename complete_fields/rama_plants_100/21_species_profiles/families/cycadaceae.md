@@ -10,6 +10,7 @@ geographic_scope: global — tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/cycadaceae.md
 ---
 
 **Cycadaceae** is a small gymnosperm family of roughly **100–110 species** in a single genus, *Cycas* (POWO estimates). Members are **palm-like gymnosperms** with a **stout, often unbranched trunk**, a crown of **large, pinnately compound leaves**, **dioecious** reproduction (separate male and female plants), **large cones** (strobili), and **naked seeds** (not enclosed in an ovary). Cycads are often called "living fossils," representing one of the most ancient lineages of seed plants, with origins in the **late Paleozoic** and peak diversity in the Mesozoic.

@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/bioluminescence.md
 ---
 
 Bioluminescence—the production of light by living organisms—is widespread among invertebrates, especially marine animals. It serves diverse functions: prey attraction, predator avoidance, camouflage, communication, and defense. Understanding bioluminescence requires examining the chemistry, ecology, and evolution of light production.

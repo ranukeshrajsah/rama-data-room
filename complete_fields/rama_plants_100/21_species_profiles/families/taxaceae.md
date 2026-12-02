@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Northern Hemisphere and montane tropi
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References report
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/taxaceae.md
 ---
 
 **Taxaceae** (the yew family) is a family of roughly **10–15 species** in 1–2 genera (*Taxus* and *Torreya* depending on treatment) (POWO estimates; many authors now include Taxaceae within Taxaceae sensu stricto or treat it within a broader conifer classification). Members are predominantly **woody conifers** (trees or shrubs), characterized by **evergreen leaves** (often needle-like or scale-like), **unisexual cones** (reduced strobili), **naked seeds** often partially enclosed by a **fleshy aril** (cup-shaped), and **dioecious** reproduction. The family includes *Taxus* (yews) and *Torreya* (torreys).

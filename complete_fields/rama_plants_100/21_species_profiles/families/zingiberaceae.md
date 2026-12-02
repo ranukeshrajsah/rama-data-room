@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/zingiberaceae.md
 ---
 
 **Zingiberaceae** (the ginger family) is a large pantropical family with roughly **2,500–2,800 species** in ~50–55 genera (POWO estimates). Members are predominantly herbaceous perennials characterized by **rhizomes** (often aromatic), **distichous leaves** (arranged in two ranks), **zygomorphic flowers** (bilaterally symmetric) with a prominent **labellum** (lip), and often **capsule or berry fruits**. The family includes many important spice crops, medicinal plants, and ornamental plants.

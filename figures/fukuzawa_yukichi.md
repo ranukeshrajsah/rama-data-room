@@ -1,3 +1,10 @@
+---
+title: Fukuzawa yukichi
+corpus_id: figures
+corpus_path: figures/fukuzawa_yukichi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    FUKUZAWA YUKICHI
     A Comprehensive Biography of the Meiji Intellectual

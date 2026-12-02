@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [lenticular galaxies, S0 galaxies, transition galaxies, morphology-density relation, ram pressure stripping, gas-poor disks, bulge-dominated disks, Virgo, Coma]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/lenticular_galaxies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Lenticular Galaxies

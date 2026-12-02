@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p03
 keywords: [expectation, linearity of expectation, conditional expectation, variance, covariance, correlation, higher moments, skewness, kurtosis, moment generating function, characteristic function, cumulants, Jensen's inequality, law of total variance]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/03_RANDOMNESS_PROPERTIES/CH008_EXPECTATION_AND_MOMENTS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Expectation and Moments
 

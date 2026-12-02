@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/mesozoic_gymnosperm_world.md
 ---
 
 The **Mesozoic** (~252–66 million years ago) was the age of gymnosperms — the "Age of Reptiles" when gymnosperms dominated terrestrial ecosystems. This era saw the rise and diversification of conifers, cycads, ginkgoes, and other gymnosperms, which formed extensive forests and shaped Earth's ecosystems. This document summarizes the vegetation of the Mesozoic and its significance.

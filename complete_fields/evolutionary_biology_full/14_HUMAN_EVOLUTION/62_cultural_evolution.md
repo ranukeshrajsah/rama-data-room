@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-humanb
 keywords: [cultural evolution, cultural transmission, dual-inheritance theory, Boyd and Richerson, gene-culture coevolution, cultural group selection, cultural diffusion, cumulative culture, technological evolution, lactase persistence, agriculture]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/14_HUMAN_EVOLUTION/62_cultural_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cultural Evolution

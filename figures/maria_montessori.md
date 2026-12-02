@@ -1,3 +1,10 @@
+---
+title: Maria montessori
+corpus_id: figures
+corpus_path: figures/maria_montessori.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MARIA MONTESSORI
          A Comprehensive Biographical and Intellectual Study

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-115
 keywords: [social-media, digital-habits, technology-use, well-being, addiction, attention, social-comparison]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH115_DIGITAL_HABITS_SOCIAL_MEDIA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Digital Habits and Social Media Psychology

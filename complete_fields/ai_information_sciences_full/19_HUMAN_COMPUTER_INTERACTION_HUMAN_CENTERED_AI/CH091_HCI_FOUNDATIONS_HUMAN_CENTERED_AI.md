@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [human-computer interaction, human-centered AI, human factors, interaction paradigms, mental models, usability, affordances, activity theory, cognitive load, trust]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/19_HUMAN_COMPUTER_INTERACTION_HUMAN_CENTERED_AI/CH091_HCI_FOUNDATIONS_HUMAN_CENTERED_AI.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # HCI Foundations and Human-Centered AI Principles

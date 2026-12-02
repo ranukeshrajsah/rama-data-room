@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["IEEE Std 802.11-2020, IEEE Standard for Information Technology — Telecommunications and Information Exchange Between Systems — Local and Metropolitan Area Networks — Specific Requirements — Part 11", "IEEE Std 802.11ax-2021 (Wi-Fi 6)", "IEEE Std 802.11be-2024 (Wi-Fi 7)", "3GPP TS 38.300, NR and NG-RAN Overall Description", "RFC 5416, Security Framework for 802.11"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/18_wireless_networking.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Wireless Networking

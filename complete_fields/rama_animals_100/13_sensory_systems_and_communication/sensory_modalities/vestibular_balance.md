@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Goldberg et al. 2012; Angelaki & Cullen 2008; Highstein et al. 2005; Eatock et al. 2006
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/vestibular_balance.md
+document_type: document
 ---
 
 The vestibular system detects gravity, acceleration, and head movement — essential for balance, posture, and coordinated movement. Vestibular receptors — semicircular canals, otolith organs — detect rotational and linear acceleration. This document examines the vestibular system in depth.

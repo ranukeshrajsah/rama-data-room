@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Van Loon et al. 1998; Pieterse et al. 2014; Van Wees et al. 2008; Verhagen et al. 2004
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/induced_systemic_resistance.md
 ---
 
 **Induced systemic resistance (ISR)** is a plant defense response triggered by beneficial microbes — particularly plant growth-promoting rhizobacteria (PGPR) and mycorrhizal fungi — that provides broad-spectrum resistance to subsequent infections. Unlike SAR, which is mediated by salicylic acid, ISR is mediated by jasmonic acid (JA) and ethylene (ET).

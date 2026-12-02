@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/carnivorous_vs_parasitic_vs_mycotrophic_strategies.md
 ---
 
 **Carnivorous plants** capture and digest animals for nutrients; **parasitic plants** obtain nutrients from other plants; **mycotrophic plants** (mycoheterotrophs and mycorrhizal plants) obtain carbon and nutrients through fungal intermediaries. All three are alternative strategies for coping with nutrient-poor environments — they represent different solutions to the same problem: how to acquire limiting resources (nitrogen, phosphorus, carbon) when photosynthesis alone is insufficient or soil resources are unavailable. This document compares the three strategies' mechanisms, costs, and ecological contexts.

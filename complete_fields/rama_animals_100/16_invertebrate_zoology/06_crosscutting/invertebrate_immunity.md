@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: integumentary, digestive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_immunity.md
 ---
 
 Invertebrates lack the adaptive immune system (antibodies, T cells) of vertebrates but possess sophisticated innate immune defenses that protect against pathogens, parasites, and predators. Understanding invertebrate immunity is essential for disease ecology, aquaculture, and understanding the evolution of immune systems.

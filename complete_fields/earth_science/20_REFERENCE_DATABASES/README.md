@@ -4,6 +4,10 @@ authoring_agent: AG-20
 date: 2026-11-24
 purpose: Structured Earth-sciences reference database (part 20 of north/earth_science corpus)
 license: internal corpus use
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/20_REFERENCE_DATABASES/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # 20_REFERENCE_DATABASES

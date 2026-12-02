@@ -1,3 +1,13 @@
+---
+title: "PHYS-D03 MATHEMATICAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D03-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "80,000 words (elevated per BLUEPRINT §13; ~30 installments)"
+---
 # PHYS-D03 MATHEMATICAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D03-RECON

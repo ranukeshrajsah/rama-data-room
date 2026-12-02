@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [astrobiology, inference limits, epistemology, evidence standards, N=1 problem, false positives, uncertainty]
 evidence_labels: [THEORETICALLY DERIVED, UNKNOWN, CONTESTED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/478_limits_of_astrobiological_inference.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Limits of Astrobiological Inference

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [probability, Bayes theorem, random variables, distributions, estimation, hypothesis testing, Bayesian inference, Markov processes, decision theory, generalization bounds]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/02_MATHEMATICAL_COMPUTATIONAL_FOUNDATIONS/CH008_PROBABILITY_STATISTICS_ML_MATH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Probability, Statistics, and Machine Learning Mathematics

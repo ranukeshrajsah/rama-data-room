@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary assessment with historical context
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/conservation_frameworks/biodiversity_science_and_conservation_evidence.md
 ---
 
 Conservation biology is the applied study of biodiversity, the processes that generate and maintain it, and the human pressures that erode it. Its scientific strength comes from linking taxonomy, ecology, genetics, biogeography, physiology and social science so that decisions about animals are based on mechanisms and evidence rather than on sentiment or anecdote alone. This document introduces the conceptual foundation needed for the conservation documents in this corpus: what biodiversity means, how it is measured, why apparently similar ecosystems can respond differently to disturbance, and how uncertainty is handled when policy must act before every question is settled.

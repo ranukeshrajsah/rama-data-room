@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-158
 keywords: [sleep-memory, memory-consolidation, hippocampus, sleep-spindles, slow-wave-sleep, memory-replay, synaptic-homeostasis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH158_SLEEP_MEMORY_NEURAL_CONSOLIDATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Sleep, Memory, and Neural Consolidation

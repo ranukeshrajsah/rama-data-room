@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-080
 keywords: [evidence-based-practice, treatment-outcomes, psychotherapy-research, dodo-bird, common-factors, clinical-trials]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH080_EVIDENCE_BASED_PRACTICE_OUTCOMES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evidence-Based Practice and Treatment Outcomes

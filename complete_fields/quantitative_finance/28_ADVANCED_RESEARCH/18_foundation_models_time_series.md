@@ -1,3 +1,10 @@
+---
+title: "18 — Foundation Models for Financial Time Series"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/18_foundation_models_time_series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18 — Foundation Models for Financial Time Series
 
 ## 18.1 The Foundation Model Paradigm

@@ -1,3 +1,12 @@
+---
+title: "Regulatory Documents — Basel Framework"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/01_BASEL_FRAMEWORK.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Basel I, II, III, IV/FRTB — structure, key provisions, effective dates, and impact on quantitative models."
+---
 # Regulatory Documents — Basel Framework
 
 **Status:** Deep

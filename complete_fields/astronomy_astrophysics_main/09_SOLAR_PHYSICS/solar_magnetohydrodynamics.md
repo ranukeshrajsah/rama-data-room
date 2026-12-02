@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: solar-physics-agent
 keywords: [MHD, solar magnetohydrodynamics, Alfvén waves, magnetic reconnection, flux freezing, solar plasma]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/09_SOLAR_PHYSICS/solar_magnetohydrodynamics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Solar Magnetohydrodynamics

@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/inflorescences.md
 ---
 
 An **inflorescence** is the arrangement of flowers on a plant — the cluster or group of flowers produced on a single floral axis. Inflorescence architecture affects pollination efficiency, seed dispersal, and plant ecology.

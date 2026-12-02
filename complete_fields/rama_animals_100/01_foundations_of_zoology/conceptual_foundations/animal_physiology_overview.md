@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/conceptual_foundations/animal_physiology_overview.md
 ---
 
 Animal physiology is the study of how animals function — how they obtain energy, process nutrients, transport gases and wastes, maintain internal conditions, move, reproduce, and respond to their environment. Because animals are so diverse, there is no single "animal physiology." Instead, there are many physiological strategies, each adapted to a particular way of life. This document provides an overview of the core physiological functions shared by all animals and the major variations among lineages.

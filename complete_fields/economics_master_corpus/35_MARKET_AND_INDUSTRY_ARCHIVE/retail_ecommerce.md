@@ -1,3 +1,11 @@
+---
+title: "Retail & E-commerce"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/retail_ecommerce.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for retail and e-commerce — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Retail & E-commerce
 
 **Purpose:** Sector reference for retail and e-commerce — structure, key firms, economic drivers, regulation, trends, and data sources.

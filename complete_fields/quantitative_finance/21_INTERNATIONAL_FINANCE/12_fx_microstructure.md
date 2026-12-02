@@ -1,3 +1,10 @@
+---
+title: "21.12 — FX Microstructure and High-Frequency Exchange Rate Dynamics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/12_fx_microstructure.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.12 — FX Microstructure and High-Frequency Exchange Rate Dynamics
 
 ## 1. The Microstructure of the FX Market

@@ -10,6 +10,7 @@ geographic_scope: global — moist terrestrial and aquatic habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/thalloid_liverworts.md
 ---
 
 **Thalloid liverworts** are a diverse group of liverworts (Marchantiophyta) that lack stems and leaves, instead possessing a flattened, often lobed body called a **thallus**. The most familiar members belong to the order Marchantiales, including the widely studied model *Marchantia polymorpha*, but the condition is phylogenetically scattered: several independent lineages of liverworts have evolved thalloid bodies. They are especially common in moist, shaded habitats such as stream banks, seeps, and damp rocks, and some genera are fully aquatic.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [syntrophy, cross-feeding, cooperation, interspecies hydrogen transfer, electron transfer, metabolic complementarity, mutualism, community assembly]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/13_MICROBIAL_INTERACTIONS_BIOFILMS/CH068_syntrophy_cross_feeding_and_cooperation.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Syntrophy, Cross-Feeding, and Microbial Cooperation

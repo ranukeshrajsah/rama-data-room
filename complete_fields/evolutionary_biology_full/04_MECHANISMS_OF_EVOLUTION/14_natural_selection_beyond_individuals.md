@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mechb
 keywords: [kin selection, inclusive fitness, group selection, multilevel selection, altruism, cooperation, reciprocal altruism, major transitions]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/04_MECHANISMS_OF_EVOLUTION/14_natural_selection_beyond_individuals.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Natural Selection Beyond Individuals

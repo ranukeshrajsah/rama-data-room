@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Cook (1971)", "Levin (1973)", "Sipser", "Arora and Barak"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/06_cook_levin.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Cook-Levin Theorem: SAT Is NP-Complete

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Kuijt 1969; Nickrent 2004; Press & Phoenix 2005; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/parasitic_plants/parasitic_plant_biology.md
 ---
 
 **Parasitic plants** are plants that obtain some or all of their water and nutrients by forming a direct physiological connection with another plant — their **host**. Parasitism has evolved independently at least 12 times in flowering plants and occurs in roughly 4,500 species across 270 genera and 28 families. Parasitic plants range from hemiparasites (which photosynthesize but extract water and nutrients from hosts) to holoparasites (which lack chlorophyll and depend entirely on hosts).

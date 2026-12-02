@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/culture_and_history/cultural_history_of_humans_and_animals.md
 ---
 
 Humans and animals have had a complex relationship for hundreds of thousands of years. Animals have been companions, food, labour, and symbols throughout human history. This document covers the cultural history of human-animal relationships, from prehistoric times to the present.

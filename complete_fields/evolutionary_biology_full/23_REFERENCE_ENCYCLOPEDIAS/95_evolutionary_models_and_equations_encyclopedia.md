@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-encb2
 keywords: [Hardy-Weinberg, selection recursion, mutation-selection balance, Wright-Fisher, coalescent, molecular clock, dN/dS, Fst, Tajima's D, Price equation, ESS, birth-death models]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/23_REFERENCE_ENCYCLOPEDIAS/95_evolutionary_models_and_equations_encyclopedia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Models and Equations Encyclopedia — Key Models, Equations, and Their Assumptions

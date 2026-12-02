@@ -1,3 +1,10 @@
+---
+title: "20.01 — Experiment Tracking: MLflow, Weights & Biases, and Quant Research"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/01_experiment_tracking.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.01 — Experiment Tracking: MLflow, Weights & Biases, and Quant Research
 
 ## 1. The Experiment Tracking Problem

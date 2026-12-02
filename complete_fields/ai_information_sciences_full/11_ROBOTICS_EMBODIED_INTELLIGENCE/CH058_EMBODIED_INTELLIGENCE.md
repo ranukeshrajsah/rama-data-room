@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div09-11
 keywords: [embodied intelligence, embodied cognition, sensorimotor intelligence, physical reasoning, affordances, morphological computation, developmental robotics, enactivism, extended mind]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/11_ROBOTICS_EMBODIED_INTELLIGENCE/CH058_EMBODIED_INTELLIGENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Embodied Intelligence — Cognition, Affordances, and Developmental Robotics

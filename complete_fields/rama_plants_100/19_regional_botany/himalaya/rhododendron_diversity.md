@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/rhododendron_diversity.md
 ---
 
 **Rhododendron** is the most diverse genus in the Himalaya — with ~600–700 species in the region (estimates vary), of which ~500 are found in the Eastern Himalaya alone. The genus's spectacular diversification in the Himalaya makes it one of the world's most important ornamental and ecological plant groups.

@@ -1,3 +1,12 @@
+---
+title: "PHYS-D40 MEDICAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D40-medical-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "90,000 words | **Installments planned:** 14 | **Research cutoff:** 2026-11-24"
+structure: "14-part instantiation of the 15-part template (Blueprint Parts 11+12 merged as comparative+frontiers; see §11 note)."
+---
 # PHYS-D40 MEDICAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 90,000 words | **Installments planned:** 14 | **Research cutoff:** 2026-11-24

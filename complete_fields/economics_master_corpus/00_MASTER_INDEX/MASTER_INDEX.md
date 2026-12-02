@@ -1,3 +1,13 @@
+---
+title: "Economics Master Corpus — Master Index"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/00_MASTER_INDEX/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+status: "Wave-2 expansion complete — 43 top-level directories, 615 files indexed (regenerated 2026-11-24)."
+architecture_protocols: "see `../01_CORPUS_ARCHITECTURE/ARCHITECTURE_AND_PROTOCOLS.md`"
+progress_tracking: "see `../41_PROGRESS_REGISTRY/PROGRESS_REGISTRY.md`"
+---
 # Economics Master Corpus — Master Index
 
 **Status:** Wave-2 expansion complete — 43 top-level directories, 615 files indexed (regenerated 2026-11-24).

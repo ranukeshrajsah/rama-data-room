@@ -1,3 +1,11 @@
+---
+title: "03 — Bayesian Inference and Conjugate Priors"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/03_BAYESIAN_INFERENCE_CONJUGATE_PRIORS.md
+document_type: document
+last_reviewed: 2026-11-30
+interpretation_of_hyperparameters: "$\\kappa_0$ acts as a prior sample size; $a_0, b_0$ encode prior beliefs about variance ($b_0/(a_0-1)$ is the prior mean of $\\sigma^2$ for $a_0>1$)."
+---
 # 03 — Bayesian Inference and Conjugate Priors
 
 ## 3.1 The Bayesian paradigm

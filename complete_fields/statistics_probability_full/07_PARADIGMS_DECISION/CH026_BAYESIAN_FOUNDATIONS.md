@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [Bayesian inference, prior, posterior, Bayes theorem, conjugate prior, credible interval, posterior predictive, Bayesian updating, hierarchical model]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/07_PARADIGMS_DECISION/CH026_BAYESIAN_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Bayesian Foundations and Inference
 

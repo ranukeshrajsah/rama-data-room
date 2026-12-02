@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-gw-gapfill
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, OBSERVATIONALLY INFERRED, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/24_GRAVITATIONAL_WAVES/gravitational_wave_detection.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gravitational-Wave Detection

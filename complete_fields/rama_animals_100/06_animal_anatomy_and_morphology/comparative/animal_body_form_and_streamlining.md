@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/animal_body_form_and_streamlining.md
 ---
 
 **Body form** is the overall shape and proportions of an animal, determined by body plan, developmental constraints, functional demands, and evolutionary history. **Streamlining** is the reduction of drag for efficient movement through fluids. This document covers how body form relates to locomotion, ecology, and evolutionary history, and how streamlining evolves for aquatic and aerial locomotion.

@@ -1,3 +1,10 @@
+---
+title: Bohr
+corpus_id: figures
+corpus_path: figures/bohr.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    NIELS BOHR, 1885–1962 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

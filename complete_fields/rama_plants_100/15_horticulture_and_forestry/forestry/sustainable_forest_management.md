@@ -10,6 +10,7 @@ geographic_scope: global — all forest ecosystems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/sustainable_forest_management.md
 ---
 
 **Sustainable forest management (SFM)** is the management of forests to maintain their ecological integrity, productivity, and ability to provide benefits (timber, non-timber products, ecosystem services, cultural values) for present and future generations. SFM balances environmental, social, and economic objectives to ensure long-term forest health and sustainability. It is a cornerstone of modern forestry and is recognized by international agreements (e.g., UN Forest Principles, Rio Declaration, UN Sustainable Development Goals).

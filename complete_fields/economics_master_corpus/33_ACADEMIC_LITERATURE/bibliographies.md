@@ -3,6 +3,10 @@ domain_id: 33
 title: Academic Literature — Bibliographies by Domain
 status: DRAFT COMPLETE
 agent: economics-specialist
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/33_ACADEMIC_LITERATURE/bibliographies.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Academic Literature — Bibliographies by Domain

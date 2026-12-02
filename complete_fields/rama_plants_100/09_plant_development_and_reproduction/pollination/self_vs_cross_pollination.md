@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/self_vs_cross_pollination.md
 ---
 
 **Self-pollination** is the transfer of pollen to the stigma of the same flower (autogamy) or to another flower on the same plant (geitonogamy). **Cross-pollination** is the transfer of pollen to a genetically different plant. The balance between these modes is a fundamental life-history trait in flowering plants, shaping mating systems, genetic diversity, and adaptation. Most species are facultative — capable of both — but many are strongly biased toward one mode by floral morphology, phenology, or genetic self-incompatibility systems (see `pollination_overview.md`, `self_incompatibility.md`).

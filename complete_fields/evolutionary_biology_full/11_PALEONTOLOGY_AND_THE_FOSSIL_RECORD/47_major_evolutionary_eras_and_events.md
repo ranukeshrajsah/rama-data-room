@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-paleo
 keywords: [Hadean, Archean, Proterozoic, Snowball Earth, Cambrian explosion, Ordovician, Silurian, Devonian, Carboniferous, Permian, mass extinction, Mesozoic, Cenozoic, Quaternary]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/11_PALEONTOLOGY_AND_THE_FOSSIL_RECORD/47_major_evolutionary_eras_and_events.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Major Evolutionary Eras and Events

@@ -1,3 +1,10 @@
+---
+title: "06 — Rebalancing Rules, Transaction Costs, and Turnover Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/06_Rebalancing_Transaction_Costs.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06 — Rebalancing Rules, Transaction Costs, and Turnover Management
 
 ## 6.1 The Rebalancing Problem

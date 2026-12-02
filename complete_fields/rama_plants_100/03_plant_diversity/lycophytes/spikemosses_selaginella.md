@@ -10,6 +10,7 @@ geographic_scope: global — especially tropical and subtropical regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/lycophytes/spikemosses_selaginella.md
 ---
 
 **Selaginella** (spike mosses) is the largest genus of lycophytes, comprising roughly 700 species of small, herbaceous plants. They are found worldwide, from tropical rainforests to arid deserts, and are especially diverse in tropical and subtropical regions. Selaginella is notable for its extreme desiccation tolerance — some species can survive complete drying and revive when rehydrated — and for its heterospory, which is a key step toward the evolution of the seed habit.

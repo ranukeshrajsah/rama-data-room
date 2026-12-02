@@ -1,3 +1,10 @@
+---
+title: Gabriel garcia marquez
+corpus_id: figures
+corpus_path: figures/gabriel_garcia_marquez.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    GABRIEL GARCÍA MÁRQUEZ
                     A Comprehensive Literary Biography

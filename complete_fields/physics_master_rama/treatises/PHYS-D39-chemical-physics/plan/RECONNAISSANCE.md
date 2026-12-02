@@ -1,3 +1,13 @@
+---
+title: "PHYS-D39 CHEMICAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D39-chemical-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D39-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "85,000 words (within BLUEPRINT preferred band 75k–100k; \"~75–100k\" per blueprint §3 D39)"
+---
 # PHYS-D39 CHEMICAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D39-RECON

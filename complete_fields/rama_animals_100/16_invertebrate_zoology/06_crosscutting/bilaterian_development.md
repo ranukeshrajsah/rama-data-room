@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: digestive, nervous, skeletal
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/bilaterian_development.md
 ---
 
 Bilaterian development—the sequence of events from fertilized egg to free-living larva or juvenile—is the foundation of animal body plans. Understanding cleavage patterns, gastrulation, germ layer formation, and larval stages is essential for comparing invertebrate phyla and reconstructing animal evolution.

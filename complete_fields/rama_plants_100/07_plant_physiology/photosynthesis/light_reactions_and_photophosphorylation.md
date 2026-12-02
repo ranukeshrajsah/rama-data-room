@@ -1,14 +1,15 @@
 ---
-title: Light Reactions of Photosynthesis: Electron Transport and Photophosphorylation
+title: "Light Reactions of Photosynthesis: Electron Transport and Photophosphorylation"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/photosynthesis/light_reactions_and_photophosphorylation.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_plant_physiology
 subdomain: photosynthesis
 topic: light_reactions
-document_type: mechanism
-biological_scale: molecular — cellular
+biological_scale: "molecular — cellular"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

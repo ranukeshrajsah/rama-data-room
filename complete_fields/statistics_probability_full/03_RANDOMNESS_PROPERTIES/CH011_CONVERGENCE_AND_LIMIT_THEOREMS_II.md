@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p03
 keywords: [delta method, functional central limit theorem, Donsker theorem, invariance principle, Brownian motion, extreme value theorem, generalized extreme value distribution, domains of attraction, Fisher-Tippett, tail index, applications in statistics]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/03_RANDOMNESS_PROPERTIES/CH011_CONVERGENCE_AND_LIMIT_THEOREMS_II.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Convergence and Limit Theorems II — Delta Method, Functional CLT, Extreme Values
 

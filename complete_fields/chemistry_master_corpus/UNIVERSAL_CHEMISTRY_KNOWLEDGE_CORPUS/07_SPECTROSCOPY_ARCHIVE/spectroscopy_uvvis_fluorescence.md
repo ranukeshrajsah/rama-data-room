@@ -1,3 +1,10 @@
+---
+title: "Spectroscopy Archive — UV–Visible Absorption and Fluorescence Spectroscopy"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/07_SPECTROSCOPY_ARCHIVE/spectroscopy_uvvis_fluorescence.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Spectroscopy Archive — UV–Visible Absorption and Fluorescence Spectroscopy
 
 - Archive: 07_SPECTROSCOPY_ARCHIVE

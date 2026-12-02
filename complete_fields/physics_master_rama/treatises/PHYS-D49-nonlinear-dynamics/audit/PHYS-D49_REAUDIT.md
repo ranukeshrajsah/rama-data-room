@@ -1,3 +1,11 @@
+---
+title: "PHYS-D49 NONLINEAR DYNAMICS — RE-AUDIT OF ERRATA-01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D49-nonlinear-dynamics/audit/PHYS-D49_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Scope:** `installments/PHYS-D49-ERRATA-01.md` (E-1–E-8 + E-8a), `plan/BIBLIOGRAPHY.md` #140–#156 + waiver paragraph, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` second pass, `00_metadata.json`, spot-checks of affected installment sections (S4: installment prose must be unedited — confirmed)."
+---
 # PHYS-D49 NONLINEAR DYNAMICS — RE-AUDIT OF ERRATA-01
 
 **Re-audit date:** 2026-11-24 · **Scope:** `installments/PHYS-D49-ERRATA-01.md` (E-1–E-8 + E-8a), `plan/BIBLIOGRAPHY.md` #140–#156 + waiver paragraph, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` second pass, `00_metadata.json`, spot-checks of affected installment sections (S4: installment prose must be unedited — confirmed).

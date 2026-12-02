@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/kinorhyncha_loricifera.md
 ---
 
 Kinorhynchs (phylum Kinorhyncha) and loriciferans (phylum Loricifera) are microscopic, segmented marine animals — typically 0.1–1 mm long — that belong to the ecdysozoan clade alongside nematodes, tardigrades, and arthropods. Both are meiofauna — animals small enough to live between sediment grains — and both possess a cuticle that is shed during molting. Kinorhynchs are found worldwide in marine sediments, while loriciferans were discovered relatively recently (1983) and are known from only a few dozen species. This document profiles these small but evolutionarily significant animals.

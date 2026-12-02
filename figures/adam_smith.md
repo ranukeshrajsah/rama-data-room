@@ -1,3 +1,10 @@
+---
+title: Adam smith
+corpus_id: figures
+corpus_path: figures/adam_smith.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ADAM SMITH, 1723–1790 CE
      A TREATISE ON THE LIFE, ECONOMICS, AND ENDURING

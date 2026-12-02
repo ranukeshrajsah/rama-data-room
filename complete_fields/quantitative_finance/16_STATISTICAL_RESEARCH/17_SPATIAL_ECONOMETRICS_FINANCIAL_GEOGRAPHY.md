@@ -1,3 +1,10 @@
+---
+title: "16.17 Spatial Econometrics for Financial Applications: Spatial Autoregression, Spatial Error Models, Spatial Durbin, and Financial Geography"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/17_SPATIAL_ECONOMETRICS_FINANCIAL_GEOGRAPHY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.17 Spatial Econometrics for Financial Applications: Spatial Autoregression, Spatial Error Models, Spatial Durbin, and Financial Geography
 
 ## 16.17.1 Overview

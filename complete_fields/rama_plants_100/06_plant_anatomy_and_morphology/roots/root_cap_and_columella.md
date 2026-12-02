@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_cap_and_columella.md
 ---
 
 The **root cap** is a thimble-shaped protective structure covering the root apical meristem. It is continuously produced by the RAM, pushed forward as the root grows through soil, and sloughed off at the tip. Its central column, the **columella**, contains the gravity-sensing **statocytes**. The root cap is unique among plant structures in being a perpetual conveyor belt of short-lived protective cells.

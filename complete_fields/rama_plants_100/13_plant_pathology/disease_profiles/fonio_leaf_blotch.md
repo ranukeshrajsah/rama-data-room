@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; fonio pathology literature; West African agricultural research
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/fonio_leaf_blotch.md
 ---
 
 **Fonio leaf blotch** is a foliar disease of fonio (*Digitaria exilis* and *D. iburua*), an important staple cereal in West Africa. It is caused by the ascomycete fungus *Ascochyta* species (possibly *A. panici* or a related species) and possibly other fungi. The disease causes significant yield losses in fonio production in Senegal, Mali, and other West African countries where fonio is a staple food. The exact taxonomy of the causal agent is still being clarified, and the disease may involve multiple pathogens.

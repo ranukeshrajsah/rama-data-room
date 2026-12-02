@@ -1,3 +1,10 @@
+---
+title: "20.11 — Research Compute Scheduling and Resource Economics at Scale"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/11_compute_scheduling.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.11 — Research Compute Scheduling and Resource Economics at Scale
 
 ## 1. Scheduling as a Research Productivity Problem

@@ -1,3 +1,10 @@
+---
+title: Al razi
+corpus_id: figures
+corpus_path: figures/al_razi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       AL-RAZI, c. 865–925 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

@@ -1,3 +1,11 @@
+---
+title: Gambling Industry
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/gambling_industry.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the global gambling industry — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Gambling Industry
 
 **Purpose:** Sector reference for the global gambling industry — structure, key firms, economic drivers, regulation, trends, and data sources.

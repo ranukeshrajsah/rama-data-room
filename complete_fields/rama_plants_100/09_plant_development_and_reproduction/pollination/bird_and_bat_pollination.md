@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/pollination/bird_and_bat_pollination.md
 ---
 
 **Ornithophily** (bird pollination) and **chiropterophily** (bat pollination) are specialized vertebrate pollination modes in which birds and bats transfer pollen while feeding on nectar or pollen. Both evolved from insect-pollinated ancestors and are concentrated in tropical and subtropical regions where vertebrate diversity is highest, though bird pollination is also important in temperate zones (e.g., *Silene regia*, columbines). These modes represent convergent evolution: birds and bats are endothermic, mobile, and capable of traveling long distances, making them effective long-distance pollen vectors.

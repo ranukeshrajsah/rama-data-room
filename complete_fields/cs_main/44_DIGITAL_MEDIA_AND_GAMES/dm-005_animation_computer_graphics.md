@@ -13,6 +13,10 @@ sources: ["Parent, 'Computer Animation: Algorithms and Techniques' (2012)", "Pha
 evidence_class: widely_accepted_practice
 related: [dm-001, dm-006, dm-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-005_animation_computer_graphics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Digital Animation and Computer Graphics for Media

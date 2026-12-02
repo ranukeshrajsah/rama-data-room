@@ -1,3 +1,11 @@
+---
+title: "10 — Global Imbalances, Current Account Dynamics, and International Transmission"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/10_global_imbalances.md
+document_type: document
+last_reviewed: 2026-11-30
+the_2008_adjustment: "the US deficit narrowed from 6% to 3% of GDP as the dollar depreciated, the recession reduced imports, and China revalued the yuan. But the adjustment was incomplete — the US still runs deficits."
+---
 # 10 — Global Imbalances, Current Account Dynamics, and International Transmission
 
 ## 10.1 What Global Imbalances Are

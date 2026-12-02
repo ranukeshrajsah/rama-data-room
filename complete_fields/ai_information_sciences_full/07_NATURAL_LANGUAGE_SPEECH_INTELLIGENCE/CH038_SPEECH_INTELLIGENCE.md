@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [speech recognition, ASR, text-to-speech, TTS, speaker identification, diarization, speech enhancement, emotion recognition, spoken dialogue]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/07_NATURAL_LANGUAGE_SPEECH_INTELLIGENCE/CH038_SPEECH_INTELLIGENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Speech Intelligence — ASR, TTS, Speaker Processing, and Speech Understanding

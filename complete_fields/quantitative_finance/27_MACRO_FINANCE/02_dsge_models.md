@@ -1,3 +1,10 @@
+---
+title: "02 — DSGE Models: Structure, Solution, and Use in Asset Pricing and Policy"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/02_dsge_models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02 — DSGE Models: Structure, Solution, and Use in Asset Pricing and Policy
 
 ## 2.1 What DSGE Is

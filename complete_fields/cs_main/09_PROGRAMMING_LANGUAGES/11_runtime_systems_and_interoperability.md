@@ -18,6 +18,10 @@ sources:
 evidence_class: officially_specified
 related: [pl-type-systems, comp-jit-compilation, comp-interpreters-virtual-machines]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/11_runtime_systems_and_interoperability.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Runtime Systems: Execution Environments, Virtual Machines, and Language Interoperability

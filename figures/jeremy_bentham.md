@@ -1,3 +1,10 @@
+---
+title: Jeremy bentham
+corpus_id: figures
+corpus_path: figures/jeremy_bentham.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          JEREMY BENTHAM
               A Comprehensive Philosophical Biography

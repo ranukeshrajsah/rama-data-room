@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch092
 keywords: [occupational-stress, burnout, job-demands-resources, workplace-wellbeing, work-engagement, organizational-interventions]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH092_OCCUPATIONAL_STRESS_WELLBEING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Occupational Stress and Wellbeing

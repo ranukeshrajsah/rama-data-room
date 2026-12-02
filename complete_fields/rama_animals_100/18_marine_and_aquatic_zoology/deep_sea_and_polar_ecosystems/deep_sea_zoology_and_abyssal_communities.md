@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_zoology_and_abyssal_communities.md
 ---
 
 The deep sea—conventionally the ocean below about 200 m, where sunlight does not penetrate—is the largest habitat on Earth by volume, covering more than 95% of the planet's habitable space. Yet it remains the least explored and least understood part of the biosphere. Deep-sea animals live under conditions of extreme pressure, near-freezing temperatures, permanent darkness, and severe food limitation. This document describes the structure of deep-sea habitats, the physical and chemical conditions that shape them, the animal communities they support, and the extraordinary adaptations that make life possible in this most challenging environment.

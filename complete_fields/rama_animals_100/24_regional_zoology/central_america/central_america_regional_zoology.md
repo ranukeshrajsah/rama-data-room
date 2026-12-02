@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: rainforest, cloud forest, mangrove, wetland, grassland and coastal ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/central_america/central_america_regional_zoology.md
 ---
 
 Central America is a narrow isthmus connecting North and South America. Its animal life reflects the Great American Biotic Interchange, ancient land bridges, volcanic activity, tropical climates and intense human influence. The region supports high biodiversity despite small area, including many endemics and species shared with both continents.

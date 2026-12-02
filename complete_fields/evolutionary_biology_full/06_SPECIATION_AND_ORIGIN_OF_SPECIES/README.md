@@ -1,3 +1,10 @@
+---
+title: 06 Speciation And Origin Of Species
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/06_SPECIATION_AND_ORIGIN_OF_SPECIES/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 06 Speciation And Origin Of Species
 
 Part V — Species concepts, mechanisms of speciation, reproductive isolation, hybridization and introgression.

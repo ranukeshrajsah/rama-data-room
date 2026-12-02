@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/cork_cambium.md
 ---
 
 The **cork cambium** (or **phellogen**) is a lateral meristem that produces the **periderm** — cork outward and phelloderm inward. It replaces the epidermis in older stems and roots, providing protection against desiccation, pathogens, and mechanical damage. The cork cambium is responsible for bark formation.

@@ -1,14 +1,15 @@
 ---
-title: Drought Stress Physiology: Signaling, Damage, and Tolerance
+title: "Drought Stress Physiology: Signaling, Damage, and Tolerance"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/drought_stress_physiology.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_plant_physiology
 subdomain: stress_physiology
 topic: drought_stress_physiology
-document_type: mechanism
 biological_scale: organismal
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

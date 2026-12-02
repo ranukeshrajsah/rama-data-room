@@ -1,3 +1,10 @@
+---
+title: "03 — Mean Reversion and Momentum Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/03_Mean_Reversion_and_Momentum.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03 — Mean Reversion and Momentum Strategies
 
 ## 3.1 The Two Great Anomalies

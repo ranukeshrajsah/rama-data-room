@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/maize.md
 ---
 
 **Maize** (*Zea mays* L.) is one of the world's most important cereal crops, grown on about 190 million hectares annually and producing over 1 billion tonnes of grain. It is a domesticated grass in the family Poaceae, genus *Zea*, native to Mesoamerica.

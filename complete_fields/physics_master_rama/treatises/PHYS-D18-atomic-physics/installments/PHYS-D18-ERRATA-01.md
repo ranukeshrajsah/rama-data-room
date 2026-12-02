@@ -1,3 +1,11 @@
+---
+title: "PHYS-D18 — ERRATA INSTALLMENT 01 (Dated Corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/installments/PHYS-D18-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+installment: "ERRATA-01 · **Date applied:** 2026-11-24 · **Basis:** `audit/PHYS-D18_AUDIT.md` (E-1–E-14, Mo-1–Mo-7, Mi-1–Mi-5) and `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` · **Standard:** STANDARDS_ADDENDUM S4 — corrections are recorded here as dated notes; **no installment prose was silently rewritten**. Where an installment's printed number is wrong, the correct value and derivation/verification are given below; a future re-audit may elect to patch the affected passages with inline pointers to this file."
+---
 # PHYS-D18 — ERRATA INSTALLMENT 01 (Dated Corrections)
 
 **Installment:** ERRATA-01 · **Date applied:** 2026-11-24 · **Basis:** `audit/PHYS-D18_AUDIT.md` (E-1–E-14, Mo-1–Mo-7, Mi-1–Mi-5) and `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` · **Standard:** STANDARDS_ADDENDUM S4 — corrections are recorded here as dated notes; **no installment prose was silently rewritten**. Where an installment's printed number is wrong, the correct value and derivation/verification are given below; a future re-audit may elect to patch the affected passages with inline pointers to this file.

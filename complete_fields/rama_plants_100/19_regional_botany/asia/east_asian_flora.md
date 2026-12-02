@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/east_asian_flora.md
 ---
 
 **East Asian flora** covers China, Japan, Korea, and Taiwan — one of the world's richest temperate floras, with ~50,000–60,000 vascular plant species (estimates vary). The region is characterized by relict Tertiary flora (Ginkgo, Metasequoia relatives), high endemism in southern China, and the famous "Eastern Asiatic–Eastern North American" disjunct distribution pattern.

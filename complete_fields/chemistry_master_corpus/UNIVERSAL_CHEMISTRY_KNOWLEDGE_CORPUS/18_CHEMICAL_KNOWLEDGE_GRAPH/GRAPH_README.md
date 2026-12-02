@@ -1,3 +1,10 @@
+---
+title: "18 — Chemical Knowledge Graph"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/18_CHEMICAL_KNOWLEDGE_GRAPH/GRAPH_README.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18 — Chemical Knowledge Graph
 
 Skeleton of the typed knowledge graph for the Universal Chemistry Knowledge

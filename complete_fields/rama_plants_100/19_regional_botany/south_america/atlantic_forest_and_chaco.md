@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/atlantic_forest_and_chaco.md
 ---
 
 **Atlantic Forest** (Mata Atlântica) and **Chaco** are two contrasting ecosystems of eastern South America — the Atlantic Forest is a biodiversity hotspot with high endemism, while the Chaco is a dry forest/grassland region with unique flora. Together they span Brazil, Paraguay, Argentina, and Uruguay.

@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bullock, Hopkins & Popper 2005; Hopkins 1999; Carlsson 2002; Zupanc 2003
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/electrocommunication.md
+document_type: document
 ---
 
 Electrocommunication is the use of electric signals for communication between individuals. It is found primarily in weakly electric fish, which generate electric organ discharges (EODs) that serve both sensory and communicative functions. This document covers the mechanisms, diversity, and functions of electrocommunication.

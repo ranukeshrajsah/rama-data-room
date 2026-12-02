@@ -13,6 +13,10 @@ sources: ["NIST SP 800-34 Contingency Planning Guide", "ISO 22301 Business Conti
 evidence_class: widely_accepted_practice
 related: [rs-003, rs-005, rs-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-004_disaster_recovery.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Disaster Recovery, Business Continuity, and Resilience

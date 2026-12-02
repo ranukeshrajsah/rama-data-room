@@ -1,3 +1,10 @@
+---
+title: Boudica
+corpus_id: figures
+corpus_path: figures/boudica.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Boudica
 
 ## Origins and Early Life

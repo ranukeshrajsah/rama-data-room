@@ -1,3 +1,11 @@
+---
+title: "Interdisciplinary Studies — Economics × Other Fields"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/interdisciplinary_integration.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Survey of productive connections AND methodological limits when economics borrows from other disciplines. Organized by discipline; for each: what transfers well, what doesn't, and key examples."
+---
 # Interdisciplinary Studies — Economics × Other Fields
 
 **Purpose:** Survey of productive connections AND methodological limits when economics borrows from other disciplines. Organized by discipline; for each: what transfers well, what doesn't, and key examples.

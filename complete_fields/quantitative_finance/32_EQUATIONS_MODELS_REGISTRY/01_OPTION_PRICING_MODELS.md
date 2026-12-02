@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Option Pricing Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/01_OPTION_PRICING_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Every major option-pricing model in the corpus, with formula, assumptions, calibration notes, and canonical reference."
+---
 # Equations and Models Registry — Option Pricing Models
 
 **Status:** Deep

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/herbaceous_vs_woody_plants.md
 ---
 
 **Herbaceous plants** have soft, non-woody stems that die back to the ground (or die entirely) at the end of the growing season; they rely on turgor pressure for support. **Woody plants** — trees and shrubs — have stems reinforced with lignified secondary xylem (wood) and often bark, persisting for multiple years and supporting significant height. The distinction is anatomical and functional: herbaceous stems are primarily living tissue; woody stems are mostly dead, lignified tissue. The contrast shapes plant architecture, longevity, ecology, and human use.

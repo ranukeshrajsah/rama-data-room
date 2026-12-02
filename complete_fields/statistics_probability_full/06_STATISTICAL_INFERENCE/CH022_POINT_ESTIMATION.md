@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [point estimation, method of moments, maximum likelihood, least squares, UMVUE, BLUE, shrinkage, M-estimation, GMM, consistency, asymptotic normality]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/06_STATISTICAL_INFERENCE/CH022_POINT_ESTIMATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Point Estimation
 

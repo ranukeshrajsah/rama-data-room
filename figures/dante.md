@@ -1,3 +1,10 @@
+---
+title: Dante
+corpus_id: figures
+corpus_path: figures/dante.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 DANTE ALIGHIERI, 1265–1321 CE
      A TREATISE ON THE LIFE, POETRY, AND ENDURING

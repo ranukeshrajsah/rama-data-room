@@ -1,3 +1,10 @@
+---
+title: "D027 — Reaction Mechanisms and Reaction Networks"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D027_reaction_mechanisms_networks.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D027 — Reaction Mechanisms and Reaction Networks
 - Domain ID: D027
 - Department: VI — Reaction Chemistry and Chemical Dynamics

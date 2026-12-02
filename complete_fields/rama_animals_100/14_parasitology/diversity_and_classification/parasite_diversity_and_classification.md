@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/diversity_and_classification/parasite_diversity_and_classification.md
 ---
 
 Parasites are organisms that live in or on a host and derive resources at the host's expense. The category is functional rather than phylogenetic: it includes bacteria, archaea, protists, fungi, viruses, and a large array of animals. Because "parasite" is defined by the relationship rather than by descent, every major branch of the tree of life contains parasitic lineages, and total parasite diversity is enormous—commonly estimated at several times the diversity of free-living species, though the true number remains unknown and likely far larger than the described fraction.

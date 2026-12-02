@@ -1,3 +1,10 @@
+---
+title: Richard feynman
+corpus_id: figures
+corpus_path: figures/richard_feynman.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                RICHARD FEYNMAN, 1918–1988
      A COMPREHENSIVE BIOGRAPHY OF THE PHYSICIST WHO

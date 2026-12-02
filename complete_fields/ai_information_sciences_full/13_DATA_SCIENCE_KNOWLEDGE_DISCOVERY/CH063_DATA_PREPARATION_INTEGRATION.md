@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div13-15
 keywords: [data cleaning, data wrangling, ETL, missing data, deduplication, normalization, data integration, entity resolution, data labeling, data validation, data quality]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/13_DATA_SCIENCE_KNOWLEDGE_DISCOVERY/CH063_DATA_PREPARATION_INTEGRATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Data Preparation, Integration, and Quality

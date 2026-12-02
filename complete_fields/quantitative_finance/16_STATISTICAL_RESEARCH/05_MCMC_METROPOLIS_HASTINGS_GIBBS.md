@@ -1,3 +1,10 @@
+---
+title: "05 — Markov Chain Monte Carlo I: Metropolis–Hastings and Gibbs Sampling"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/05_MCMC_METROPOLIS_HASTINGS_GIBBS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05 — Markov Chain Monte Carlo I: Metropolis–Hastings and Gibbs Sampling
 
 ## 5.1 The computational problem

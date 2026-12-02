@@ -1,3 +1,10 @@
+---
+title: PHYS-D07-statistical-mechanics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D07-statistical-mechanics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D07-statistical-mechanics
 
 PHYS-D07-statistical-mechanics — part of the Rama platform.

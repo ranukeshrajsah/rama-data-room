@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p25-27-v2
 keywords: [Kolmogorov axioms, conditional probability, independence, law of total probability, Bayes theorem, expectation, variance, covariance, moment identities, inequalities]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/25_THEOREM_PROOF_LIBRARY/CH097_PROBABILITY_THEOREMS_AXIOMS_CONDITIONING_EXPECTATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Probability Theorem Library I — Axioms, Conditional Probability, Independence, Expectation and Variance
 

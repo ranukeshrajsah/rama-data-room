@@ -1,3 +1,10 @@
+---
+title: "11_SOLAR_SYSTEM — Department Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/11_SOLAR_SYSTEM/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 11_SOLAR_SYSTEM — Department Index
 
 Solar System domain treatises (AA-11-163 through AA-11-188), covering the Sun-Earth system, the eight planets and Earth's Moon, major moons of Jupiter/Saturn/Uranus/Neptune, asteroid belt and small-body populations, and interplanetary dust. All files are first drafts (status: DRAFT) following `01_CORPUS_ARCHITECTURE/STANDARDS.md`.

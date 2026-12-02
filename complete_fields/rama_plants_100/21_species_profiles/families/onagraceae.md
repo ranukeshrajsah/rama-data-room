@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/onagraceae.md
 ---
 
 **Onagraceae** (the evening-primrose family) is a family of roughly **650–750 species** in ~20–25 genera (POWO estimates; counts vary). Members are predominantly **herbs, shrubs, or small trees**, characterized by **opposite leaves** (often with entire margins), **actinomorphic flowers** with **4 sepals and 4 petals** (often in two whorls), **inferior ovaries**, and **capsule or berry fruits**. The family includes *Oenothera* (evening primroses), *Fuchsia* (fuchsias), *Epilobium* (willowherbs), *Clarkia* (farewell-to-spring), and *Gaura* (whirling butterflies).

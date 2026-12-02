@@ -1,3 +1,11 @@
+---
+title: "PHYS-D13 ELECTRONICS AND CIRCUIT PHYSICS — ERRATA 01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D13-electronics/installments/PHYS-D13-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** audit/PHYS-D13_AUDIT.md findings A-1 through A-10 · **Protocol:** S4 — dated corrections; original installment prose is not silently rewritten. Each entry states the location, the error, and the correct content. Installment files remain unchanged; this errata is the authoritative correction layer."
+---
 # PHYS-D13 ELECTRONICS AND CIRCUIT PHYSICS — ERRATA 01
 
 **Date:** 2026-11-24 · **Basis:** audit/PHYS-D13_AUDIT.md findings A-1 through A-10 · **Protocol:** S4 — dated corrections; original installment prose is not silently rewritten. Each entry states the location, the error, and the correct content. Installment files remain unchanged; this errata is the authoritative correction layer.

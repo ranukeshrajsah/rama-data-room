@@ -1,3 +1,10 @@
+---
+title: "23.15 Crypto Market Structure: Exchanges, Custody, OTC, and Derivatives"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/15_CRYPTO_MARKET_STRUCTURE_EXCHANGES_CUSTODY_OTC_DERIVATIVES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.15 Crypto Market Structure: Exchanges, Custody, OTC, and Derivatives
 
 ## 1. Introduction and Notation

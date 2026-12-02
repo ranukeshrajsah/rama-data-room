@@ -13,6 +13,10 @@ sources: ["Kaplan et al., 'Scaling Laws for Neural Language Models' (2020)", "Ho
 evidence_class: empirically_measured
 related: [rf-013, rf-014]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-009_efficient_training_inference.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Efficient Training and Inference: The Compute Wall

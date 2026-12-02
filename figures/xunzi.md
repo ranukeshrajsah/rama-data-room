@@ -1,3 +1,10 @@
+---
+title: Xunzi
+corpus_id: figures
+corpus_path: figures/xunzi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      XUNZI
           A Comprehensive Intellectual Biography

@@ -1,3 +1,10 @@
+---
+title: "Division 6: Volatility and Advanced Options Modeling"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/06_VOLATILITY_MODELING/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 6: Volatility and Advanced Options Modeling
 
 ## Overview

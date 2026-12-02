@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Webb et al. 2002; Swenson 2009; Cavender-Bares et al. 2009; Vamosi et al. 2009
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/phylogenetic_community_ecology.md
+document_type: document
 ---
 
 Phylogenetic community ecology uses evolutionary relationships among species to understand community assembly. Related species share traits and ecology — phylogenetic patterns reveal whether communities are assembled by environmental filtering (related species cluster) or competition (related species repel). This document examines phylogenetic approaches to community ecology.

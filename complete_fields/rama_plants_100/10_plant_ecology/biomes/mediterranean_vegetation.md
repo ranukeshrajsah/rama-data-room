@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/mediterranean_vegetation.md
 ---
 
 **Mediterranean vegetation** includes the shrublands, woodlands, and forests of regions with Mediterranean climate — hot, dry summers and cool, wet winters. These regions occur around the Mediterranean Sea and in five other regions worldwide (California, Chile, South Africa, Australia). Mediterranean vegetation is characterized by drought-adapted evergreen shrubs and trees, fire-adapted species, and high biodiversity (see `tropical_dry_and_seasonal_forests.md`, `deserts.md`, `grasslands_and_savannas.md`).

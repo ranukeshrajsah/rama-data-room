@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/cowpea_and_pigeon_pea.md
 ---
 
 This document covers **cowpea** (*Vigna unguiculata* (L.) Walp.) and **pigeon pea** (*Cajanus cajan* (L.) Millsp.), two important pulses with distinct origins and uses.

@@ -1,3 +1,10 @@
+---
+title: Martin luther king jr
+corpus_id: figures
+corpus_path: figures/martin_luther_king_jr.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               MARTIN LUTHER KING JR., 1929–1968 CE
      A TREATISE ON THE LIFE, CIVIL RIGHTS, AND ENDURING

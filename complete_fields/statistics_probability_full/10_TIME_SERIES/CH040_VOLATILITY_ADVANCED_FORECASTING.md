@@ -1,13 +1,17 @@
 ---
+title: "Volatility Models and Advanced Forecasting: GARCH, Regime Switching, Long Memory, and Evaluation"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/10_TIME_SERIES/CH040_VOLATILITY_ADVANCED_FORECASTING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-10-040
-title: Volatility Models and Advanced Forecasting: GARCH, Regime Switching, Long Memory, and Evaluation
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
-keywords: [GARCH, ARCH, stochastic volatility, volatility clustering, long memory, FIGARCH, regime switching, Markov switching, nonlinear time series, forecast evaluation, prediction intervals, ensemble forecasting]
-evidence_labels: [ESTABLISHED, EMERGING]
+keywords: "[GARCH, ARCH, stochastic volatility, volatility clustering, long memory, FIGARCH, regime switching, Markov switching, nonlinear time series, forecast evaluation, prediction intervals, ensemble forecasting]"
+evidence_labels: "[ESTABLISHED, EMERGING]"
 ---
 
 # Volatility Models and Advanced Forecasting: GARCH, Regime Switching, Long Memory, and Evaluation

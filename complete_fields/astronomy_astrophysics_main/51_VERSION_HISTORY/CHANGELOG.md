@@ -1,3 +1,10 @@
+---
+title: "VERSION HISTORY — ASTRONOMY & ASTROPHYSICS MASTER CORPUS"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/51_VERSION_HISTORY/CHANGELOG.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # VERSION HISTORY — ASTRONOMY & ASTROPHYSICS MASTER CORPUS
 
 ## v0.1 — 2026-11-24 — Architecture establishment

@@ -8,6 +8,11 @@ country: Scotland/United Kingdom
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Adam Smith (1723–1790)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/smith.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Adam Smith (1723–1790)

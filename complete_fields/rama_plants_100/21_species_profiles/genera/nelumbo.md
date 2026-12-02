@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/nelumbo.md
 ---
 
 *Nelumbo* Adans. is the lotus genus of the lotus family Nelumbonaceae, containing two species of aquatic plants native to Asia and North America. Lotuses are famous for their large, showy flowers and sacred cultural significance.

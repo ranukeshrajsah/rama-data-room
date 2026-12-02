@@ -1,3 +1,10 @@
+---
+title: Ibn Muqla
+corpus_id: figures
+corpus_path: figures/ibn_muqla.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ibn Muqla
 
 Ibn Muqla (c. 886–940 CE) was an Abbasid statesman, scholar, and calligrapher, widely regarded as the founder of modern Arabic calligraphy. His codification of the six canonical scripts transformed Arabic writing from a practical skill into a disciplined art form, and his principles of proportion and geometry remain the foundation of Islamic calligraphic practice to this day.

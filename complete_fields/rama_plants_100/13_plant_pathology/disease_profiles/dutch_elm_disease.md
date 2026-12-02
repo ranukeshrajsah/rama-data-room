@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Brasier & Kirk 1981; Townsend 2000
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/dutch_elm_disease.md
 ---
 
 **Dutch elm disease** (DED) is a devastating vascular wilt disease of elm (*Ulmus` spp.) caused by the ascomycete *Ophiostoma novo-ulmi` (Brasier) N. Karn & Thorpe (syn. *Ceratocystis novo-ulmi`). It has caused the death of millions of elm trees in Europe and North America and remains one of the most important tree diseases in history.

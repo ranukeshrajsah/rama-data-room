@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-210
 keywords: [cross-cultural-methods, emic-etic, indigenous-psychology, measurement-invariance, weir-d-samples, cultural-bias, decolonizing-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH210_CROSS_CULTURAL_RESEARCH_METHODS_INDIGENOUS_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cross-Cultural Research Methods and Indigenous Psychology

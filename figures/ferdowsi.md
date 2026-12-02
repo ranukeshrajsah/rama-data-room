@@ -1,3 +1,10 @@
+---
+title: Ferdowsi
+corpus_id: figures
+corpus_path: figures/ferdowsi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        FIRDOWSI
          A Comprehensive Biographical Study

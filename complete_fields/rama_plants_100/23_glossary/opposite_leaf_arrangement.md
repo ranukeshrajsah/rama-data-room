@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/opposite_leaf_arrangement.md
 ---
 
 **Opposite leaf arrangement** is the placement of two leaves at each node, directly across from each other on the stem. This pattern is common in many eudicot families (e.g., Lamiaceae, Rubiaceae, Oleaceae) and is often associated with decussate arrangement when successive pairs are perpendicular.

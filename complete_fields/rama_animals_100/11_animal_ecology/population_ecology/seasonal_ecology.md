@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Dingle & Smith 2004; Wingfield et al. 1999; Van't Hof et al. 2016; Scheffer et al. 2014
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/seasonal_ecology.md
+document_type: document
 ---
 
 Seasonal ecology examines how animals respond to seasonal changes — migration, hibernation, breeding timing, dormancy, and resource tracking. Seasonality affects virtually all animal populations — driving cycles of activity, reproduction, and survival. This document examines seasonal ecology and its mechanisms.

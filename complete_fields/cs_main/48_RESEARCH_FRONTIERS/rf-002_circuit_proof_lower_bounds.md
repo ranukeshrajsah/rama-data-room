@@ -13,6 +13,10 @@ sources: ["Arora & Barak, 'Computational Complexity'", "Razborov & Rudich, 'Natu
 evidence_class: mathematically_proven
 related: [rf-001, rf-001]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-002_circuit_proof_lower_bounds.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Circuit and Proof Complexity Lower Bounds

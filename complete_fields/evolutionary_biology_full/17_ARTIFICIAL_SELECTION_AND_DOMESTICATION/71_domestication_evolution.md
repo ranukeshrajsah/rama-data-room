@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-dom
 keywords: [domestication, domestication syndrome, Belyaev, teosinte-maize, cultural coevolution, fermentation, ancient DNA]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/17_ARTIFICIAL_SELECTION_AND_DOMESTICATION/71_domestication_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Domestication Evolution: Origins, Processes, and Consequences

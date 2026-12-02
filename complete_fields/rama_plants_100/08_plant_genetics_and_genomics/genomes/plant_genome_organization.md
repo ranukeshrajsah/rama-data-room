@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/genomes/plant_genome_organization.md
 ---
 
 Plant genomes are organized in three major compartments: a linear sequence of genes distributed along chromosomes in the nucleus, extrachromosomal circular genomes in plastids and mitochondria, and, in many species, entire extra sets of chromosomes (polyploidy). The nuclear genome is packaged in chromatin — DNA wound around histone octamers and further folded — and is partitioned into domains with distinct repeat content, gene density, and epigenetic marks. Understanding genome organization is essential for interpreting inheritance, evolution, and the outputs of sequencing technologies.

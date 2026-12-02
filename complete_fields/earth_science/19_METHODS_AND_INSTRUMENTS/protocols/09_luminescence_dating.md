@@ -3,6 +3,10 @@ title: "Protocol: Luminescence Dating (OSL/IRSL/TL)"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: luminescence_dating
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/09_luminescence_dating.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Luminescence Dating (OSL/IRSL/TL)

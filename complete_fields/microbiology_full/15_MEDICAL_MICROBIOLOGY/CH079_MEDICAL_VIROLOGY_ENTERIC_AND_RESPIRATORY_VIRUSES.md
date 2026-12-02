@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [virology, viral pathogenesis, enteric viruses, norovirus, rotavirus, hepatitis A, poliovirus, respiratory viruses, influenza, RSV, rhinovirus, adenovirus, coronavirus, SARS-CoV-2, measles, mumps, rubella]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH079_MEDICAL_VIROLOGY_ENTERIC_AND_RESPIRATORY_VIRUSES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Medical Virology I: Virus Structure, Pathogenesis, and Enteric/Respiratory Viruses

@@ -1,3 +1,12 @@
+---
+title: "Worked Examples — Index and Summary"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/00_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Master index of all 18 worked examples in the corpus, organized by topic with prerequisites and estimated difficulty."
+---
 # Worked Examples — Index and Summary
 
 **Status:** Deep

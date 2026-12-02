@@ -12,6 +12,10 @@ revision: "Rev. 2 (2026-11-25): rewritten for the FINAL first-edition state.
   17_PLANETARY_AND_EARTH_INTERFACES/ merged; QA tree populated;
   regional and methods coverage massively expanded (49 country
   profiles, 20 protocol SOPs)."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/26_FINAL_SYNTHESIS/final_corpus_report.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Final Corpus Report — Earth Sciences Knowledge Corpus

@@ -10,6 +10,7 @@ geographic_scope: global — all tree species
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/arboriculture/tree_biology_and_growth.md
 ---
 
 **Tree biology and growth** covers the physiological and anatomical processes that govern the development, structure, and function of trees — the largest and longest-lived land plants. Understanding tree biology is essential for arboriculture (management of individual trees), forestry (management of forest stands), and landscape management. Trees differ fundamentally from herbaceous plants in their secondary growth, long lifespan, complex branching architecture, and the compartmentalization strategies they use to survive damage and disease.

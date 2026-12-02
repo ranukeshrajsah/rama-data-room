@@ -1,3 +1,10 @@
+---
+title: "31 — Behavioral and Sentiment Analysis in Quantitative Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/31_Behavioral_Sentiment_Analysis.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 31 — Behavioral and Sentiment Analysis in Quantitative Trading
 
 ## 31.1 Sentiment as an Alpha Source

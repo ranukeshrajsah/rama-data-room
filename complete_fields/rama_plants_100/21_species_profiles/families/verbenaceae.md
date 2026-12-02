@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/verbenaceae.md
 ---
 
 **Verbenaceae** (the verbena family; sensu lato, APG IV circumscription) is a large pantropical family with roughly **3,000–3,500 species** in ~30–40 genera (POWO estimates). Members are predominantly herbs, shrubs, and lianas characterized by **opposite or whorled leaves**, **bilabiate flowers** (two-lipped corollas), **square stems** (in many genera), and often **aromatic essential oils**. The family includes many important ornamental plants, medicinal plants, and aromatic herbs.

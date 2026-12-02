@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Smith & Margolskee 2001; Finger et al. 2005; Lindemann 2001; Kinnamon & Cummings 2001
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/taste_and_gustation.md
+document_type: document
 ---
 
 Taste — or gustation — is the sense of detecting chemical properties of food and other substances through direct contact. It guides feeding decisions: identifying nutrients, avoiding toxins, and selecting appropriate foods. This document covers the diversity of taste systems, their molecular basis, and their ecological functions.

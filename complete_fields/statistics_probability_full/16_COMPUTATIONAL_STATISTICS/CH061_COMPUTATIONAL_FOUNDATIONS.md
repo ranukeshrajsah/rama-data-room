@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p16-18-v2
 keywords: [numerical computation, floating point, numerical stability, special functions, likelihood computation, autodiff, matrix computation, reproducibility, parallel computing]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/16_COMPUTATIONAL_STATISTICS/CH061_COMPUTATIONAL_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Computational Foundations of Statistics — Numerical Probability, Floating Point, and Stable Algorithms
 

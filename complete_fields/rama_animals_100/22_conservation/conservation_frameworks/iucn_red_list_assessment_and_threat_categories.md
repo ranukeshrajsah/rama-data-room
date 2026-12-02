@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: species
 time_period: assessments are dated and periodically revised
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/conservation_frameworks/iucn_red_list_assessment_and_threat_categories.md
 ---
 
 The International Union for Conservation of Nature (IUCN) Red List is the most widely used global framework for classifying species according to estimated extinction risk. It is not a measure of how important, charismatic or abundant an animal is, and it is not a complete assessment of every population or ecosystem service. Rather, it applies a transparent set of quantitative and semi-quantitative criteria to available evidence and assigns a category that describes the assessed taxon’s risk under current conditions.

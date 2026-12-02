@@ -8,6 +8,10 @@ word_count: 5118
 status: first_pass
 status_note: Comprehensive treatise on coastal oceanography; no fabricated citations; open questions flagged.
 evidence_notes: Values drawn from standard oceanographic literature (Dyer's estuarine circulation framework, IPCC coastal projections, ECMWF/NOAA buoy networks, published upwelling indices). Numerical figures are order-of-magnitude accurate but should be cross-checked against primary sources before formal publication.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/07_OCEANOGRAPHY/coastal/coastal_oceanography.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 > **See also:** [../geological/coastal_marine_geology.md](../geological/coastal_marine_geology.md) — the geological view of the same coastal zone (basins, seafloor processes, resources); [coastal_marine_geology_deep.md](coastal_marine_geology_deep.md) — deep-dive on coastal stratigraphy and margin evolution.

@@ -1,3 +1,11 @@
+---
+title: "09 — Housing and Mortgage Markets: Macro-Financial Linkages and Quantitative Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/09_housing_and_mortgage_markets.md
+document_type: document
+last_reviewed: 2026-11-30
+empirical: "Mian–Sufi (2011) show that states with larger housing booms had larger consumption booms and deeper busts — the collateral channel amplifies housing cycles."
+---
 # 09 — Housing and Mortgage Markets: Macro-Financial Linkages and Quantitative Models
 
 ## 9.1 Housing as the Largest Asset Class

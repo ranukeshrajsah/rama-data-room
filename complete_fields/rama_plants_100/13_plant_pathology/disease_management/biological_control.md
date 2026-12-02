@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Cook & Baker 1983; Whipps & Lumsden 2001; Pell et al. 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_management/biological_control.md
 ---
 
 **Biological control** is the use of natural enemies — beneficial microbes, insects, and other organisms — to suppress plant diseases. It is an environmentally friendly and sustainable approach to disease management.

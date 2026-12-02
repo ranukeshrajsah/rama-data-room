@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; olive pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/olive_knot.md
 ---
 
 **Olive knot** is a bacterial disease of olive (*Olea europaea*) caused by *Pseudomonas savastanoi* pv. *savastanoi*. It is one of the most important diseases of olive, causing severe losses in susceptible cultivars, particularly in Mediterranean regions where olive is a major crop. The disease is characterized by swollen, knotty galls on stems, branches, leaves, and fruit, which reduce yield and tree vigour.

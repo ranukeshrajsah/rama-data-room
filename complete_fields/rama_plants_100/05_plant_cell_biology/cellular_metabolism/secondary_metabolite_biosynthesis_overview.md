@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/secondary_metabolite_biosynthesis_overview.md
 ---
 
 **Secondary metabolites** are organic compounds produced by plants that are not directly involved in primary metabolism (growth, development, reproduction) but serve ecological functions — defense against herbivores and pathogens, attraction of pollinators and seed dispersers, allelopathy, and UV protection. They are extraordinarily diverse — tens of thousands of compounds across plant lineages — and include terpenoids, phenolics, alkaloids, glucosinolates, and many others. This document provides an overview of secondary metabolite biosynthesis; specific compound classes are covered in `12_plant_biochemistry/specialized_metabolism/`.

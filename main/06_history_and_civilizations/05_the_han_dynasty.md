@@ -1,3 +1,11 @@
+---
+title: 05 the han dynasty
+corpus_id: main
+corpus_path: main/06_history_and_civilizations/05_the_han_dynasty.md
+document_type: document
+last_reviewed: 2026-11-30
+the_han_dynasty: THE FIRST GREAT CHINESE EMPIRE
+---
 ================================================================================
 THE HAN DYNASTY: THE FIRST GREAT CHINESE EMPIRE
 A Comprehensive Treatise on Two Centuries of Han Rule, Its Institutions,

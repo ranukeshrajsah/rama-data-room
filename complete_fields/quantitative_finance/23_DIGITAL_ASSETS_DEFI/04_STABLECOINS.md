@@ -1,3 +1,10 @@
+---
+title: 23.4 Stablecoins
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/04_STABLECOINS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.4 Stablecoins
 
 ## 1. Definition and Design Space

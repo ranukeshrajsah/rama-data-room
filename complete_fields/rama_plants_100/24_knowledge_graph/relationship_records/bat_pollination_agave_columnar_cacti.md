@@ -9,6 +9,7 @@ evidence_type: direct-experimental
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/bat_pollination_agave_columnar_cacti.md
 ---
 
 # Bat Pollination of Agaves and Columnar Cacti

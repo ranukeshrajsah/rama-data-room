@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_hairs.md
 ---
 
 **Root hairs** are tubular outgrowths of individual epidermal cells (trichoblasts) in the maturation zone of roots. They dramatically increase root surface area for water and nutrient absorption and are essential for plant growth in soil. A single grass plant may produce hundreds of thousands of root hairs, making them among the most abundant cell types in terrestrial ecosystems.

@@ -13,6 +13,10 @@ sources: ["Wile, Goss, Roesner — Comprehensive Functional Verification", "Baie
 evidence_class: widely_accepted_practice
 related: [fm-003, fm-006]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/08_hardware_verification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Hardware Verification

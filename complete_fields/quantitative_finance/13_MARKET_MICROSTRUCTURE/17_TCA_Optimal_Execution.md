@@ -1,3 +1,10 @@
+---
+title: 17. Transaction Cost Analysis and Optimal Execution Theory
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/17_TCA_Optimal_Execution.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 17. Transaction Cost Analysis and Optimal Execution Theory
 
 ## 17.1 The Transaction Cost Problem

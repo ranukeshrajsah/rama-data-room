@@ -18,6 +18,10 @@ sources:
 evidence_class: experimentally_demonstrated
 related: [pl-memory-models, comp-interpreters-vms, comp-jit-compilation]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/12_garbage_collection.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Garbage Collection: Algorithms, Implementations, and Trade-offs

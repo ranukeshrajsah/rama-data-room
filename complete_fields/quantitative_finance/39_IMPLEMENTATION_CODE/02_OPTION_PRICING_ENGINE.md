@@ -1,3 +1,11 @@
+---
+title: "Option Pricing Engine: Black–Scholes, Greeks, and Implied Volatility"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/02_OPTION_PRICING_ENGINE.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** intermediate–advanced · **Prerequisites:** `numpy`, `scipy`, basic Itô calculus"
+---
 # Option Pricing Engine: Black–Scholes, Greeks, and Implied Volatility
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** intermediate–advanced · **Prerequisites:** `numpy`, `scipy`, basic Itô calculus

@@ -1,3 +1,10 @@
+---
+title: Pierre simon laplace
+corpus_id: figures
+corpus_path: figures/pierre_simon_laplace.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
        PIERRE-SIMON LAPLACE, 1749–1827
     A TREATISE ON THE LIFE AND WORK OF THE

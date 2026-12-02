@@ -1,4 +1,4 @@
-```yaml
+---
 id: REG-OCEANS-001
 title: "Ocean Basins and Marine Regions: A Systematic Treatise"
 department: "18_REGIONAL_EARTH_SCIENCE / 07_OCEANOGRAPHY"
@@ -8,7 +8,11 @@ date: 2026-11-24
 word_count: 5059
 status: in_progress
 evidence_notes: "Depths, spreading rates, and current transports are given as commonly cited values; where estimates vary they are flagged. No fabricated citations."
-```
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/ocean_basins/ocean_basins_and_marine_regions.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 
 # Ocean Basins and Marine Regions
 

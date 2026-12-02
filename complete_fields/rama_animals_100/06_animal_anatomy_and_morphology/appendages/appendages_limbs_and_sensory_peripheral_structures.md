@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/appendages/appendages_limbs_and_sensory_peripheral_structures.md
 ---
 
 **Appendages** — limbs, fins, wings, antennae, legs, arms, tentacles — are the animal's tools for interacting with the physical world: moving, grasping, sensing, feeding, defending, and displaying. Appendages are among the most diverse and evolvable structures in biology, ranging from the jointed legs of arthropods to the paired fins of fish, the wings of birds and insects, the arms of octopuses, and the sensory antennae of insects. This document covers appendage structure, development, and functional diversity across animals.

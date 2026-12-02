@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/deep_sea_fisheries_and_ocean_mining.md
 ---
 
 Deep-sea fisheries and ocean mining are emerging threats to deep-ocean ecosystems. Deep-sea fisheries target fish and other animals that live in the deep ocean, including on seamounts, continental slopes, and abyssal plains. Ocean mining targets minerals (polymetallic nodules, sulfides, cobalt-rich crusts) that are found on the deep seafloor. Both activities can have severe impacts on deep-sea ecosystems, which are poorly understood and recover slowly. This document describes deep-sea fisheries and ocean mining, their impacts, and their management.

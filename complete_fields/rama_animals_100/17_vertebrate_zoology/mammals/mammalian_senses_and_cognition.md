@@ -10,6 +10,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/mammalian_senses_and_cognition.md
 ---
 
 Mammals possess some of the most sophisticated sensory systems and cognitive abilities in the animal kingdom. This document reviews mammalian sensory systems—vision, hearing, olfaction, gustation, mechanosensation, and electroreception—and mammalian cognition, including learning, memory, problem-solving, social cognition, and self-awareness.

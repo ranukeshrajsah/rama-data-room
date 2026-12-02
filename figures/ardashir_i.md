@@ -1,3 +1,10 @@
+---
+title: Ardashir I
+corpus_id: figures
+corpus_path: figures/ardashir_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ardashir I
 
 ## Rise and Accession

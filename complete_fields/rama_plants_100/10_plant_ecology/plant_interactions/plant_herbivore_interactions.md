@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_interactions/plant_herbivore_interactions.md
 ---
 
 **Plant-herbivore interactions** are among the most widespread and important ecological interactions, shaping plant evolution, community structure, and ecosystem function. Herbivores — animals that consume plant tissue — range from insects and mammals to nematodes and mollusks. Plants have evolved diverse defenses against herbivory, and herbivores have evolved diverse counter-defenses, creating complex coevolutionary dynamics (see `plant_competition.md`, `plant_coexistence.md`).

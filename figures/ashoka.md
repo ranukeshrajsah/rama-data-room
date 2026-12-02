@@ -1,3 +1,10 @@
+---
+title: Ashoka
+corpus_id: figures
+corpus_path: figures/ashoka.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       ASHOKA, c. 304–232 BCE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

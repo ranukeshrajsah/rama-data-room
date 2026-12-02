@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/deuterostome_diversity/cephalochordata.md
 ---
 
 Cephalochordates (subphylum Cephalochordata, phylum Chordata) — commonly called amphioxus or lancelets — are small, fish-like marine animals that are the closest living relatives of vertebrates among non-vertebrate chordates. With roughly 30 described species found worldwide in shallow marine environments, cephalochordates are important for understanding the evolution of chordates and vertebrates. Their body plan — a notochord, dorsal nerve cord, pharyngeal slits, and segmented musculature — is a simplified version of the vertebrate body plan and provides crucial insights into chordate evolution. This document profiles cephalochordate diversity, anatomy, ecology, and evolutionary significance.

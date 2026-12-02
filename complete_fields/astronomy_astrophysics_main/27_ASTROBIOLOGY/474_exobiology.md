@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [exobiology, extraterrestrial life, alien biochemistry, weird life, panspermia, alternative biochemistries, cosmic biology]
 evidence_labels: [SPECULATIVE, THEORETICALLY DERIVED, UNKNOWN, DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/474_exobiology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Exobiology

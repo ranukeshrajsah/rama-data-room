@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Hopcroft, Motwani, and Ullman", "Aho, Lam, Sethi, and Ullman, Compilers", "Sipser"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/04_context_free_grammars.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Context-Free Grammars: Formal Structure, Normal Forms, and Parsing

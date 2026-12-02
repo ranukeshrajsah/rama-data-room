@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-206
 keywords: [neuropsychological-assessment, forensic-assessment, competency, risk, malingering]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH206_NEUROPSYCHOLOGICAL_FORENSIC_ASSESSMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neuropsychological and Forensic Psychological Assessment

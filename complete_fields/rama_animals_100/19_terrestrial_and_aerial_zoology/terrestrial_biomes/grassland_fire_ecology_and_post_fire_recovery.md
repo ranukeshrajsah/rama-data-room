@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/grassland_fire_ecology_and_post_fire_recovery.md
 ---
 
 Grassland fire ecology—the study of fire in grassland ecosystems and the recovery of plants and animals after fire—is among the most important and fascinating ecological topics on Earth. Fire is a natural part of grassland ecosystems, and many grassland plants and animals have evolved adaptations to fire. This document describes grassland fire ecology, the adaptations of grassland organisms to fire, and the ecological significance of fire in grasslands.

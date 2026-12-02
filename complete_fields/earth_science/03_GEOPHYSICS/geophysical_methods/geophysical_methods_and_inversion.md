@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5071
 status: completed
 evidence_notes: Standard textbook-level geophysics (Telford, Mussett & Richards; Lowrie; Sherif & Geldart; Aster & Borchers; Constable & Srnl). Equations verified dimensionally. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/03_GEOPHYSICS/geophysical_methods/geophysical_methods_and_inversion.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geophysical Methods and Inversion

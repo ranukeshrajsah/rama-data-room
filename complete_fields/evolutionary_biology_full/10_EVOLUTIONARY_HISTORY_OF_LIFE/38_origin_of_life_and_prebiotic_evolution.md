@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-hista
 keywords: [abiogenesis, prebiotic chemistry, RNA world, protocells, hydrothermal vents, Darwinian evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/10_EVOLUTIONARY_HISTORY_OF_LIFE/38_origin_of_life_and_prebiotic_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Origin of Life and Prebiotic Evolution

@@ -1,3 +1,10 @@
+---
+title: "Department 09 — Solar Physics & Heliophysics"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/09_SOLAR_PHYSICS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 09 — Solar Physics & Heliophysics
 
 18 treatises covering solar structure, energy generation, atmospheric

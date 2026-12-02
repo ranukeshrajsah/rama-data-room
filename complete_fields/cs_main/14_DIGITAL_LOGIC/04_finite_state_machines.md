@@ -1,4 +1,4 @@
-\---
+---
 id: "14-04"
 title: "Finite State Machines: Design, Implementation, and Applications"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "mathematically_proven"
 related: ["14-03", "14-05"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/04_finite_state_machines.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Finite State Machines
 

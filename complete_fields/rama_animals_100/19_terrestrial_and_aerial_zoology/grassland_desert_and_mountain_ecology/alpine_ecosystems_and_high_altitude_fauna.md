@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/alpine_ecosystems_and_high_altitude_fauna.md
 ---
 
 Alpine ecosystems—high-altitude environments above the treeline—are among the most extreme and specialized habitats on Earth. They are characterized by cold temperatures, short growing seasons, high UV radiation, and strong winds. Alpine ecosystems support diverse communities of plants and animals that are adapted to these harsh conditions. This document describes alpine ecosystem ecology, its animal communities, and its conservation significance.

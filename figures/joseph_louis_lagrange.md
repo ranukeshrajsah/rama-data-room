@@ -1,3 +1,10 @@
+---
+title: Joseph louis lagrange
+corpus_id: figures
+corpus_path: figures/joseph_louis_lagrange.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
         JOSEPH-LOUIS LAGRANGE, 1736–1813
     A TREATISE ON THE LIFE AND WORK OF THE

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-macrob
 keywords: [punctuated equilibrium, phyletic gradualism, stasis, speciation, evolutionary tempo, fossil record]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/07_MACROEVOLUTION_AND_LARGE_SCALE_PATTERNS/28_punctuated_equilibrium_and_gradualism.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Punctuated Equilibrium and Gradualism — Tempo and Mode of Evolutionary Change

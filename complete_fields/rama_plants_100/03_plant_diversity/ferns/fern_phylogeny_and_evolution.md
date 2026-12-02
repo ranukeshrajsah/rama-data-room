@@ -10,6 +10,7 @@ geographic_scope: global — fossil record from Devonian to present
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/fern_phylogeny_and_evolution.md
 ---
 
 Ferns are a paraphyletic assemblage of vascular plants that reproduce by spores rather than seeds. Their phylogeny and evolution are complex, reflecting a long history of diversification and extinction. Understanding fern phylogeny is essential for understanding the evolution of vascular plants and the origin of seed plants.

@@ -1,3 +1,10 @@
+---
+title: "01. Market Organization: Exchanges, ECNs, ATSs, and Dark Pools"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/01_Market_Organization_Exchanges_ECNs_ATS_DarkPools.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01. Market Organization: Exchanges, ECNs, ATSs, and Dark Pools
 
 ## 1.1 Scope and Definitions

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/phloem_loading.md
 ---
 
 **Phloem loading** is the process of loading sugars and other solutes into sieve tube elements at source tissues (leaves, storage organs). It creates the high osmotic pressure that drives phloem transport via pressure flow. Loading may be **symplastic** (through plasmodesmata) or **apoplastic** (through cell walls).

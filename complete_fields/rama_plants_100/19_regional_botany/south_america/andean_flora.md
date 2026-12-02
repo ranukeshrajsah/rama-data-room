@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/andean_flora.md
 ---
 
 **Andean flora** covers the Andes Mountains — the longest mountain range on Earth (~7,000 km) — from Venezuela to Patagonia, with ~30,000+ vascular plant species (estimates vary). The Andes are the world's highest biodiversity hotspot per unit area, harboring cloud forests, páramos, and superpáramos with extraordinary endemism.

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D19 MOLECULAR PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified as real publications; DOI/ISBN included where stable. Entries cited in-text as [D19-Bnn]. Duplicate/garbled seed references from the planning brief were resolved to canonical editions; nothing here is fabricated — where a cited volume number or page range was uncertain, the most conservative verified citation is given."
+---
 # PHYS-D19 MOLECULAR PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified as real publications; DOI/ISBN included where stable. Entries cited in-text as [D19-Bnn]. Duplicate/garbled seed references from the planning brief were resolved to canonical editions; nothing here is fabricated — where a cited volume number or page range was uncertain, the most conservative verified citation is given.

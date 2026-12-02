@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/speciation_and_selection.md
 ---
 
 Speciation — the formation of new species — and natural selection — the differential survival and reproduction of individuals with different traits — are the two principal mechanisms by which evolution occurs. Together they explain how populations change over time and how the diversity of life arises. This document reviews the mechanisms of speciation, the modes of natural selection, and the evidence for these processes in nature.

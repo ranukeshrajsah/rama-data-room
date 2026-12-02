@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/pathophysiology/vertebrate_aging_and_senescence.md
 ---
 
 **Aging** (senescence) is the progressive decline in physiological function that occurs with time, characterized by increased mortality and decreased reproductive capacity. All vertebrates age, but the rate and pattern vary enormously — from mayflies that live hours to Greenland sharks that may live centuries. This document covers the mechanisms of vertebrate aging, the hallmarks of senescence, species differences in longevity, and what aging reveals about the limits of physiological function.

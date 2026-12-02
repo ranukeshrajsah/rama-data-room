@@ -1,3 +1,10 @@
+---
+title: "08. Term Structure Empirics, Negative Rates, and Portfolio Immunization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/08_term_structure_empirics_negative_rates_and_immunization.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08. Term Structure Empirics, Negative Rates, and Portfolio Immunization
 
 ## 8.1 Introduction

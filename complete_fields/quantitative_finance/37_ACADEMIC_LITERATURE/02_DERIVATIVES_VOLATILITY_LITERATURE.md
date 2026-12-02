@@ -1,3 +1,12 @@
+---
+title: "Academic Literature — Derivatives, Volatility, and Option Pricing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/02_DERIVATIVES_VOLATILITY_LITERATURE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Foundational and influential papers/books in derivatives pricing, stochastic volatility, interest rate models, credit models, and volatility."
+---
 # Academic Literature — Derivatives, Volatility, and Option Pricing
 
 **Status:** Deep

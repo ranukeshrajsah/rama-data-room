@@ -1,3 +1,10 @@
+---
+title: "04 — Unconstrained Optimization: Gradient Methods to Quasi-Newton"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/04_UNCONSTRAINED_OPTIMIZATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04 — Unconstrained Optimization: Gradient Methods to Quasi-Newton
 
 ## 4.1 Problem formulation

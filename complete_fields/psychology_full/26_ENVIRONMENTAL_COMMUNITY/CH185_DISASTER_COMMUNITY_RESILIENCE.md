@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-185
 keywords: [disaster-psychology, community-resilience, trauma, recovery, preparedness]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH185_DISASTER_COMMUNITY_RESILIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Disaster Psychology and Community Resilience

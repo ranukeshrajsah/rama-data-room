@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-005
 keywords: [structuralism, functionalism, wilhelm-wundt, william-james, introspection, psychology-history, consciousness, gestalt]
 evidence_labels: [ESTABLISHED, HISTORICAL, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH005_STRUCTURALISM_FUNCTIONALISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Structuralism and Functionalism

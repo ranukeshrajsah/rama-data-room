@@ -1,3 +1,10 @@
+---
+title: "36 — Quantitative Strategies for Mergers and Acquisitions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/34_MA_Distressed_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 36 — Quantitative Strategies for Mergers and Acquisitions
 
 ## 36.1 M&A Arbitrage

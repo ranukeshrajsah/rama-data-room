@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-7
 keywords: [bacterial physiology, nutrient uptake, membrane transport, respiration, fermentation, anoxygenic photosynthesis, carbon metabolism, nitrogen fixation, sulfur metabolism, iron acquisition, osmoregulation, dormancy]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/007_bacterial_physiology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bacterial Physiology

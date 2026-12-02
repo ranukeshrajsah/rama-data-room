@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Alfalfa Diseases; alfalfa pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/alfalfa_phytophthora_root_rot.md
 ---
 
 **Alfalfa Phytophthora root rot** is an oomycete disease of alfalfa (*Medicago sativa*) caused by *Phytophthora medicaginis* (formerly *P. megasperma* f.sp. *medicaginis*). It is one of the most important diseases of alfalfa, causing severe yield losses and stand decline, particularly in poorly drained soils and during periods of heavy rain or irrigation. The disease is characterized by root rot, wilting, and stunting.

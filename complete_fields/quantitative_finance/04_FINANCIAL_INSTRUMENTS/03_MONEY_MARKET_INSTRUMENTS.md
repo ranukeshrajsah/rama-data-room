@@ -1,3 +1,10 @@
+---
+title: "Money Market Instruments: T-Bills, Repos, Commercial Paper, CDs, and Federal Funds"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/03_MONEY_MARKET_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Money Market Instruments: T-Bills, Repos, Commercial Paper, CDs, and Federal Funds
 
 ## 1. Overview

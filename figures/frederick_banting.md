@@ -1,3 +1,10 @@
+---
+title: Frederick banting
+corpus_id: figures
+corpus_path: figures/frederick_banting.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             FREDERICK BANTING, 1891–1941 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

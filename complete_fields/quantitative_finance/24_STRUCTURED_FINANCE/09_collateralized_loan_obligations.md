@@ -1,3 +1,10 @@
+---
+title: "09. Collateralized Loan Obligations: Mechanics, OC/IC Tests, and the Manager"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/09_collateralized_loan_obligations.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09. Collateralized Loan Obligations: Mechanics, OC/IC Tests, and the Manager
 
 ## 9.1 Introduction

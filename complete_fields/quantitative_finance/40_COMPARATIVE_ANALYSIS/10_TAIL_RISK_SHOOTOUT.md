@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Tail Risk Shootout: Parametric vs Filtered Historical Simulation vs EVT"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/10_TAIL_RISK_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of Value-at-Risk and Expected Shortfall estimation methods: parametric (variance-covariance), historical simulation, filtered historical simulation (FHS), and extreme value theory (EVT) approaches for tail risk measurement."
+---
 # Comparative Analysis — Tail Risk Shootout: Parametric vs Filtered Historical Simulation vs EVT
 
 **Status:** Deep (expanded)

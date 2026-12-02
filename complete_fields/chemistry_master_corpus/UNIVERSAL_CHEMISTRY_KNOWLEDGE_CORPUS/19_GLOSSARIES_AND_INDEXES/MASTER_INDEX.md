@@ -1,3 +1,10 @@
+---
+title: "MASTER INDEX — Universal Chemistry Knowledge Corpus"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/19_GLOSSARIES_AND_INDEXES/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # MASTER INDEX — Universal Chemistry Knowledge Corpus
 
 - Generated: 2026-11-25 (final integration closeout)

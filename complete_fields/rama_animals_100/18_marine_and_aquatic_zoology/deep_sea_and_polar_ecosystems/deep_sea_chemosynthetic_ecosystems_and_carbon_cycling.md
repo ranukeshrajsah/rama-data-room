@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/deep_sea_chemosynthetic_ecosystems_and_carbon_cycling.md
 ---
 
 Deep-sea chemosynthetic ecosystems—ecosystems that rely on chemical energy rather than sunlight for primary production—are among the most unique and fascinating ecosystems on Earth. These ecosystems are found at hydrothermal vents, cold seeps, and other deep-sea environments where chemical energy is available. This document describes deep-sea chemosynthetic ecosystems, their carbon cycling, and their ecological significance.

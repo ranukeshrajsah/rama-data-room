@@ -6,6 +6,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: growth-and-macroeconomics specialist
 date: 2026-11-24
+title: "Robert Solow (1924–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/solow.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Robert Solow (1924–present)

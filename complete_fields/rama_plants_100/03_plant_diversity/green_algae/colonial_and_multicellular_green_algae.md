@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/colonial_and_multicellular_green_algae.md
 ---
 
 **Colonial and multicellular green algae** represent independent origins of multicellularity in green plants — a key step in the evolution of complex life. From simple colonies of identical cells (*Pandorina*, *Eudorina*) to the differentiated, hollow spheres of *Volvox* and the complex thalli of *Ulva* and *Caulerpa*, green algae demonstrate how multicellularity evolves and how cell differentiation arises. These organisms are model systems for studying the evolution of multicellularity, cell differentiation, and the transition to land plants. This document describes the diversity, evolution, and significance of colonial and multicellular green algae; see `chlorophycean_algae.md`, `ulvophycean_algae.md`, `chlorophyte_overview.md`, and `green_algal_reproduction_and_life_cycles.md`.

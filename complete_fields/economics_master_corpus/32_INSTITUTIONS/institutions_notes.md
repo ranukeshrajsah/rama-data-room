@@ -3,6 +3,10 @@ domain_id: 32
 title: Institutions — Notes on Global Economic Governance Architecture
 status: DRAFT COMPLETE
 agent: economics-specialist
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/32_INSTITUTIONS/institutions_notes.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Institutions — Notes

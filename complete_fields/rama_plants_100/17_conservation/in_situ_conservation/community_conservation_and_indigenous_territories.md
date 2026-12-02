@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/in_situ_conservation/community_conservation_and_indigenous_territories.md
 ---
 
 **Community conservation** — conservation led by or in partnership with local communities — and **indigenous territories** — lands managed by indigenous peoples under customary law — are increasingly recognized as essential for plant conservation. They cover vast areas, often harbor high biodiversity, and may be more effective and equitable than top-down protected areas.

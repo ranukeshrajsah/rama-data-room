@@ -1,3 +1,10 @@
+---
+title: Theodora
+corpus_id: figures
+corpus_path: figures/theodora.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Theodora
 
 Theodora was the wife of Byzantine Emperor Justinian I and one of the most powerful and influential women in the history of the Eastern Roman Empire. Born around 497 AD in Constantinople to a family of actors and performers, she rose from a humble and controversial background to become empress and a co-ruler of one of the largest and most prosperous states of the ancient world. Her life story, which included careers as an actress, a courtesan, and a politician's wife before becoming empress, made her an object of scandal and admiration in equal measure. Her influence on Justinian's policies and her own political acumen shaped the course of Byzantine history during one of its most dynamic periods.

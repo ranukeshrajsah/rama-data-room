@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div12-15
 keywords: [controlled vocabulary, thesaurus, authority file, synonym control, BT/NT/RT, preferred term, USE/UF, scope note, indexing language, vocabulary mapping]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/15_INFORMATION_ORGANIZATION_KNOWLEDGE_STRUCTURES/CH072_CONTROLLED_VOCABULARIES_AUTHORITY_CONTROL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Controlled Vocabularies, Thesauri, and Authority Control

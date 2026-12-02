@@ -1,3 +1,12 @@
+---
+title: Division-by-Division Coverage Matrix
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/DIVISION_COVERAGE_MATRIX.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Living document; regenerated each curation pass"
+scope: "All knowledge divisions (canonical numbering `02`–`30`), infrastructure divisions (`32`–`43`), and the architecture layer (`00`, `01`)."
+---
 # Division-by-Division Coverage Matrix
 
 **RQFI Corpus — Master Index Supplement**

@@ -1,14 +1,18 @@
 ---
+title: "MASTER INDEX — Evolutionary Biology: Complete Corpus, First Edition"
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/00_CORPUS_ARCHITECTURE/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-25
 domain_id: EV-00-001
-title: MASTER INDEX — Evolutionary Biology: Complete Corpus, First Edition
 type: master_index
 version: 0.1
 status: DRAFT
 created: 2026-11-25
 last_updated: 2026-11-25
 author_agent: evo-agent-arch
-keywords: [table of contents, corpus architecture, master index, evolutionary biology]
-evidence_labels: [ESTABLISHED]
+keywords: "[table of contents, corpus architecture, master index, evolutionary biology]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # MASTER INDEX — Evolutionary Biology: Complete Corpus, First Edition

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/coevolution/plant_fungus_symbiosis_evolution.md
 ---
 
 **Plant–fungus symbiosis** — the intimate association between plants and fungi — is one of the most important mutualisms in the history of life on land. Mycorrhizal fungi extend plant roots, enhancing nutrient and water uptake; plants provide fungi with carbon. This symbiosis was likely critical for the colonization of land by plants and remains essential for most terrestrial ecosystems. This document explains the evolution of plant–fungus symbiosis.

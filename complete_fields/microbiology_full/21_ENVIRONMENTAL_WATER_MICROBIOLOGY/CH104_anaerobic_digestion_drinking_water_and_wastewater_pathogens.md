@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [anaerobic digestion, biogas, methane, drinking water treatment, water disinfection, wastewater pathogens, Legionella, Cryptosporidium, waterborne diseases, biofiltration]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/21_ENVIRONMENTAL_WATER_MICROBIOLOGY/CH104_anaerobic_digestion_drinking_water_and_wastewater_pathogens.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Anaerobic Digestion, Drinking Water Treatment, and Wastewater Pathogens

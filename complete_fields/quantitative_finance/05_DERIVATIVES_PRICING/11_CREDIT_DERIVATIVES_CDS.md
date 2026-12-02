@@ -1,3 +1,10 @@
+---
+title: "Credit Derivatives I: Credit Default Swaps and Single-Name Credit"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/11_CREDIT_DERIVATIVES_CDS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Credit Derivatives I: Credit Default Swaps and Single-Name Credit
 
 ## 11.1 The Credit Derivative Landscape

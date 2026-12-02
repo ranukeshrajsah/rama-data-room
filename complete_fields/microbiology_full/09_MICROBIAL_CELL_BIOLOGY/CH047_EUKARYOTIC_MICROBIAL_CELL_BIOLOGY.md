@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [eukaryotic cell, organelle, mitochondrion, hydrogenosome, mitosome, chloroplast, glycosome, acidocalcisome, contractile vacuole, nucleus, endoplasmic reticulum, Golgi, secretion, endocytosis, pellicle, lorica, frustule, food vacuole]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/CH047_EUKARYOTIC_MICROBIAL_CELL_BIOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Eukaryotic Microbial Cells — Compartmentalization, Endosymbiotic Organelles, and Specialized Structures

@@ -1,3 +1,11 @@
+---
+title: "18 — Fiscal Dominance, Monetary-Fiscal Interactions, and Debt Monetization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/18_fiscal_dominance_monetary_fiscal.md
+document_type: document
+last_reviewed: 2026-11-30
+us_post_2020: "debt/GDP ~130%, primary deficits ~5% of GDP, $r - g \\approx 0$ to slightly positive. Not yet dominant but the margin for error is thin."
+---
 # 18 — Fiscal Dominance, Monetary-Fiscal Interactions, and Debt Monetization
 
 ## 18.1 Fiscal Dominance Defined

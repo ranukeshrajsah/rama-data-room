@@ -1,3 +1,10 @@
+---
+title: "08. Pension Systems: DB, DC, Hybrid, and the Global Pension Challenge"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/08_pension_systems.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08. Pension Systems: DB, DC, Hybrid, and the Global Pension Challenge
 
 ## 8.1 Introduction

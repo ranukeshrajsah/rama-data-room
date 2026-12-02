@@ -1,3 +1,10 @@
+---
+title: William shakespeare
+corpus_id: figures
+corpus_path: figures/william_shakespeare.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                WILLIAM SHAKESPEARE, 1564–1616 CE
      A TREATISE ON THE LIFE, DRAMA, AND ENDURING

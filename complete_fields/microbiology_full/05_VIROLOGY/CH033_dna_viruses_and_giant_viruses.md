@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [DNA viruses, dsDNA, ssDNA, herpesviruses, adenoviruses, poxviruses, papillomaviruses, polyomaviruses, parvoviruses, circoviruses, giant viruses, Mimivirus, nucleocytoplasmic large DNA viruses, NCLDV]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/CH033_dna_viruses_and_giant_viruses.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # DNA Viruses and Giant Viruses: Diversity, Mechanisms, and Replication Strategies

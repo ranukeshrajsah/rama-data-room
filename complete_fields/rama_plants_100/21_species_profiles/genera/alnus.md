@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/alnus.md
 ---
 
 *Alnus* Mill. is a genus of flowering plants in the family Betulaceae, comprising roughly 30–40 species of deciduous trees and shrubs native to the northern hemisphere and tropical mountains. The genus is best known for its catkins and its importance as a timber tree and soil improver.

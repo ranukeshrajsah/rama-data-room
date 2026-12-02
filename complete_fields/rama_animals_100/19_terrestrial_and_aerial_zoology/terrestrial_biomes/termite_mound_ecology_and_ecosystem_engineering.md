@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/termite_mound_ecology_and_ecosystem_engineering.md
 ---
 
 Termite mounds—large, complex structures built by termites—are among the most impressive and ecologically important structures built by animals. Termites are social insects that live in colonies and build mounds for shelter, ventilation, and defense. Termite mounds can be several meters tall and can persist for decades or centuries. This document describes termite mound ecology, their ecosystem engineering, and their importance.

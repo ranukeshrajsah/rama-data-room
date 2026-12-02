@@ -1,13 +1,17 @@
 ---
+title: "Nonparametric Inference I: Empirical Distributions, Ranks, Order Statistics, and Permutation Tests"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/11_NONPARAMETRIC_ROBUST_SEMIPARAMETRIC/CH041_NONPARAMETRIC_INFERENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-11-041
-title: Nonparametric Inference I: Empirical Distributions, Ranks, Order Statistics, and Permutation Tests
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
-keywords: [nonparametric inference, empirical distribution function, order statistics, ranks, Wilcoxon, Mann-Whitney, Kruskal-Wallis, permutation test, sign test, Kolmogorov-Smirnov, goodness of fit]
-evidence_labels: [ESTABLISHED]
+keywords: "[nonparametric inference, empirical distribution function, order statistics, ranks, Wilcoxon, Mann-Whitney, Kruskal-Wallis, permutation test, sign test, Kolmogorov-Smirnov, goodness of fit]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Nonparametric Inference I: Empirical Distributions, Ranks, Order Statistics, and Permutation Tests

@@ -1,3 +1,13 @@
+---
+title: "Case Study — 2008 Global Financial Crisis: Quantitative Anatomy"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/01_2008_FINANCIAL_CRISIS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+period: "2007–2009"
+theme: "Securitization failure, correlation breakdown, liquidity crisis, and the quant models that failed."
+---
 # Case Study — 2008 Global Financial Crisis: Quantitative Anatomy
 
 **Status:** Deep

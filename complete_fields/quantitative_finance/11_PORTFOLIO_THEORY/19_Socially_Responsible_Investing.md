@@ -1,3 +1,10 @@
+---
+title: "19 — Socially Responsible and Impact Investing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/19_Socially_Responsible_Investing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19 — Socially Responsible and Impact Investing
 
 ## 19.1 The SRI/Impact Framework

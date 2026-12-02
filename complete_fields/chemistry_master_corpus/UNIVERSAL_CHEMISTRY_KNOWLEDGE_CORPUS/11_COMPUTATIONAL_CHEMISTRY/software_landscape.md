@@ -1,3 +1,10 @@
+---
+title: "Computational Chemistry Archive — Software Landscape"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/11_COMPUTATIONAL_CHEMISTRY/software_landscape.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Computational Chemistry Archive — Software Landscape
 - Archive ID: COMP-SW (reference note)
 - Authoring agent: F1

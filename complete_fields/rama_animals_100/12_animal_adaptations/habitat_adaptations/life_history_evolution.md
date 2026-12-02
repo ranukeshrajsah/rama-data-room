@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Stearns 1992; Roff 1992; Charnov 1993; Stearns 2000
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/life_history_evolution.md
+document_type: document
 ---
 
 Life history evolution examines how natural selection shapes life cycles — age at maturity, lifespan, fecundity, offspring size, parental care. Life-history traits involve trade-offs — resources allocated to growth, reproduction, survival — optimized for fitness under different conditions. This document examines life history evolution in depth.

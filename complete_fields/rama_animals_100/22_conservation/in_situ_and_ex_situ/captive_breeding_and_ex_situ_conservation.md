@@ -15,6 +15,7 @@ taxonomic_rank: species
 time_period: contemporary conservation practice
 taxonomic_scope: threatened and endangered animals in managed populations
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/in_situ_and_ex_situ/captive_breeding_and_ex_situ_conservation.md
 ---
 
 Ex situ conservation means maintaining animals outside their natural habitat, usually in zoos, aquaria, botanical gardens, wildlife breeding centers or specialized captive facilities. For animals, its primary purpose is often to preserve a viable population when wild numbers are too small or threats too severe for survival in place. Captive breeding can provide an assurance population, generate individuals for reintroduction, support research and maintain genetic diversity, but it is expensive, technically demanding and carries risks of domestication, disease and release failure.

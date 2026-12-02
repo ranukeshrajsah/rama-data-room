@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; sesame pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sesame_phytophthora_blight.md
 ---
 
 **Sesame Phytophthora blight** is an oomycete disease of sesame (*Sesamum indicum*) caused by *Phytophthora parasitica* (syn. *P. nicotianae* var. *parasitica*). It is one of the most important diseases of sesame, causing severe losses in susceptible cultivars, particularly in humid conditions. The disease is characterized by wilting, stem rot, and damping-off and is a major constraint to sesame production in many regions.

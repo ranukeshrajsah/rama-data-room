@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: dark_sector_gapfill_agent
 evidence_labels: [CONTESTED, SPECULATIVE, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/22_DARK_MATTER_AND_DARK_ENERGY/dark_matter_alternatives.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Dark Matter Alternatives

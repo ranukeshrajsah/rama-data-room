@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_interactions/facilitation_and_nurse_plants.md
 ---
 
 **Facilitation** is a positive interaction in which one plant species benefits another by modifying the environment, ameliorating harsh conditions, or providing resources. **Nurse plants** are species that facilitate the establishment and survival of other plants by providing shade, protection, or resources. Facilitation is especially important in harsh environments — deserts, tundra, alpine zones, and disturbed habitats — where it enables species to establish in otherwise inhospitable conditions (see `plant_competition.md`, `plant_coexistence.md`).

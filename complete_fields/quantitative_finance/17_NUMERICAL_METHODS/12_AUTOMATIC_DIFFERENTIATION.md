@@ -1,3 +1,11 @@
+---
+title: "12 — Automatic Differentiation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/12_AUTOMATIC_DIFFERENTIATION.md
+document_type: document
+last_reviewed: 2026-11-30
+implementation: "each elementary operation $z = g(x, y)$ has a local rule: $\\dot z = \\frac{\\partial g}{\\partial x}\\dot x + \\frac{\\partial g}{\\partial y}\\dot y$. The chain rule is applied mechanically at each node of the computational graph."
+---
 # 12 — Automatic Differentiation
 
 ## 12.1 What AD is and why it matters

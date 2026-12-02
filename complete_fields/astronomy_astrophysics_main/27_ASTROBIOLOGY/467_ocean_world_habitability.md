@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [ocean worlds, Europa, Enceladus, Ganymede, Titan, subsurface oceans, icy moons, plume sampling, astrobiology]
 evidence_labels: [THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED, PRELIMINARY, MULTI-OBSERVATION SUPPORTED, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/467_ocean_world_habitability.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ocean-World Habitability

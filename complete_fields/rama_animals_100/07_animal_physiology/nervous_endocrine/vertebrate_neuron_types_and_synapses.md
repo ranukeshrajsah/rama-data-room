@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/vertebrate_neuron_types_and_synapses.md
 ---
 
 **Neuron types** are the diverse cell classes that comprise the vertebrate nervous system — sensory neurons, motor neurons, interneurons, and specialized neurons — each with distinct structure, function, and connectivity. **Synaptic physiology** is the study of how neurons communicate at synapses — electrical and chemical transmission, neurotransmitters, receptor mechanisms. This document covers neuron diversity and synaptic function across vertebrates.

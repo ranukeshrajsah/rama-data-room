@@ -1,3 +1,11 @@
+---
+title: Retrieval Architecture Design
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/RETRIEVAL_ARCHITECTURE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Design document; describes how the Rama platform should retrieve from this corpus."
+---
 # Retrieval Architecture Design
 
 **RQFI — Corpus Architecture**

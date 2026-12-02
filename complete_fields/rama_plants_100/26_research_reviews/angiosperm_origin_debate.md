@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/angiosperm_origin_debate.md
 ---
 
 This review synthesizes the current state of the **angiosperm origin debate**: the competing hypotheses for the closest relatives and immediate ancestors of flowering plants, the evidence that supports or undermines each, and the genuine disagreements that persist despite two decades of phylogenomic progress. The debate is central to the corpus because angiosperms constitute roughly 300,000 described species and dominate most terrestrial ecosystems, yet their origin remains, in Darwin's famous phrase, an "abominable mystery."

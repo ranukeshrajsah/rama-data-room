@@ -3,6 +3,10 @@ title: "Protocol: Electrical Resistivity Survey (ERT)"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: electrical_resistivity_survey
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/14_electrical_resistivity_survey.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Electrical Resistivity Survey (ERT)

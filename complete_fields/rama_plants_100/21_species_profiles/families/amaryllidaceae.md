@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/amaryllidaceae.md
 ---
 
 **Amaryllidaceae** (the amaryllis family; including former Agavaceae and Alliaceae) is a large pantropical family with roughly **2,200–2,500 species** in ~70–80 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **bulbs, corms, or rhizomes**, **strap-like or lanceolate leaves**, and **large, showy flowers** with **6 tepals** (undifferentiated sepals and petals). The family includes many important ornamental plants, food crops, and medicinal plants.

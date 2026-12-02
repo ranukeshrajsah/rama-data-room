@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-143
 keywords: [behavioral-medicine, chronic-disease, illness-management, treatment-adherence, self-management, biopsychosocial, lifestyle-medicine]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/21_HEALTH_PSYCHOLOGY/CH143_BEHAVIORAL_MEDICINE_CHRONIC_DISEASE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavioral Medicine and Chronic Disease Management

@@ -13,6 +13,10 @@ sources: ["Lessig, 'Free Culture' (2004)", "Stallman, 'Free Software, Free Socie
 evidence_class: officially_specified
 related: [ce-001, ce-006]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-005_ip_licensing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Intellectual Property, Licensing, and Digital Rights

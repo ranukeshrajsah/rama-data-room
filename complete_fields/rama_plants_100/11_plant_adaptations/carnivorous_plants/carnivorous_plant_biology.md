@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Ellison & Gotelli 2001; Barthlott et al. 2008; Lambers et al. 2014; Juniper et al. 1989
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/carnivorous_plants/carnivorous_plant_biology.md
 ---
 
 **Carnivorous plants** are plants that capture and digest animals — primarily insects, but also small arthropods, crustaceans, and occasionally small vertebrates — to obtain nutrients, especially nitrogen and phosphorus. Carnivory has evolved independently at least six times in flowering plants and occurs in about 750 species across 5 families and 3 orders. It is a remarkable adaptation to nutrient-poor soils, not a primary energy source — carnivorous plants still photosynthesize and obtain most of their carbon from CO₂.

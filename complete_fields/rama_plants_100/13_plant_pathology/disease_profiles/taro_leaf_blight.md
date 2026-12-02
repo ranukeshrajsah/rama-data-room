@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Misra et al. 2007; Devi et al. 2013
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/taro_leaf_blight.md
 ---
 
 **Taro leaf blight** (TLB) is the most important disease of taro (*Colocasia esculenta` (L.) Schott), caused by the oomycete *Phytophthora colocasiae` Racib. It causes rapid leaf death and crop losses; it has devastated taro production in Papua New Guinea and other Pacific nations since the 1960s and remains a threat worldwide.

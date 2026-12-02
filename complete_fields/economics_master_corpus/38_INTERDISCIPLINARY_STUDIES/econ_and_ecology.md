@@ -1,3 +1,11 @@
+---
+title: "Economics × Ecology — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_ecology.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Ecosystem dynamics, population ecology, and resilience theory applied to economic and organizational systems — where biological analogies illuminate and where they mislead."
+---
 # Economics × Ecology — Method Transfer Notes
 
 **Scope:** Ecosystem dynamics, population ecology, and resilience theory applied to economic and organizational systems — where biological analogies illuminate and where they mislead.

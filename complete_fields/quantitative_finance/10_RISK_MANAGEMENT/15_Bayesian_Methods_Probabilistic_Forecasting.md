@@ -1,3 +1,10 @@
+---
+title: "15 — Bayesian Methods and Probabilistic Forecasting in Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/15_Bayesian_Methods_Probabilistic_Forecasting.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15 — Bayesian Methods and Probabilistic Forecasting in Risk
 
 ## 15.1 Bayesian Portfolio and Risk Models

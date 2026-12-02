@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/parasite_groups/malaria_and_haemosporidian_parasites.md
 ---
 
 Haemosporidian parasites are apicomplexan protozoa that infect red blood cells of vertebrates. They include the malaria parasites (*Plasmodium*), avian malaria parasites (*Plasmodium` species in birds), and related genera (*Haemoproteus`, *Leucocytozoon`). They are transmitted by various arthropod vectors and cause significant disease in humans, domestic animals, and wildlife. This document covers their biology, life cycles, and ecological significance.

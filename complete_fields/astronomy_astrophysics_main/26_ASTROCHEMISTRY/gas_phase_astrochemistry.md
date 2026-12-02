@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [gas-phase chemistry, ion-molecule reactions, neutral-neutral reactions, radiative association, dissociative recombination, cosmic rays, photochemistry, H3+, HCO+, UMIST, KIDA]
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/gas_phase_astrochemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gas-Phase Astrochemistry

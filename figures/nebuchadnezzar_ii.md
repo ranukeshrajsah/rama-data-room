@@ -1,3 +1,10 @@
+---
+title: Nebuchadnezzar ii
+corpus_id: figures
+corpus_path: figures/nebuchadnezzar_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    NEBUCHADNEZZAR II, 604–562 BCE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

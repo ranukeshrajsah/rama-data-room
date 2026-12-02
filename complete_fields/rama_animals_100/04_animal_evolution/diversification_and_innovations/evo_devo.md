@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/diversification_and_innovations/evo_devo.md
 ---
 
 Evolutionary developmental biology — "evo-devo" — is the study of how developmental processes evolve and how they generate the diversity of animal body plans. It emerged in the 1980s–1990s from the convergence of developmental biology and evolutionary biology, and it has transformed our understanding of how animal form evolves. This document reviews the central concepts of evo-devo, the role of developmental genes and regulatory networks in evolution, and the implications for understanding animal diversity.

@@ -1,3 +1,10 @@
+---
+title: Auguste comte
+corpus_id: figures
+corpus_path: figures/auguste_comte.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    AUGUSTE COMTE
           A Comprehensive Scientific Biography

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_decomposition_and_nutrient_cycling.md
 ---
 
 Tropical rainforest decomposition—the breakdown of organic matter in tropical rainforests—is among the most important and rapid ecological processes on Earth. Tropical rainforests are characterized by rapid decomposition of organic matter, which releases nutrients that are quickly taken up by plants. This document describes tropical rainforest decomposition, the organisms involved, and the importance of decomposition for rainforest ecosystems.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Juniper et al. 1989; Barthlott et al. 2008; Lambers et al. 2014; Givnish et al. 2015
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/carnivorous_plants/butterworts_and_other_sticky_trap_plants.md
 ---
 
 Sticky traps are the most common carnivorous plant trap type, found in sundews (*Drosera*), butterworts (*Pinguicula*), and other species. They use adhesive glands on leaf surfaces to trap prey. Sundews are covered in sundews_and_sticky_traps.md; this document covers butterworts and other sticky-trap carnivorous plants.

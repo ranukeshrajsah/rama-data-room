@@ -1,3 +1,10 @@
+---
+title: "How Earth's Climate System Works, How It Has Changed, and How Humans Are Altering It"
+corpus_id: climate_earth_md
+corpus_path: climate_earth.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # How Earth's Climate System Works, How It Has Changed, and How Humans Are Altering It
 
 ## A Comprehensive Report on the Atmosphere, Oceans, Land, Ice, Life, and the Future of the Planet

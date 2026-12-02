@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [tensor calculus, covariant derivative, tensor algebra, relativity, cosmology, Einstein tensor, stress-energy, curved spacetime]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/tensor_calculus.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Tensor Calculus in Astronomy

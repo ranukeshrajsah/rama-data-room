@@ -17,6 +17,10 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-04", "13-06", "13-07"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/03_instruction_set_architecture.md
+document_type: document
+last_reviewed: 2026-12-01
 ---
 
 # Instruction Set Architectures

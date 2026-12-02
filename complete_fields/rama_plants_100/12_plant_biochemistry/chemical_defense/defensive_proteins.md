@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_defense/defensive_proteins.md
 ---
 
 **Defensive proteins** are proteins that protect plants against herbivores, pathogens, and other stresses — including proteinase inhibitors, lectins, chitinases, glucanases, defensins, thionins, pathogenesis-related (PR) proteins, and wound-response proteins. They are a major component of plant innate immunity, induced rapidly in response to attack and often systemically distributed through the plant.

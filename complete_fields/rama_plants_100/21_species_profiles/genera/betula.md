@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/betula.md
 ---
 
 *Betula* L. is the birch genus of the birch family Betulaceae, containing small to medium deciduous trees and shrubs famous for their papery, often peeling bark and catkin inflorescences. Birches are among the most widespread trees of the Northern Hemisphere and are pioneer species of disturbed and wetland habitats.

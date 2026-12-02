@@ -13,6 +13,10 @@ sources: ["Garcez & Lamb, 'Neurosymbolic AI' (2020)", "Rocktäschel & Riedel, 'E
 evidence_class: experimentally_demonstrated
 related: [rf-010, rf-017, rf-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-018_neuro_symbolic.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Neuro-Symbolic AI: Combining Neural Learning with Symbolic Reasoning

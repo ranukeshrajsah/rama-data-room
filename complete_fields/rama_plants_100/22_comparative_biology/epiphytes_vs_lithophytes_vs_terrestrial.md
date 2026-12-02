@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/epiphytes_vs_lithophytes_vs_terrestrial.md
 ---
 
 **Epiphytes** grow on other plants without contacting the soil; **lithophytes** grow on rocks or rock surfaces; **terrestrial plants** grow in soil. These are alternative substrate strategies — each solves the problem of anchorage, water, and nutrient acquisition differently. Epiphytes and lithophytes are often grouped as "non-terrestrial" or "air plants," but they differ fundamentally in substrate and ecology. This document compares the three strategies' mechanisms, adaptations, and ecological contexts.

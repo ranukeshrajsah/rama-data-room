@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Thakur et al. 2006; Singh & Thakur 1985
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/pearl_millet_downy_mildew.md
 ---
 
 **Downy mildew** of pearl millet (*Pennisetum glaucum` (L.) R. Br.) is caused by the oomycete *Sclerospora graminicola` (Sacc.) Schröter. It is the most important disease of pearl millet in Africa and India, causing systemic infection, stunting, chlorosis, and complete crop failure; resistant varieties have been key to control.

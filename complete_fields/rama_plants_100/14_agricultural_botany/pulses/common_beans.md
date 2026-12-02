@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/common_beans.md
 ---
 
 **Common bean** (*Phaseolus vulgaris* L.) is the most widely grown pulse crop, produced on about 28 million hectares worldwide. It is a staple food in Latin America, Africa, and parts of Asia, and is important for protein nutrition and soil fertility.

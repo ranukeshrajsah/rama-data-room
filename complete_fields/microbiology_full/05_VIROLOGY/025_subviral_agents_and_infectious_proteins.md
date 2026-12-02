@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-25
 keywords: [viroid, satellite virus, satellite nucleic acid, prion, PrP, prion protein misfolding, prion propagation, scrapie, Creutzfeldt-Jakob disease, kuru, plantago asiática virus, subviral agent]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/025_subviral_agents_and_infectious_proteins.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Subviral Agents and Infectious Proteins

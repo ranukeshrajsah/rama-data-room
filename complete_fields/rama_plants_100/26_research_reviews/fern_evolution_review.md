@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/fern_evolution_review.md
 ---
 
 Ferns and their allies — the monilophytes, comprising true ferns (Polypodiopsida) plus horsetails (Equisetopsida), whisk ferns (Psilotopsida), and marattioid ferns (Marattiopsida) — are the sister lineage to seed plants (spermatophytes) within the euphyllophytes. Together with lycophytes, they constitute the vascular plants (tracheophytes) that first colonized land in force during the Devonian and Carboniferous. This review synthesizes the phylogenetic position of ferns, their morphological innovations, fossil history, and major diversification events, emphasizing how the fern lineage bridges early land-plant evolution and the rise of seed plants.

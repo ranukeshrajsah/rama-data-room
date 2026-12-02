@@ -9,6 +9,10 @@ word_count: 5060
 status: draft
 status_note: Comprehensive treatise; no fabricated citations; open questions flagged.
 evidence_notes: Values drawn from standard marine chemistry literature (DOE 1994 handbook parameters, IPCC carbon-cycle assessments, GO-SHIP hydrographic data conventions). Numerical figures are order-of-magnitude accurate; verify against primary sources before formal publication.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/07_OCEANOGRAPHY/chemical_biological/marine_geochemistry_and_ecosystems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Marine Geochemistry and Ecosystems

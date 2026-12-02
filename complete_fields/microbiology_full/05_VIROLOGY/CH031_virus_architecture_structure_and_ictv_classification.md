@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [virus, virion, capsid, icosahedron, helical capsid, envelope, ICTV, taxonomy, Baltimore classification, genome, structural proteins]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/CH031_virus_architecture_structure_and_ictv_classification.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Virus Architecture, Structure, and the ICTV Classification Framework

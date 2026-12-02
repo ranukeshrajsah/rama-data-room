@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 25-27, Koehn Statistical Machine Translation
 evidence_class: widely_accepted_practice
 related: [nlp-02, nlp-05, nlp-14]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/06_machine_translation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Machine Translation: From Rule-Based to Neural and LLM Approaches

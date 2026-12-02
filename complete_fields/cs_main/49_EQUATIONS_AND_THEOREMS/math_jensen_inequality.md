@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Jensen inequality, convexity, expectation, probability]
 sources: [Boyd & Vandenberghe "Convex Optimization", Cover & Thomas "Elements of Information Theory", Steele "The Cauchy-Schwarz Master Class"]
 related: [eq-cauchy-schwarz, mf-probability-theory, mf-optimization-convex]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_jensen_inequality.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Jensen's Inequality

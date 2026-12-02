@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/flavonoids.md
 ---
 
 **Flavonoids** are the largest class of plant phenolic compounds — over 10,000 identified structures sharing a common C₆-C₃-C₆ skeleton (two benzene rings linked by a three-carbon chain). They include flavonols, flavones, flavanones, anthocyanins, isoflavonoids, catechins, and many others. Flavonoids serve functions in UV protection, pigmentation, defense, and signaling; they are also important in human nutrition (antioxidants, anti-inflammatory compounds).

@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: approximately 66 million years ago
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/mesozoic/cretaceous_paleogene_extinction.md
 ---
 
 The Cretaceous–Paleogene (K–Pg) extinction, about 66 million years ago, eliminated non-avian dinosaurs and many other groups, including marine reptiles, ammonites and numerous invertebrates. It was caused by a combination of an asteroid impact and possibly volcanic activity. The extinction marked the end of the Mesozoic Era and the beginning of the Cenozoic, during which mammals and birds diversified into the forms familiar today.

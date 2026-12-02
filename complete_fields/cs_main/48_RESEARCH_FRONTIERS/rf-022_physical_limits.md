@@ -13,6 +13,10 @@ sources: ["Landauer (1961) 'Irreversibility and heat generation'", "Moore (1965/
 evidence_class: mathematically_proven
 related: [rf-009, rf-021, rf-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-022_physical_limits.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Physical Limits of Computation: Energy, Landauer, and the End of Scaling

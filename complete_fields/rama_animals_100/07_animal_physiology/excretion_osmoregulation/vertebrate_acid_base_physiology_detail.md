@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/vertebrate_acid_base_physiology_detail.md
 ---
 
 **Acid-base physiology** is the study of how animals maintain blood pH within a narrow range (~7.35-7.45) despite continuous acid and base production. This document provides detailed mechanistic coverage of vertebrate acid-base regulation — buffers, respiratory compensation, renal compensation, and acid-base disorders — complementing `acid_base_balance_and_water_homeostasis.md`.

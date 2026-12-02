@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [researchers, institutions, history of microbiology, Pasteur Institute, Koch Institute, ATCC, DSMZ, universities, Nobel laureates, microbiology history, key figures]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/28_CASE_STUDIES_RESEARCH_ARCHIVES/67_RESEARCHER_INSTITUTION_ARCHIVE/CH135_researcher_institution_archive.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Researcher and Institution Archive: Key Figures, Laboratories, and Organizations in Microbiology

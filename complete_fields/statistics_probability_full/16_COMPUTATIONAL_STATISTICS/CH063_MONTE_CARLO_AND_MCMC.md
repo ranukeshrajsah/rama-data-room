@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p16-18-v2
 keywords: [Monte Carlo integration, MCMC, Metropolis-Hastings, Gibbs sampling, HMC, NUTS, SMC, particle filter, ABC, effective sample size, Monte Carlo standard error, burn-in, multimodality]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/16_COMPUTATIONAL_STATISTICS/CH063_MONTE_CARLO_AND_MCMC.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Monte Carlo Integration and Markov Chain Monte Carlo — From Crude MC to HMC, SMC, and ABC
 

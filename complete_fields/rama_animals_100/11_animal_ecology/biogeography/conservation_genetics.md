@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Frankham et al. 2010; Allendorf et al. 2013; Frankham 2005; Spielman et al. 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biogeography/conservation_genetics.md
+document_type: document
 ---
 
 Conservation genetics applies genetic principles to conservation — maintaining genetic diversity, avoiding inbreeding, managing fragmented populations. Small populations face genetic threats — inbreeding depression, loss of diversity, drift — reducing fitness and adaptability. This document examines conservation genetics in depth.

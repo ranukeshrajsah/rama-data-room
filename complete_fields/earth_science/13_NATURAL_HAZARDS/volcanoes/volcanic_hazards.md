@@ -11,6 +11,9 @@ status: draft
 last_reviewed: null
 source_mix: "established volcanology + documented historical eruptions; no fabricated citations"
 notes: "Companion to AG-09 volcanology treatise; focuses on hazards, monitoring, and risk. Real events/parameters only."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/13_NATURAL_HAZARDS/volcanoes/volcanic_hazards.md
+document_type: document
 ---
 
 # Volcanic Hazards: Magma Systems, Eruption Dynamics, and Risk Management

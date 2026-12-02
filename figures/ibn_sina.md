@@ -1,3 +1,10 @@
+---
+title: Ibn sina
+corpus_id: figures
+corpus_path: figures/ibn_sina.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     IBN SINA (AVICENNA), 980–1037 CE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/applied_botany.md
 ---
 
 Applied botany is the practical application of botanical knowledge to human needs — agriculture, horticulture, forestry, conservation, medicine, and industry. It is the branch of botany that translates basic science into solutions: understanding plant physiology to improve crop yield, using taxonomy to find useful species, applying ecology to restore degraded land, and leveraging genetics to develop resilient varieties. Applied botany encompasses `agricultural_botany.md`, `horticulture.md`, `forestry.md`, `conservation_botany.md`, `medicinal_plants.md`, and `economic_botany.md`; this document provides the integrative framework.

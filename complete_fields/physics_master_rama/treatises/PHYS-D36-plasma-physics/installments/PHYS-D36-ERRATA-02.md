@@ -1,3 +1,13 @@
+---
+title: "PHYS-D36 PLASMA PHYSICS — ERRATA-02"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/installments/PHYS-D36-ERRATA-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Issued by:** Stage-4 re-audit correction pass per `standards/STANDARDS_ADDENDUM.md` S4"
+authority: "`audit/PHYS-D36_REAUDIT.md` (residual MAJOR finding on ERRATA-01's E-3 block)"
+scope: "Supersedes **only** the dispersion-relation portion of `installments/PHYS-D36-ERRATA-01.md` §ERRATA-3 (E-3). All other ERRATA-01 content stands unchanged. Installment prose (`PHYS-D36-Inst-04.md` §5.3.3) remains unedited; this document is authoritative."
+---
 # PHYS-D36 PLASMA PHYSICS — ERRATA-02
 
 **Date:** 2026-11-24 · **Issued by:** Stage-4 re-audit correction pass per `standards/STANDARDS_ADDENDUM.md` S4

@@ -1,3 +1,10 @@
+---
+title: Toussaint louverture
+corpus_id: figures
+corpus_path: figures/toussaint_louverture.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      TOUSSAINT LOUVERTURE
            A Comprehensive Historical Biography

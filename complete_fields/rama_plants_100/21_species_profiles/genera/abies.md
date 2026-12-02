@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/abies.md
 ---
 
 *Abies* Mill. is the fir genus of the pine family Pinaceae, comprising evergreen conifers of boreal and montane forests across the Northern Hemisphere. Firs are among the most ecologically important conifers of cold temperate and subalpine ecosystems and are valued for their timber, Christmas trees, and resin.

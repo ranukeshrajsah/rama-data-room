@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/taxus.md
 ---
 
 *Taxus* L. is the yew genus of the yew family Taxaceae, containing ~10 species of coniferous evergreens distributed through the Northern Hemisphere and montane tropics. Yews are famous for their toxic but medicinally important alkaloids (taxanes) and their longevity.

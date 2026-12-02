@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [open problems, AI research agenda, future scenarios, AGI, AI safety, AI governance, transformative AI, long-term trajectories]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/24_RESEARCH_FRONTIERS_HISTORY_FUTURE/CH120_OPEN_PROBLEMS_AND_FUTURE_SCENARIOS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Open Problems and Future Scenarios — The Research Agenda and Long-Term Trajectories of AI

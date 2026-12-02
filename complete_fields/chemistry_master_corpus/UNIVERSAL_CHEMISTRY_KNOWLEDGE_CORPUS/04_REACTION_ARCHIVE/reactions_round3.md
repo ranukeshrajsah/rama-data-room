@@ -1,3 +1,10 @@
+---
+title: "Reaction Archive — Organic Reactions (Part C, Round 3)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/04_REACTION_ARCHIVE/reactions_round3.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Reaction Archive — Organic Reactions (Part C, Round 3)
 - Archive ID: RXN-ORG-C
 - Authoring agent: W4 (archive agent W4, round 3)

@@ -1,3 +1,11 @@
+---
+title: Citation Verification Process
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/05_CITATION_VERIFICATION.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** verify bibliographic accuracy and source quality · **Applies to:** all divisions with references"
+---
 # Citation Verification Process
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** verify bibliographic accuracy and source quality · **Applies to:** all divisions with references

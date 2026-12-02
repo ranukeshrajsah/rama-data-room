@@ -1,3 +1,10 @@
+---
+title: "D090 — Microscopy, Surface Analysis, and Imaging"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D090_microscopy_surface_analysis_imaging.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D090 — Microscopy, Surface Analysis, and Imaging
 - Domain ID: D090
 - Department: XVIII — Analytical, Instrumental and Research Technologies

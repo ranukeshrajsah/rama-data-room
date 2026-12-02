@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Vega et al. 2009; Jaramillo et al. 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/coffee_berry_borer.md
 ---
 
 **Coffee berry borer** (CBB) is the most important insect pest of coffee (*Coffea` spp.) worldwide, caused by the beetle *Hypothenemus hampei` (Ferrari) (Coleoptera: Curculionidae: Scolytinae). The female beetle bores into coffee berries and lays eggs; the larvae feed on the seeds (beans), reducing yield and quality; the damage also facilitates fungal infections.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_taxonomy.md
 ---
 
 Plant taxonomy is the discipline of identifying, naming, and classifying plants. It is the oldest branch of botany — Theophrastus practiced elements of it in the 4th century BCE — and remains the foundation of all botanical work: every species profile, distribution map, and ecological study presupposes correct identification and stable nomenclature. Taxonomy differs from systematics in scope: taxonomy focuses on the practical work of naming and arranging taxa (see `botanical_description_and_nomenclature_basics.md`), while systematics asks the deeper question of how taxa are related evolutionarily (see `plant_systematics.md`). This document covers taxonomy's theory, methods, and practice.

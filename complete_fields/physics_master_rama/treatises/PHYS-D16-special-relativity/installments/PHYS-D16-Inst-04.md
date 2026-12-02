@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 16 — SPECIAL RELATIVITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D16-special-relativity/installments/PHYS-D16-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D16
+department: "IV — Modern Physics and Relativity"
+domain_number: 16
+domain_title: Special Relativity
+version: 1.3
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,057 (this installment; cumulative 25,595 of 75,000)"
+completion_status: "IN PROGRESS — Installment 4 (of 9 planned; see continuity record)"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Algebra, trigonometry, vectors and matrices, differential"
+---
 # PHYSICS DOMAIN 16 — SPECIAL RELATIVITY
 
 ```

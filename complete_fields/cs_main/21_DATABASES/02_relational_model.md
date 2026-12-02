@@ -19,6 +19,10 @@ evidence_class: mathematically_proven
 related: [db-01-foundations, db-03-sql, db-04-query-processing]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/02_relational_model.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Relational Model: Relations, Algebra, and Calculus

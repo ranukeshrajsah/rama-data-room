@@ -1,3 +1,11 @@
+---
+title: "PHYS-D39 CHEMICAL PHYSICS — REAUDIT (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D39-chemical-physics/audit/PHYS-D39_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-30
+scope: disposition of all findings from audit/PHYS-D39_AUDIT.md.
+---
 # PHYS-D39 CHEMICAL PHYSICS — REAUDIT (2026-11-24)
 
 **Scope:** disposition of all findings from audit/PHYS-D39_AUDIT.md.

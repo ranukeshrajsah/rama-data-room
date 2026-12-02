@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/mountain_forest_ecology_and_temperate_mountain_ecosystems.md
 ---
 
 Mountain forests—forests at high elevations in mountainous regions—are among the most diverse and specialized forest ecosystems on Earth. Mountain forests support unique communities of plants and animals that are adapted to the harsh conditions of high altitude, including cold temperatures, short growing seasons, and strong winds. This document describes mountain forest ecology, its animal communities, and its conservation challenges.

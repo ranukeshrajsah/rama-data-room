@@ -1,3 +1,10 @@
+---
+title: "D012 — Coordination Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D012_coordination_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D012 — Coordination Chemistry
 - Domain ID: D012
 - Department: III — Inorganic, Coordination and Organometallic Chemistry

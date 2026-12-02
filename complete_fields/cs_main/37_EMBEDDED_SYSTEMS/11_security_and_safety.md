@@ -18,6 +18,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["emb-001", "emb-004", "emb-007", "emb-008"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/37_EMBEDDED_SYSTEMS/11_security_and_safety.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Embedded Security and Safety-Critical Systems

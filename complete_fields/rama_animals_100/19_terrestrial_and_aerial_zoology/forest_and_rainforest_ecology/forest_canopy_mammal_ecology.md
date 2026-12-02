@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/forest_canopy_mammal_ecology.md
 ---
 
 Forest canopy mammals—mammals that live in the canopy layer of forests—are among the most diverse and important mammal groups in forest ecosystems. The canopy provides critical habitat for many mammal species, including primates, arboreal rodents, and bats. This document describes forest canopy mammal ecology, the mammals that live in the canopy, and the conservation challenges they face.

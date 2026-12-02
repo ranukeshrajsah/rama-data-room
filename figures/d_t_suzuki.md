@@ -1,3 +1,10 @@
+---
+title: D. T. Suzuki
+corpus_id: figures
+corpus_path: figures/d_t_suzuki.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # D. T. Suzuki
 
 ## Early Life and Training

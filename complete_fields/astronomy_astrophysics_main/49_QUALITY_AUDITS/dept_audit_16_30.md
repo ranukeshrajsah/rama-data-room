@@ -1,3 +1,14 @@
+---
+title: "DEPARTMENT QUALITY AUDIT — Departments 16–30"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/dept_audit_16_30.md
+document_type: document
+last_reviewed: 2026-11-24
+audit_date: 2026-11-24
+auditor: "independent quality audit (automated structural scan + manual spot-checks)"
+scope: "all `.md` treatises in `16_INTERSTELLAR_MEDIUM` through `30_COMPUTATIONAL_ASTROPHYSICS` (15 departments, 247 treatise files + 15 READMEs)"
+standards_basis: "`01_CORPUS_ARCHITECTURE/STANDARDS.md` (metadata block §1, treatise structure §2, evidence labels §4 mandatory, citations §6, naming §7)"
+---
 # DEPARTMENT QUALITY AUDIT — Departments 16–30
 
 **Audit date:** 2026-11-24

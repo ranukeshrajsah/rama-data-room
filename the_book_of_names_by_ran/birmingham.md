@@ -908,6 +908,10 @@ source_note: >
   intended as the parent topic record; specialised sub-topics (history,
   economy, culture, demography, governance, transport) should become
   independent knowledge.topic records linked via related_topics.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/birmingham.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Birmingham — A Comprehensive Master Treatise
 

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/dispersal_syndrome.md
 ---
 
 A **dispersal syndrome** is a suite of correlated seed or fruit traits adapted to a specific dispersal agent — e.g., wind-dispersed seeds have wings or hairs; animal-dispersed fruits have fleshy pulp and bright colors. Syndromes reflect co-evolution between plants and dispersers.

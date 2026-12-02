@@ -1,3 +1,10 @@
+---
+title: "D080 — Water Chemistry and Wastewater Treatment"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D080_water_chemistry_wastewater.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D080 — Water Chemistry and Wastewater Treatment
 
 - Domain ID: D080

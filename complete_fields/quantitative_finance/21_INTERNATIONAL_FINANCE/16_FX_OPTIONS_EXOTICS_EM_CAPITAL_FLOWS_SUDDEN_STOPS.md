@@ -1,3 +1,10 @@
+---
+title: "21.16 FX Options Exotics, EM Capital Flow Cycles, and Sudden Stops"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/16_FX_OPTIONS_EXOTICS_EM_CAPITAL_FLOWS_SUDDEN_STOPS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.16 FX Options Exotics, EM Capital Flow Cycles, and Sudden Stops
 
 ## 1. Introduction

@@ -1,3 +1,10 @@
+---
+title: "Atmospheric Chemistry: A Deep Treatment"
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/08_ATMOSPHERE_AND_CLIMATE/atmospheric_chemistry/atmospheric_chemistry_deep.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Atmospheric Chemistry: A Deep Treatment
 
 ```yaml

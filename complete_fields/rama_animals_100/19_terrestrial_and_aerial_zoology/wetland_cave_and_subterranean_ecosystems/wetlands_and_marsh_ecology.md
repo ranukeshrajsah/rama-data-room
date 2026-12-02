@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/wetlands_and_marsh_ecology.md
 ---
 
 Wetlands are ecosystems where the water table is at or near the surface for part or all of the year, creating saturated or waterlogged soils that support specialized vegetation and a diverse community of animals. They include marshes, swamps, bogs, fens, floodplains, and other wetland types. Wetlands are among the most productive ecosystems on Earth and provide critical ecosystem services, including water purification, flood control, carbon sequestration, and biodiversity support. This document describes the types of wetlands, their structure and ecology, the animal communities they support, and the threats they face.

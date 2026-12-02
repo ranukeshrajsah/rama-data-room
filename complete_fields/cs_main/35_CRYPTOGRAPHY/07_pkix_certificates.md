@@ -13,6 +13,10 @@ sources: ["RFC 5280 PKIX", "ITU-T X.509", "RFC 6962 certificate transparency", "
 evidence_class: officially_specified
 related: [cr-006, cr-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/07_pkix_certificates.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Public Key Infrastructure (PKI)

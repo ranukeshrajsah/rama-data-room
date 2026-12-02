@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/floral_formula.md
 ---
 
 A **floral formula** is a symbolic representation of flower structure — it summarizes the number, arrangement, and fusion of floral parts using standardized notation. The formula typically includes symbols for sepals (K or Ca), petals (C or P), stamens (A), and carpels (G or C), with numbers indicating counts, brackets indicating fusion, and superscripts indicating position.

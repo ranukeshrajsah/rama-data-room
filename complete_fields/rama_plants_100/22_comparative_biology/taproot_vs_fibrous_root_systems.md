@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/taproot_vs_fibrous_root_systems.md
 ---
 
 **Taproot systems** are dominated by a single, enlarged primary root that grows vertically downward with lateral branches; they are characteristic of most eudicots (dandelions, carrots, oaks). **Fibrous root systems** consist of many similar-sized adventitious roots arising from the stem base, forming a dense mat; they are characteristic of monocots (grasses, palms, lilies) and some eudicots. The two architectures represent alternative solutions to anchorage, water uptake, and nutrient foraging — with consequences for drought tolerance, competition, and human use.

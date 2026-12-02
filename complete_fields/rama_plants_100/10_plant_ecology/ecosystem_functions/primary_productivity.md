@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/ecosystem_functions/primary_productivity.md
 ---
 
 **Primary productivity** is the rate at which plants and other autotrophs convert solar energy into organic matter through photosynthesis. It is the foundation of all food webs and the base of terrestrial and aquatic ecosystems. Primary productivity varies enormously among ecosystems — from tropical rainforests and wetlands (high productivity) to deserts and tundra (low productivity) — and is a key determinant of ecosystem function, biodiversity, and global carbon cycling (see `carbon_sequestration_by_plants.md`, `nutrient_cycling.md`, `biomes`).

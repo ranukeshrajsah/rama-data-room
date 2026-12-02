@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-006
 keywords: [psychoanalysis, psychodynamic, sigmund-freud, unconscious, defense-mechanisms, object-relations, attachment, psychotherapy-history]
 evidence_labels: [ESTABLISHED, HISTORICAL, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH006_PSYCHOANALYSIS_AND_PSYCHODYNAMIC.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Psychoanalysis and Psychodynamic Traditions

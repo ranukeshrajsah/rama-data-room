@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; tropical fruit pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/annona_anthracnose.md
 ---
 
 **Annona anthracnose** is a serious disease of cherimoya (*Annona cherimola*) and guanabana/soursop (*Annona muricata*) caused by the ascomycete fungus *Colletotrichum gloeosporioides*. It is one of the most important diseases of Annona species, causing severe losses in susceptible cultivars, particularly in humid conditions. The disease is characterized by dark, sunken lesions on leaves, flowers, and fruit that cause fruit drop and yield loss.

@@ -1,3 +1,10 @@
+---
+title: Marco polo
+corpus_id: figures
+corpus_path: figures/marco_polo.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          MARCO POLO
             A Comprehensive Biographical and Historical Study

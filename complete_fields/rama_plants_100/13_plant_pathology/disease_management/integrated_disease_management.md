@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Arneson 2001; Pedersen 2000; Oerke & Dehne 2004
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_management/integrated_disease_management.md
 ---
 
 **Integrated disease management (IDM)** is an approach to plant disease management that combines multiple control strategies to reduce disease while minimizing environmental and economic costs. It is the most effective and sustainable approach to managing plant diseases.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [glossary, terminology, definitions, master glossary, microbiology terms]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/33_GLOSSARIES_DICTIONARIES/CH146_master_glossary_of_microbiology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Master Glossary of Microbiology

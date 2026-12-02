@@ -1,3 +1,11 @@
+---
+title: "PHYS-D33 COSMOLOGY — RE-AUDIT & DISPOSITION RECORD"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D33-cosmology/audit/PHYS-D33_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Following:** audit/PHYS-D33_AUDIT.md + installments/PHYS-D33-ERRATA-01.md"
+---
 # PHYS-D33 COSMOLOGY — RE-AUDIT & DISPOSITION RECORD
 
 **Date:** 2026-11-24 · **Following:** audit/PHYS-D33_AUDIT.md + installments/PHYS-D33-ERRATA-01.md

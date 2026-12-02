@@ -1,3 +1,10 @@
+---
+title: "30.25 Systematic Macro Strategies, CTA Programs, and Global Macro Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/25_SYSTEMATIC_MACRO_STRATEGIES_CTA_GLOBAL_MACRO.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 30.25 Systematic Macro Strategies, CTA Programs, and Global Macro Trading
 
 ## 1. Introduction

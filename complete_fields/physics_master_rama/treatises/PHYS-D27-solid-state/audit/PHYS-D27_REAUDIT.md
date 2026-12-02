@@ -1,3 +1,11 @@
+---
+title: "PHYS-D27 SOLID STATE PHYSICS — REAUDIT (post-errata)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/audit/PHYS-D27_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** disposition of findings in `audit/PHYS-D27_AUDIT.md` after `installments/PHYS-D27-ERRATA-01.md`."
+---
 # PHYS-D27 SOLID STATE PHYSICS — REAUDIT (post-errata)
 
 **Date:** 2026-11-24 · **Scope:** disposition of findings in `audit/PHYS-D27_AUDIT.md` after `installments/PHYS-D27-ERRATA-01.md`.

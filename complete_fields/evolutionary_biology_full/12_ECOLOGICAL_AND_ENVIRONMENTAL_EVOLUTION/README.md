@@ -1,3 +1,10 @@
+---
+title: 12 Ecological And Environmental Evolution
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/12_ECOLOGICAL_AND_ENVIRONMENTAL_EVOLUTION/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 12 Ecological And Environmental Evolution
 
 Part XI — Evolutionary ecology, coevolution, environmental adaptation, island and geographic evolution.

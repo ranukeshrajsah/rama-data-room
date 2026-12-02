@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/protologue.md
 ---
 
 A **protologue** is the original publication that validly describes a new taxon — it includes the description, diagnosis, type designation, and name. The protologue is the formal starting point of a taxon name — it establishes the name and its original application.

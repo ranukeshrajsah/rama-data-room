@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/production_systems/livestock_production_systems_and_management.md
 ---
 
 Livestock production systems range from extensive pastoralism to intensive confinement. The choice of system depends on climate, land availability, market access, labour, capital, and cultural factors. This document covers the major production systems and general farm management principles for livestock.

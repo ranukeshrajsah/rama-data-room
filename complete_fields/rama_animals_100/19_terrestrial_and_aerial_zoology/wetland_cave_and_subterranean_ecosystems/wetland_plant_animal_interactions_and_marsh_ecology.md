@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/wetland_plant_animal_interactions_and_marsh_ecology.md
 ---
 
 Wetland plant-animal interactions—the relationships between plants and animals in wetland ecosystems—are among the most complex and important ecological relationships on Earth. Wetlands support diverse communities of plants and animals that interact in various ways, including pollination, herbivory, seed dispersal, and predation. This document describes wetland plant-animal interactions, the trophic ecology of wetland ecosystems, and the conservation challenges they face.

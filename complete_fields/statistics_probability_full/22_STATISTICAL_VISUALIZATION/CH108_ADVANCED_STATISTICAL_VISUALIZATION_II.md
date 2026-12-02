@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p22b
 keywords: [posterior visualization, MCMC diagnostics, trace plots, rank plots, posterior predictive checks, simulation displays, visual analytics, dashboards, graphical integrity, misleading graphics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/22_STATISTICAL_VISUALIZATION/CH108_ADVANCED_STATISTICAL_VISUALIZATION_II.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Advanced Statistical Visualization II — Bayesian, Simulation, and Graphical Integrity Displays
 

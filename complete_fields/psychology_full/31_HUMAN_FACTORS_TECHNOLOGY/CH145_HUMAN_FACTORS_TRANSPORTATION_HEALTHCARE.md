@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-145
 keywords: [human-factors, transportation-safety, healthcare-technology, usability, error-prevention, aviation-safety, medical-device, patient-safety]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH145_HUMAN_FACTORS_TRANSPORTATION_HEALTHCARE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Human Factors in Transportation and Healthcare Technology — Safety, Usability, and Error Prevention

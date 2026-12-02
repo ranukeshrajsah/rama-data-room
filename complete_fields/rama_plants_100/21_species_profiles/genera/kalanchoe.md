@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/kalanchoe.md
 ---
 
 *Kalanchoe` Adans. is the kalanchoe genus of the stonecrop family Crassulaceae, containing ~125 species of succulents native to Madagascar and Africa. Kalanchoes are among the most popular succulent plants and include *K. blossfeldiana`, the florist's kalanchoe.

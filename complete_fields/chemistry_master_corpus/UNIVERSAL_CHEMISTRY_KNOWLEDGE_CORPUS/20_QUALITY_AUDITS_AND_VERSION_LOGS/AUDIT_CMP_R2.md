@@ -1,3 +1,10 @@
+---
+title: "Audit — Compound Archive Round-2 Files (CMP-000214–350, CMP-O176–333)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/20_QUALITY_AUDITS_AND_VERSION_LOGS/AUDIT_CMP_R2.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # Audit — Compound Archive Round-2 Files (CMP-000214–350, CMP-O176–333)
 - Auditor: QC verification agent
 - Date: 2026-11-24

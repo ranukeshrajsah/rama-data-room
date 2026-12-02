@@ -1,3 +1,10 @@
+---
+title: "Spectroscopy Archive — Infrared (IR) Spectroscopy"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/07_SPECTROSCOPY_ARCHIVE/spectroscopy_ir.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Spectroscopy Archive — Infrared (IR) Spectroscopy
 
 - Archive: 07_SPECTROSCOPY_ARCHIVE

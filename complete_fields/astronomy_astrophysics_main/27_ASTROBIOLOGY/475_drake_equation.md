@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [Drake equation, SETI, communicative civilizations, astrobiology statistics, Fermi paradox, life probability]
 evidence_labels: [THEORETICALLY DERIVED, SPECULATIVE, UNKNOWN, DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/475_drake_equation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Drake Equation

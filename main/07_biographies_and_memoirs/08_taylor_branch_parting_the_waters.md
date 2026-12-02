@@ -1,3 +1,11 @@
+---
+title: 08 taylor branch parting the waters
+corpus_id: main
+corpus_path: main/07_biographies_and_memoirs/08_taylor_branch_parting_the_waters.md
+document_type: document
+last_reviewed: 2026-11-30
+parting_the_waters: AMERICA IN THE KING YEARS 1954-1963
+---
 ================================================================================
 PARTING THE WATERS: AMERICA IN THE KING YEARS 1954-1963
 The First Volume of Taylor Branch's Landmark Tragedy of the Civil Rights

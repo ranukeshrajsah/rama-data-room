@@ -1,3 +1,10 @@
+---
+title: "26 — Risk Aggregation and Portfolio Risk Decomposition"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/26_Risk_Aggregation_Decomposition.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 26 — Risk Aggregation and Portfolio Risk Decomposition
 
 ## 26.1 Risk Aggregation Methods

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 32 — STELLAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/installments/PHYS-D32-Inst-09.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D32
+department: "VII — Astrophysics and Cosmology"
+domain_number: 32
+domain_title: Stellar Physics
+version: 1.8
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "84,000"
+actual_word_count: "~7,800 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 9 (of 10 planned)"
+academic_level: Postgraduate / research monograph
+prerequisite_knowledge: "Parts 1–8 (Installments 1–8)"
+---
 # PHYSICS DOMAIN 32 — STELLAR PHYSICS
 
 ```

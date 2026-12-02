@@ -1,3 +1,11 @@
+---
+title: "Economics × Environmental Science — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_environmental_science.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Environmental and resource economics — ecosystem services, pollution, climate, natural resource management — where economic tools address ecological problems and where ecological complexity challenges economic models."
+---
 # Economics × Environmental Science — Method Transfer Notes
 
 **Scope:** Environmental and resource economics — ecosystem services, pollution, climate, natural resource management — where economic tools address ecological problems and where ecological complexity challenges economic models.

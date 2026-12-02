@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-compphil
 keywords: [progress, direction, natural selection, neutrality, individuality, fitness, species, adaptation, exaptation, development, extended evolutionary synthesis, prediction]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/20_EVOLUTIONARY_PHILOSOPHY_AND_SCIENCE/81_concepts_and_controversies_in_evolutionary_theory.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Concepts and Controversies in Evolutionary Theory

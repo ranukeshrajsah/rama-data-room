@@ -1,3 +1,14 @@
+---
+title: "PHYS-D14 ERRATA-01 — Audit Corrections (dated 2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D14-classical-optics/installments/PHYS-D14-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+type: "errata / dated correction note per `standards/STANDARDS_ADDENDUM.md` §S4"
+basis: "`audit/PHYS-D14_AUDIT.md` verdict `audited_with_flags` (2026-11-24),"
+policy_applied: NO installment prose was rewritten. Each item below records
+evidence_level_convention: "A = established theory/primary-source checkable;"
+---
 # PHYS-D14 ERRATA-01 — Audit Corrections (dated 2026-11-24)
 
 **Type:** errata / dated correction note per `standards/STANDARDS_ADDENDUM.md` §S4

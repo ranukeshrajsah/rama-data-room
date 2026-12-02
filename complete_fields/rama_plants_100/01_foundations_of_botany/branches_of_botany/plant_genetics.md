@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_genetics.md
 ---
 
 Plant genetics is the study of heredity in plants — how traits are transmitted, how genes are structured and expressed, and how genetic variation arises and is maintained. It is the bridge between cell biology (`plant_cytology.md`) and evolution (`04_plant_evolution/`): genetics provides the mechanistic basis for inheritance that natural selection acts upon. Plant genetics underpins crop breeding (see `agricultural_botany.md`), conservation genetics (`conservation_botany.md`), and the molecular revolution that transformed plant systematics (`molecular_systematics_and_modern_botany.md`).

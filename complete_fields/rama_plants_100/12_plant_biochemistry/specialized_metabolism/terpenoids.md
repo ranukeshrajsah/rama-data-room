@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/terpenoids.md
 ---
 
 **Terpenoids** (isoprenoids) are the largest and most structurally diverse class of plant secondary metabolites — tens of thousands of compounds synthesized from isoprene (C₅) units. They include essential oils (monoterpenes), carotenoids (tetraterpenes), rubber (polyisoprene), steroids, and hormones (gibberellins, brassinosteroids, strigolactones). Terpenoids serve functions in defense, attraction, and signaling.

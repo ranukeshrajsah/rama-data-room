@@ -1,3 +1,12 @@
+---
+title: "Crypto & On-Chain Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/07_CRYPTO_AND_ONCHAIN_DATA.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Cryptocurrency market data (exchange APIs, aggregators) and on-chain analytics (Glassnode, CryptoQuant, Nansen, Dune, mempool.space, Chainalysis)."
+---
 # Crypto & On-Chain Data
 
 **Status:** Deep (first pass)

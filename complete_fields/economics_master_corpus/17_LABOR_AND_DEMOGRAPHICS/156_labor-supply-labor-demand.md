@@ -5,6 +5,10 @@ department: Labor and Demographics
 status: DRAFT COMPLETE
 agent: economics-corpus-worker-labor17-18
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/17_LABOR_AND_DEMOGRAPHICS/156_labor-supply-labor-demand.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 156 — Labor Supply and Labor Demand

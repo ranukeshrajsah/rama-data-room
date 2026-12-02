@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/livestock_species/cattle_and_bovine_production.md
 ---
 
 Cattle are the most important livestock species globally, providing milk, meat, draft power, and manure. Cattle production systems range from extensive pastoralism to intensive feedlot operations. This document covers the biology, production systems, and management of cattle.

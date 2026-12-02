@@ -1,3 +1,11 @@
+---
+title: "06 — Stochastic and Robust Optimization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/06_STOCHASTIC_ROBUST_OPTIMIZATION.md
+document_type: document
+last_reviewed: 2026-11-30
+practical_implications: "the required $N$ depends on the noise-to-signal ratio. For portfolio optimization, $N \\sim 10^3$–$10^5$ scenarios are typical; for exotic option pricing calibration, $N \\sim 10^4$–$10^6$. Variance reduction (file 07) reduces the required $N$ by orders of magnitude."
+---
 # 06 — Stochastic and Robust Optimization
 
 ## 6.1 Stochastic optimization: problem formulation

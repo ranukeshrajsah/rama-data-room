@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/mountain_range_ecology_and_altitudinal_zonation.md
 ---
 
 Mountain ecosystems—environments at high elevations—are characterized by steep environmental gradients that create a series of distinct ecological zones along altitudinal gradients. Mountains support diverse communities of plants and animals that are adapted to the harsh conditions of high altitude. This document describes mountain ecology, altitudinal zonation, and the conservation challenges mountain ecosystems face.

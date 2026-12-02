@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-200
 keywords: [intergenerational-relationships, kinship, caregiving, family-systems, cohesion]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/33_RELATIONSHIPS_FAMILY/CH200_INTERGENERATIONAL_KINSHIP_DYNAMICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Intergenerational and Kinship Dynamics

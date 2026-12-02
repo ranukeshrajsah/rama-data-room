@@ -1,3 +1,13 @@
+---
+title: "PHYS-D08 FLUID MECHANICS & HYDRODYNAMICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/audit/PHYS-D08_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Auditor:** independent audit pass per `standards/AUDIT_PROMPT.md` (all 20 investigation items)"
+scope: "`installments/PHYS-D08-Inst-01.md` … `Inst-09.md` (9 files, 4,256 lines, `wc -w` = 73,685 confirmed), `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md` (119 entries), `00_metadata.json`, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md`, `standards/STANDARDS_ADDENDUM.md`."
+method: "full read of all installments; worked-example arithmetic re-derived with unit checks; every cited `[D08-Bnn]` key extracted and cross-checked against `plan/BIBLIOGRAPHY.md`; TOC §-by-§ coverage checked against headers and metadata."
+---
 # PHYS-D08 FLUID MECHANICS & HYDRODYNAMICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Date:** 2026-11-24 · **Auditor:** independent audit pass per `standards/AUDIT_PROMPT.md` (all 20 investigation items)

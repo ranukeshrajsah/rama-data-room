@@ -16,6 +16,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-07", "st-12-14", "st-12-02", "st-12-01"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/10_code_coverage.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Code Coverage

@@ -1,3 +1,14 @@
+---
+title: "PHYS-D48 — INDEPENDENT RE-AUDIT (Post-Errata)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/audit/PHYS-D48_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+domain: "Dark Matter and Dark Energy Physics (PHYS-D48, Department X)"
+re_audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md`"
+scope: "All files under `treatises/PHYS-D48-dark-sector/` — Inst-01…Inst-10"
+prior_audit: "`audit/PHYS-D48_AUDIT.md` — verdict `audited_with_flags`"
+---
 # PHYS-D48 — INDEPENDENT RE-AUDIT (Post-Errata)
 
 **Domain:** Dark Matter and Dark Energy Physics (PHYS-D48, Department X)

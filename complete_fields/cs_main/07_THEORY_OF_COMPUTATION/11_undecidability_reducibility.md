@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Turing (1936)", "Sipser", "Rogers, Theory of Recursive Functions and Effective Computability"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/11_undecidability_reducibility.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Undecidability, Reducibility, and Rice's Theorem

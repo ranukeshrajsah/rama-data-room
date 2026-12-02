@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/mineral_nutrition/calcium_magnesium_sulfur.md
 ---
 
 **Calcium (Ca)**, **magnesium (Mg)**, and **sulfur (S)** are macronutrients with distinct physiological roles: Ca is primarily structural and signaling, Mg is central to chlorophyll and energy metabolism, and S is a constituent of amino acids and coenzymes. Each is acquired through specific root transport systems, transported predominantly in the xylem (Ca) or both xylem and phloem (Mg, S), and shows characteristic deficiency patterns that differ by nutrient mobility.

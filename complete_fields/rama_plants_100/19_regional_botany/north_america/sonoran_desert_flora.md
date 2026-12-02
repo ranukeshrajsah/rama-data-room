@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/sonoran_desert_flora.md
 ---
 
 **The Sonoran Desert flora** comprises the vascular plants of the **Sonoran Desert** — the hottest and most biologically diverse desert in North America, covering ~311,000 km² in southwestern Arizona (USA), northwestern Mexico (Sonora and Baja California), and parts of southeastern California. It is characterized by an exceptionally diverse flora of roughly **2,000–2,500 native vascular plant species** (with many more in the adjacent Sky Islands), high endemism (especially in the Baja California and Arizona Upland subdivisions), and a flora shaped by its extreme heat, bimodal rainfall, and complex topography — see *great_basin_and_mojave_deserts.md* for the colder Mojave and Great Basin deserts and *california_flora.md* for the broader California context.

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gena
 keywords: [Mendelian inheritance, recombination, linkage disequilibrium, quantitative genetics, epistasis, heritability, genomic imprinting]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/03_GENETIC_FOUNDATIONS/06_recombination_and_genetic_inheritance.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Recombination and Genetic Inheritance

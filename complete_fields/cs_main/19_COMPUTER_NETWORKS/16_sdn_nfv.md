@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Open Networking Foundation, 'Software-Defined Networking: The New Norm', 2012", "McKeown et al., 'OpenFlow: Enabling Innovation in Campus Networks', SIGCOMM CCR 2008", 'P4 Language Consortium specifications', "ETSI NFV ISG, 'Network Functions Virtualisation', 2012", "RFC 7426, SDN Terminology"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/16_sdn_nfv.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # SDN and NFV

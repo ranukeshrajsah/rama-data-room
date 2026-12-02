@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [binary fission, cell division, FtsZ, MreB, Min system, budding, sporulation, endospore, conidia, encystment, growth kinetics, Monod, cell cycle, septation, morphological differentiation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/CH048_MICROBIAL_GROWTH_DIVISION_AND_DIFFERENTIATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Growth, Cell Division, and Differentiation — From Binary Fission to Sporulation

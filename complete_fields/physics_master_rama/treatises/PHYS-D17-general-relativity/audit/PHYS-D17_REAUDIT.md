@@ -1,3 +1,11 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — REAUDIT (post-errata)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/audit/PHYS-D17_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+date: "2026-11-25 · **Basis:** `audit/PHYS-D17_AUDIT.md` findings + `installments/PHYS-D17-ERRATA-01.md`"
+---
 # PHYS-D17 GENERAL RELATIVITY — REAUDIT (post-errata)
 
 **Date:** 2026-11-25 · **Basis:** `audit/PHYS-D17_AUDIT.md` findings + `installments/PHYS-D17-ERRATA-01.md`

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Gessler et al. 2011; Pearson & Goheen 1988
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/grape_downy_mildew.md
 ---
 
 **Downy mildew** of grapevine (*Vitis vinifera*) is caused by the oomycete *Plasmopara viticola* (Berk. & M.A. Curtis) Berlese & de Toni. It is one of the most important diseases of grapevines worldwide, affecting yield, fruit quality, and vine health in every major wine- and table-grape region. See `downy_mildews.md` for general downy-mildew biology.

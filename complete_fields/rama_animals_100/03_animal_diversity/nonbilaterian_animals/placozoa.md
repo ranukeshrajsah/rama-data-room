@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/nonbilaterian_animals/placozoa.md
 ---
 
 Placozoa is the simplest and most recently recognized animal phylum. These millimetre-scale organisms have no organs, no nervous system, and no permanent body plan — they are essentially a thin sheet of cells that glides over surfaces, feeding on microorganisms. Placozoa were first described in 1883 but were long considered a curiosity; their status as a distinct animal phylum was confirmed only in the 1970s, and their phylogenetic position remains debated. Despite their simplicity, placozoans are crucial for understanding the earliest stages of animal evolution and the minimal requirements for animal life.

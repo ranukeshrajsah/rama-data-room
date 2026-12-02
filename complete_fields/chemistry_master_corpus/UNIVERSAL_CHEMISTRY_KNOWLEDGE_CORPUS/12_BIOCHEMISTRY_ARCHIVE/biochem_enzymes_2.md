@@ -1,3 +1,10 @@
+---
+title: "Biochemistry Archive — Key Enzymes (Set 2)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/12_BIOCHEMISTRY_ARCHIVE/biochem_enzymes_2.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Biochemistry Archive — Key Enzymes (Set 2)
 - Archive ID: BIOCHEM-ENZYMES-2
 - Authoring agent: F5

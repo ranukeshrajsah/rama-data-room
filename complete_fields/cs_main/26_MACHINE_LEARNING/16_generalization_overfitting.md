@@ -15,6 +15,10 @@ sources:
 evidence_class: mathematically_proven
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/26_MACHINE_LEARNING/16_generalization_overfitting.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Generalization, Overfitting, and the Bias-Variance Tradeoff

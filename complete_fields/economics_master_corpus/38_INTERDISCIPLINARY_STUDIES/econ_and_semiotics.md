@@ -1,3 +1,11 @@
+---
+title: "Economics × Semiotics — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_semiotics.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Semiotics — the study of signs, symbols, and meaning-making — and its intersections with economics: advertising as sign systems, brand value as symbolic capital, money as sign, and the economics of meaning."
+---
 # Economics × Semiotics — Method Transfer Notes
 
 **Scope:** Semiotics — the study of signs, symbols, and meaning-making — and its intersections with economics: advertising as sign systems, brand value as symbolic capital, money as sign, and the economics of meaning.

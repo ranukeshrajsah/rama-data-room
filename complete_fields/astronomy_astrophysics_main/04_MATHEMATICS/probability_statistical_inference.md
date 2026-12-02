@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [probability, statistics, Bayesian inference, maximum likelihood, chi-squared, Monte Carlo, MCMC, cosmological parameter estimation, errors]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/probability_statistical_inference.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Probability and Statistical Inference in Astronomy

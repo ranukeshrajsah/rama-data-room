@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/echinocactus.md
 ---
 
 *Echinocactus* Link & Otto is a small genus of cacti in the family Cactaceae, comprising roughly 6–10 species of large, globose to cylindrical cacti native to Mexico and the southwestern United States. The genus is best known for *Echinocactus grusonii* — the golden barrel cactus — one of the most popular ornamental cacti in the world.

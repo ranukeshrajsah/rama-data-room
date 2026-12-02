@@ -13,6 +13,10 @@ sources: ["Pharr, Jakob, Humphreys — Physically Based Rendering (3rd ed.)", "A
 evidence_class: officially_specified
 related: [cg-002, cg-004, cg-007]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/01_foundations_mathematics_pipeline.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Foundations of Computer Graphics: Mathematics, Geometry, and the Transformation Pipeline

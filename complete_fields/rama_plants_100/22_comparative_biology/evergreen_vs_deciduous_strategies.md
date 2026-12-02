@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/evergreen_vs_deciduous_strategies.md
 ---
 
 **Evergreen plants** retain leaves year-round, replacing them gradually; **deciduous plants** shed all leaves annually (or seasonally) and produce new ones. These are alternative strategies for coping with seasonal environments — evergreen plants maintain photosynthetic capacity continuously but pay higher maintenance costs; deciduous plants avoid unfavorable seasons but pay the cost of leaf production each year. The contrast is a fundamental life-history trade-off with ecological and physiological consequences.

@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-13.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 2.2
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "8,083 (this installment; cumulative 54,995 across Installments 01–13 — see completion note)"
+completion_status: "INSTALLMENTS COMPLETE + EXPANSION — AUDIT PENDING"
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: All prior installments of this treatise
+primary_subjects: "Supplementary depth for Parts 3–6: terminology, mathematical methods, equation archive, and analytical frameworks"
+related_domains: "PHYS-D02, PHYS-D03, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D31, PHYS-D49"
+mathematical_requirements: "ODEs, variational calculus, linear algebra, differential geometry at introductory level"
+experimental_requirements: None
+primary_sources: "Newton; Lagrange; Hamilton; d'Alembert; Gauss; Appell; Jourdain; Dirac; Routh; Noether; Airy; Sturm; Liouville"
+secondary_sources: "Goldstein; Landau–Lifshitz; Arnold; Whittaker; Morin; José & Saletan; Marion & Thornton; CODATA 2022"
+known_limitations: "Independent audit (PHYS-D01_AUDIT.md) not yet performed; supplementary material intentionally overlaps Installments 03–05 at the level of prerequisites"
+next_installment: "None — Installment 13 is an expansion supplement; audit (PHYS-D01_AUDIT.md) is next task"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

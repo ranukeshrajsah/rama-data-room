@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Raven et al. 2013; Graham et al. 2006 (Plant Development); Steeves & Sussex 1989
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/meristems/root_apical_meristem.md
 ---
 
 The **root apical meristem (RAM)** is the region of active cell division at the tip of every root that produces all root tissues — epidermis, cortex, endodermis, pericycle, and vascular cylinder. Unlike the shoot meristem, which is exposed to light and air, the RAM is protected by the **root cap** and operates in a dark, often resource-poor environment. The RAM is essential for water and nutrient uptake, anchorage, and symbiotic associations.

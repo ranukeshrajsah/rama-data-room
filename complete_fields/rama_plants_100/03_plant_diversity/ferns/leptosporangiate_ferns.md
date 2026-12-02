@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/leptosporangiate_ferns.md
 ---
 
 **Leptosporangiate ferns** (Polypodiopsida) are the true ferns — the largest and most diverse group of ferns, comprising roughly 11,000 species. They are characterized by **leptosporangia** — sporangia produced from a single epidermal cell — which typically develop in clusters called **sori** on the underside of leaves. Leptosporangiate ferns are found worldwide and include many familiar garden ferns, tree ferns, and aquatic ferns.

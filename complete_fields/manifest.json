@@ -146,7 +146,7 @@
    "has_generated_extras": true
   },
   {
-   "domain": "mathematics_one",
+   "domain": "medicine_master_corpus",
    "files_total": 1347,
    "markdown_files": 1265,
    "extensions": {
@@ -242,10 +242,10 @@
   },
   {
    "domain": "rama_animals_100",
-   "files_total": 1270,
-   "markdown_files": 1270,
+   "files_total": 1256,
+   "markdown_files": 1256,
    "extensions": {
-    ".md": 1270
+    ".md": 1256
    },
    "markdown_files_with_assets": 0,
    "asset_embeds": 0,
@@ -289,8 +289,8 @@
  ],
  "totals": {
   "domains": 15,
-  "files": 10921,
-  "markdown": 9727,
+  "files": 10907,
+  "markdown": 9713,
   "asset_pngs": 606,
   "asset_svgs": 54,
   "asset_embeds": 393,

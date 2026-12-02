@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/aloe.md
 ---
 
 *Aloe` L. is the aloe genus of the asphodel family Asphodelaceae, containing ~600 species of succulents native to Africa, Madagascar, and the Arabian Peninsula. Aloes are among the most popular succulent plants and include *Aloe vera`, the source of aloe vera gel.

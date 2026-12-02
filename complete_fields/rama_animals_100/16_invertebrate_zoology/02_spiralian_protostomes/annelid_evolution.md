@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 time_period: Cambrian to present
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/annelid_evolution.md
 ---
 
 Annelida is a diverse phylum of segmented worms with a fossil record extending to the early Cambrian (~530 Ma). Understanding annelid evolution requires integrating paleontology, developmental biology, and molecular phylogenetics.

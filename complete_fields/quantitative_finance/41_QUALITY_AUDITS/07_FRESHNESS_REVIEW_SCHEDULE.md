@@ -1,3 +1,11 @@
+---
+title: Freshness and Review Schedule
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/07_FRESHNESS_REVIEW_SCHEDULE.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** ensure corpus content remains current and accurate over time · **Applies to:** all divisions"
+---
 # Freshness and Review Schedule
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** ensure corpus content remains current and accurate over time · **Applies to:** all divisions

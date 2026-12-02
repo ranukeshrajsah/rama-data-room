@@ -1,3 +1,10 @@
+---
+title: "06. Asset Management: Mutual Funds, ETFs, Hedge Funds, Private Equity, and Beyond"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/06_asset_management.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. Asset Management: Mutual Funds, ETFs, Hedge Funds, Private Equity, and Beyond
 
 ## 6.1 Introduction

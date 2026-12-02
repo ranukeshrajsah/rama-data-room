@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Juniper et al. 1989; Barthlott et al. 2008; Lambers et al. 2014; Ellison & Gotelli 2001
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/carnivorous_plants/pitcher_plants.md
 ---
 
 **Pitcher plants** are carnivorous plants that capture prey in modified leaves shaped like pitchers — tubular or vase-shaped structures filled with digestive fluid. They are among the most visually striking carnivorous plants and include two major groups: tropical pitcher plants (*Nepenthes*) and North American pitcher plants (*Sarracenia*, *Darlingtonia*, *Heliamphora*).

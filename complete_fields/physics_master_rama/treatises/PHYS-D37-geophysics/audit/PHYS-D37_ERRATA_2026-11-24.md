@@ -1,3 +1,11 @@
+---
+title: "PHYS-D37 GEOPHYSICS — ERRATA (dated corrections applied during audit)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/audit/PHYS-D37_ERRATA_2026-11-24.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** `audit/PHYS-D37_AUDIT.md` findings A2–A5"
+---
 # PHYS-D37 GEOPHYSICS — ERRATA (dated corrections applied during audit)
 
 **Date:** 2026-11-24 · **Basis:** `audit/PHYS-D37_AUDIT.md` findings A2–A5

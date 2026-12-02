@@ -1,3 +1,10 @@
+---
+title: Madhava of Sangamagrama
+corpus_id: figures
+corpus_path: figures/madhava_of_sangamagrama.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Madhava of Sangamagrama
 
 Madhava of Sangamagrama (c. 1340–1425) was a mathematician and astronomer from

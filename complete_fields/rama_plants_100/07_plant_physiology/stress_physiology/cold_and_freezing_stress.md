@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/cold_and_freezing_stress.md
 ---
 
 **Cold and freezing stress** encompasses plant responses to low temperatures — both chilling stress (above freezing, typically 0–15 °C) and freezing stress (below 0 °C). Chilling damages tropical and subtropical species that lack cold acclimation; freezing damages all plants not protected by cold acclimation or antifreeze mechanisms. Cold stress affects membrane fluidity, enzyme kinetics, photosynthesis, and reproductive development — and is a major constraint on crop distribution and yield in temperate and high-latitude regions.

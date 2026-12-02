@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Horikawa et al. 2006; Jönsson 2007; Wright et al. 2008; Storey & Storey 2012; Peck 2016
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/extreme_survival_and_extremophiles.md
+document_type: document
 ---
 
 Some animals survive conditions that would kill most life — extreme desiccation, radiation, temperature, pressure, salinity, or oxygen deprivation. These "extremophiles" and extreme-survival strategists use cryptobiosis (a reversible suspension of metabolism), specialized biochemistry, and rapid life cycles. This document covers adaptations to extreme environments beyond those covered in habitat-specific documents.

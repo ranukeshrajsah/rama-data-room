@@ -1,3 +1,10 @@
+---
+title: "Division 21: International Finance and FX"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 21: International Finance and FX
 
 ## Overview

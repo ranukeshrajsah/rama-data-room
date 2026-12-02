@@ -1,3 +1,10 @@
+---
+title: "11 — Managing a Sovereign Wealth Allocation: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/11_sovereign_wealth_allocation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11 — Managing a Sovereign Wealth Allocation: End-to-End Case Study
 
 ## 11.1 Situation and Mandate

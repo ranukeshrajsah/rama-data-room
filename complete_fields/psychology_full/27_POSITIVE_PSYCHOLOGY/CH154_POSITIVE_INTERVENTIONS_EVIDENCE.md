@@ -1,13 +1,17 @@
 ---
+title: "Positive Interventions: Evidence and Controversies"
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/27_POSITIVE_PSYCHOLOGY/CH154_POSITIVE_INTERVENTIONS_EVIDENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: PSY-27-154
-title: Positive Interventions: Evidence and Controversies
 version: 0.1
 status: DRAFT
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: psych-agent-154
-keywords: [positive-interventions, positive-psychology, wellbeing-interventions, happiness-harms, intervention-efficacy, methodological-critique]
-evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+keywords: "[positive-interventions, positive-psychology, wellbeing-interventions, happiness-harms, intervention-efficacy, methodological-critique]"
+evidence_labels: "[ESTABLISHED, EMERGING, CONTESTED]"
 ---
 
 # Positive Interventions: Evidence and Controversies

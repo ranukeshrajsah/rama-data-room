@@ -1,3 +1,10 @@
+---
+title: Hubble
+corpus_id: figures
+corpus_path: figures/hubble.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          EDWIN HUBBLE
              A Comprehensive Scientific Biography

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/community_ecology/community_assembly.md
 ---
 
 **Community assembly** is the process by which species come together to form ecological communities. It involves a sequence of filters — environmental, dispersal, and biotic — that determine which species can establish and persist in a given location. Understanding assembly processes is fundamental to ecology, explaining why communities have particular compositions and predicting how communities will respond to environmental change (see `ecological_succession.md`, `plant_coexistence.md`, `species_richness_and_evenness.md`).

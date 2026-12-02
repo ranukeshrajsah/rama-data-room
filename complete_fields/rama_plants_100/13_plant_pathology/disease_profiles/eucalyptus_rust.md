@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Morin et al. 2012; Zauza et al. 2008
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/eucalyptus_rust.md
 ---
 
 **Eucalyptus rust** is caused by the basidiomycete *Austropuccinia psidii` (G. Winter) Höhn & Speg. (syn. *Puccinia psidii`). It is one of the most important diseases of eucalyptus (*Eucalyptus` spp.) and other Myrtaceae plants, causing leaf spots, defoliation, and seedling death; it is a broad-spectrum rust of Myrtaceae.

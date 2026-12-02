@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/avirulence_gene.md
 ---
 
 An **avirulence gene (Avr gene)** is a pathogen gene that produces an effector recognized by a plant resistance (R) gene — the recognition triggers effector-triggered immunity (ETI) and disease resistance. Avr genes are the targets of plant R genes.

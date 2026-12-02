@@ -1,3 +1,10 @@
+---
+title: "24 — Model Risk Quantification, Validation, and Governance Deep-Dive"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/24_Model_Risk_Quantification_Validation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 24 — Model Risk Quantification, Validation, and Governance Deep-Dive
 
 ## 24.1 Quantifying Model Risk

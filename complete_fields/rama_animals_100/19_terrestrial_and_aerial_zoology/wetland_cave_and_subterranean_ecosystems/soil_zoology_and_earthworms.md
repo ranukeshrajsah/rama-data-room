@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/soil_zoology_and_earthworms.md
 ---
 
 Soil is one of the most biodiverse habitats on Earth, supporting an extraordinary diversity of animals that range in size from microscopic protozoa to large burrowing mammals. Soil animals play critical roles in nutrient cycling, soil formation, plant growth, and ecosystem function. This document describes the diversity of soil animals, their ecological roles, the processes that sustain soil ecosystems, and the threats they face.

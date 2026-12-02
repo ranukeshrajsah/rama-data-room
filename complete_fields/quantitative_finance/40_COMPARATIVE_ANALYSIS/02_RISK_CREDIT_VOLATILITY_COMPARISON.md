@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Risk Measures, Credit Models, and Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/02_RISK_CREDIT_VOLATILITY_COMPARISON.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Systematic comparison of risk measures (VaR vs ES), credit models (structural vs reduced-form), volatility models (GARCH variants), and trading strategies."
+---
 # Comparative Analysis — Risk Measures, Credit Models, and Strategies
 
 **Status:** Deep

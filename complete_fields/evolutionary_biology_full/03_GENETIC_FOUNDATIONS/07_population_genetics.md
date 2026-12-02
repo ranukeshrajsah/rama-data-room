@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-genb
 keywords: [population genetics, allele frequency, Hardy-Weinberg equilibrium, genetic drift, gene flow, effective population size, inbreeding, coalescent theory, genetic structure]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/03_GENETIC_FOUNDATIONS/07_population_genetics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Population Genetics

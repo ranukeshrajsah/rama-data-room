@@ -1,3 +1,10 @@
+---
+title: "02 — Statistical Arbitrage and Pairs Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/02_Statistical_Arbitrage_Pairs_Trading.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02 — Statistical Arbitrage and Pairs Trading
 
 ## 2.1 The Stat-Arb Paradigm

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/primary_vs_secondary_growth.md
 ---
 
 **Primary growth** is elongation driven by apical meristems — the root apical meristem (RAM) and shoot apical meristem (SAM) — producing the primary plant body: roots, stems, leaves, flowers. **Secondary growth** is radial thickening driven by lateral meristems — the vascular cambium and cork cambium (phellogen) — producing wood (secondary xylem) and bark (secondary phloem + periderm). Primary growth makes plants longer; secondary growth makes them thicker. Both occur in seed plants, but only secondary growth produces wood, and its presence or absence is a major determinant of plant habit.

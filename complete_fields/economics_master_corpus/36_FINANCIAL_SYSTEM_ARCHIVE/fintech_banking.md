@@ -1,3 +1,11 @@
+---
+title: "Fintech & Digital Banking"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/fintech_banking.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for fintech and digital banking — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Fintech & Digital Banking
 
 **Purpose:** Sector reference for fintech and digital banking — structure, key firms, economic drivers, regulation, trends, and data sources.

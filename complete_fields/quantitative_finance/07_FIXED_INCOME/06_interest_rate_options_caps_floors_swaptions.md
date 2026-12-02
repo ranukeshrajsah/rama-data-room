@@ -1,3 +1,10 @@
+---
+title: "06. Interest-Rate Options: Caps, Floors, Swaptions, and Exotic Structures"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/06_interest_rate_options_caps_floors_swaptions.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. Interest-Rate Options: Caps, Floors, Swaptions, and Exotic Structures
 
 ## 6.1 Introduction

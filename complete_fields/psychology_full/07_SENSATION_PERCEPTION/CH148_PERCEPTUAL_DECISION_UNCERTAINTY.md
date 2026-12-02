@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-148
 keywords: [perceptual-decision-making, signal-detection, uncertainty, bayesian-models, confidence]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/07_SENSATION_PERCEPTION/CH148_PERCEPTUAL_DECISION_UNCERTAINTY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Perceptual Decision-Making Under Uncertainty

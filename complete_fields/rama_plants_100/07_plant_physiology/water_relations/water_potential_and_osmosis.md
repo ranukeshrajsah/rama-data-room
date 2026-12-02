@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/water_relations/water_potential_and_osmosis.md
 ---
 
 **Water potential** is the thermodynamic measure of the free energy of water in a system relative to pure water at the same temperature and pressure; it governs every movement of water in a plant, from soil solution into root cells, through xylem conduits, and out through stomata. Osmosis is the diffusion of water across a semipermeable membrane from a region of higher water potential to lower water potential, and it is the physical mechanism by which plant cells take up water, maintain turgor, and regulate cell volume.

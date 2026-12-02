@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-215
 keywords: [brain-networks, psychopathology, transdiagnostic, connectivity, mechanisms]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH215_BRAIN_NETWORKS_PSYCHOPATHOLOGY_TRANSDIAGNOSIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Brain Networks, Psychopathology, and Transdiagnostic Mechanisms

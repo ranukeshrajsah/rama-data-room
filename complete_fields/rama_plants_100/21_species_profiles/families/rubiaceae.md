@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/rubiaceae.md
 ---
 
 **Rubiaceae** (the coffee or madder family) is one of the largest angiosperm families, with roughly **13,500–14,000 species** in ~600–650 genera (POWO estimates). Members are predominantly woody plants — trees, shrubs, lianas, and some herbs — characterized by **opposite leaves**, **interpetiolar stipules**, and a **superior ovary**. The family is defined by its diverse **inflorescences**, often with **fused petals** and **head-like clusters**, and by the presence of **calcium oxalate crystals** (raphides) in many tissues.

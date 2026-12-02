@@ -1,3 +1,10 @@
+---
+title: "Securitized Products: ABS, MBS, CLOs, CDOs, and Covered Bonds"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/11_SECURITIZED_PRODUCTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Securitized Products: ABS, MBS, CLOs, CDOs, and Covered Bonds
 
 ## 1. Overview

@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 33 — COSMOLOGY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D33-cosmology/installments/PHYS-D33-Inst-09.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D33
+department: "VII — Astrophysics and Cosmology"
+domain_number: 33
+domain_title: Cosmology
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000"
+actual_word_count: "~13,500 (this installment; cumulative updated in 00_metadata.json)"
+completion_status: "IN PROGRESS — Installment 9 (of 10 planned)"
+academic_level: "Postgraduate / research monograph; assumes D16, D17, D31, D32, D35 at statement level"
+prerequisite_knowledge: "General relativity (FLRW metric and Friedmann equations as derived in D17), relativistic kinematics, statistical mechanics, basic galaxy/stellar astrophysics at survey level"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D31, PHYS-D32, PHYS-D34, PHYS-D35, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D48, PHYS-D49"
+mathematical_requirements: "Riemannian geometry (FLRW), tensor calculus, ODE/PDE, perturbation theory, statistical inference, special functions (spherical Bessel, hypergeometric)"
+experimental_requirements: "None assumed; observational foundations documented in Part 8"
+secondary_sources: "Dodelson–Schmidt; Weinberg Cosmology; Ryden; Kolb–Turner; Mukhanov; Liddle–Lyth; Peebles; Durrer; Kragh; Longair; Kennefick"
+known_limitations: "Installment 10 pending; Part 15 incomplete"
+next_installment: "PHYS-D33-Inst-10.md (Parts 14–15)"
+---
 # PHYSICS DOMAIN 33 — COSMOLOGY
 
 ```

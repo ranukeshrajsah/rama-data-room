@@ -10,6 +10,7 @@ geographic_scope: global — seed plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/seeds/seed_dispersal_structures.md
 ---
 
 Seeds are dispersed away from the parent plant to reduce competition and colonize new habitats. This document covers the structural adaptations that enable different seed dispersal mechanisms; fruit dispersal is covered in `fruit_dispersal_structures.md`.

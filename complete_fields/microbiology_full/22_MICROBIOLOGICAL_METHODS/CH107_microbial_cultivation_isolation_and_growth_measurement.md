@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [culture media, pure culture, streak plate, anaerobic culture, selective media, differential media, enrichment culture, chemostat, serial dilution, colony forming units, viable count, Most Probable Number, growth curves, membrane filtration]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/22_MICROBIOLOGICAL_METHODS/CH107_microbial_cultivation_isolation_and_growth_measurement.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Microbial Cultivation, Isolation, and Growth Measurement

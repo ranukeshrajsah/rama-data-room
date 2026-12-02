@@ -1,3 +1,10 @@
+---
+title: "19.13 — Numerical Kernels: Writing Fast Correct Code in C, Fortran, and Numba"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/13_numerical_kernels.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.13 — Numerical Kernels: Writing Fast Correct Code in C, Fortran, and Numba
 
 ## 1. The Layer Below Python

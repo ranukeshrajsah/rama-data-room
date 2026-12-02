@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Graham et al. 2006 (Plant Development); Coen & Vrebalovich 2007; Taiz & Zeiger 2010
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/meristems/axillary_and_flower_meristems.md
 ---
 
 Beyond the apical meristems that drive primary growth, plants maintain **axillary meristems** in leaf axils and **floral meristems** that arise from the shoot apex. These secondary meristems determine plant architecture (branching), flowering pattern, and responses to pruning or damage. Their regulation involves hormonal crosstalk and developmental timing genes.

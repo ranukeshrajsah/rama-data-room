@@ -10,6 +10,7 @@ geographic_scope: global — landscapes worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/landscape_plants/landscape_ecology.md
 ---
 
 **Landscape ecology** is the study of the spatial patterns of ecosystems and their ecological processes — how the arrangement of habitat patches, corridors, and matrix affects species distribution, population dynamics, and ecosystem function. In urban and landscape contexts, landscape ecology provides the framework for designing green infrastructure, restoring ecological connectivity, and managing biodiversity in human-dominated landscapes. It bridges ecology, planning, and design.

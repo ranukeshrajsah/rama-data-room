@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/chemical_defense.md
 ---
 
 Chemical defense is a widespread strategy among invertebrates. Venoms, toxins, and repellent secretions deter predators, protect against parasites, and mediate competition. This document surveys the major types of chemical defenses and their ecological and evolutionary significance.

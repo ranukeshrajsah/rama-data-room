@@ -1,3 +1,10 @@
+---
+title: "The Origin, Nature, and Future of Artificial Intelligence"
+corpus_id: ai_main_md
+corpus_path: ai_main.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # The Origin, Nature, and Future of Artificial Intelligence
 
 ## What Artificial Intelligence Is, How It Works, and How It Might Transform Human Civilization

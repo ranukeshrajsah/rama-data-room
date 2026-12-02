@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/diversification_and_innovations/major_evolutionary_transitions.md
 ---
 
 Evolutionary transitions — the origins of new levels of biological organization — are the great events of animal evolution. The transition from unicellular to multicellular life, from acoelomate to coelomate body plans, from aquatic to terrestrial life, and from solitary to social life each opened vast new adaptive zones and drove diversification. This document reviews the major evolutionary transitions in animal history, their mechanisms, and their consequences.

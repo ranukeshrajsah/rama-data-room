@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/aquaculture_and_welfare/animal_welfare_in_livestock_production.md
 ---
 
 Animal welfare is the physical and mental well-being of animals. In livestock production, welfare is influenced by housing, nutrition, health management, handling, transport, and slaughter. This document covers the principles of animal welfare, assessment methods, and management practices for livestock.

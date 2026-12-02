@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/amphibian_diversity.md
 ---
 
 Amphibians (class Amphibia) are tetrapod vertebrates that live part of their lives in water and part on land. With roughly 8,000 described species found worldwide — especially in tropical and subtropical regions — amphibians include frogs, salamanders, and caecilians. Amphibians are among the most threatened vertebrates, with many species facing extinction due to habitat loss, pollution, disease, and climate change. They are also important indicators of environmental health, as they are sensitive to changes in water quality and climate. This document profiles amphibian diversity, anatomy, ecology, and conservation status.

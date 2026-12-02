@@ -13,6 +13,10 @@ sources: ["Sayood, 'Introduction to Data Compression' (2012)", "Salomon & Motta,
 evidence_class: mathematically_proven
 related: [dm-002, dm-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-003_media_compression.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Media Compression: Algorithms, Standards, and Trade-offs

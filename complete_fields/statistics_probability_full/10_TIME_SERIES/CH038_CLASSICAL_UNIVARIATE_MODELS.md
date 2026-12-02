@@ -1,13 +1,17 @@
 ---
+title: "Classical Univariate Models: AR, MA, ARMA, ARIMA, and Exponential Smoothing"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/10_TIME_SERIES/CH038_CLASSICAL_UNIVARIATE_MODELS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-10-038
-title: Classical Univariate Models: AR, MA, ARMA, ARIMA, and Exponential Smoothing
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
-keywords: [AR model, MA model, ARMA, ARIMA, Box-Jenkins, forecasting, differencing, SARIMA, model identification, conditional sum of squares, maximum likelihood]
-evidence_labels: [ESTABLISHED]
+keywords: "[AR model, MA model, ARMA, ARIMA, Box-Jenkins, forecasting, differencing, SARIMA, model identification, conditional sum of squares, maximum likelihood]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Classical Univariate Models: AR, MA, ARMA, ARIMA, and Exponential Smoothing

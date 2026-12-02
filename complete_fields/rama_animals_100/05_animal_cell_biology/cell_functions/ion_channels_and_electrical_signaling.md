@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/ion_channels_and_electrical_signaling.md
 ---
 
 **Ion channels** are transmembrane proteins that form aqueous pores allowing selective passage of ions down their electrochemical gradients. They generate and propagate electrical signals — the basis of nerve impulses, muscle contraction, and cellular excitability. This document covers ion channel structure, gating mechanisms, major channel families, and how they generate cellular electrical signaling.

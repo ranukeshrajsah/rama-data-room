@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/melastomataceae.md
 ---
 
 **Melastomataceae** (the melastome family) is a large pantropical family with roughly **5,500–6,000 species** in ~170–180 genera (POWO estimates). Members are predominantly shrubs, herbs, and small trees characterized by **opposite leaves** with **prominent parallel secondary veins** (often 3–9 pairs), **stellate or dendritic trichomes**, and **4–10-merous flowers** with **poricidal or non-poricidal anthers**. The family is especially diverse in tropical and subtropical regions, with major centers of diversity in the Neotropics and Africa.

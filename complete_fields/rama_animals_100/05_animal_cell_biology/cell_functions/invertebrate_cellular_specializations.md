@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/invertebrate_cellular_specializations.md
 ---
 
 Invertebrates — animals without a vertebral column — display extraordinary cellular diversity, from syncytial tissues in insects to giant multinucleated cells in some mollusks and worms. This document covers the unique cellular specializations that enable invertebrate physiology: syncytia, polyploidy, giant cells, nurse cells, and other adaptations that support the vast diversity of invertebrate life forms.

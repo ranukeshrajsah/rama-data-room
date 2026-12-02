@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 6025
 status: completed
 evidence_notes: PREM (Dziewonski & Anderson 1981), mineral physics (Stixrude & Lithgow-Bertelloni; Hirose), seismological observations, core formation (Wade & Wood; Rubie). Equations verified. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/03_GEOPHYSICS/deep_earth/earths_interior.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Earth's Interior

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-172
 keywords: [forensic-assessment, risk-evaluation, competency, insanity, sentencing, parole, violence-risk]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH172_FORENSIC_ASSESSMENT_RISK.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Forensic Assessment and Risk Evaluation

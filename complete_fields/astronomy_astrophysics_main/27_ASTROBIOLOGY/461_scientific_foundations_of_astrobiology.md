@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [astrobiology, definition, evidence standards, habitability, biosignatures, history, interdisciplinary science]
 evidence_labels: [THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED, SPECULATIVE, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/461_scientific_foundations_of_astrobiology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Scientific Foundations of Astrobiology

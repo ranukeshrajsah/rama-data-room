@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/salicylic_acid.md
 ---
 
 **Salicylic acid (SA)** is a plant hormone involved in defense against biotrophic pathogens — it triggers systemic acquired resistance (SAR) and the hypersensitive response. It is also involved in thermogenesis, flowering, and responses to abiotic stress.

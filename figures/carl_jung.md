@@ -1,3 +1,10 @@
+---
+title: Carl jung
+corpus_id: figures
+corpus_path: figures/carl_jung.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         CARL JUNG
              A Comprehensive Biography

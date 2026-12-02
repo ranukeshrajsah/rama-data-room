@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.7
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~20,000 cumulative (this installment ~5,200; wc -w verified)"
+completion_status: IN PROGRESS
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: "Parts 1–7 of this treatise"
+primary_subjects: "Experimental foundations and measurement of classical mechanics (Part A)"
+related_domains: "PHYS-D04, PHYS-D17, PHYS-D35, PHYS-D41, PHYS-D44"
+mathematical_requirements: "Uncertainty propagation, statistics, ODEs, celestial mechanics"
+experimental_requirements: Laboratory and astronomical measurement methods
+primary_sources: "Galileo Discorsi (1638); Newton Principia (1687); Cavendish 1798; Eötvös 1922; Touboul et al. MICROSCOPE 2017/2019; Williams et al. LLR; CODATA 2018"
+secondary_sources: "Standard metrology references (D04); GR test reviews (D17); precision-measurement texts"
+known_limitations: "Parts 9–15 pending"
+next_installment: "PHYS-D01-Inst-09.md (Part 9 Applications)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

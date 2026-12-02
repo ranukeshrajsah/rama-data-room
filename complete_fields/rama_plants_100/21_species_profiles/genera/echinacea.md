@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/echinacea.md
 ---
 
 *Echinacea* Moench is a genus of flowering plants in the family Asteraceae, comprising roughly 10 species of herbaceous perennials native to North America. The genus is best known for its large, showy flowers and its importance as a medicinal plant and ornamental.

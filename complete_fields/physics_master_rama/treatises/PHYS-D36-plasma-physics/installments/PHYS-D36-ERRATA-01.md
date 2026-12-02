@@ -1,3 +1,15 @@
+---
+title: "PHYS-D36 PLASMA PHYSICS — ERRATA-01"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/installments/PHYS-D36-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Issued by:** post-audit correction pass per `standards/STANDARDS_ADDENDUM.md` S4 (\"corrections applied as new installments or errata files; never silent edits\")"
+authority: "`audit/PHYS-D36_AUDIT.md` (verdict `audited_with_flags`; ERRATA-1..5 in §F; findings A-1–A-14)"
+scope: "Installments 01–10 (all prose preserved; this document is the authoritative correction record)"
+evidence_levels: "Level A = verified against primary/standard reference or independent re-derivation; Level B = verified against treatise-internal consistency + standard formula; flagged items noted explicitly."
+rule: "the installment prose is NOT modified. Where this errata and installment text conflict, this document governs. All numerical corrections below were re-derived independently during this pass; discrepancies vs. audit-quoted intermediates are flagged."
+---
 # PHYS-D36 PLASMA PHYSICS — ERRATA-01
 
 **Date:** 2026-11-24 · **Issued by:** post-audit correction pass per `standards/STANDARDS_ADDENDUM.md` S4 ("corrections applied as new installments or errata files; never silent edits")

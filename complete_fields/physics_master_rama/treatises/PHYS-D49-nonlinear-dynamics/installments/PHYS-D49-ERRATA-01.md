@@ -1,3 +1,18 @@
+---
+title: "PHYSICS DOMAIN 49 — NONLINEAR DYNAMICS AND CHAOS THEORY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D49-nonlinear-dynamics/installments/PHYS-D49-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D49
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 49
+version: "1.1 (errata series, ERRATA-01)"
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+protocol: "standards/STANDARDS_ADDENDUM.md S4 — corrections are"
+---
 # PHYSICS DOMAIN 49 — NONLINEAR DYNAMICS AND CHAOS THEORY
 
 ```

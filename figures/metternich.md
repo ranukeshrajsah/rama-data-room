@@ -1,3 +1,10 @@
+---
+title: Klemens von Metternich
+corpus_id: figures
+corpus_path: figures/metternich.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Klemens von Metternich
 
 Klemens von Metternich (1773–1859) was an Austrian statesman who served as Foreign Minister and later Chancellor of the Austrian Empire from 1809 to 1848. He was the principal architect of the conservative order that dominated European politics after the Napoleonic Wars, and his system of alliances and diplomacy shaped the continent for nearly four decades.

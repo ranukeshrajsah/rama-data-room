@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/climate_change_impacts_on_plants.md
 ---
 
 **Climate change** is an emerging and accelerating threat to plant biodiversity, acting through shifting temperature and precipitation regimes, altered phenology, increased extremes, and range displacement. Unlike historical climate variability, contemporary change is occurring at rates faster than many plant species can adapt or migrate, and it interacts with other threats to compound decline.

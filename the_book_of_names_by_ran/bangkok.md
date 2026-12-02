@@ -1315,6 +1315,10 @@ source_note: >
   independent records. Population and economic figures are
   approximate and should be refreshed from official statistics on
   revision.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/bangkok.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Bangkok
 

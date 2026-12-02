@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/xylem.md
 ---
 
 **Xylem** is the vascular tissue responsible for water and mineral transport from roots to shoots. It consists of dead, lignified cells (tracheids and vessel elements) that form continuous tubes for bulk water flow, driven by transpiration pull (cohesion-tension). Xylem also provides mechanical support.

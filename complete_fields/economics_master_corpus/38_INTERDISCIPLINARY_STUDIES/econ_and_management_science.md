@@ -1,3 +1,11 @@
+---
+title: "Economics × Management Science — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_management_science.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Organizational economics, management science, and the economics of the firm — where organizational theory, management practice, and economic analysis intersect."
+---
 # Economics × Management Science — Method Transfer Notes
 
 **Scope:** Organizational economics, management science, and the economics of the firm — where organizational theory, management practice, and economic analysis intersect.

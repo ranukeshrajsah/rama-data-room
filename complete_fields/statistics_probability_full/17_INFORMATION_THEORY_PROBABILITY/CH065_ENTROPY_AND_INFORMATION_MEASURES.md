@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p16-18-v2
 keywords: [Shannon entropy, conditional entropy, mutual information, KL divergence, cross-entropy, Rényi entropy, Tsallis entropy, differential entropy, Fisher information, entropy estimation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/17_INFORMATION_THEORY_PROBABILITY/CH065_ENTROPY_AND_INFORMATION_MEASURES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Entropy and Information Measures — Shannon Entropy, Conditional Entropy, Mutual Information, Rényi Entropy, and Fisher Information
 

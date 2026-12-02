@@ -1,3 +1,10 @@
+---
+title: "PHYS-D45 REAUDIT — post-errata verification (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/audit/PHYS-D45_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-30
+---
 # PHYS-D45 REAUDIT — post-errata verification (2026-11-24)
 
 Re-examination of audit/PHYS-D45_AUDIT.md findings after audit/PHYS-D45_ERRATA_2026-11-24.md.

@@ -10,6 +10,7 @@ geographic_scope: global — freshwater and marine habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lambers et al. 2014; Evert & Bar 2022; Sculthorpe 1967
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/aquatic_plants/aquatic_plant_adaptations.md
 ---
 
 Aquatic plants (**hydrophytes**) face a fundamentally different set of physical constraints than terrestrial plants: light attenuates rapidly with depth, CO2 and oxygen availability are limited and spatially heterogeneous, water provides mechanical support but also drag, and gas exchange occurs at both submerged and aerial surfaces. Adaptations span the full spectrum of plant body plans.

@@ -12,6 +12,7 @@ confidence: high
 geographic_scope: global — conserved mitochondrial biology across animals
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/mitochondria_and_bioenergetics.md
 ---
 
 Mitochondria are the cell's power stations and signaling hubs: double-membrane-bound organelles that generate most of the ATP used by animal cells through oxidative phosphorylation, buffer cytosolic calcium, regulate programmed cell death, and — through their own DNA — retain echoes of an ancient bacterial endosymbiosis. In animals, whose cells depend almost entirely on aerobic metabolism, mitochondrial function is inseparable from organismal physiology: it scales with metabolic rate, adapts to temperature and oxygen availability, and fails in ways that underlie aging, neurodegeneration, and metabolic disease.

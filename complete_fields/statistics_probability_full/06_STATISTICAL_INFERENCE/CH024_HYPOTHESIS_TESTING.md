@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [hypothesis testing, Neyman-Pearson lemma, likelihood ratio test, Wald test, score test, p-value, Type I error, power, multiple testing, FDR]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/06_STATISTICAL_INFERENCE/CH024_HYPOTHESIS_TESTING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Hypothesis Testing
 

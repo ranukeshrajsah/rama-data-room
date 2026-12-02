@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/nervilia.md
 ---
 
 *Nervilia* Comm. ex Gaudich. is a genus of orchids in the family Orchidaceae, containing roughly 60–80 species distributed worldwide. Nervilia orchids are small, terrestrial orchids that are prized for their elegant, fringed flowers.

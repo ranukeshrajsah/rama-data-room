@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/lipid_and_fatty_acid_metabolism.md
 ---
 
 **Lipid metabolism** encompasses the synthesis, modification, and degradation of lipids — including fatty acids, membrane lipids, storage lipids (triacylglycerols), and specialized lipids (cutin, suberin, waxes). Plants have unique lipid metabolic pathways: fatty acid synthesis occurs in plastids (not cytosol), membrane lipids are synthesized in the ER, and storage lipids accumulate in oil bodies. Lipids are essential for membrane structure, energy storage, signaling, and protection against desiccation.

@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/rotifera_in_depth.md
 ---
 
 This document expands on the rotifer overview in `rotifera.md`, focusing on anatomical detail, reproductive strategies, and the molecular basis of desiccation tolerance.

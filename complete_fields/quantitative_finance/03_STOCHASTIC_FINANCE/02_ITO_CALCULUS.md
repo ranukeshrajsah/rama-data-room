@@ -1,3 +1,10 @@
+---
+title: "Itô Calculus in Quantitative Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/02_ITO_CALCULUS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Itô Calculus in Quantitative Finance
 
 ## Definition

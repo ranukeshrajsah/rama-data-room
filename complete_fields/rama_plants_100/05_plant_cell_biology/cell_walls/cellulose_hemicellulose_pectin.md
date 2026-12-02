@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_walls/cellulose_hemicellulose_pectin.md
 ---
 
 Three polysaccharide families — **cellulose**, **hemicellulose**, and **pectin** — constitute the bulk of the plant cell wall. They differ in structure, synthesis site, and mechanical role: cellulose forms crystalline load-bearing microfibrils, hemicellulose cross-links them into a network, and pectin fills the matrix as a hydrated gel. Understanding their chemistry is essential for understanding wall mechanics, digestibility, and industrial uses (paper, biofuels, food).

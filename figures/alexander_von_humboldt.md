@@ -1,3 +1,10 @@
+---
+title: Alexander von humboldt
+corpus_id: figures
+corpus_path: figures/alexander_von_humboldt.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    ALEXANDER VON HUMBOLDT
      A Comprehensive Scientific Biography

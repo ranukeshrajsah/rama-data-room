@@ -14,6 +14,10 @@ abstract: "Graph theory fundamentals: definitions, graph representations, traver
 keywords: [graph theory, graphs, BFS, DFS, shortest path, connectivity, Euler path, Hamiltonian path, graph coloring]
 sources: [Bondy & Murty "Graph Theory", Diestel "Graph Theory", Cormen "Introduction to Algorithms"]
 related: [dm-trees, dm-relations-functions, eq-handshake-lemma]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/06_graph_theory.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Graph Theory: Fundamentals and Algorithms

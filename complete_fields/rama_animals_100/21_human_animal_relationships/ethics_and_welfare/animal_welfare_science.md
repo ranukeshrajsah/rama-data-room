@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/ethics_and_welfare/animal_welfare_science.md
 ---
 
 Animal welfare science is the study of animal welfare—the physical and mental well-being of animals. It combines biology, behaviour, physiology, and ethics to understand and improve animal welfare. This document covers the principles, methods, and applications of animal welfare science.

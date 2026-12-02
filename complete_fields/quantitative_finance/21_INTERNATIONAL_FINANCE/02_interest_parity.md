@@ -1,3 +1,10 @@
+---
+title: "21.02 — Uncovered and Covered Interest Parity: Theory, Evidence, and Applications"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/02_interest_parity.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.02 — Uncovered and Covered Interest Parity: Theory, Evidence, and Applications
 
 ## 1. Interest Parity as the Foundation of FX Pricing

@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/caudates_and_gymnophiona.md
 ---
 
 Caudates (order Caudata) are amphibians with a long body, tail, and four limbs, including salamanders and newts. Gymnophiona (order Gymnophiona) are limbless, snake-like amphibians known as caecilians. Together they represent the two non-anuran amphibian orders and are critical for understanding amphibian evolution and diversity.

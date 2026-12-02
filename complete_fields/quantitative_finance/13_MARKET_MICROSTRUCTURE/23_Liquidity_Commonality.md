@@ -1,3 +1,10 @@
+---
+title: 22. Liquidity Commonality and Systemic Liquidity Risk
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/23_Liquidity_Commonality.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22. Liquidity Commonality and Systemic Liquidity Risk
 
 ## 22.1 The Liquidity Commonality Phenomenon

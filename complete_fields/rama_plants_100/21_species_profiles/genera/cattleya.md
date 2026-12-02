@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cattleya.md
 ---
 
 *Cattleya* Lindl. is a genus of orchids in the family Orchidaceae, containing roughly 50–60 species distributed in the Americas. Cattleya orchids are among the most popular of all orchid genera and are prized for their showy, long-lasting flowers.

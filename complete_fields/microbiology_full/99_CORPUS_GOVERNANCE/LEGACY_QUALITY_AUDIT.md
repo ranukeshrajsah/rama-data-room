@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-148
 keywords: [quality assurance, evidence classification, scientific consensus, replicated findings, audit methodology, taxonomic audit, citation verification, knowledge graph, machine readability, corpus integrity]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/99_CORPUS_GOVERNANCE/LEGACY_QUALITY_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
 ---
 
 # Quality Assurance and Completeness Audits

@@ -1,3 +1,10 @@
+---
+title: Ibn al haytham
+corpus_id: figures
+corpus_path: figures/ibn_al_haytham.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    IBN AL-HAYTHAM
       A Comprehensive Scientific Biography

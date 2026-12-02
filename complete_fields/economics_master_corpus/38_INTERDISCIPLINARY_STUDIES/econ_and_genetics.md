@@ -1,3 +1,11 @@
+---
+title: "Economics × Genetics — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_genetics.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Genomics and genetics' contributions to economics — Mendelian randomization, polygenic scores, genetic correlations, and nature-nurture decomposition — and the severe limits on interpreting genetic findings economically."
+---
 # Economics × Genetics — Method Transfer Notes
 
 **Scope:** Genomics and genetics' contributions to economics — Mendelian randomization, polygenic scores, genetic correlations, and nature-nurture decomposition — and the severe limits on interpreting genetic findings economically.

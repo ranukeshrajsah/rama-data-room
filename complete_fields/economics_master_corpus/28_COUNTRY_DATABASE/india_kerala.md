@@ -1,6 +1,10 @@
 ---
+title: "India — Kerala: Regional Economic Dossier"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/28_COUNTRY_DATABASE/india_kerala.md
+document_type: document
+last_reviewed: 2026-11-24
 domain_id: COUNTRY_REGION
-title: India — Kerala: Regional Economic Dossier
 status: DRAFT COMPLETE
 agent: regional-economics-agent
 date: 2026-11-24

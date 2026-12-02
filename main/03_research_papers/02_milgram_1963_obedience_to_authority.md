@@ -1,3 +1,11 @@
+---
+title: 02 milgram 1963 obedience to authority
+corpus_id: main
+corpus_path: main/03_research_papers/02_milgram_1963_obedience_to_authority.md
+document_type: document
+last_reviewed: 2026-11-30
+obedience_to_authority: AN EXPERIMENTAL VIEW
+---
 ================================================================================
 OBEDIENCE TO AUTHORITY: AN EXPERIMENTAL VIEW
 A Comprehensive Treatise on Stanley Milgram's Landmark Study of Obedience

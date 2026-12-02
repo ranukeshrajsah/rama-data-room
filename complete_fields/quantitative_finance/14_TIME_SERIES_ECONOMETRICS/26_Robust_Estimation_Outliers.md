@@ -1,3 +1,11 @@
+---
+title: 26. Robust Estimation and Outlier Handling in Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/26_Robust_Estimation_Outliers.md
+document_type: document
+last_reviewed: 2026-11-30
+huber_loss: "$\\rho(u) = u^2/2$ for $|u| \\le c$, $c|u| - c^2/2$ for $|u| > c$ — balances efficiency and robustness."
+---
 # 26. Robust Estimation and Outlier Handling in Financial Time Series
 
 ## 26.1 Why Robustness Matters

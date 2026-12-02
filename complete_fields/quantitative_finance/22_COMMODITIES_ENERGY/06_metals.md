@@ -1,3 +1,10 @@
+---
+title: "22.06 — Metals Markets: Gold, Silver, and Industrial Metals"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/06_metals.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.06 — Metals Markets: Gold, Silver, and Industrial Metals
 
 ## 1. The Metals Complex

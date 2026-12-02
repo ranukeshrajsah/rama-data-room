@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/bambusa.md
 ---
 
 *Bambusa* Schoutb. is a genus of bamboos in the grass family Poaceae, comprising roughly 100–150 species of woody, clumping bamboos native to tropical and subtropical Asia and Africa. The genus is best known for its large, woody culms and its importance in construction, handicrafts, and as a food source.

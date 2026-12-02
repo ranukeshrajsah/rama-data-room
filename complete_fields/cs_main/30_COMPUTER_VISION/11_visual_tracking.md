@@ -14,6 +14,10 @@ sources: [Henriques et al. 2015 KCF, Bertinetto et al. 2016 SiamFC, Kristan et a
 evidence_class: widely_accepted_practice
 related: [cv-06, cv-10, cv-14]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/11_visual_tracking.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Visual Tracking: From Correlation Filters to Transformer Trackers

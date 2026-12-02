@@ -1,3 +1,12 @@
+---
+title: "ESG, Private Markets & Real Estate Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/10_ESG_PRIVATE_MARKETS_REAL_ESTATE_DATA.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Three specialized data categories: ESG ratings and controversy data, private-market benchmarks and fund data, and real-estate indices/transaction data."
+---
 # ESG, Private Markets & Real Estate Data
 
 **Status:** Deep (first pass)

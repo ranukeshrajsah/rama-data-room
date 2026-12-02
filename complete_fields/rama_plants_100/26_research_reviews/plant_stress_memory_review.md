@@ -11,6 +11,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_stress_memory_review.md
 ---
 
 Plants do not have nervous systems, yet they exhibit behaviors that resemble memory: exposure to one stress can alter responses to subsequent stresses, sometimes for days, weeks, or even generations. This review synthesizes current understanding of **plant stress memory** — the phenomenon whereby prior stress exposure modifies subsequent responses — and the related mechanisms of **priming** (enhanced readiness for future stress) and **acclimation** (physiological adjustment to stress). The field sits at the intersection of physiology, epigenetics, and ecology, and the evidence is still emerging.

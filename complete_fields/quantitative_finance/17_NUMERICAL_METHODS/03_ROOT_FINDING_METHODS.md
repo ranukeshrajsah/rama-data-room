@@ -1,3 +1,11 @@
+---
+title: "03 — Root-Finding: Scalar and Multivariate Methods"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/03_ROOT_FINDING_METHODS.md
+document_type: document
+last_reviewed: 2026-11-30
+convergence_order_p: "$|e_{k+1}| \\le C|e_k|^p$. Linear ($p=1$): bisection, fixed-point; superlinear ($p \\to \\varphi \\approx 1.618$): secant, Brent variants; quadratic ($p=2$): Newton."
+---
 # 03 — Root-Finding: Scalar and Multivariate Methods
 
 ## 3.1 Problem formulation and taxonomy

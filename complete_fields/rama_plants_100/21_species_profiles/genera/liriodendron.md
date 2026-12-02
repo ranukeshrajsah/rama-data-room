@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/liriodendron.md
 ---
 
 *Liriodendron* Pers. is the tulip tree genus of the magnolia family Magnoliaceae, containing two species of large deciduous trees native to eastern North America and eastern Asia. Tulip trees are famous for their distinctive leaves and large, tulip-like flowers.

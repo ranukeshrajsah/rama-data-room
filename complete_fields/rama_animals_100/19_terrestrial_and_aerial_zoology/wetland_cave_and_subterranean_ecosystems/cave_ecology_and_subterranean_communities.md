@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/cave_ecology_and_subterranean_communities.md
 ---
 
 Caves and other subterranean habitats—lava tubes, caves, fissures, and the deeper subterranean environment—support animal communities that are among the most unusual and specialized on Earth. These habitats are characterized by total darkness, stable temperatures, high humidity, limited food supply, and isolation from the surface. Animals that live in caves have evolved remarkable adaptations to these conditions, including loss of eyes and pigmentation, enhanced sensory systems, elongated appendages, and reduced metabolic rates. This document describes the structure and ecology of cave ecosystems, the adaptations of cave-dwelling animals, and the conservation of these fragile habitats.

@@ -1,3 +1,10 @@
+---
+title: Sargon of akkad
+corpus_id: figures
+corpus_path: figures/sargon_of_akkad.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     SARGON OF AKKAD, c. 2334–2279 BCE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

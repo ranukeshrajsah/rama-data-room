@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/09_development_and_reproduction/gametes_fertilization_reproductive_strategies/reproductive_life_histories_and_aging.md
 ---
 
 # Reproductive Life Histories, Senescence, and Aging in Animals

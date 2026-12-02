@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/gnetum.md
 ---
 
 *Gnetum* L. is a genus of gymnosperms in the family Gnetaceae, containing roughly 30–40 species distributed worldwide. Gnetums are unusual gymnosperms that resemble angiosperms, with broad, net-veined leaves and vessels in their wood — features that have made them a focus of plant evolution studies.

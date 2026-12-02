@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: integumentary, digestive, nervous
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/arachnid_venom_silk.md
 ---
 
 Arachnid venom and silk are two of the most chemically and mechanically sophisticated secretions in the animal kingdom. Venom is used for prey capture and defense; silk is used for prey capture, shelter, reproduction, and dispersal. Understanding these secretions is essential for arachnid biology, medicine, and biomimetics.

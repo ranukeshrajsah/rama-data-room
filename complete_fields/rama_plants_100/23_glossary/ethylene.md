@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/ethylene.md
 ---
 
 **Ethylene** is a gaseous plant hormone that promotes fruit ripening, leaf senescence, and abscission. It is unique among plant hormones — it is a gas that diffuses through air spaces. Ethylene is produced in all plant tissues, especially in ripening fruits and senescing leaves.

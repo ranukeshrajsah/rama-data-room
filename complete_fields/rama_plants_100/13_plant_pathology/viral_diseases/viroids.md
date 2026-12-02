@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Flores et al. 2014; Ding & Itaya 2007; Diener 1989
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/viral_diseases/viroids.md
 ---
 
 **Viroids** are the smallest known infectious agents: circular, single-stranded RNA molecules that lack a protein capsid. They infect plants and cause a wide range of diseases, including stunting, leaf curling, fruit deformities, and yield loss. Viroids are not viruses — they are simpler, consisting only of RNA — but they share some features with viruses.

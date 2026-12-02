@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/cycliophora.md
 ---
 
 Cycliophorans are microscopic, unsegmented, pseudocoelomate animals, typically 100–300 µm long, that live on the mouthparts of lobsters and other crustaceans. They are among the smallest and most recently discovered animal phyla (described in 1995) and are known for their complex life cycle with multiple larval stages.

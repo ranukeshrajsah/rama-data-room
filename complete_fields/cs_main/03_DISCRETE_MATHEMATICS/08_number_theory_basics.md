@@ -14,6 +14,10 @@ abstract: "Elementary number theory relevant to computing: divisibility, GCD/LCM
 keywords: [number theory, divisibility, GCD, LCM, primes, modular arithmetic, Fermat, Euler, cryptography]
 sources: [Rosen "Elementary Number Theory", Hardy & Wright "An Introduction to the Theory of Numbers", Koblitz "A Course in Number Theory and Cryptography"]
 related: [dm-modular-arithmetic, mf-cryptography, dm-combinatorics-counting]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/08_number_theory_basics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Number Theory: Fundamentals for Computing

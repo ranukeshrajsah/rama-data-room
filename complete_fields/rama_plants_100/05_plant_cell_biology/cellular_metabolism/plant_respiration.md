@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/plant_respiration.md
 ---
 
 **Respiration** is the process by which plants oxidize organic compounds to release energy as ATP — the complementary process to photosynthesis. While photosynthesis fixes carbon using light energy, respiration releases energy stored in carbohydrates to power cellular processes. Plant respiration occurs in mitochondria and involves glycolysis, the TCA cycle, and oxidative phosphorylation; it is also intimately linked to photorespiration, nitrogen metabolism, and stress responses.

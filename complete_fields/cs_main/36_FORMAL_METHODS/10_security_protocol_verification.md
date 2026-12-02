@@ -13,6 +13,10 @@ sources: ["Dolev & Yao 1983", "Burrows-Abadi-Needham logic", "Meier et al. — T
 evidence_class: mathematically_proven
 related: [fm-009, fm-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/10_security_protocol_verification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Formal Methods for Security

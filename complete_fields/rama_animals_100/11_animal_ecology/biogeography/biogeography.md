@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lomolino et al. 2016; Brown & Lomolino 2008; Briggs 1987; Mayr 1963
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biogeography/biogeography.md
 ---
 
 Biogeography is the study of the distribution of species and ecosystems across Earth. It integrates ecology, evolution, geology, and climate to explain why animals occur where they do, why some regions have more species than others, and how distributions have changed through time. This document covers the core principles, patterns, and processes of animal biogeography.

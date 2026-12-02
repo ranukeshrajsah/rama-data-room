@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/lobe_finned_fishes/coelacanths.md
 ---
 
 Coelacanths (order Coelacanthiformes) are lobe-finned fishes (Sarcopterygii) once thought to be extinct for 65 million years until a living specimen was discovered in 1938 off the coast of South Africa. They are among the most iconic "living fossils" and are critical for understanding the evolution of tetrapods and the transition from water to land.

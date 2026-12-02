@@ -13,6 +13,10 @@ sources: ["NIST SP 800-63B digital identity", "OAuth 2.0 RFC 6749", "OpenID Conn
 evidence_class: officially_specified
 related: [cs-001, cs-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/03_authentication_authorization.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Authentication, Authorization, and Access Control

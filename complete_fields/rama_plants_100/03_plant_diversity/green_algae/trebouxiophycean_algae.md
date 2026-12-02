@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/trebouxiophycean_algae.md
 ---
 
 **Trebouxiophycean green algae** (class Trebouxiophyceae) are a diverse class of primarily terrestrial and subaerial green algae, including the famous lichen photobiont *Trebouxia*, the soil alga *Chlorella* (though *Chlorella* is now placed in Trebouxiophyceae), and many other unicellular and colonial forms. They are characterized by a lack of flagellated stages in most species, a single chloroplast without pyrenoids, and a wide range of habitats from soil and bark to freshwater and marine environments. Trebouxiophyceans are ecologically important as lichen photobionts, soil algae, and in some cases as models for biotechnology. This document describes the classification, morphology, reproduction, and ecology of trebouxiophycean algae; see `chlorophyte_overview.md`, `chlorophycean_algae.md`, `ulvophycean_algae.md`, and `green_algal_ecology.md`.

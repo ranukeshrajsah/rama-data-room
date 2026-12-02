@@ -1,3 +1,11 @@
+---
+title: "Economics × Military Studies — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_military_studies.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "The economics of defense and military power — defense economics, arms races, military spending, conscription, veterans' outcomes, and the strategic interaction between economics and security."
+---
 # Economics × Military Studies — Method Transfer Notes
 
 **Scope:** The economics of defense and military power — defense economics, arms races, military spending, conscription, veterans' outcomes, and the strategic interaction between economics and security.

@@ -1,3 +1,11 @@
+---
+title: Open Gaps Register
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/42_PROGRESS_REGISTRY/OPEN_GAPS_REGISTER.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Severity-ranked register of all known gaps; reconciles with `00_MASTER_INDEX/GAP_ANALYSIS_FILL_LIST.md` (which owns the fill sequencing)."
+---
 # Open Gaps Register
 
 **RQFI — Progress Registry**

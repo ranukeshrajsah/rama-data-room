@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 23 — NUCLEAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/installments/PHYS-D23-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D23
+department: "V — Quantum and Fundamental Physics"
+domain_number: 23
+domain_title: Nuclear Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "(updated in continuity record at end of file)"
+completion_status: "IN PROGRESS — Installment 2 of 10 planned (see continuity record)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+primary_subjects: "Nuclear structure models (shell, collective, deformed), nuclear reactions theory development, radioactive decay, fission and fusion physics, nuclear data"
+related_domains: "PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D31, PHYS-D32, PHYS-D33, PHYS-D36, PHYS-D40, PHYS-D41, PHYS-D43, PHYS-D45"
+mathematical_requirements: "Angular momentum algebra (Clebsch–Gordan, jj-coupling); group theory (SU(2), SU(3) introductory); quantum statistics; differential equations; the WKB approximation"
+experimental_requirements: "None assumed; experiments documented in Parts 2 and 8"
+secondary_sources: "Krane; Wong; Heyde; Blatt–Weisskopf; Bohr–Mottelson; Ring–Schuck; Preston–Bhaduri; Satchler; Vandenbosch–Huizenga; Rhodes; Pais; Kragh; Serber Primer"
+known_limitations: "Installments 3–10 pending; Parts 3–15 incomplete"
+next_installment: "PHYS-D23-Inst-03.md (Part 3: Fundamental Concepts and Terminology, §§3.1–3.6)"
+---
 # PHYSICS DOMAIN 23 — NUCLEAR PHYSICS
 
 ```

@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Craig 2002; Critchley & Harrison 2013; Cameron 2001; Ceunen et al. 2016
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/interoception.md
+document_type: document
 ---
 
 Interoception is the sense of internal body states — hunger, thirst, pain, temperature, heart rate, respiration, and other internal sensations. Interoception informs animals about their internal physiological state — enabling homeostasis, motivation, and adaptive behaviour. This document examines interoception — its mechanisms, functions, and importance.

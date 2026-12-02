@@ -1,3 +1,10 @@
+---
+title: "Experimental Methods Archive — Spectroscopy and Sample Preparation (Part 3)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/09_EXPERIMENTAL_METHODS/methods_spectroscopy_sample_prep.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Experimental Methods Archive — Spectroscopy and Sample Preparation (Part 3)
 - Archive ID: METHOD-
 - Authoring agent: Z

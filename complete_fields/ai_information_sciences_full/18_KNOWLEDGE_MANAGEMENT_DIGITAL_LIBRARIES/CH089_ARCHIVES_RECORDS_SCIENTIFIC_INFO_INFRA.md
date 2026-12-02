@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [archives, records management, digital records, preservation, provenance, chain of custody, OAIS, scientific repositories, research data management, persistent identifiers, open science]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/18_KNOWLEDGE_MANAGEMENT_DIGITAL_LIBRARIES/CH089_ARCHIVES_RECORDS_SCIENTIFIC_INFO_INFRA.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Archives, Records Management, and Scientific Information Infrastructure

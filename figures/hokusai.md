@@ -1,3 +1,10 @@
+---
+title: Hokusai
+corpus_id: figures
+corpus_path: figures/hokusai.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Hokusai
 
 Katsushika Hokusai (1760–1849) was a Japanese artist of the Edo period, best known for his woodblock prints and paintings, particularly the series Thirty-six Views of Mount Fuji, which includes the iconic The Great Wave off Kanagawa. He is widely regarded as one of the most influential artists in the history of Japanese art and a central figure in the development of ukiyo-e, the "pictures of the floating world."

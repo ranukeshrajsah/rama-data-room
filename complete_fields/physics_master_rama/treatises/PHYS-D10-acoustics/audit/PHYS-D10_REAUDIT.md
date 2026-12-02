@@ -1,3 +1,11 @@
+---
+title: "PHYS-D10 ACOUSTICS & WAVE MECHANICS — REAUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D10-acoustics/audit/PHYS-D10_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Following:** audit/PHYS-D10_AUDIT.md + installments/PHYS-D10-ERRATA-01.md"
+---
 # PHYS-D10 ACOUSTICS & WAVE MECHANICS — REAUDIT
 
 **Date:** 2026-11-24 · **Following:** audit/PHYS-D10_AUDIT.md + installments/PHYS-D10-ERRATA-01.md

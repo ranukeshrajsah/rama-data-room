@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Mamiya & Yagasaki 1978; Zhao et al. 2003
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/pine_wilt_disease.md
 ---
 
 **Pine wilt disease** (PWD) is a devastating disease of pine (*Pinus` spp.) caused by the pinewood nematode *Bursaphelenchus xylophilus` (Steiner & Buhrer) Nickle. The nematode is transmitted by pine sawyer beetles (*Monochamus` spp.) and causes rapid wilting and death of infected trees; it is the most important disease of pine in East Asia and is spreading globally.

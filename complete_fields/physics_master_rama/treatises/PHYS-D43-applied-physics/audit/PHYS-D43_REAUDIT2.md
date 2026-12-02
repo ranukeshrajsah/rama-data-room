@@ -1,3 +1,13 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — FOCUSED RE-CHECK (POST-ERRATA-02)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/audit/PHYS-D43_REAUDIT2.md
+document_type: meta
+last_reviewed: 2026-11-25
+re_check_date: "2026-11-25 · **Auditor role:** independent reviewer (did not write installments, ERRATA-01, or ERRATA-02)"
+scope: "only the corrected entries per `audit/PHYS-D43_REAUDIT.md` §E — ERR-16 through ERR-21 in `installments/PHYS-D43-ERRATA-02.md`, the `plan/BIBLIOGRAPHY.md` B169/B175/B180/B185/B187 corrections, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` rows, and `00_metadata.json` equation/open_problems patches."
+method: "independent recomputation (Python) of the rainflow count, Diesel/Otto efficiencies, and Hamrock–Dowson film thicknesses; Crossref API verification of every corrected DOI; catalog checks for the standards entries; full read of `00_metadata.json`."
+---
 # PHYS-D43 APPLIED PHYSICS — FOCUSED RE-CHECK (POST-ERRATA-02)
 
 **Re-check date:** 2026-11-25 · **Auditor role:** independent reviewer (did not write installments, ERRATA-01, or ERRATA-02)

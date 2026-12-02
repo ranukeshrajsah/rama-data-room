@@ -6,6 +6,11 @@ country: Italy/France
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Vilfredo Pareto (1848–1923)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/pareto.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Vilfredo Pareto (1848–1923)

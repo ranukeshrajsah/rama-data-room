@@ -1,3 +1,11 @@
+---
+title: 06 bandura 1961 bobo doll experiment
+corpus_id: main
+corpus_path: main/03_research_papers/06_bandura_1961_bobo_doll_experiment.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: "THE WORLD BEFORE 1961 — THE QUESTION OF SOCIAL LEARNING"
+---
 ================================================================================
 SOCIAL LEARNING AND IMITATION OF NOVEL BEHAVIORS BY CHILDREN
 A Comprehensive Treatise on Albert Bandura's Landmark Bobo Doll Experiment

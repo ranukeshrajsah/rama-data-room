@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/transposon.md
 ---
 
 **Transposons** (transposable elements, "jumping genes") are DNA sequences that can move within the genome — they can copy themselves and insert into new locations, potentially disrupting genes or regulatory regions. Transposons are a major source of genetic variation and genome evolution in plants.

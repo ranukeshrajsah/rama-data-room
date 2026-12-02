@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/cell_metabolism_integration.md
 ---
 
 **Metabolism** — the sum of all chemical reactions in a cell — converts food into energy, building blocks, and information. Animal cells are heterotrophs: unlike plants, they cannot fix carbon and must obtain all energy and organic carbon from diet. The metabolic pathways of animal cells are therefore organized around extracting energy and materials from complex organic molecules — carbohydrates, fats, proteins — and integrating them with the cell's energetic and biosynthetic demands. This document covers the core pathways, their regulation, and how they vary across cell types and physiological states.

@@ -9,6 +9,8 @@ geographic_scope: global — pantropical/subtropical, overwhelmingly in Australa
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Myrtales, Myrtaceae); POWO; World Checklist of Myrtaceae; Wilson et al. 2005; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/myrtaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Myrtaceae (Myrtle/Eucalyptus/Guava Family) — Major Genera Catalogue

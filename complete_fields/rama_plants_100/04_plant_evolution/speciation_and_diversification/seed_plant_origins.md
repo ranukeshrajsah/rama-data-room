@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/seed_plant_origins.md
 ---
 
 **Seed plants** (spermatophytes) — gymnosperms and angiosperms — are the dominant group of land plants, characterized by the production of seeds that protect and nourish embryos. The origin of seed plants was a major evolutionary event that enabled plants to colonize dry habitats, diversify into diverse forms, and eventually dominate terrestrial ecosystems. This document summarizes the evolutionary history of seed plants.

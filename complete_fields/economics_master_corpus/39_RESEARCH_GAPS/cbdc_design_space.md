@@ -1,3 +1,11 @@
+---
+title: "Central Bank Digital Currencies: Design Space, Privacy Trade-offs, and Pilot Status"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/cbdc_design_space.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — active policy frontier; most claims are design reasoning, not settled empirics."
+---
 # Central Bank Digital Currencies: Design Space, Privacy Trade-offs, and Pilot Status
 
 **Status:** Frontier dossier — active policy frontier; most claims are design reasoning, not settled empirics.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/collenchyma.md
 ---
 
 **Collenchyma** is a ground tissue that provides flexible support — cells are elongated with unevenly thickened primary walls (thickened at corners or along walls). It is living at maturity and provides support in young, growing tissues — stems, petioles, and leaf veins.

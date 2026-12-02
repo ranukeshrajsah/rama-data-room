@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: devin-subagent-physfoundations (domains 49–58);
   other agents (domains 59–68)
 evidence_labels: [see individual treatises]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/05_PHYSICAL_FOUNDATIONS/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Physical Foundations — README Index

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D49 NONLINEAR DYNAMICS AND CHAOS THEORY — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D49-nonlinear-dynamics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified real works; DOI/ISBN/publisher included where stable and confident. No fabricated citations."
+---
 # PHYS-D49 NONLINEAR DYNAMICS AND CHAOS THEORY — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified real works; DOI/ISBN/publisher included where stable and confident. No fabricated citations.

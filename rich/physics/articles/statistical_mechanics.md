@@ -1,3 +1,10 @@
+---
+title: "Statistical Mechanics — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/statistical_mechanics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Statistical Mechanics — Corpus Notes
 
 > **record_id:** PHYS-ART-STATMECH-001

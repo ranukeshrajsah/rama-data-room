@@ -1,3 +1,10 @@
+---
+title: "09. Fintech Business Models: Neobanks, Robo-Advisors, BNPL, and Challenger Banks"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/09_fintech_business_models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09. Fintech Business Models: Neobanks, Robo-Advisors, BNPL, and Challenger Banks
 
 ## 9.1 Introduction

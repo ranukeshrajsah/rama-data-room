@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press cotton pathology literature; Bragard et al. 2018
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cotton_bacterial_blight.md
 ---
 
 **Cotton bacterial blight** is a foliar and boll disease of cotton caused by the bacterium *Xanthomonas citri* pv. *malvacearum*. It is one of the most historically significant bacterial diseases of any crop, having caused devastating epidemics in the southern United States and other cotton regions in the early 20th century, and it remains a significant disease in many parts of the world, though its severity has declined in regions where resistant cultivars are deployed.

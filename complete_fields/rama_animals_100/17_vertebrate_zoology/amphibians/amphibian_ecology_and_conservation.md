@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/amphibians/amphibian_ecology_and_conservation.md
 ---
 
 Amphibians are a diverse group of vertebrates that includes frogs, toads, salamanders, newts, caecilians, and their allies. This document reviews amphibian ecology—including habitat use, niche, and ecosystem engineering—and amphibian behavior, from the simple reflexes of small amphibians to the complex cognition of frogs and salamanders. It also reviews amphibian conservation status and threats.

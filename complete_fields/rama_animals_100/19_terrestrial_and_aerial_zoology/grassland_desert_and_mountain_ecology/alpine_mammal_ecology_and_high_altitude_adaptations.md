@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/alpine_mammal_ecology_and_high_altitude_adaptations.md
 ---
 
 Alpine mammals—mammals that live in alpine ecosystems—are among the most specialized and interesting animals on Earth. Alpine ecosystems are characterized by cold temperatures, short growing seasons, high UV radiation, and strong winds, and the mammals that live there have evolved remarkable adaptations to survive. This document describes alpine mammal ecology, their adaptations, and the conservation challenges they face.

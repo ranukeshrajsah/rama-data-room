@@ -1,3 +1,12 @@
+---
+title: "PHYS-D19 MOLECULAR PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/audit/PHYS-D19_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass (AUDIT_PROMPT.md protocol) · **Scope:** `installments/PHYS-D19-Inst-01.md` … `PHYS-D19-Inst-10.md`, `plan/` (RECONNAISSANCE, TOC_AND_ALLOCATION, BIBLIOGRAPHY), `00_metadata.json`, MASTER_DIRECTIVE.md, BLUEPRINT.md, standards/STANDARDS_ADDENDUM.md."
+inputs_verified: "10 installments, all 15 parts claimed present; `wc -w` totals consistent with metadata `actual_words = 77,679` (+3.6% vs 75,000 target, within the 50k–100k directive band; deviation documented in TOC_AND_ALLOCATION \"ACTUAL MAPPING\")."
+---
 # PHYS-D19 MOLECULAR PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass (AUDIT_PROMPT.md protocol) · **Scope:** `installments/PHYS-D19-Inst-01.md` … `PHYS-D19-Inst-10.md`, `plan/` (RECONNAISSANCE, TOC_AND_ALLOCATION, BIBLIOGRAPHY), `00_metadata.json`, MASTER_DIRECTIVE.md, BLUEPRINT.md, standards/STANDARDS_ADDENDUM.md.

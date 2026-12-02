@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/carnegiea.md
 ---
 
 *Carnegiea* Britton & Rose is a monotypic genus of cacti in the family Cactaceae, comprising a single species — *Carnegiea gigantea* (Engelm.) Britton & Rose — the saguaro cactus, an iconic symbol of the Sonoran Desert and the state flower of Arizona.

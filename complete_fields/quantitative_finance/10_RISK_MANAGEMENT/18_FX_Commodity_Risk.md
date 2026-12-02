@@ -1,3 +1,10 @@
+---
+title: "18 — Foreign Exchange and Commodity Risk Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/18_FX_Commodity_Risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18 — Foreign Exchange and Commodity Risk Management
 
 ## 18.1 FX Risk

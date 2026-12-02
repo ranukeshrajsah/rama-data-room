@@ -19,6 +19,10 @@ sources:
 evidence_class: mathematically_proven
 related: [pl-type-inference, pl-memory-models, comp-type-checking]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/03_type_systems_classification_and_safety.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Type Systems: Classification, Safety, and Expressiveness

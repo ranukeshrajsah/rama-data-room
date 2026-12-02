@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/deuterostome_diversity/deuterostomia.md
 ---
 
 Deuterostomes are a major clade of animals characterized by a specific developmental pattern: during embryonic development, the first opening to form (the blastopore) becomes the anus, while the mouth forms later. Deuterostomes include echinoderms (starfish, sea urchins, sea cucumbers), hemichordates (acorn worms, pterobranchs), and chordates (tunicates, lancelets, and vertebrates). Although deuterostomes are less diverse than protostomes, they include some of the most complex and familiar animals — including all vertebrates.

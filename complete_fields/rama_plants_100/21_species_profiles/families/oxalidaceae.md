@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/oxalidaceae.md
 ---
 
 **Oxalidaceae** (the wood-sorrel family) is a small family of roughly **900–950 species** in ~7–8 genera (POWO estimates; counts vary). Members are predominantly **herbs or small shrubs**, characterized by **alternate or basal leaves** (often trifoliate or palmately compound), **actinomorphic flowers** with **5 sepals and 5 petals**, **superior ovaries**, and **capsule or berry fruits**. The family includes *Oxalis* (wood-sorrels), one of the largest genera in angiosperms.

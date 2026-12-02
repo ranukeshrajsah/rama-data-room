@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-03.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.2
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~6,200 cumulative (this installment ~1,250; corrected 2026-11-24)"
+completion_status: IN PROGRESS
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: "Algebra, trigonometry, elementary calculus, basic vectors"
+primary_subjects: Mathematical methods for Newtonian mechanics
+related_domains: "PHYS-D02, PHYS-D03 (authoritative for advanced methods), PHYS-D42 (numerics)"
+mathematical_requirements: As treated below
+experimental_requirements: None
+primary_sources: "Arnold; Whittaker; standard texts"
+secondary_sources: "Goldstein; Landau–Lifshitz; Morin; mathematical methods texts"
+known_limitations: "Parts 5–15 pending; advanced topics deferred to D02/D03"
+next_installment: "PHYS-D01-Inst-04.md (Part 5 Fundamental Laws & Equations)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

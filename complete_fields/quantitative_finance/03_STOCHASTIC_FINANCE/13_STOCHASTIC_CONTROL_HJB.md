@@ -1,3 +1,10 @@
+---
+title: "Stochastic Control and Hamilton–Jacobi–Bellman Equations"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/13_STOCHASTIC_CONTROL_HJB.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Stochastic Control and Hamilton–Jacobi–Bellman Equations
 
 ## 1. Introduction

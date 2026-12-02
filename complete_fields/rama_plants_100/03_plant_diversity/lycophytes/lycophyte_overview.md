@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/lycophytes/lycophyte_overview.md
 ---
 
 **Lycophytes** (also called clubmosses, spike mosses, and quillworts) are a monophyletic group of vascular plants comprising roughly 1,000–1,300 species in four living genera: *Lycopodium* (clubmosses), *Selaginella* (spike mosses), *Isoetes* (quillworts), and a few related genera. They are the earliest-diverging lineage of extant vascular plants, sister to all other tracheophytes (ferns + seed plants). Lycophytes were once dominant components of Carboniferous forests, and their fossil relatives include the giant "scale trees" that formed much of the coal deposits of the late Paleozoic era.

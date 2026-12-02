@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/leaves/leaf_morphology_overview.md
 ---
 
 Leaves are the primary photosynthetic organs of vascular plants, responsible for light capture, gas exchange, and often water storage and defense. This document provides an overview of leaf morphology and organization; detailed topics include arrangement and venation (`leaf_arrangement_and_venation.md`), development (`leaf_development.md`), anatomy (`leaf_anatomy_mesophyll_stomata.md`), and modifications (`modified_leaves_needles_succulent_carnivorous.md`).

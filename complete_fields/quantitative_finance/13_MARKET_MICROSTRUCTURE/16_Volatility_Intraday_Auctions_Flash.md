@@ -1,3 +1,10 @@
+---
+title: "16. Volatility, Intraday Patterns, Auctions, and Flash Events"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/16_Volatility_Intraday_Auctions_Flash.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16. Volatility, Intraday Patterns, Auctions, and Flash Events
 
 ## 16.1 Microstructure Volatility

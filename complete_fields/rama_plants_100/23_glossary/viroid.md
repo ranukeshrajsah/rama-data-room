@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/viroid.md
 ---
 
 A **viroid** is a small, circular RNA molecule that infects plants — it is the smallest known pathogen, consisting only of RNA without a protein coat. Viroids cause diseases in many crops (e.g., potato spindle tuber viroid, citrus exocortis viroid).

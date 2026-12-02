@@ -1,3 +1,10 @@
+---
+title: "10 — Information Criteria: AIC, BIC, DIC, WAIC, and Marginal Likelihood"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/10_INFORMATION_CRITERIA_AIC_BIC_DIC_WAIC.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10 — Information Criteria: AIC, BIC, DIC, WAIC, and Marginal Likelihood
 
 ## 10.1 The model selection problem

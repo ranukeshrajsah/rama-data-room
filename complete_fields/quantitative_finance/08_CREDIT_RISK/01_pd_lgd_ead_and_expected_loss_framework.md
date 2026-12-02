@@ -1,3 +1,10 @@
+---
+title: "01. Credit Risk Fundamentals: PD, LGD, EAD, and the Expected-Loss Framework"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/01_pd_lgd_ead_and_expected_loss_framework.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01. Credit Risk Fundamentals: PD, LGD, EAD, and the Expected-Loss Framework
 
 ## 1.1 Introduction

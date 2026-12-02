@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/coevolution.md
 ---
 
 Coevolution is the process by which two or more species reciprocally influence each other's evolution. When species interact closely — as predators and prey, hosts and parasites, mutualists, or competitors — natural selection on one species can drive evolutionary change in the other, and vice versa. Coevolution is one of the most powerful engines of evolutionary innovation and diversification, and it has shaped the diversity of life in profound ways. This document reviews the major forms of coevolution, the mechanisms that drive it, and classic examples.

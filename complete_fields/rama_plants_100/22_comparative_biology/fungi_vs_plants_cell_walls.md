@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/fungi_vs_plants_cell_walls.md
 ---
 
 **Plant cell walls** and **fungal cell walls** are both extracellular matrices that provide structural support and protection, but they differ fundamentally in composition, biosynthesis, and function. Plant walls are cellulose-based (β-1,4-glucan) with pectin and hemicellulose; fungal walls are chitin-based (N-acetylglucosamine polymers) with glucans and mannoproteins. The difference reflects the independent evolution of cell walls in plants (Viridiplantae) and fungi (Opisthokonta) — a striking example of convergent evolution for the same function.

@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/09_development_and_reproduction/gametes_fertilization_reproductive_strategies/reproductive_physiology_endocrinology_cycles.md
 ---
 
 # Reproductive Physiology — Endocrinology, Cycles, and Seasonal Breeding

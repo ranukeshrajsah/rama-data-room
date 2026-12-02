@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/dietary_fiber_and_micronutrients.md
 ---
 
 **Dietary fiber** and **micronutrients** (vitamins and minerals) are essential components of plant foods. Fiber is a carbohydrate that resists digestion in the small intestine; micronutrients are required in small amounts for physiological function. Plant foods are the primary source of both for most people.

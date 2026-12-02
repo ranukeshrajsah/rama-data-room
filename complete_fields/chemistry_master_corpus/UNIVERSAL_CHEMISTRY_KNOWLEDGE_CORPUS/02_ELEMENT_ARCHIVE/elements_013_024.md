@@ -1,3 +1,10 @@
+---
+title: "Element Archive — Elements Z = 13–24 (Al through Cr)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/elements_013_024.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Element Archive — Elements Z = 13–24 (Al through Cr)
 - Archive: Element archive (U1)
 - Range: Z = 13–24 (Aluminum through Chromium)

@@ -5,6 +5,10 @@ department: 15_HISTORY_OF_ECONOMIC_THOUGHT
 status: DRAFT COMPLETE
 agent: schools-of-thought specialist
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/15_HISTORY_OF_ECONOMIC_THOUGHT/schools_debates.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Ten Most Important Live Inter-School Debates in Economics

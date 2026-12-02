@@ -14,6 +14,10 @@ sources: [LaValle Planning Algorithms, Siciliano & Khatib Handbook of Robotics, 
 evidence_class: widely_accepted_practice
 related: [rob-02, rob-07, rob-11]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/09_path_motion_planning.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Path Planning and Motion Planning

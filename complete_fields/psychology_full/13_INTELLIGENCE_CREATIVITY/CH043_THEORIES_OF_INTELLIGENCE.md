@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-043
 keywords: [intelligence, g-factor, multiple-intelligences, triarchic-theory, emotional-intelligence, successful-intelligence, fluid-crystallized, cognitive-abilities]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/13_INTELLIGENCE_CREATIVITY/CH043_THEORIES_OF_INTELLIGENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Theories of Intelligence

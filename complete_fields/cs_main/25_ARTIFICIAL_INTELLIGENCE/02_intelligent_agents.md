@@ -15,6 +15,10 @@ sources:
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/25_ARTIFICIAL_INTELLIGENCE/02_intelligent_agents.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Intelligent Agents

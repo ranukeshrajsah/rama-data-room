@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/araceae.md
 ---
 
 **Araceae** (the arum family) is a large cosmopolitan family with roughly **3,500–4,000 species** in ~110–120 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by a **spadix** (a fleshy spike of tiny flowers) subtended by a **spathe** (a large, often colorful bract), **alternate or basal leaves**, and often **milky latex**. The family is ecologically diverse, ranging from terrestrial herbs to epiphytes and aquatic plants.

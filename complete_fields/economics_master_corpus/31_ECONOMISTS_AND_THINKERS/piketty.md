@@ -5,6 +5,11 @@ school: Heterodox / institutional economics
 country: France
 status: DRAFT COMPLETE
 agent: archive-expansion
+title: "Thomas Piketty (1971– )"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/piketty.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Thomas Piketty (1971– )

@@ -1,3 +1,10 @@
+---
+title: "AIIS Master Index — Artificial Intelligence and Information Sciences"
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/00_CORPUS_ARCHITECTURE/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # AIIS Master Index — Artificial Intelligence and Information Sciences
 
 Target: ~500,000 words, ~150 chapters (`CH###_TOPIC.md`), globally unique chapter numbers, `domain_id: AIIS-<DIV>-<CH>`.

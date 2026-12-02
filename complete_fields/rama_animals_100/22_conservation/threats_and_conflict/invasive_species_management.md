@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary conservation and historical introductions
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/threats_and_conflict/invasive_species_management.md
 ---
 
 An introduced species is any organism transported by humans to an area outside its native range. Most introductions fail, and many established non-native species have limited ecological impact. An **invasive species** is a non-native species that spreads and causes ecological, economic or social harm. The distinction matters because not every introduced animal is a problem, and not every native species can be managed as if it were invasive. Management should be based on evidence of impact, not on origin alone.

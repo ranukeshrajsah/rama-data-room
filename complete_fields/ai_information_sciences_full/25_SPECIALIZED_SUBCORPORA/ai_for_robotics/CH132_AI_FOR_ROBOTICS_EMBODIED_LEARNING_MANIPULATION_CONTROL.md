@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [AI for robotics, embodied AI, robot learning, manipulation, vision-language-action models, imitation learning, reinforcement learning robotics, humanoid robots]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/ai_for_robotics/CH132_AI_FOR_ROBOTICS_EMBODIED_LEARNING_MANIPULATION_CONTROL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Robotics — Embodied Learning, Manipulation, Navigation and Robot Foundation Models

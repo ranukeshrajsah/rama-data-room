@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [cell envelope, membrane, S-layer, pseudomurein, nucleoid, nucleus, compartmentalization, cytoskeleton, FtsZ, MreB, endosymbiosis, cell wall, capsule, membrane potential]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/CH046_COMPARATIVE_CELL_ARCHITECTURE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Comparative Microbial Cell Architecture — Envelopes, Compartments, and Cytoskeletons Across Domains

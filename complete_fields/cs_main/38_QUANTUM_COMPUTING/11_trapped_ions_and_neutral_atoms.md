@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "experimentally_demonstrated"
 related: ["qc-002", "qc-007", "qc-010", "qc-012", "qc-013"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/38_QUANTUM_COMPUTING/11_trapped_ions_and_neutral_atoms.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Trapped Ions and Neutral Atoms

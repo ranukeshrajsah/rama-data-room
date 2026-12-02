@@ -1,3 +1,13 @@
+---
+title: "PHYS-D25 — ERRATA 01 (dated corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D25-foundations-quantum/installments/PHYS-D25-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Status:** authoritative correction record · **Basis:** `audit/PHYS-D25_AUDIT.md` (ERRATA E1–E12) and `standards/STANDARDS_ADDENDUM.md` S4 (no silent edits — corrections are recorded here, not by rewriting installment prose)."
+scope: "all audit errata E1–E12 plus the moderate items folded into E6–E8. Every entry gives: original claim & location → correct value with derivation/verification → evidence level → affected file."
+re_verification: "all corrected numbers below were recomputed independently on 2026-11-24 (Python, float64) and agree with the audit."
+---
 # PHYS-D25 — ERRATA 01 (dated corrections)
 
 **Date:** 2026-11-24 · **Status:** authoritative correction record · **Basis:** `audit/PHYS-D25_AUDIT.md` (ERRATA E1–E12) and `standards/STANDARDS_ADDENDUM.md` S4 (no silent edits — corrections are recorded here, not by rewriting installment prose).

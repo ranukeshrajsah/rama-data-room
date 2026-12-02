@@ -1,3 +1,10 @@
+---
+title: "19.01 — The Python Numerical Ecosystem for Quantitative Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/01_python_numerical_ecosystem.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.01 — The Python Numerical Ecosystem for Quantitative Finance
 
 ## 1. Overview

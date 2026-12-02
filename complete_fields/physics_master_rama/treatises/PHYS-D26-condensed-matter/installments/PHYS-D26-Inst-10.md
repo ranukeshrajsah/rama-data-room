@@ -1,3 +1,28 @@
+---
+title: "PHYSICS DOMAIN 26 — CONDENSED MATTER PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/installments/PHYS-D26-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D26
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 26
+domain_title: Condensed Matter Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "10,795 (this installment; cumulative updated in continuity record)"
+completion_status: "INSTALLMENTS COMPLETE — AUDIT PENDING"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+mathematical_requirements: "None beyond Parts 1–10; this installment is primarily archival and synthetic"
+experimental_requirements: None assumed
+primary_sources: "All citations drawn from plan/BIBLIOGRAPHY.md ([D26-B01]–[D26-B183])"
+secondary_sources: "All citations drawn from plan/BIBLIOGRAPHY.md ([D26-B01]–[D26-B183])"
+known_limitations: "This is the final installment; Parts 11–15 are archival and synthetic; the audit will verify all claims against the bibliography and the treatise body"
+next_installment: "None — treatise installments complete; audit pending per standards/AUDIT_PROMPT.md"
+---
 # PHYSICS DOMAIN 26 — CONDENSED MATTER PHYSICS
 
 ```

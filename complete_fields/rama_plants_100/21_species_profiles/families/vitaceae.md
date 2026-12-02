@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/vitaceae.md
 ---
 
 **Vitaceae** (the grape family) is a moderate-size cosmopolitan family with roughly **900–1,000 species** in ~12–15 genera (POWO estimates). Members are predominantly woody vines (lianas) characterized by **tendrils** (often opposite leaves), **alternate leaves** (often palmately lobed or compound), **5-merous flowers** with a **fused corolla**, and **berries** (grapes) as fruits. The family includes many important fruit crops, ornamental plants, and medicinal plants.

@@ -1,3 +1,10 @@
+---
+title: PHYS-D22-particle-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D22-particle-physics
 
 PHYS-D22-particle-physics — part of the Rama platform.

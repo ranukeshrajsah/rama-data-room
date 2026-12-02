@@ -13,6 +13,10 @@ sources: ["Gulwani — program synthesis survey", "Leroy — CompCert", "Kumar e
 evidence_class: formally_verified
 related: [fm-002, fm-004]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/07_synthesis_verified_compilation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Program Synthesis and Verified Compilation

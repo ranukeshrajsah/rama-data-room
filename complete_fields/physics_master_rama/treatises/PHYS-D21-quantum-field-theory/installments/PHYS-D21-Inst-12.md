@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/installments/PHYS-D21-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D21
+department: "V — Quantum and Fundamental Physics"
+domain_number: 21
+domain_title: Quantum Field Theory
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000 (treatise); ~1,500 this installment"
+actual_word_count: "~1,800 (this installment; wc -w verified at write time; cumulative updated in continuity record and 00_metadata.json)"
+completion_status: "INSTALLMENTS COMPLETE — AUDIT PENDING"
+academic_level: "Postgraduate / research monograph; assumes D16, D20, D11, D02, D03, D07 at statement level"
+prerequisite_knowledge: "Relativistic kinematics, single-particle QM, classical field theory, statistical mechanics, group theory at introductory level"
+primary_subjects: "Research bibliography and source archive; annotated references; errata notes"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D22, PHYS-D23, PHYS-D24, PHYS-D26–D30, PHYS-D33, PHYS-D36, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D50"
+mathematical_requirements: "None (bibliographic)"
+experimental_requirements: None
+primary_sources: "plan/BIBLIOGRAPHY.md (95 verified entries, cutoff 2026-11-24)"
+secondary_sources: All treatise installments PHYS-D21-Inst-01 through Inst-11
+known_limitations: "Bibliography keys B1–B95 verified against plan/BIBLIOGRAPHY.md; DOI/ISBN verification deferred to treatise completion; several frontier topics lack dedicated entries (flagged)"
+next_installment: "NONE — installments complete; audit pending per standards/AUDIT_PROMPT.md"
+---
 # PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY
 
 ```

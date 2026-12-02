@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Shurtleff & Averre 1997; Hill & Tzanetakis 2014; Marek et al. 2004
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_management/disease_diagnosis.md
 ---
 
 **Plant disease diagnosis** is the process of identifying the cause of plant disease symptoms. Accurate diagnosis is essential for effective disease management — treatment without correct diagnosis is often ineffective or harmful.

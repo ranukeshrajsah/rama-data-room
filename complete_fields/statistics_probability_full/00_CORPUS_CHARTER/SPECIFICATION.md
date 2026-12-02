@@ -1,3 +1,12 @@
+---
+title: "Statistics and Probability Corpus — Design Specification"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/00_CORPUS_CHARTER/SPECIFICATION.md
+document_type: document
+last_reviewed: 2026-11-29
+01_foundations_part_i_div_1_3: "discipline meaning/scope (descriptive/inferential/predictive/prescriptive stats; probability vs inference; populations/samples/parameters; data-info-evidence-uncertainty; statistical thinking; models in explanation; limits of conclusions); math prerequisites (notation, sets, functions, sequences/series, limits, calculus, multivariable, linear algebra, optimization, real analysis, measure theory intro, logic/proofs, numerics); history (gambling origins, classical probability, math statistics, fre"
+02_probability_theory_part_ii_div_4_8: "axiomatic probability (sample spaces, events, Kolmogorov axioms, independence, conditional probability, total probability, Bayes, inequalities); combinatorial probability (counting, permutations, combinations, binomial/multinomial, generating functions, occupancy, birthday problems); conditional probability & independence (conditional independence, pairwise vs mutual, exchangeability, Simpson's paradox); random variables (discrete/continuous/mixed, CDF/PMF/PDF/quantile, transformations, order st"
+---
 # Statistics and Probability Corpus — Design Specification
 
 Canonical name: `Statistics_and_Probability_Corpus` (folder `statistics_probability_full`). Covers probability theory, mathematical statistics, computation, applications, philosophy, frontiers. Core distinction: probability = models of uncertainty under specified assumptions; statistics = learning from data under uncertainty. Preserve the distinction while documenting interdependence.

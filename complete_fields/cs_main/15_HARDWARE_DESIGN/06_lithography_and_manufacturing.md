@@ -1,4 +1,4 @@
-\---
+---
 id: "15-06"
 title: "Lithography and Semiconductor Manufacturing: From Design to Silicon"
 domain: "Hardware Design"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["14-10", "15-05"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/06_lithography_and_manufacturing.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Lithography and Semiconductor Manufacturing
 

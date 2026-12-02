@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/streptophyte_algae/coleochaetophyceae.md
 ---
 
 **Coleochaetophyceae** are branched filamentous streptophyte algae that occupy a critical phylogenetic position: they are the sister group to the clade containing Charophyceae + land plants — making them among the closest living relatives of land plants after the stoneworts themselves. They include *Coleochaete* and related genera, characterized by branched filaments with a unique "seta" structure for attachment, oogamy, and a life cycle with a dominant haploid thallus. Coleochaetophyceans are important for understanding the evolution of plant tissues, the origin of the sporophyte, and the transition to land. This document describes the classification, morphology, reproduction, ecology, and evolutionary significance of Coleochaetophyceae; see `streptophyte_algae_and_terrestrialization.md`, `charophytes.md`, `zygnematophyceae.md`, and `chara_and_related_taxa.md`.

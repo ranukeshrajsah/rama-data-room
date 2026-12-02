@@ -1,3 +1,10 @@
+---
+title: Yi Sun-sin
+corpus_id: figures
+corpus_path: figures/yi_sun_sin.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Yi Sun-sin
 
 Yi Sun-sin (1545–1598) was a Korean admiral and naval commander of the late Joseon dynasty, best known for his decisive victories against the Japanese invasions of Korea known as the Imjin War (1592–1598). Born into a minor military family in Hanyang (modern Seoul), he began his career in the army but was reassigned to the navy after internal political disputes. His early naval exploits earned him promotion, but it was the crisis of the Japanese invasion that brought him lasting fame.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/phylogenetics/species_tree_vs_gene_tree.md
 ---
 
 **Gene trees** show the evolutionary history of individual genes or loci; **species trees** show the evolutionary history of species (or other taxa). These trees can differ because genes within a species have their own histories — affected by incomplete lineage sorting, hybridization, gene duplication, and horizontal transfer. Understanding and reconciling gene tree discordance is essential for accurate phylogenetic inference, especially in phylogenomics where hundreds or thousands of genes are analyzed. This document explains the causes of discordance and the methods used to infer species trees; see `phylogenetic_trees.md`, `cladistics.md`, `phylogenomic_methods.md`, and `character_evolution_and_homology.md`.

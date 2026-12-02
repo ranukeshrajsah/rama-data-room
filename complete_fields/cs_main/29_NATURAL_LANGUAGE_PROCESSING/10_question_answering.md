@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 22, Rajpurkar et al. 2016 SQuAD, Yang et al.
 evidence_class: widely_accepted_practice
 related: [nlp-07, nlp-08, nlp-11]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/10_question_answering.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Question Answering: From Factoid Retrieval to LLM Reasoning

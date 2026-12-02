@@ -1,3 +1,11 @@
+---
+title: "PHYS-D47 — REAUDIT / FINDINGS DISPOSITION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/audit/PHYS-D47_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Reaudit of:** `audit/PHYS-D47_AUDIT.md` · **Status decision:** all findings dispositioned."
+---
 # PHYS-D47 — REAUDIT / FINDINGS DISPOSITION
 
 **Date:** 2026-11-24 · **Reaudit of:** `audit/PHYS-D47_AUDIT.md` · **Status decision:** all findings dispositioned.

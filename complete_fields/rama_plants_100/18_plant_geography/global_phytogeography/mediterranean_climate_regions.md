@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/mediterranean_climate_regions.md
 ---
 
 **Mediterranean-climate regions** are five widely separated areas on Earth sharing the characteristic climate of hot, dry summers and mild, wet winters: the Mediterranean Basin, California, central Chile, the Cape of South Africa, and southwestern Australia. Despite their geographic isolation, these regions host strikingly similar sclerophyllous, fire-adapted vegetation — a classic case of convergent evolution and one of the best-studied examples of biome-level convergence.

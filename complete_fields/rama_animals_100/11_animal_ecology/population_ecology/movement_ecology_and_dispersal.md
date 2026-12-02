@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Nathan et al. 2008; Jonsson & Jonsson 2006; Wilcove & Wikelski 2008; Holyoak et al. 2008
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/movement_ecology_and_dispersal.md
+document_type: document
 ---
 
 Movement is fundamental to animal ecology — animals move to find food, mates, shelter, and suitable habitat. Movement ecology studies the causes, mechanisms, and consequences of movement — how animals navigate landscapes, why they move, and what movement means for populations, communities, and ecosystems. This document covers the diversity of animal movement and its ecological significance.

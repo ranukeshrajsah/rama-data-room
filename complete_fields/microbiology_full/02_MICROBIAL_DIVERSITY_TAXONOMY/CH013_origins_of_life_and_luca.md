@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [origin of life, prebiotic chemistry, RNA world, LUCA, last universal common ancestor, early evolution, prokaryote evolution, endosymbiosis, viral origins]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/02_MICROBIAL_DIVERSITY_TAXONOMY/CH013_origins_of_life_and_luca.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Origins of Life and the Last Universal Common Ancestor

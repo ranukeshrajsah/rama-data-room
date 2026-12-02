@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/freshwater_vegetation.md
 ---
 
 **Freshwater vegetation** includes aquatic and semi-aquatic plants in rivers, lakes, ponds, and wetlands. These plants are adapted to life in water or water-saturated soils, with adaptations for submerged, floating, and emergent growth forms. Freshwater vegetation supports diverse aquatic life, provides habitat, and performs critical ecosystem functions including water purification and nutrient cycling (see `wetlands_mangroves_and_coastal.md`, `grasslands_and_savannas.md`, `deserts.md`).

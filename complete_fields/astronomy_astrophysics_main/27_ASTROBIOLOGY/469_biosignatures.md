@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [biosignatures, life detection, atmospheric biosignatures, surface biosignatures, temporal variability, disequilibrium, agnostic biosignatures]
 evidence_labels: [THEORETICALLY DERIVED, SPECULATIVE, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/469_biosignatures.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Biosignatures

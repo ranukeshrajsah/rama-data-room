@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/monotremes_and_marsupials.md
 ---
 
 Monotremes (order Monotremata) and marsupials (infraclass Marsupialia) are the two non-placental mammalian lineages, representing the earliest branches of mammalian evolution. Monotremes are egg-laying mammals found in Australia and New Guinea; marsupials are mammals that give birth to relatively undeveloped young that complete development in a pouch. Together they provide critical insights into mammalian origins, reproduction, and diversification.

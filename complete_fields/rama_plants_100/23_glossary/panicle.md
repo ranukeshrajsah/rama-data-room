@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/panicle.md
 ---
 
 A **panicle** is a branched indeterminate inflorescence — essentially a raceme of racemes, where the main axis branches repeatedly and bears flowers on pedicels along the branches. It is the most complex of the common indeterminate inflorescence types and is common in many families (e.g., Poaceae, Rosaceae, Fabaceae).

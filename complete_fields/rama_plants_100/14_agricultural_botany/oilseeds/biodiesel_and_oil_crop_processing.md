@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/oilseeds/biodiesel_and_oil_crop_processing.md
 ---
 
 **Oil crop processing** converts oilseeds into vegetable oil and meal. **Biodiesel** is a renewable fuel produced from vegetable oils and animal fats, increasingly used as a diesel substitute.

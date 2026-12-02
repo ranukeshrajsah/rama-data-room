@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div12-15
 keywords: [cataloging, bibliographic description, FRBR, RDA, MARC, Dublin Core, MODS, persistent identifiers, authority control, descriptive cataloging]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/15_INFORMATION_ORGANIZATION_KNOWLEDGE_STRUCTURES/CH074_CATALOGING_BIBLIOGRAPHIC_DESCRIPTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cataloging Theory and Bibliographic Description

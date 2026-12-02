@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/brassinosteroids.md
 ---
 
 **Brassinosteroids (BRs)** are plant hormones that promote cell elongation, division, and differentiation — they are essential for plant growth and development. They interact with other hormones (auxin, gibberellin) and are involved in stress tolerance, photomorphogenesis, and reproductive development.

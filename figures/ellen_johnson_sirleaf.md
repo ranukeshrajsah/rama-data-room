@@ -1,3 +1,10 @@
+---
+title: Ellen Johnson Sirleaf
+corpus_id: figures
+corpus_path: figures/ellen_johnson_sirleaf.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ellen Johnson Sirleaf
 
 ## Early Life and Exile

@@ -1,3 +1,10 @@
+---
+title: Napoleon
+corpus_id: figures
+corpus_path: figures/napoleon.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 NAPOLEON BONAPARTE, 1769–1821 CE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

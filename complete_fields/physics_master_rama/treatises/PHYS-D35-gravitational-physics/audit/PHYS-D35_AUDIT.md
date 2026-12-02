@@ -1,3 +1,12 @@
+---
+title: "PHYS-D35 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/audit/PHYS-D35_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor role:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** all 40 installments (Inst-01–40), `plan/` files, `00_metadata.json`."
+corpus_state_at_audit: "40 installments, 102,576 words (`wc -w`), status `installments_complete_audit_pending`."
+---
 # PHYS-D35 — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor role:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** all 40 installments (Inst-01–40), `plan/` files, `00_metadata.json`.

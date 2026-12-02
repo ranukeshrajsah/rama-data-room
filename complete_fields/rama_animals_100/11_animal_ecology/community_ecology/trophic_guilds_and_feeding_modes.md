@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Root 1967; Simberloff & Day 1991; Winemiller 1991; Polis & Strong 1996
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/trophic_guilds_and_feeding_modes.md
+document_type: document
 ---
 
 A trophic guild is a group of species that use the same resources in similar ways — e.g., all insectivorous birds foraging in foliage, all grazers on grasslands. Guild structure describes how feeding resources are partitioned among species. This document examines trophic guilds and their ecological significance.

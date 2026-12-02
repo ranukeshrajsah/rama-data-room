@@ -1,3 +1,10 @@
+---
+title: Santiago ramon y cajal
+corpus_id: figures
+corpus_path: figures/santiago_ramon_y_cajal.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    SANTIAGO RAMON Y CAJAL
         A Comprehensive Biographical and Scientific Study

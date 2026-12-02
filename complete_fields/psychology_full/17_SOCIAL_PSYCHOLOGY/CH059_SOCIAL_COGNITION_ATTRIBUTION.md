@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-059
 keywords: [social-cognition, attribution, fundamental-attribution-error, self-serving-bias, social-psychology, person-perception, causal-attribution]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/17_SOCIAL_PSYCHOLOGY/CH059_SOCIAL_COGNITION_ATTRIBUTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Social Cognition and Attribution

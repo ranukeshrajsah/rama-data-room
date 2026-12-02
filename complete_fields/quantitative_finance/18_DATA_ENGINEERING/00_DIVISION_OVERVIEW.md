@@ -1,3 +1,10 @@
+---
+title: "Division 18: Financial Data Science and Market Data Engineering"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 18: Financial Data Science and Market Data Engineering
 
 ## Overview

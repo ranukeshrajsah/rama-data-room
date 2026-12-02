@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Gergon & Thurston 1974; Reuvers 1976
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/peach_leaf_curl.md
 ---
 
 **Peach leaf curl** is a serious fungal disease of peach (*Prunus persica`) and nectarine, caused by the ascomycete *Taphrina deformans* (Berk.) Tul. It produces characteristic curled, distorted leaves and can reduce yield and tree vigour significantly. It is one of the most important diseases of peach in temperate regions.

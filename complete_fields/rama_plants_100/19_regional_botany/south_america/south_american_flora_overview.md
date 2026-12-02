@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/south_american_flora_overview.md
 ---
 
 **South American flora** is the most species-rich on Earth — ~250,000–300,000 vascular plant species (estimates vary), including the Amazon rainforest, Andean mountains, Atlantic Forest, and Patagonia. The continent's flora reflects Gondwanan heritage, Andean uplift, Amazonian history, and recent Great American Interchange.

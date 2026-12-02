@@ -1,3 +1,11 @@
+---
+title: "13 — Building a Robo-Advisor: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/13_robo_advisor.md
+document_type: document
+last_reviewed: 2026-11-30
+business_model: "charge an annual management fee (0.25%) on AUM; provide automated portfolio management, rebalancing, and tax-loss harvesting."
+---
 # 13 — Building a Robo-Advisor: End-to-End Case Study
 
 ## 13.1 Situation and Mandate

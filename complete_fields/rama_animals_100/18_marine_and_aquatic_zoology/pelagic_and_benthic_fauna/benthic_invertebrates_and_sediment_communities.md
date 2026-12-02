@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/benthic_invertebrates_and_sediment_communities.md
 ---
 
 The benthos—the animals living on or in the seafloor—is the most species-rich component of marine ecosystems and the least understood. Benthic communities range from the intertidal rocks exposed at low tide to the abyssal plains covering much of the deep ocean floor. They include a staggering diversity of invertebrates—polychaete worms, bivalves, crustaceans, echinoderms, molluscs, and cnidarians—plus a smaller but important component of demersal fish. This document describes the structure and ecology of benthic communities, their feeding strategies, the processes that shape them, and the challenges of studying them.

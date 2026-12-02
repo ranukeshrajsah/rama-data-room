@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: solar-physics-agent
 keywords: [space weather, solar storms, geomagnetic storms, solar flares, CMEs, satellite damage, power grids]
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/09_SOLAR_PHYSICS/space_weather.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Space Weather

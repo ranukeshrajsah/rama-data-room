@@ -1,3 +1,10 @@
+---
+title: "Computer Science Master Corpus — Master Index"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/00_MASTER_INDEX/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Computer Science Master Corpus — Master Index
 
 Status: COMPLETE v0.1 (2026-11-25). ~2.1M words, ~915 files, 66 sections.

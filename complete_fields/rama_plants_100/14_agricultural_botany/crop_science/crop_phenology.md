@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_phenology.md
 ---
 
 **Phenology** is the study of the timing of biological events in plants — germination, emergence, tillering, flowering, fruit set, maturity, and senescence. In crops, phenology determines the length of the growing season, the timing of management operations, and the crop's response to environmental variation.

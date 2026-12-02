@@ -1,3 +1,10 @@
+---
+title: "07.10 Structured Notes, CMS Spreads, Callable Exotics, and Curve Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/10_STRUCTURED_NOTES_CMS_SPREADS_CURVE_TRADING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07.10 Structured Notes, CMS Spreads, Callable Exotics, and Curve Trading
 
 ## 1. Introduction

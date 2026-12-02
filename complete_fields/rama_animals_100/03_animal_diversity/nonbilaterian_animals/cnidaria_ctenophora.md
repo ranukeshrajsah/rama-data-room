@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/nonbilaterian_animals/cnidaria_ctenophora.md
 ---
 
 Cnidarians (phylum Cnidaria) and ctenophores (phylum Ctenophora) are non-bilaterian animals — animals without bilateral symmetry — that include jellies, corals, anemones, and comb jellies. They are among the earliest-diverging animal groups, and their phylogenetic relationships are crucial for understanding the early evolution of animals. With roughly 10,000 described cnidarian species and over 100 described ctenophore species found worldwide in marine environments, they are important members of marine ecosystems. This document profiles cnidarian and ctenophore diversity, anatomy, ecology, and evolutionary significance.

@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 37 — GEOPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/installments/PHYS-D37-Inst-13.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D37
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 37
+domain_title: Geophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000 (treatise total; per TOC_AND_ALLOCATION.md)"
+actual_word_count: "~3,200 (this installment; wc -w 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 13; Part 7 complete (Chs. 7.8–7.10 finished Part 7)"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+primary_subjects: "Oceanic, hydrological, and Earth-rotation phenomena"
+related_domains: "PHYS-D08, D09, D10, D11, D14, D16, D17, D35, D36, D39, D42, D44, D48"
+mathematical_requirements: "Ocean circulation dynamics, wave theory, tidal theory, groundwater flow, Earth rotation theory, Love numbers"
+experimental_requirements: "Ocean buoys/Argo floats/altimetry, tide gauges, stream gauges, GNSS, VLBI, SLR"
+secondary_sources: "Wunsch 2005 (ocean inversion); Kalnay 2003; Cazenave & Llovel 2010"
+known_limitations: "Installments 14–17 pending; Parts 8–15 incomplete; entries B07, B13, B32, B33, B35 remain \"(verify)\"-flagged and are not needed for this installment"
+next_installment: "PHYS-D37-Inst-14.md (Part 8 Experiments & Measurement + Part 9 Applications)"
+---
 # PHYSICS DOMAIN 37 — GEOPHYSICS
 
 ```

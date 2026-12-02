@@ -1,3 +1,12 @@
+---
+title: "Annotated Bibliography — Risk Measures, Heavy Tails, and Coherent Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/10_RISK_MEASURES_HEAVY_TAILS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The mathematical and empirical literature on risk measurement, tail risk, coherent and convex risk measures, expected shortfall, heavy-tailed distributions, extreme value theory, and regulatory risk metrics. The annotations emphasize the axiomatic foundations and practical implementation of risk measures."
+---
 # Annotated Bibliography — Risk Measures, Heavy Tails, and Coherent Risk
 
 **Status:** Deep  

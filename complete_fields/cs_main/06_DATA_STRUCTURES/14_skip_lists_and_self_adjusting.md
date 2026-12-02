@@ -13,6 +13,10 @@ sources: [Pugh "Skip Lists: A Probabilistic Alternative to Balanced Trees" 1990;
 evidence_class: mathematically_proven
 related: [ds.balanced_trees, ds.binary_search_trees, ds.hash_tables]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/14_skip_lists_and_self_adjusting.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Skip Lists and Self-Adjusting Search Structures

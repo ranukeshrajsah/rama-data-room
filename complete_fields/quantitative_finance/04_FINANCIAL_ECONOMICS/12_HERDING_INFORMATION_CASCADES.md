@@ -1,3 +1,10 @@
+---
+title: Herding and Information Cascades in Financial Markets
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/12_HERDING_INFORMATION_CASCADES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Herding and Information Cascades in Financial Markets
 
 ## 1. The Herding Problem

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/major_evolutionary_innovations/evolution_of_leaves_microphylls_and_euphylls.md
 ---
 
 **Leaves** are the primary photosynthetic organs of plants, and their evolution was one of the most important innovations in the history of life on land. Leaves dramatically increased the surface area available for photosynthesis, allowing plants to capture more light and support larger bodies. This document traces the evolution of leaves, distinguishing between **microphylls** (small, simple leaves) and **euphylls** (large, complex leaves), and explaining how these different leaf types evolved independently.

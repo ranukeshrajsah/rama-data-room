@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-141
 keywords: [group-therapy, systemic-therapy, family-therapy, group-dynamics, therapeutic-factors, psychoeducation-groups, multifamily-groups]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH141_GROUP_THERAPY_SYSTEMIC.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Group Therapy and Systemic Interventions

@@ -1,3 +1,10 @@
+---
+title: Winston churchill
+corpus_id: figures
+corpus_path: figures/winston_churchill.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                WINSTON CHURCHILL, 1874–1965 CE
      A TREATISE ON THE LIFE, LEADERSHIP, AND ENDURING

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/pericycle.md
 ---
 
 The **pericycle** is a layer of cells just inside the endodermis in roots — it is the outermost layer of the vascular cylinder (stele). It gives rise to lateral roots, part of the vascular cambium, and the cork cambium in roots. The pericycle is essential for root branching and secondary growth.

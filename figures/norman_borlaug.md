@@ -1,3 +1,10 @@
+---
+title: Norman borlaug
+corpus_id: figures
+corpus_path: figures/norman_borlaug.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    NORMAN BORLAUG
                     A Comprehensive Scientific Biography

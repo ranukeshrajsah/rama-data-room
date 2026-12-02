@@ -1,3 +1,10 @@
+---
+title: Rudolf Virchow
+corpus_id: figures
+corpus_path: figures/rudolf_virchow.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Rudolf Virchow
 
 ## Early Life and Medical Training

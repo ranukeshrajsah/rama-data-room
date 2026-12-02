@@ -1,3 +1,10 @@
+---
+title: "Department 25 — Transient Astronomy"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/25_TRANSIENT_ASTRONOMY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 25 — Transient Astronomy
 
 Master-corpus treatises on transient and variable astronomy — time-

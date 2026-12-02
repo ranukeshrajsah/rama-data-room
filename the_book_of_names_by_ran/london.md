@@ -2160,6 +2160,10 @@ source_note: >
   stripped; names omitted in the source (landmarks, markets, universities,
   football clubs, libraries, authors) were completed from standard reference
   knowledge and should be verified during review.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/london.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # London
 

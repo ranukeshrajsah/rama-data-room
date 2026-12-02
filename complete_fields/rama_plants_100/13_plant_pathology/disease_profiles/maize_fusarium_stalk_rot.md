@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Lipps et al. 1999; Reid et al. 1999
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/maize_fusarium_stalk_rot.md
 ---
 
 **Fusarium stalk rot** of maize (*Zea mays`) is caused primarily by *Fusarium verticillioides` (syn. *F. moniliforme`) and related *Fusarium` species. It is one of the most common stalk rots of maize, causing yield losses through stalk lodging, reduced grain fill, and mycotoxin contamination (fumonisin).

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_invertebrate_diversity_and_ecology.md
 ---
 
 Freshwater invertebrates—insects, crustaceans, molluscs, and other invertebrates that live in freshwater habitats—are among the most diverse and important animals in freshwater ecosystems. They play critical roles in nutrient cycling, food webs, and ecosystem function. This document describes freshwater invertebrate diversity, their adaptations, and their ecological importance.

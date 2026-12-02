@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Raven et al. 2013; Graham et al. 2006; Goffinet et al. 2009
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/life_cycles/haploid_and_diploid_generations.md
 ---
 
 Plants alternate between **haploid** (n) and **diploid** (2n) multicellular generations. The haploid generation, the **gametophyte**, produces gametes by mitosis — gametes of plants are typically non-motile cells contained in structures called **gametangia** (antheridia producing male gametes, archegonia producing female gametes in non-seed plants). The diploid generation, the **sporophyte**, produces spores by meiosis within **sporangia**, and the sporogenous cells inside give rise to **tetrads** of spores.

@@ -1,3 +1,10 @@
+---
+title: "Eastern Philosophy, Religion, and the Nature of Existence"
+corpus_id: eastern_philosophy_main_md
+corpus_path: eastern_philosophy_main.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Eastern Philosophy, Religion, and the Nature of Existence
 
 ## An All-Encompassing Comparative Exploration

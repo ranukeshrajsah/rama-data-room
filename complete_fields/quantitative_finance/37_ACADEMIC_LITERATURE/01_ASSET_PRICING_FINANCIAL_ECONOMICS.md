@@ -1,3 +1,12 @@
+---
+title: "Academic Literature — Asset Pricing and Financial Economics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/01_ASSET_PRICING_FINANCIAL_ECONOMICS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Foundational and influential papers/books in asset pricing, market efficiency, factor models, and behavioral finance. Each entry: citation, contribution, and relevance to the corpus."
+---
 # Academic Literature — Asset Pricing and Financial Economics
 
 **Status:** Deep

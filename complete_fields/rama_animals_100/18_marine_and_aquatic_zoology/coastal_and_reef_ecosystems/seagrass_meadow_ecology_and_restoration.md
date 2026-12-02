@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/seagrass_meadow_ecology_and_restoration.md
 ---
 
 Seagrass meadows—underwater grasslands dominated by seagrasses—are among the most productive and valuable coastal ecosystems on Earth. They provide critical habitat for fish, invertebrates, and other animals, and they play important roles in coastal protection, nutrient cycling, and carbon sequestration. This document describes seagrass meadow ecology, its animal communities, and its conservation challenges.

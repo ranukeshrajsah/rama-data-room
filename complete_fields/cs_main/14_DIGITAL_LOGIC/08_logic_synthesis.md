@@ -1,4 +1,4 @@
-\---
+---
 id: "14-08"
 title: "Logic Synthesis: From RTL to Optimized Gate-Level Netlists"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["14-06", "14-09", "14-11"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/08_logic_synthesis.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Logic Synthesis
 

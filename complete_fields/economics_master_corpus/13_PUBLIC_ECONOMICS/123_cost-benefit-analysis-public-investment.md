@@ -5,6 +5,10 @@ department: Public Economics
 status: DRAFT COMPLETE
 agent: devin-specialist-public-economics
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/13_PUBLIC_ECONOMICS/123_cost-benefit-analysis-public-investment.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 123 — Cost-Benefit Analysis and Public Investment

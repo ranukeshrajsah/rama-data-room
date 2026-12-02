@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [models catalog, statistical models, neural network models, foundation models, pretrained models, language models, vision models, reference catalog]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/26_REFERENCE_COLLECTIONS/CH137_MODELS_CATALOG.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Models Catalog — Canonical AI and Information Science Models

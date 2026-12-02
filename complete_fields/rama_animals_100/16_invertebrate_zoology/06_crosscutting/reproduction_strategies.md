@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/reproduction_strategies.md
 ---
 
 Invertebrate reproductive strategies are extraordinarily diverse, reflecting the vast range of body plans, habitats, and life histories in the animal kingdom. Understanding reproduction requires examining sexual and asexual modes, fertilization strategies, development, parental care, and the ecological factors that shape reproductive investment.

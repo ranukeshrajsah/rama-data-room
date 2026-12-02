@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [planetary atmospheric chemistry, atmospheres, photochemistry, ozone, greenhouse gases, Titan, Jupiter, Saturn, Venus, Mars, Earth, exoplanets]
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/planetary_atmospheric_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Planetary Atmospheric Chemistry

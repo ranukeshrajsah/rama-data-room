@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [virulence factors, exotoxins, endotoxin, adhesins, invasins, biofilm, quorum sensing, intracellular pathogens, immune evasion, Koch's postulates, pathogenesis]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH077_BACTERIAL_VIRULENCE_MECHANISMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Virulence Mechanisms

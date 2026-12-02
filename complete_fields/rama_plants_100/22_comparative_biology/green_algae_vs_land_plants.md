@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/green_algae_vs_land_plants.md
 ---
 
 **Green algae** (Chlorophyta and streptophyte algae) and **land plants** (Embryophyta) are the two major clades of Viridiplantae, united by primary chloroplasts descended from a single endosymbiotic cyanobacterium. The land-plant lineage evolved from a unicellular or simple-filamentous streptophyte ancestor roughly 470–500 million years ago (dates remain debated; see `04_plant_evolution`); the differences between the two groups are therefore largely a catalogue of adaptations to terrestrial life. This document compares the traits of each side fairly and identifies which innovations were true novelties, which were elaborations of pre-existing algal features, and which represent convergent re-evolution.

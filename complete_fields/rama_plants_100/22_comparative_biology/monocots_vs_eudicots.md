@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/monocots_vs_eudicots.md
 ---
 
 **Monocots** and **eudicots** are the two great clades of core angiosperms, historically called monocotyledons and dicotyledons. Monocots — grasses, palms, orchids, lilies, aroids, bromeliads — are defined by a suite of correlated characters; eudicots — nearly all other flowering plants including oaks, roses, legumes, and sunflowers — form the larger, more diverse clade. The split is one of the most robust results in plant phylogeny, yet the traits used to distinguish them are not universal, producing a useful tension between diagnostic characters and evolutionary reality.

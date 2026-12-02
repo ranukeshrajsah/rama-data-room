@@ -1,3 +1,10 @@
+---
+title: 04. Structural Breaks in Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/04_Structural_Breaks.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04. Structural Breaks in Financial Time Series
 
 ## 4.1 What Are Structural Breaks?

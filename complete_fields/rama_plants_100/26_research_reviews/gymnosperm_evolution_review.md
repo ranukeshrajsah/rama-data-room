@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/gymnosperm_evolution_review.md
 ---
 
 Gymnosperms are the paraphyletic assemblage of seed-bearing plants that diverged from the lineage leading to angiosperms before the evolution of flowers and fruits. The living gymnosperms comprise four major lineages — cycads (Cycadales), Ginkgoales, conifers (Coniferales, including pines, spruces, firs, cedars, cypresses, and relatives), and the gnetophytes (Ephedra, Gnetum, Welwitschia) — plus several small or relictual groups. Despite their modest extant diversity (~1,000 species versus ~300,000 angiosperms), gymnosperms dominated terrestrial vegetation for over 100 million years during the Mesozoic and remain ecologically dominant in boreal forests, arid mountains, and nutrient-poor soils worldwide. This review synthesizes the phylogenetic position of gymnosperms, the origin of the seed habit, their fossil record, and the evolutionary innovations that shaped their long dominance and eventual decline.

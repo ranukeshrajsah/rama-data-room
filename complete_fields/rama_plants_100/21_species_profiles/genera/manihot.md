@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/manihot.md
 ---
 
 *Manihot* Mill. is the cassava genus of the spurge family Euphorbiaceae, containing the world's most important root crop (*M. esculenta*) and its wild relatives. Cassava is a staple food for hundreds of millions in the tropics.

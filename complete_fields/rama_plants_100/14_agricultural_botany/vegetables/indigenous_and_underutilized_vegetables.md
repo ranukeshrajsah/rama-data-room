@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/vegetables/indigenous_and_underutilized_vegetables.md
 ---
 
 **Indigenous vegetables** are vegetables native to or long cultivated in a particular region, often by local communities. **Underutilized vegetables** are crops with potential for improved production and consumption that are currently neglected by mainstream agriculture and markets. Both groups are important for food security, nutrition, and agrobiodiversity.

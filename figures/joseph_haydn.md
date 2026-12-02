@@ -1,3 +1,10 @@
+---
+title: Joseph haydn
+corpus_id: figures
+corpus_path: figures/joseph_haydn.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        JOSEPH HAYDN
              A Comprehensive Biography

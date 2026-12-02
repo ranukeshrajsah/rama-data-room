@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/comparative_physiology/insect_and_arthropod_physiology.md
 ---
 
 Arthropods — insects, crustaceans, arachnids, myriapods — are the most diverse and abundant animals on Earth, with >1.3 million described species (likely many more). Their physiology is defined by a chitinous exoskeleton, jointed appendages, open circulation, tracheal or gill respiration, and a ventral nervous system with segmental ganglia. This document covers the key physiological systems of insects and other arthropods: molting, circulation, respiration, osmoregulation, muscle, nervous control, and endocrine regulation.

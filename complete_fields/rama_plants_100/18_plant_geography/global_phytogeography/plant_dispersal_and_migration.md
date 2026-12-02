@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/plant_dispersal_and_migration.md
 ---
 
 **Plant dispersal** is the movement of propagules (seeds, spores, fruits, vegetative fragments) away from the parent plant, and **migration** is the resulting shift of a species' range over time. Dispersal ability shapes nearly every phytogeographic pattern — from local patch dynamics to intercontinental disjunctions — and is central to predicting responses to climate change.

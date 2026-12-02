@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/tea.md
 ---
 
 **Tea** (*Camellia sinensis* (L.) Kuntze) is a major beverage crop grown on about 4 million hectares worldwide, primarily in China, India, Kenya, Sri Lanka, and Indonesia. It is valued for its stimulant properties (caffeine, theophylline) and cultural significance.

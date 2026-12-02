@@ -1,3 +1,10 @@
+---
+title: "01 — Dense Linear Algebra: Factorizations and Direct Solvers"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/01_DENSE_LINEAR_ALGEBRA_FACTORIZATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01 — Dense Linear Algebra: Factorizations and Direct Solvers
 
 ## 1.1 Scope and motivation

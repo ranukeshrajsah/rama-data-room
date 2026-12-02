@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.7
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~6,000 (this installment)"
+completion_status: "IN PROGRESS — Installment 8 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–8 complete"
+primary_subjects: "Superconducting wires, magnets, MRI, fusion, accelerators, SQUID magnetometry, quantum devices, detectors, power electronics"
+related_domains: "PHYS-D24 (quantum info), PHYS-D28 (materials), PHYS-D36 (fusion), PHYS-D41 (detectors/instruments), PHYS-D45 (accelerators)"
+mathematical_requirements: "As Parts 4–5"
+experimental_requirements: None assumed
+secondary_sources: "Tinkham; Schrieffer; de Gennes; Leggett; Cyrot & Pavuna"
+known_limitations: "Installments 9–10 pending; Parts 10–15 incomplete"
+next_installment: "PHYS-D29-Inst-09.md (Part 10 Advanced & Specialized Topics)"
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

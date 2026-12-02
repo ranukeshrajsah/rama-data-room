@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Kamoun et al. 2015; Judelson & Blanco-Pérez 2005; Fry 2008
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/oomycete_diseases/late_blight_phytophthora.md
 ---
 
 **Late blight** and **Phytophthora** diseases are caused by oomycete pathogens in the genus *Phytophthora* — the most destructive plant pathogens in history. *Phytophthora infestans*, the causal agent of potato late blight, caused the Irish potato famine in the 1840s and remains one of the most important plant diseases today.

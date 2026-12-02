@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [parallel computing, distributed computing, high-performance computing, cloud computing, statistical software, auditing, archiving, reproducibility, HPC, Spark, Kubernetes, statistical workflows]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/21_STATISTICAL_SOFTWARE/CH088_PARALLEL_DISTRIBUTED_COMPUTING_AUDITING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Parallel, Distributed, and Cloud Computing for Statistics — HPC, Cluster Computing, Cloud Platforms, Auditing, and Archiving

@@ -10,6 +10,7 @@ geographic_scope: tropical and subtropical regions worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/whisk_ferns_psilotum.md
 ---
 
 **Whisk ferns** (*Psilotum* and *Tmesipteris*) are a small group of eusporangiate ferns comprising ~17 species in two genera. They are the simplest living ferns, with dichotomously branched stems, no true leaves, and no roots. Whisk ferns are found in tropical and subtropical regions, often growing as epiphytes or lithophytes on trees and rocks. They are notable for their ancient lineage and their position as the earliest-diverging ferns.

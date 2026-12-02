@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/hevea.md
 ---
 
 *Hevea* Müll.Arg. is the rubber tree genus of the spurge family Euphorbiaceae, containing the world's most important natural rubber source (*H. brasiliensis*) and its wild relatives. It is native to the Amazon Basin and is cultivated throughout the tropical rubber belt.

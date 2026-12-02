@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/primary_metabolism/photosynthate_transport_metabolites.md
 ---
 
 **Photosynthate transport** is the movement of photosynthetic products — primarily sucrose, but also amino acids, organic acids, and signaling molecules — from source tissues (leaves, storage organs) to sink tissues (roots, fruits, seeds, growing tissues). This transport occurs primarily through the **phloem** and involves loading at sources, long-distance transport, and unloading at sinks. Understanding photosynthate transport is essential for understanding plant productivity, carbon partitioning, and responses to environmental stress.

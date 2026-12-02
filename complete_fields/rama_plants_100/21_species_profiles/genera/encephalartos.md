@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/encephalartos.md
 ---
 
 *Encephalartos* Lehm. is a genus of cycads in the family Zamiaceae, containing roughly 60–70 species restricted to southern Africa. Encephalartoses are dioecious, palm-like gymnosperms with pinnate leaves and cone-bearing stems, and they are among the most threatened of all plant genera due to habitat loss and poaching.

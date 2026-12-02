@@ -13,6 +13,10 @@ sources: ["Radford et al., 'Learning Transferable Visual Models From Natural Lan
 evidence_class: experimentally_demonstrated
 related: [rf-013, rf-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-017_multimodal.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Multimodal AI: Unifying Vision, Language, Audio, and Beyond

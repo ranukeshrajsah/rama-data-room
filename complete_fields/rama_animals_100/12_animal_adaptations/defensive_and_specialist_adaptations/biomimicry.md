@@ -11,6 +11,8 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Vincent, Bogatyreva & Bogatyrev 2006; Bhushan 2009; Nishino & Meyers 2017; Bar-Cohen 2006
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/biomimicry.md
+document_type: document
 ---
 
 Biomimicry — the practice of emulating biological systems to solve engineering problems — has produced some of humanity's most successful technologies. Animals have evolved solutions to problems that engineers face: efficient locomotion, strong lightweight materials, water harvesting, adhesion, and more. This document covers notable examples of biomimicry drawn from animal adaptations, their biological basis, and their engineering applications.

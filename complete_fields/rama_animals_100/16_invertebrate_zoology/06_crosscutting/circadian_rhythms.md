@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/circadian_rhythms.md
 ---
 
 Circadian rhythms—endogenous ~24-hour cycles of physiology and behavior—are nearly universal in animals. Invertebrates exhibit diverse circadian behaviors: sleep-like states, activity rhythms, reproductive timing, and migration. Understanding circadian biology requires examining the molecular clockwork, entrainment mechanisms, and ecological functions.

@@ -5,6 +5,10 @@ department: 14 — Geodesy and Geospatial Science
 authoring_agent: AG-W3Q
 date: 2026-11-24
 status: first_pass
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/14_GEODESY_AND_GEOSPATIAL/inSAR_in_geoscience/insar_and_space_geodesy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # InSAR and Space Geodesy

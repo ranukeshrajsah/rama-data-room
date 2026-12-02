@@ -1,3 +1,16 @@
+---
+title: "PHYSICS DOMAIN 07 — STATISTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D07-statistical-mechanics/installments/PHYS-D07-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D07
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+status: "ERRATA — corrections to Installments 04–09 per"
+---
 # PHYSICS DOMAIN 07 — STATISTICAL MECHANICS
 
 ```

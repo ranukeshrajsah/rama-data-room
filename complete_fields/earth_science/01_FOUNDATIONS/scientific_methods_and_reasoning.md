@@ -10,6 +10,10 @@ evidence_notes: |
   science, evidence hierarchy, uncertainty, classification, peer review,
   and reproducibility. Draws on standard philosophy-of-science and
   geoscience methodology literature; no fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/scientific_methods_and_reasoning.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Scientific Methods and Reasoning in Earth Science

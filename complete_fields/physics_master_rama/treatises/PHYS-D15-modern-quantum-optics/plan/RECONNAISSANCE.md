@@ -1,3 +1,13 @@
+---
+title: "PHYS-D15 MODERN AND QUANTUM OPTICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D15-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (11 installments)"
+---
 # PHYS-D15 MODERN AND QUANTUM OPTICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D15-RECON

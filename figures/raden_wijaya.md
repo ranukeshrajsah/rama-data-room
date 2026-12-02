@@ -1,3 +1,10 @@
+---
+title: Raden Wijaya
+corpus_id: figures
+corpus_path: figures/raden_wijaya.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Raden Wijaya
 
 Raden Wijaya (c. 1250–1309) was the founder of the Majapahit Empire, the greatest and last major Hindu-Buddhist empire of the Indonesian archipelago. He established Majapahit around 1293 on the island of Java and ruled as its first king, inaugurating a dynasty that would dominate Southeast Asia for nearly two centuries.

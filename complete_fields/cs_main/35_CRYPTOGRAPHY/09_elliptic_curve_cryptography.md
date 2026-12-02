@@ -13,6 +13,10 @@ sources: ["Hankerson, Menezes, Vanstone — Guide to ECC", "Bernstein — Curve2
 evidence_class: mathematically_proven
 related: [cr-008, cr-006, cr-010]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/09_elliptic_curve_cryptography.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Elliptic Curve Cryptography

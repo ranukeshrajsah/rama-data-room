@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-02", "se-11-04", "se-11-09"]
 status: "IN PROGRESS"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/03_specification_methods.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Software Specification

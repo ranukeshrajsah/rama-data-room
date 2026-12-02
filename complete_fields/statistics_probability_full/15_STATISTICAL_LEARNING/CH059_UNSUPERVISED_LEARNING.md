@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [clustering, k-means, hierarchical clustering, DBSCAN, Gaussian mixture, PCA, dimensionality reduction, t-SNE, UMAP, anomaly detection, isolation forest]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/15_STATISTICAL_LEARNING/CH059_UNSUPERVISED_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Unsupervised Learning — Clustering, Dimensionality Reduction, and Anomaly Detection
 

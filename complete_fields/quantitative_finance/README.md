@@ -1,3 +1,10 @@
+---
+title: quantitative_finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # quantitative_finance
 
 Quantitative Finance Master Corpus — Part of the Rama Platform

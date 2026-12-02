@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [microbial habitats, microbial ecology, soil microbiology, marine microbiology, atmosphere, host-associated microbiome, symbiosis, parasitism, commensalism, pathogen]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/CH002_microbial_habitats_and_microbial_ecology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Habitats, Ecological Distribution, and Microbe–Macrobe Relations

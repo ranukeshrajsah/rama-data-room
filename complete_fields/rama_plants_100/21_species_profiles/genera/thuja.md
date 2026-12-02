@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/thuja.md
 ---
 
 *Thuja* L. is the arborvitae/thuja genus of the cypress family Cupressaceae, containing ~5 species of evergreen coniferous trees native to North America and eastern Asia. Thujas are famous for their scale-like leaves, aromatic wood, and use as ornamental trees and hedges.

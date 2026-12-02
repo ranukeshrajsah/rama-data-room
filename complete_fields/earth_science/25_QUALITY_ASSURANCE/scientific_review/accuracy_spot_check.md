@@ -4,6 +4,10 @@ authoring_agent: AG-TP5
 date: 2026-11-25
 status: completed
 scope: north/earth_science — ~30 treatise files sampled across all 26 content directories (00_MASTER_CONTROL through 26_FINAL_SYNTHESIS)
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/25_QUALITY_ASSURANCE/scientific_review/accuracy_spot_check.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Scientific Accuracy Spot-Check

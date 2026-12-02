@@ -12,6 +12,10 @@ version: "0.2"
 sources: [Sedgewick; Cormen et al.; Fredkin "Trie Memory"]
 related: [ds.b_trees, ds.hash_tables]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/08_tries_and_string_structures.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Tries, Radix Trees, and String Index Structures

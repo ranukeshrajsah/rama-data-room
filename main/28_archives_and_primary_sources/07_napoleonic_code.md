@@ -1,3 +1,11 @@
+---
+title: 07 napoleonic code
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/07_napoleonic_code.md
+document_type: document
+last_reviewed: 2026-11-30
+the_napoleonic_code: THE FOUNDATIONS OF MODERN CIVIL LAW
+---
 ================================================================================
 THE NAPOLEONIC CODE: THE FOUNDATIONS OF MODERN CIVIL LAW
 A Comprehensive Treatise on the Civil Code That Shaped the Modern World

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/bryum.md
 ---
 
 *Bryum* Hedw. is the thread moss genus of the family Bryaceae, containing roughly 200–300 species distributed worldwide. Thread mosses are small, delicate mosses that are among the most common and widespread of all mosses, often found in disturbed habitats and on bare soil.

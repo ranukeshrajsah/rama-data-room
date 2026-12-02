@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Karp (1972)", "Levin (1973)", "Sipser", "Goldreich, Computational Complexity: A Conceptual Perspective"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/05_reductions_karp_levin.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Reductions: Karp, Levin, and the Structure of Hardness

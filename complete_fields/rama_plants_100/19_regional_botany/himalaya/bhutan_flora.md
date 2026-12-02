@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/bhutan_flora.md
 ---
 
 **Bhutan flora** comprises the vascular plants of Bhutan — a small Himalayan kingdom (~38,000 km²) sandwiched between India (Sikkim) and China (Tibet). Despite its modest size, Bhutan has a remarkably rich flora of roughly **5,500–6,000 vascular plant species**, with high endemism in the eastern Himalaya and a flora shaped by its steep elevation gradients, monsoonal climate, and Buddhist-influenced conservation ethic.

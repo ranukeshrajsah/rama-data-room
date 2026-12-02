@@ -3,6 +3,10 @@ title: "Protocol: Gravity and Magnetic Surveys"
 authoring_agent: AG-FIN9
 date: 2026-11-25
 method: gravity_magnetic_surveys
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/16_gravity_magnetic_surveys.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Protocol: Gravity and Magnetic Surveys

@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/09_development_and_reproduction/life_history_senescence/parental_care_and_life_history_tradeoffs.md
 ---
 
 # Parental Care, Life-History Trade-offs, and the Evolution of Reproductive Investment

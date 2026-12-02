@@ -1,3 +1,12 @@
+---
+title: "PHYS-D34 — ERRATA 02 (dated 2026-11-24, reaudit pass)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/installments/PHYS-D34-ERRATA-02.md
+document_type: treatise
+last_reviewed: 2026-11-30
+error: "ERRATA-01 describes the Miller-Jones et al. 2021 Cygnus X-1 measurement as appearing in *Nature Astronomy*."
+correction: "Miller-Jones, J. C. A.; et al., \"Cygnus X-1 contains a 21–solar mass black hole—Implications for massive star winds\" was published in **Science** 371 (2021), 1046–1049, DOI: 10.1126/science.abb3363. The scientific content of E-01.6 (the $21.2 \\pm 2.2\\,M_\\odot$ mass at $2.22^{+0.18}_{-0.17}$ kpc VLBI distance, distinct from Orosz et al. 2011's $14.81 \\pm 1.00\\,M_\\odot$) is unchanged. The source has now been added to the bibliography as [D34-B201] in `plan/BIBLIOGRAPHY.md` Tier 11."
+---
 # PHYS-D34 — ERRATA 02 (dated 2026-11-24, reaudit pass)
 
 *Per S4 protocol: corrections are recorded here; original installment prose is not silently rewritten.*

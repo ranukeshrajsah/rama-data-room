@@ -1,3 +1,11 @@
+---
+title: "PHYS-D16 SPECIAL RELATIVITY — RE-AUDIT (post-errata verification)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D16-special-relativity/audit/PHYS-D16_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** verify disposition of all findings in audit/PHYS-D16_AUDIT.md against installments/PHYS-D16-ERRATA-01.md."
+---
 # PHYS-D16 SPECIAL RELATIVITY — RE-AUDIT (post-errata verification)
 
 **Date:** 2026-11-24 · **Scope:** verify disposition of all findings in audit/PHYS-D16_AUDIT.md against installments/PHYS-D16-ERRATA-01.md.

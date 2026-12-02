@@ -1,3 +1,10 @@
+---
+title: "13. XVA Hedging, Sensitivities, Basel III Treatment, and Cleared vs. Uncleared"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/13_xva_hedging_basel_cleared.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13. XVA Hedging, Sensitivities, Basel III Treatment, and Cleared vs. Uncleared
 
 ## 13.1 Introduction

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Perry & Moens 2011; Jones et al. 2013; Molendijk & Shurtleff 1996
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/nematodes/nematode_infection_and_management.md
 ---
 
 Plant-parasitic nematodes infect plants through specialized structures and mechanisms that allow them to feed on plant tissues. Understanding these mechanisms is essential for developing effective management strategies.

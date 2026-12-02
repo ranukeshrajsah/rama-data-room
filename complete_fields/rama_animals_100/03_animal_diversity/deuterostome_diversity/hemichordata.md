@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/deuterostome_diversity/hemichordata.md
 ---
 
 Hemichordates (phylum Hemichordata) are deuterostome animals — animals with radial cleavage and anus-before-mouth development — that are closely related to chordates. They include two major groups: enteropneusts (acorn worms) and pterobranchs. Hemichordates are marine animals found worldwide in shallow and deep waters, and they are important for understanding the evolution of chordates and the deuterostome body plan. This document profiles hemichordate diversity, anatomy, ecology, and evolutionary significance.

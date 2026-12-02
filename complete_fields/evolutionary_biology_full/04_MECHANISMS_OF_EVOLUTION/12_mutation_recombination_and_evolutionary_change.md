@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mechb
 keywords: [mutation, recombination, linkage disequilibrium, Hill-Robertson interference, background selection, selective sweep, hitchhiking, mutation rate evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/04_MECHANISMS_OF_EVOLUTION/12_mutation_recombination_and_evolutionary_change.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Mutation, Recombination, and Evolutionary Change

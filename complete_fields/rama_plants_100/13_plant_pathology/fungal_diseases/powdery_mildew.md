@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Alexopoulos et al. 1996; Braun & Cook 2012; Glawe 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/fungal_diseases/powdery_mildew.md
 ---
 
 **Powdery mildews** are obligate biotrophic fungal pathogens that cause characteristic white, powdery growth on plant surfaces. They are among the most widespread and economically important plant diseases, affecting a wide range of crops and ornamental plants worldwide.

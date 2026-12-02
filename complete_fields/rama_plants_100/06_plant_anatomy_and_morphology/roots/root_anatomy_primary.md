@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_anatomy_primary.md
 ---
 
 Primary root anatomy describes the tissue organization established by the root apical meristem during primary growth — before secondary thickening begins. The root is organized as concentric layers around a central vascular cylinder, a fundamentally different architecture from the stem's ring of bundles. This concentric organization reflects the root's functions: protection, selective uptake, and transport.

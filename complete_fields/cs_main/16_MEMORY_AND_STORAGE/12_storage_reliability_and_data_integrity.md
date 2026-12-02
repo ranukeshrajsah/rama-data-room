@@ -13,6 +13,10 @@ sources: ["ZFS documentation", "Btrfs documentation", "SNIA Data Integrity Initi
 evidence_class: widely_accepted_practice
 related: ["memstor-008", "memstor-009", "memstor-010", "memstor-011", "memstor-013"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/12_storage_reliability_and_data_integrity.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Storage Reliability and Data Integrity

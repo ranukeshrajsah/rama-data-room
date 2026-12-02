@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/monocot_and_eudicot_radiations.md
 ---
 
 **Monocots** and **eudicots** are the two largest groups of angiosperms, comprising ~70,000 and ~200,000 species respectively. Their diversification in the Cretaceous–Cenozoic was a major event in plant evolution, producing the dominant plant groups of modern ecosystems. This document summarizes the evolutionary history and diversification of monocots and eudicots.

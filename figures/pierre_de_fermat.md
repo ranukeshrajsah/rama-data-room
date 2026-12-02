@@ -1,3 +1,10 @@
+---
+title: Pierre de fermat
+corpus_id: figures
+corpus_path: figures/pierre_de_fermat.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
            PIERRE DE FERMAT, 1607–1665
     A TREATISE ON THE LIFE AND WORK OF THE

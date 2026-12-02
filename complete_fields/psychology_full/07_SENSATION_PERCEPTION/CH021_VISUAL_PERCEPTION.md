@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-021
 keywords: [visual-perception, vision, visual-system, depth-perception, color-perception, object-recognition]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/07_SENSATION_PERCEPTION/CH021_VISUAL_PERCEPTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Visual Perception

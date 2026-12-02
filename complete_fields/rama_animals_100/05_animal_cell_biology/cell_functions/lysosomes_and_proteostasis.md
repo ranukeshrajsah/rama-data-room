@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/lysosomes_and_proteostasis.md
 ---
 
 **Proteostasis** — the maintenance of a functional proteome — is one of the cell's most fundamental tasks. Proteins must be folded correctly, localized properly, and degraded when damaged or obsolete. The **endolysosomal system** (endosomes, lysosomes) and **autophagy** are the cell's recycling and disposal machinery, while the **ubiquitin–proteasome system** handles targeted protein degradation. Together they maintain proteostasis, defend against pathogens, and clear damaged components — and their failure underlies neurodegeneration, lysosomal storage diseases, and aging. This document covers these quality-control systems and their integration with cell physiology.

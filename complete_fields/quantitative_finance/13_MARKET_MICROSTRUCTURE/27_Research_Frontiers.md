@@ -1,3 +1,10 @@
+---
+title: "27. Market Microstructure Research: Methods and Frontiers"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/27_Research_Frontiers.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 27. Market Microstructure Research: Methods and Frontiers
 
 ## 27.1 The Research Landscape

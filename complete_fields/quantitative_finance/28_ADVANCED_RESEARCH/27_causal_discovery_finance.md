@@ -1,3 +1,11 @@
+---
+title: "27 — Causal Discovery in Financial Markets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/27_causal_discovery_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+advantage: "makes minimal assumptions. **Disadvantage:** sensitive to test errors; output is a CPDAG, not a unique DAG."
+---
 # 27 — Causal Discovery in Financial Markets
 
 ## 27.1 From Prediction to Causation

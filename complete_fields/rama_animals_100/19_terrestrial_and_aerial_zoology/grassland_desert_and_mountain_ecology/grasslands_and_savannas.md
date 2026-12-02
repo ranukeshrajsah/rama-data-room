@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/grasslands_and_savannas.md
 ---
 
 Grasslands are ecosystems dominated by grasses and forbs (herbaceous flowering plants) with few or no trees. They range from the temperate prairies of North America and steppes of Eurasia to the tropical savannas of Africa, South America, and Australia. Grasslands are among the most productive terrestrial ecosystems and support a distinctive fauna adapted to open habitats, seasonal climate, and the dominance of grasses. This document describes the structure and ecology of grasslands, the animal communities they support, and the threats they face.

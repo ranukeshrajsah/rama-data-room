@@ -1,3 +1,10 @@
+---
+title: Akhenaten
+corpus_id: figures
+corpus_path: figures/akhenaten.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Akhenaten
 
 Akhenaten, originally named Amenhotep IV, ruled Egypt from approximately 1353 to 1336 BCE during the Eighteenth Dynasty, and remains one of the most provocative figures in ancient Egyptian history. He abandoned Egypt's traditional pantheon in favor of the worship of a single solar deity, the Aten, a god whose power was usually subordinated within a broader polytheistic system. The reform he launched was not merely theological but political and artistic, reshaping royal iconography, temple practice, and even the royal family's public image in ways that had no precedent in Egyptian art.

@@ -1,4 +1,4 @@
-\---
+---
 id: "13-10"
 title: "Cache Coherence and Multicore Systems: MESI, MOESI, and Directory Protocols"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-09", "13-11", "13-13"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/10_cache_coherence_and_multicore.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Cache Coherence and Multicore Systems
 

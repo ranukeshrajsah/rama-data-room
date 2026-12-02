@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/ex_situ_conservation/tissue_culture_and_cryo_collections.md
 ---
 
 **Tissue culture** — growing plant cells, tissues, or organs in vitro — and **cryopreservation** — storing biological material at ultra-low temperatures — are advanced ex situ conservation tools. They enable preservation of species with recalcitrant seeds, maintenance of genetic diversity, and mass propagation for restoration.

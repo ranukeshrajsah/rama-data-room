@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/livestock_species/equines_in_agriculture.md
 ---
 
 Equines—horses, donkeys, and mules—have been used for transportation, agriculture, and military purposes for thousands of years. While their role in developed countries has declined with mechanization, they remain important in developing countries and in specific niches. This document covers the domestication, uses, and management of equines.

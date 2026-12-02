@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/castanea.md
 ---
 
 *Castanea* Mill. is a genus of flowering plants in the family Fagaceae, comprising roughly 8–10 species of deciduous trees native to North America, Europe, and East Asia. The genus is best known for its edible nuts — chestnuts and sweet chestnuts — and its importance as a food source and timber tree.

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-theorya
 keywords: [modern synthesis, population genetics, natural selection, genetic drift, speciation, paleontology]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/05_EVOLUTIONARY_THEORY_AND_MODELS/15_the_modern_evolutionary_synthesis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Modern Evolutionary Synthesis

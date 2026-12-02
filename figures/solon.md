@@ -1,3 +1,10 @@
+---
+title: Solon
+corpus_id: figures
+corpus_path: figures/solon.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                             SOLON
           OF ATHENS, CIRCA 640-560 B.C.

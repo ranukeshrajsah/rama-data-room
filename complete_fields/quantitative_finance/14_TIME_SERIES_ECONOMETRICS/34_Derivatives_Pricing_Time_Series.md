@@ -1,3 +1,10 @@
+---
+title: 34. Derivatives Pricing with Time-Series Models
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/34_Derivatives_Pricing_Time_Series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 34. Derivatives Pricing with Time-Series Models
 
 ## 34.1 Options Pricing Overview

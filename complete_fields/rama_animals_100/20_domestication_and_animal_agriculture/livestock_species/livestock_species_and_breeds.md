@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/livestock_species/livestock_species_and_breeds.md
 ---
 
 Livestock are domesticated animals raised for food, fibre, labour, and other products. This document provides an overview of major livestock species, their domestication history, and the diversity of breeds within each species. It focuses on the biological and agricultural characteristics of livestock rather than detailed production systems.

@@ -1,3 +1,10 @@
+---
+title: "Green and Sustainable Instruments: Green Bonds, Social Bonds, Sustainability-Linked Bonds, and Transition Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/13_GREEN_SUSTAINABLE_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Green and Sustainable Instruments: Green Bonds, Social Bonds, Sustainability-Linked Bonds, and Transition Finance
 
 ## 1. Overview

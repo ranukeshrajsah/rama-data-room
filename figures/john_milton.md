@@ -1,3 +1,10 @@
+---
+title: John Milton
+corpus_id: figures
+corpus_path: figures/john_milton.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # John Milton
 
 ## Life and Formation

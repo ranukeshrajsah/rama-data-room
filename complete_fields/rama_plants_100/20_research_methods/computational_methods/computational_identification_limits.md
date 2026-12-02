@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/computational_identification_limits.md
 ---
 
 Computational identification of plants — from images, DNA sequences, or chemical profiles to species names — faces fundamental limits imposed by biology, data quality, and algorithm design. Understanding these limits is essential for using computational tools responsibly: model outputs are probabilistic, databases are incomplete, and closely related species may be genuinely indistinguishable by the methods used (see `machine_learning_in_botany.md`, `plant_bioinformatics.md`).

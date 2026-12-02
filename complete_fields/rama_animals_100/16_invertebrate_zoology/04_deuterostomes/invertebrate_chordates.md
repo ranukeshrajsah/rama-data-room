@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: subphylum
 anatomical_system: integumentary, digestive, nervous, skeletal
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/04_deuterostomes/invertebrate_chordates.md
 ---
 
 Tunicata (sea squirts, salps, pyrosomes, larvaceans) and Cephalochordata (lancelets) are the invertebrate subphyla of Chordata—the phylum that also contains all vertebrates. They possess the defining chordate features (notochord, dorsal hollow nerve cord, pharyngeal slits, post-anal tail) at least during some life stage, making them essential for understanding the evolution of vertebrates.

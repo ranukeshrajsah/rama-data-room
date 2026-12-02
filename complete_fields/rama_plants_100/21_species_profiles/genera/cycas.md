@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cycas.md
 ---
 
 *Cycas* L. is the sago palm genus of the cycad family Cycadaceae, containing ~100 species of palm-like gymnosperms native to the Old World tropics and subtropics. Cycads are among the most ancient living seed plants.

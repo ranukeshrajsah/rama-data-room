@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_pathogen_effectors_review.md
 ---
 
 Pathogen effectors are molecules produced by plant pathogens that manipulate host processes to promote infection and disease. Effectors are the primary determinants of virulence in many plant–pathogen interactions, and they represent a key target for plant breeding and disease control. This review synthesizes the types of effectors, their mechanisms of action, their role in host–pathogen interactions, and the implications for plant disease resistance.

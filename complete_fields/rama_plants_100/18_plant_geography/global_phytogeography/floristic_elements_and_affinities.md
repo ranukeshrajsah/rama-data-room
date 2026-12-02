@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/floristic_elements_and_affinities.md
 ---
 
 A **floristic element** is a set of taxa within a regional flora that share a common distributional pattern or evolutionary origin. Decomposing a flora into its elements — e.g. the "Mediterranean element", the "Himalayan element", the "cosmopolitan element" — is a standard tool of phytogeography for inferring the history and affinities of a flora. The concept descends from the 19th–20th century work of de Candolle and was formalized by geobotanists such as Engler, Rikli, and Braun-Blanquet.

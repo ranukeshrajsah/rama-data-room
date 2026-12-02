@@ -1,3 +1,10 @@
+---
+title: Zhu Shijie
+corpus_id: figures
+corpus_path: figures/zhu_shijie.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Zhu Shijie
 
 Zhu Shijie (c. 1249–1314) was a Chinese mathematician of the Yuan dynasty

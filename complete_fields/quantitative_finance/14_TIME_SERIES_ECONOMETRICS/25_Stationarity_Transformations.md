@@ -1,3 +1,10 @@
+---
+title: 25. Financial Ratios and Stationarity Transformations
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/25_Stationarity_Transformations.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 25. Financial Ratios and Stationarity Transformations
 
 ## 25.1 When to Transform Financial Data

@@ -1,3 +1,10 @@
+---
+title: Sir issac newton
+corpus_id: figures
+corpus_path: figures/sir_issac_newton.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     SIR ISAAC NEWTON, 1642–1727
      A COMPREHENSIVE TREATISE ON THE LIFE, WORK, AND LEGACY

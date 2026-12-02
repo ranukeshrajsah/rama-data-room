@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_epiphyte_ecology_and_canopy_microhabitats.md
 ---
 
 Tropical rainforest epiphytes—plants that grow on other plants without being parasitic—are among the most diverse and fascinating organisms in tropical rainforests. Epiphytes (e.g., orchids, bromeliads, ferns, mosses) are a major component of rainforest biodiversity, and they play important roles in rainforest ecosystems. This document describes tropical rainforest epiphyte ecology, the animals that live among epiphytes, and the conservation challenges they face.

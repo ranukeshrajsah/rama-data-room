@@ -1,3 +1,10 @@
+---
+title: Jonas salk
+corpus_id: figures
+corpus_path: figures/jonas_salk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JONAS SALK
        A Comprehensive Biography of the Polio Vaccine Pioneer

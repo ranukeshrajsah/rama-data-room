@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-03", "13-06", "13-16"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/04_risc_vs_cisc.md
+document_type: document
+last_reviewed: 2026-12-01
 ---
 
 # RISC vs. CISC

@@ -1,3 +1,10 @@
+---
+title: "Ewuare the Great (Ewuare I of Benin)"
+corpus_id: figures
+corpus_path: figures/ewuae_eweka.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ewuare the Great (Ewuare I of Benin)
 
 Ewuare the Great, also called Ewuare I or Ogiso-n'Erhu-Edo, was Oba of the Kingdom of Benin in what is now Nigeria. He reigned roughly from 1440 to 1473 and is regarded as the greatest ruler in Benin's history, credited with transforming the kingdom into a major military and commercial power and with establishing many of the institutions and traditions that defined Benin for centuries afterward.

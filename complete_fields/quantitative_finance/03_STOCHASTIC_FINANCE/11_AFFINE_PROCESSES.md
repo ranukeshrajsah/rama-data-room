@@ -1,3 +1,10 @@
+---
+title: Affine Processes and Transform Methods in Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/11_AFFINE_PROCESSES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Affine Processes and Transform Methods in Finance
 
 ## 1. Introduction

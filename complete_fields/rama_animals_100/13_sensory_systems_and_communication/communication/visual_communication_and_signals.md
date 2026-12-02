@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bradbury & Vehrencamp 2012; Endler 1992; Marshall 2000; Guilford & Dawkins 1991
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/visual_communication_and_signals.md
+document_type: document
 ---
 
 Visual signals — colour, pattern, movement, and posture — are a major channel of animal communication. They convey information about species identity, sex, reproductive state, health, dominance, and emotion. This document covers the diversity of visual signals, their mechanisms, and their evolutionary dynamics.

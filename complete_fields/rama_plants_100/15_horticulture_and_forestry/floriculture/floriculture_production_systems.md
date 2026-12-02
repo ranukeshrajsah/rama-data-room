@@ -10,6 +10,7 @@ geographic_scope: global — floriculture industry
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/floriculture/floriculture_production_systems.md
 ---
 
 **Floriculture production systems** encompass the cultivation of ornamental plants — cut flowers, potted flowering plants, foliage plants, and nursery stock — in commercial production systems optimized for quality, timing, and market demand. Floriculture is a major component of horticulture, with global trade dominated by a few major crops and significant production in the Netherlands, Colombia, Kenya, Ethiopia, Ecuador, and the United States.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/omics/plant_genomics.md
 ---
 
 Plant genomics is the large-scale study of plant genomes — their structure, function, evolution, and variation — using sequencing, bioinformatics, and functional analysis. It has been transformed by next-generation sequencing (NGS), producing reference genomes for hundreds of species and enabling pangenome, population genomics, and comparative genomics at unprecedented scale (Arabidopsis Genome Initiative 2000; see `genomes/` files; see `transcriptomics.md`, `multi_omics_integration.md`).

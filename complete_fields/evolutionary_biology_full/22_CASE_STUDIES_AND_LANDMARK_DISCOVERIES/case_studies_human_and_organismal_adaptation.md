@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-caseb
 keywords: [high-altitude adaptation, EPAS1, Denisovan introgression, sickle-cell trait, balancing selection, polar bears, Ursus maritimus]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/case_studies_human_and_organismal_adaptation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Case Studies — Human and Organismal Adaptation

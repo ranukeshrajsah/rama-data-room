@@ -1,4 +1,4 @@
-\---
+---
 id: "14-06"
 title: "Hardware Description Languages: Verilog, SystemVerilog, and VHDL"
 domain: "Digital Logic"
@@ -17,7 +17,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["14-04", "14-08", "14-11"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/06_hardware_description_languages.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Hardware Description Languages
 

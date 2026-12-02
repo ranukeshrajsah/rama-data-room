@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-6
 keywords: [bacterial cell envelope, peptidoglycan, outer membrane, periplasm, capsule, S-layer, flagella, pili, fimbriae, nucleoid, plasmids, endospores, magnetosomes, bacterial cytoskeleton, cell division, inclusion bodies]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/006_bacterial_cell_structure_and_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bacterial Cell Structure and Architecture

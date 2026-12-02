@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-foundations
 evidence_labels: [DIRECTLY OBSERVED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/02_FOUNDATIONS_OF_ASTRONOMY/scientific_method_astronomical_research.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Scientific Method in Astronomical Research

@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 23 — NUCLEAR PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/installments/PHYS-D23-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D23
+department: "V — Quantum and Fundamental Physics"
+domain_number: 23
+domain_title: Nuclear Physics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "80,736 cumulative (this installment 12,645 by wc -w)"
+completion_status: "INSTALLMENTS COMPLETE — AUDIT PENDING (Installment 10 of 10, FINAL)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–9 of this treatise (all models, phenomena, equations, methods, and applications §§1–§9); graduate nuclear theory, reaction theory, and nuclear astrophysics"
+related_domains: "PHYS-D03, PHYS-D18, PHYS-D19, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D26, PHYS-D31, PHYS-D32, PHYS-D33, PHYS-D36, PHYS-D40, PHYS-D41, PHYS-D42, PHYS-D43, PHYS-D45, PHYS-D49"
+experimental_requirements: "None assumed; radioactive-beam facility methods per Part 8"
+primary_sources: "plan/BIBLIOGRAPHY.md keys B01–B126 (all tiers); CODATA 2022 [D23-B102]; AME2020 [D23-B45]; NUBASE2012 [D23-B44]"
+next_installment: "NONE — series complete; audit stage next (AUDIT_PROMPT.md → audit/PHYS-D23_AUDIT.md)"
+---
 # PHYSICS DOMAIN 23 — NUCLEAR PHYSICS
 
 ```

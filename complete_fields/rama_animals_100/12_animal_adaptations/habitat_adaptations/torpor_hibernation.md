@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Geiser 2004; Ruf & Geiser 2015; Heldmaier & Elvert 1994; Barnes 1989
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/torpor_hibernation.md
+document_type: document
 ---
 
 Torpor and hibernation are energy-saving states — animals reduce metabolic rate, body temperature, and activity to survive periods of resource scarcity, cold, or drought. Hibernation is seasonal torpor — long-term dormancy during winter. Torpor may be daily (heterothermy) or seasonal. This document examines torpor and hibernation in depth.

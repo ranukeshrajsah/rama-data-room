@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-151
 keywords: [behavior-analysis, ecological-momentary-assessment, naturalistic-observation, habit, intervention]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/09_LEARNING_BEHAVIOURAL/CH151_BEHAVIOR_ANALYSIS_NATURAL_SETTINGS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavior Analysis in Natural Settings and Ecological Momentary Intervention

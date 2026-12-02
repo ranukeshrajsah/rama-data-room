@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/omics/multi_omics_integration.md
 ---
 
 Multi-omics integration combines data from multiple omics layers — genomics, transcriptomics, proteomics, metabolomics, epigenomics, and phenomics — to build a systems-level understanding of plant biology. No single omics layer captures the full picture: DNA sequence is static, RNA is transient, proteins are functional, metabolites are the chemical phenotype, and phenotypes are the integrated output. Integration links these layers to reveal causal mechanisms, regulatory networks, and predictive models (see `transcriptomics.md`, `proteomics.md`, `metabolomics.md`, `epigenomics.md`, `phenomics.md`).

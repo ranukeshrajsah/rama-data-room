@@ -10,6 +10,7 @@ geographic_scope: global — all land plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/tissues/tissue_systems_overview.md
 ---
 
 Vascular plants (tracheophytes) are organized into three principal tissue systems — **dermal tissue**, **ground tissue**, and **vascular tissue** — each performing distinct functions while interdigitating with the others at organ interfaces. This document provides the framework; the dermal, ground, and vascular systems are treated in detail in `dermal_tissue.md`, `ground_tissue.md`, and `vascular_tissue.md`.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/bat_ecology_and_acoustic_navigation.md
 ---
 
 Bats are the only mammals capable of powered flight, and they are among the most diverse and ecologically important mammals on Earth. With over 1,400 described species—about 20% of all mammal species—bats occupy nearly every terrestrial habitat except the polar regions and the highest mountains. They are divided into two suborders: Yinpterochiroptera (mostly Old World fruit bats and relatives) and Yangochiroptera (mostly echolocating insectivorous bats). This document describes bat biology and ecology, their adaptations for flight and echolocation, their ecological roles, and the threats they face.

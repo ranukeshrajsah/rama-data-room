@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [constraint satisfaction, CSP, arc consistency, backtracking, SAT solving, SMT, constraint propagation, neuro-symbolic AI, differentiable reasoning, neural theorem proving]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/03_CLASSICAL_SYMBOLIC_AI/CH015_CONSTRAINT_REASONING_NEURO_SYMBOLIC.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Constraint Reasoning and Hybrid Neuro-Symbolic AI

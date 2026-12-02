@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/celastraceae.md
 ---
 
 **Celastraceae** (the staff-tree family) is a large family of roughly **1,300–1,400 species** in ~90–100 genera (POWO estimates). Members are predominantly **woody trees, shrubs, or lianas**, characterized by **simple, usually alternate leaves**, **small, often unisexual or bisexual flowers**, **superior ovaries**, and **capsule, berry, or samara fruits**. The family includes important timber trees (*Euonymus*, *Maytenus*) and some species with medicinal alkaloids (*Maytenus* — maytansine).

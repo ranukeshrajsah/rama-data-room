@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/wildlife_health/wildlife_disease_surveillance_methods.md
 ---
 
 Wildlife disease surveillance is the systematic collection, analysis, and interpretation of data on disease in wild animal populations. It is essential for early detection of emerging diseases, monitoring known diseases, and informing management decisions. This document covers surveillance methods, their strengths and limitations, and best practices.

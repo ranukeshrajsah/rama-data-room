@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_ecophysiology_and_climate_adaptation.md
 ---
 
 **Crop ecophysiology** is the study of how crops interact with their environment at the whole-plant level, and how they can be adapted to changing climates. As climate change alters growing conditions worldwide, ecophysiology is central to identifying adaptation strategies.

@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/bryophyte_ecology_and_evolution.md
 ---
 
 Bryophytes — liverworts, mosses, and hornworts — are the earliest-diverging lineages of extant land plants and occupy a unique ecological niche as non-vascular plants. Their ecology and evolution are intimately linked: the constraints of their body plan (no true vascular tissue, water-dependent reproduction) have shaped their distribution, community roles, and evolutionary history. Understanding bryophyte ecology requires understanding their physiology, life history, and interactions with other organisms.

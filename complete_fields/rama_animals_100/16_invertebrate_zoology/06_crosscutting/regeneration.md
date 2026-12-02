@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: digestive, nervous, skeletal
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/regeneration.md
 ---
 
 Regeneration—the ability to replace lost or damaged tissues, organs, or whole body parts—is widespread among invertebrates and varies enormously in scope, from wound healing to complete restoration of an animal from a fragment. Understanding regeneration requires distinguishing different regenerative capacities: morphallaxis (reorganization of existing tissue), epimorphosis (regrowth from a proliferative blastema), and compensatory regeneration (replacement of a specific organ).

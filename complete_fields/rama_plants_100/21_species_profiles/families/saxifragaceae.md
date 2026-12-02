@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan, concentrated in temperate and alpine 
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/saxifragaceae.md
 ---
 
 **Saxifragaceae** (the saxifrage family) is a family of roughly **600–700 species** in ~40–50 genera (POWO estimates; counts vary). Members are predominantly **herbs or small shrubs**, characterized by **alternate or opposite leaves** (often with toothed or lobed margins), **small, actinomorphic flowers** with **4–5 sepals and petals**, **superior or inferior ovaries**, and **capsule fruits**. The family includes *Saxifraga* (saxifrages), *Heuchera* (coral bells), *Astilbe*, and *Rodgersia*.

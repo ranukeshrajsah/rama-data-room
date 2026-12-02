@@ -1,3 +1,10 @@
+---
+title: Steve jobs
+corpus_id: figures
+corpus_path: figures/steve_jobs.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   STEVE JOBS, 1955–2011 CE
      A TREATISE ON THE LIFE, COMPUTING, AND ENDURING

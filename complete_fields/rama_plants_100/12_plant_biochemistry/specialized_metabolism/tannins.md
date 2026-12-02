@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/specialized_metabolism/tannins.md
 ---
 
 **Tannins** are polyphenolic compounds that bind and precipitate proteins — astringent compounds found in many plants (tea, wine, oak bark, sumac, quebracho). They are divided into **hydrolyzable tannins** (esters of gallic or ellagic acid with glucose) and **condensed tannins** (proanthocyanidins — polymers of flavan-3-ols). Tannins serve functions in defense against herbivores and pathogens, UV protection, and—importantly for humans—are major determinants of wine and tea quality.

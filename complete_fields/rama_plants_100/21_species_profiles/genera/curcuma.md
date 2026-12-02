@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/curcuma.md
 ---
 
 *Curcuma* L. is a genus of flowering plants in the family Zingiberaceae, comprising roughly 80–100 species of herbaceous perennials native to tropical Asia and the Pacific. The genus is best known for *Curcuma longa* — turmeric — one of the world's most important spices and medicinal plants.

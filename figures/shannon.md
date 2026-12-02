@@ -1,3 +1,10 @@
+---
+title: Shannon
+corpus_id: figures
+corpus_path: figures/shannon.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     CLAUDE SHANNON
       A Comprehensive Scientific Biography

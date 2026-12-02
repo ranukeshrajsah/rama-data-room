@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_ecology/plant_volatiles_and_communication.md
 ---
 
 **Plant volatile organic compounds (VOCs)** are low-molecular-weight compounds that readily vaporize at ambient temperatures and mediate a wide range of ecological interactions — pollinator attraction, herbivore defense, pathogen defense, plant-plant communication, and interactions with beneficial microbes. Over 1,000 VOCs have been identified in plants, and they are among the most important chemical mediators of plant ecology. This document covers VOC chemistry and ecological roles; specific compound classes are detailed in `12_plant_biochemistry/chemical_defense/volatile_organic_compounds.md` and `12_plant_biochemistry/specialized_metabolism/`.

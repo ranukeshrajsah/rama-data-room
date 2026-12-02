@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/vitis.md
 ---
 
 *Vitis* L. is the grape genus of the grapevine family Vitaceae, containing the domesticated grape (*V. vinifera*) and dozens of wild species of enormous economic and ecological importance. Grapes are among the oldest cultivated plants and a foundation of global viticulture.

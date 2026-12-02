@@ -1,3 +1,10 @@
+---
+title: Darius i
+corpus_id: figures
+corpus_path: figures/darius_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      DARIUS I, 522–486 BCE
      A TREATISE ON THE LIFE, ADMINISTRATIVE

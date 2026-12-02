@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-194
 keywords: [neurodevelopmental-assessment, autism, adhd, cultural-fairness, diagnosis]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH194_NEURODEVELOPMENTAL_ASSESSMENT_CULTURES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neurodevelopmental Assessment Across Cultures and Contexts

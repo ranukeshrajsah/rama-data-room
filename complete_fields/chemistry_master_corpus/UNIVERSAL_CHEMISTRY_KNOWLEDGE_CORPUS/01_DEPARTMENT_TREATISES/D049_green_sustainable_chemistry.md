@@ -1,3 +1,10 @@
+---
+title: "D049 — Green and Sustainable Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D049_green_sustainable_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D049 — Green and Sustainable Chemistry
 - Domain ID: D049
 - Department: X — Computational, Advanced and Emerging Chemistry

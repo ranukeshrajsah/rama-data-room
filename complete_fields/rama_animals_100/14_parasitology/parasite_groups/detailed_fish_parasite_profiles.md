@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/parasite_groups/detailed_fish_parasite_profiles.md
 ---
 
 This document provides detailed profiles of major fish parasite groups, expanding on the overview in *Fish and Aquatic Parasites*. It covers monogeneans, digeneans, cestodes, nematodes, acanthocephalans, myxozoans, and crustacean ectoparasites with attention to life cycles, pathology, and aquaculture significance.

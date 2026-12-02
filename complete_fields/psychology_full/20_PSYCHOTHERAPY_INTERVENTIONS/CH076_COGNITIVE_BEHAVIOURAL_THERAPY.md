@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-076
 keywords: [cognitive-behavioral-therapy, cbt, exposure-therapy, cognitive-restructuring, behavioral-activation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/20_PSYCHOTHERAPY_INTERVENTIONS/CH076_COGNITIVE_BEHAVIOURAL_THERAPY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cognitive Behavioural Therapy

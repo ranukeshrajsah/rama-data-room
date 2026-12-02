@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/oleaceae.md
 ---
 
 **Oleaceae** (the olive family) is a moderate-size cosmopolitan family with roughly **900–1,000 species** in ~25–30 genera (POWO estimates). Members are predominantly woody plants (trees and shrubs, rarely herbs) characterized by **opposite leaves** (often compound or simple), **4-merous flowers** with a **fused corolla** (often tubular or funnel-shaped), **superior ovaries**, and often **drupes** or **capsules** as fruits. The family includes many important food crops, timber species, and ornamental plants.

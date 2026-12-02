@@ -1,3 +1,10 @@
+---
+title: "15.2 Financial Feature Engineering II: Alternative Data, Text, and Microstructure Features"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/02_FINANCIAL_FEATURE_ENGINEERING_ALT_DATA_TEXT_MICROSTRUCTURE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.2 Financial Feature Engineering II: Alternative Data, Text, and Microstructure Features
 
 ## 1.2.1 Overview and Scope

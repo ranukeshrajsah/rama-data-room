@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/gymnosperm_reproduction_cones_pollen.md
 ---
 
 Gymnosperms reproduce by **seeds** — structures containing an embryo and stored food, protected by a seed coat. This is a key evolutionary innovation that distinguishes them from ferns and lycophytes. Gymnosperm reproduction involves cones, pollen, and seeds, and provides insights into the evolution of plant reproduction.

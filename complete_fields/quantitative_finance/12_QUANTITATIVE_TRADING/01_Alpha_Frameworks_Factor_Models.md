@@ -1,3 +1,10 @@
+---
+title: "01 — Alpha Generation Frameworks and Factor Models in Quantitative Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/01_Alpha_Frameworks_Factor_Models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01 — Alpha Generation Frameworks and Factor Models in Quantitative Trading
 
 ## 1.1 The Alpha Framework

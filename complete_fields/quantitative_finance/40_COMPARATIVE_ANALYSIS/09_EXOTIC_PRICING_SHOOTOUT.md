@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Exotic Pricing Shootout: BSM vs Heston vs Rough Volatility for Path-Dependent Options"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/09_EXOTIC_PRICING_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of Black–Scholes–Merton, Heston stochastic volatility, and rough volatility models for pricing exotic/path-dependent options (barriers, Asians, lookbacks, cliquets, variance swaps)."
+---
 # Comparative Analysis — Exotic Pricing Shootout: BSM vs Heston vs Rough Volatility for Path-Dependent Options
 
 **Status:** Deep (expanded)

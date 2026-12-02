@@ -1,3 +1,10 @@
+---
+title: "03.19 Stochastic Volatility Models: Heston, SABR, and Rough Volatility in Practice"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/19_STOCHASTIC_VOLATILITY_HESTON_SABR_ROUGH_VOL.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03.19 Stochastic Volatility Models: Heston, SABR, and Rough Volatility in Practice
 
 ## 1. Introduction

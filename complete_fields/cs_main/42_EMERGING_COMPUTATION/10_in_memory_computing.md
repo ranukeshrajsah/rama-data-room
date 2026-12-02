@@ -18,6 +18,10 @@ verification_status: "unverified_draft"
 evidence_class: "experimentally_demonstrated"
 related: ["em-002", "em-006", "em-013"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/42_EMERGING_COMPUTATION/10_in_memory_computing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # In-Memory Computing Architectures

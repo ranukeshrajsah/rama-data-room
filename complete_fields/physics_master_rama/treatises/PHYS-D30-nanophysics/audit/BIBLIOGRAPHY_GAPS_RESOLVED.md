@@ -1,3 +1,12 @@
+---
+title: "PHYS-D30 — Bibliography Gap Audit (Stage 4)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` gap fill from SESSION CONTINUITY RECORDs of `installments/PHYS-D30-Inst-01.md` through `Inst-03.md`, `00_metadata.json` `known_limitations`, `plan/TOC_AND_ALLOCATION.md`, and named-but-uncited works in installment prose."
+method: "every candidate below was verified against publisher/journal records via web search (APS, Springer, Elsevier, JETP, JPSJ, INSPIRE, ADS). Nothing was fabricated. Entries use the next free keys B65–B84, appended in a new section at the end of `plan/BIBLIOGRAPHY.md` (numbering continues; existing 64 entries untouched). `00_metadata.json` and installment files were **not** modified — the `\"references\": \"plan/BIBLIOGRAPHY.md (64 entries)\"` field in `00_metadata.json` is now stale and should be update"
+---
 # PHYS-D30 — Bibliography Gap Audit (Stage 4)
 
 **Date:** 2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` gap fill from SESSION CONTINUITY RECORDs of `installments/PHYS-D30-Inst-01.md` through `Inst-03.md`, `00_metadata.json` `known_limitations`, `plan/TOC_AND_ALLOCATION.md`, and named-but-uncited works in installment prose.

@@ -1,3 +1,10 @@
+---
+title: Maria gaetana agnesi
+corpus_id: figures
+corpus_path: figures/maria_gaetana_agnesi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MARIA GAETANA AGNESI
          A Comprehensive Scientific Biography

@@ -13,6 +13,10 @@ sources: ["Ceruzzi, 'A History of Modern Computing' (2003)", "Freiberger & Swain
 evidence_class: historically_documented
 related: [ch-003, ch-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-004_microprocessor_pc.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Microprocessor and the Personal Computer Revolution

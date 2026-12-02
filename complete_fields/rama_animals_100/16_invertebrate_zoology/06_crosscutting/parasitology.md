@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/parasitology.md
 ---
 
 Parasitology is the study of parasites and their relationships with hosts. Invertebrates are both parasites (of plants and animals) and hosts (of microbes and other parasites). This document examines host–parasite interactions, transmission, immune evasion, and the ecological and evolutionary significance of parasitism.

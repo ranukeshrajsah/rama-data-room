@@ -1,3 +1,10 @@
+---
+title: Thomas aquinas
+corpus_id: figures
+corpus_path: figures/thomas_aquinas.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   THOMAS AQUINAS, 1225–1274 CE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

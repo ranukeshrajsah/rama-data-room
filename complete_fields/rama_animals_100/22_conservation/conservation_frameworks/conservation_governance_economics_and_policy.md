@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary conservation governance
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/conservation_frameworks/conservation_governance_economics_and_policy.md
 ---
 
 Conservation is ultimately a political and economic process as well as a biological one. Scientific knowledge can identify threats and solutions, but implementation depends on laws, institutions, funding, incentives and political will. Conservation economics examines how scarce resources are allocated, how benefits and costs are distributed and how incentives shape behavior. Governance examines who makes decisions, who has authority and who is accountable. Policy translates these into laws, regulations, incentives and programs.

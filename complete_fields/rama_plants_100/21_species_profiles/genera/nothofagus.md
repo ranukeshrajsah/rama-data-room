@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/nothofagus.md
 ---
 
 *Nothofagus* Blume is a genus of flowering plants in the family Nothofagaceae, comprising roughly 35 species of evergreen and deciduous trees native to the southern hemisphere — Australia, New Zealand, New Guinea, New Caledonia, and South America. The genus is best known for its dominance in southern temperate forests and its importance as a timber tree.

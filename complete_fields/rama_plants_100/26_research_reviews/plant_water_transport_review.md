@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_water_transport_review.md
 ---
 
 Water transport in plants is driven by the transpiration stream: water evaporates from leaf surfaces (transpiration), creating negative pressure (tension) that pulls water upward through the xylem from roots to leaves. This cohesion-tension mechanism — proposed by Dixon in 1894 and refined by Tyree and others — explains how plants move water against gravity without a pump. Xylem hydraulics is central to plant physiology, determining drought tolerance, productivity, and survival in water-limited environments. This review synthesizes the mechanisms of water transport, the evidence for and against cohesion-tension, the role of xylem structure and function, and the adaptations that enable plants to survive extreme drought.

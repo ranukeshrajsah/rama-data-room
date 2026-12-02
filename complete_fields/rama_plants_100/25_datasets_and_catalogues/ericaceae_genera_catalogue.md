@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, strongly centred in the N. hemisphere
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Ericales, Ericaceae); POWO; World Checklist of Ericaceae; Kron et al. 2002; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/ericaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Ericaceae (Heath/Bilberry/Cranberry/Blueberry Family) — Major Genera Catalogue

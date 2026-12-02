@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/combined_stress_acclimation_and_memory.md
 ---
 
 **Combined stress** refers to the simultaneous or sequential occurrence of multiple abiotic or biotic stresses — drought + heat, salinity + drought, cold + high light, pathogen + nutrient deficiency — which is the norm rather than the exception in natural and agricultural environments. Plants respond to combined stresses through overlapping and interacting signaling pathways, often with non-additive effects (synergistic damage or antagonistic protection). **Stress acclimation** is the process by which plants increase tolerance to subsequent stress after exposure to non-lethal stress; **stress memory** (or priming) is the persistence of this tolerance after the stress has passed, mediated by epigenetic and metabolic changes that "remember" the stress experience.

@@ -1,3 +1,11 @@
+---
+title: Prerequisite Graph
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/PREREQUISITE_GRAPH.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Machine-checkable in principle; maintained by hand. Edge list below is the canonical dependency relation: *A → B* means \"coverage of A should precede or accompany coverage of B.\" It is deliberately not a strict topological order — cycles exist (e.g., volatility ↔ derivatives) and are marked."
+---
 # Prerequisite Graph
 
 **RQFI Corpus — Master Index Supplement**

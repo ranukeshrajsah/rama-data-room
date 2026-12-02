@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["GraphQL Specification (GraphQL Foundation)", "Facebook Engineering, 'GraphQL: A Data Query Language', 2015", "gRPC documentation, CNCF", "RFC 6455 WebSocket", "WHATWG Server-Sent Events"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/13_graphql_and_api_paradigms.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # GraphQL and Modern API Paradigms

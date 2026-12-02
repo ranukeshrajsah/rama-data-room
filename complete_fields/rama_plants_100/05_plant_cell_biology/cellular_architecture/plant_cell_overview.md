@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/plant_cell_overview.md
 ---
 
 A plant cell is a eukaryotic cell that, unlike an animal cell, is enclosed in a rigid extracellular matrix of polysaccharides, contains membrane-bound organelles dedicated to photosynthesis, starch storage, and hormone biosynthesis, and is interconnected to its neighbors through channels called plasmodesmata. This document introduces the architecture and defining features of the plant cell and situates the organelle-level topics covered elsewhere in this subfolder.

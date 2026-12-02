@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-162
 keywords: [adolescent-development, risk-taking, peer-influence, identity, mental-health]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/14_DEVELOPMENTAL_PSYCHOLOGY/CH162_ADOLESCENT_DEVELOPMENT_RISK.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Adolescent Development, Risk, and Opportunity

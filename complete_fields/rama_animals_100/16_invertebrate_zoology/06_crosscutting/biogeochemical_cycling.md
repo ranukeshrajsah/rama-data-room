@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/biogeochemical_cycling.md
 ---
 
 Invertebrates are major drivers of biogeochemical cycles—the movement of elements through living and non-living systems. This document examines how invertebrates contribute to the cycling of carbon, nitrogen, phosphorus, sulfur, and other elements.

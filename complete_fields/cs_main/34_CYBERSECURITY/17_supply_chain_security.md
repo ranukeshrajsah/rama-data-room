@@ -13,6 +13,10 @@ sources: ["SLSA framework (slsa.dev)", "in-toto specification", "NTIA SBOM minim
 evidence_class: widely_accepted_practice
 related: [cs-005, cs-009, cs-012]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/17_supply_chain_security.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Supply Chain Security

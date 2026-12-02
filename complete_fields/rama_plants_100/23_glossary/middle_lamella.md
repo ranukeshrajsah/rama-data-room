@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/middle_lamella.md
 ---
 
 The **middle lamella** is the pectin-rich layer between adjacent plant cell walls — it is the first structure formed during cell division and serves as the cementing material that holds cells together. It is the outermost layer of the cell wall, shared between two adjacent cells.

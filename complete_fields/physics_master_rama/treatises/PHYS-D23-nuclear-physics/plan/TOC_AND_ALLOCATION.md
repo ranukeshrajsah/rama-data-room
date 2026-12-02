@@ -1,3 +1,12 @@
+---
+title: "PHYS-D23 NUCLEAR PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+target_justification: "Blueprint §13 assigns D23 the standard 75k band; this treatise is elevated to 80,000 (documented deviation) because it must cover two equally deep pillars — nuclear *structure* (structure phenomena are exceptionally broad: shell, collective, pairing, exotic nuclei) and nuclear *reactions* (compound/direct/semi-direct, transfer, fusion, fission dynamics) — plus a substantial decay-mode and nuclear-astrophysics-interface surface that D22/D32 do not own. Allocation increases P3/P4/P5/P7 relative to"
+---
 # PHYS-D23 NUCLEAR PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

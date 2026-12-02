@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/elaeis.md
 ---
 
 *Elaeis* Jacq. is the oil palm genus of the palm family Arecaceae, containing the African oil palm (*E. guineensis*) — the world's most productive oil crop — and a second species, the American oil palm (*E. oleifera*).

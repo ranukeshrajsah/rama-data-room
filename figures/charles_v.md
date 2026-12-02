@@ -1,3 +1,10 @@
+---
+title: "Charles V, Holy Roman Emperor"
+corpus_id: figures
+corpus_path: figures/charles_v.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Charles V, Holy Roman Emperor
 
 Charles V (1500–1558), also known as Charles I of Spain, was the ruler of one of the largest empires in European history. As Holy Roman Emperor from 1519 to 1556 and King of Spain from 1516 to 1556, he controlled territories stretching from Spain and the Netherlands to Austria, Germany, Italy, and the Americas. He abdicated in 1556 and spent his final years in a monastery.

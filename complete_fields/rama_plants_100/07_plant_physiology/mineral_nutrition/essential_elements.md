@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/mineral_nutrition/essential_elements.md
 ---
 
 **Essential mineral elements** are inorganic nutrients that plants must obtain from the environment because they cannot be synthesized from carbon, hydrogen, or oxygen obtained from air and water. A truly essential element satisfies three criteria: (1) the plant cannot complete its life cycle without it; (2) its function is specific and cannot be replaced by another element; and (3) it is directly involved in plant metabolism. Seventeen elements meet these criteria for most higher plants; a few additional elements are essential for specific taxa (e.g., silicon for many grasses, selenium for some accumulators). This document surveys the elements, their physiological roles, and the framework for diagnosing deficiency and optimizing supply.

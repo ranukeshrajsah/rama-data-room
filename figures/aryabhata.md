@@ -1,3 +1,10 @@
+---
+title: Aryabhata
+corpus_id: figures
+corpus_path: figures/aryabhata.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ARYABHATA, c. 476–550 CE
      A TREATISE ON THE LIFE, MATHEMATICAL AND ASTRONOMICAL

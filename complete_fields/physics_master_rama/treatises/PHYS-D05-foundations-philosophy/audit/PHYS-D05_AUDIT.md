@@ -1,3 +1,12 @@
+---
+title: "PHYS-D05 — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/audit/PHYS-D05_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor scope:** all 8 installments, `00_metadata.json`, `plan/` files, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` · **Protocol:** `standards/AUDIT_PROMPT.md` (all 20 investigation items) · **Standard applied:** `standards/STANDARDS_ADDENDUM.md` S2/S4"
+verdict_up_front: "the treatise is a coherent, unusually self-aware philosophy-of-physics monograph. All embedded physical claims and worked examples that were checked verify correctly to stated precision. No fabricated references were found. The deferred contested items promised in Inst-05/06/07 are genuinely returned and adjudicated in Inst-08 Parts 12 and 14. Findings are MINOR–MODERATE; no CRITICAL or MAJOR issues. Recommended status: **audited_with_flags**."
+---
 # PHYS-D05 — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor scope:** all 8 installments, `00_metadata.json`, `plan/` files, `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` · **Protocol:** `standards/AUDIT_PROMPT.md` (all 20 investigation items) · **Standard applied:** `standards/STANDARDS_ADDENDUM.md` S2/S4

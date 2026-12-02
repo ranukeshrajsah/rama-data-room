@@ -10,6 +10,7 @@ geographic_scope: global — cut flower and potted plant industry
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/floriculture/post_harvest_flower_physiology.md
 ---
 
 **Post-harvest flower physiology** is the study of the biological processes that determine the quality, longevity, and market value of harvested flowers and foliage — cut flowers, potted plants, and floral design materials. Unlike fruit and vegetables, flowers are harvested for their aesthetic value, which declines rapidly through senescence, water loss, and ethylene-induced deterioration. Understanding and managing post-harvest physiology is essential for extending vase life and shelf life in the floriculture industry.

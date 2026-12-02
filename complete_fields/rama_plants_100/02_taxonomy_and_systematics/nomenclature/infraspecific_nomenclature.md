@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/infraspecific_nomenclature.md
 ---
 
 **Infraspecific nomenclature** covers the names of taxa below species rank — subspecies (*subsp.*), variety (*var.*), subvariety (*subvar.*), forma (*f.*), and subforma (*subf.*) — and the parallel system for cultivated plants (cultivars) governed by the *International Code of Nomenclature for Cultivated Plants* (ICNCP). These ranks allow botanists to name geographically or morphologically distinct populations within a species without elevating them to species rank. This document explains the rules, rank terms, and practical conventions; see `binomial_nomenclature.md`, `international_code_of_nomenclature.md`, and `cultivated_plant_classification.md`.

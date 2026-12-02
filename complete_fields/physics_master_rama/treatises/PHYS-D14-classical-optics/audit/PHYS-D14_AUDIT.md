@@ -1,3 +1,13 @@
+---
+title: "PHYS-D14 CLASSICAL OPTICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D14-classical-optics/audit/PHYS-D14_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md`"
+scope: "all 10 installments (Parts 1–15), `plan/` files, `00_metadata.json`,"
+method: "full read of Installments 7–10 (phenomena/experiments, applications/advanced,"
+---
 # PHYS-D14 CLASSICAL OPTICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md`

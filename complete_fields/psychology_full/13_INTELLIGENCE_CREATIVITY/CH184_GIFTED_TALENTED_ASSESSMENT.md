@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-184
 keywords: [giftedness, talent, twice-exceptional, acceleration, enrichment, gifted-education, talent-development]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/13_INTELLIGENCE_CREATIVITY/CH184_GIFTED_TALENTED_ASSESSMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Giftedness, Talent, and Twice-Exceptional Learners

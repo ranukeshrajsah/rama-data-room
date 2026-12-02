@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-03", "se-11-04", "se-11-16"]
 status: "IN PROGRESS"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/02_requirements_engineering.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Requirements Engineering

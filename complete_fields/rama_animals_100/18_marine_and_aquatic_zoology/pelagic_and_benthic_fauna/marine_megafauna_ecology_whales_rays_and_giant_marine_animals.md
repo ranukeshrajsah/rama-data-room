@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/marine_megafauna_ecology_whales_rays_and_giant_marine_animals.md
 ---
 
 Marine megafauna—large marine animals including whales, rays, sharks, and giant invertebrates—play important roles in marine ecosystems and are among the most charismatic and threatened animals on Earth. Megafauna are often top predators or large herbivores, and they have disproportionate effects on ecosystem structure and function. This document describes marine megafauna ecology, the species involved, and their conservation challenges.

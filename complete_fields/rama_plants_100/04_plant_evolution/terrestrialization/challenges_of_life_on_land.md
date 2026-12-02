@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/terrestrialization/challenges_of_life_on_land.md
 ---
 
 Life on land presented early plants with a set of **physical and physiological challenges** that have no equivalent in aquatic environments. Each challenge drove the evolution of specific anatomical and biochemical adaptations; this document enumerates the challenges and their evolutionary solutions, with cross-references to detailed trait documents.

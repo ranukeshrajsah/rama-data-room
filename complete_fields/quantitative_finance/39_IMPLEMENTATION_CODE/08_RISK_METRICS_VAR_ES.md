@@ -1,3 +1,11 @@
+---
+title: "Risk Metrics: VaR, Expected Shortfall, and Conformal Prediction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/08_RISK_METRICS_VAR_ES.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** intermediate–advanced · **Prerequisites:** `numpy`, `pandas`, `scipy`, `statsmodels`"
+---
 # Risk Metrics: VaR, Expected Shortfall, and Conformal Prediction
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** intermediate–advanced · **Prerequisites:** `numpy`, `pandas`, `scipy`, `statsmodels`

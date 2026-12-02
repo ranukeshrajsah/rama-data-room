@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Rohrbach & Schmitt 1994; Sether et al. 2001
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/pineapple_mealybug_wilt.md
 ---
 
 **Pineapple mealybug wilt** (PMW) is a devastating disease of pineapple (*Ananas comosus`) caused by a combination of the mealybug vector (*Dysmicoccus brevipes* (Cockerell), the pineapple mealybug) and the closterovirus it transmits — **pineapple mealybug wilt-associated virus** (PMWaV). The disease causes rapid wilting and death of infected plants and is one of the most important diseases of pineapple in tropical regions.

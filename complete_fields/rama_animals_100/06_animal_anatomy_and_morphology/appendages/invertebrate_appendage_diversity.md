@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/appendages/invertebrate_appendage_diversity.md
 ---
 
 **Invertebrate appendages** are diverse structures adapted for locomotion, feeding, defense, reproduction, and sensation — from arthropod legs and antennae to mollusk tentacles and echinoderm tube feet. This document covers the evolutionary origins, structural diversity, and functional specialization of invertebrate appendages across phyla.

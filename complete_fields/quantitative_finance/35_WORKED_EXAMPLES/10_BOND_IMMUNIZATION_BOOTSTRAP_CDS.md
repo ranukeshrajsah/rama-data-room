@@ -1,3 +1,10 @@
+---
+title: "Worked Example 10 — Duration/Convexity Immunization, Yield-Curve Bootstrap, and CDS Bootstrap"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/35_WORKED_EXAMPLES/10_BOND_IMMUNIZATION_BOOTSTRAP_CDS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Worked Example 10 — Duration/Convexity Immunization, Yield-Curve Bootstrap, and CDS Bootstrap
 
 ## Part A — Bond portfolio immunization

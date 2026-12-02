@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/major_evolutionary_innovations/evolution_of_wood_and_secondary_growth.md
 ---
 
 **Wood** and **secondary growth** are the innovations that allowed plants to grow tall, thick, and long-lived — the key to becoming trees and dominating forest ecosystems. Secondary growth is the production of new vascular tissue (wood and bark) by lateral meristems, increasing the plant's girth and strength over time. This document traces the structure, function, and evolutionary history of wood and secondary growth.

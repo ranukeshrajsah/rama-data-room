@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/respiration/alternative_respiratory_pathways.md
 ---
 
 **Alternative respiratory pathways** are non-canonical routes of mitochondrial electron transport and substrate oxidation that bypass parts of the standard cytochrome pathway. They are characteristic of plants (and fungi, some protists) but absent from most animals. The best-known is the **alternative oxidase (AOX)** pathway, which transfers electrons from ubiquinol directly to O₂, bypassing complexes III and IV and dissipating energy as heat rather than ATP. Plants also possess **alternative NADH dehydrogenases** that bypass complex I, and **cyanide-resistant respiration** through AOX. These pathways are energetically less efficient but provide metabolic flexibility for stress responses, thermogenesis, and redox balance.

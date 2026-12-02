@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [probability, measure theory, real analysis, linear algebra, combinatorics, functional analysis, geometry, topology, dynamical systems, information theory, logic]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/29_INTERDISCIPLINARY_SYNTHESIS/CH113_PROBABILITY_AND_MATHEMATICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Probability and Mathematics — Analysis, Algebra, Combinatorics, Geometry, Dynamics, and Logic
 

@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: montane forest, alpine meadow, snowfield, riverine and montane wetland ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/himalayan_south_asia/himalayan_south_asia_zoology.md
 ---
 
 The Himalaya and adjacent South Asian mountain systems are among the most biodiverse and culturally significant regions on Earth. They include the Himalaya, Karakoram, Hindu Kush, Pir Panjal, Nepalese mid-hills and adjacent mountain ranges in Pakistan, India, Nepal, Bhutan, Afghanistan, Myanmar and China. These mountains support unique faunas shaped by steep elevational gradients, monsoon climate, isolation and long human occupation.

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 05 — FOUNDATIONS AND PHILOSOPHY OF PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/installments/PHYS-D05-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D05
+department: "I — Foundations of Physics"
+domain_number: 05
+domain_title: Foundations and Philosophy of Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); ~9,500 allocated to this installment per TOC installment table (Parts 11–15 §§11.1–11.3, §§12.1–12.8, §§13.1–13.8, §§14.1–14.6, §§15.1–15.7); actual measured by wc -w — see below"
+actual_word_count: "9,987 (this installment; measured by wc -w; cumulative total in continuity record)"
+completion_status: "PROSE COMPLETE — Installment 8 of 8 planned; independent audit pending per STANDARDS_ADDENDUM S4"
+academic_level: "Postgraduate/research monograph; no formal prerequisites (Parts 1–10 toolkit assumed)"
+prerequisite_knowledge: "Complete Parts 1–10 (concepts, semantics, canonical positions, frameworks, phenomena, evidence/meta-science, applications, advanced topics)"
+---
 # PHYSICS DOMAIN 05 — FOUNDATIONS AND PHILOSOPHY OF PHYSICS
 
 ```

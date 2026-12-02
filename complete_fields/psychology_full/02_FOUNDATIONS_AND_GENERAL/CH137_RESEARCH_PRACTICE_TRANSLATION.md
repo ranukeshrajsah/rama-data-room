@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-137
 keywords: [research-practice-translation, implementation-science, evidence-based-practice, knowledge-mobilization, applied-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH137_RESEARCH_PRACTICE_TRANSLATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Research-Practice Translation in Psychology

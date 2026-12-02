@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/epigenetics/environmental_epigenetics.md
 ---
 
 Environmental epigenetics in plants investigates how environmental stimuli — temperature, light, water availability, nutrients, pathogens, and chemical exposures — alter epigenetic marks (DNA methylation, histone modifications, small RNAs, chromatin structure) and how those alterations affect gene expression, phenotypes, and potentially subsequent generations. Plants are ideal systems for this research because they are sessile, experience environmental variation directly, and lack a segregated germline — but rigorous evidence for transgenerational epigenetic inheritance remains limited and debated (Buchanan et al.; Frola & Gribnau 2021; see `epigenetic_inheritance.md`, `histone_modifications.md`).

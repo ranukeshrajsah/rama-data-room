@@ -16,6 +16,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-10", "st-12-14", "st-12-02"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/07_mutation_testing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Mutation Testing

@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/turtles_crocodilians_and_other_reptiles.md
 ---
 
 This document reviews the biology of two of the most distinctive reptile groups: turtles (order Testudines) and crocodilians (order Crocodylia), plus the tuatara (order Rhynchocephalia), which is the sole living member of a once-diverse group. Together with birds, these groups bracket the major transitions in amniote evolution: the evolution of the shell, the evolution of archosaurian physiology, and the survival of a relic lineage.

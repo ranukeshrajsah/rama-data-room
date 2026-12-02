@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Vanneste et al. 2012; Rees-George et al. 1990
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/kiwifruit_bacterial_canker.md
 ---
 
 **Bacterial canker** of kiwifruit (*Actinidia deliciosa` and *A. chinensis`) is caused by the bacterium *Pseudomonas syringae` pv. *actinidiae` (Psa). It is a devastating disease of kiwifruit, causing cankers on trunks and branches, dieback, and plant death; it is the most important bacterial disease of kiwifruit worldwide.

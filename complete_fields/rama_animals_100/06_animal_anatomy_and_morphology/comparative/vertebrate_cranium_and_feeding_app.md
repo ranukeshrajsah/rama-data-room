@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/vertebrate_cranium_and_feeding_app.md
 ---
 
 The **cranium** — the skull and its contents — is the most complex and rapidly evolving region of the vertebrate body. It houses the brain, sense organs, and the feeding apparatus, integrates the axial and appendicular skeletons through the jaw and neck, and contains the pharyngeal arches whose evolutionary modification produced jaws, middle-ear ossicles, and much of vertebrate diversity. Understanding vertebrate heads requires understanding pharyngeal-arch development, jaw mechanics, and the functional integration of feeding, sensing, and protection.

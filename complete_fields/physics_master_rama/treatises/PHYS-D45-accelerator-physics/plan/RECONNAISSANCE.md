@@ -1,3 +1,13 @@
+---
+title: "PHYS-D45 ACCELERATOR PHYSICS & BEAM PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D45-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "80,000 words (~11 installments)"
+---
 # PHYS-D45 ACCELERATOR PHYSICS & BEAM PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D45-RECON

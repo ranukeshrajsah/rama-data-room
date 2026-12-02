@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: muscular, skeletal, integumentary
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/locomotion.md
 ---
 
 Invertebrate locomotion is achieved through diverse mechanisms: ciliary gliding, muscular peristalsis, hydrostatic skeletons, jointed appendages, jet propulsion, and flight. This document examines how invertebrates move through their environments.

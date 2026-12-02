@@ -1,3 +1,10 @@
+---
+title: "08 — Kelly Criterion, Dynamic Asset Allocation, and Liability-Driven Investing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/08_Kelly_Dynamic_Allocation_LDI.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08 — Kelly Criterion, Dynamic Asset Allocation, and Liability-Driven Investing
 
 ## 8.1 The Kelly Criterion

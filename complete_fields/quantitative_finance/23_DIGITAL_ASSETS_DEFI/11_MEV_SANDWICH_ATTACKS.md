@@ -1,3 +1,10 @@
+---
+title: "23.11 MEV and Sandwich Attacks: Market Microstructure of Public Blockchains"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/11_MEV_SANDWICH_ATTACKS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.11 MEV and Sandwich Attacks: Market Microstructure of Public Blockchains
 
 ## 1. Introduction and Notation

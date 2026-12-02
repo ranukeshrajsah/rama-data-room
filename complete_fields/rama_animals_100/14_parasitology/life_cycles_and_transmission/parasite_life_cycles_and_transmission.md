@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/life_cycles_and_transmission/parasite_life_cycles_and_transmission.md
 ---
 
 A parasite life cycle describes the sequence of developmental stages and host types through which a parasite passes from one generation to the next. Life cycles are central to parasitology because they determine how infections are acquired, why some parasites require multiple host species, and which control measures are feasible. No single life-cycle pattern fits all parasites, but a few archetypes recur across the major groups.

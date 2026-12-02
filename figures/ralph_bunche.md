@@ -1,3 +1,10 @@
+---
+title: Ralph bunche
+corpus_id: figures
+corpus_path: figures/ralph_bunche.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       RALPH BUNCHE
        AMERICAN DIPLOMAT, UNITED NATIONS

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/photorespiration.md
 ---
 
 **Photorespiration** is a wasteful process in which RuBisCO binds O₂ instead of CO₂, leading to the release of fixed carbon as CO₂. It is triggered when O₂ competes with CO₂ at the RuBisCO active site — a problem that increases with temperature and decreases with CO₂ concentration. Photorespiration is a major limitation of C3 photosynthesis.

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-theoryb
 keywords: [game theory, ESS, Nash equilibrium, hawk-dove, prisoner's dilemma, tit-for-tat, signaling, sex ratio, public goods]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/05_EVOLUTIONARY_THEORY_AND_MODELS/18_evolutionary_game_theory.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Game Theory: Strategies, Payoffs, and Social Evolution

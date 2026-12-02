@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/gastrotricha.md
 ---
 
 Gastrotrichs (phylum Gastrotricha) are microscopic, worm-like animals — typically 0.06–3 mm long — found in marine sediments, freshwater habitats, and moist soils worldwide. With roughly 750 described species, gastrotrichs are important members of the meiofauna — the community of small animals that live in sediment and play crucial roles in nutrient cycling and food webs. They are unsegmented, acoelomate animals with a complete digestive tract and ciliated epidermis, and their phylogenetic position within Protostomia — whether they are spiralians or ecdysozoans — is debated. This document profiles gastrotrich biology, ecology, and evolutionary significance.

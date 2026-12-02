@@ -1,3 +1,10 @@
+---
+title: "Nuclear & Particle Physics — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/nuclear_physics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Nuclear & Particle Physics — Corpus Notes
 
 > **record_id:** PHYS-ART-NUC-001

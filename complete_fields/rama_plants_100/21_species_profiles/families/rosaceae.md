@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/rosaceae.md
 ---
 
 **Rosaceae** (the rose family) is a large cosmopolitan family with roughly **3,000–3,500 species** in ~95–110 genera (POWO estimates). Members are predominantly woody plants (trees and shrubs) and herbs characterized by **alternate leaves** (often compound), **5-merous flowers** with numerous stamens, and diverse fruit types including **pomes** (e.g., apples), **drupes** (e.g., cherries), **achenes** (e.g., strawberries), and **follicles**. The family is one of the most important sources of fruit crops, ornamentals, and medicinal plants worldwide.

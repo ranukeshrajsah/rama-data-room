@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/32_datasets_and_catalogues/catalogue_of_life_and_gbif.md
 ---
 
 # Catalogue of Life, GBIF, and Taxonomic Databases

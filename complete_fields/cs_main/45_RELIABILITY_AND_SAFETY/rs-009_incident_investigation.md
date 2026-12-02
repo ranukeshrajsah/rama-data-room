@@ -13,6 +13,10 @@ sources: ["Dekker, 'The Field Guide to Understanding Human Error' (2014)", "Alls
 evidence_class: widely_accepted_practice
 related: [rs-008, rs-006]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-009_incident_investigation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Incident Investigation, Postmortems, and Learning from Failure

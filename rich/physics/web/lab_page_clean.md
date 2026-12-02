@@ -1,3 +1,10 @@
+---
+title: "Optics & Photonics Lab — Weekly Status"
+corpus_id: rich
+corpus_path: rich/physics/web/lab_page_clean.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Optics & Photonics Lab — Weekly Status
 
 *Posted by Dr. Amara Okafor on 20 November 2026 · Last edited 22 Nov 2026*

@@ -1,3 +1,12 @@
+---
+title: "Order-Book and Flow Models — VPIN, Hawkes Processes, LOB Queues, and Propagator Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/16_LOB_HAWKES_PROPAGATOR.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Volume-Synchronized Probability of Informed Trading (VPIN), Hawkes self-exciting point processes, limit order book queue models, and the propagator model of market impact. Extends `06_TRADING_MICROSTRUCTURE_MODELS.md`."
+---
 # Order-Book and Flow Models — VPIN, Hawkes Processes, LOB Queues, and Propagator Models
 
 **Status:** Deep (expanded)

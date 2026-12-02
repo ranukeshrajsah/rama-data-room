@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/fruits/fruit_classification_simple_aggregate_multiple.md
 ---
 
 Fruits are classified by their developmental origin into three main categories: **simple**, **aggregate**, and **multiple** (or collective) fruits. This classification reflects the relationship between the fruit structure and the flower/flower cluster from which it develops.

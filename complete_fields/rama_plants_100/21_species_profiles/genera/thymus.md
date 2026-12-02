@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/thymus.md
 ---
 
 *Thymus* L. is a genus of flowering plants in the family Lamiaceae, comprising roughly 200–300 species of herbaceous perennials and subshrubs native to the Mediterranean, Europe, and Asia. The genus is best known for *Thymus vulgaris* — thyme — one of the world's most important culinary herbs.

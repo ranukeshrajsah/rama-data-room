@@ -1,3 +1,11 @@
+---
+title: "PHYS-D26 ERRATA 01 — dated corrections to audited installments"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/installments/PHYS-D26-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Trigger:** `audit/PHYS-D26_AUDIT.md` findings F-1–F-4 (F-5/F-6 are waivers/deferrals, not text corrections). Per S4 protocol, original installment prose is NOT silently rewritten; corrections are recorded here."
+---
 # PHYS-D26 ERRATA 01 — dated corrections to audited installments
 
 **Date:** 2026-11-24 · **Trigger:** `audit/PHYS-D26_AUDIT.md` findings F-1–F-4 (F-5/F-6 are waivers/deferrals, not text corrections). Per S4 protocol, original installment prose is NOT silently rewritten; corrections are recorded here.

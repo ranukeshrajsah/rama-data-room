@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_ecology/plant_microbe_chemical_signaling.md
 ---
 
 **Plant–microbe chemical signaling** encompasses the chemical signals exchanged between plants and microorganisms — including plant compounds that attract, repel, or manipulate microbes; microbial signals that trigger plant immune responses; and the chemical mediators of mutualistic symbioses (mycorrhizae, nitrogen fixation, endophytes). This signaling underlies plant health, nutrient acquisition, and ecosystem functioning.

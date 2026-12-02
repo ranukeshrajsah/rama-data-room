@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [protozoa, amoebae, flagellates, ciliates, Amoebozoa, Excavata, Alveolata, SAR, Opisthokonta, free-living amoebae, parasitic protozoa, Trypanosoma, Leishmania, Giardia, Entamoeba, Balantidium, Plasmodium, Toxoplasma]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/07_PROTOZOOLOGY/CH041_protozoan_diversity_amoebae_flagellates_and_ciliates.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Protozoan Diversity I: Amoebae, Flagellates, and Ciliates

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/ocean_zones_and_habitats/seamounts_and_ocean_fronts.md
 ---
 
 Seamounts and ocean fronts are among the most biologically productive and diverse features of the ocean. Seamounts—isolated submarine volcanoes that rise from the abyssal plain to within a few hundred metres of the surface—are often called "oases" in the deep ocean because they concentrate nutrients and plankton and attract diverse communities of animals. Ocean fronts—sharp boundaries between water masses of different temperature or salinity—are similarly productive, concentrating plankton and attracting predators. This document describes the ecology of seamounts and fronts, their animal communities, and their conservation significance.

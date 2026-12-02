@@ -1,3 +1,10 @@
+---
+title: "20.13 — Research Compute Economics: Unit Economics, Chargeback, and Portfolio Optimization of Compute Spend"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/13_compute_economics_unit.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.13 — Research Compute Economics: Unit Economics, Chargeback, and Portfolio Optimization of Compute Spend
 
 ## 1. Compute as a Research Portfolio Problem

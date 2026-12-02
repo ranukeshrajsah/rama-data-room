@@ -1,3 +1,12 @@
+---
+title: "Academic Literature — Books, Textbooks, and Regulatory Documents"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/04_BOOKS_TEXTBOOKS_REGULATORY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Foundational books in quantitative finance, mathematical finance, econometrics, and key regulatory documents. Each entry: citation, scope, and corpus relevance."
+---
 # Academic Literature — Books, Textbooks, and Regulatory Documents
 
 **Status:** Deep

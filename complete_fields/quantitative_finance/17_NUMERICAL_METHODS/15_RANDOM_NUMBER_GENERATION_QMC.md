@@ -1,3 +1,11 @@
+---
+title: "15 — Random Number Generation, Quasi-Random Sequences, and Variance Reduction"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/15_RANDOM_NUMBER_GENERATION_QMC.md
+document_type: document
+last_reviewed: 2026-11-30
+pcg_permuted_congruential_generator: "small state (128 bits), excellent statistical quality, fast — `numpy.random.Generator(PCG64)` is the modern NumPy default."
+---
 # 15 — Random Number Generation, Quasi-Random Sequences, and Variance Reduction
 
 ## 15.1 Pseudo-random number generators

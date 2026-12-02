@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [nitrogen fixation, rhizobium, biofertilizers, phosphate solubilization, mycorrhizae, arbuscular mycorrhiza, ectomycorrhiza, siderophores, plant growth-promoting rhizobacteria, nutrient cycling]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/18_AGRICULTURAL_PLANT_MICROBIOLOGY/CH092_nutrient_cycling_biofertilizers_and_mycorrhizae.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 ![Bacterial growth curve: lag→log→stationary→death](assets/growth_curve.png) <!-- asset:microbiology_full-growth_curve.png -->

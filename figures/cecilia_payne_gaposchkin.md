@@ -1,3 +1,10 @@
+---
+title: Cecilia Payne-Gaposchkin
+corpus_id: figures
+corpus_path: figures/cecilia_payne_gaposchkin.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Cecilia Payne-Gaposchkin
 
 ## Early life and Cambridge

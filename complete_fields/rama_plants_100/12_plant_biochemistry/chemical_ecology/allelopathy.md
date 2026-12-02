@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_ecology/allelopathy.md
 ---
 
 **Allelopathy** is the process by which plants release chemical compounds into the environment that affect the growth, survival, or reproduction of other organisms — particularly competing plants. Allelochemicals can inhibit seed germination, root growth, nutrient uptake, or enzyme activity in neighboring plants, providing a competitive advantage to the producing plant. Allelopathy is widespread in plant communities and involves diverse chemical classes.

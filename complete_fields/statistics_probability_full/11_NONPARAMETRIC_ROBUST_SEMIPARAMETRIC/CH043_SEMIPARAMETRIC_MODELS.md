@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
 keywords: [semiparametric model, estimating equations, M-estimation, GEE, profile likelihood, partial likelihood, Cox model, tangent space, efficient score, influence function, asymptotic normality]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/11_NONPARAMETRIC_ROBUST_SEMIPARAMETRIC/CH043_SEMIPARAMETRIC_MODELS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Semiparametric Models and Estimating Equations

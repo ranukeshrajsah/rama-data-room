@@ -1,3 +1,10 @@
+---
+title: 18. Smart Order Routing and Execution Algorithms in Depth
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/18_Smart_Order_Routing_Execution.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18. Smart Order Routing and Execution Algorithms in Depth
 
 ## 18.1 The Routing Problem as Optimization

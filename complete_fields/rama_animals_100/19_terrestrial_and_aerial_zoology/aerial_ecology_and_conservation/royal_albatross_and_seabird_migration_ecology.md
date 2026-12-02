@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/royal_albatross_and_seabird_migration_ecology.md
 ---
 
 Royal albatrosses—large seabirds of the family Diomedeidae—are among the most impressive migratory animals on Earth. They have the largest wingspans of any living bird (up to 3.5 m) and undertake long-distance migrations across the Southern Ocean. This document describes royal albatross ecology, their migrations, and the conservation challenges they face.

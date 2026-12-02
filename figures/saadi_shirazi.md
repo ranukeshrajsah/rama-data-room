@@ -1,3 +1,10 @@
+---
+title: Saadi Shirazi
+corpus_id: figures
+corpus_path: figures/saadi_shirazi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Saadi Shirazi
 
 ## Early Life and Education

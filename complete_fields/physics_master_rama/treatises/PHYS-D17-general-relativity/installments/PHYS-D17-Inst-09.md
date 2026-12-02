@@ -1,3 +1,23 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — COMPARATIVE ANALYSIS, OPEN PROBLEMS & REFERENCE ARCHIVE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/installments/PHYS-D17-Inst-09.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D17
+department: "IV — Modern Physics and Relativity"
+domain_number: 17
+domain_title: General Relativity
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~9,200 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 9 of ~10 (see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–10 complete: all foundations, phenomena, experiments, applications, and advanced topics"
+---
 # PHYS-D17 GENERAL RELATIVITY — COMPARATIVE ANALYSIS, OPEN PROBLEMS & REFERENCE ARCHIVE
 
 ```

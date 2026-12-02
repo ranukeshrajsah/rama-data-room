@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/fertilization/gametogenesis_in_plants.md
 ---
 
 **Gametogenesis** in angiosperms is the production of male and female gametophytes — the pollen grain and the embryo sac — from sporogenous cells through meiosis and a series of mitotic divisions. It occurs within the anther (microsporogenesis, producing pollen) and the ovule (megasporogenesis, producing the embryo sac). The resulting gametophytes are highly reduced: the male gametophyte consists of a vegetative cell and two sperm cells, and the female gametophyte (embryo sac) typically contains seven cells including the egg cell. These gametophytes are the agents of fertilization (see `double_fertilization.md`, `pollen_development_and_germination.md`).

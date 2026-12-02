@@ -11,6 +11,7 @@ evidence_type: historical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/history_of_botany/ancient_and_medieval_botanical_knowledge.md
 ---
 
 Ancient and medieval botanical knowledge comprises the plant lore, pharmacopoeias, agricultural treatises, and early classificatory systems developed in the civilizations of the Mediterranean, Near East, South Asia, and East Asia from roughly 3000 BCE to 1500 CE. This period produced remarkably sophisticated practical knowledge — crop breeding, drug plants, and garden design — but only embryonic scientific botany: observation was extensive, systematic comparison limited, and causal explanation largely absent. The period's legacy shaped European botany for two millennia; for the scientific transformation that followed, see `renaissance_herbals_and_exploration.md` and `birth_of_modern_taxonomy_linnaeus.md`.

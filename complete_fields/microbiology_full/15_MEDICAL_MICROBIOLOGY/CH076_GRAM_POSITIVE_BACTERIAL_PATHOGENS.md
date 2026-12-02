@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [Streptococcus, Staphylococcus, Clostridium, Bacillus anthracis, Corynebacterium, Listeria, Mycobacterium, Enterococcus, anthrax, botulism, tetanus, diphtheria, streptococcal disease, staphylococcal disease]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH076_GRAM_POSITIVE_BACTERIAL_PATHOGENS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Gram-Positive Bacterial Pathogens

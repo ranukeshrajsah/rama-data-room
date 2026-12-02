@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [environmental microbiome, soil microbiome, water microbiome, indoor microbiome, built environment, hospital microbiome, monitoring, metagenomics, biogeochemistry]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/14_MICROBIOMES/CH075_environmental_and_built_microbiomes.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Environmental and Built Environment Microbiomes: Soil, Water, and Indoor Spaces

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/seeds/germination_physiology.md
 ---
 
 **Seed germination** is the process by which a dormant or quiescent seed resumes metabolic activity and produces a seedling. It is the critical transition from seed to seedling, involving water uptake (imbibition), resumption of respiration and metabolism, mobilization of stored reserves, and emergence of the radicle and shoot. Germination is regulated by environmental cues (water, temperature, light, oxygen) and internal signals (hormones, seed maturity), and it represents the point at which the seedling becomes autotrophic and independent (see `seed_dormancy.md`, `seed_development.md`).

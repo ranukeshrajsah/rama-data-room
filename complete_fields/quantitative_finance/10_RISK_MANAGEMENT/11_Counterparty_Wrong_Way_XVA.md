@@ -1,3 +1,10 @@
+---
+title: "11 — Counterparty Risk, Wrong-Way Risk, and XVA in Portfolio Context"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/11_Counterparty_Wrong_Way_XVA.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11 — Counterparty Risk, Wrong-Way Risk, and XVA in Portfolio Context
 
 ## 11.1 Counterparty Risk in Portfolio Management

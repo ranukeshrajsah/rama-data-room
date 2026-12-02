@@ -1,3 +1,11 @@
+---
+title: "PHYS-D08 — ERRATA 01: Audit Corrections (dated correction notes)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/installments/PHYS-D08-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** `audit/PHYS-D08_AUDIT.md` (ERRATA list E1–E7, findings A1–A10) and `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` · **Authority:** per `standards/STANDARDS_ADDENDUM.md` §S4, corrections are applied as dated errata files; **installment prose is NOT silently rewritten**. Where an installment statement is wrong, this document is authoritative until a revision pass incorporates the corrections inline. Bibliography keys B120–B123 were appended to `plan/BIBLIOGRAPHY.md` (Tier 5) as part"
+---
 # PHYS-D08 — ERRATA 01: Audit Corrections (dated correction notes)
 
 **Date:** 2026-11-24 · **Basis:** `audit/PHYS-D08_AUDIT.md` (ERRATA list E1–E7, findings A1–A10) and `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` · **Authority:** per `standards/STANDARDS_ADDENDUM.md` §S4, corrections are applied as dated errata files; **installment prose is NOT silently rewritten**. Where an installment statement is wrong, this document is authoritative until a revision pass incorporates the corrections inline. Bibliography keys B120–B123 were appended to `plan/BIBLIOGRAPHY.md` (Tier 5) as part of E4.

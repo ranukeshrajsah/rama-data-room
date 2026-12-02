@@ -1,3 +1,10 @@
+---
+title: "Compound Archive — Industrial, Mineral & Materials Chemicals (Part C)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/03_COMPOUND_ARCHIVE/compounds_industrial_minerals.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Compound Archive — Industrial, Mineral & Materials Chemicals (Part C)
 - Archive ID: CMP-IND (ids continue from CMP-000213 in compounds_inorganic_b.md)
 - Authoring agent: V3 (round 2)

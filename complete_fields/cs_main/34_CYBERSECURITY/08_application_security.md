@@ -13,6 +13,10 @@ sources: ["OWASP Top 10 2021", "OWASP ASVS", "OWASP Cheat Sheet Series", "PortSw
 evidence_class: widely_accepted_practice
 related: [cs-005, cs-003, cs-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/08_application_security.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Application Security

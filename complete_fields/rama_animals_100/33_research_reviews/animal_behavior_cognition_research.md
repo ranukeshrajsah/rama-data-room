@@ -1,15 +1,16 @@
 ---
-title: Animal Behaviour and Cognition: Current Research and Debates
+title: "Animal Behaviour and Cognition: Current Research and Debates"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/33_research_reviews/animal_behavior_cognition_research.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 33_research_reviews
 subdomain: animal_behavior
 topic: animal-cognition-behavior
-document_type: review
 biological_scale: organismal
 geographic_scope: global
 evidence_type: review
 confidence: medium
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

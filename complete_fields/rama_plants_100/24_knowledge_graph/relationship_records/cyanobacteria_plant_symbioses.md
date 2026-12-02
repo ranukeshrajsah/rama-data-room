@@ -9,6 +9,7 @@ evidence_type: comparative
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/cyanobacteria_plant_symbioses.md
 ---
 
 # Cyanobacteria–Plant Symbioses — Nitrogen Fixation Beyond Rhizobia

@@ -1,3 +1,12 @@
+---
+title: "Academic Literature — Risk Management, Portfolio Theory, and Market Microstructure"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/37_ACADEMIC_LITERATURE/03_RISK_PORTFOLIO_MICROSTRUCTURE_LITERATURE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Foundational papers/books in risk measurement, portfolio optimization, execution, market microstructure, and statistical arbitrage."
+---
 # Academic Literature — Risk Management, Portfolio Theory, and Market Microstructure
 
 **Status:** Deep

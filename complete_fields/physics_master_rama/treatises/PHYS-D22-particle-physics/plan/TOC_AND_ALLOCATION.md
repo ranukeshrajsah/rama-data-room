@@ -1,3 +1,12 @@
+---
+title: "PHYS-D22 PARTICLE PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24"
+blueprint_basis: "D22 elevated allocation (80k); deviations justified in §15."
+---
 # PHYS-D22 PARTICLE PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24

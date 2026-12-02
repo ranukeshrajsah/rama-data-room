@@ -1,3 +1,10 @@
+---
+title: 05. The Kyle Model and Informed Trading
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/05_Kyle_Model_Informed_Trading.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05. The Kyle Model and Informed Trading
 
 ## 5.1 Model Setup

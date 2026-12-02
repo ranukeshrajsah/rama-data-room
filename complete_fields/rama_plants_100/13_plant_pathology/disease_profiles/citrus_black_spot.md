@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Smith et al. 1997; MacKenzie 1981
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/citrus_black_spot.md
 ---
 
 **Citrus black spot** is a fungal disease of citrus (*Citrus` spp.) caused by *Guignardia citricarpa` Kiely (syn. *Phyllosticta citricarpa`). It produces characteristic black spots on fruit that reduce marketability; it is a major disease of citrus in Asia, Africa, the Americas, and Australia.

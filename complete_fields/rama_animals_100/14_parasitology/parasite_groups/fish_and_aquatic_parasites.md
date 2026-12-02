@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/parasite_groups/fish_and_aquatic_parasites.md
 ---
 
 Fish and other aquatic animals host a remarkable diversity of parasites, many of which are unique to aquatic systems. Aquatic parasites have complex life cycles involving multiple host species, often across trophic levels, and are transmitted through water, intermediate hosts, and food chains. They are important in wild fisheries, aquaculture, and as zoonotic agents. This document covers major groups of fish and aquatic parasites.

@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [cl-06-cloud-networking, cl-11-scheduling, cl-12-economics]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/23_CLOUD_COMPUTING/09_data_centers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Data Centers and Cloud Infrastructure

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Dean et al. 2012; Droby et al. 2011; Spadaro & Gullino 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/fungal_diseases/gray_mold_and_postharvest_diseases.md
 ---
 
 **Gray mold** and other **postharvest fungal diseases** cause enormous losses in fruit, vegetable, and ornamental crops after harvest. They are among the most economically important plant diseases because they affect crops that have already been produced.

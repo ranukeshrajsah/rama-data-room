@@ -1,3 +1,10 @@
+---
+title: "Economics Master Corpus — Architecture & Research Protocols"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/01_CORPUS_ARCHITECTURE/ARCHITECTURE_AND_PROTOCOLS.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Economics Master Corpus — Architecture & Research Protocols
 
 ## Purpose

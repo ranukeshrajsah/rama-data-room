@@ -13,6 +13,10 @@ sources: ["Hugging Face model hub statistics", "Stanford AI Index", "Epoch AI co
 evidence_class: empirically_measured
 related: [se-001, se-004, se-db-001]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/43_SOFTWARE_ECOSYSTEMS/se-008_ai_ml_ecosystem.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # AI/ML Ecosystem Dynamics and the Foundation Model Stack

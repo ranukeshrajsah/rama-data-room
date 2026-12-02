@@ -1,3 +1,10 @@
+---
+title: "07. Resolution Regimes: Living Wills, Bail-In, and TLAC"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/07_resolution_regimes.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. Resolution Regimes: Living Wills, Bail-In, and TLAC
 
 ## 7.1 Introduction

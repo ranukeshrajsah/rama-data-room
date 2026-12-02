@@ -1,3 +1,11 @@
+---
+title: "Economics × Medicine & Public Health — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_medicine_public_health.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Health economics, public health economics, and the economics of healthcare systems — where economic tools evaluate health interventions and where health's intrinsic value challenges economic framing."
+---
 # Economics × Medicine & Public Health — Method Transfer Notes
 
 **Scope:** Health economics, public health economics, and the economics of healthcare systems — where economic tools evaluate health interventions and where health's intrinsic value challenges economic framing.

@@ -1,13 +1,17 @@
 ---
+title: "Extreme-Value Statistics II: Rare Events, Tail Inference, and Applications"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/12_SURVIVAL_RELIABILITY_EXTREMES/CH048_EXTREME_VALUE_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-12-048
-title: Extreme-Value Statistics II: Rare Events, Tail Inference, and Applications
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p12b
-keywords: [extreme value theory, extreme-value distribution, GEV, generalized Pareto, peaks over threshold, block maxima, tail index, Hill estimator, regular variation, multivariate extremes, extremal dependence, return level, return period, catastrophe modeling, risk measures, flood design, finance]
-evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+keywords: "[extreme value theory, extreme-value distribution, GEV, generalized Pareto, peaks over threshold, block maxima, tail index, Hill estimator, regular variation, multivariate extremes, extremal dependence, return level, return period, catastrophe modeling, risk measures, flood design, finance]"
+evidence_labels: "[ESTABLISHED, EMERGING, CONTESTED]"
 ---
 
 # Extreme-Value Statistics II: Rare Events, Tail Inference, and Applications

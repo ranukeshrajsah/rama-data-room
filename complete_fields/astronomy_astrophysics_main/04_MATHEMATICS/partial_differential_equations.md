@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [PDEs, partial differential equations, wave equation, heat equation, Poisson equation, Navier-Stokes, radiative transfer, hydrodynamics, cosmology]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/partial_differential_equations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Partial Differential Equations in Astronomy

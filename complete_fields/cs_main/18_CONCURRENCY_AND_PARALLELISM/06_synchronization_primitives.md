@@ -13,6 +13,10 @@ sources: ["Herlihy & Shavit — The Art of Multiprocessor Programming", "C++ Con
 evidence_class: widely_accepted_practice
 related: ["conc-001", "conc-005", "conc-007", "os-006"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/06_synchronization_primitives.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Synchronization Primitives for Concurrency

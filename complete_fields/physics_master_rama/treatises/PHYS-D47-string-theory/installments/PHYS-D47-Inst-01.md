@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/installments/PHYS-D47-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D47
+department: "X — Advanced Frontiers and Emerging Physics"
+domain_number: 47
+domain_title: String Theory and Higher-Dimensional Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "90,000"
+actual_word_count: "6,941 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 1 of 9 (see continuity record)"
+academic_level: "Research-level monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum field theory (PHYS-D21), special relativity (PHYS-D16), general relativity foundations (PHYS-D17), quantum mechanics (PHYS-D20), Lie groups and differential geometry (PHYS-D03)"
+primary_subjects: "String theory, superstring theory, D-branes, M-theory, F-theory, dualities, compactification, AdS/CFT, holography, string phenomenology"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D22, PHYS-D24, PHYS-D25, PHYS-D26, PHYS-D33, PHYS-D34, PHYS-D46, PHYS-D48, PHYS-D49, PHYS-D50"
+mathematical_requirements: "Conformal field theory, differential geometry (Riemannian/Kähler), representation theory, superalgebras, scattering amplitudes"
+experimental_requirements: "None assumed; constraints documented in Part 8"
+primary_sources: "Veneziano 1968; Nambu 1970/1974; Goto 1971; Nielsen 1972; Ramond 1971; Neveu–Schwarz 1972; Gliozzi–Scherk–Olive 1977; Green–Schwarz 1984; CHSW 1985"
+secondary_sources: "Polchinski String Theory; Becker–Becker–Schwarz; Green–Schwarz–Witten; Zwiebach; Kiritsis; Tong; Witten colloquium; Green 1999 history"
+known_limitations: "Installments 2–9 pending; Parts 2–15 incomplete; Part 2 history stops at §2.7 (2005)"
+next_installment: "PHYS-D47-Inst-02.md (Part 2 §§2.8–2.10 + Part 3 — adjusted; see continuity record)"
+---
 # PHYSICS DOMAIN 47 — STRING THEORY & HIGHER-DIMENSIONAL PHYSICS
 
 ```

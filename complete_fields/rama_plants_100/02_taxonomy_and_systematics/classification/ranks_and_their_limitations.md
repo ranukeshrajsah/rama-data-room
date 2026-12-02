@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/classification/ranks_and_their_limitations.md
 ---
 
 A **rank** is a labeled level in the taxonomic hierarchy — species, genus, family, order, class, phylum, kingdom, domain — used to organize biological diversity into nested groups. Ranks give botanists a shared vocabulary for discussing groups at comparable levels of generality, but they are among the most criticized constructs in systematics because they impose discrete labels on continuous evolutionary branching. This document defines the rank system, explains which ranks are objective and which are arbitrary, and reviews the major debates about rank-based classification.

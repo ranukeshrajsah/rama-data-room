@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/gene_editing_crispr_in_plants.md
 ---
 
 CRISPR-Cas9 gene editing in plants uses a programmable RNA-guided nuclease to create targeted double-strand breaks (DSBs) in genomic DNA, which are repaired by cellular mechanisms — often producing precise gene knockouts or, with donor templates, precise edits. Adapted from bacterial adaptive immunity, CRISPR has revolutionized plant functional genomics and crop improvement, enabling edits indistinguishable from natural mutations (Jinek et al. 2012; see `plant_transformation.md`, `transgenic_plants.md`).

@@ -1,3 +1,10 @@
+---
+title: Sima qian
+corpus_id: figures
+corpus_path: figures/sima_qian.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          SIMA QIAN
           A Comprehensive Biographical and Historical Study

@@ -1,3 +1,10 @@
+---
+title: "02. Yield Curves: Construction, Bootstrapping, and Interpolation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/02_yield_curve_construction_and_bootstrapping.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. Yield Curves: Construction, Bootstrapping, and Interpolation
 
 ## 2.1 Introduction

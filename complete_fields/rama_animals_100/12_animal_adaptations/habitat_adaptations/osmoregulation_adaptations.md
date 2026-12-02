@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schmidt-Nielsen 1997; Withers 1992; Evans 2009; Klefoth et al. 2009
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/osmoregulation_adaptations.md
+document_type: document
 ---
 
 Osmoregulation is the maintenance of water and salt balance — critical for survival in aquatic, terrestrial, and extreme environments. Animals face different osmoregulatory challenges — freshwater (water influx), marine (water loss), terrestrial (dehydration), hypersaline (salt load). This document examines osmoregulation adaptations in depth.

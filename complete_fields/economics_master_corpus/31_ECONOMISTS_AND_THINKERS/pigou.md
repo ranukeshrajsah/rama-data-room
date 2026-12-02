@@ -6,6 +6,11 @@ country: United Kingdom
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Arthur Cecil Pigou (1877–1959)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/pigou.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Arthur Cecil Pigou (1877–1959)

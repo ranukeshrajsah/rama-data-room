@@ -1,3 +1,11 @@
+---
+title: "10 — Running an Activist Campaign: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/10_activist_campaign.md
+document_type: document
+last_reviewed: 2026-11-30
+fund_s_stake: "5% of shares outstanding ($100M position)."
+---
 # 10 — Running an Activist Campaign: End-to-End Case Study
 
 ## 10.1 Situation and Mandate

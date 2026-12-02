@@ -1,3 +1,11 @@
+---
+title: "16 — Volatility Arbitrage and Volatility Trading Desk: Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/16_volatility_arbitrage_desk.md
+document_type: document
+last_reviewed: 2026-11-30
+capital: "$500M. **Target Sharpe:** 1.5+. **Strategies:** long/short vol, vol surface arbitrage, dispersion trading, gamma scalping."
+---
 # 16 — Volatility Arbitrage and Volatility Trading Desk: Case Study
 
 ## 16.1 Situation and Mandate

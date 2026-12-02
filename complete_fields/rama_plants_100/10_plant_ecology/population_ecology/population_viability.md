@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/population_ecology/population_viability.md
 ---
 
 **Population viability analysis (PVA)** is the quantitative assessment of the probability that a plant population will persist or go extinct over a specified time period under current or future conditions. PVA integrates demographic data (survival, growth, reproduction), environmental stochasticity, and management scenarios to predict extinction risk and guide conservation decisions. It is a cornerstone of conservation biology, used to prioritize species, design reserves, and evaluate management actions (see `plant_population_dynamics.md`, `age_structure_and_life_tables.md`, `metapopulations_in_plants.md`).

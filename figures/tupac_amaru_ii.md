@@ -1,3 +1,10 @@
+---
+title: "Túpac Amaru II"
+corpus_id: figures
+corpus_path: figures/tupac_amaru_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Túpac Amaru II
 
 Túpac Amaru II, born José Gabriel Condorcanqui, was a Peruvian indigenous leader who led a major uprising against Spanish colonial rule in 1780–1781. He took his name from Túpac Amaru I, the last Inca emperor executed by the Spanish in 1572, and presented himself as a descendant of the Inca royal family and a restorer of the old order. His rebellion was one of the largest and most significant indigenous uprisings in the history of Spanish America.

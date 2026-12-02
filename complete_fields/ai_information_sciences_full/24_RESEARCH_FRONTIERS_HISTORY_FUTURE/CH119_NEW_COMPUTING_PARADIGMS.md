@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [neuromorphic computing, quantum machine learning, analog computing, optical computing, biological computing, in-memory computing, brain-inspired computing, hybrid computing]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/24_RESEARCH_FRONTIERS_HISTORY_FUTURE/CH119_NEW_COMPUTING_PARADIGMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # New Computing Paradigms — Neuromorphic, Quantum, Analog, Optical, and Biological Computing

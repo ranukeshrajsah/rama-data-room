@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary Anthropocene distributions
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/habitat_and_landscape_geography/human_landscapes_anthropocene_and_animal_distribution.md
 ---
 
 The Anthropocene is the proposed geological epoch in which human activity has become the dominant influence on Earth’s systems. For animals, this means that distributions are increasingly shaped by agriculture, urbanization, infrastructure, resource extraction, pollution and climate change. Human landscapes—farmland, cities, roads, industrial areas and managed forests—are now major components of animal habitat. Understanding how animals respond to these landscapes is essential for conservation.

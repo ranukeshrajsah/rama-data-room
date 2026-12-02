@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-gw-gapfill
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/24_GRAVITATIONAL_WAVES/interferometric_detectors.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Interferometric Gravitational-Wave Detectors

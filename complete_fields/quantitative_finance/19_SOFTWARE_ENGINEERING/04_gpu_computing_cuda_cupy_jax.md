@@ -1,3 +1,10 @@
+---
+title: "19.04 — GPU Computing for Quantitative Finance: CUDA, CuPy, and JAX"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/04_gpu_computing_cuda_cupy_jax.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.04 — GPU Computing for Quantitative Finance: CUDA, CuPy, and JAX
 
 ## 1. Why GPUs for Finance

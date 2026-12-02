@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/population_evolutionary_genetics/hybridization_and_introgression.md
 ---
 
 # Hybridization and Introgression in Animal Populations

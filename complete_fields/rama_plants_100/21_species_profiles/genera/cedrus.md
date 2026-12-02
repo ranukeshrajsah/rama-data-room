@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cedrus.md
 ---
 
 *Cedrus` Trew is the cedar genus of the pine family Pinaceae, containing four species of evergreen conifers native to the mountainous regions of the Mediterranean, western Asia, and the Himalayas. Cedars are among the most culturally significant trees in the world, famous for their aromatic wood and sacred status.

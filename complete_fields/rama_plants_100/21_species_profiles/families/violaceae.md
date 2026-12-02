@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/violaceae.md
 ---
 
 **Violaceae** (the violet family) is a family of roughly **700–800 species** in ~20–25 genera (POWO estimates; counts vary). Members are predominantly **herbs or small shrubs** (some trees and lianas), characterized by **alternate leaves** (often with stipules), **zygomorphic flowers** with **5 sepals and 5 petals** (often with a spurred lower petal), **superior ovaries**, and **capsule fruits**. The family includes *Viola* (violets), *Allexis*, and *Rinorea*.

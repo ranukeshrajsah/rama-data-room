@@ -1,3 +1,10 @@
+---
+title: "Private Market Instruments: Private Equity, Venture Capital, Private Debt, and Secondaries"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/09_PRIVATE_MARKET_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Private Market Instruments: Private Equity, Venture Capital, Private Debt, and Secondaries
 
 ## 1. Overview

@@ -1,3 +1,11 @@
+---
+title: 01 the federalist papers
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/01_the_federalist_papers.md
+document_type: document
+last_reviewed: 2026-11-30
+the_federalist_papers: "AUTHORSHIP, ARGUMENT, AND ENDURING INFLUENCE"
+---
 ================================================================================
 THE FEDERALIST PAPERS: AUTHORSHIP, ARGUMENT, AND ENDURING INFLUENCE
 A Comprehensive Treatise on the Eighty-Five Essays That Defended the

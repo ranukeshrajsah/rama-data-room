@@ -1,3 +1,14 @@
+---
+title: "PHYS-D43 APPLIED PHYSICS — ERRATA INSTALLMENT 02"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/installments/PHYS-D43-ERRATA-02.md
+document_type: treatise
+last_reviewed: 2026-11-30
+installment_type: "dated errata / post-re-audit corrections (not new prose content)"
+date_issued: 2026-11-24
+basis: "`audit/PHYS-D43_REAUDIT.md` (residual findings §A/§D) + `standards/STANDARDS_ADDENDUM.md` S4"
+disposition: "all six residual findings resolved — ERR-16 through ERR-21 below. Each correction was independently re-derived before issue. Original installment prose and ERRATA-01 text are NOT edited; this installment supersedes the specific ERRATA-01 entries it names."
+---
 # PHYS-D43 APPLIED PHYSICS — ERRATA INSTALLMENT 02
 
 **Installment type:** dated errata / post-re-audit corrections (not new prose content)

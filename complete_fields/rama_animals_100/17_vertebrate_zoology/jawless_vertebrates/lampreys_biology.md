@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 taxonomic_rank: order Petromyzontiformes
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/jawless_vertebrates/lampreys_biology.md
 ---
 
 Lampreys (order Petromyzontiformes, ~38–40 described species) are jawless vertebrates (cyclostomes) with an eel-like, scaleless body and a distinctive sucker-like oral disc. They are among the most basal living vertebrates and occupy a critical position for understanding vertebrate origins. Species are divided into parasitic (blood-feeding) and non-parasitic (brook) lampreys, and into marine and freshwater life histories.

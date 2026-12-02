@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, excretory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/annelida.md
 ---
 
 Annelida (segmented worms) are coelomate animals with a body divided into repeated segments (metameres), a complete digestive tract, and a closed circulatory system in most groups. They include earthworms, leeches, polychaetes, and relatives, occupying marine, freshwater, and terrestrial habitats and playing critical roles in soil formation, nutrient cycling, and as model organisms.

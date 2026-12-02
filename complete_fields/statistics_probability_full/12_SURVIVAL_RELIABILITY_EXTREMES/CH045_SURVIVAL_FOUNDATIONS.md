@@ -1,13 +1,17 @@
 ---
+title: "Survival Analysis I: Censoring, Hazard Functions, and Nonparametric Estimation"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/12_SURVIVAL_RELIABILITY_EXTREMES/CH045_SURVIVAL_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: STAT-12-045
-title: Survival Analysis I: Censoring, Hazard Functions, and Nonparametric Estimation
 version: 1.0
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
-keywords: [survival analysis, time-to-event, censoring, truncation, hazard function, survival function, Kaplan-Meier, Nelson-Aalen, log-rank test, risk set, counting process]
-evidence_labels: [ESTABLISHED]
+keywords: "[survival analysis, time-to-event, censoring, truncation, hazard function, survival function, Kaplan-Meier, Nelson-Aalen, log-rank test, risk set, counting process]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Survival Analysis I: Censoring, Hazard Functions, and Nonparametric Estimation

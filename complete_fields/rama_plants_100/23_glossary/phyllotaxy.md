@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/phyllotaxy.md
 ---
 
 **Phyllotaxy** is the pattern of leaf (or more generally, organ) arrangement on a stem or axis — the geometric order in which leaves are inserted. The term covers the full range of arrangements, from spiral (one leaf per node) to opposite (two per node) to whorled (three or more per node). Phyllotaxy is controlled by developmental patterning at the shoot apical meristem and is a key diagnostic character in plant identification.

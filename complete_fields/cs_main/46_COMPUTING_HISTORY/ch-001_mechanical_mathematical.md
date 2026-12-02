@@ -13,6 +13,10 @@ sources: ["Swade, 'The Difference Engine' (2000)", "Essinger, 'Jacquard's Web' (
 evidence_class: historically_documented
 related: [ch-002, ch-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-001_mechanical_mathematical.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Mechanical and Mathematical Computation: From Abacus to Analytical Engines

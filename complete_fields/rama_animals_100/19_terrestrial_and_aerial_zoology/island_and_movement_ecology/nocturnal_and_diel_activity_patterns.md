@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/nocturnal_and_diel_activity_patterns.md
 ---
 
 Diel activity patterns—the daily cycles of activity and rest in animals—are among the most fundamental and widespread biological rhythms on Earth. Many animals are active during the day (diurnal), while others are active at night (nocturnal) or during twilight (crepuscular). This document describes diel activity patterns, the animals that exhibit them, and the ecological and evolutionary significance of these patterns.

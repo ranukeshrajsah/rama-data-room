@@ -1,3 +1,10 @@
+---
+title: 10 Evolutionary History Of Life
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/10_EVOLUTIONARY_HISTORY_OF_LIFE/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 10 Evolutionary History Of Life
 
 Part IX — Origin of life, early evolution, eukaryotes, multicellularity, plants, animals, vertebrates.

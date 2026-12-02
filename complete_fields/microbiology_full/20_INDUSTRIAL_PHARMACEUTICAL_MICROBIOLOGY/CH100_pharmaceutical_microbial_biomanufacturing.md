@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [pharmaceutical microbiology, antibiotic production, vaccine manufacturing, recombinant proteins, biopharmaceuticals, monoclonal antibodies, expression systems, drug discovery, quality control, GMP]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/20_INDUSTRIAL_PHARMACEUTICAL_MICROBIOLOGY/CH100_pharmaceutical_microbial_biomanufacturing.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Pharmaceutical Microbial Biomanufacturing

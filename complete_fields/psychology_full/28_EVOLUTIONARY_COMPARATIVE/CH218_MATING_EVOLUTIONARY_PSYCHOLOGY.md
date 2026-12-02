@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-156
 keywords: [evolutionary-psychology, mate-selection, sexual-selection, parental-investment, mate-preferences, evolutionary-mismatch]
 evidence_labels: [ESTABLISHED, CONTESTED, HYPOTHESIS]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH218_MATING_EVOLUTIONARY_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evolutionary Psychology of Mating and Attraction

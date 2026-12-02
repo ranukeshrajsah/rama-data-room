@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/flowering/photoperiodism_in_plants.md
 ---
 
 **Photoperiodism** is the physiological response of plants to the relative lengths of day and night, most famously the regulation of flowering. Because day length is a reliable seasonal cue, photoperiodism allows plants to flower at the time of year that maximizes reproductive success — avoiding frost, coinciding with pollinator activity, or timing seed maturation with favorable conditions. The response is measured not by absolute day length alone but by the **critical photoperiod** relative to the species' own requirement.

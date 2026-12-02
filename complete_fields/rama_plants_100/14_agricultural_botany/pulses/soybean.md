@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/soybean.md
 ---
 
 **Soybean** (*Glycine max* (L.) Merr.) is one of the world's most important oilseed and protein crops, produced on about 126 million hectares annually. It is the primary source of vegetable oil and protein meal for animal feed, and is increasingly used for human food and industrial purposes.

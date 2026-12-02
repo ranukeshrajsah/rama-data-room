@@ -1,3 +1,10 @@
+---
+title: "Animals Corpus — Authoring Style Guide"
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/00_corpus_governance/STYLE_GUIDE.md
+document_type: methodology
+last_reviewed: 2026-11-30
+---
 # Animals Corpus — Authoring Style Guide
 
 Every contributor (human or agent) MUST follow this guide so the corpus stays consistent, retrievable, and scientifically honest.

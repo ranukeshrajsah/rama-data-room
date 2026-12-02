@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/opuntia.md
 ---
 
 *Opuntia* Mill. is the largest genus of cacti in the family Cactaceae, comprising roughly 150–200 species of succulents native to the Americas. The genus is best known for its "prickly pear" cacti — plants with flat, pad-like stems (cladodes) and large, showy flowers — and its importance as a food source, ornamental plant, and invasive weed.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/mountain_stream_ecology_and_cold_water_fish.md
 ---
 
 Mountain streams—fast-flowing streams in mountainous regions—are among the most pristine and specialized freshwater ecosystems on Earth. They support unique communities of plants and animals that are adapted to cold, fast-flowing water. This document describes mountain stream ecology, its animal communities, and its conservation challenges.

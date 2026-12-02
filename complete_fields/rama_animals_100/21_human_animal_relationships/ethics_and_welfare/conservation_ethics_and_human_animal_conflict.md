@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/ethics_and_welfare/conservation_ethics_and_human_animal_conflict.md
 ---
 
 Conservation ethics addresses the moral questions surrounding wildlife conservation, including the value of biodiversity, the rights of animals, and the obligations of humans. Human–animal conflict arises when human interests and animal interests come into conflict, particularly in contexts of agriculture, development, and resource use. This document covers the ethical dimensions of conservation and human–animal conflict.

@@ -1,3 +1,10 @@
+---
+title: "PHYS-D45 ERRATA — dated correction notes (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/audit/PHYS-D45_ERRATA_2026-11-24.md
+document_type: treatise
+last_reviewed: 2026-11-30
+---
 # PHYS-D45 ERRATA — dated correction notes (2026-11-24)
 
 Applied following audit/PHYS-D45_AUDIT.md findings. Corrections were applied in-place to installments 09/11/12 and as dated notes in Inst-12 §15.6.7.

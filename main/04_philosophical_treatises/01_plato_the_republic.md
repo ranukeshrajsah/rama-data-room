@@ -1,3 +1,11 @@
+---
+title: 01 plato the republic
+corpus_id: main
+corpus_path: main/04_philosophical_treatises/01_plato_the_republic.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE DIALOGUE AND ITS CONTEXT
+---
 ================================================================================
 PLATO'S THE REPUBLIC
 A Research Treatment of the Dialogue's Content, Context, and Significance

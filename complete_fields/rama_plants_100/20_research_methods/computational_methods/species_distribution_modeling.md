@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/species_distribution_modeling.md
 ---
 
 Species distribution modeling (SDM) predicts the geographic distribution of species — where they occur now and where they may occur under future climates — using occurrence records and environmental data. SDM is central to ecology, conservation, invasion biology, and climate change impact assessment for plants (see `plant_bioinformatics.md`; see `remote_sensing_and_vegetation_monitoring.md`, `gis_in_botany.md`).

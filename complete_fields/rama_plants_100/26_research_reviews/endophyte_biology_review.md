@@ -11,6 +11,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/endophyte_biology_review.md
 ---
 
 **Endophytes** — microbes that live inside plant tissues without causing visible disease — are among the most ubiquitous and functionally diverse plant-associated organisms. Every plant species studied to date harbors endophytes, and a single plant individual may host dozens to hundreds of endophytic taxa across its tissues. This review synthesizes current understanding of endophyte biology: the diversity of endophytes, their modes of transmission, their ecological functions, their evolutionary dynamics, and the ongoing debates about their role in plant biology.

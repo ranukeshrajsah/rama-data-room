@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Endler 1993; Bradbury & Vehrencamp 2011; Eisenberg & Kleiman 1977; Dangles et al. 2009
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/sensory_ecology.md
+document_type: document
 ---
 
 Sensory ecology examines how animals use sensory information in their environment — how they detect resources, avoid predators, find mates, and navigate their world. Sensory ecology studies the interaction between sensory systems, signals, and environment — the sensory niche. This document examines sensory ecology in depth.

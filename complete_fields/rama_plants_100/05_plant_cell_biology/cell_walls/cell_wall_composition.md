@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_walls/cell_wall_composition.md
 ---
 
 The **cell wall** is the rigid extracellular matrix that encloses the plant protoplast. Composed primarily of polysaccharides, proteins, and phenolic compounds, it provides mechanical support, determines cell shape, controls growth, mediates cell-cell adhesion and recognition, and acts as a first line of defense against pathogens and herbivores. Cell walls are dynamic structures that are continuously synthesized, remodeled, and degraded throughout plant development — far from the static scaffold they were once imagined to be.

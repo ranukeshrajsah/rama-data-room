@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-127
 keywords: [political-psychology, ideology, political-attitudes, polarization, voting, political-behavior]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH127_POLITICAL_PSYCHOLOGY_IDEOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Political Psychology and Ideology

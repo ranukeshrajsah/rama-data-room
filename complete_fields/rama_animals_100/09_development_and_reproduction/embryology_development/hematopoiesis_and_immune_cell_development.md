@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/09_development_and_reproduction/embryology_development/hematopoiesis_and_immune_cell_development.md
 ---
 
 # Hematopoiesis and Immune Cell Development in Animals

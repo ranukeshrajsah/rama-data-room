@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/size_and_scaling_constraints.md
 ---
 
 **Size** is the single most consequential variable in animal biology. A blue whale and a nematode differ in mass by more than twelve orders of magnitude, and every physiological and anatomical system must be rescaled to function across this range. **Scaling** — how anatomical and physiological traits change with body size — explains why small animals and large animals look and work differently, why giants are rare, and why certain designs fail at certain sizes. This document covers the principles of allometric scaling and their anatomical consequences.

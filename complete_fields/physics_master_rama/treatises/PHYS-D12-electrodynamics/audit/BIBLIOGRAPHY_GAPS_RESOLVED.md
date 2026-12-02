@@ -1,3 +1,10 @@
+---
+title: "PHYS-D12 Bibliography Gap Audit — 2026-11-24"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-30
+---
 # PHYS-D12 Bibliography Gap Audit — 2026-11-24
 
 Scope: `installments/PHYS-D12-Inst-01.md` … `Inst-05.md` SESSION CONTINUITY RECORDs,

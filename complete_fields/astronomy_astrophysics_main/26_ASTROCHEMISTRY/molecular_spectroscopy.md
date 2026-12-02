@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrochemistry-writer-26
 keywords: [molecular spectroscopy, rotational spectroscopy, vibrational spectroscopy, electronic spectroscopy, line identification, CDMS, JPL, spectral surveys, ALMA, JWST]
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/26_ASTROCHEMISTRY/molecular_spectroscopy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Molecular Spectroscopy in Astrochemistry

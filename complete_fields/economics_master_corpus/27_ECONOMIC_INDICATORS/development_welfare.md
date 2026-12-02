@@ -1,3 +1,10 @@
+---
+title: "Economic Indicators — Development, Poverty, and Welfare"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/27_ECONOMIC_INDICATORS/development_welfare.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Economic Indicators — Development, Poverty, and Welfare
 
 ## Overview

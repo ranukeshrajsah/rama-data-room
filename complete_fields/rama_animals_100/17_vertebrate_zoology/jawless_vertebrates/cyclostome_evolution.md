@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/jawless_vertebrates/cyclostome_evolution.md
 ---
 
 Cyclostomes (lampreys and hagfishes) are the only surviving jawless vertebrates. Their evolutionary history is critical for understanding the origin of jaws, the evolution of the vertebrate body plan, and the transition from the simplest vertebrates to the most diverse animal phylum on Earth. This document reviews the fossil record, molecular phylogenetics, and developmental biology of cyclostomes and gnathostomes to reconstruct the early evolution of vertebrates.

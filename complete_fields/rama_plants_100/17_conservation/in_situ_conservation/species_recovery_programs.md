@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/in_situ_conservation/species_recovery_programs.md
 ---
 
 **Species recovery programs** are targeted conservation efforts to restore threatened plant populations to viable levels. They combine in situ protection, habitat restoration, threat abatement, propagation, and sometimes reintroduction. Recovery programs are most effective when they address the root causes of decline rather than treating symptoms.

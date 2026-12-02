@@ -1,3 +1,10 @@
+---
+title: Jayavarman VII
+corpus_id: figures
+corpus_path: figures/jayavarman_vii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Jayavarman VII
 
 Jayavarman VII (c. 1125–1218) was the ruler of the Khmer Empire, one of the most powerful states in Southeast Asia, who reigned from approximately 1181 to 1218. He is remembered both as a brilliant builder and administrator and as a pious Buddhist monarch whose reign transformed the religious and architectural landscape of Cambodia.

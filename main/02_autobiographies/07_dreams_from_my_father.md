@@ -1,3 +1,11 @@
+---
+title: 07 dreams from my father
+corpus_id: main
+corpus_path: main/02_autobiographies/07_dreams_from_my_father.md
+document_type: document
+last_reviewed: 2026-11-30
+dreams_from_my_father: A STORY OF RACE AND INHERITANCE
+---
 ================================================================================
 DREAMS FROM MY FATHER: A STORY OF RACE AND INHERITANCE
 By Barack Obama

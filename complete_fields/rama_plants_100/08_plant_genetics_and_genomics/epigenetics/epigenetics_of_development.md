@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/epigenetics/epigenetics_of_development.md
 ---
 
 The epigenetics of plant development concerns how chromatin states — DNA methylation, histone modifications, chromatin remodeling, and noncoding RNAs — establish, maintain, and erase cell fates during the plant life cycle. Unlike animals, plants develop continuously from meristems, regenerate tissues, and undergo major phase transitions (juvenile-to-adult, vegetative-to-reproductive, flowering) that are controlled by epigenetic memory. Key developmental processes regulated epigenetically include seed germination, meristem maintenance, floral transition (especially vernalization), organ identity, and seed/endosperm development (Pikaard & Mittelsten Scheid 2014; see `histone_modifications.md`, `epigenetic_inheritance.md`).

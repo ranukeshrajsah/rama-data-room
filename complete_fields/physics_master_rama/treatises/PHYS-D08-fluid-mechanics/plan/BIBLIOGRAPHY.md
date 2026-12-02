@@ -1,3 +1,11 @@
+---
+title: "PHYS-D08 FLUID MECHANICS & HYDRODYNAMICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are verified real works; no fabricated references. Entries will be cited in-text as [D08-Bnn]."
+---
 # PHYS-D08 FLUID MECHANICS & HYDRODYNAMICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are verified real works; no fabricated references. Entries will be cited in-text as [D08-Bnn].

@@ -1,3 +1,10 @@
+---
+title: Michelangelo
+corpus_id: figures
+corpus_path: figures/michelangelo.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MICHELANGELO, 1475–1564 CE
      A TREATISE ON THE LIFE, SCULPTURE, AND ENDURING

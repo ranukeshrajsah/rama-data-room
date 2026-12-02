@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["sc-001", "sc-006", "sc-009", "sc-010"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/39_SCIENTIFIC_COMPUTING/10_gpu_accelerated_computing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # GPU-Accelerated Computing and Exascale Systems

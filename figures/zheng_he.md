@@ -1,3 +1,10 @@
+---
+title: Zheng he
+corpus_id: figures
+corpus_path: figures/zheng_he.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   ZHENG HE, 1371–1433 CE
      A TREATISE ON THE LIFE, EXPLORATION, AND ENDURING

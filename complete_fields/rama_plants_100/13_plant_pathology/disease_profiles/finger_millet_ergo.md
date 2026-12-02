@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; finger millet pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/finger_millet_ergo.md
 ---
 
 **Finger millet ergot** is a disease of finger millet (*Eleusine coracana*) caused by the ascomycete fungus *Claviceps fusiformis*. It is one of the most important diseases of finger millet in East and Southern Africa and parts of South Asia, causing significant yield losses and producing toxic **ergot alkaloids** that contaminate grain and can cause serious poisoning in humans and livestock. The disease is a major constraint to finger millet production in the regions where the crop is a staple food.

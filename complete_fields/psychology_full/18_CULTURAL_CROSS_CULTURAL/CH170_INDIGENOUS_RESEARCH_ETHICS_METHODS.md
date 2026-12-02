@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-170
 keywords: [indigenous-psychology, research-ethics, decolonizing-methods, community-based-research, sovereignty]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH170_INDIGENOUS_RESEARCH_ETHICS_METHODS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Indigenous Research Ethics, Methods, and Psychological Knowledge

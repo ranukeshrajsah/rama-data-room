@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [radio galaxies, Fanaroff-Riley, FR I, FR II, relativistic jets, radio lobes, Centaurus A, M87, Cygnus A, radio astronomy]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/radio_galaxies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Radio Galaxies

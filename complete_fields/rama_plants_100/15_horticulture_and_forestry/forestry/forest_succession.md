@@ -10,6 +10,7 @@ geographic_scope: global — all forest ecosystems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/forest_succession.md
 ---
 
 **Forest succession** is the directional change in species composition and community structure of a forest over time, driven by differential growth, survival, and reproduction of species. Succession is a fundamental ecological process that explains how forests develop from disturbance to maturity and how they respond to changing environmental conditions. Understanding succession is essential for forest management — silvicultural systems are designed to guide or accelerate succession toward desired outcomes.

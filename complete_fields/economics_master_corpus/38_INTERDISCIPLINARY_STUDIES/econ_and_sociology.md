@@ -1,3 +1,11 @@
+---
+title: "Economics × Sociology — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_sociology.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Economic sociology's challenge to and enrichment of economic theory — embeddedness, social capital, organizational sociology, and the limits of importing sociological concepts into formal models."
+---
 # Economics × Sociology — Method Transfer Notes
 
 **Scope:** Economic sociology's challenge to and enrichment of economic theory — embeddedness, social capital, organizational sociology, and the limits of importing sociological concepts into formal models.

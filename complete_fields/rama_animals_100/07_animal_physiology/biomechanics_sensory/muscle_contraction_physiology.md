@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/muscle_contraction_physiology.md
 ---
 
 **Muscle contraction** is the conversion of chemical energy (ATP) into mechanical force and movement — the fundamental process underlying animal locomotion, feeding, circulation, respiration, and thermoregulation. Muscle physiology explains how excitation (nerve signals) triggers contraction (actin–myosin interaction), how force is modulated, and how different muscle types serve different functions. This document covers excitation–contraction coupling, the sliding-filament mechanism, force modulation, muscle energetics, and fiber-type specialization.

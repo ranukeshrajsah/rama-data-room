@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/regional_floras/flora_concepts_and_delimitation.md
 ---
 
 A **flora** is the totality of plant taxa occurring in a defined geographic area. Unlike vegetation (the actual plant communities on the ground) or vegetation types (classification of plant communities), a flora is an inventory — a list of species and their distributions. The concept seems simple but has deep conceptual and practical complications.

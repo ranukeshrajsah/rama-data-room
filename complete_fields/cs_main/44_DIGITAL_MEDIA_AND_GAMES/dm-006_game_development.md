@@ -13,6 +13,10 @@ sources: ["Gregory, 'Game Engine Architecture' (2018)", "Unity/Unreal/Godot docu
 evidence_class: widely_accepted_practice
 related: [dm-005, dm-007, dm-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-006_game_development.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Game Development: Architecture, Engines, and Production

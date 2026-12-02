@@ -1,3 +1,10 @@
+---
+title: Animalia Corpus Worker Brief
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/00_corpus_governance/WORKER_BRIEF.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Animalia Corpus Worker Brief
 
 This brief is the shared contract for corpus-generation workers. Read `CORPUS_CHARTER.md` and `STYLE_GUIDE.md` before writing.

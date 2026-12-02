@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/urticaceae.md
 ---
 
 **Urticaceae** (the nettle family) is a family of roughly **2,500–2,600 species** in ~50–60 genera (POWO estimates; counts vary). Members are predominantly **herbs or shrubs** (some trees and lianas), characterized by **alternate or opposite leaves** (often with stinging hairs), **unisexual or bisexual flowers** (often reduced), **superior ovaries**, and **achenes or drupes**. The family includes *Urtica* (nettles), *Pilea* (clearweeds), and *Fleurya*.

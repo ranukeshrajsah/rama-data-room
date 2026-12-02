@@ -1,3 +1,11 @@
+---
+title: "PHYS-D20 — REAUDIT (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D20-quantum-mechanics/audit/PHYS-D20_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-30
+reaudit_of: "`audit/PHYS-D20_AUDIT.md` findings after application of `installments/PHYS-D20-ERRATA-01.md`."
+---
 # PHYS-D20 — REAUDIT (2026-11-24)
 
 **Reaudit of:** `audit/PHYS-D20_AUDIT.md` findings after application of `installments/PHYS-D20-ERRATA-01.md`.

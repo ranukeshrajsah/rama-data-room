@@ -1,3 +1,11 @@
+---
+title: 04_ARCHAEAL_BIOLOGY
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/04_ARCHAEAL_BIOLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+part: ARCHAEAL BIOLOGY
+---
 # 04_ARCHAEAL_BIOLOGY
 
 **Part:** ARCHAEAL BIOLOGY

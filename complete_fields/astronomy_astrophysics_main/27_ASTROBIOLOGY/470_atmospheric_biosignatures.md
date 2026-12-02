@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [atmospheric biosignatures, oxygen, methane, disequilibrium, photochemistry, exoplanet atmospheres, JWST, false positives]
 evidence_labels: [OBSERVATIONALLY INFERRED, THEORETICALLY DERIVED, CONTESTED, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/470_atmospheric_biosignatures.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 ![Kepler orbit e=0.6, a=1.0 AU — vis-viva dynamics](assets/kepler_orbit.png) <!-- asset:astronomy_astrophysics_main-kepler_orbit.png -->

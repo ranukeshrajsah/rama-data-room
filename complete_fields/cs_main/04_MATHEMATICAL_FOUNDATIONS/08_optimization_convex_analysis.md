@@ -14,6 +14,10 @@ abstract: "Optimization essentials: convexity, gradient descent, constrained opt
 keywords: [optimization, convex optimization, gradient descent, Lagrangian, interior point, machine learning, operations research]
 sources: [Boyd & Vandenberghe "Convex Optimization", Nesterov "Introductory Lectures on Convex Optimization", Bertsekas "Nonlinear Programming"]
 related: [mf-numerical-analysis, mf-machine-learning, mf-linear-algebra]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/08_optimization_convex_analysis.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Optimization and Convex Analysis

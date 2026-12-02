@@ -1,3 +1,10 @@
+---
+title: Bhaskara I
+corpus_id: figures
+corpus_path: figures/bhaskara_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Bhaskara I
 
 Bhaskara I (c. 600–680 CE) was an Indian mathematician and astronomer whose

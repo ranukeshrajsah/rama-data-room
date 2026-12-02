@@ -1,3 +1,10 @@
+---
+title: Zenobia
+corpus_id: figures
+corpus_path: figures/zenobia.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Zenobia
 
 Zenobia (c. 240–274 CE) was a queen of Palmyra and one of the most powerful rulers of the third century CE, when the Roman Empire was fracturing under pressure from foreign invaders and internal civil war. During a brief but remarkable reign, she briefly presided over an eastern empire that stretched from Egypt to much of Anatolia and Mesopotamia, making her one of the few women to rule such a vast and diverse domain in the ancient world.

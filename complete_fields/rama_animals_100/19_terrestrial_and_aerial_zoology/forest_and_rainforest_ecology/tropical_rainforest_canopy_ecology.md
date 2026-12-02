@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/tropical_rainforest_canopy_ecology.md
 ---
 
 The tropical rainforest canopy—the upper layer of the rainforest where the crowns of trees form a continuous cover—supports some of the most diverse and specialized animal communities on Earth. The canopy is home to a huge proportion of rainforest biodiversity, and it plays critical roles in ecosystem function. This document describes canopy ecology, the animals that live in the canopy, and the conservation challenges they face.

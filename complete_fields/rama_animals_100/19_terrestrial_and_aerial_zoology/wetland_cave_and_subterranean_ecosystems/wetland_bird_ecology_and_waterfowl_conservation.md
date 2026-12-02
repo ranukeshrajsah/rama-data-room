@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/wetland_bird_ecology_and_waterfowl_conservation.md
 ---
 
 Wetland birds—birds that live in or depend on wetlands for feeding, breeding, or migration—are among the most diverse and important bird groups on Earth. Wetlands provide critical habitat for many bird species, including waterfowl, wading birds, and shorebirds. This document describes wetland bird ecology, the birds that live in wetlands, and the conservation challenges they face.

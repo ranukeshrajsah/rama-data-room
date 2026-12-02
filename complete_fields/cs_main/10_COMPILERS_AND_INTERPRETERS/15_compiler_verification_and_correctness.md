@@ -18,6 +18,10 @@ sources:
 evidence_class: formally_verified
 related: [comp-optimization-passes, comp-semantic-analysis, comp-code-generation]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/15_compiler_verification_and_correctness.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Compiler Verification: Correctness, Testing, and Formal Methods

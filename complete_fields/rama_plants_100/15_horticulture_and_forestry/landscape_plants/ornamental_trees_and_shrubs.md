@@ -10,6 +10,7 @@ geographic_scope: global — landscape and garden plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/landscape_plants/ornamental_trees_and_shrubs.md
 ---
 
 **Ornamental trees and shrubs** are woody plants cultivated for their aesthetic value in landscapes, gardens, and urban environments — providing shade, color, form, texture, and seasonal interest. They are the backbone of landscape design, used as specimen plants, hedges, screens, and structural elements. Ornamental woody plants are produced in nurseries (see `horticulture/nursery_management.md`) and sold as bare-root, balled-and-burlapped (B&B), or container-grown stock.

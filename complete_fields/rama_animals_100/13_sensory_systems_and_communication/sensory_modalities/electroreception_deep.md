@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Bullock et al. 2005; Keller et al. 2021; Crampton 2019; Bennett 1971
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/electroreception_deep.md
+document_type: document
 ---
 
 Electroreception is the ability to detect electric fields — used by sharks, rays, electric fish, and some other animals for prey detection, predator avoidance, communication, and navigation. Electroreception includes passive detection (sensing bioelectric fields) and active electrolocation (generating and detecting own electric fields). This document examines electroreception in depth.

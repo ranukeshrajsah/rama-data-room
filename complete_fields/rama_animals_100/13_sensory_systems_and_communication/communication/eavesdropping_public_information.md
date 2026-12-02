@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: McGregor 2005; Danchin et al. 2004; Seppänen & Lindström 2008; Smith & Harper 2003
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/eavesdropping_public_information.md
+document_type: document
 ---
 
 Eavesdropping is the use of signals produced by others — intercepting information intended for different receivers. Public information is information available to any observer — inadvertently revealing information about resources, predators, mates, or competitors. This document examines eavesdropping and public information in animal communication.

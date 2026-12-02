@@ -1,3 +1,10 @@
+---
+title: "Mechanism Archive — Named Reaction Mechanisms (Round 3, Named-Ref Formalization)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/05_MECHANISM_ARCHIVE/mechanisms_named.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # Mechanism Archive — Named Reaction Mechanisms (Round 3, Named-Ref Formalization)
 - Archive ID: MECH-NAMED
 - Authoring agent: M3 (round 3)

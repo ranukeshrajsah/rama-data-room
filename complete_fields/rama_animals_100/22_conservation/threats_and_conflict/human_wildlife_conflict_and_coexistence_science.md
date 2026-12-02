@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary conservation and historical context
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/threats_and_conflict/human_wildlife_conflict_and_coexistence_science.md
 ---
 
 Human–wildlife conflict occurs when animals damage crops, livestock, property or people, or when people harm animals through retaliation, poaching or habitat destruction. It is a major driver of biodiversity loss because conflict can lead to killing of protected species, poisoning, snaring, habitat destruction and reduced public support for conservation. Effective conflict management requires understanding the ecological, economic, social and cultural dimensions of the problem rather than treating it as a simple predator-control issue.

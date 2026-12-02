@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/water_potential.md
 ---
 
 **Water potential** (Ψ, psi) is the measure of the free energy of water in a system relative to pure water at standard conditions — expressed in megapascals (MPa). Water moves from regions of higher (less negative) to lower (more negative) water potential. It is the central concept in plant water relations, determining water movement through soil, roots, stems, and leaves.

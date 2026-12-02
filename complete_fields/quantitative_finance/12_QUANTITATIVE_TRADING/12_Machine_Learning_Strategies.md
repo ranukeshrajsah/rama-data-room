@@ -1,3 +1,10 @@
+---
+title: "12 — Machine Learning Strategies in Quantitative Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/12_Machine_Learning_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12 — Machine Learning Strategies in Quantitative Trading
 
 ## 12.1 The ML Revolution in Trading

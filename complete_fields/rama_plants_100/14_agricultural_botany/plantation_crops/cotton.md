@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/cotton.md
 ---
 
 **Cotton** (*Gossypium* spp.) is a major fibre and oilseed crop grown on about 30 million hectares worldwide, primarily in China, India, the United States, Pakistan, and Brazil. It is valued for its fibre (lint) used in textiles and its seeds used for oil and meal.

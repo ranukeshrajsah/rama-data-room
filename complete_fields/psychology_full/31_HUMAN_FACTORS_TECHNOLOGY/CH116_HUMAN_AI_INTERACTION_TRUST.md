@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-116
 keywords: [human-ai-interaction, trust, automation, artificial-intelligence, decision-support, automation-bias]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH116_HUMAN_AI_INTERACTION_TRUST.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Human-AI Interaction and Trust in Automation

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/invertebrate_muscle_and_hydrostatic_skeletons.md
 ---
 
 **Invertebrate muscle** differs fundamentally from vertebrate muscle — many invertebrates lack a rigid skeleton, relying instead on hydrostatic skeletons, exoskeletons, or endoskeletons for support. This document covers muscle types, contraction mechanisms, and the diverse skeletal systems that enable invertebrate locomotion.

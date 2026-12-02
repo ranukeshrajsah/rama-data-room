@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: nervous
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_vision.md
 ---
 
 Invertebrate eyes are among the most diverse sensory structures in the animal kingdom, ranging from simple light-sensitive cells to complex camera-type eyes in cephalopods and compound eyes in arthropods. Vision has evolved independently in many lineages, making it a classic example of convergent evolution.

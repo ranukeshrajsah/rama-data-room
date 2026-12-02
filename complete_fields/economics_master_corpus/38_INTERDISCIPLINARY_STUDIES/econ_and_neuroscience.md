@@ -1,3 +1,11 @@
+---
+title: "Economics × Neuroscience — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_neuroscience.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Neuroscience's contributions to economic theory — neuroeconomics, neural foundations of preference and choice, brain-based models of decision-making, and the limits of neural reductionism. Companion to `econ_and_neuroscience_detail.md` (methods) and `econ_and_biology.md` (evolutionary/neuroeconomic overview)."
+---
 # Economics × Neuroscience — Method Transfer Notes
 
 **Scope:** Neuroscience's contributions to economic theory — neuroeconomics, neural foundations of preference and choice, brain-based models of decision-making, and the limits of neural reductionism. Companion to `econ_and_neuroscience_detail.md` (methods) and `econ_and_biology.md` (evolutionary/neuroeconomic overview).

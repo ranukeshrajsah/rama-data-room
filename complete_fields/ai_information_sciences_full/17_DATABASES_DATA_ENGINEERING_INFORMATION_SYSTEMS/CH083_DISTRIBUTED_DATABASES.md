@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [distributed databases, replication, sharding, partitioning, CAP theorem, PACELC, consensus, Raft, Paxos, distributed transactions, 2PC, event sourcing, streaming]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/17_DATABASES_DATA_ENGINEERING_INFORMATION_SYSTEMS/CH083_DISTRIBUTED_DATABASES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Distributed Databases: Replication, Partitioning, CAP, and Consensus

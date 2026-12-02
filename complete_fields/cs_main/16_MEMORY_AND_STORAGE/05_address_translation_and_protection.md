@@ -13,6 +13,10 @@ sources: ["Intel SDM Vol. 3A, Memory Management", "ARM ARM (Architecture Referen
 evidence_class: officially_specified
 related: ["memstor-004", "memstor-006", "memstor-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/05_address_translation_and_protection.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Address Translation and Protection

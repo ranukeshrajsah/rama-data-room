@@ -1,3 +1,12 @@
+---
+title: "Career-Path Skill Graph & Prerequisite Chains"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/05_CAREER_SKILL_AND_PREREQUISITE_GRAPHS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Career-oriented graph layers: role definitions, skill requirements, prerequisite chains for learning paths, and progression routes for quantitative finance careers."
+---
 # Career-Path Skill Graph & Prerequisite Chains
 
 **Status:** Deep (first pass)

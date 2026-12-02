@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/reptile_systematics_and_biology.md
 ---
 
 Reptiles (class Reptilia) are a diverse group of amniote vertebrates that includes lizards, snakes, turtles, crocodilians, and tuataras. Under current taxonomy, birds are nested within Reptilia (specifically within Archosauria), so "reptiles" as traditionally defined are paraphyletic; the clade that includes both reptiles and birds is called Sauropsida. This document reviews the systematics, anatomy, physiology, ecology, and evolution of reptiles, with emphasis on their adaptations to terrestrial life.

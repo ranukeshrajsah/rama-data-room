@@ -9,6 +9,8 @@ geographic_scope: global — pantropical, overwhelmingly Neotropical with centre
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Myrtales, Melastomataceae); POWO; World Checklist of Melastomataceae; Renner 1993; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/melastomataceae_genera_catalogue.md
+document_type: document
 ---
 
 # Melastomataceae (Melastome Family) — Major Genera Catalogue

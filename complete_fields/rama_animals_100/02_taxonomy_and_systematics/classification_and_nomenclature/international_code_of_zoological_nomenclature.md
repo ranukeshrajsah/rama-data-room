@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/classification_and_nomenclature/international_code_of_zoological_nomenclature.md
 ---
 
 The International Code of Zoological Nomenclature (ICZN) is the set of rules that governs the scientific naming of animals. It ensures that every animal species, genus, family, and higher taxon has a unique, stable, and internationally recognized name. Without such a code, names would be ambiguous, unstable, and impossible to communicate across languages and centuries. This document explains the Code's structure, its key principles, its application to common naming problems, and the debates surrounding its revision.

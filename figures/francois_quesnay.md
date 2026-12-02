@@ -1,3 +1,10 @@
+---
+title: Francois quesnay
+corpus_id: figures
+corpus_path: figures/francois_quesnay.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     FRANCOIS QUESNAY
               A Comprehensive Biography of the Founder

@@ -13,6 +13,10 @@ sources: ["NIST SP 800-193 platform firmware resiliency", "Kocher et al. Spectre
 evidence_class: experimentally_demonstrated
 related: [cs-006, cs-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/11_hardware_firmware_security.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Hardware, Firmware, and Supply Chain Security

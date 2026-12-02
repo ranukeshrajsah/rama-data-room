@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Phanerozoic fossil record
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/methods_and_fossil_record/taphonomy_and_exceptional_preservation.md
 ---
 
 Taphonomy is the study of how organisms become fossils and how their remains are altered before, during and after burial. It is essential for interpreting the fossil record because preservation is highly biased: hard parts are preserved more often than soft tissues, large animals more often than small ones, and marine organisms more often than terrestrial ones. Exceptional preservation—such as Burgess Shale, Chengjiang, Messel and La Brea—provides windows into ancient life that are not available from ordinary fossil deposits.

@@ -1,3 +1,12 @@
+---
+title: "Financial Datasets — Data Quality, Access, and Governance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/04_DATA_QUALITY_ACCESS_GOVERNANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Data quality issues, point-in-time methodology, access methods, licensing, and governance for quantitative finance datasets."
+---
 # Financial Datasets — Data Quality, Access, and Governance
 
 **Status:** Deep

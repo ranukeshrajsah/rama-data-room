@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_wetland_mammal_ecology.md
 ---
 
 Freshwater wetland mammals—mammals that live in or depend on freshwater wetlands—are among the most diverse and important mammal groups on Earth. Wetlands provide critical habitat for many mammal species, including semi-aquatic mammals (e.g., otters, beavers, muskrats) and terrestrial mammals that use wetlands for feeding, breeding, or migration. This document describes freshwater wetland mammal ecology, the mammals that live in wetlands, and the conservation challenges they face.

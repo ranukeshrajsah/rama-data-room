@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [Fermi paradox, extraterrestrial intelligence, SETI, great filter, zoo hypothesis, interstellar travel, cosmic silence]
 evidence_labels: [THEORETICALLY DERIVED, SPECULATIVE, CONTESTED, DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/476_fermi_paradox.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Fermi Paradox

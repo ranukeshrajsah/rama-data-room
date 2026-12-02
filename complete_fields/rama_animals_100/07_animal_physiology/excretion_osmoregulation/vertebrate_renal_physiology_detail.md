@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/vertebrate_renal_physiology_detail.md
 ---
 
 **Renal physiology** is the study of how kidneys filter blood, reabsorb needed substances, secrete wastes, and regulate water, electrolyte, and acid-base balance. This document provides a detailed mechanistic account of vertebrate renal physiology — glomerular filtration, tubular reabsorption and secretion, urine concentration, and hormonal regulation — complementing the broader coverage in `vertebrate_nephron_and_urine_formation.md` and `excretion_and_osmoregulation.md`.

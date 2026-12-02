@@ -1,3 +1,10 @@
+---
+title: "47 — Quantitative Strategies for Mortgage-Backed Securities"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/44_MBS_Quant_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 47 — Quantitative Strategies for Mortgage-Backed Securities
 
 ## 47.1 MBS Overview

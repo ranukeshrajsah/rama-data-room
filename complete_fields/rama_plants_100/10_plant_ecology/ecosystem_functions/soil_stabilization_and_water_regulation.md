@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/ecosystem_functions/soil_stabilization_and_water_regulation.md
 ---
 
 **Soil stabilization and water regulation** are critical ecosystem functions provided by plants. Plant roots bind soil, reducing erosion; plant canopies intercept rainfall, reducing runoff; and plant transpiration regulates water cycling. These functions are essential for preventing soil loss, maintaining water quality, and supporting ecosystem productivity (see `primary_productivity.md`, `nutrient_cycling.md`, `habitat_provision.md`).

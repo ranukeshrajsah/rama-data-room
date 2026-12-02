@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/cell_adhesion_and_extracellular_matrix_detail.md
 ---
 
 **Cell adhesion** is the process by which cells attach to each other and to the extracellular matrix (ECM), maintaining tissue architecture, enabling cell migration, and transducing mechanical and biochemical signals. This document covers adhesion molecules, junction types, ECM composition, and mechanotransduction across animal tissues.

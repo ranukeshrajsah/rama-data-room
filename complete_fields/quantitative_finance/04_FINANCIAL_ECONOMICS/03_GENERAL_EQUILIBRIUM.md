@@ -1,3 +1,10 @@
+---
+title: "General Equilibrium: Arrow–Debreu Foundations and Existence Theory"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/03_GENERAL_EQUILIBRIUM.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # General Equilibrium: Arrow–Debreu Foundations and Existence Theory
 
 ## 1. Scope and Motivation

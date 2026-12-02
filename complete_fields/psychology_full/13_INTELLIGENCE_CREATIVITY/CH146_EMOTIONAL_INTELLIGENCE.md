@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-146
 keywords: [emotional-intelligence, emotional-competence, emotion-regulation, empathy, social-emotional-learning, mixed-models]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/13_INTELLIGENCE_CREATIVITY/CH146_EMOTIONAL_INTELLIGENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Emotional Intelligence

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/major_evolutionary_innovations/evolution_of_fruits.md
 ---
 
 **Fruits** are the mature ovaries of angiosperms, enclosing and protecting seeds. They are one of the most important innovations of flowering plants, enabling efficient seed dispersal and protection. Fruits evolved rapidly in the Cretaceous and diversified into an enormous range of forms adapted to different dispersal mechanisms. This document traces the structure, function, and evolutionary history of fruits.

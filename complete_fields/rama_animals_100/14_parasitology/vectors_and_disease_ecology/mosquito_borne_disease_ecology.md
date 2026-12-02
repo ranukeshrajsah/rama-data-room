@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/vectors_and_disease_ecology/mosquito_borne_disease_ecology.md
 ---
 
 Mosquitoes are the most important disease vectors in the world, transmitting parasites (malaria, filariasis, heartworm) and viruses (dengue, chikungunya, Zika, yellow fever, West Nile, Japanese encephalitis) to humans and animals. This document covers mosquito biology, disease systems, and ecology.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [ridge regression, lasso, elastic net, mixed effects model, hierarchical model, Bayesian regression, penalized likelihood, random effects, partial pooling, GAM]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/08_REGRESSION_MULTIVARIATE/CH031_REGULARIZED_MIXED_BAYESIAN_REGRESSION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Regularized, Mixed-Effects, and Bayesian Regression
 

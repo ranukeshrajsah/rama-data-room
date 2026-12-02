@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial and aquatic habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/angiosperm_overview.md
 ---
 
 **Angiosperms** (flowering plants) are a monophyletic group of seed plants comprising ~300,000–350,000 species — by far the most diverse group of land plants. They are characterized by **flowers** (reproductive structures with petals), **fruits** (structures that enclose seeds), and **double fertilization** (a unique reproductive process). Angiosperms are found on every continent and in virtually every terrestrial habitat, from arctic tundra to tropical rainforests.

@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 2.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "9,223 (this installment; cumulative 47,005 across all 12 files — see completion note)"
+completion_status: "INSTALLMENTS COMPLETE — AUDIT PENDING"
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: All prior installments of this treatise
+primary_subjects: "Reference archive, technical glossary, synthesis, bibliography"
+related_domains: "PHYS-D02, PHYS-D03, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D49, PHYS-D50"
+mathematical_requirements: None beyond prior installments
+experimental_requirements: None
+primary_sources: "Newton; Kepler; Galileo; Lagrange; Hamilton; Mach; Poincaré; Noether; Lorenz"
+secondary_sources: "Goldstein; Landau–Lifshitz; Arnold; Whittaker; Morin; Greiner; CODATA 2022; IERS; JPL DE440; IAU 2015"
+known_limitations: "Independent audit (PHYS-D01_AUDIT.md) not yet performed; treatise-level claims pending audit verification"
+next_installment: "None — Installment 12 is final; audit (PHYS-D01_AUDIT.md) is next task"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

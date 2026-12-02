@@ -1,3 +1,10 @@
+---
+title: Foreign Exchange Derivatives
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/13_FX_DERIVATIVES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Foreign Exchange Derivatives
 
 ## 13.1 The FX Derivative Landscape

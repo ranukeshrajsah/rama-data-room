@@ -9,6 +9,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: IUCN Red List (categories change — verify current assessments); POWO; national red lists
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/conservation_status_examples.md
 ---
 
 # Conservation Status Examples

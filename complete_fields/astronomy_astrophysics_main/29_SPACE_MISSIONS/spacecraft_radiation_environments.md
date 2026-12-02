@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: space_missions_specialist
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/29_SPACE_MISSIONS/spacecraft_radiation_environments.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Spacecraft Radiation Environments

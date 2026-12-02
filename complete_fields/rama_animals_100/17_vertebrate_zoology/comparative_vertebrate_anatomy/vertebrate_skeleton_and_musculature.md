@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_skeleton_and_musculature.md
 ---
 
 The vertebrate skeleton and musculature are the mechanical framework of the body: the skeleton provides support, protection, and leverage, while the musculature converts chemical energy into movement. This document reviews the comparative anatomy, development, and evolutionary significance of the vertebrate skeletal and muscular systems across all major vertebrate groups.

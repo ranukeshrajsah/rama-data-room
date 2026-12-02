@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Kamoun et al. 2015; Raffaele et al. 2010; Judelson & Blanco-Pérez 2005
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/oomycete_diseases/oomycetes_vs_true_fungi.md
 ---
 
 Oomycetes and true fungi are often confused because they cause similar diseases and were historically classified together. However, they are fundamentally different organisms belonging to different kingdoms. This distinction is important for understanding their biology, evolution, and management.

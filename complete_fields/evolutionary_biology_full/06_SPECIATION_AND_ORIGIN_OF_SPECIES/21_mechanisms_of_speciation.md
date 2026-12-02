@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-spec
 keywords: [allopatric speciation, sympatric speciation, parapatric speciation, peripatric speciation, ecological speciation, polyploid speciation, hybrid speciation, reproductive isolation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/06_SPECIATION_AND_ORIGIN_OF_SPECIES/21_mechanisms_of_speciation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Mechanisms of Speciation

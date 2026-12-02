@@ -13,6 +13,10 @@ sources: ["Biham & Shamir differential cryptanalysis", "Kocher timing attacks 19
 evidence_class: experimentally_demonstrated
 related: [cr-001, cr-002, cr-016]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/15_cryptanalysis_side_channels_protocols.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Cryptanalysis, Side Channels, and Protocol Security

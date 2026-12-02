@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-ism
 evidence_labels: [DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/16_INTERSTELLAR_MEDIUM/271_reflection_nebulae.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Reflection Nebulae — Scattered Starlight from Dusty Clouds

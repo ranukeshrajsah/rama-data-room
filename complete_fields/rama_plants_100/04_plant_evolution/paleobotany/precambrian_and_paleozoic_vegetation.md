@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/precambrian_and_paleozoic_vegetation.md
 ---
 
 The **Precambrian and Paleozoic vegetation** refers to the plant life of Earth from its origins to the end of the Paleozoic (~4.6 billion to ~252 million years ago). This period saw the evolution of photosynthesis, the origin of eukaryotes, the colonization of land by plants, and the development of the first complex terrestrial ecosystems. This document summarizes the vegetation of this period.

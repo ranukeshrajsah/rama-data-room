@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-enca
 keywords: [organismal-evolution, major-clades, key-innovations, fossil-record, major-transitions, adaptive-radiation, encyclopedic]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/23_REFERENCE_ENCYCLOPEDIAS/93_organismal_evolution_encyclopedia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Organismal Evolution Encyclopedia

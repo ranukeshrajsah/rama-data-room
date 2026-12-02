@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-155
 keywords: [autobiographical-memory, narrative-identity, self-memory, reminiscence, development]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/11_MEMORY_FORGETTING/CH155_AUTOBIOGRAPHICAL_MEMORY_SELF.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Autobiographical Memory, Narrative Identity, and the Self

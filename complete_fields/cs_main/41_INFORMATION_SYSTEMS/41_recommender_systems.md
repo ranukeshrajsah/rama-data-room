@@ -13,6 +13,10 @@ sources: ["Ricci, Rokach & Shapira, 'Recommender Systems Handbook' (2010/2022)",
 evidence_class: widely_accepted_practice
 related: [is-007, is-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_recommender_systems.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Recommender Systems: Algorithms, Architectures, and Evaluation

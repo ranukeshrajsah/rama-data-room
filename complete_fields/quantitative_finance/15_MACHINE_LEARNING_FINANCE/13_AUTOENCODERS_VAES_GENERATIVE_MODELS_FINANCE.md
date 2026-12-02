@@ -1,3 +1,10 @@
+---
+title: "15.13 Autoencoders, VAEs, and Generative Models for Finance: Anomaly Detection and Synthetic Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/13_AUTOENCODERS_VAES_GENERATIVE_MODELS_FINANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.13 Autoencoders, VAEs, and Generative Models for Finance: Anomaly Detection and Synthetic Data
 
 ## 15.13.1 Overview

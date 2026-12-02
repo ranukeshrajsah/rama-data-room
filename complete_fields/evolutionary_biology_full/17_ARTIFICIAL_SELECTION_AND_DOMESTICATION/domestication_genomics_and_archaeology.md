@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-dom
 keywords: [domestication genomics, selection scans, ancient DNA, demographic reconstruction, domestication genes, feralization, ongoing evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/17_ARTIFICIAL_SELECTION_AND_DOMESTICATION/domestication_genomics_and_archaeology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Domestication Genomics and Archaeology: Reconstructing Evolutionary History

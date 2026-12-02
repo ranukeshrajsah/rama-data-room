@@ -1,3 +1,12 @@
+---
+title: "PHYS-D28 MATERIALS PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D28-materials-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 8 | **Research cutoff:** 2026-11-24"
+allocation_note: "Blueprint §13 standard 75k percentages adjusted: Part 3 reduced 11→8.5% (terminology lighter than D01), Part 4 reduced 11→7.5% (materials math is applied, not foundational), Part 7 increased 9→10% (phenomena/mechanisms are the heart of the discipline), Part 13 increased 3→2.25% (databases/reference archives matter). Sums to exactly 75,000."
+---
 # PHYS-D28 MATERIALS PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 8 | **Research cutoff:** 2026-11-24

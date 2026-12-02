@@ -1,3 +1,10 @@
+---
+title: Nicole oresme
+corpus_id: figures
+corpus_path: figures/nicole_oresme.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                NICOLE ORESME, c. 1320/23–1382
     A TREATISE ON THE LIFE AND WORK OF THE

@@ -10,6 +10,7 @@ geographic_scope: global — all clonally propagated plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/propagation/rooting_physiology.md
 ---
 
 **Rooting physiology** is the study of the physiological processes that govern root initiation and development in cuttings and other vegetative propagules. Understanding rooting physiology is essential for successful vegetative propagation — it explains why some cuttings root easily while others do not, and how to manipulate rooting through environmental conditions, hormones, and cultural practices. Rooting is a complex process involving cell dedifferentiation, cell division, and organogenesis.

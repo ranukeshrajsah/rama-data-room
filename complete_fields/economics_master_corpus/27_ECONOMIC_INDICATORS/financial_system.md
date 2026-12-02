@@ -1,3 +1,10 @@
+---
+title: "Economic Indicators — Financial System and Banking"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/27_ECONOMIC_INDICATORS/financial_system.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Economic Indicators — Financial System and Banking
 
 ## Overview

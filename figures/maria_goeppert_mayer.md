@@ -1,3 +1,10 @@
+---
+title: Maria goeppert mayer
+corpus_id: figures
+corpus_path: figures/maria_goeppert_mayer.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MARIA GOEPPERT MAYER
          A Comprehensive Scientific Biography

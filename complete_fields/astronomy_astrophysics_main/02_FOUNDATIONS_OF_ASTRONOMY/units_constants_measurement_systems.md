@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-foundations
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, DIRECTLY OBSERVED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/02_FOUNDATIONS_OF_ASTRONOMY/units_constants_measurement_systems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Units, Constants, and Measurement Systems in Astronomy

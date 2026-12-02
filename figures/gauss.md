@@ -1,3 +1,10 @@
+---
+title: Gauss
+corpus_id: figures
+corpus_path: figures/gauss.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    CARL FRIEDRICH GAUSS
             A Comprehensive Scientific Biography

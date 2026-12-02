@@ -1,3 +1,10 @@
+---
+title: "05 — Shrinkage Estimators, Minimum Variance, and Robust Portfolio Optimization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/05_Shrinkage_Minimum_Variance_Robust.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05 — Shrinkage Estimators, Minimum Variance, and Robust Portfolio Optimization
 
 ## 5.1 The Estimation-Error Problem Revisited

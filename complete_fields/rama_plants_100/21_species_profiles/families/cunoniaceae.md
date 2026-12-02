@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Southern Hemisphere and montane tropi
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/cunoniaceae.md
 ---
 
 **Cunoniaceae** (the red alder family) is a family of roughly **250–280 species** in ~20–25 genera (POWO estimates; counts vary). Members are predominantly **woody trees or shrubs**, characterized by **opposite or whorled leaves** (often with serrate margins and stipules), **small, actinomorphic flowers** with **4–5 sepals and petals**, **superior or inferior ovaries**, and **capsule or drupe fruits**. The family includes *Cunonia*, *Weinmannia*, *Callicoma*, and *Platyphyllum*.

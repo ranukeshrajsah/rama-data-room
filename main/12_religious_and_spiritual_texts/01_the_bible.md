@@ -1,3 +1,11 @@
+---
+title: 01 the bible
+corpus_id: main
+corpus_path: main/12_religious_and_spiritual_texts/01_the_bible.md
+document_type: document
+last_reviewed: 2026-11-30
+the_bible: "COMPOSITION, CANON, AND INFLUENCE"
+---
 ================================================================================
 THE BIBLE: COMPOSITION, CANON, AND INFLUENCE
 A Comprehensive Treatise on the Most Widely Read Book in Human History

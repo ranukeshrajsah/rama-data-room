@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [nucleoid, bacterial chromosome, ribosome, 70S, FtsZ, cell division, septum, growth curve, exponential phase, stationary phase, chemostat, dormancy, persister cells, VBNC]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH021_BACTERIAL_INTERNAL_ORGANIZATION_GROWTH_DIVISION_DORMANCY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Internal Organization and Growth — Nucleoid, Ribosomes, Cell Division, Growth Kinetics, and Dormancy

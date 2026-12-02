@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-encd
 keywords: [evolutionary controversies, open questions, eukaryogenesis, Cambrian explosion, adaptationism, extended evolutionary synthesis, macroevolution, species concepts, human evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/23_REFERENCE_ENCYCLOPEDIAS/99_evolutionary_controversies_and_open_questions_encyclopedia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolutionary Controversies and Open Questions Encyclopedia

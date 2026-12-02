@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/one_health/veterinary_public_health.md
 ---
 
 Veterinary public health (VPH) is the branch of public health that protects human health through the control of diseases in animals, food safety, and environmental health. It is an essential component of One Health. This document covers the scope, functions, and importance of veterinary public health.

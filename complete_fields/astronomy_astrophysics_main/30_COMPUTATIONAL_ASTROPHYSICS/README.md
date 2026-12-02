@@ -1,3 +1,10 @@
+---
+title: "30_COMPUTATIONAL_ASTROPHYSICS — Department Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/30_COMPUTATIONAL_ASTROPHYSICS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 30_COMPUTATIONAL_ASTROPHYSICS — Department Index
 
 Computational astrophysics and its methodological foundations: numerical

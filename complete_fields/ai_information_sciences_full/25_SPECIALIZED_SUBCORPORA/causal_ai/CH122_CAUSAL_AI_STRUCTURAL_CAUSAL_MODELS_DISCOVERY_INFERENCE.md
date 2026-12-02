@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [causal AI, causal inference, structural causal models, causal discovery, interventions, counterfactuals, do-calculus, invariant causal prediction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/causal_ai/CH122_CAUSAL_AI_STRUCTURAL_CAUSAL_MODELS_DISCOVERY_INFERENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Causal AI — Causal Discovery, Inference and Structural Causal Models

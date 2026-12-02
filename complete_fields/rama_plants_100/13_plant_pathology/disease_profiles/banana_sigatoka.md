@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Churchill 2011; Marín et al. 2003
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/banana_sigatoka.md
 ---
 
 **Black Sigatoka** (also called **black leaf streak**) of banana (*Musa` spp.) is caused by the ascomycete *Pseudocercospora fijiensis` (Crous) Crous & R. G. Hammerschmidt (syn. *Mycosphaerella fijiensis`). It is one of the most destructive diseases of banana worldwide, causing yield losses through premature leaf death and fruit damage; it requires intensive fungicide management in commercial plantations.

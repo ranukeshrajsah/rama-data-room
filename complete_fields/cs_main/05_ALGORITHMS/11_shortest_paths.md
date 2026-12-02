@@ -13,6 +13,10 @@ sources: [Cormen et al. ch. 24; Ahuja, Magnanti & Orlin, Network Flows]
 evidence_class: mathematically_proven
 related: [alg.graph_traversal, alg.greedy_dp]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/11_shortest_paths.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Shortest Path Algorithms

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coral_reef_fish_diversity_and_systematics.md
 ---
 
 Coral reef fish—fish that live on coral reefs—are among the most diverse and important fish groups on Earth. Coral reefs are among the most diverse ecosystems on Earth, and reef fish are a major component of reef biodiversity. This document describes coral reef fish diversity, their adaptations, and their conservation challenges.

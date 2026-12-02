@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_anatomy.md
 ---
 
 Plant anatomy is the study of the internal structure of plants — the tissues and cells that make up roots, stems, leaves, flowers, and other organs. It is the microscopic complement to morphology (`plant_morphology.md`): where morphology describes what a plant looks like from outside, anatomy reveals how it is built inside. Plant anatomy is essential for identification (many families are diagnosed by anatomical characters), for understanding function (water transport, photosynthesis, mechanical support), and for interpreting evolution (structural innovations that enabled land plant radiation). For the cellular machinery see `plant_cytology.md` and `plant_cell_biology_overview.md`; for development see `plant_developmental_biology.md`.

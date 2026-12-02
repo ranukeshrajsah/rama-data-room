@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/desert_reptile_and_amphibian_ecology.md
 ---
 
 Desert reptiles and amphibians—lizards, snakes, turtles, frogs, and other reptiles and amphibians that live in deserts—are among the most specialized and interesting animals on Earth. Deserts are harsh environments characterized by extreme temperatures, low precipitation, and limited food and water, and the animals that live there have evolved remarkable adaptations to survive. This document describes desert reptile and amphibian ecology, their adaptations, and the conservation challenges they face.

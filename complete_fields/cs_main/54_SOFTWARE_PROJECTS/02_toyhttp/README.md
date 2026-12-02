@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["project source code in this directory"]
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/54_SOFTWARE_PROJECTS/02_toyhttp/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # toyhttp

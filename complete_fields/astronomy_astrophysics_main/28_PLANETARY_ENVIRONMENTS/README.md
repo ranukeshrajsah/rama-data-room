@@ -1,3 +1,10 @@
+---
+title: "Department 28 — Planetary Environments"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/28_PLANETARY_ENVIRONMENTS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 28 — Planetary Environments
 
 Planetary environments: the formation, evolution, and present-day

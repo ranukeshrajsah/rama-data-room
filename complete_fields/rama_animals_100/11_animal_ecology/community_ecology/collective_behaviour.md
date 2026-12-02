@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Sumpter 2010; Couzin 2009; Camazine et al. 2001; Parrish & Edelstein-Keshet 1999
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/collective_behaviour.md
+document_type: document
 ---
 
 Collective behaviour — coordinated movement and decision-making by groups of animals — is one of the most spectacular phenomena in nature. Fish schools, bird flocks, mammal herds, and insect swarms demonstrate how simple individual rules can produce complex group-level patterns. This document covers the mechanisms and functions of collective behaviour.

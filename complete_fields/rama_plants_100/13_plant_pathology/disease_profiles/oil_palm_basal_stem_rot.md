@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Khew et al. 2019; Jung et al. 2018
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/oil_palm_basal_stem_rot.md
 ---
 
 **Basal stem rot** of oil palm (*Elaeis guineensis` Jacq.) is caused by the basidiomycete *Ganoderma boninense` Pat. (syn. *Ganoderma lucidum` complex). It is the most important disease of oil palm worldwide, causing yield losses through stem rot and tree death; it is a major threat to oil palm plantations in Southeast Asia.

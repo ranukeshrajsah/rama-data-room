@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/floral_development_genetics.md
 ---
 
 Floral development is controlled by a sophisticated genetic program that specifies the identity and position of floral organs. The **ABC model** is the foundational framework for understanding how genes specify sepals, petals, stamens, and carpels.

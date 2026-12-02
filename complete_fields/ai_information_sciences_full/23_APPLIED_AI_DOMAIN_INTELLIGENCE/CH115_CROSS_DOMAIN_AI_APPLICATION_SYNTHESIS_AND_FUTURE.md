@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [applied AI, domain intelligence, AI evaluation, cross-domain synthesis, AI deployment, domain adaptation, transfer learning, AI impact assessment]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/23_APPLIED_AI_DOMAIN_INTELLIGENCE/CH115_CROSS_DOMAIN_AI_APPLICATION_SYNTHESIS_AND_FUTURE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cross-Domain AI Application — Synthesis, Evaluation, and the Future of Applied Intelligence

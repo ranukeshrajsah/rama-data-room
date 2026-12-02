@@ -13,6 +13,10 @@ sources: ["Tanenbaum, Modern Operating Systems", "Liedtke — On Micro-Kernel Co
 evidence_class: widely_accepted_practice
 related: ["os-001", "os-003", "os-013", "os-015"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/17_OPERATING_SYSTEMS/02_kernel_architectures.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Kernel Architectures

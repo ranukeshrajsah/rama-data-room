@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-105
 keywords: [evolutionary-psychology, adaptation, natural-selection, inclusive-fitness, evolutionary-theory]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH105_EVOLUTIONARY_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evolutionary Explanations of Behaviour

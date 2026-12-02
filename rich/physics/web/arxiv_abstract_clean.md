@@ -1,3 +1,13 @@
+---
+title: Precision Measurement of the Series RC Time Constant via Oversampled Digital Fitting
+corpus_id: rich
+corpus_path: rich/physics/web/arxiv_abstract_clean.md
+document_type: document
+last_reviewed: 2026-11-30
+authors: "Amara Okafor, Wei Liu"
+submitted: "20 November 2026 (v1), revised 24 November 2026 (v2)"
+subjects: "Instrumentation and Detectors (physics.ins-det); Classical Physics (physics.class-ph)"
+---
 # Precision Measurement of the Series RC Time Constant via Oversampled Digital Fitting
 
 **Authors:** Amara Okafor, Wei Liu

@@ -1,3 +1,15 @@
+---
+title: "PHYS-D12 ELECTRODYNAMICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D12-RECON
+version: "1.0 — 2026-11-24"
+research_cutoff: 2026-11-24
+target_treatise_length: "75,000 words (standard D12 allocation per BLUEPRINT §13)"
+deliverable_type: "Stage 1 reconnaissance — planning only, no installments."
+---
 # PHYS-D12 ELECTRODYNAMICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D12-RECON  

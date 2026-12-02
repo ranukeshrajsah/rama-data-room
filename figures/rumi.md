@@ -1,3 +1,10 @@
+---
+title: Rumi
+corpus_id: figures
+corpus_path: figures/rumi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         RUMI, 1207–1273 CE
      A TREATISE ON THE LIFE, POETRY, AND ENDURING

@@ -10,6 +10,7 @@ geographic_scope: global — predominantly arid and semi-arid regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/zygophyllaceae.md
 ---
 
 **Zygophyllaceae** (the caltrop family) is a family of roughly **250–280 species** in ~20–25 genera (POWO estimates; counts vary). Members are predominantly **woody shrubs or herbs**, characterized by **opposite leaves** (often pinnately compound or trifoliate), **actinomorphic flowers** with **4–5 sepals and petals**, **superior ovaries**, and **capsule or berry fruits**. The family includes *Zygophyllum* (beadplants), *Tribulus* (caltrops/puncture vines), and *Guaiacum* (lignum vitae).

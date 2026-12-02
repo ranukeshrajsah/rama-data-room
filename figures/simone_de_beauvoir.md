@@ -1,3 +1,10 @@
+---
+title: Simone de Beauvoir
+corpus_id: figures
+corpus_path: figures/simone_de_beauvoir.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Simone de Beauvoir
 
 ## Early life and education

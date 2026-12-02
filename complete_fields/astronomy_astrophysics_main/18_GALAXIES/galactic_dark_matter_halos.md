@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [dark matter halos, rotation curves, NFW profile, halo mass, concentration, cusp-core problem, Milky Way halo, gravitational lensing, dynamical modeling]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/galactic_dark_matter_halos.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galactic Dark Matter Halos

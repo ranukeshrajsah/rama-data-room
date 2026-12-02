@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Pearson & Goheen 1988; Luttrell 1947
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/grape_black_rot.md
 ---
 
 **Black rot** of grapevine (*Vitis vinifera*) is caused by the ascomycete *Guignardia bidwellii* (Ellis) Viala & Ravaz (syn. *Phyllosticta viticola*). It is a serious disease of grapevines in humid regions, affecting leaves, shoots, and fruit; it can destroy entire clusters and reduce yield and quality significantly.

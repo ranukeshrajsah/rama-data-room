@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Körner 2003; Lambers et al. 2014; Larcher 2003; Billings & Mooney 1968
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/alpine_plants/alpine_plant_adaptations.md
 ---
 
 Alpine plants are species that grow above the natural treeline or in alpine-like habitats (tundra, páramo, afro-alpine) where the growing season is short, temperatures are low, radiation is intense, and soils are thin, often frozen, and nutrient-poor. Adaptations to these conditions are shared with arctic plants but differ because alpine habitats combine cold with high UV flux, large diurnal temperature swings, and mechanical disturbance.

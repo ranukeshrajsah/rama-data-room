@@ -1,3 +1,10 @@
+---
+title: "D047 — Cheminformatics and Data Science"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D047_cheminformatics_data_science.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D047 — Cheminformatics and Data Science
 - Domain ID: D047
 - Department: X — Computational, Advanced and Emerging Chemistry

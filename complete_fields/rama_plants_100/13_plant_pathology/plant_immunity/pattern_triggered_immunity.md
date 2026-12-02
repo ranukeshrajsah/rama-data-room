@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Boller & Felix 2009; Jones & Dangl 2006; Zipfel 2014; Dou & Zhou 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/pattern_triggered_immunity.md
 ---
 
 **Pattern-triggered immunity (PTI)** is the first line of plant defense, triggered by recognition of conserved microbial patterns (PAMPs/MAMPs) by pattern recognition receptors (PRRs). It provides broad-spectrum resistance to a wide range of pathogens and is the basal immune response of plants.

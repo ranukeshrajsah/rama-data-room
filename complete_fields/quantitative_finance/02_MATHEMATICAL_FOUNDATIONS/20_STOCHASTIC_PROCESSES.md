@@ -1,3 +1,10 @@
+---
+title: "Stochastic Processes: Foundations and Theory"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/20_STOCHASTIC_PROCESSES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Stochastic Processes: Foundations and Theory
 
 ## 1. Introduction and Scope

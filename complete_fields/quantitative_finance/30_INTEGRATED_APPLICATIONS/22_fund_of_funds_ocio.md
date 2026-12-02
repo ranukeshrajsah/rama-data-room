@@ -1,3 +1,10 @@
+---
+title: "22 — Fund-of-Funds and OCIO Manager Selection"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/22_fund_of_funds_ocio.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22 — Fund-of-Funds and OCIO Manager Selection
 
 ## 22.1 The Fund-of-Funds Model

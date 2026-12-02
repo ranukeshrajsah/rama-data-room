@@ -13,6 +13,10 @@ sources: ["Lewis et al., 'Retrieval-Augmented Generation' (2020)", "Weston et al
 evidence_class: experimentally_demonstrated
 related: [rf-010, rf-015, rf-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-016_long_term_memory.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Long-Term Memory for AI Systems

@@ -12,6 +12,10 @@ evidence_notes: |
   approximate and drawn from commonly cited public sources; figures that
   could not be verified are flagged as uncertain. No fabricated citations;
   Further Reading lists only canonical published works.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/country_profiles/colombia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Regional Earth Science Profile: Colombia

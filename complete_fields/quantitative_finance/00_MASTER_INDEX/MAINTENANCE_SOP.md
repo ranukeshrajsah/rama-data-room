@@ -1,3 +1,12 @@
+---
+title: "Maintenance SOP — Corpus Stewardship"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/00_MASTER_INDEX/MAINTENANCE_SOP.md
+document_type: document
+last_reviewed: 2026-11-30
+owner: "corpus maintainer (single-writer discipline; see §6)"
+cadence: "continuous for batches; formal review weekly during active expansion, monthly otherwise."
+---
 # Maintenance SOP — Corpus Stewardship
 
 **RQFI Corpus — Master Index Supplement**

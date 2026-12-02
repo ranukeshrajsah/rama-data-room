@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/forage_crops/silage_and_fodder_production.md
 ---
 
 **Silage** is fermented forage preserved for livestock feed. **Fodder production** encompasses all methods of producing feed for livestock, including pasture, hay, silage, and cut-and-carry systems.

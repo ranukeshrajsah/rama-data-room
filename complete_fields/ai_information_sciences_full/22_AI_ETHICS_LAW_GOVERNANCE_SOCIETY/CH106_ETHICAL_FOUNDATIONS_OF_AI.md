@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24
 keywords: [AI ethics, moral agency, responsibility gap, value alignment, machine ethics, deontology, consequentialism, virtue ethics, human dignity, AI governance ethics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/22_AI_ETHICS_LAW_GOVERNANCE_SOCIETY/CH106_ETHICAL_FOUNDATIONS_OF_AI.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Ethical Foundations of AI — Moral Agency, Responsibility, and Value Frameworks

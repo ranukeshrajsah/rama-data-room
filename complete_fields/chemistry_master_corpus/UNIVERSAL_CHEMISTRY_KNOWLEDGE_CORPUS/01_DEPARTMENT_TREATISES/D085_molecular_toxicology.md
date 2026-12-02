@@ -1,3 +1,10 @@
+---
+title: "D085 — Molecular Toxicology"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D085_molecular_toxicology.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D085 — Molecular Toxicology
 - Domain ID: D085
 - Department: XVII — Specialized Biological and Medical Chemistry

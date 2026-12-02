@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-198
 keywords: [behavioral-public-policy, nudging, choice-architecture, ethics, implementation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH198_BEHAVIORAL_PUBLIC_POLICY_NUDGE_ETHICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavioral Public Policy and the Ethics of Nudging

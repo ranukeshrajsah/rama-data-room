@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_walls/cell_wall_biosynthesis.md
 ---
 
 Cell wall biosynthesis is the coordinated process by which plant cells synthesize, modify, and deposit the polysaccharide, protein, and phenolic matrix that constitutes the wall. Because the wall is extracellular, its components must be synthesized inside the cell and exported — a logistical challenge solved by two distinct mechanisms: **cellulose synthesis at the plasma membrane** and **matrix polysaccharide synthesis in the Golgi apparatus** followed by vesicular secretion.

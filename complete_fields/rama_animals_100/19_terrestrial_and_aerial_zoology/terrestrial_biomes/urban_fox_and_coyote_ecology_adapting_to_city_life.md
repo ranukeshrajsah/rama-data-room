@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/urban_fox_and_coyote_ecology_adapting_to_city_life.md
 ---
 
 Urban foxes and coyotes—wild canids that have adapted to life in cities—are among the most successful and fascinating urban wildlife. They have evolved remarkable adaptations to urban conditions, exploiting human resources and using human structures for shelter. This document describes urban fox and coyote ecology, their adaptations, and their conservation implications.

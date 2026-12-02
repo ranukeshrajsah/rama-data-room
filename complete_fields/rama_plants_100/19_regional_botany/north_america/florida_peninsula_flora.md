@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/florida_peninsula_flora.md
 ---
 
 **The Florida peninsula flora** comprises the vascular plants of the **Florida peninsula** — a low-lying, subtropical peninsula extending ~450 km from the Georgia border to the Florida Keys — characterized by an exceptionally diverse flora of roughly **3,200–3,500 native vascular plant species** (with many more introduced), a high rate of endemism in the scrub and hammock communities, and a flora shaped by its position at the junction of the Atlantic, Gulf of Mexico, and Caribbean biogeographic regions — see *california_flora.md* for the contrasting Mediterranean-climate flora and *eastern_deciduous_forests.md* for the temperate forest context.

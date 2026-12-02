@@ -1,3 +1,13 @@
+---
+title: "PHYS-D42 — ERRATA 01 (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D42-computational-physics/installments/PHYS-D42-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+location: "installments/PHYS-D42-Inst-05.md, §4.14, paragraph beginning \"*Setup.* 1-D Poisson $-u'' = f$\"."
+problem: "The text reads \"...$\\lambda_{\\max} \\approx 4N^2/\\pi^2 \\cdot$ ... more precisely for the discrete operator $\\kappa \\approx (2N/\\pi)^2 \\approx (2000/\\pi)^2 \\approx 4.05\\times10^5$.\" — a leftover editing artifact (stray \"· ... more precisely\")."
+correction: "The intended statement is: for the second-order FD discretization of $-u''=f$ on $N=1000$ interior nodes ($h = 1/(N+1)$), the extreme eigenvalues satisfy $\\lambda_{\\min} \\approx \\pi^2$ and $\\lambda_{\\max} \\approx 4/h^2 \\approx 4(N+1)^2$, giving $\\kappa \\approx 4N^2/\\pi^2 = (2N/\\pi)^2 \\approx 4.05\\times10^5$. The subsequent bound ($\\sqrt{\\kappa}\\approx636$, factor $0.99686$, $k\\gtrsim4600$) is correct as written."
+---
 # PHYS-D42 — ERRATA 01 (2026-11-24)
 
 *Per S4 protocol: corrections are recorded here; installment prose is not silently rewritten. Audit reference: audit/PHYS-D42_AUDIT.md findings B-1, B-2, B-3.*

@@ -1,3 +1,10 @@
+---
+title: "21.13 — Global Imbalances, Safe Asset Demand, and the exorbitant privilege"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/13_global_imbalances.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.13 — Global Imbalances, Safe Asset Demand, and the exorbitant privilege
 
 ## 1. The Architecture of Global Imbalances

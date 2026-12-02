@@ -1,3 +1,10 @@
+---
+title: Moctezuma ii
+corpus_id: figures
+corpus_path: figures/moctezuma_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MOCTEZUMA II
          XOCoyotzin, Last Supreme Ruler of the Aztec Empire

@@ -1,3 +1,10 @@
+---
+title: "Astrophysics & Cosmology — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/astrophysics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Astrophysics & Cosmology — Corpus Notes
 
 > **record_id:** PHYS-ART-ASTRO-001

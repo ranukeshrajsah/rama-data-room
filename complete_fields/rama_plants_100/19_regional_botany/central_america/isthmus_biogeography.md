@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/central_america/isthmus_biogeography.md
 ---
 
 **Isthmus biogeography** studies the ecological and evolutionary significance of the narrow land bridge connecting North and South America — Central America and Panama. Formed over ~15 million years through volcanic activity and tectonic uplift, the isthmus has served as a corridor for species exchange, a barrier for oceanic dispersal, and a center of speciation.

@@ -1,3 +1,10 @@
+---
+title: Ashvaghosha
+corpus_id: figures
+corpus_path: figures/ashvaghosha.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ashvaghosha
 
 Ashvaghosha (c. 80–150 CE) was a Sanskrit poet and philosopher who became one of the most influential figures in the formation of Mahayana Buddhism. Little is known of his life; traditional accounts describe him as a court scholar in the kingdom of Shungas or Kushanas before his conversion to Buddhism, possibly under a teacher named Punyayasas, though the details remain largely hagiographic. What is certain is the extent of his literary and philosophical impact: he is credited with the Buddhacarita, the first full-length epic poem in classical Sanskrit devoted to the life of the Buddha, and with several influential treatises on Buddhist doctrine.

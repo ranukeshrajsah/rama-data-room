@@ -1,3 +1,11 @@
+---
+title: Per-Division Audit Checklist Template
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/03_PER_DIVISION_AUDIT_CHECKLIST.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** standardized checklist for auditing any division · **Usage:** copy this template, customize for each division, file with audit report"
+---
 # Per-Division Audit Checklist Template
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** standardized checklist for auditing any division · **Usage:** copy this template, customize for each division, file with audit report

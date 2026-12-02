@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Pitt & Hocking 2009; APS Press Compendium of Peanut Diseases
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/peanut_aflatoxin.md
 ---
 
 **Peanut aflatoxin contamination** is a plant disease–associated food safety problem caused by the fungus *Aspergillus flavus*, which colonizes peanut pods, kernels, and seeds and produces **aflatoxins** — potent carcinogenic mycotoxins that are among the most toxic naturally occurring substances known. The problem is both a plant disease (pre-harvest infection) and a post-harvest storage issue; this profile covers the pre-harvest phase and the epidemiology that leads to contamination.

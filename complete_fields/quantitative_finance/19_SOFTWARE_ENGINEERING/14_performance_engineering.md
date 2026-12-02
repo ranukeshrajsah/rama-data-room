@@ -1,3 +1,10 @@
+---
+title: "19.14 — Performance Engineering Methodology: Profiling, Benchmarking, and Optimization Discipline"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/14_performance_engineering.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.14 — Performance Engineering Methodology: Profiling, Benchmarking, and Optimization Discipline
 
 ## 1. Performance Engineering as a Discipline

@@ -1,3 +1,12 @@
+---
+title: "PHYS-D34 — ERRATA 01 (dated 2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/installments/PHYS-D34-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+error: "The displayed evaluation gives $T_H \\approx 2.46\\times10^{-7}$ K and $t_{\\rm evap} \\approx 10^{68}$ yr."
+correction: "The denominator $8\\pi GMk_B$ was mis-evaluated. For $M = 10\\,M_\\odot = 1.989\\times10^{31}$ kg:"
+---
 # PHYS-D34 — ERRATA 01 (dated 2026-11-24)
 
 *Per S4 protocol: corrections are recorded here; original installment prose is not silently rewritten. Readers should apply these corrections when consulting the affected installments.*

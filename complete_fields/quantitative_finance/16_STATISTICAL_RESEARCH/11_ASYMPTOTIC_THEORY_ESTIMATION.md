@@ -1,3 +1,10 @@
+---
+title: "11 — Asymptotic Theory for Estimation and Inference"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/11_ASYMPTOTIC_THEORY_ESTIMATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11 — Asymptotic Theory for Estimation and Inference
 
 ## 11.1 Why asymptotics matter

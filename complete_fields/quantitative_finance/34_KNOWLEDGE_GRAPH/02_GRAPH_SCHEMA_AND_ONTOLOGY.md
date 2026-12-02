@@ -1,3 +1,12 @@
+---
+title: "Knowledge Graph Schema & Ontology"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/34_KNOWLEDGE_GRAPH/02_GRAPH_SCHEMA_AND_ONTOLOGY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Formal schema for the corpus knowledge graph: entity types, relation types, properties, namespaces, and machine-readable export formats (JSON-LD, RDF/Turtle)."
+---
 # Knowledge Graph Schema & Ontology
 
 **Status:** Deep (first pass)

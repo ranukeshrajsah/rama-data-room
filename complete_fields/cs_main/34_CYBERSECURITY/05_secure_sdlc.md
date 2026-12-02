@@ -13,6 +13,10 @@ sources: ["OWASP SAMM", "Microsoft SDL", "NIST SP 800-218 SSDF", "BSIMM", "OWASP
 evidence_class: widely_accepted_practice
 related: [cs-002, cs-008, cs-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/05_secure_sdlc.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Secure Software Development Lifecycle (SSDLC)

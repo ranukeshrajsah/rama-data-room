@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/livestock_species/camels_camelids_and_other_livestock.md
 ---
 
 This document covers livestock species other than cattle, sheep, goats, pigs, poultry, and equines—including camels, camelids (llamas and alpacas), water buffalo, yaks, reindeer, rabbits, and other domesticated animals. These species are important in specific regions and production systems.

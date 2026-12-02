@@ -1,3 +1,11 @@
+---
+title: "17 — Symbolic Regression for Alpha Factor Discovery"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/17_symbolic_regression_alpha.md
+document_type: document
+last_reviewed: 2026-11-30
+example_output: "$\\text{factor} = \\frac{\\text{volume}_{t-1}}{\\text{volume}_{t-5}} \\cdot \\frac{\\text{close}_{t-1}}{\\text{high}_{t-1}}$ — a volume-price interaction that predicts returns with IC 0.025."
+---
 # 17 — Symbolic Regression for Alpha Factor Discovery
 
 ## 17.1 The Problem with Black-Box Alpha

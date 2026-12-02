@@ -1,3 +1,11 @@
+---
+title: 05 code of hammurabi
+corpus_id: main
+corpus_path: main/28_archives_and_primary_sources/05_code_of_hammurabi.md
+document_type: document
+last_reviewed: 2026-11-30
+the_code_of_hammurabi: "LAW, JUSTICE, AND THE ANCIENT NEAR EAST"
+---
 ================================================================================
 THE CODE OF HAMMURABI: LAW, JUSTICE, AND THE ANCIENT NEAR EAST
 A Comprehensive Treatise on the World's Oldest Complete Legal Code

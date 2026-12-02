@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["Tanenbaum & Wetherall, Computer Networks (5th ed.), Pearson, 2011", "Kurose & Ross, Computer Networking: A Top-Down Approach (8th ed.), Pearson, 2020", "IEEE 802 LAN/MAN Standards Committee documentation"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/01_network_foundations_topologies.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Computer Network Foundations

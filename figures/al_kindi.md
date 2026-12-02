@@ -1,3 +1,10 @@
+---
+title: Al kindi
+corpus_id: figures
+corpus_path: figures/al_kindi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       AL-KINDI
             A TREATISE ON THE LIFE, WORK, AND ENDURING

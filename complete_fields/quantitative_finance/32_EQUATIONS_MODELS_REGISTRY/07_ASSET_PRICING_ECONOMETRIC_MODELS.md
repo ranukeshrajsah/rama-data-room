@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Asset Pricing and Econometric Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/07_ASSET_PRICING_ECONOMETRIC_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Consumption-based, habit, long-run risk, production-based, and macro-finance models; plus econometric time-series models used in quant finance."
+---
 # Equations and Models Registry — Asset Pricing and Econometric Models
 
 **Status:** Deep

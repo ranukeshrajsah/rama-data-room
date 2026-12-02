@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan, concentrated in arid regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/portulacaceae.md
 ---
 
 **Portulacaceae** (the purslane family) is a family of roughly **500–550 species** in ~30–35 genera (POWO estimates; counts vary). Members are predominantly **succulent herbs or subshrubs**, characterized by **fleshy leaves** (often in rosettes or opposite pairs), **small, actinomorphic flowers** with **4–6 sepals and petals**, **superior ovaries**, and **capsule fruits**. The family includes *Portulaca* (purslanes), *Claytonia* (miner's lettuce), and *Montia*.

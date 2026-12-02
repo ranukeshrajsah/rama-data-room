@@ -18,6 +18,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-14", "se-11-16", "se-11-06"]
 status: "IN PROGRESS"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/01_sdlc_and_life_cycles.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Software Development Life Cycle

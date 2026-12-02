@@ -1,3 +1,11 @@
+---
+title: "20 — Building an Outsourced Chief Investment Officer (OCIO) Platform"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/20_ocio_platform.md
+document_type: document
+last_reviewed: 2026-11-30
+business_model: "charge 0.50–0.75% annual fee on AUM; provide discretionary and non-discretionary management."
+---
 # 20 — Building an Outsourced Chief Investment Officer (OCIO) Platform
 
 ## 20.1 Situation and Mandate

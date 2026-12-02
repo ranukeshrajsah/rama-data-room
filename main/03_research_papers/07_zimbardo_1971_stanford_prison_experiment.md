@@ -1,3 +1,11 @@
+---
+title: 07 zimbardo 1971 stanford prison experiment
+corpus_id: main
+corpus_path: main/03_research_papers/07_zimbardo_1971_stanford_prison_experiment.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: "THE WORLD BEFORE 1971 — THE QUESTION OF POWER AND ABUSE"
+---
 ================================================================================
 THE STANFORD PRISON EXPERIMENT
 A Comprehensive Treatise on Philip Zimbardo's Landmark Study of Power and Abuse

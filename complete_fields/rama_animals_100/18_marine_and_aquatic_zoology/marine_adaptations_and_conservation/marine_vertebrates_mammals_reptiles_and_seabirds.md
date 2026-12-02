@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_vertebrates_mammals_reptiles_and_seabirds.md
 ---
 
 Marine vertebrates—cetaceans (whales, dolphins, porpoises), pinnipeds (seals, sea lions, walruses), sirenians (manatees, dugongs), sea turtles, sea snakes, penguins, and many seabirds—represent some of the most charismatic and ecologically important animals in the marine realm. These groups have independently evolved from terrestrial ancestors to exploit aquatic habitats, and they share convergent adaptations for life in water while retaining their own distinctive biology. This document describes the major groups of marine vertebrates, their adaptations, ecology, and conservation status.

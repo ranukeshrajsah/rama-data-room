@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Hochachka & Somero 2002; Blix 2011; Carey, Norton & Payton 1997; Hampton & Whittaker 2005
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/polar_adaptations.md
+document_type: document
 ---
 
 Polar regions — the Arctic north of the Arctic Circle and Antarctica south of the Antarctic Circle — are Earth's coldest habitats. Arctic conditions are moderated by ocean influence and seasonal ice; Antarctic conditions are more extreme, with the coldest temperatures on Earth (~−89°C recorded at Vostok Station). Both regions present challenges of extreme cold, seasonal darkness, ice cover, and strong seasonality. This document covers adaptations of polar animals to these conditions.

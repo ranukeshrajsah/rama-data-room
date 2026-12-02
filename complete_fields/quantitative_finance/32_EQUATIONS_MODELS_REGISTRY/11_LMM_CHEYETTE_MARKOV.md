@@ -1,3 +1,12 @@
+---
+title: "Term-Structure Models — LIBOR Market Model, Cheyette Model, and Markov-Functional Approaches"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/11_LMM_CHEYETTE_MARKOV.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "The LIBOR Market Model (LMM) with SABR dynamics, the Cheyette (HJM-consistent) Markovian projection model, and Markov-functional/Markov-SV rate models. Extends `02_INTEREST_RATE_MODELS.md`."
+---
 # Term-Structure Models — LIBOR Market Model, Cheyette Model, and Markov-Functional Approaches
 
 **Status:** Deep (expanded)

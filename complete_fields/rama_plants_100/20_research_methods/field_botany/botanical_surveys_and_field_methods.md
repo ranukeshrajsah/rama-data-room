@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Mueller-Dombois & Ellenberg 1974; Elzinga et al. 1998; Barbour et al. 1987; Kent & Coker 1992
+corpus_path: complete_fields/rama_plants_100/20_research_methods/field_botany/botanical_surveys_and_field_methods.md
 ---
 
 **Botanical surveys and field methods** are the techniques used to study plant communities, populations, and ecosystems in the field. They are essential for understanding plant diversity, distribution, and ecology.

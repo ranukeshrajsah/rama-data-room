@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, digestive, nervous, reproductive, respiratory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/02_spiralian_protostomes/polychaeta.md
 ---
 
 Polychaetes (bristle worms) are marine annelids with parapodia—fleshy, bristled appendages on most segments—and are among the most abundant and diverse marine invertebrates. With roughly 10,000 described species, they dominate marine benthic communities and include active predators, tube builders, and filter feeders.

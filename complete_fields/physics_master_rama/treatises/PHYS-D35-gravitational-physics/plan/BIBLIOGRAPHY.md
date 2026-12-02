@@ -1,3 +1,11 @@
+---
+title: "PHYS-D35 GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified real works. Page ranges included where confident; DOIs omitted to avoid fabrication (add at Stage-2 verification where stable). Entries cited in-text as [D35-Bnn]."
+---
 # PHYS-D35 GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified real works. Page ranges included where confident; DOIs omitted to avoid fabrication (add at Stage-2 verification where stable). Entries cited in-text as [D35-Bnn].

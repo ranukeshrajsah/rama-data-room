@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/volcanic_island_succession_and_island_biogeography.md
 ---
 
 Volcanic island succession—the process by which plants and animals colonize newly formed volcanic islands—is among the most fascinating ecological processes on Earth. Newly formed volcanic islands are barren landscapes that are gradually colonized by plants and animals, creating new ecosystems over time. This document describes volcanic island succession, the organisms that colonize islands, and the ecological significance of succession.

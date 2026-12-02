@@ -10,6 +10,7 @@ geographic_scope: global — seed plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/seeds/seed_maturation_and_germination_preparation.md
 ---
 
 Seed maturation is the process by which a developing seed accumulates reserves, undergoes desiccation, and prepares for dispersal and germination. This document covers the final stages of seed development and the transition to germination.

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/taxodium.md
 ---
 
 *Taxodium* Rich. is a genus of coniferous trees in the family Cupressaceae, containing roughly 3–10 species distributed in southeastern North America, Mexico, and Guatemala. Bald cypresses are deciduous or semi-deciduous conifers that are adapted to wet habitats and are famous for their "knees" — woody projections that rise from the water around their trunks.

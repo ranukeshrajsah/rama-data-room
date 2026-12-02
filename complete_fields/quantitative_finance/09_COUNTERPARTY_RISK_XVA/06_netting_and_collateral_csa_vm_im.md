@@ -1,3 +1,10 @@
+---
+title: "06. Netting, Collateral Agreements, and the CSA Framework"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/06_netting_and_collateral_csa_vm_im.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. Netting, Collateral Agreements, and the CSA Framework
 
 ## 6.1 Introduction

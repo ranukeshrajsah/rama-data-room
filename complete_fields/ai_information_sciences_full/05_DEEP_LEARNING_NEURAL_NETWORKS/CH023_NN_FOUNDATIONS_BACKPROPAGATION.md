@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04rem-05
 keywords: [neural networks, perceptron, activation functions, backpropagation, gradient descent, weight initialization, batch normalization, regularization, universal approximation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/05_DEEP_LEARNING_NEURAL_NETWORKS/CH023_NN_FOUNDATIONS_BACKPROPAGATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neural Network Foundations: Neurons, Activation, Backpropagation, and Optimization Basics

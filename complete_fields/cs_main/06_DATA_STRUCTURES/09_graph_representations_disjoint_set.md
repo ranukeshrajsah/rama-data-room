@@ -13,6 +13,10 @@ sources: [Sedgewick; Cormen et al.; Tarjan "Efficiency of a Good But Not Linear 
 evidence_class: mathematically_proven
 related: [alg.graph_traversal, ds.hash_tables]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/09_graph_representations_disjoint_set.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Graph Representations and Disjoint-Set Structures

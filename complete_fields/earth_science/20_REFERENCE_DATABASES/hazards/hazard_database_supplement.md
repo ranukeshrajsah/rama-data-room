@@ -5,6 +5,10 @@ authoring_agent: AG-FIN12
 date: 2026-11-25
 status: first_pass
 purpose: Supplementary structured hazard records for earthquakes.jsonl, volcanoes.jsonl, and related geologic-hazard events
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/20_REFERENCE_DATABASES/hazards/hazard_database_supplement.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Hazard Database Supplement

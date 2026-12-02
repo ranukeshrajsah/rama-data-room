@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary and historical aquatic distributions
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/habitat_and_landscape_geography/freshwater_and_marine_distribution.md
 ---
 
 Freshwater and marine environments have distinct zoogeographic patterns shaped by water connectivity, salinity, depth, temperature, currents and historical ocean basins. Freshwater animals are often restricted to drainage basins, while marine animals may be distributed by currents, temperature, depth and food availability. Understanding aquatic distribution is essential for conservation because aquatic ecosystems are highly connected and vulnerable to human impacts.

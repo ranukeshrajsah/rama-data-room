@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-069
 keywords: [major-depression, bipolar-disorder, mood-disorders, antidepressants, suicide, cognitive-therapy]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH069_DEPRESSIVE_BIPOLAR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Depressive and Bipolar Disorders

@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Shannon entropy, information theory, entropy, mutual information, coding]
 sources: [Shannon 1948 "A Mathematical Theory of Communication", Cover & Thomas "Elements of Information Theory"]
 related: [eq-bayes-theorem, mf-information-theory, mf-coding-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_shannon_entropy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Shannon Entropy

@@ -1,3 +1,11 @@
+---
+title: 06 autobiography of benjamin franklin
+corpus_id: main
+corpus_path: main/02_autobiographies/06_autobiography_of_benjamin_franklin.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE AUTOBIOGRAPHY AND ITS CONTEXT
+---
 ================================================================================
 THE AUTOBIOGRAPHY OF BENJAMIN FRANKLIN
 A Research Treatment of Its Composition, Publication, and Historical Significance

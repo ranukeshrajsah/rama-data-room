@@ -5,6 +5,10 @@ department: Foundations
 status: DRAFT COMPLETE
 agent: agent-foundations
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/02_FOUNDATIONS/004_economic-systems-institutional-organization.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Economic Systems and Institutional Organization

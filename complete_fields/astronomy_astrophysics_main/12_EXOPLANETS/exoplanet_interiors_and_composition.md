@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [exoplanet interiors, mass-radius relation, planetary composition, core-mantle, equation of state, internal structure, atmospheric escape]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/exoplanet_interiors_and_composition.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Exoplanet Interiors and Composition — Mass–Radius Relations, Internal Structure, and Bulk Composition

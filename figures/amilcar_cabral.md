@@ -1,3 +1,10 @@
+---
+title: "Amílcar Cabral"
+corpus_id: figures
+corpus_path: figures/amilcar_cabral.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Amílcar Cabral
 
 ## Life and Formation

@@ -1,3 +1,10 @@
+---
+title: "05. EMIR and Dodd-Frank: The Clearing Mandate for OTC Derivatives"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/05_emir_dodd_frank_clearing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05. EMIR and Dodd-Frank: The Clearing Mandate for OTC Derivatives
 
 ## 5.1 Introduction

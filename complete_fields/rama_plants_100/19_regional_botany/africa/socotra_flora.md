@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/socotra_flora.md
 ---
 
 **The Socotra flora** comprises the vascular plants of Socotra Island — a remote, ancient, oceanic island in the western Indian Ocean, administered by Yemen — famous for its extraordinary endemism, bizarre succulent and caudiciform vegetation, and status as a UNESCO World Heritage Site. With roughly 850–950 native vascular plant species, of which about one-third are endemic, Socotra is one of the most distinctive island floras on Earth.

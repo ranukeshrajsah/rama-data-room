@@ -1,3 +1,10 @@
+---
+title: "06. The Volcker Rule and Ring-Fencing: Separating Banking from Risky Activities"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/06_volcker_ring_fencing.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. The Volcker Rule and Ring-Fencing: Separating Banking from Risky Activities
 
 ## 6.1 Introduction

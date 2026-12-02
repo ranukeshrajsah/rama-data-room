@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/tasmania_flora.md
 ---
 
 **Tasmania's flora** is a Gondwanan living museum — ~1,600–1,700 native vascular plant species (~50% endemic, estimates vary) — dominated by temperate rainforest, alpine vegetation, and the world's largest flowering plant (*Eucalyptus regnans*). The island's long isolation and cool, wet climate preserved lineages that went extinct on the mainland.

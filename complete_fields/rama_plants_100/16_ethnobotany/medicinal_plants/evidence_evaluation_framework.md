@@ -12,6 +12,7 @@ authority_note: methodological framework
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/evidence_evaluation_framework.md
 ---
 
 Evaluating claims about medicinal plants requires distinguishing evidence types and applying rigorous methodological standards. This document provides a framework for assessing the quality and relevance of evidence for any medicinal plant claim.

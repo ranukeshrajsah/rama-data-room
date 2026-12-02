@@ -1,3 +1,11 @@
+---
+title: "Economics × Complexity Science — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_complexity_science.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Agent-based modeling, nonlinear dynamics, emergent properties, and complexity approaches — where bottom-up modeling complements and challenges equilibrium economics."
+---
 # Economics × Complexity Science — Method Transfer Notes
 
 **Scope:** Agent-based modeling, nonlinear dynamics, emergent properties, and complexity approaches — where bottom-up modeling complements and challenges equilibrium economics.

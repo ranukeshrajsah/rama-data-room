@@ -1,3 +1,10 @@
+---
+title: Galileo
+corpus_id: figures
+corpus_path: figures/galileo.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  GALILEO GALILEI, 1564–1642 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

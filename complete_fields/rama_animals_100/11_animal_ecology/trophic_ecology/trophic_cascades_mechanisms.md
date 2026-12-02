@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Estes & Palmisciano 1974; Terborgh & Estes 2010; Pace et al. 1999; Ripple & Beschta 2012
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/trophic_cascades_mechanisms.md
+document_type: document
 ---
 
 Trophic cascades are indirect effects of predators on ecosystems that ripple down through food webs. When predators reduce herbivore populations, plants benefit; when predators are removed, herbivores increase and plants suffer. Trophic cascades show that predators can have effects disproportionate to their abundance — shaping entire ecosystems. This document examines trophic cascades and their mechanisms.

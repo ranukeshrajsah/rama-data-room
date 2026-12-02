@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-history-dept
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/03_HISTORY_AND_PHILOSOPHY/kepler_planetary_motion.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Kepler and Planetary Motion

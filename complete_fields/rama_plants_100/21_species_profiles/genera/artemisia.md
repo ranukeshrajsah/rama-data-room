@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/artemisia.md
 ---
 
 *Artemisia` L. is the mugwort/wormwood genus of the aster family Asteraceae, containing ~500 species of aromatic herbs distributed through temperate and subtropical regions worldwide. It includes *A. annua` (sweet wormwood), the source of artemisinin — the most important antimalarial drug.

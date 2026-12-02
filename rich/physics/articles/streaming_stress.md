@@ -1,3 +1,10 @@
+---
+title: "Streaming Stress Fixture — \"Everything at Once\""
+corpus_id: rich
+corpus_path: rich/physics/articles/streaming_stress.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Streaming Stress Fixture — "Everything at Once"
 
 > **record_id:** PHYS-ART-STRESS-001

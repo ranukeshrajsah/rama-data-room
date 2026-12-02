@@ -14,6 +14,10 @@ sources: [Thrun Probabilistic Robotics, Siciliano & Khatib Handbook of Robotics,
 evidence_class: widely_accepted_practice
 related: [rob-01, rob-06, rob-07, rob-08]
 status: IN PROGRESS
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/05_robot_perception.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Robot Perception: Sensing, State Estimation, and World Modeling

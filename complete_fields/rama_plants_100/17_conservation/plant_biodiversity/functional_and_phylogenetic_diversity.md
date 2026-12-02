@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/plant_biodiversity/functional_and_phylogenetic_diversity.md
 ---
 
 **Functional diversity** measures the range of traits — growth form, leaf economics, phenology, nutrient-use strategy — represented in a community. **Phylogenetic diversity** measures the sum of evolutionary branch lengths in a community's phylogeny. Both complement species richness by capturing *what plants do* and *how much evolutionary history is at stake*, rather than counting species as interchangeable units.

@@ -13,6 +13,10 @@ notes: >
   GSSP locations are given where ratified; some older GSSPs are at classic
   sections. Local/regional terms are listed where widely used.
 coverage_status: first_pass
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/20_REFERENCE_DATABASES/time_scale/geological_time_scale.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Geological Time Scale (ICS)

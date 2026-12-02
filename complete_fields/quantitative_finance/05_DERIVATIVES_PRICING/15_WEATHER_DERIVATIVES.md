@@ -1,3 +1,11 @@
+---
+title: Weather Derivatives
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/15_WEATHER_DERIVATIVES.md
+document_type: document
+last_reviewed: 2026-11-30
+market_convention: "US weather derivatives use HDD/CDD based on 65°F; European markets use 18°C; Asian markets vary by country. The indices are calculated by weather services (NOAA, ECMWF, private providers) and are the settlement basis for weather derivatives."
+---
 # Weather Derivatives
 
 ## 15.1 The Weather Derivative Landscape

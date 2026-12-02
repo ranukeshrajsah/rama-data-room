@@ -14,6 +14,10 @@ abstract: "Index of foundational equations and theorems covered across the CS fo
 keywords: [index, equations, theorems, foundational results]
 sources: [corpus directories 02, 03, 04, 49]
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Equations and Theorems — Index

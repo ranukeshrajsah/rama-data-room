@@ -1,3 +1,10 @@
+---
+title: "Reaction Archive — Biochemical & Industrial Reactions (Part B)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/04_REACTION_ARCHIVE/reactions_biochem_industrial.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Reaction Archive — Biochemical & Industrial Reactions (Part B)
 - Archive ID: RXN-BIOIND
 - Authoring agent: W

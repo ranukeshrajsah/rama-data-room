@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Zotz 2013; Benzing 1990; Lambers et al. 2014; Males & Griffiths 2017
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/epiphytes/atmospheric_water_capture.md
 ---
 
 **Atmospheric water capture** is the ability of epiphytes to absorb water directly from the atmosphere — rain, dew, fog, and mist — without access to soil water. It is one of the most critical adaptations for epiphytic life, where water availability is intermittent and unpredictable.

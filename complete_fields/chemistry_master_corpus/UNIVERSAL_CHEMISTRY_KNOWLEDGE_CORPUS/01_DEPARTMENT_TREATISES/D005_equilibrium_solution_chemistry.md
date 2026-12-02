@@ -1,3 +1,10 @@
+---
+title: "D005 — Chemical Equilibrium and Solution Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D005_equilibrium_solution_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D005 — Chemical Equilibrium and Solution Chemistry
 
 - Domain ID: D005

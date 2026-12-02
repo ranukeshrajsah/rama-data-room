@@ -13,6 +13,10 @@ sources: ["NIST SP 800-63", "Microsoft Entra ID documentation", "Okta Identity C
 evidence_class: widely_accepted_practice
 related: [cs-003, cs-001]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/04_identity_management.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Identity and Access Management (IAM)

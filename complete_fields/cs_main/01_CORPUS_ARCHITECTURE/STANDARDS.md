@@ -1,3 +1,10 @@
+---
+title: Corpus Standards
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/01_CORPUS_ARCHITECTURE/STANDARDS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Corpus Standards
 
 ## Metadata (YAML front matter on every treatise/DB entry)

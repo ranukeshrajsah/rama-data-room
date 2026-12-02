@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/ex_situ_conservation/herbaria_and_specimen_collections.md
 ---
 
 **Herbaria** are collections of preserved plant specimens — pressed, dried, and mounted on paper — that serve as permanent records of plant diversity through time. They are among the oldest and most important tools for botanical research and conservation, providing historical baselines, distribution data, and genetic material.

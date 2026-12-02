@@ -1,3 +1,10 @@
+---
+title: "08 — Communication, Research Memos, and Presenting to PMs"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/08_communication_memos_pm_presentation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08 — Communication, Research Memos, and Presenting to PMs
 
 ## 8.1 Why Communication Matters

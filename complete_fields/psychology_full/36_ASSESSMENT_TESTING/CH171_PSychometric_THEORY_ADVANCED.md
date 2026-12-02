@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-171
 keywords: [psychometrics, measurement-theory, item-response-theory, reliability, validity, measurement-invariance, test-theory]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH171_PSychometric_THEORY_ADVANCED.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Psychometric Theory and Advanced Measurement

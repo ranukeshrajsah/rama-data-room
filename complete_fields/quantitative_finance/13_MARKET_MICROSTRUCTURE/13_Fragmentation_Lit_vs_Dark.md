@@ -1,3 +1,10 @@
+---
+title: "13. Market Fragmentation, Lit vs. Dark, and Price Discovery"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/13_Fragmentation_Lit_vs_Dark.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13. Market Fragmentation, Lit vs. Dark, and Price Discovery
 
 ## 13.1 Fragmentation: The Modern Market Structure

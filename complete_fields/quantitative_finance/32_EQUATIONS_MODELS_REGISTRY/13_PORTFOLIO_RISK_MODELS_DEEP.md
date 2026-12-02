@@ -1,3 +1,12 @@
+---
+title: "Portfolio Risk Models — HRP, NCO, Spectral Risk, Expectiles, and Beyond"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/13_PORTFOLIO_RISK_MODELS_DEEP.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Hierarchical Risk Parity (HRP), Nested Clustered Optimization (NCO), spectral risk measures, expectile-based risk, and modern coherent-portfolio approaches. Extends `05_RISK_MEASURES_PORTFOLIO_MODELS.md` and `11_PORTFOLIO_THEORY`."
+---
 # Portfolio Risk Models — HRP, NCO, Spectral Risk, Expectiles, and Beyond
 
 **Status:** Deep (expanded)

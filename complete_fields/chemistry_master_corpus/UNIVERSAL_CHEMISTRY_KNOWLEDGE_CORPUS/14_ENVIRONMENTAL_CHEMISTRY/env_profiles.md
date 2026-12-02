@@ -1,3 +1,10 @@
+---
+title: "14_ENVIRONMENTAL_CHEMISTRY — env_profiles.md"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/14_ENVIRONMENTAL_CHEMISTRY/env_profiles.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # 14_ENVIRONMENTAL_CHEMISTRY — env_profiles.md
 
 - Archive ID: ENV-ARCHIVE-03 (record prefix DATA-, continuing ENV-ARCHIVE-01 DATA-000001–000010 and ENV-ARCHIVE-02 DATA-000011–000016; numbering follows comp-chem DATA-000017–000039 and materials DATA-000040–000054)

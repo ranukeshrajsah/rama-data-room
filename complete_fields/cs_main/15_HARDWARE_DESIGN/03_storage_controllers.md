@@ -1,4 +1,4 @@
-\---
+---
 id: "15-03"
 title: "Storage Controllers and Interfaces: SATA, NVMe, and Beyond"
 domain: "Hardware Design"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["15-02", "15-04"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/03_storage_controllers.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Storage Controllers and Interfaces
 

@@ -1,3 +1,10 @@
+---
+title: Kazi nazrul islam
+corpus_id: figures
+corpus_path: figures/kazi_nazrul_islam.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     KAZI NAZRUL ISLAM
            A Comprehensive Literary Biography

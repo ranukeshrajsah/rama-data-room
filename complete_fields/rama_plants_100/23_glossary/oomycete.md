@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/oomycete.md
 ---
 
 **Oomycetes** are stramenopile protists that were historically classified as fungi but are phylogenetically distant — they include water molds, downy mildews, and *Phytophthora*. They are major plant pathogens, especially in moist environments.

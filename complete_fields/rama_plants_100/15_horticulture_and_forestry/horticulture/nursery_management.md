@@ -10,6 +10,7 @@ geographic_scope: global — commercial nursery production
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/nursery_management.md
 ---
 
 **Nursery management** is the science and practice of producing, handling, and selling young plants — seedling liners, rooted cuttings, grafted plants, and established container or field-grown stock — that are subsequently grown on by growers or sold to consumers. The nursery is the foundational stage of horticultural supply chains: virtually all vegetable, floriculture, and landscape-plant production passes through a nursery.

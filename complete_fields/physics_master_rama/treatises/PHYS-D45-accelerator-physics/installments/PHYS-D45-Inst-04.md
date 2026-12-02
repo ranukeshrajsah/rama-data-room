@@ -1,3 +1,28 @@
+---
+title: "PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D45-accelerator-physics/installments/PHYS-D45-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D45
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 45
+domain_title: Accelerator Physics and Beam Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "PLACEHOLDER (this installment; wc -w verified post-write)"
+completion_status: "IN PROGRESS — Installment 4"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Graduate electrodynamics, special relativity, Hamiltonian mechanics; notation per plan/RECONNAISSANCE.md §5"
+related_domains: "PHYS-D11, D16, D36, D40, D41, D42, D49"
+mathematical_requirements: "Symplectic transfer matrices, Courant–Snyder invariants, rms statistics of phase-space distributions, dispersion integrals, resonance conditions"
+experimental_requirements: "None assumed; measurement techniques documented where relevant"
+primary_sources: "Citations keyed [D45-Bnn] to plan/BIBLIOGRAPHY.md (68 verified entries); Part 3 draws almost entirely on Tier-2 canonical texts [D45-B36–B44] plus foundational papers [D45-B12, B13, B47, B48, B60]"
+known_limitations: "Installments 05–11 pending; Parts 3–15 incomplete; design-report keys B25–B35 flagged for archive-check (not needed in this installment); §2.12 controversies still deferred"
+---
 # PHYSICS DOMAIN 45 — ACCELERATOR PHYSICS & BEAM PHYSICS
 
 ```

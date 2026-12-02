@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/coevolution/plant_pollinator_coevolution.md
 ---
 
 **Plant–pollinator coevolution** is the reciprocal evolutionary relationship between flowering plants and the animals that pollinate them. This relationship has driven the diversification of both plants and pollinators, producing some of the most intricate mutualisms in nature. This document explains how plant–pollinator coevolution works and its evolutionary significance.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/xylem_cell_types_vessels_tracheids.md
 ---
 
 **Xylem** is the vascular tissue responsible for transporting water and dissolved minerals from roots to shoots. It consists of two types of water-conducting cells — **vessel elements** (found in angiosperms) and **tracheids** (found in all vascular plants) — plus supporting cells (fibers, sclereids) and living parenchyma. Both conducting cell types are dead at maturity, with thick lignified secondary walls specialized for efficient water transport under negative pressure.

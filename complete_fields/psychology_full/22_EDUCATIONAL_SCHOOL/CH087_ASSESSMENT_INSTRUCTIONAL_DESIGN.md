@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch087
 keywords: [assessment, instructional-design, formative-assessment, standardized-testing, learning-objectives, scaffolding, bloom-taxonomy]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH087_ASSESSMENT_INSTRUCTIONAL_DESIGN.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Assessment and Instructional Design

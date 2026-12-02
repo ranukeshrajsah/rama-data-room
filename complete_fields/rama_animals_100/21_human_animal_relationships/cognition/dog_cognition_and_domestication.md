@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/cognition/dog_cognition_and_domestication.md
 ---
 
 Dogs are one of the most studied animals in cognition research. Their close relationship with humans has provided unique opportunities to study animal cognition, social learning, and communication. This document covers the evolution of dog cognition, their cognitive abilities, and the relationship between cognition and domestication.

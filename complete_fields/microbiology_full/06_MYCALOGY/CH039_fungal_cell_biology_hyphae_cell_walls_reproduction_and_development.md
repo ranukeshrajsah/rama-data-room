@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [fungal cell biology, hyphae, mycelium, septa, chitin, cell wall, septate hyphae, coenocytic, conidiogenesis, fruiting bodies, morphogenesis, Spitzenkörper, cell polarity, apical growth]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/06_MYCALOGY/CH039_fungal_cell_biology_hyphae_cell_walls_reproduction_and_development.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Fungal Cell Biology: Hyphae, Cell Walls, Reproduction, and Development

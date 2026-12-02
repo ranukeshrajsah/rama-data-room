@@ -13,6 +13,10 @@ evidence_notes: |
   sequence stratigraphy, mineral systems approach, and critical zone
   concept. Historical frameworks are included for intellectual context.
   Citations limited to canonical works without fabricated details.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/01_FOUNDATIONS/laws_and_theories/theories_and_frameworks.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Major Theoretical Frameworks in Earth Science

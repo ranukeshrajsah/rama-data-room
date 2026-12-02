@@ -10,6 +10,7 @@ geographic_scope: global — moist terrestrial habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/hornworts.md
 ---
 
 **Hornworts** are a small phylum of bryophytes (Anthocerotophyta) comprising only ~300–400 species, making them the least diverse of the three bryophyte lineages. They are named for their distinctive **horn-shaped sporophytes** — elongated, pointed capsules that persist on the gametophyte for weeks or months. Hornworts are found on every continent, primarily in moist, shaded habitats such as damp soil, rock crevices, and riverbanks. They are morphologically simple but genetically distinctive, with several unique features that set them apart from liverworts and mosses.

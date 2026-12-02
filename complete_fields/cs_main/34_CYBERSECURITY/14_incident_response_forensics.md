@@ -13,6 +13,10 @@ sources: ["NIST SP 800-61 incident handling", "NIST SP 800-86 forensics", "SANS 
 evidence_class: officially_specified
 related: [cs-016, cs-012]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/34_CYBERSECURITY/14_incident_response_forensics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Incident Response and Digital Forensics

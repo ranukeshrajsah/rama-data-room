@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/seeds/seed_predation.md
 ---
 
 **Seed predation** (granivory) is the consumption of seeds by animals before they can germinate. It is one of the most important causes of seed mortality and a major selective force on seed traits, plant defense, and reproductive strategies. Seed predators range from insects and rodents to birds and ants, and their impact varies enormously among ecosystems — from negligible to removing the majority of seeds produced (see `seed_dispersal_ecology.md`, `seed_dormancy.md`, `recruitment_and_mortality.md`).

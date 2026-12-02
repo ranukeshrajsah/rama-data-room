@@ -1,3 +1,10 @@
+---
+title: "09 — Copulas and Extreme Value Theory for Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/09_Copulas_and_Extreme_Value_Theory.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09 — Copulas and Extreme Value Theory for Risk
 
 ## 09.1 Copulas: Separating Margins from Dependence

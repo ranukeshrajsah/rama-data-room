@@ -1,3 +1,10 @@
+---
+title: Ibn khaldun
+corpus_id: figures
+corpus_path: figures/ibn_khaldun.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     IBN KHALDUN, 1332–1406 CE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

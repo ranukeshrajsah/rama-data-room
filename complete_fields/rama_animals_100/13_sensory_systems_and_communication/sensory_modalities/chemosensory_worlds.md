@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Wyatt 2014; Dangles et al. 2009; Field 2000; Ache 2000
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/chemosensory_worlds.md
+document_type: document
 ---
 
 Chemical senses — taste, smell, and contact chemoreception — allow animals to detect molecules in their environment. These senses are among the most ancient and widespread, used for finding food, avoiding toxins, recognizing mates, navigating, and communicating. This document explores the diversity of chemical sensing and the chemical worlds animals inhabit.

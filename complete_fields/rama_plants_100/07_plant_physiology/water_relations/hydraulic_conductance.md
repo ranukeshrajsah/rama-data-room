@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/water_relations/hydraulic_conductance.md
 ---
 
 **Hydraulic conductance** (symbol *K* or *k*<sub>h</sub>) is the quantitative measure of how readily water flows through a plant organ or the whole plant per unit pressure gradient. It is the hydraulic analogue of electrical conductance or electrical current: just as current *I* = *G* × voltage, water flow *J*<sub>v</sub> = *k*<sub>h</sub> × ΔΨ, where *J*<sub>v</sub> is volumetric flow rate and ΔΨ is the water potential difference driving the flow. Hydraulic conductance determines how much transpiration a plant can sustain for a given leaf-to-soil water potential gradient, and it is one of the central traits linking plant water relations to productivity, drought survival, and forest mortality.

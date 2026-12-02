@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_ecology/natural_product_diversity_and_evolution.md
 ---
 
 **Natural product diversity** refers to the extraordinary chemical variety of plant secondary metabolites — tens of thousands of compounds across land plants, including terpenoids, phenolics, alkaloids, glucosinolates, and many others. This diversity is the product of evolutionary processes — gene duplication, enzyme promiscuity, horizontal gene transfer, and arms races with herbivores and pathogens — and underlies plant ecological function, human medicine, and agriculture.

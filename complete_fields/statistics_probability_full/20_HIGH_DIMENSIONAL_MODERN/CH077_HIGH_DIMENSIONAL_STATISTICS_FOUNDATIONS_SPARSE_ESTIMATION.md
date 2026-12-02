@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [high-dimensional statistics, curse of dimensionality, sparse estimation, lasso, elastic net, restricted eigenvalue condition, minimax estimation, sparsity, HD regression, model selection]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/20_HIGH_DIMENSIONAL_MODERN/CH077_HIGH_DIMENSIONAL_STATISTICS_FOUNDATIONS_SPARSE_ESTIMATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # High-Dimensional Statistics I — Foundations, Curse of Dimensionality, and Sparse Estimation

@@ -3,6 +3,10 @@ title: "Protocol: X-Ray Fluorescence (XRF) and Electron Probe Microanalysis (EPM
 authoring_agent: AG-W2D
 date: 2026-11-24
 method: xrf_epma
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/05_xrf_epma.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Protocol: X-Ray Fluorescence (XRF) and Electron Probe Microanalysis (EPMA)

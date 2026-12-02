@@ -1,3 +1,10 @@
+---
+title: James chadwick
+corpus_id: figures
+corpus_path: figures/james_chadwick.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               JAMES CHADWICK, 1891–1974
      A COMPREHENSIVE BIOGRAPHY OF THE PHYSICIST WHO

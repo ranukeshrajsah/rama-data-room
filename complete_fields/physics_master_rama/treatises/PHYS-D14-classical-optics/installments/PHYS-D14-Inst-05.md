@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 14 — CLASSICAL OPTICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D14-classical-optics/installments/PHYS-D14-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D14
+department: "III — Electromagnetism and Optics"
+domain_number: 14
+domain_title: Classical Optics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "7,137 (this installment; cumulative updated in metadata)"
+completion_status: "IN PROGRESS — Installment 5 of 10 planned"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Installments 1–4 assumed: the wave/ray/paraxial equations of"
+---
 # PHYSICS DOMAIN 14 — CLASSICAL OPTICS
 
 ```

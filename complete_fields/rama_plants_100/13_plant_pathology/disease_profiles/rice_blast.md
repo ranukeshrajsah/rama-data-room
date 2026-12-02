@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Khang et al. 2017; Skamnioti & Gurr 2009; CABI Compendium
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/rice_blast.md
 ---
 
 **Rice blast** is the most important fungal disease of rice (*Oryza sativa* and *O. glaberrima*), caused by the ascomycete *Magnaporthe oryzae* (syn. *Pyricularia oryzae*). It can destroy leaves, nodes, panicles, and collars and is estimated to cause annual losses of roughly 10–30% of global rice production in severe years (estimates vary by region and year).

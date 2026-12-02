@@ -1,3 +1,10 @@
+---
+title: Jia Xian
+corpus_id: figures
+corpus_path: figures/jia_xian.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Jia Xian
 
 Jia Xian (c. 1010–1070) was a Chinese mathematician of the Northern Song

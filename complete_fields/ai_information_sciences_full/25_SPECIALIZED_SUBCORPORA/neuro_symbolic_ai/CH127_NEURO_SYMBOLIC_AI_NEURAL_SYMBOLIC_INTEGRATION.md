@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-subcorpora
 keywords: [neuro-symbolic AI, neural-symbolic integration, differentiable logic, neural theorem proving, knowledge injection, logic-augmented networks, program-aided reasoning]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/25_SPECIALIZED_SUBCORPORA/neuro_symbolic_ai/CH127_NEURO_SYMBOLIC_AI_NEURAL_SYMBOLIC_INTEGRATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neuro-Symbolic AI — Integrating Neural Networks and Symbolic Reasoning

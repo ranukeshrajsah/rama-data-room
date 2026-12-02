@@ -1,3 +1,10 @@
+---
+title: PHYS-D12-electrodynamics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D12-electrodynamics
 
 PHYS-D12-electrodynamics — part of the Rama platform.

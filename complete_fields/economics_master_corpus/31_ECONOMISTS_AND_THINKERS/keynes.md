@@ -3,6 +3,11 @@ name: John Maynard Keynes
 school: Keynesian
 dates: 1883-06-05 to 1946-04-21
 country: United Kingdom
+title: "John Maynard Keynes (1883–1946)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/keynes.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 ---

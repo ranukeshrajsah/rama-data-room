@@ -1,3 +1,10 @@
+---
+title: "D089 — X-Ray Crystallography and Diffraction"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D089_xray_crystallography_diffraction.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D089 — X-Ray Crystallography and Diffraction
 - Domain ID: D089
 - Department: XVIII — Analytical, Instrumental and Research Technologies

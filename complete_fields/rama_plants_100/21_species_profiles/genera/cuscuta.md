@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/cuscuta.md
 ---
 
 *Cuscuta* L. is a genus of parasitic plants in the family Convolvulaceae, containing roughly 150–200 species distributed worldwide. Dodders are holoparasitic plants that parasitise other plants and are famous for their ability to produce flowers that resemble those of their hosts.

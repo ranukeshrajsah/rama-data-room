@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/historical_biogeography_and_earth_history.md
 ---
 
 **Historical biogeography** reconstructs how Earth's geological and climatic history — continental drift, mountain building, sea-level change, extinction events — has shaped the geographic distribution of plant lineages. Plant distributions are legacies of past configurations of land and climate; understanding them requires integrating paleogeography, paleoclimate, the fossil record, and molecular phylogenetics.

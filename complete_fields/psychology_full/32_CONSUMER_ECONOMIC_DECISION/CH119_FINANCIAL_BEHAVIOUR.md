@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-119
 keywords: [financial-behavior, investor-psychology, saving, spending, investment, behavioral-finance]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/32_CONSUMER_ECONOMIC_DECISION/CH119_FINANCIAL_BEHAVIOUR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Financial Behaviour and Investor Psychology

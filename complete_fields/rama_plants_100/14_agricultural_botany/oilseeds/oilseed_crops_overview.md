@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/oilseeds/oilseed_crops_overview.md
 ---
 
 **Oilseeds** are crops grown for their oil-rich seeds, which are processed for vegetable oil, animal feed, and industrial uses. They are among the most important crops globally, providing essential fats and proteins for human and animal nutrition.

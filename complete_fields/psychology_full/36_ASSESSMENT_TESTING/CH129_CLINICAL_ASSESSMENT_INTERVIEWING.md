@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-129
 keywords: [clinical-assessment, interviewing, diagnostic-interview, mental-status-exam, clinical-interview]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/36_ASSESSMENT_TESTING/CH129_CLINICAL_ASSESSMENT_INTERVIEWING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical Assessment and Interviewing

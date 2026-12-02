@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/ficus.md
 ---
 
 *Ficus* L. is one of the largest genera of flowering plants in the family Moraceae, containing roughly 750–800 species distributed worldwide. Figs are among the most remarkable of all plants, with a unique pollination mechanism involving specialised wasps.

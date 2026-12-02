@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-found
 keywords: [definition-of-evolution, scope, microevolution, macroevolution, scientific-explanation, historical-conceptions, unifying-discipline, research-questions]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/02_FOUNDATIONS_AND_HISTORY/01_introduction_to_evolutionary_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Introduction to Evolutionary Biology

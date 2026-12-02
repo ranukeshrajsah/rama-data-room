@@ -1,3 +1,10 @@
+---
+title: 14_TIME_SERIES_ECONOMETRICS
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 14_TIME_SERIES_ECONOMETRICS
 
 14_TIME_SERIES_ECONOMETRICS — part of the Rama platform.

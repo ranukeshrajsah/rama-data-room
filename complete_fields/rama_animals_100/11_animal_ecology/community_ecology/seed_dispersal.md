@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Howe & Smallwood 1982; Howe 1989; Willson 1993; Vander Wall 2003
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/seed_dispersal.md
+document_type: document
 ---
 
 Seed dispersal is the movement of seeds away from parent plants — essential for plant reproduction, colonization, and genetic diversity. Animals — birds, mammals, insects — disperse seeds by eating fruits, caching seeds, attaching to fur, or transporting them. Seed dispersal is a mutualism — plants provide food, animals provide dispersal. This document examines seed dispersal ecology.

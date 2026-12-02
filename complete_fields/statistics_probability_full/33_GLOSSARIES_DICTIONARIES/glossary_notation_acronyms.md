@@ -1,3 +1,10 @@
+---
+title: "Glossary, Notation Guide, and Acronym Dictionary — Statistics & Probability Corpus"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/33_GLOSSARIES_DICTIONARIES/glossary_notation_acronyms.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Glossary, Notation Guide, and Acronym Dictionary — Statistics & Probability Corpus
 
 Part 33 support collection. Three parts: (A) master glossary of core terms, (B) notation conventions, (C) acronym dictionary.

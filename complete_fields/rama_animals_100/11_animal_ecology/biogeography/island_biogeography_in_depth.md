@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: MacArthur & Wilson 1967; Lomolino et al. 2016; Losos & Ricklefs 2009; Whittaker & Fernández-Palacios 2007
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biogeography/island_biogeography_in_depth.md
 ---
 
 Island biogeography is the study of species distributions on islands and their dynamics — how species colonize, diversify, and go extinct in isolated habitats. Islands are natural laboratories for ecology and evolution, and the field has provided foundational insights into biodiversity, speciation, and conservation. This document goes deeper than the general biogeography overview, examining the theory, its tests, and its conservation applications.

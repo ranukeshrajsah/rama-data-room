@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [species concepts, microbial identification, phenotypic classification, genotypic classification, 16S rRNA, DNA-DNA hybridisation, ANI, MLSA, strain typing, MALDI-TOF]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/02_MICROBIAL_DIVERSITY_TAXONOMY/CH011_species_concepts_and_identification.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Species Concepts, Identification, and Phenotypic and Genotypic Classification

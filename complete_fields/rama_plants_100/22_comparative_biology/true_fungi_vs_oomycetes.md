@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/true_fungi_vs_oomycetes.md
 ---
 
 **True fungi** (Kingdom Fungi) — molds, mushrooms, yeasts, rusts, mildews — are a monophyletic lineage of heterotrophic eukaryotes with chitinous cell walls, absorptive nutrition, and a characteristic life cycle. **Oomycetes** (water molds, downy mildews, *Phytophthora*) are stramenopile protists that were historically classified as fungi but are phylogenetically distant — they share the "fungus-like" lifestyle (filamentous, absorptive, spore-producing) but differ fundamentally in cell chemistry, reproductive biology, and evolutionary origin. The distinction is critical in plant pathology, where oomycetes like *Phytophthora infestans* (late blight of potato) are among the most destructive plant pathogens.

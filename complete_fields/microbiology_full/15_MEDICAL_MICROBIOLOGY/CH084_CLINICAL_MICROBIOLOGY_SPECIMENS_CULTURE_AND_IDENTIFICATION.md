@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [clinical microbiology, specimen collection, Gram stain, culture, selective media, identification, MALDI-TOF, blood culture, urine culture, antimicrobial susceptibility, quality control]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH084_CLINICAL_MICROBIOLOGY_SPECIMENS_CULTURE_AND_IDENTIFICATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Clinical Microbiology I: Specimens, Microscopy, Culture, and Identification

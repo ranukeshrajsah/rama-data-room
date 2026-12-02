@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p18
 keywords: [econometrics, financial statistics, panel data, instrumental variables, limited dependent variables, quantile regression, return distributions, portfolio risk, volatility, VaR, expected shortfall, credit risk, extreme value theory, systemic risk]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/18_DOMAIN_STATISTICAL_SCIENCES/CH070_ECONOMETRICS_FINANCIAL_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Econometrics and Financial Statistics — Regression, Time Series, Risk, and the Statistics of Markets
 

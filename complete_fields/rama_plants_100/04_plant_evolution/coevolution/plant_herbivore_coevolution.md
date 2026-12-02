@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/coevolution/plant_herbivore_coevolution.md
 ---
 
 **Plant–herbivore coevolution** is the reciprocal evolutionary relationship between plants and the animals that eat them. This relationship has driven the evolution of plant defences and herbivore adaptations, producing some of the most intense evolutionary arms races in nature. This document explains how plant–herbivore coevolution works and its evolutionary significance.

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Thompson 2005; Ewald 1994; Johnson & Bowker 2009; Gandon & Michalakis 2002
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/host_parasite_coevolution.md
+document_type: document
 ---
 
 Host–parasite interactions are among the most widespread and important in nature — parasites infect most animal species, and hosts evolve defences while parasites evolve evasion. This document covers the coevolutionary dynamics of host–parasite interactions, the Red Queen hypothesis, and the consequences for biodiversity and disease.

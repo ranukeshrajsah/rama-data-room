@@ -1,3 +1,12 @@
+---
+title: "Implementation Code — Core Quantitative Finance Tasks"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/00_MASTER_CODE_LIBRARY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass)"
+scope: "Annotated Python/NumPy/pandas code for core quant tasks: option pricing, VaR, GARCH, portfolio optimization, backtesting, data ingestion."
+---
 # Implementation Code — Core Quantitative Finance Tasks
 
 **Status:** Deep (first pass)

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/origins/plastid_genome_evolution.md
 ---
 
 Plastid genome evolution covers the fate of the cyanobacterial genome after endosymbiotic capture: massive gene loss, genome reduction, structural reorganization, and the ongoing transfer of genetic information to the host nucleus. The plastid genomes of modern plants — from green algae to flowering plants — are among the most reduced organellar genomes in any lineage, and their evolutionary history illuminates how endosymbiosis reshaped both the organelle and the host cell.

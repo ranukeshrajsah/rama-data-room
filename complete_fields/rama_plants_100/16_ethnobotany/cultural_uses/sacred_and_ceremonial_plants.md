@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/cultural_uses/sacred_and_ceremonial_plants.md
 ---
 
 **Sacred plants** are plant species that hold religious, spiritual, or ceremonial significance within cultures. They may be used in rituals, associated with deities or spirits, considered to possess supernatural power, or protected by taboos. This document surveys the global diversity of sacred plant traditions.

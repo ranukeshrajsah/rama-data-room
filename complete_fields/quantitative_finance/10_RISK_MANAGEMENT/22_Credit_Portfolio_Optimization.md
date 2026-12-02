@@ -1,3 +1,10 @@
+---
+title: "22 — Credit Portfolio Optimization and Structured Credit"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/22_Credit_Portfolio_Optimization.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22 — Credit Portfolio Optimization and Structured Credit
 
 ## 22.1 Credit Portfolio Construction

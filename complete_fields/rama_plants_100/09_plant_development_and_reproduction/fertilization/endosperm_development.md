@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/fertilization/endosperm_development.md
 ---
 
 **Endosperm** is the nutritive tissue produced by double fertilization in angiosperms — the triploid (usually) tissue formed by fusion of one sperm cell with the central cell of the embryo sac. It surrounds and nourishes the developing embryo and, in many species, persists in the mature seed as the primary food reserve. Endosperm is the defining innovation of angiosperm seeds: it allows embryos to be provisioned with starch, protein, lipids, and other nutrients, enabling rapid germination and seedling establishment. Its development is regulated by complex genetic imprinting and resource allocation mechanisms (see `double_fertilization.md`, `seed_development.md`).

@@ -1,14 +1,15 @@
 ---
-title: Photorespiration vs. Respiration: Distinguishing Two Carbon-Losing Pathways
+title: "Photorespiration vs. Respiration: Distinguishing Two Carbon-Losing Pathways"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/respiration/photorespiration_vs_respiration.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_plant_physiology
 subdomain: respiration
 topic: photorespiration_vs_respiration
-document_type: comparative
-biological_scale: cellular — molecular
+biological_scale: "cellular — molecular"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

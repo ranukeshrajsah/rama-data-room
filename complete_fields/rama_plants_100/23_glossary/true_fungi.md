@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/true_fungi.md
 ---
 
 **True fungi** (Kingdom Fungi) are heterotrophic eukaryotes with chitinous cell walls, absorptive nutrition, and a characteristic life cycle — they include molds, mushrooms, yeasts, rusts, and mildews. They are distinct from oomycetes (which were historically classified as fungi) and from plants.

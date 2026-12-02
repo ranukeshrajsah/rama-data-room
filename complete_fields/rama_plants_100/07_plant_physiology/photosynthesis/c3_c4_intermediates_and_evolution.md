@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/photosynthesis/c3_c4_intermediates_and_evolution.md
 ---
 
 **C3–C4 intermediates** are plant species that exhibit partial characteristics of both C3 and C4 photosynthesis — typically possessing some Kranz anatomy or elevated PEP carboxylase activity but lacking the full CO₂-concentrating mechanism. These intermediates provide living evidence of the evolutionary transition from C3 to C4 photosynthesis and allow reconstruction of the stepwise modifications required. This document covers intermediates, the evolutionary origins of C4 and CAM pathways, and a comparative analysis of the three photosynthetic types.

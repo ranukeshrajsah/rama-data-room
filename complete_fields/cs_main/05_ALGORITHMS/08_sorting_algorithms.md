@@ -13,6 +13,10 @@ sources: [Cormen et al.; Sedgewick & Wayne, Algorithms]
 evidence_class: mathematically_proven
 related: [alg.divide_and_conquer, alg.asymptotic_analysis, alg.randomized_approximation]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/08_sorting_algorithms.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Sorting Algorithms

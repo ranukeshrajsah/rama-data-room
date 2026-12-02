@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/production_systems/smallholder_and_mixed_farming_systems.md
 ---
 
 Smallholder and mixed farming systems are the backbone of food production in much of the developing world. They integrate crops and livestock on small plots of land, using family labour and locally available resources. This document covers the characteristics, importance, and challenges of smallholder and mixed farming systems.

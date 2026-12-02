@@ -1,3 +1,10 @@
+---
+title: "21 — Completion Portfolios and Portable Alpha"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/21_Completion_Portfolio_Portable_Alpha.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21 — Completion Portfolios and Portable Alpha
 
 ## 21.1 Completion Portfolios

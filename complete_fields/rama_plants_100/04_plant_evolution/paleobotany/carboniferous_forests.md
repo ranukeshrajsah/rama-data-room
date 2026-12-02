@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/carboniferous_forests.md
 ---
 
 The **Carboniferous** (~359–299 million years ago) was the age of coal-forming forests — extensive tropical and subtropical forests dominated by lycophytes, ferns, and early seed plants. These forests produced the coal deposits that fuelled the Industrial Revolution and shaped Earth's climate and atmosphere. This document summarizes the vegetation of the Carboniferous and its significance.

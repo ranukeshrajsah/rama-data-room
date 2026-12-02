@@ -1,3 +1,11 @@
+---
+title: "09 — Mechanism Design and Market Design for Exchanges"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/09_mechanism_design_market_design.md
+document_type: document
+last_reviewed: 2026-11-30
+hybrid_models: "exchanges use both — continuous trading during the day, call auctions at open/close. The **opening auction** aggregates overnight orders to set the opening price; the **closing auction** determines the closing price used for index calculation."
+---
 # 09 — Mechanism Design and Market Design for Exchanges
 
 ## 9.1 What Is Market Design?

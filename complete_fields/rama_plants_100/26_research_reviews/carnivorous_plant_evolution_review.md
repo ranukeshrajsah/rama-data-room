@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/carnivorous_plant_evolution_review.md
 ---
 
 Carnivorous plants are angiosperms that have evolved the capacity to capture, kill, and digest animal prey — primarily insects, but also crustaceans, arachnids, small vertebrates, and protozoans — to obtain nutrients, especially nitrogen and phosphorus, from environments where these elements are scarce. The carnivorous syndrome has evolved independently at least six times in angiosperms, involving ~800 species across ~20 genera and five orders (Caryophyllales, Ericales, Lamiales, Oxalidales, and Poales). This review synthesizes the evolutionary origins of carnivory, the morphological and physiological adaptations that define it, the ecological contexts that favor its evolution, and the molecular mechanisms underlying prey capture and digestion.

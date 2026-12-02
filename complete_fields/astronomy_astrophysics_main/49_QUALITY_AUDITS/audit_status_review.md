@@ -1,3 +1,14 @@
+---
+title: "AUDIT-STATUS REVIEW — Departments 02–30 & Archives 31–49"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/audit_status_review.md
+document_type: meta
+last_reviewed: 2026-11-25
+review_date: 2026-11-25
+reviewer: "audit-status agent (recommendation only — no statuses changed)"
+standards_basis: "`01_CORPUS_ARCHITECTURE/STANDARDS.md` v1.0"
+inputs: "`dept_audit_02_15.md`, `dept_audit_16_30.md`, `archive_audit.md`,"
+---
 # AUDIT-STATUS REVIEW — Departments 02–30 & Archives 31–49
 
 **Review date:** 2026-11-25

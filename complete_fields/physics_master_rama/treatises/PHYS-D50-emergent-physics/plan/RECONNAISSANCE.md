@@ -1,3 +1,13 @@
+---
+title: "PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D50-emergent-physics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D50-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (10–12 installments)"
+---
 # PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D50-RECON

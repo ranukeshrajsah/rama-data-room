@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Steel & Torrie 1980; Underwood 1997; Crawley 2007; Gurevitch et al. 2011
+corpus_path: complete_fields/rama_plants_100/20_research_methods/field_botany/experimental_design_in_botany.md
 ---
 
 **Experimental design in botany** is the process of planning experiments to test hypotheses about plants. Good experimental design is essential for obtaining valid and reliable results.

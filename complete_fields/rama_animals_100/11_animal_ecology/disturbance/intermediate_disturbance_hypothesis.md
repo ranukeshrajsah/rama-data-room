@@ -10,6 +10,8 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Connell 1978; Sheil & Burslem 2003; Mackey & Currie 2001; Wilkinson 1999
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/disturbance/intermediate_disturbance_hypothesis.md
+document_type: document
 ---
 
 The intermediate disturbance hypothesis (IDH) proposes that species diversity is highest at intermediate levels of disturbance — too little disturbance allows competitive exclusion, too much prevents species establishment. Proposed by Joseph Connell in 1978, the IDH has been both influential and controversial. This document examines the hypothesis, its evidence, and its limitations.

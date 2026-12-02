@@ -1,3 +1,11 @@
+---
+title: "PHYS-D13 ELECTRONICS AND CIRCUIT PHYSICS — REAUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D13-electronics/audit/PHYS-D13_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** audit/PHYS-D13_AUDIT.md + installments/PHYS-D13-ERRATA-01.md · **Scope:** disposition of all audit findings."
+---
 # PHYS-D13 ELECTRONICS AND CIRCUIT PHYSICS — REAUDIT
 
 **Date:** 2026-11-24 · **Basis:** audit/PHYS-D13_AUDIT.md + installments/PHYS-D13-ERRATA-01.md · **Scope:** disposition of all audit findings.

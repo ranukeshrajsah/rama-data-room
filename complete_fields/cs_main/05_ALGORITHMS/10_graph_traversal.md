@@ -13,6 +13,10 @@ sources: [Cormen et al. ch. 22-24; Sedgewick]
 evidence_class: mathematically_proven
 related: [alg.shortest_paths, alg.mst_flow_matching, alg.graph_representations]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/10_graph_traversal.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Graph Traversal Algorithms

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/26_research_methods/field_methods/telemetry_and_tracking_methods.md
 ---
 
 # Telemetry and Tracking Methods for Animal Movement

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-038
 keywords: [forgetting, memory-distortion, false-memories, interference, motivated-forgetting, reconstructive-memory, source-monitoring]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/11_MEMORY_FORGETTING/CH038_FORGETTING_MEMORY_DISTORTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Forgetting and Memory Distortion

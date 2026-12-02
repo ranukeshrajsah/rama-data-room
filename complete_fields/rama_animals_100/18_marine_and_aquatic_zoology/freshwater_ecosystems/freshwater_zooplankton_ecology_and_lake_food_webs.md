@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_zooplankton_ecology_and_lake_food_webs.md
 ---
 
 Freshwater zooplankton—small, drifting animals that live in freshwater habitats—are among the most important and diverse animals in freshwater ecosystems. Zooplankton are a critical component of freshwater food webs, serving as primary consumers that graze on phytoplankton and as prey for fish and other animals. This document describes freshwater zooplankton ecology, their diversity, and their role in freshwater food webs.

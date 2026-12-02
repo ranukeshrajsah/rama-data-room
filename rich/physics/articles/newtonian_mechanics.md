@@ -1,3 +1,10 @@
+---
+title: "Newtonian Mechanics — Corpus Notes"
+corpus_id: rich
+corpus_path: rich/physics/articles/newtonian_mechanics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Newtonian Mechanics — Corpus Notes
 
 > **record_id:** PHYS-ART-MECH-001

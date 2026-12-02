@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bliss et al. 1981; Chapin & Shaver 1985; Walker et al. 2005; Post et al. 2009
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/tundra_ecology.md
+document_type: document
 ---
 
 Tundra is a biome of extreme cold — Arctic tundra at high latitudes and alpine tundra at high elevations. Tundra has long, cold winters and short, cool summers — with permafrost limiting tree growth. Tundra supports unique animal communities adapted to extreme conditions. This document examines tundra ecology.

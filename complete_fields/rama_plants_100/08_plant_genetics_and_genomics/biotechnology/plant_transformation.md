@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/plant_transformation.md
 ---
 
 Plant transformation is the introduction of foreign DNA (transgenes) into plant cells, producing genetically modified plants. The two dominant methods are **Agrobacterium-mediated transformation** — exploiting the natural T-DNA transfer system of *Agrobacterium tumefaciens* — and **biolistics (gene gun)** — physical DNA delivery by bombarding cells with DNA-coated particles. Transformation enables transgenic crops, functional genomics, synthetic biology, and molecular breeding tools (Buchanan et al.; Gelvin 2003; see `agrobacterium_mediated_transformation.md`, `transgenic_plants.md`).

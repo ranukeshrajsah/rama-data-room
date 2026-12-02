@@ -1,3 +1,30 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — CRITICAL SYNTHESIS & BIBLIOGRAPHY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/installments/PHYS-D17-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D17
+department: "IV — Modern Physics and Relativity"
+domain_number: 17
+domain_title: General Relativity
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~5,200 (this installment per `wc -w`; cumulative updated in continuity record)"
+completion_status: "INSTALLMENTS COMPLETE — see continuity record; audit pending"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–13 complete: all foundations, phenomena, experiments, applications, advanced topics, comparative analysis, open problems, and reference archive"
+related_domains: "All related domains per boundary_rulings (D01, D16, D33, D34, D35, D42, D46, D47, D48, et al.)"
+mathematical_requirements: Synthesis-level assessment
+experimental_requirements: Synthesis-level assessment of experimental status
+primary_sources: All Tier-1 sources cited throughout
+secondary_sources: All Tier-2/3/4 bibliography entries
+known_limitations: "Installments complete; audit pending (per S4 protocol)"
+next_installment: "none — treatise installments complete; audit/reaudit follows"
+---
 # PHYS-D17 GENERAL RELATIVITY — CRITICAL SYNTHESIS & BIBLIOGRAPHY
 
 ```

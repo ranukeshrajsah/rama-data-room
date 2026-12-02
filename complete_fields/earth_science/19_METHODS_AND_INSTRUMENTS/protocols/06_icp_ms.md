@@ -3,6 +3,10 @@ title: "Protocol: Inductively Coupled Plasma Mass Spectrometry (ICP-MS)"
 authoring_agent: AG-W2D
 date: 2026-11-24
 method: icp_ms
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/protocols/06_icp_ms.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Protocol: Inductively Coupled Plasma Mass Spectrometry (ICP-MS)

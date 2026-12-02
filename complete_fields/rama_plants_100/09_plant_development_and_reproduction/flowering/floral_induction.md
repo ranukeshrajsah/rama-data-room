@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/flowering/floral_induction.md
 ---
 
 **Floral induction** is the developmental transition by which a vegetative shoot apical meristem (SAM) acquires the competence and identity of an inflorescence or floral meristem. It is one of the most consequential decisions in a plant's life cycle: once made, the meristem commits to producing reproductive rather than vegetative structures. Induction integrates internal developmental state with environmental cues — day length, temperature, and light quality — through gene regulatory networks whose core elements are conserved across flowering plants, though their deployment differs enormously among species (see `floral_induction.md` siblings: `photoperiodism_in_plants.md`, `vernalization.md`, `flowering_time_genes.md`).

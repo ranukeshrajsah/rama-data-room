@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [microbial ecology, population ecology, community ecology, diversity, niche, assembly, succession, selection, biodiversity, species pool, neutral theory, niche theory]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/12_MICROBIAL_ECOLOGY/CH062_microbial_population_and_community_ecology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Population and Community Ecology: Diversity, Assembly, Succession

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [biophysics, microbial physics, flagellar motor, Brownian motion, membrane physics, microbial optics, thermodynamics, cell mechanics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/29_INTERDISCIPLINARY_FOUNDATIONS/CH137_physics_and_physical_biology_of_microbes.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Physics and Physical Biology of Microbes

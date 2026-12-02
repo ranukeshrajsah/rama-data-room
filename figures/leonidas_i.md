@@ -1,3 +1,10 @@
+---
+title: Leonidas i
+corpus_id: figures
+corpus_path: figures/leonidas_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     LEONIDAS I, r. c. 489–480 BCE
      A TREATISE ON THE LIFE, BATTLE, AND ENDURING

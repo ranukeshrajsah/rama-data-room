@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-behav
 keywords: [animal communication, signaling theory, handicap principle, honest and deceptive signals, sexual selection, animal language]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/13_EVOLUTION_OF_BEHAVIOR/55_communication_and_signaling.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Communication and Signaling

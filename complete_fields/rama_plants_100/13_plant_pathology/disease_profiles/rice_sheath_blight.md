@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; IRRI technical bulletins; Levy & Eyal 1990
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/rice_sheath_blight.md
 ---
 
 **Sheath blight** is a major fungal disease of rice (*Oryza sativa*), caused by the basidiomycete *Rhizoctonia solani* (teleomorph *Thanatephorus cucumeris*). It is the second most important rice disease after blast in many regions and causes yield losses through reduced tillering, lodging, and poor grain filling.

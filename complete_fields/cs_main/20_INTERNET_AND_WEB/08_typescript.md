@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["TypeScript Handbook, Microsoft", "TypeScript Specification (Microsoft)", "Mads Torgersen et al., 'TypeScript: A Typed Superset of JavaScript', 2014", "TypeScript GitHub repository"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/08_typescript.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # TypeScript: Typed JavaScript

@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary climate projections and observed change
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/threats_and_conflict/climate_change_adaptation_for_animal_conservation.md
 ---
 
 Climate change is a global threat multiplier for animal conservation because it alters temperature, precipitation, sea level, disturbance regimes and species interactions. Unlike many localized threats, climate change cannot be fully contained by protected areas or local management. Conservation under climate change therefore requires both mitigation—reducing greenhouse gas emissions—and adaptation—adjusting management to help species and ecosystems cope with changing conditions.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/marine_adaptations_and_conservation/marine_mammal_conservation_and_management.md
 ---
 
 Marine mammals—whales, dolphins, seals, sea lions, manatees, and other mammals that live in the ocean—are among the most charismatic and threatened animals on Earth. They play important roles in marine ecosystems and are important indicators of ocean health. This document describes marine mammal conservation, the threats they face, and the management strategies used to protect them.

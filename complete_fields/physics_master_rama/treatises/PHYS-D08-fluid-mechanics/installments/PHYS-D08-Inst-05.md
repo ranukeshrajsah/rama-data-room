@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 08 — FLUID MECHANICS & HYDRODYNAMICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D08-fluid-mechanics/installments/PHYS-D08-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D08
+department: "II — Classical and Continuum Physics"
+domain_number: 08
+domain_title: Fluid Mechanics and Hydrodynamics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~7,350 (this installment; cumulative tracked in metadata)"
+completion_status: "IN PROGRESS — Installment 5 of 9 planned"
+academic_level: "Postgraduate/monograph level; prerequisites stated per section"
+prerequisite_knowledge: "Vector/tensor calculus, continuum mechanics, PDE classification,"
+---
 # PHYSICS DOMAIN 08 — FLUID MECHANICS & HYDRODYNAMICS
 
 ```

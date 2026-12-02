@@ -1,3 +1,10 @@
+---
+title: "D099 — AI, Autonomous Labs, and Self-Driving Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D099_ai_autonomous_labs.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D099 — AI, Autonomous Labs, and Self-Driving Chemistry
 - Domain ID: D099
 - Department: XX — Frontier and Integrative Chemistry

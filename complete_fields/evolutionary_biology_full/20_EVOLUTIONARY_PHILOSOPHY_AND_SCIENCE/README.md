@@ -1,3 +1,10 @@
+---
+title: 20 Evolutionary Philosophy And Science
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/20_EVOLUTIONARY_PHILOSOPHY_AND_SCIENCE/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 20 Evolutionary Philosophy And Science
 
 Part XIX — Philosophy of evolutionary biology, concepts and controversies, complexity and emergence.

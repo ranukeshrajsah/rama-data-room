@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/jawless_vertebrates/vlr_immune_system.md
 ---
 
 Jawless vertebrates (lampreys and hagfishes) possess an adaptive immune system that is fundamentally different from that of jawed vertebrates. Instead of immunoglobulin-based antibodies and T-cell receptors, they use variable lymphocyte receptors (VLRs), a completely different molecular solution to the problem of recognizing a vast array of pathogens. This system provides a unique window into the evolution of adaptive immunity.

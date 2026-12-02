@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_ecosystem_services_and_human_benefits.md
 ---
 
 Freshwater ecosystems provide a wide range of ecosystem services that benefit human societies, including water supply, food, flood control, and cultural services. This document describes freshwater ecosystem services, their economic and social value, and the threats they face.

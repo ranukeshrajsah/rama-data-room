@@ -10,6 +10,7 @@ geographic_scope: global — commercial nursery operations
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/propagation/nursery_infrastructure.md
 ---
 
 **Nursery infrastructure** encompasses the physical facilities, equipment, and systems required for commercial plant propagation and production — including greenhouses, shade houses, potting sheds, cold storage, irrigation systems, and other facilities. Infrastructure determines the capacity, efficiency, and quality of nursery operations. Well-designed infrastructure enables year-round production, efficient use of labor, and high-quality planting material.

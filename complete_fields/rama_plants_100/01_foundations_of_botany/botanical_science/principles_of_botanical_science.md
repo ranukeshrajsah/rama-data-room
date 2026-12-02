@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/botanical_science/principles_of_botanical_science.md
 ---
 
 Botanical science is the systematic study of plants — their diversity, structure, function, development, evolution, and interactions with the environment — governed by a shared set of epistemic principles: phylogenetic thinking, natural history observation, experimental testing, quantitative measurement, comparative inference, and the discipline's unique reliance on preserved specimens and maintained reference collections. This document lays out those principles; see `botanical_observation_and_experimentation.md` for field and lab methods, `herbarium_based_botany.md` for the specimen-based foundation, and `plant_identification_principles.md` for applying the principles to naming.

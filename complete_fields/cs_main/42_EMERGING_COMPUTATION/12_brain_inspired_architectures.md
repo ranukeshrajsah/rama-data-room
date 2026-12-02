@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["em-001", "em-009", "em-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/42_EMERGING_COMPUTATION/12_brain_inspired_architectures.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Brain-Inspired and Cognitive Architectures

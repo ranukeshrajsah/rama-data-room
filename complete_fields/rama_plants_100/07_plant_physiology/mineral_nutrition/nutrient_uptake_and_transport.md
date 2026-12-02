@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/mineral_nutrition/nutrient_uptake_and_transport.md
 ---
 
 **Nutrient uptake and transport** is the coordinated process by which plants acquire mineral elements from soil, move them across root cell membranes, distribute them through xylem and phloem, and regulate their availability to meet metabolic demand. Understanding this system requires integrating root anatomy, membrane transport biochemistry, whole-plant vascular physiology, and nutritional homeostasis — it is one of the most complex aspects of plant physiology because it bridges soil chemistry, cell biology, and whole-plant resource allocation.

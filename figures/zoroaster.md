@@ -1,3 +1,10 @@
+---
+title: Zoroaster
+corpus_id: figures
+corpus_path: figures/zoroaster.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     ZOROASTER (ZARATHUSHTRA)
                     A Comprehensive Religious Biography

@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [molecular epidemiology, phylodynamics, phylogenetics, genomic epidemiology, SNP typing, MLST, outbreak investigation, transmission chains, phylogeography, genomic surveillance]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/24_MICROBIAL_EPIDEMIOLOGY_PUBLIC_HEALTH/CH114_molecular_epidemiology_and_phylodynamics.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Molecular Epidemiology and Phylodynamics

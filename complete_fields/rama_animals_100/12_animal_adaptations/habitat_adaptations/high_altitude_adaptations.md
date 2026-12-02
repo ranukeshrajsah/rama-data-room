@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Beall & Steegmann 2017; Storz 2010; Scott & Milsom 2006; West 2017
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/high_altitude_adaptations.md
+document_type: document
 ---
 
 High altitude — generally above ~2500 m — presents the challenge of **hypoxia**: reduced partial pressure of oxygen. At 4000 m, atmospheric pressure is about 60% of sea level, and inspired oxygen is roughly 40% of sea level. Animals living at high altitude have evolved physiological, morphological, and behavioural adaptations to cope with chronic oxygen deprivation. This document covers these adaptations.

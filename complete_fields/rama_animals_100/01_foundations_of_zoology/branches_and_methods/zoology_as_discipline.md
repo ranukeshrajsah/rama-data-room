@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/branches_and_methods/zoology_as_discipline.md
 ---
 
 Zoology is the scientific study of animals — their diversity, structure, function, development, evolution, behaviour, ecology, and interactions with the environment. As a discipline it spans an enormous range of scales, from the molecular machinery of a single cell to the global distribution of biodiversity, and from the microscopic anatomy of a nematode to the migration of whales across ocean basins. This document outlines the major branches of zoology, the methods they employ, and the standards of evidence that underpin zoological research.

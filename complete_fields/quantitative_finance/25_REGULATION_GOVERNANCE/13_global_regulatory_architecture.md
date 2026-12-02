@@ -1,3 +1,10 @@
+---
+title: "13. Global Regulatory Architecture: The International Framework for Financial Regulation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/13_global_regulatory_architecture.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13. Global Regulatory Architecture: The International Framework for Financial Regulation
 
 ## 13.1 Introduction

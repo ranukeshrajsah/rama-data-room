@@ -1,3 +1,10 @@
+---
+title: "07 — Ethical Standards and Codes of Conduct in Quant Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/07_ethics_codes_conduct.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07 — Ethical Standards and Codes of Conduct in Quant Finance
 
 ## 7.1 Why Ethics Matter

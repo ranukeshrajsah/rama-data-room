@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [metagenomics, shotgun sequencing, 16S rRNA amplicon sequencing, taxonomic profiling, functional profiling, MAGs, metagenome-assembled genomes, diversity analysis, alpha diversity, beta diversity, metagenomic assembly, binning]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/23_MICROBIAL_BIOINFORMATICS/CH111_metagenomics.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Metagenomics: Culture-Independent Analysis of Microbial Communities

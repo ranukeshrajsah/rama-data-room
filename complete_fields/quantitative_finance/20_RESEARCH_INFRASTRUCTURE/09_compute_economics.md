@@ -1,3 +1,10 @@
+---
+title: "20.09 — Compute Economics: Cost Optimization and Resource Allocation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/09_compute_economics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.09 — Compute Economics: Cost Optimization and Resource Allocation
 
 ## 1. The Economics of Quantitative Research Computing

@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, skeletal, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/04_deuterostomes/echinodermata.md
 ---
 
 Echinodermata (starfish, sea urchins, sea cucumbers, brittle stars, and feather stars) are marine deuterostomes with a unique body plan: pentamerous (five-fold) radial symmetry in adults, a water vascular system powered by hydraulic pressure, a calcareous endoskeleton, and the remarkable ability to regenerate lost body parts. They are among the most ecologically important marine invertebrates.

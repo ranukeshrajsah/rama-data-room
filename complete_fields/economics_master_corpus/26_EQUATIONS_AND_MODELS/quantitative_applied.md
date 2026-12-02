@@ -1,3 +1,20 @@
+---
+title: "Quantitative & Applied Models — Equations & Models Archive"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/26_EQUATIONS_AND_MODELS/quantitative_applied.md
+document_type: document
+last_reviewed: 2026-11-30
+formula: "Consumption Euler: σ·Δc_t = E_t[σ·Δc_{t+1} − (i_t − E_tπ_{t+1} − r_t)]; NKPC: π_t = βE_tπ_{t+1} + κx_t; Taylor rule: i_t = r_t + φ_ππ_t + φ_xx_t."
+variables: "c_t = log consumption; i_t = nominal interest rate; π_t = inflation; r_t = natural rate; x_t = output gap; σ = inverse intertemporal elasticity; κ = price rigidity parameter; β = discount factor."
+units: "Variables in logs or deviations from steady state; rates in percent; σ, κ, φ dimensionless."
+assumptions: "Rational expectations; Calvo pricing (sticky prices); Taylor rule; complete markets; representative agent; log-linearized around steady state."
+origin: "Kydland–Prescott (1982) RBC; Christiano–Eichenbaum–Evans (2005), Smets–Wouters (2007) NK DSGE."
+interpretation: "Household optimizes consumption/saving subject to budget constraint; firms set prices with nominal rigidity; central bank follows Taylor rule. Three equations determine output, inflation, interest rate."
+applications: "Monetary policy analysis, central bank models (Fed, ECB, BoE), inflation forecasting, welfare analysis."
+limitations: "Representative agent — misses heterogeneity; rational expectations questioned; Calvo pricing is reduced-form; parameters calibrated, not estimated; misses financial frictions (pre-2008) and occasionally binding constraints (zero lower bound)."
+extensions: "HANK (heterogeneous agents); financial frictions (Gertler–Karadi); occasionally binding constraints; learning; robust control; machine learning (deep learning DSGE)."
+numerical_example: "σ = 1, β = 0.99, κ = 0.15, φ_π = 1.5, φ_x = 0.5. Positive demand shock: x_t = +1%. NKPC: π_t = 0.99·E_tπ_{t+1} + 0.15·1 = 0.99E_tπ_{t+1} + 0.15. Taylor rule: i_t = r_t + 1.5π_t + 0.5·1. If r_t = 0: solve forward — π_t ≈ 0.15/(1−0.99·1) = 15%? No — solve properly: guess π constant: π = 0.99π + 0.15 ⇒ 0.01π = 0.15 ⇒ π = 15% — too high; actual solution involves dynamics. Taylor rule with φ_π = 1.5 stabilizes: i rises, demand falls. Full solution requires solving linear rational expectations system "
+---
 # Quantitative & Applied Models — Equations & Models Archive
 
 Scope: DSGE models, asset pricing, portfolio theory, risk management, input-output analysis, social accounting matrices, cost-benefit analysis, and environmental valuation. All formulas assume standard conventions. **Every model is conditional on its assumptions; none is a universal law.**

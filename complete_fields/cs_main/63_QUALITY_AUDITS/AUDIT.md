@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["all files in 54-63 directories"]
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/63_QUALITY_AUDITS/AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
 ---
 
 # Quality Audit — agent_references (sections 54–63)

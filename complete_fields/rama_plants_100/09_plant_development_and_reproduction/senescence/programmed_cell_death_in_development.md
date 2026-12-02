@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/senescence/programmed_cell_death_in_development.md
 ---
 
 **Programmed cell death (PCD)** in plants is the genetically regulated, controlled death of cells that is essential for development, differentiation, and defense. Unlike necrosis (uncontrolled death from injury), PCD is an orderly process involving specific gene expression, enzymatic cascades, and morphological changes. PCD occurs throughout plant development — from embryogenesis to organ abscission — and is distinct from animal apoptosis, though it shares some features (see `zygote_and_embryo_patterning.md`, `leaf_senescence.md`, `organ_abscission.md`).

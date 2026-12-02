@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-096
 keywords: [sport-motivation, self-determination-theory, psychological-skills-training, goal-setting, imagery]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/25_SPORT_EXERCISE/CH096_MOTIVATION_PSYCHOLOGICAL_SKILLS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Motivation and Psychological Skills in Sport

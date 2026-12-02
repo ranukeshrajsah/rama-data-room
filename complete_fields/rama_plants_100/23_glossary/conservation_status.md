@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/conservation_status.md
 ---
 
 **Conservation status** is the assessment of the extinction risk of a species — it is typically assigned by the IUCN Red List using categories from Least Concern (LC) to Extinct (EX). Conservation status guides conservation priorities and policy.

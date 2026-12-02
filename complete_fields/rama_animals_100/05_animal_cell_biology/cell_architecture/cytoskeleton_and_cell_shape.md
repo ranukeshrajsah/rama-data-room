@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_architecture/cytoskeleton_and_cell_shape.md
 ---
 
 The **cytoskeleton** is the cell's internal scaffold: a dynamic network of protein filaments and associated motors that gives animal cells their shape, enables movement, organizes organelles, and transmits mechanical force. Because animal cells lack a rigid cell wall, the cytoskeleton bears most of the responsibility for mechanical integrity — it is the reason a cell can be a flattened epithelial sheet, a crawling fibroblast, a contractile muscle fiber, or a neuron with an axon a meter long. This document covers the three filament systems, their associated proteins, and how they integrate into whole-cell mechanics.

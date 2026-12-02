@@ -1,3 +1,10 @@
+---
+title: "20.05 — Notebooks vs Scripts: Workflow Patterns for Quant Research"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/05_notebooks_vs_scripts.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.05 — Notebooks vs Scripts: Workflow Patterns for Quant Research
 
 ## 1. The Notebook Dilemma in Quantitative Research

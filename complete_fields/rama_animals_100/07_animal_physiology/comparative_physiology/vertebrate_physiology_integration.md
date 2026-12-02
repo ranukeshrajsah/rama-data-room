@@ -1,16 +1,17 @@
 ---
-title: Vertebrate Physiology: An Integrative Synthesis
+title: "Vertebrate Physiology: An Integrative Synthesis"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/comparative_physiology/vertebrate_physiology_integration.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_animal_physiology
 subdomain: vertebrate_physiology
 topic: vertebrate_physiology_integration
 anatomical_system: multi
-document_type: review
 biological_scale: multi
-geographic_scope: global — physiology across vertebrate classes
+geographic_scope: "global — physiology across vertebrate classes"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

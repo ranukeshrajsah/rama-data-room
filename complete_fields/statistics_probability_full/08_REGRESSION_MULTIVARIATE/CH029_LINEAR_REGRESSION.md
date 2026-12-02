@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [linear regression, least squares, normal equations, OLS, Gauss-Markov, residuals, R-squared, multicollinearity, influence diagnostics]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/08_REGRESSION_MULTIVARIATE/CH029_LINEAR_REGRESSION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Linear Regression Theory
 

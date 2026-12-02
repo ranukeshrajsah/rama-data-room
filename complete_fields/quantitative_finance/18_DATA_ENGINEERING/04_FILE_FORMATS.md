@@ -1,3 +1,11 @@
+---
+title: "04 — File Formats for Financial Data"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/04_FILE_FORMATS.md
+document_type: document
+last_reviewed: 2024-01-16
+use_cases: "data exchange, streaming ingestion, small datasets, human inspection."
+---
 # 04 — File Formats for Financial Data
 
 ## 4.1 Why file formats matter

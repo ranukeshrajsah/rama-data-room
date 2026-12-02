@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/squamate_profiles.md
 ---
 
 Squamates (order Squamata) comprise roughly 10,000 species of lizards and snakes—the most diverse order of reptiles. This document provides detailed profiles of representative squamate families and species, covering anatomy, physiology, behavior, ecology, and conservation.

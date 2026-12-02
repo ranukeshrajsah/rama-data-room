@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_genomics_and_immune_system.md
 ---
 
 Vertebrate genomics has transformed our understanding of evolution, development, and immunity. The sequencing of vertebrate genomes—from the earliest chordates to humans—has revealed the deep homology of developmental genes, the origin of vertebrate-specific gene families, and the evolution of the adaptive immune system. This document reviews the major findings of vertebrate genomics and their implications for understanding vertebrate biology.

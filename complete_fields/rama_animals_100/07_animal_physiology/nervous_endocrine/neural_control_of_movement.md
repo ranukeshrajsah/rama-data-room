@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/neural_control_of_movement.md
 ---
 
 **Neural control of movement** is how the nervous system plans, initiates, coordinates, and adjusts locomotion. It involves the motor cortex, basal ganglia, cerebellum, brainstem, spinal cord, and peripheral nerves — a hierarchical system that transforms intention into precisely timed muscle activation. This document covers the neural pathways and mechanisms that control movement across vertebrates, from simple reflexes to complex voluntary actions.

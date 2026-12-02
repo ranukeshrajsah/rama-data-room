@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_branching_and_architecture.md
 ---
 
 **Root architecture** — the three-dimensional arrangement of roots in soil — is a key adaptive trait determining a plant's access to water and nutrients. Root branching is not random: it is precisely regulated by developmental programs and environmental signals. Understanding root branching is essential for plant ecology, agriculture, and forestry.

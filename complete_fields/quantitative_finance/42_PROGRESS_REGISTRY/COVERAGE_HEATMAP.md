@@ -1,3 +1,11 @@
+---
+title: Coverage Heatmap by Subtopic
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/42_PROGRESS_REGISTRY/COVERAGE_HEATMAP.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Visual coverage map; complements `DIVISION_COMPLETION_CHECKLISTS.md` (topic-level ✅/◐/○) with a density view."
+---
 # Coverage Heatmap by Subtopic
 
 **RQFI — Progress Registry**

@@ -5,6 +5,10 @@ title: "Interdisciplinary Connections — Master Index of Cross-Discipline Bridg
 corpus: north/earth_science
 status: final_synthesis
 word_count_target: 5000-8000
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/26_FINAL_SYNTHESIS/interdisciplinary_connections.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Interdisciplinary Connections

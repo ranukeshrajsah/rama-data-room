@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [complex analysis, special functions, Bessel, Legendre, hypergeometric, contour integration, analytic functions, residues, astronomy]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/complex_analysis_special_functions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Complex Analysis and Special Functions in Astronomy

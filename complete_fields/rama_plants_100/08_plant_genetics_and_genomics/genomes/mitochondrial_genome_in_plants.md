@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/genomes/mitochondrial_genome_in_plants.md
 ---
 
 The **mitochondrial genome** of plants is one of the most unusual organelle genomes known: it is typically much larger than the chloroplast genome, structurally complex, rich in repetitive and foreign DNA, and exhibits extraordinarily high rates of RNA editing and intron-containing genes. It encodes only a handful of proteins — most mitochondrial proteins are nuclear-encoded and imported — yet its complexity makes it a fascinating model for genome evolution and a practical tool for phylogenetics and cytoplasmic male sterility breeding.

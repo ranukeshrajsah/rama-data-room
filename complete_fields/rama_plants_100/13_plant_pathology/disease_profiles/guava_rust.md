@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Ramachandran et al. 1994; da Silva et al. 2013
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/guava_rust.md
 ---
 
 **Rust** of guava (*Psidium guajava` L.) is caused by the basidiomycete *Puccinia psidii` Winter, a rust fungus that also infects other *Myrtaceae` species including eucalyptus, callistemon, and other Myrtaceae ornamentals. It is one of the most important diseases of guava in tropical and subtropical regions, causing leaf spots, defoliation, and fruit damage.

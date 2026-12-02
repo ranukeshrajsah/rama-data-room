@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/digitalis.md
 ---
 
 *Digitalis` L. is the foxglove genus of the plantain family Plantaginaceae, containing the famous foxgloves (*D. purpurea`, *D. lanata`) — sources of the cardiac glycoside digoxin — and their wild relatives. It is native to Europe and western Asia.

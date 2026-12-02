@@ -1,3 +1,10 @@
+---
+title: "11 — Salary Negotiation, Managing Up, and Work-Life Balance in Quant Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/11_salary_negotiation_managing_up.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11 — Salary Negotiation, Managing Up, and Work-Life Balance in Quant Finance
 
 ## 11.1 Compensation Structure

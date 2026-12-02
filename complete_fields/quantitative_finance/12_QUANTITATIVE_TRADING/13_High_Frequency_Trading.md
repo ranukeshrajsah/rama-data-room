@@ -1,3 +1,10 @@
+---
+title: "13 — High-Frequency Trading and Latency Arbitrage"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/13_High_Frequency_Trading.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13 — High-Frequency Trading and Latency Arbitrage
 
 ## 13.1 The HFT Landscape

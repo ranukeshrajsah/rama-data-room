@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-165
 keywords: [couple-therapy, relationship-science, marriage, romantic-relationships, couples-intervention, relationship-satisfaction, divorce]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/33_RELATIONSHIPS_FAMILY/CH165_COUPLE_THERAPY_RELATIONSHIP_SCIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Couple Therapy and Relationship Science

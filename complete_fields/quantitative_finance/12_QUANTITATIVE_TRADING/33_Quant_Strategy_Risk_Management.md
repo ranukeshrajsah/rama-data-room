@@ -1,3 +1,10 @@
+---
+title: "29 — Risk Management for Quantitative Trading Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/33_Quant_Strategy_Risk_Management.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 29 — Risk Management for Quantitative Trading Strategies
 
 ## 29.1 Trading Risk Framework

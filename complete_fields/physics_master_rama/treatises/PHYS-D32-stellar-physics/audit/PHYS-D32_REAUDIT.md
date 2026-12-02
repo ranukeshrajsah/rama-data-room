@@ -1,3 +1,12 @@
+---
+title: "PHYS-D32 STELLAR PHYSICS — RE-AUDIT (POST-EXPANSION)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/audit/PHYS-D32_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-25
+re_audit_date: "2026-11-25 · **Scope:** installments/PHYS-D32-Inst-01.md through PHYS-D32-Inst-16-EXPANSION.md (11 original + 5 expansion), plan/, 00_metadata.json, audit/PHYS-D32_AUDIT.md (ERRATA-01)."
+trigger: "ERR-4 word-count deficit (~33.4k vs 84k target); secondary items ERR-3 (equation catalog), ERR-6 (VERIFY bibliography), audit §E (Part 13 archive thinness), TOC mapping table."
+---
 # PHYS-D32 STELLAR PHYSICS — RE-AUDIT (POST-EXPANSION)
 
 **Re-audit date:** 2026-11-25 · **Scope:** installments/PHYS-D32-Inst-01.md through PHYS-D32-Inst-16-EXPANSION.md (11 original + 5 expansion), plan/, 00_metadata.json, audit/PHYS-D32_AUDIT.md (ERRATA-01).

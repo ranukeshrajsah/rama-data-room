@@ -9,6 +9,8 @@ geographic_scope: global — agricultural, disturbed, and natural ecosystems wor
 confidence: high
 last_reviewed: 2026-11-30
 sources: Holm et al. 1977; Weed Science Society of America; Global Invasive Species Database; CABI Invasive Species Compendium
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_weeds_catalogue.md
+document_type: document
 ---
 
 # Major Weeds Catalogue

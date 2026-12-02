@@ -1,3 +1,25 @@
+---
+title: "PHYSICS DOMAIN 36 — PLASMA PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D36-plasma-physics/installments/PHYS-D36-Inst-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D36
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 36
+domain_title: Plasma Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "6,993 (this installment; measured via `wc -w`)"
+completion_status: "IN PROGRESS — Installment 1 of 10 (see SESSION CONTINUITY RECORD)"
+academic_level: "Graduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Vector calculus; Maxwell's equations (D11); basic kinetic theory (D07); ODE/PDE literacy"
+primary_subjects: "Ionized-gas collective behavior, kinetic theory, MHD, plasma waves, confinement, space plasmas"
+related_domains: "PHYS-D03 (math), D07 (stat mech), D08 (fluids), D09 (continuum), D11 (EM), D16 (SR),"
+---
 # PHYSICS DOMAIN 36 — PLASMA PHYSICS
 
 ```

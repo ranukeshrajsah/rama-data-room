@@ -13,6 +13,10 @@ sources: ["Pantos & May, 'HTTP Live Streaming' (2011)", "DASH-IF specifications"
 evidence_class: widely_accepted_practice
 related: [dm-001, dm-002, dm-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-004_media_streaming.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Media Streaming: Protocols, Architectures, and Delivery

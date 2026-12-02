@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [disease outbreaks, epidemics, pandemics, cholera, plague, smallpox, influenza, polio, HIV/AIDS, COVID-19, Legionnaires disease, anthrax letters, SARS, MERS, Ebola, case studies, epidemiology]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/28_CASE_STUDIES_RESEARCH_ARCHIVES/65_DISEASE_OUTBREAK_CASE_STUDIES/CH133_disease_outbreak_case_studies_archive.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Disease and Outbreak Case Studies Archive: Historical Epidemics, Pandemics, and Investigative Milestones

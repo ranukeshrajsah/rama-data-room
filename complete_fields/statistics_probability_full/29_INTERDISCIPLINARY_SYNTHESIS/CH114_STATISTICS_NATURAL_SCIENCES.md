@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [statistical mechanics, quantum probability, chemistry, biology, genetics, medicine, epidemiology, ecology, evolution, climate, astronomy, engineering, reliability]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/29_INTERDISCIPLINARY_SYNTHESIS/CH114_STATISTICS_NATURAL_SCIENCES.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistics and the Natural Sciences — Physics, Chemistry, Biology, Medicine, Ecology, Earth, Astronomy, and Engineering
 

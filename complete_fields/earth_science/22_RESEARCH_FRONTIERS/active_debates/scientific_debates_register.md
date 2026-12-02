@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 scope: Register of 47 active or historically instructive scientific debates in Earth sciences. Each entry gives the question, competing positions, key evidence, representative literature, current consensus status, significance, and what would resolve it.
 convention: Entries are condensed; citations are landmark works, not exhaustive. Consensus reflects community view circa 2025-2026 and is approximate.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/22_RESEARCH_FRONTIERS/active_debates/scientific_debates_register.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Scientific Debates Register in Earth Sciences

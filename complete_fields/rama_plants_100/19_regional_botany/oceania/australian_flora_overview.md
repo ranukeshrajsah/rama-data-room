@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/australian_flora_overview.md
 ---
 
 **Australian flora** covers mainland Australia and its territories — ~20,000–25,000 vascular plant species (estimates vary), ~85–90% endemic at genus level — making it one of the world's most distinctive floras. The flora is characterized by Gondwanan heritage, adaptations to nutrient-poor soils and fire, and extreme drought tolerance.

@@ -1,3 +1,10 @@
+---
+title: PHYS-D48-dark-sector
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D48-dark-sector/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D48-dark-sector
 
 PHYS-D48-dark-sector — part of the Rama platform.

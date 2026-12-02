@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-055
 keywords: [personality-traits, big-five, trait-theory, five-factor-model, personality-assessment, individual-differences, personality-psychology]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/16_PERSONALITY_INDIVIDUAL_DIFFERENCES/CH055_TRAIT_THEORIES_BIG_FIVE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Trait Theories and the Big Five

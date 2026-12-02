@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invasive_invertebrates.md
 ---
 
 Invasive invertebrates—species transported by humans to new regions where they establish, spread, and cause harm—are among the most significant drivers of biodiversity loss and ecosystem change. Understanding invasion biology requires examining introduction pathways, invasion success, ecological impacts, and management strategies.

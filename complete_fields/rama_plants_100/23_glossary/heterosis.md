@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/heterosis.md
 ---
 
 **Heterosis** (hybrid vigor) is the increased fitness, size, or yield of F1 hybrids compared to their parents — it results from the combination of two distinct genomes. Heterosis is the basis of hybrid seed production in agriculture — F1 hybrids often outperform both parents.

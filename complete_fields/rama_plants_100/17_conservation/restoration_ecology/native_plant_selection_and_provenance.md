@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/restoration_ecology/native_plant_selection_and_provenance.md
 ---
 
 Selecting the right native plants — and the right genetic material — is critical for restoration success. **Provenance** (the geographic origin of seed or plants) affects adaptation, survival, and long-term viability. Using locally adapted material increases establishment success and reduces the risk of introducing maladapted genotypes.

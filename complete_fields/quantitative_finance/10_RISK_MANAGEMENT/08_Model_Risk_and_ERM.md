@@ -1,3 +1,10 @@
+---
+title: "08 — Model Risk Management and Enterprise Risk Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/08_Model_Risk_and_ERM.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08 — Model Risk Management and Enterprise Risk Management
 
 ## 08.1 Model Risk: Definition and Scope

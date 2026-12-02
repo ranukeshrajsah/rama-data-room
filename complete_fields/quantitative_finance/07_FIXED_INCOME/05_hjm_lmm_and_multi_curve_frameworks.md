@@ -1,3 +1,10 @@
+---
+title: "05. Heath–Jarrow–Morton, LIBOR/SOFR Market Models, and Multi-Curve Interest-Rate Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/05_hjm_lmm_and_multi_curve_frameworks.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05. Heath–Jarrow–Morton, LIBOR/SOFR Market Models, and Multi-Curve Interest-Rate Models
 
 ## 5.1 Introduction

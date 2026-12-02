@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Begon, Townsend & Harper 2006; Chapin et al. 2000; Power et al. 1996
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/ecosystem_ecology/ecosystem_functions.md
+document_type: document
 ---
 
 Ecosystem function refers to the processes by which communities of organisms mediate energy flow and nutrient cycling, maintain soil formation, regulate climate, and support the services on which human societies depend. Animals contribute to ecosystem function through their feeding, movement, engineering activities, and symbiotic relationships. This document surveys the major functional roles animals play and the evidence linking animal diversity to ecosystem processes.

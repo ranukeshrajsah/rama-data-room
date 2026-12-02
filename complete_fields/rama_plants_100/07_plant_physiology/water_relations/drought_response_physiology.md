@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/water_relations/drought_response_physiology.md
 ---
 
 **Drought response physiology** is the suite of coordinated morphological, physiological, and molecular adjustments by which plants sense soil water deficit, limit water loss, maintain tissue hydration, and survive or complete their life cycle under water-limiting conditions. Responses operate on timescales from seconds (stomatal closure) to days (osmotic adjustment, root growth) to generations (drought-adapted ecotypes and crop cultivars), and they differ fundamentally between **drought avoidance** strategies (maintaining high water status by escaping or minimizing exposure) and **drought tolerance** strategies (enduring low water status without lethal damage).

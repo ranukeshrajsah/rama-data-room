@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-1
 keywords: [microbiology, microorganisms, bacteria, archaea, fungi, protists, viruses, history of microbiology, microbial ecology, classification]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/001_introduction_to_microbiology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Introduction to Microbiology

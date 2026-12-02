@@ -1,3 +1,11 @@
+---
+title: 10 kahneman and tversky 1979 prospect theory
+corpus_id: main
+corpus_path: main/03_research_papers/10_kahneman_and_tversky_1979_prospect_theory.md
+document_type: document
+last_reviewed: 2026-11-30
+prospect_theory: AN ANALYSIS OF DECISION UNDER RISK
+---
 ================================================================================
 PROSPECT THEORY: AN ANALYSIS OF DECISION UNDER RISK
 A Research Treatment of Kahneman and Tversky's Landmark Theory of

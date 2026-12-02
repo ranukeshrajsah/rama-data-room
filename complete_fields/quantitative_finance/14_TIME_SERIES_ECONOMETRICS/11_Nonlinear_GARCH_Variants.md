@@ -1,3 +1,10 @@
+---
+title: "11. Nonlinear Volatility Models: GARCH Variants"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/11_Nonlinear_GARCH_Variants.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11. Nonlinear Volatility Models: GARCH Variants
 
 ## 11.1 The GARCH Family Overview

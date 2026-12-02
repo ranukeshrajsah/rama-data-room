@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/bird_window_collisions_and_anthropogenic_mortality.md
 ---
 
 Bird window collisions—collisions between birds and glass surfaces—are among the most significant and preventable causes of bird mortality in human-dominated landscapes. An estimated hundreds of millions of birds die each year in the United States alone from window collisions. This document describes bird window collisions, their causes, and the solutions that can reduce them.

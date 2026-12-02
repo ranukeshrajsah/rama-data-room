@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, excretory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/kinorhyncha.md
 ---
 
 Kinorhynchs (mud dragons) are microscopic, segmented, pseudocoelomate animals, typically 0.1–1 mm long, that live in marine sediments. They are among the most abundant meiofauna in coastal and deep-sea sediments and are important members of the benthic food web.

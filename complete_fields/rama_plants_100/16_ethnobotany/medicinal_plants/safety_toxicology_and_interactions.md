@@ -12,6 +12,7 @@ authority_note: safety review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/medicinal_plants/safety_toxicology_and_interactions.md
 ---
 
 Medicinal plants are not inherently safe. Many contain toxic compounds, interact with conventional medications, and vary in potency and purity. This document describes the safety considerations, toxicological risks, and drug interaction mechanisms for medicinal plants.

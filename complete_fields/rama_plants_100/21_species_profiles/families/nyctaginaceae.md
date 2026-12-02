@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/nyctaginaceae.md
 ---
 
 **Nyctaginaceae** (the four-o'clock family) is a family of roughly **300–350 species** in ~30–35 genera (POWO estimates; counts vary). Members are predominantly **herbs, shrubs, or small trees**, characterized by **opposite leaves** (often with unequal bases), **actinomorphic flowers** with **5 sepals and 0 petals** (petaloid sepals), **inferior ovaries**, and **achenes** often enclosed in a **persistent perianth** (the "flower" is actually the calyx). The family includes *Mirabilis jalapa* (four-o'clock) and *Bougainvillea*.

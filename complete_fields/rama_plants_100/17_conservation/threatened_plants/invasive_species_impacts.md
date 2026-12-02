@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/invasive_species_impacts.md
 ---
 
 **Invasive alien species** — non-native plants and animals that establish, spread, and cause ecological or economic harm — are among the leading threats to plant biodiversity, particularly on islands and in disturbed habitats. Invasives operate through competition, predation, disease, habitat modification, and hybridization, and their impacts often compound other threats.

@@ -1,3 +1,10 @@
+---
+title: "34 — Portfolio Optimization Under Constraints"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/26_Constrained_Optimization.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 34 — Portfolio Optimization Under Constraints
 
 ## 34.1 Constrained Portfolio Optimization

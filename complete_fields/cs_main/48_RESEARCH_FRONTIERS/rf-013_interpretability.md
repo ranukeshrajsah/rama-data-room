@@ -13,6 +13,10 @@ sources: ["Olah et al., 'Zoom In: An Introduction to Circuits' (2020)", "Cunning
 evidence_class: empirically_measured
 related: [rf-009, rf-017]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-013_interpretability.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interpretability and Mechanistic Understanding of Neural Networks

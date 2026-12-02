@@ -1,3 +1,12 @@
+---
+title: "PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words (per DOMAIN_INDEX D34 allocation; mandated window 75,000–90,000) | **Installments planned:** 9 | **Research cutoff:** 2026-11-24"
+status: "Stage-2 outline; awaits generation."
+---
 # PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words (per DOMAIN_INDEX D34 allocation; mandated window 75,000–90,000) | **Installments planned:** 9 | **Research cutoff:** 2026-11-24

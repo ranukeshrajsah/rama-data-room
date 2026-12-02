@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Van Dover 2000; Tunnicliffe et al. 2003; Childress & Fisher 1992; Lutz et al. 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/deep_sea_vents_and_chemosynthetic_ecosystems.md
+document_type: document
 ---
 
 Hydrothermal vents and cold seeps are deep-ocean oases of life powered not by sunlight but by chemosynthesis — the oxidation of reduced chemicals by microbes. These ecosystems support unique communities of animals found nowhere else on Earth, independent of the sunlit surface. This document covers the ecology of chemosynthetic ecosystems, their discovery, their communities, and their significance.

@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Pleistocene, approximately 2.6 million to 11,700 years ago
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/cenozoic/pleistocene_megafauna_and_human_impacts.md
 ---
 
 Pleistocene megafauna were large-bodied animals that evolved during the Pleistocene Epoch and went extinct at the end of the last glacial period. They included mammoths, mastodons, sabertooth cats, giant ground sloths, woolly rhinoceroses and many other large herbivores and carnivores. Their extinction is one of the most debated topics in paleontology and conservation because it may have been caused by climate change, human hunting or a combination of both.

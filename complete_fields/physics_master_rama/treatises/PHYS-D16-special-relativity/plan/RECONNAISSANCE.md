@@ -1,3 +1,14 @@
+---
+title: "PHYS-D16 SPECIAL RELATIVITY — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D16-special-relativity/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D16-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (8–10 installments)"
+department: "IV — Modern Physics and Relativity"
+---
 # PHYS-D16 SPECIAL RELATIVITY — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D16-RECON

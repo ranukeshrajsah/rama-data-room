@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-04", "st-12-12", "st-12-01", "se-11-15"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/11_performance_load_stress_reliability.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Performance, Load, Stress, and Reliability Testing

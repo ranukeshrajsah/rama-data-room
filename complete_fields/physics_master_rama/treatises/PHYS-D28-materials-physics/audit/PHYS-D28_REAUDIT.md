@@ -1,3 +1,12 @@
+---
+title: "PHYS-D28 MATERIALS PHYSICS — RE-AUDIT (POST-ERRATA)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D28-materials-physics/audit/PHYS-D28_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (re-audit of errata application) · **Scope:** `installments/PHYS-D28-ERRATA-01.md` (ERR-01…ERR-18), spot-checks of the affected sections in `PHYS-D28-Inst-01/02/03/04/05/06/07/08.md`, `00_metadata.json`, prior `audit/PHYS-D28_AUDIT.md`."
+method: "each errata entry's quoted \"original claim\" was verified verbatim against the installment prose; each correction's physics/arithmetic was independently re-derived; metadata fields carrying corrections (LiCoO₂ capacity, TBC flux, λ attribution flag) were checked; word counts re-run with `wc -w`."
+---
 # PHYS-D28 MATERIALS PHYSICS — RE-AUDIT (POST-ERRATA)
 
 **Re-audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (re-audit of errata application) · **Scope:** `installments/PHYS-D28-ERRATA-01.md` (ERR-01…ERR-18), spot-checks of the affected sections in `PHYS-D28-Inst-01/02/03/04/05/06/07/08.md`, `00_metadata.json`, prior `audit/PHYS-D28_AUDIT.md`.

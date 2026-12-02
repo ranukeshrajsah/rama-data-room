@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [horizontal gene transfer, endosymbiosis, mitochondrial origin, chloroplast origin, viral evolution, speciation, coevolution, microbial diversity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/02_MICROBIAL_DIVERSITY_TAXONOMY/CH014_horizontal_gene_transfer_endosymbiosis_and_evolution.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Horizontal Gene Transfer, Endosymbiosis, and the Evolution of Microbial Diversity

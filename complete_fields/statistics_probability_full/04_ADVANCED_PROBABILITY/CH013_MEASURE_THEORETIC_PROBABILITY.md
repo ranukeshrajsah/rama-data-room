@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [sigma-algebra, measurable space, Lebesgue integral, Radon-Nikodym theorem, Fubini theorem, change of measure, conditional expectation, disintegration]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/04_ADVANCED_PROBABILITY/CH013_MEASURE_THEORETIC_PROBABILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Measure-Theoretic Probability
 

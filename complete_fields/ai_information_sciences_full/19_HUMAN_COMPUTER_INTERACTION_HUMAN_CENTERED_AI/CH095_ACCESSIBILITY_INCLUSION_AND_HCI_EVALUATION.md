@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [accessibility, inclusive design, assistive technology, universal design, disability-centered design, HCI evaluation, usability testing, trust measurement, digital divide, low-resource]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/19_HUMAN_COMPUTER_INTERACTION_HUMAN_CENTERED_AI/CH095_ACCESSIBILITY_INCLUSION_AND_HCI_EVALUATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Accessibility, Inclusion, and Evaluation of Human-AI Interaction

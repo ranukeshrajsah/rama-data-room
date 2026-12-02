@@ -1,3 +1,10 @@
+---
+title: PHYS-D26-condensed-matter
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D26-condensed-matter/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D26-condensed-matter
 
 PHYS-D26-condensed-matter — part of the Rama platform.

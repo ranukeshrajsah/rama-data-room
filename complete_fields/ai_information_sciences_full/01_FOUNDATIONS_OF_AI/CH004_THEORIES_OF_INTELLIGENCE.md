@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [theories of intelligence, symbolic AI, connectionism, predictive processing, embodied cognition, distributed intelligence, evolutionary computation, computational theory of mind]
 evidence_labels: [ESTABLISHED, CONTESTED, HYPOTHESIS, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/01_FOUNDATIONS_OF_AI/CH004_THEORIES_OF_INTELLIGENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Theories of Intelligence

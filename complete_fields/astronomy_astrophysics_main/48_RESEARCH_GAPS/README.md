@@ -1,3 +1,10 @@
+---
+title: "48_RESEARCH_GAPS — Research Gaps Register"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/48_RESEARCH_GAPS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 48_RESEARCH_GAPS — Research Gaps Register
 
 Purpose: single register of (a) major unsolved problems in astronomy and

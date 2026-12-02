@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-150
 keywords: [disorders-of-consciousness, coma, neuroimaging, behavioral-assessment, neuroethics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH150_CONSCIOUSNESS_DISORDERS_ASSESSMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Disorders of Consciousness and Their Assessment

@@ -1,3 +1,10 @@
+---
+title: Epicurus
+corpus_id: figures
+corpus_path: figures/epicurus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         EPICURUS OF SAMOS
                     A Comprehensive Intellectual Biography

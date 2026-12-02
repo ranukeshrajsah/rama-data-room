@@ -1,3 +1,11 @@
+---
+title: Sports Industry
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/sports_industry.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the global sports industry — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Sports Industry
 
 **Purpose:** Sector reference for the global sports industry — structure, key firms, economic drivers, regulation, trends, and data sources.

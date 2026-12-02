@@ -1,3 +1,10 @@
+---
+title: 01. Bond Mathematics and Valuation Fundamentals
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/01_bond_mathematics_and_valuation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01. Bond Mathematics and Valuation Fundamentals
 
 ## 1.1 Introduction

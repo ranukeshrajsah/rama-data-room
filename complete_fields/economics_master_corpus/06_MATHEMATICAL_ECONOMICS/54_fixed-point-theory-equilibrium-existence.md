@@ -7,6 +7,10 @@ agent: dept6-math-econ
 date: 2026-11-24
 written: 2026-11-24
 language: en
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/06_MATHEMATICAL_ECONOMICS/54_fixed-point-theory-equilibrium-existence.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 54. Fixed-Point Theory and Equilibrium Existence in Economics

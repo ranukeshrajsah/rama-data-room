@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-175
 keywords: [psychology-profession, training, licensure, career-paths, clinical-psychology, counseling-psychology, school-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/02_FOUNDATIONS_AND_GENERAL/CH175_PSYCHOLOGY_PROFESSION_TRAINING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Psychology as a Profession and Training

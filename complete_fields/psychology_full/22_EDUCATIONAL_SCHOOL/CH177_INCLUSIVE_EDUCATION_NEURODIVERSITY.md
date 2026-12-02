@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-177
 keywords: [inclusive-education, neurodiversity, special-education, universal-design, accommodations]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH177_INCLUSIVE_EDUCATION_NEURODIVERSITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Inclusive Education and Neurodiversity

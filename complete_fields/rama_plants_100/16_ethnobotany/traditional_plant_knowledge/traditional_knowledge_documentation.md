@@ -12,6 +12,7 @@ authority_note: methods review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/traditional_plant_knowledge/traditional_knowledge_documentation.md
 ---
 
 **Ethnobotanical documentation** is the systematic recording of how people use, name, classify, and relate to plants. Documented knowledge feeds databases, conservation assessments, drug-discovery pipelines, and cultural archives. However, documentation is never neutral: it involves choices about who consents, what is recorded, who controls the resulting knowledge, and how it may be used.

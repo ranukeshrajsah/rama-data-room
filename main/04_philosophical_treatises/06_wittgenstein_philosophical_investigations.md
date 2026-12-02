@@ -1,3 +1,11 @@
+---
+title: 06 wittgenstein philosophical investigations
+corpus_id: main
+corpus_path: main/04_philosophical_treatises/06_wittgenstein_philosophical_investigations.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE WORK AND ITS CONTEXT
+---
 ================================================================================
 WITTGENSTEIN'S PHILOSOPHICAL INVESTIGATIONS
 A Research Treatment of the Work's Content, Context, and Significance

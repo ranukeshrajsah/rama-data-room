@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/flowering/vernalization.md
 ---
 
 **Vernalization** is the acquisition of competence to flower after exposure to a prolonged period of cold (typically 0–7 °C for weeks to months). It is a form of epigenetic memory: the plant "remembers" winter even after warm spring temperatures return, and this memory is stable through cell division and, in some cases, through meiosis into the next generation. Vernalization prevents premature flowering in autumn, ensuring reproduction occurs after the last frost and during favorable growing conditions — a key adaptation of temperate-zone biennials, winter annuals, and perennials.

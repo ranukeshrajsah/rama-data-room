@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Land & Nilsson 2012; Cronin et al. 2014; Warrant & Nilsson 2006; Marshall & Vorobyev 2005
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/vision.md
+document_type: document
 ---
 
 Vision is the sense by which animals detect and interpret light. It has evolved independently multiple times and ranges from simple light detection (photoreception) to complex image formation. This document covers the diversity of visual systems, their anatomical and physiological basis, and the ecological functions they serve.

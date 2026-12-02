@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/root_and_tuber_crops/potato.md
 ---
 
 **Potato** (*Solanum tuberosum* L.) is one of the world's most important food crops, produced on about 19 million hectares annually and providing a staple food for hundreds of millions of people. It is a tuber-bearing member of the family Solanaceae.

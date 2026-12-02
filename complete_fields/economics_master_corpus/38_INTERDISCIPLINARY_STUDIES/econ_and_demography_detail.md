@@ -1,3 +1,11 @@
+---
+title: "Economics × Demography (Methods) — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_demography_detail.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Demographic techniques — stable population theory, life tables, cohort-component projection, Lexis diagrams, transition models — and where rigorous demographic machinery meets economic questions. Companion to `econ_and_demography.md` (substantive issues); this file covers method."
+---
 # Economics × Demography (Methods) — Method Transfer Notes
 
 **Scope:** Demographic techniques — stable population theory, life tables, cohort-component projection, Lexis diagrams, transition models — and where rigorous demographic machinery meets economic questions. Companion to `econ_and_demography.md` (substantive issues); this file covers method.

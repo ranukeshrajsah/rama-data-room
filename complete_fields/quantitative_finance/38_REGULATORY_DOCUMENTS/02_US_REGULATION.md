@@ -1,3 +1,12 @@
+---
+title: "Regulatory Documents — US Regulation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/02_US_REGULATION.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Dodd-Frank, Volcker Rule, Reg NMS, Reg SHO, SR 11-7, CCAR, and related US securities/derivatives regulation."
+---
 # Regulatory Documents — US Regulation
 
 **Status:** Deep

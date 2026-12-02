@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 04 — DIMENSIONAL ANALYSIS AND PHYSICAL MEASUREMENT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D04-dimensional-analysis-measurement/installments/PHYS-D04-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D04
+department: "I — Foundations of Physics"
+domain_number: 04
+domain_title: Dimensional Analysis and Physical Measurement
+version: 1.3
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "60,000"
+actual_word_count: "4,749 (wc -w); cumulative ~18,850 of 60,000 (~31%)"
+completion_status: "IN PROGRESS — Installment 4 of 8 planned"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Algebra, vectors, elementary calculus, linear algebra (vectors,"
+---
 # PHYSICS DOMAIN 04 — DIMENSIONAL ANALYSIS AND PHYSICAL MEASUREMENT
 
 ```

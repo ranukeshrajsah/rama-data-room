@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["RFC 768, User Datagram Protocol", "RFC 792, Internet Control Message Protocol", "RFC 4443, Internet Control Message Protocol for IPv6", "RFC 4884, Extended ICMP Structures", "Kurose & Ross, Computer Networking"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/08_udp_icmp.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # UDP, ICMP, and the Control Protocols

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/restoration_ecology/grassland_and_wetland_restoration.md
 ---
 
 **Grasslands** and **wetlands** are among the most threatened ecosystems globally, yet their restoration is often neglected compared to forests. Both support unique plant communities, provide critical ecosystem services, and require specialized restoration approaches.

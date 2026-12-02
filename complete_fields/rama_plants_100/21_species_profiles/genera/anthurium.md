@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/anthurium.md
 ---
 
 *Anthurium* Schott is a genus of flowering plants in the family Araceae, comprising roughly 1,000–1,500 species of epiphytic, lithophytic, and occasionally terrestrial aroids native to the Neotropics. The genus is best known for its showy, long-lasting "flowers" — actually modified leaves (spathes) surrounding a spadix — and its importance in the cut-flower trade.

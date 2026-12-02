@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/communication_social_reproductive/courtship_reproductive_and_parental_behaviour.md
 ---
 
 # Courtship, Reproductive, and Parental Behaviour in Animals

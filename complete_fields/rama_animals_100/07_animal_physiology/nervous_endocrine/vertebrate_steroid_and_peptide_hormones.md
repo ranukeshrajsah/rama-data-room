@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/vertebrate_steroid_and_peptide_hormones.md
 ---
 
 **Steroid and peptide hormones** are the two major classes of vertebrate hormones — steroids (lipid-soluble, intracellular receptors) and peptides/proteins (water-soluble, membrane receptors). This document covers their synthesis, structure, receptors, mechanisms of action, and physiological roles across vertebrate endocrine systems.

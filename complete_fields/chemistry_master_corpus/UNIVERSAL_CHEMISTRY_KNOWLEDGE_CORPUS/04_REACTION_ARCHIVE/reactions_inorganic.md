@@ -1,3 +1,10 @@
+---
+title: "Reaction Archive — Inorganic Reactions (Part A)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/04_REACTION_ARCHIVE/reactions_inorganic.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Reaction Archive — Inorganic Reactions (Part A)
 - Archive ID: RXN-INORG
 - Authoring agent: W

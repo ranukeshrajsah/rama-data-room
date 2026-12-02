@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Cambrian through Permian, approximately 541–252 million years ago
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/ancient_ecosystems/ancient_reefs_and_trilobite_ecosystems.md
 ---
 
 Paleozoic marine ecosystems were dominated by invertebrates such as trilobites, brachiopods, mollusks, echinoderms and early fishes. They included reefs, shallow seas, deep ocean and coastal environments. These ecosystems were shaped by climate, sea level, nutrients and extinction events. Understanding them helps explain how modern marine ecosystems evolved and how they may respond to environmental change.

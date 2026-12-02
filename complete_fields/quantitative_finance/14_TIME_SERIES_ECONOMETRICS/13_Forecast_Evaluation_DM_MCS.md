@@ -1,3 +1,10 @@
+---
+title: "13. Forecast Evaluation: Accuracy, Tests, and Model Selection"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/13_Forecast_Evaluation_DM_MCS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13. Forecast Evaluation: Accuracy, Tests, and Model Selection
 
 ## 13.1 Why Forecast Evaluation Matters

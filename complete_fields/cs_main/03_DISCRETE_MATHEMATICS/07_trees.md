@@ -14,6 +14,10 @@ abstract: "Tree structures: definitions, properties, rooted and ordered trees, b
 keywords: [trees, binary trees, rooted trees, tree traversal, AVL trees, red-black trees, heaps, spanning trees]
 sources: [Cormen "Introduction to Algorithms", Knuth "The Art of Computer Programming Vol. 1", Sedgewick "Algorithms"]
 related: [dm-graph-theory, dm-combinatorics-counting, dm-recurrence-relations]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/07_trees.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Trees: Structures, Properties, and Algorithms

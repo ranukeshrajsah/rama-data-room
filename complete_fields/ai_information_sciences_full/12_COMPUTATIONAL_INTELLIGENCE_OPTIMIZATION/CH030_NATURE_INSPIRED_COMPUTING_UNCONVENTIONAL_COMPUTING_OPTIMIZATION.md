@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div12-15
 keywords: [artificial immune systems, cellular automata, memetic algorithms, reservoir computing, neuromorphic computing, linear programming, nonlinear programming, integer programming, combinatorial optimization, Bayesian optimization, metaheuristics, hyperparameter optimization, AutoML]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/12_COMPUTATIONAL_INTELLIGENCE_OPTIMIZATION/CH030_NATURE_INSPIRED_COMPUTING_UNCONVENTIONAL_COMPUTING_OPTIMIZATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Nature-Inspired Computing, Unconventional Computing, and Optimization Methods

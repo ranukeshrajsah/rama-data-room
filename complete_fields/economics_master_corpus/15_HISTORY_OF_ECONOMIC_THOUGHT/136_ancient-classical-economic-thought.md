@@ -5,6 +5,10 @@ department: History of Economic Thought
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/15_HISTORY_OF_ECONOMIC_THOUGHT/136_ancient-classical-economic-thought.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ancient and Classical Economic Thought

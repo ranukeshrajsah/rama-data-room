@@ -1,3 +1,11 @@
+---
+title: 03_BACTERIOLOGY
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+part: BACTERIOLOGY
+---
 # 03_BACTERIOLOGY
 
 **Part:** BACTERIOLOGY

@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Allelopathy: Chemical Warfare Between Plants
+title: "Relationship Records — Allelopathy: Chemical Warfare Between Plants"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/allelopathy_walnut_eucalyptus.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: allelopathy_walnut_eucalyptus
-document_type: dataset
 evidence_type: comparative
 confidence: medium
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

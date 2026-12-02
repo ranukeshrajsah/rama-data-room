@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Ebbels 1979; Kahn 1989; FAO 2010
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_management/quarantine_and_phytosanitary_measures.md
 ---
 
 **Quarantine and phytosanitary measures** are regulatory measures designed to prevent the introduction and spread of plant pests and diseases across borders. They are essential for protecting agriculture and natural ecosystems from invasive pathogens.

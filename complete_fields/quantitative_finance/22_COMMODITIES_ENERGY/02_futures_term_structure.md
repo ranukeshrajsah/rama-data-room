@@ -1,3 +1,11 @@
+---
+title: "22.02 — Commodity Futures Term Structure: Contango, Backwardation, and Roll Yield"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/02_futures_term_structure.md
+document_type: document
+last_reviewed: 2026-11-30
+key_insight: "The term structure is not about expected spot prices —"
+---
 # 22.02 — Commodity Futures Term Structure: Contango, Backwardation, and Roll Yield
 
 ## 1. The Term Structure of Commodity Futures

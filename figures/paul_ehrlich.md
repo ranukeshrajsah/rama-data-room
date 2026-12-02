@@ -1,3 +1,10 @@
+---
+title: Paul ehrlich
+corpus_id: figures
+corpus_path: figures/paul_ehrlich.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             PAUL EHRLICH, 1854–1915 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

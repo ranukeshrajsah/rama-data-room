@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/selaginella.md
 ---
 
 *Selaginella* P.Beauv. is the spike moss genus of the family Selaginellaceae, containing roughly 700–800 species — one of the largest genera of lycophytes. Spike mosses range from tiny creeping moss-like plants to larger, fern-like species of humid forests and mountains.

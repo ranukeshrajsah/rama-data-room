@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/mammalian_diversity_by_order.md
 ---
 
 Mammals are divided into approximately 26–30 orders depending on the classification scheme used. This document reviews the major mammalian orders, their diversity, ecology, and evolutionary significance.

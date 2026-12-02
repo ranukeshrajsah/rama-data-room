@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-methb
 keywords: [serial transfer, chemostat, freeze archive, mutation accumulation, evolve-and-resequence, QTL mapping, model organism selection, experimental evolution protocols]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/experimental_evolution_protocols_and_model_systems.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Experimental Evolution Protocols and Model Systems

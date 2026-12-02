@@ -1,3 +1,10 @@
+---
+title: "21 — Liquidity-Adjusted Risk Measures and Market Impact Modeling"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/21_Liquidity_Adjusted_Risk_Measures.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21 — Liquidity-Adjusted Risk Measures and Market Impact Modeling
 
 ## 21.1 The Liquidity Adjustment Problem

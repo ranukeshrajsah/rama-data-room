@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; onion pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/onion_purple_blotch.md
 ---
 
 **Onion purple blotch** is a foliar disease of onion (*Allium cepa*) caused by the ascomycete fungus *Alternaria porri*. It is one of the most important foliar diseases of onion, causing significant yield losses and reducing bulb quality, particularly in humid conditions. The disease is characterized by purple to brown lesions on leaves and is particularly severe in regions with frequent rain or overhead irrigation during bulb development.

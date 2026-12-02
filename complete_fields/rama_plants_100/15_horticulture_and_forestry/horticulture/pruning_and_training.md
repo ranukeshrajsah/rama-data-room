@@ -10,6 +10,7 @@ geographic_scope: global — all managed plant systems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/pruning_and_training.md
 ---
 
 **Pruning** is the deliberate removal of plant parts — branches, buds, leaves, flowers, or roots — to modify plant growth, health, flowering, or fruiting. **Training** is the physical manipulation of plant form through tying, bending, and structural support to achieve a desired architecture. Together they are the primary tools of horticultural management for trees, shrubs, vines, and fruit crops.

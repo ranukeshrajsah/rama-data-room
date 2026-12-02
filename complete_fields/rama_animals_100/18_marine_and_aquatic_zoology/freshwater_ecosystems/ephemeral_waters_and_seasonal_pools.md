@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/ephemeral_waters_and_seasonal_pools.md
 ---
 
 Ephemeral waters—temporary pools, ponds, and wetlands that form after rain and dry out between storms—support some of the most specialized and interesting aquatic faunas on Earth. These systems are characterized by extreme environmental variability: rapid temperature and salinity changes, oxygen depletion, and unpredictable hydroperiods. Animals that inhabit them must be able to withstand drying, disperse quickly, or have life stages that survive in dry conditions. This document describes the ecology of ephemeral waters, their animal communities, and their importance.

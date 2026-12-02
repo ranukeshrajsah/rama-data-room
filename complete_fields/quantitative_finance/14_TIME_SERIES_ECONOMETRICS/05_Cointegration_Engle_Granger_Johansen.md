@@ -1,3 +1,12 @@
+---
+title: "05. Cointegration: Engle-Granger and Johansen"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/05_Cointegration_Engle_Granger_Johansen.md
+document_type: document
+last_reviewed: 2026-11-30
+step_1: "Regress $y_t$ on $x_t$ (both I(1)):"
+step_2: "Test $z_t$ for unit root using ADF (or EG-ADF with no constant, since $z_t$ should have zero mean under cointegration). If $z_t$ is I(0), the series are cointegrated with cointegrating vector $(1, -\\beta)$."
+---
 # 05. Cointegration: Engle-Granger and Johansen
 
 ## 5.1 Spurious Regression and Cointegration

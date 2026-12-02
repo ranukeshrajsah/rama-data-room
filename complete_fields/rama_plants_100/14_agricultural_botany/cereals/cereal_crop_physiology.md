@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/cereal_crop_physiology.md
 ---
 
 **Cereal crop physiology** is the study of the physiological processes that determine growth, development, and yield in grasses of the family Poaceae. Cereals share many physiological characteristics because they are all grasses with similar growth habits and reproductive structures.

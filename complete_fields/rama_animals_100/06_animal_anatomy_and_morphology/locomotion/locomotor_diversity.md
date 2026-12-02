@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/locomotion/locomotor_diversity.md
 ---
 
 **Locomotion** — self-propelled movement — is the defining behavior of most animals and the primary selective pressure shaping body plans, appendages, and physiology. Animals have evolved an extraordinary diversity of locomotor modes — swimming, walking, running, jumping, flying, burrowing, climbing, gliding — each requiring specific anatomical and physiological adaptations. This document covers the major locomotor modes, their mechanical principles, and the anatomical correlates that enable them.

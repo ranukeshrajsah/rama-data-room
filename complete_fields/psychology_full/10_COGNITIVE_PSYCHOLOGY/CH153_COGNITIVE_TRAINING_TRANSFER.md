@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-153
 keywords: [cognitive-training, transfer, working-memory, plasticity, far-transfer]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/10_COGNITIVE_PSYCHOLOGY/CH153_COGNITIVE_TRAINING_TRANSFER.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cognitive Training, Plasticity, and Transfer of Learning

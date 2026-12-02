@@ -1,4 +1,4 @@
-```yaml
+---
 id: REG-ALPINE-HIMALAYAN-001
 title: "Comparative Tectonics of the Alpine and Himalayan–Tibetan Orogens"
 department: "18_REGIONAL_EARTH_SCIENCE / provinces"
@@ -7,7 +7,11 @@ authoring_agent: AG-W3T
 date: 2026-11-24
 status: first_pass
 evidence_notes: "Numbers reflect published values; where studies differ ranges are given. No fabricated citations."
-```
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/provinces/alpine_himalayan_comparison.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 
 # Comparative Tectonics of the Alpine and Himalayan–Tibetan Orogens
 

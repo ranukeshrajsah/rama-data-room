@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [planet formation, core accretion, gravitational instability, migration, disk-planet interaction, hot Jupiters, pebble accretion]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/exoplanet_formation_and_migration.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Exoplanet Formation and Migration — From Protoplanetary Disks to Mature Planetary Systems

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div13-15
 keywords: [data acquisition, data collection, surveys, sensors, web scraping, APIs, streaming data, ETL, data integration, sampling, crowdsourcing, synthetic data]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/13_DATA_SCIENCE_KNOWLEDGE_DISCOVERY/CH062_DATA_ACQUISITION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Data Acquisition and Collection

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-192
 keywords: [brain-stimulation, neurofeedback, cognitive-enhancement, tms, ethics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH192_BRAIN_STIMULATION_COGNITIVE_ENHANCEMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Brain Stimulation, Neurofeedback, and Cognitive Enhancement

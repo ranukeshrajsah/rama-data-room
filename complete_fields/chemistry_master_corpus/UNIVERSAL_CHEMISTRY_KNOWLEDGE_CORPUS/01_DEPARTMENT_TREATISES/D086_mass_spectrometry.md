@@ -1,3 +1,10 @@
+---
+title: "D086 — Mass Spectrometry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D086_mass_spectrometry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D086 — Mass Spectrometry
 - Domain ID: D086
 - Department: XVIII — Analytical, Instrumental and Research Technologies

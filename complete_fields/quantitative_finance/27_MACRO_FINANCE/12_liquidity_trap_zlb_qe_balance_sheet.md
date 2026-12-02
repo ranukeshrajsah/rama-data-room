@@ -1,3 +1,12 @@
+---
+title: "12 — Liquidity Traps, the Zero Lower Bound, Quantitative Easing, and Central Bank Balance Sheets"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/12_liquidity_trap_zlb_qe_balance_sheet.md
+document_type: document
+last_reviewed: 2026-11-30
+japan_1990s: "after the 1990 asset bubble burst, the BoJ cut rates to ~0.5% by 1995 but could not cut further. Deflation persisted for a decade; the economy stagnated. The BoJ's QE (2001) was the first modern experiment."
+us_2008_15: "the Fed cut rates to 0–0.25% in December 2008 and held them there until December 2015 — seven years at the ZLB. The eurozone and UK also hit zero."
+---
 # 12 — Liquidity Traps, the Zero Lower Bound, Quantitative Easing, and Central Bank Balance Sheets
 
 ## 12.1 The Zero Lower Bound (ZLB) and Liquidity Traps

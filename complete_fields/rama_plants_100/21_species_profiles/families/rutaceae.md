@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/rutaceae.md
 ---
 
 **Rutaceae** (the citrus family) is a large pantropical family with roughly **2,000–2,200 species** in ~150–170 genera (POWO estimates). Members are predominantly trees, shrubs, and some herbs characterized by **aromatic leaves and bark** (containing oil glands), **5-merous flowers** with free or fused petals, **superior ovaries**, and often **hesperidia** (citrus fruits) or **capsules**. The family includes many important fruit crops, spices, and medicinal plants.

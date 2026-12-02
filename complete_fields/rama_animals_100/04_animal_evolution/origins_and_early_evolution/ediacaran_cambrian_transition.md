@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/origins_and_early_evolution/ediacaran_cambrian_transition.md
 ---
 
 The Ediacaran-Cambrian transition (ca. 635–485 million years ago) is one of the most important intervals in the history of life. It spans the appearance of the first animals, the diversification of animal life, and the origin of most major animal phyla. This period saw the transition from a world dominated by microbes to a world teeming with complex multicellular organisms, and it set the stage for all subsequent animal evolution. This document reviews the Ediacaran biota, the Cambrian explosion, and the evolutionary processes that shaped early animal diversity.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p27
 keywords: [case studies, Fisher iris, Student t-test, Framingham Heart Study, NHANES, John Snow cholera, control charts, randomization, survival analysis, causal inference, real-world statistics]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/27_PROBLEMS_EXPERIMENTS_CASES/CH107_REAL_WORLD_CASE_STUDY_ARCHIVE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Real-World Case-Study Archive — Documented Studies Across Medicine, Economics, Climate, Engineering, Education, Social Science, Government and Computing

@@ -1,3 +1,10 @@
+---
+title: Bahai ullah
+corpus_id: figures
+corpus_path: figures/bahai_ullah.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         BAHÁ'U'LLÁH
                     A Comprehensive Religious Biography

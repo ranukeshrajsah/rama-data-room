@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [phototrophy, photosynthesis, anoxygenic photosynthesis, oxygenic photosynthesis, reaction center, bacteriorhodopsin, proteorhodopsin, photophosphorylation, cyclic electron flow, chemolithotrophy, nitrification, sulfur oxidation, iron oxidation, hydrogen oxidation, manganese oxidation, arsenic oxidation]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/10_MICROBIAL_METABOLISM/CH051_PHOTOTROPHY_AND_CHEMOLITHOTROPHY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Phototrophy and Chemolithotrophy — Light Harvesting, Anoxygenic Photosynthesis, and Inorganic Energy Metabolism

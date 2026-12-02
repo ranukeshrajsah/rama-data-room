@@ -1,3 +1,21 @@
+---
+title: "PHYSICS DOMAIN 25 — FOUNDATIONS OF QUANTUM THEORY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D25-foundations-quantum/installments/PHYS-D25-Inst-08.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D25
+department: "V — Quantum and Fundamental Physics"
+domain_number: 25
+domain_title: Foundations of Quantum Theory
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+target_words_this_installment: "7,500"
+actual_word_count: "7,512 (this installment; verified via wc -w"
+---
 # PHYSICS DOMAIN 25 — FOUNDATIONS OF QUANTUM THEORY
 
 ```

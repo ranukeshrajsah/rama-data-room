@@ -5,6 +5,10 @@ department: Specialized Economic Applications
 status: DRAFT COMPLETE
 agent: econ-corpus-agent-a
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/23_SPECIALIZED_ECONOMICS/220_cultural-creative-industries-economics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Cultural and Creative Industries Economics

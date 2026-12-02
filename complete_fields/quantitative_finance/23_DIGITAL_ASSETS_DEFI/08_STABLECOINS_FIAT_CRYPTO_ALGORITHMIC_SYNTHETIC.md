@@ -1,3 +1,10 @@
+---
+title: "23.8 Stablecoins: Design, Mechanics, and Failure Modes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/08_STABLECOINS_FIAT_CRYPTO_ALGORITHMIC_SYNTHETIC.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.8 Stablecoins: Design, Mechanics, and Failure Modes
 
 ## 1. Introduction and Notation

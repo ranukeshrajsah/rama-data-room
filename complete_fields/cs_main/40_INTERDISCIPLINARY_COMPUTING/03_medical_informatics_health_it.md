@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["idc-001", "idc-002", "idc-009"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/40_INTERDISCIPLINARY_COMPUTING/03_medical_informatics_health_it.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Medical Informatics and Health Information Technology

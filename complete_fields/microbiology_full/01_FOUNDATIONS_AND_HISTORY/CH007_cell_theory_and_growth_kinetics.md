@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [cell theory, prokaryotic cell, eukaryotic cell, microbial cell, binary fission, growth curve, generation time, chemostat, microbial growth kinetics]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/CH007_cell_theory_and_growth_kinetics.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cell Theory, Microbial Cell Organisation, and Growth Kinetics

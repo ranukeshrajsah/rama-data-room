@@ -1,3 +1,10 @@
+---
+title: "Teresa of Ávila"
+corpus_id: figures
+corpus_path: figures/teresa_of_avila.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Teresa of Ávila
 
 ## Early Life and Conversion

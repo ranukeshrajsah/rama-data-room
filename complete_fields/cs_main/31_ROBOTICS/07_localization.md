@@ -14,6 +14,10 @@ sources: [Thrun Probabilistic Robotics, Cadena et al. 2016 SLAM survey, Barfoot 
 evidence_class: widely_accepted_practice
 related: [rob-05, rob-08, rob-09]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/07_localization.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Robot Localization and Mapping

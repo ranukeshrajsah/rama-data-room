@@ -1,3 +1,10 @@
+---
+title: "06_CELESTIAL_MECHANICS — Department Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/06_CELESTIAL_MECHANICS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 06_CELESTIAL_MECHANICS — Department Index
 
 Celestial mechanics: orbital dynamics, perturbation theory, resonances,

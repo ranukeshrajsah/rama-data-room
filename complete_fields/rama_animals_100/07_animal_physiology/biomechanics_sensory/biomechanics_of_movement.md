@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/biomechanics_of_movement.md
 ---
 
 **Biomechanics** is the application of physics and engineering principles to biological movement — the study of how muscles, skeletons, and nervous systems produce and control motion. Animal movement is a masterpiece of mechanical engineering: muscles generate force, skeletons transmit it, joints permit motion, and the nervous system coordinates everything. This document covers the mechanical principles of animal movement, muscle mechanics, skeletal leverage, and the energetic costs of locomotion.

@@ -13,6 +13,10 @@ sources: ["Schmidhuber, 'Gödel machines' (2003)", "Ord, 'The Precipice' (2020)"
 evidence_class: speculative
 related: [rf-014, rf-019, rf-021]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-020_self_improving_systems.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Self-Improving AI and Recursive Self-Improvement

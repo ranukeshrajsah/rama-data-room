@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_architecture/nucleus_and_gene_expression.md
 ---
 
 The **nucleus** is the membrane-bound organelle that houses the genome and controls gene expression — the central command center of the animal cell. This document covers nuclear structure, nuclear envelope and pore complexes, chromatin organization, transcription, RNA processing, nuclear export, and how these mechanisms generate the cell-type diversity described in `animal_cell_diversity_overview.md`.

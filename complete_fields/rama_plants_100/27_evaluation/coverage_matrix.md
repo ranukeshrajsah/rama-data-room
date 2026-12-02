@@ -11,6 +11,7 @@ evidence_type: model
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/27_evaluation/coverage_matrix.md
 ---
 
 This matrix tracks coverage of the Rama Plants corpus against the priority topics defined in the corpus charter. Status values:

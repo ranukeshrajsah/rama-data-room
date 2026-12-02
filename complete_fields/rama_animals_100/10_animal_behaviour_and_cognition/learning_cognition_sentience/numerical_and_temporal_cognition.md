@@ -15,6 +15,7 @@ last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/10_animal_behaviour_and_cognition/learning_cognition_sentience/numerical_and_temporal_cognition.md
 ---
 
 # Numerical Cognition and Temporal Perception in Animals

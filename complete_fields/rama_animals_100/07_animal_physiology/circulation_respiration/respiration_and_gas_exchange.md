@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/circulation_respiration/respiration_and_gas_exchange.md
 ---
 
 **Respiration** — the uptake of oxygen and release of carbon dioxide — is fundamental to aerobic metabolism. Animals have evolved an extraordinary diversity of respiratory systems, from simple diffusion across membranes to complex lungs with millions of alveoli, reflecting their size, metabolic rate, and environment. This document covers respiratory strategies, gas-exchange organs, breathing mechanics, and the physiological adaptations that enable animals to extract oxygen from air and water across vastly different conditions.

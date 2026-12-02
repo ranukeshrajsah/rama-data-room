@@ -11,6 +11,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_interactions/allelopathy_and_chemical_interactions.md
 ---
 
 **Allelopathy** is the chemical inhibition of one plant species by another through the release of biochemicals — allelochemicals — into the environment. Allelochemicals can affect germination, growth, nutrient uptake, photosynthesis, and other processes in neighboring plants. Allelopathy is a form of interference competition (see `plant_competition.md`) and may contribute to plant dominance, community structure, and invasion success (see `plant_coexistence.md`). Evidence for allelopathy in natural communities is mixed — some cases are well-supported, while others remain debated (see `community_assembly.md`).

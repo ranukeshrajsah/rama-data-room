@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 41 — EXPERIMENTAL PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D41-experimental-physics/installments/PHYS-D41-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D41
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 41
+domain_title: Experimental Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~7,000 (this installment; cumulative ~43,400 in continuity record)"
+completion_status: "IN PROGRESS — Installment 6 (of 11 planned; see continuity record)"
+academic_level: "Graduate/research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Beam/vacuum/cryogenic concepts (Part 3 §§3.8–3.9);"
+---
 # PHYSICS DOMAIN 41 — EXPERIMENTAL PHYSICS
 
 ```

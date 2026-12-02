@@ -1,3 +1,10 @@
+---
+title: "04. Credit Spreads, Ratings, and Migration: From Market Quotes to Risk Measures"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/04_credit_spreads_ratings_and_migration.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04. Credit Spreads, Ratings, and Migration: From Market Quotes to Risk Measures
 
 ## 4.1 Introduction

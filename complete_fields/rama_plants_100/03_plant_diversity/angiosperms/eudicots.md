@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial and aquatic habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/eudicots.md
 ---
 
 **Eudicots** (true dicots) are a monophyletic group of angiosperms comprising ~250,000 species in ~50 orders and ~300 families. They are characterized by two cotyledons (seed leaves), netted leaf venation, and flower parts in multiples of four or five. Eudicots include roses, beans, oaks, and many other familiar plants. They are found worldwide and are especially diverse in temperate and tropical regions.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/plant_biodiversity/biodiversity_monitoring.md
 ---
 
 **Biodiversity monitoring** is the systematic, repeated measurement of species, populations, habitats, and ecosystem attributes to detect change, evaluate conservation interventions, and inform policy. For plants, monitoring spans permanent plots, herbarium records, remote sensing, environmental DNA, and citizen-science platforms — each with strengths and biases that must be understood to interpret trends.

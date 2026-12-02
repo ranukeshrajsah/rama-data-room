@@ -1,3 +1,11 @@
+---
+title: Per-Division Completion Checklists
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/42_PROGRESS_REGISTRY/DIVISION_COMPLETION_CHECKLISTS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Topic-level completion tracking; complements file/word counts in `CORPUS_PROGRESS.md`."
+---
 # Per-Division Completion Checklists
 
 **RQFI — Progress Registry**

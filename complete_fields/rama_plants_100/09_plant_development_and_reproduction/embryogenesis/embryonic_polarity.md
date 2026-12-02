@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Graham et al. 2006 (Plant Development); Jürgens 2001; Palovaara & Benfey 2012
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/embryogenesis/embryonic_polarity.md
 ---
 
 **Embryonic polarity** is the establishment of distinct apical (shoot) and basal (root) ends of the embryo — the body axis that defines plant form. It is set within the first few divisions of the zygote and is essential for correct patterning of all tissues. Polarity is established through asymmetric cell division, auxin gradients, and positional signaling, and is maintained by the embryo's geometry and cellular communication.

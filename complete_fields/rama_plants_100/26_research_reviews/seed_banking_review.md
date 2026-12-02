@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/seed_banking_review.md
 ---
 
 Seed banking is the ex situ conservation of plant genetic diversity through the collection, processing, and storage of seeds under controlled conditions. Seed banks preserve germplasm for future use in agriculture, ecological restoration, and scientific research, and they are a critical component of global plant conservation. The most famous seed bank is the Svalbard Global Seed Vault in Norway, which stores duplicates of seeds from genebanks worldwide as a backup against loss. This review synthesizes the principles of seed banking, the techniques for seed collection and storage, the challenges of seed banking for diverse plant groups, and the role of seed banks in plant conservation.

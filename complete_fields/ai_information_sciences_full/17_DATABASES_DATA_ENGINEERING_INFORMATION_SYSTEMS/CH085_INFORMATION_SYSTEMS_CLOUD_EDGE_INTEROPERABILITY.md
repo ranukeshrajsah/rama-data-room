@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [information systems, transaction processing, MIS, decision support, enterprise systems, cloud computing, edge computing, serverless, containers, APIs, data interoperability, event-driven architecture]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/17_DATABASES_DATA_ENGINEERING_INFORMATION_SYSTEMS/CH085_INFORMATION_SYSTEMS_CLOUD_EDGE_INTEROPERABILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Information Systems, Cloud and Edge Computing, and Data Interoperability

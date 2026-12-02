@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-180
 keywords: [leadership-development, coaching, mentoring, organizational-change, feedback]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH180_LEADERSHIP_DEVELOPMENT_COACHING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Leadership Development, Coaching, and Organizational Change

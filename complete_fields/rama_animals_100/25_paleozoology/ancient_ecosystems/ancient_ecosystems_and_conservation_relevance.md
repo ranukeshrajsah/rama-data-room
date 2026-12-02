@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Phanerozoic ancient ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/ancient_ecosystems/ancient_ecosystems_and_conservation_relevance.md
 ---
 
 Ancient ecosystems are the communities of organisms that existed in past geological periods. The fossil record preserves evidence of ancient food webs, habitat structure, climate and disturbance regimes. Understanding ancient ecosystems helps explain how modern ecosystems evolved, how species responded to environmental change and what factors make ecosystems resilient or vulnerable.

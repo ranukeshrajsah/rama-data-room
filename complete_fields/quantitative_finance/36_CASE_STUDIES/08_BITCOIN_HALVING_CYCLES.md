@@ -1,3 +1,13 @@
+---
+title: "Case Study — Bitcoin Halving Cycles"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/08_BITCOIN_HALVING_CYCLES.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+period: "2009–present (four halvings)"
+theme: "Supply shock, stock-to-flow, market cycles, and quantitative modeling of crypto."
+---
 # Case Study — Bitcoin Halving Cycles
 
 **Status:** Deep

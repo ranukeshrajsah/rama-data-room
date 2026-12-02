@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-004
 keywords: [philosophy, mind-body-problem, empiricism, rationalism, consciousness]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH004_PHILOSOPHICAL_FOUNDATIONS_OF_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Philosophical Foundations of Psychology

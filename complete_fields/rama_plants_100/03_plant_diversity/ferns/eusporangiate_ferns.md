@@ -10,6 +10,7 @@ geographic_scope: global — tropical and subtropical regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/eusporangiate_ferns.md
 ---
 
 **Eusporangiate ferns** are a small, ancient group of ferns comprising roughly 500–600 species in four families: Ophioglossaceae (adder's-tongue ferns), Psilotaceae (whisk ferns), Marattiaceae (giant ferns), and possibly a few others. They are characterized by **eusporangia** — sporangia produced from multiple epidermal cells — which typically develop in large clusters or synangia. Eusporangiate ferns are the most ancient fern lineages, with fossil records extending back to the Devonian period.

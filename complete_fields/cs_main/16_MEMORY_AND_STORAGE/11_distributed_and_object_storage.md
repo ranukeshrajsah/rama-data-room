@@ -13,6 +13,10 @@ sources: ["Hadoop HDFS documentation", "Ceph architecture documentation", "Amazo
 evidence_class: widely_accepted_practice
 related: ["memstor-009", "memstor-010", "memstor-012", "memstor-014"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/11_distributed_and_object_storage.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Distributed and Object Storage

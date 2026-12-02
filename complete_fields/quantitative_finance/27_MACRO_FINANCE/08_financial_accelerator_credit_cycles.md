@@ -1,3 +1,11 @@
+---
+title: "08 — The Financial Accelerator, Credit Cycles, and Macro-Financial Linkages"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/08_financial_accelerator_credit_cycles.md
+document_type: document
+last_reviewed: 2026-11-30
+effectiveness: "mixed. CCyB has been used in UK, Sweden, Norway, and Korea; evidence suggests it reduces credit growth but may not prevent crises. LTV/DTI limits are effective for housing bubbles (IMF 2012)."
+---
 # 08 — The Financial Accelerator, Credit Cycles, and Macro-Financial Linkages
 
 ## 8.1 The Financial Accelerator: Concept and Mechanism

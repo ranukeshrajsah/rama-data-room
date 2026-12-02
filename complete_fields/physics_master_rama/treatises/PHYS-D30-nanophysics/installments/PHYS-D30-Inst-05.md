@@ -1,3 +1,29 @@
+---
+title: "PHYSICS DOMAIN 30 — NANOPHYSICS AND MESOSCOPIC PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/installments/PHYS-D30-Inst-05.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D30
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 30
+domain_title: Nanophysics and Mesoscopic Physics
+version: 1.2
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~11,850 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 5 of 9 planned"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics (D20), condensed-matter physics (D26/D27), statistical mechanics (D07), Part 4 mathematical machinery and Part 5 equation archive (this treatise)"
+related_domains: "PHYS-D03, D04, D05, D06, D07, D20, D24, D26, D27, D29, D38, D41, D42, D43, D44, D49, D50"
+experimental_requirements: "None directly; frameworks are the interpretation layer for Part 8 measurement techniques"
+primary_sources: "Landauer 1957/1970; Büttiker 1983/1986; Kubo 1957; Keldysh 1965; Meir–Wingreen 1992; Averin–Likharev 1986/1991; Beenakker–Rejaei 1993; Gutzwiller 1971; Newns 1969; Anderson 1961"
+secondary_sources: "Imry 1997; Datta 1995/2005; Nazarov & Blanter 2009; Beenakker 1997; Heinzel 2003; Kramers 1940; Likharev 1999; Scheer 2013"
+known_limitations: "Installments 6–9 pending; Parts 6–15 incomplete; Part 3 depth deficit unresolved (see continuity record)"
+next_installment: "PHYS-D30-Inst-06.md (Part 7 Part B — quantum dots through plasmonics — plus Part 8 Experimental Foundations)"
+---
 # PHYSICS DOMAIN 30 — NANOPHYSICS AND MESOSCOPIC PHYSICS
 
 ```

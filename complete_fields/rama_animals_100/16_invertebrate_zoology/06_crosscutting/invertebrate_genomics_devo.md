@@ -12,6 +12,7 @@ confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
 anatomical_system: nervous, skeletal
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/invertebrate_genomics_devo.md
 ---
 
 Invertebrate genomics and developmental biology (evo-devo) have revolutionized our understanding of animal evolution. By comparing genomes and developmental processes across invertebrate phyla, scientists have identified the genetic toolkit that builds animal body plans and traced the evolutionary origins of key innovations.

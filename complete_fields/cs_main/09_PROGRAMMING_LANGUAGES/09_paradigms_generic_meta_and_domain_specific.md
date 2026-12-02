@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-paradigms-functional, pl-design-principles, pl-language-evolution]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/09_paradigms_generic_meta_and_domain_specific.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Generic, Meta, and Domain-Specific Programming Paradigms

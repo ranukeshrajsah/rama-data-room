@@ -1,3 +1,10 @@
+---
+title: PHYS-D06-thermodynamics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D06-thermodynamics
 
 PHYS-D06-thermodynamics — part of the Rama platform.

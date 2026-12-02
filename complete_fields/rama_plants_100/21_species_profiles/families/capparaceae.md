@@ -10,6 +10,7 @@ geographic_scope: global — tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/capparaceae.md
 ---
 
 **Capparaceae** (the caper family) is a family of roughly **700–800 species** in ~33–42 genera (POWO estimates; counts vary). Members are predominantly **woody shrubs, trees, or herbs**, characterized by **alternate leaves** (often compound), **flowers with 4 sepals and 4 petals** (often in two whorls), **numerous stamens** (often exceeding petals), **superior ovaries**, and **berry or silique fruits**. The family includes *Capparis spinosa* (caper plant), *Cleome* (spider flowers), and *Gynandropsis*.

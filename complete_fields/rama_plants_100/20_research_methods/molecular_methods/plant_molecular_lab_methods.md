@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Sambrook & Russell 2001; Doyle & Doyle 1990; Schuler 2010; He et al. 2014
+corpus_path: complete_fields/rama_plants_100/20_research_methods/molecular_methods/plant_molecular_lab_methods.md
 ---
 
 **Plant molecular laboratory methods** are the techniques used to study plant DNA, RNA, and proteins. They are essential for understanding plant genetics, genomics, and molecular biology.

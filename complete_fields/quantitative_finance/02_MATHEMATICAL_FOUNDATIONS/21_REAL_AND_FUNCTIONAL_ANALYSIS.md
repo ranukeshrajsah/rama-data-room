@@ -1,3 +1,10 @@
+---
+title: Real Analysis and Functional Analysis for Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/02_MATHEMATICAL_FOUNDATIONS/21_REAL_AND_FUNCTIONAL_ANALYSIS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Real Analysis and Functional Analysis for Quantitative Finance
 
 ## 1. Introduction

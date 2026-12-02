@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/origins_and_early_evolution/fossil_record_of_animal_evolution.md
 ---
 
 The fossil record is the primary archive of animal evolution — the only direct evidence of what animals looked like, how they lived, and how they changed over the past 600 million years. Because evolutionary processes operate over timescales far longer than human observation, the fossil record is indispensable for reconstructing the history of life. This document reviews the major features of the animal fossil record, the methods used to interpret it, and the key evolutionary transitions it documents.

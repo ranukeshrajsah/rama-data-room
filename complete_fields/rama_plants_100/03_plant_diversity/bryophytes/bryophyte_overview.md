@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/bryophyte_overview.md
 ---
 
 **Bryophytes** are a paraphyletic assemblage of non-vascular land plants — historically treated as a single taxon (Bryophyta) but now recognized as three distinct lineages: **liverworts** (Marchantiophyta), **hornworts** (Anthocerotophyta), and **mosses** (Bryophyta sensu stricto). Together they comprise roughly 18,000–20,000 species, of which mosses account for the majority (~13,000–14,000), liverworts ~7,000–9,000, and hornworts only ~300–400. All three groups share a dominant, free-living **gametophyte** generation and a dependent **sporophyte** that remains attached to the gametophyte throughout its life.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/plant_materials/natural_rubber_and_gums.md
 ---
 
 **Natural rubber** is an elastic polymer derived from the latex of certain plants. **Gums and resins** are plant exudates with diverse uses — adhesives, food additives, pharmaceuticals, incense, varnishes. This document covers natural rubber production and plant gum/resin resources.

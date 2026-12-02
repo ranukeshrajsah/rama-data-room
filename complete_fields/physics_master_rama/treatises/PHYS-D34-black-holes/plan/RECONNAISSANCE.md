@@ -1,3 +1,14 @@
+---
+title: "PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D34-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "80,000 words (per BLUEPRINT/DOMAIN_INDEX D34 allocation; within mandated 75,000–90,000 window)"
+blueprint_slot: "Domain 34, Department VII — Astrophysics and Cosmology (formal name: \"Black Hole Physics and Relativistic Astrophysics\")"
+---
 # PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D34-RECON

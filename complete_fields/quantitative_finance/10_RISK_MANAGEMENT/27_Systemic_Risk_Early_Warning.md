@@ -1,3 +1,10 @@
+---
+title: "27 — Systemic Risk Indicators and Early Warning Systems"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/27_Systemic_Risk_Early_Warning.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 27 — Systemic Risk Indicators and Early Warning Systems
 
 ## 27.1 Systemic Risk Indicators

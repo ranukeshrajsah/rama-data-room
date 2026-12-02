@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/ray_finned_fishes/fish_feeding_digestion_osmoregulation_endocrinology.md
 ---
 
 Actinopterygian fishes display extraordinary diversity in feeding mechanics, digestive physiology, osmoregulatory strategy, and endocrine control. This document reviews these systems in detail, emphasizing the mechanisms that allow fishes to exploit nearly every aquatic niche—from microalgal grazers to apex predators, from desert springs to the deep sea.

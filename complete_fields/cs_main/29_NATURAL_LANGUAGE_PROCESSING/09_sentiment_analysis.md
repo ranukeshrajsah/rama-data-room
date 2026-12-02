@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 23, Liu Bing Sentiment Analysis and Opinion 
 evidence_class: widely_accepted_practice
 related: [nlp-08, nlp-05, nlp-07]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/09_sentiment_analysis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Sentiment Analysis and Opinion Mining

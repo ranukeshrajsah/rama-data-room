@@ -14,6 +14,10 @@ sources: [Stanford Encyclopedia of Philosophy entries on semantics/pragmatics, J
 evidence_class: widely_accepted_practice
 related: [nlp-01, nlp-05, nlp-10]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/04_semantics_pragmatics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Semantics and Pragmatics: Meaning in Language

@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.5
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~9,700 cumulative (this installment ~1,050; corrected 2026-11-24)"
+completion_status: IN PROGRESS
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: "Parts 1–6 of this treatise"
+primary_subjects: "Physical phenomena and mechanisms of classical mechanics (Part A)"
+related_domains: "PHYS-D08, PHYS-D09, PHYS-D31, PHYS-D49"
+mathematical_requirements: "ODEs, energy/momentum methods"
+experimental_requirements: None
+primary_sources: "Newton 1687; standard texts"
+secondary_sources: "Goldstein; Landau–Lifshitz; Morin; Marion & Thornton"
+known_limitations: "Parts 7b–15 pending"
+next_installment: "PHYS-D01-Inst-07.md (Part 7 continued: central forces, rigid bodies, oscillations)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

@@ -1,3 +1,10 @@
+---
+title: "Visual Atlas Entries — Statistics & Probability Corpus (Parts 28–30 supplement)"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/32_VISUAL_ATLAS/visual_atlas_entries_stat28_30.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Visual Atlas Entries — Statistics & Probability Corpus (Parts 28–30 supplement)
 
 Visual atlas entries: name, what it shows, construction, interpretation, common misuse, canonical software.

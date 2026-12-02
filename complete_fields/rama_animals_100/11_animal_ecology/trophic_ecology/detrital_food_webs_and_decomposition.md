@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Odum & de la Cruz 1967; Swift, Heal & Anderson 1979; Anderson, Ineson & Cole 1981
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/detrital_food_webs_and_decomposition.md
+document_type: document
 ---
 
 Most ecosystems are powered not by living plants but by dead organic matter — detritus. Detrital food webs process dead leaves, wood, feces, and other organic material, recycling nutrients and providing energy to a vast community of decomposers. This document covers detrital food webs, decomposition processes, and the role of animals in nutrient cycling.

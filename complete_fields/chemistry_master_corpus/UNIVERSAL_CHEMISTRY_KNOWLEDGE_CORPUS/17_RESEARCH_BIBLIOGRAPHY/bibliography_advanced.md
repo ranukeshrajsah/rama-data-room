@@ -1,3 +1,10 @@
+---
+title: "Research Bibliography — Round 2: Advanced and Specialized Sources"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/17_RESEARCH_BIBLIOGRAPHY/bibliography_advanced.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Research Bibliography — Round 2: Advanced and Specialized Sources
 
 - Archive: 17_RESEARCH_BIBLIOGRAPHY

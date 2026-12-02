@@ -10,6 +10,7 @@ geographic_scope: global — fruit trees, ornamentals, and rootstocks
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/propagation/grafting_and_budding.md
 ---
 
 **Grafting** is the joining of two plant parts — a **scion** (the upper part that provides the desired variety) and a **rootstock** (the lower part that provides the root system) — so that they grow as a single plant. **Budding** is a form of grafting where a single bud is used as the scion. Grafting is used to propagate plants that cannot be propagated by seed or cuttings, to control plant size and vigor, to improve disease resistance, to adapt plants to different soil conditions, and to combine desirable traits.

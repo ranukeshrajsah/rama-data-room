@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-03", "se-11-11", "se-11-16"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/19_documentation_and_knowledge.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Documentation and Knowledge Management

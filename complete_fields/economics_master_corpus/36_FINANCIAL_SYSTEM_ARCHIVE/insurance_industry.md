@@ -1,3 +1,11 @@
+---
+title: Insurance Industry
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/insurance_industry.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the insurance industry — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Insurance Industry
 
 **Purpose:** Sector reference for the insurance industry — structure, key firms, economic drivers, regulation, trends, and data sources.

@@ -1,3 +1,10 @@
+---
+title: James madison
+corpus_id: figures
+corpus_path: figures/james_madison.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        JAMES MADISON
        AMERICAN STATESMAN, POLITICAL PHILOSOPHER,

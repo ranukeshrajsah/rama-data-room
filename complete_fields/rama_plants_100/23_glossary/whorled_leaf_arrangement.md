@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/whorled_leaf_arrangement.md
 ---
 
 **Whorled leaf arrangement** is the placement of three or more leaves at each node, radiating from a single point like spokes on a wheel. This pattern is less common than alternate or opposite arrangements but occurs in several families (e.g., Rubiaceae, Alismataceae, some ferns).

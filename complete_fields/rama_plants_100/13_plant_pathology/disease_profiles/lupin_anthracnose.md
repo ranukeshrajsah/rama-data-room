@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; lupin pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/lupin_anthracnose.md
 ---
 
 **Lupin anthracnose** is a serious disease of lupins (*Lupinus* species) caused by the ascomycete fungus *Colletotrichum lupini*. It is one of the most important diseases of lupin in many regions, causing severe yield losses and sometimes complete crop failure. The disease affects stems, leaves, and pods, and can be particularly devastating on susceptible lupin species. Anthracnose is also a major disease of many other crops (e.g., mango, citrus, beans), but *C. lupini* is specific to lupins.

@@ -1,3 +1,10 @@
+---
+title: "17 — Central Bank Digital Currency (CBDC) and Fintech-Driven Monetary Transmission"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/17_cbdc_fintech_macro.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 17 — Central Bank Digital Currency (CBDC) and Fintech-Driven Monetary Transmission
 
 ## 17.1 What Is a CBDC?

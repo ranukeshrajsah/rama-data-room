@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p3-4
 keywords: [mutation, mutagenesis, DNA repair, base excision repair, nucleotide excision repair, mismatch repair, SOS response, RecA, LexA, hypermutation, adaptive evolution, experimental evolution, antibiotic resistance, mutator strains]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/CH024_BACTERIAL_MUTATION_DNA_REPAIR_AND_ADAPTIVE_EVOLUTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Bacterial Mutation, DNA Repair, and Adaptive Evolution — Mutagenesis, Repair Pathways, Hypermutation, and Experimental Evolution

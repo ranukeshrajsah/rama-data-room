@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-180
 keywords: [sleep-disorders, insomnia, sleep-apnea, narcolepsy, restless-legs, circadian-rhythm, sleep-medicine, CBT-I]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH180_SLEEP_DISORDERS_CLINICAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Sleep Disorders and Clinical Sleep Medicine

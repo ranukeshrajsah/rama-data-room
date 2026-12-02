@@ -12,6 +12,7 @@ evidence_type: fossil
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/early_vertebrate_fossils.md
 ---
 
 The early fossil record of vertebrates is one of the most important and contested chapters in the history of animal evolution. It spans roughly 200 million years, from the earliest possible chordate-grade fossils in the Ediacaran and Cambrian to the fully established gnathostome faunas of the late Devonian. This document reviews the key fossil groups, the evidence for their vertebrate affinity, and the major transitions they document.

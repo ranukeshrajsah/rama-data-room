@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [Fourier analysis, signal processing, Fourier transform, power spectrum, spectral analysis, periodograms, FFT, spectroscopy, time series, CMB]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/fourier_analysis_signal_processing.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Fourier Analysis and Signal Processing in Astronomy

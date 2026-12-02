@@ -1,3 +1,10 @@
+---
+title: "19 — Alternative Data and Novel Signals in Quantitative Trading"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/19_Alternative_Data_Novel_Signals.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19 — Alternative Data and Novel Signals in Quantitative Trading
 
 ## 19.1 The Alternative Data Landscape

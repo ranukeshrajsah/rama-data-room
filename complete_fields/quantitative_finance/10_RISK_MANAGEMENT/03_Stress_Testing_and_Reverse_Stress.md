@@ -1,3 +1,10 @@
+---
+title: "03 — Stress Testing and Reverse Stress Testing"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/03_Stress_Testing_and_Reverse_Stress.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03 — Stress Testing and Reverse Stress Testing
 
 ## 3.1 The Role of Stress Testing in the Risk Framework

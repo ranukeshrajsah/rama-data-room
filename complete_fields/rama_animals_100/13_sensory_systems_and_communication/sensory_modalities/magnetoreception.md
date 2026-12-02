@@ -11,6 +11,8 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Ritz et al. 2000; Wiltschko & Wiltschko 1995; Lohmann 2010; Kirschvink et al. 2001
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/magnetoreception.md
+document_type: document
 ---
 
 Magnetoreception — the sense of Earth's magnetic field — enables animals to navigate over long distances and orient relative to magnetic north. It has been demonstrated in many animals including birds, turtles, fish, insects, and mammals. The underlying mechanism remains debated, with evidence for both quantum and classical processes. This document covers what is known about magnetoreception, its proposed mechanisms, and the evidence for it.

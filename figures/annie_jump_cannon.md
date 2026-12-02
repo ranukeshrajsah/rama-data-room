@@ -1,3 +1,10 @@
+---
+title: Annie Jump Cannon
+corpus_id: figures
+corpus_path: figures/annie_jump_cannon.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Annie Jump Cannon
 
 ## Early life and education

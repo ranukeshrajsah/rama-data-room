@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [multi-omics, integrative modeling, dynamic modeling, digital twin, predictive microbiology, machine learning, causal inference, network biology, community modeling, synthetic biology, whole-cell model]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/11_MICROBIAL_GENETICS_GENOMICS/CH060_MICROBIAL_SYSTEMS_BIOLOGY_II_MULTIOMICS_AND_DIGITAL_TWINS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Systems Biology II — Multi-Omics Integration, Dynamic Modeling, Digital Twins, and Predictive Microbiology

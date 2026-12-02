@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/elevation_and_climate/vegetation_mapping_and_remote_sensing.md
 ---
 
 **Vegetation mapping and remote sensing** are methods for observing, classifying, and monitoring plant cover at spatial and temporal scales impossible by ground survey alone. Remote sensing — the acquisition of information about Earth's surface from airborne or satellite sensors — is now the primary tool for producing global and regional vegetation maps, detecting change, and supporting ecological modeling. This document covers the sensors, classification methods, and applications relevant to botanical and ecological research.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-158
 keywords: [aphasia, developmental-language-disorder, rehabilitation, neuroplasticity, communication]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/12_LANGUAGE_THOUGHT_COMMUNICATION/CH158_LANGUAGE_DISORDERS_REHABILITATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Language Disorders and Rehabilitation Psychology

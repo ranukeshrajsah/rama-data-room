@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/vertebrate_olfactory_gustatory_and_special_senses.md
 ---
 
 **Chemosensation** — the detection of chemicals — encompasses **olfaction** (smell), **gustation** (taste), and related chemical senses that guide animals to food, mates, predators, and home. **Special senses** — electroreception, magnetoreception, and infrared detection — extend perception beyond conventional modalities. This document covers the mechanisms, anatomy, and diversity of vertebrate chemical and special senses, which together provide information about the chemical world that vision and hearing cannot detect.

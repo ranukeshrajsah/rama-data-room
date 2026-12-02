@@ -13,6 +13,10 @@ sources: ["Avizienis et al., 'Basic Concepts and Taxonomy' (2004)", "Lamport, Sh
 evidence_class: mathematically_proven
 related: [rs-001, rs-003, rs-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-002_fault_models_detection.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Fault Models, Detection, Diagnosis, and Tolerance

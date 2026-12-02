@@ -1,3 +1,10 @@
+---
+title: "26 — Risk Budgeting and Risk Parity for Traders"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/26_Risk_Budgeting_Trading.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 26 — Risk Budgeting and Risk Parity for Traders
 
 ## 26.1 Risk Budgeting Framework

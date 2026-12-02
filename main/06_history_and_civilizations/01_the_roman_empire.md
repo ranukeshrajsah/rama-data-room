@@ -1,3 +1,11 @@
+---
+title: 01 the roman empire
+corpus_id: main
+corpus_path: main/06_history_and_civilizations/01_the_roman_empire.md
+document_type: document
+last_reviewed: 2026-11-30
+the_roman_empire: FROM REPUBLIC TO WORLD POWER TO WESTERN LEGACY
+---
 ================================================================================
 THE ROMAN EMPIRE: FROM REPUBLIC TO WORLD POWER TO WESTERN LEGACY
 A Comprehensive Treatise on Rome's Rise, Governance, Crisis, and Enduring

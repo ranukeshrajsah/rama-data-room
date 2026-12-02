@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/wind_vs_insect_pollination.md
 ---
 
 **Wind pollination (anemophily)** and **insect pollination (entomophily)** are the two dominant pollination syndromes in flowering plants, representing opposite strategies for moving pollen from anther to stigma. Wind pollination produces vast quantities of small, smooth, buoyant pollen grains and relies on air currents; insect pollination produces smaller quantities of larger, often sculptured pollen and relies on animal vectors. The contrast shapes floral morphology, pollen biology, mating systems, and ecological interactions — and underlies the co-evolutionary arms race between plants and pollinators. For broader pollination context see `09_plant_development_and_reproduction/pollination`.

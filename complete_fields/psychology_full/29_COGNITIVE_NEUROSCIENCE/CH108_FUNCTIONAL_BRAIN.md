@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-108
 keywords: [brain-organization, functional-specialization, localization, networks, connectome]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH108_FUNCTIONAL_BRAIN.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Functional Brain Organization

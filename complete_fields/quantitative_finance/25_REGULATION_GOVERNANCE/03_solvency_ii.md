@@ -1,3 +1,10 @@
+---
+title: "03. Solvency II: The European Insurance Regulatory Framework"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/25_REGULATION_GOVERNANCE/03_solvency_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03. Solvency II: The European Insurance Regulatory Framework
 
 ## 3.1 Introduction

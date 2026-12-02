@@ -18,6 +18,10 @@ sources:
 evidence_class: officially_specified
 related: [comp-jit-compilation, comp-bytecode-systems, pl-runtime-systems]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/11_interpreters_and_virtual_machines.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interpreters and Virtual Machines: Execution Models, Bytecode, and Runtime Environments

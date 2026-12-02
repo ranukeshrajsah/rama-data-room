@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/streptophyte_algae/zygnematophyceae.md
 ---
 
 **Zygnematophyceae** (conjugating green algae) are the earliest-diverging lineage of streptophyte algae — the green algae most distant from land plants within the streptophyte clade. They include familiar genera such as *Spirogyra*, *Zygnema*, *Mougeotia*, *Closterium*, and *Desmidium*, characterized by unbranched filaments or unicellular forms with distinctive conjugation as the mode of sexual reproduction. Despite being the earliest-diverging streptophytes, Zygnematophyceae share several key characters with land plants — most notably **desiccation tolerance** and a cell wall chemistry similar to land plants — making them critical for understanding the evolution of terrestrial adaptations. This document describes the classification, morphology, reproduction, ecology, and evolutionary significance of Zygnematophyceae; see `streptophyte_algae_and_terrestrialization.md`, `charophytes.md`, `coleochaetophyceae.md`, and `chara_and_related_taxa.md`.

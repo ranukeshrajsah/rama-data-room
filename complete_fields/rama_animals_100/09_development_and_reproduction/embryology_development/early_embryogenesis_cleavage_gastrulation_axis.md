@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/09_development_and_reproduction/embryology_development/early_embryogenesis_cleavage_gastrulation_axis.md
 ---
 
 # Developmental Biology of Early Embryogenesis — Cleavage, Gastrulation, and Axis Formation

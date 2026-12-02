@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/rna_interference.md
 ---
 
 **RNA interference (RNAi)** is a mechanism of gene silencing — small RNA molecules (siRNAs, miRNAs) bind to complementary mRNA and degrade it or block its translation. RNAi is a key mechanism of gene regulation and defense against viruses and transposons in plants.

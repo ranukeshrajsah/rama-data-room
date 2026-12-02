@@ -1,16 +1,17 @@
 ---
-title: Reproductive Diversity: Hermaphroditism, Parthenogenesis, and Sex Allocation in Animals
+title: "Reproductive Diversity: Hermaphroditism, Parthenogenesis, and Sex Allocation in Animals"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/09_development_and_reproduction/gametes_fertilization_reproductive_strategies/reproductive_diversity_hermaphroditism_parthenogenesis.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 09_development_and_reproduction
 subdomain: gametes_fertilization_reproductive_strategies
 topic: reproductive-diversity-hermaphroditism-parthenogenesis
 accepted_names: Metazoa
 taxonomic_rank: clade
-document_type: foundations
 biological_scale: organismal
-geographic_scope: global — all animal lineages
+geographic_scope: "global — all animal lineages"
 confidence: high
-last_reviewed: 2026-11-30
 evidence_type: review
 taxon_ids: NCBI
 sources: see References section

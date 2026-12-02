@@ -1,3 +1,10 @@
+---
+title: Al biruni
+corpus_id: figures
+corpus_path: figures/al_biruni.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         AL-BIRUNI
               A Comprehensive Scientific Biography

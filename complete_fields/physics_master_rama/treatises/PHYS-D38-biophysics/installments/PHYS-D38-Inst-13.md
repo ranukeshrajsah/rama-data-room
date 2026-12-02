@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 38 — BIOPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D38-biophysics/installments/PHYS-D38-Inst-13.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D38
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 38
+domain_title: Biophysics
+version: 1.3
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "100,000 (treatise, revised at Inst-12); this installment target ~5,000–6,000"
+actual_word_count: "see SESSION CONTINUITY RECORD / 00_metadata.json (measured with `wc -w`)"
+completion_status: "IN PROGRESS — Installment 13 (Parts 11–13 complete; see continuity record)"
+academic_level: "Postgraduate/research monograph; prerequisites stated where needed"
+prerequisite_knowledge: "Parts 1–10 of this treatise in full; archival parts assume"
+---
 # PHYSICS DOMAIN 38 — BIOPHYSICS
 
 ```

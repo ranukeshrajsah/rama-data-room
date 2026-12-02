@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, overwhelmingly N. hemisphere temperat
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Malpighiales, Salicaceae); POWO; World Checklist of Salicaceae; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/salicaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Salicaceae (Willow/Cottonwood Family) — Major Genera Catalogue

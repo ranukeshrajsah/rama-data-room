@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/polar_oceans_and_ice_edge_ecosystems.md
 ---
 
 Polar oceans—the Arctic Ocean and the Southern Ocean surrounding Antarctica—are among the most extreme and distinctive marine environments on Earth. They are characterized by cold temperatures, seasonal ice cover, low light, and strong seasonality. Despite these challenges, polar oceans support a diverse community of animals that have evolved remarkable adaptations to survive in cold, ice-covered environments. This document describes the structure and ecology of polar oceans, the animal communities they support, and the threats they face from climate change.

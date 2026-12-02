@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-mola
 keywords: [comparative_genomics, C_value_paradox, whole_genome_duplication, orthologs_paralogs, synteny, genome_reduction, paleopolyploidy, endosymbionts]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/09_MOLECULAR_AND_GENOMIC_EVOLUTION/34_comparative_genomics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Comparative Genomics — Genome Size, Duplication, Synteny, and Cross-Taxa Comparison

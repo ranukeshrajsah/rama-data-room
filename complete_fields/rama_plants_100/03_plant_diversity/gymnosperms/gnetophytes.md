@@ -10,6 +10,7 @@ geographic_scope: tropical and subtropical regions worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/gnetophytes.md
 ---
 
 **Gnetophytes** are a small group of gymnosperms in the order Gnetales, comprising ~80 species in three genera: *Ephedra* (ma huang), *Gnetum* (gnemon), and *Welwitschia mirabilis*. They are the most closely related gymnosperms to angiosperms, and their morphology and reproductive biology provide insights into the evolution of flowering plants. Gnetophytes are found in tropical and subtropical regions, especially in arid and semi-arid habitats.

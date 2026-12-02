@@ -1,3 +1,10 @@
+---
+title: "14_ENVIRONMENTAL_CHEMISTRY — env_transport_fate_remediation.md"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/14_ENVIRONMENTAL_CHEMISTRY/env_transport_fate_remediation.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # 14_ENVIRONMENTAL_CHEMISTRY — env_transport_fate_remediation.md
 
 - Archive ID: ENV-ARCHIVE-02 (record prefix DATA-)

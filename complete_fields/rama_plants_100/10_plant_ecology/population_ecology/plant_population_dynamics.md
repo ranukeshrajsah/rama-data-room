@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/population_ecology/plant_population_dynamics.md
 ---
 
 **Plant population dynamics** is the study of how plant populations change over time — their size, density, age structure, and spatial distribution — through births (seed production and establishment), deaths, and dispersal. Unlike animal populations, plant populations are shaped by modular growth, clonal reproduction, seed banks, and the extreme longevity of some individuals. Understanding population dynamics is essential for conservation, agriculture, and predicting responses to environmental change (see `recruitment_and_mortality.md`, `age_structure_and_life_tables.md`, `population_viability.md`).

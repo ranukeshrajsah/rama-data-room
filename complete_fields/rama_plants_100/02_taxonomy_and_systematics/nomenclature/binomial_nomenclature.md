@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/binomial_nomenclature.md
 ---
 
 **Binomial nomenclature** is the system of naming species with a two-part Latin binomial — a genus name followed by an epithet — such as *Quercus robur* or *Arabidopsis thaliana*. Introduced by Linnaeus in the *Species Plantarum* of 1753 and formalized for plants in the first botanical Codes, it remains the foundation of plant naming because it gives every species a short, stable, internationally unambiguous name. This document covers the structure, grammar, formation, and limits of the binomial system; see also `botanical_latin.md`, `author_citations.md`, and `international_code_of_nomenclature.md`.

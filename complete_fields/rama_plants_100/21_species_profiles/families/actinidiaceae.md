@@ -10,6 +10,7 @@ geographic_scope: global — predominantly Asian temperate and tropical regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/actinidiaceae.md
 ---
 
 **Actinidiaceae** (the kiwi fruit family) is a small family of roughly **350–360 species** in ~3–8 genera (POWO estimates; genera count varies by treatment). Members are predominantly **woody vines** (lianas) or occasionally shrubs, characterized by **alternate leaves**, **actinomorphic flowers** with **usually 5 sepals and 5 petals**, **numerous stamens**, a **superior ovary**, and **fleshy berries**. The family is best known for *Actinidia chinensis* (kiwifruit), one of the world's most important exported fruit crops.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Graham et al. 2006 (Plant Development); Goldberg et al. 1994; Jürgens 2001
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/embryogenesis/zygote_and_embryo_patterning.md
 ---
 
 The **zygote** is the first diploid cell of the next sporophyte generation, formed by fertilization (see `double_fertilization.md`). In angiosperms, the zygote develops into the **embryo** inside the seed, establishing the body plan — root-shoot axis, cotyledons, and tissue layers — that will define the mature plant. Embryo patterning is one of the most precisely controlled processes in plant development, involving positional information, cell-cell signaling, and transcriptional regulation.

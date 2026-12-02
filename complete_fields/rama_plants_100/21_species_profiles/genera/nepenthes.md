@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/nepenthes.md
 ---
 
 *Nepenthes* L. is the pitcher plant genus of the pitcher plant family Nepenthaceae, containing ~170 species of carnivorous vines distributed through the Old World tropics. They are famous for their modified leaves that form pitfall traps.

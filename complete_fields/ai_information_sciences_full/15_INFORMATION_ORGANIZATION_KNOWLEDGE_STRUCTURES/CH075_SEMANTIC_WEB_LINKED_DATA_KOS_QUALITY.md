@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div12-15
 keywords: [semantic web, linked data, URI, RDF, RDFS, OWL, SPARQL, schema.org, knowledge organization quality, governance]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/15_INFORMATION_ORGANIZATION_KNOWLEDGE_STRUCTURES/CH075_SEMANTIC_WEB_LINKED_DATA_KOS_QUALITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Semantic Web, Linked Data, and KOS Quality and Governance

@@ -1,3 +1,10 @@
+---
+title: Alexander the great
+corpus_id: figures
+corpus_path: figures/alexander_the_great.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 ALEXANDER THE GREAT, 356–323 BCE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

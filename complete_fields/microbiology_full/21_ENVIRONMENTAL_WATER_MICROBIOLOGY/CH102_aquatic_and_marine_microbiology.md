@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [aquatic microbiology, marine microbiology, freshwater microbiology, phytoplankton, marine bacteria, archaea, viruses, hydrothermal vents, deep sea, aquatic food webs]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/21_ENVIRONMENTAL_WATER_MICROBIOLOGY/CH102_aquatic_and_marine_microbiology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Aquatic and Marine Microbiology

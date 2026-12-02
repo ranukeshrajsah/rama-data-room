@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_light_signaling_review.md
 ---
 
 Light is the primary environmental cue that regulates plant growth, development, and reproduction, and plants have evolved a sophisticated system of photoreceptors and signal transduction pathways to perceive and respond to light. Light signaling controls a wide range of processes, including photomorphogenesis (light-mediated development), phototropism (growth toward light), shade avoidance (growth away from shade), flowering time, and circadian clock entrainment. This review synthesizes the photoreceptors, signal transduction mechanisms, and ecological significance of plant light signaling.

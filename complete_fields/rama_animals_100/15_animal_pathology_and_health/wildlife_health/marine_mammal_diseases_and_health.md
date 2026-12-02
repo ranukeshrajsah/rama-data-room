@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/wildlife_health/marine_mammal_diseases_and_health.md
 ---
 
 Marine mammals—whales, dolphins, seals, sea lions, manatees, and polar bears—face unique health challenges from infectious diseases, pollutants, climate change, and human activities. This document covers major disease systems and health threats in marine mammals.

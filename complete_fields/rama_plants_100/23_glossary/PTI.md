@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/PTI.md
 ---
 
 **Pathogen-triggered immunity (PTI)** is the first layer of plant defense — triggered by recognition of conserved microbial molecules (PAMPs/MAMPs) by pattern recognition receptors (PRRs). PTI provides broad-spectrum defense against a wide range of pathogens.

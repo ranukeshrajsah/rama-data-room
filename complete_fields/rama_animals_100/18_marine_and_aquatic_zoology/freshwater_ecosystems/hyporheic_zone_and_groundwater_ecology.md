@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/hyporheic_zone_and_groundwater_ecology.md
 ---
 
 The hyporheic zone—the saturated sediment beneath and adjacent to a stream channel where groundwater and surface water mix—is one of the most biologically active and ecologically important zones in freshwater ecosystems. It is a transition zone between surface water and groundwater, characterized by complex flow patterns, high nutrient cycling, and diverse animal communities. This document describes the ecology of the hyporheic zone, its animal communities, and its importance.

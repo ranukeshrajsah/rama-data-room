@@ -1,3 +1,10 @@
+---
+title: "06 — Market Risk under Basel: From Basel 2.5 to FRTB"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/06_Market_Risk_Basel_FRTB.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06 — Market Risk under Basel: From Basel 2.5 to FRTB
 
 ## 6.1 The Regulatory Market-Risk Stack

@@ -1,3 +1,10 @@
+---
+title: "ELEMENT INDEX — Universal Chemistry Knowledge Corpus"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/02_ELEMENT_ARCHIVE/ELEMENT_INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
+---
 # ELEMENT INDEX — Universal Chemistry Knowledge Corpus
 - Archive: 02_ELEMENT_ARCHIVE · Version: 0.1 · Created: 2026-11-24
 - Coverage: all 118 elements. Identifier `ELM-NNNNNN` where NNNNNN = Z (ELM-000001 = H … ELM-000118 = Og).

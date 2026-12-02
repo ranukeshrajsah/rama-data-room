@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/hypanthium.md
 ---
 
 The **hypanthium** (or **floral cup**) is a cup-shaped or tubular structure formed by the fused bases of sepals, petals, and stamens. It surrounds the base of the ovary and may be free (superior ovary) or fused to the ovary (inferior ovary). The hypanthium is common in many families (e.g., Rosaceae, Fabaceae).

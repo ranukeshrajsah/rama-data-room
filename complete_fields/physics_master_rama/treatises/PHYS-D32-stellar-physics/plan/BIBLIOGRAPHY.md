@@ -1,3 +1,11 @@
+---
+title: "PHYS-D32 STELLAR PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verifiable works; ISBNs included where confident. Entries marked *(VERIFY)* carry residual citation uncertainty (verify before audit sign-off per S4). Entries marked *(boundary)* cross into adjacent domains and are included for context only. Cited in-text as [D32-Bnn]."
+---
 # PHYS-D32 STELLAR PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verifiable works; ISBNs included where confident. Entries marked *(VERIFY)* carry residual citation uncertainty (verify before audit sign-off per S4). Entries marked *(boundary)* cross into adjacent domains and are included for context only. Cited in-text as [D32-Bnn].

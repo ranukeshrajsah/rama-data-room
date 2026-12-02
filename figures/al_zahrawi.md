@@ -1,3 +1,10 @@
+---
+title: Al zahrawi
+corpus_id: figures
+corpus_path: figures/al_zahrawi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         AL-ZAHRAWI
             A TREATISE ON THE LIFE, WORK, AND ENDURING

@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary conservation governance
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/22_conservation/habitat_and_restoration/community_based_conservation_and_indigenous_governance.md
 ---
 
 Community-based conservation involves local people in the planning, implementation and management of conservation programs. Indigenous conservation involves the stewardship of lands and species by indigenous peoples, often based on traditional knowledge, cultural practices and long-term relationships with ecosystems. Both approaches recognize that conservation is more likely to succeed when local communities have authority, benefit and responsibility for outcomes. They also challenge top-down models that exclude local people or treat them as threats to biodiversity.

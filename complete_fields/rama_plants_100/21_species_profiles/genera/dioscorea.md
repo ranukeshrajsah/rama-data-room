@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/dioscorea.md
 ---
 
 *Dioscorea* L. is the yam genus of the yam family Dioscoreaceae, containing the world's most important tuber crops after potato and cassava and hundreds of wild relatives. Yams are a staple food for hundreds of millions in Africa, Asia, and the Pacific.

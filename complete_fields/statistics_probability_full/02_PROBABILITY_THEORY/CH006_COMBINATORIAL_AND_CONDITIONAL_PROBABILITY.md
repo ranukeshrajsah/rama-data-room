@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p1-3
 keywords: [combinatorial probability, permutations, combinations, multinomial, generating functions, occupancy, birthday problem, conditional independence, pairwise independence, exchangeability, Simpson's paradox]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/02_PROBABILITY_THEORY/CH006_COMBINATORIAL_AND_CONDITIONAL_PROBABILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Combinatorial Probability and Conditional Probability
 

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/coevolution/plant_pathogen_coevolution.md
 ---
 
 **Plant–pathogen coevolution** is the reciprocal evolutionary relationship between plants and the microbes that infect them. This relationship has driven the evolution of plant immune systems and pathogen virulence strategies, producing some of the most intense evolutionary arms races in nature. This document explains how plant–pathogen coevolution works and its evolutionary significance.

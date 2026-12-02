@@ -13,6 +13,10 @@ sources: ["Hennessy & Patterson, Computer Architecture: A Quantitative Approach"
 evidence_class: widely_accepted_practice
 related: ["memstor-002", "memstor-003", "memstor-004", "memstor-006"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/01_memory_hierarchy.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Memory Hierarchy

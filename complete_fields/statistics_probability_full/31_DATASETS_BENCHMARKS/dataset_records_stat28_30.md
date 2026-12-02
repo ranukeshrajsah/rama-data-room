@@ -1,3 +1,10 @@
+---
+title: "Dataset Records — Statistics and Probability Corpus (Parts 28–30 supplement)"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/31_DATASETS_BENCHMARKS/dataset_records_stat28_30.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Dataset Records — Statistics and Probability Corpus (Parts 28–30 supplement)
 
 Records for canonical datasets referenced across the corpus. Format: name, source, license/provenance, population, variables, typical methods, known biases, missing-data issues, quality, citation, usage.

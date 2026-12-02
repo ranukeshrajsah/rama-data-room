@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_microbiomes/rhizosphere_and_phyllosphere.md
 ---
 
 **Plant microbiomes** are the communities of microorganisms — bacteria, fungi, archaea, and viruses — that live on and inside plants. The **rhizosphere** is the soil region influenced by plant roots; the **phyllosphere** is the aboveground surface of plants (leaves, stems, flowers). These microbiomes are not passive passengers but active participants in plant nutrition, defense, and stress tolerance. Understanding plant microbiomes is essential for agriculture, ecology, and plant health (see `mycorrhizal_symbioses.md`, `nitrogen_fixing_symbioses.md`, `endophytes.md`, `plant_growth_promoting_bacteria.md`).

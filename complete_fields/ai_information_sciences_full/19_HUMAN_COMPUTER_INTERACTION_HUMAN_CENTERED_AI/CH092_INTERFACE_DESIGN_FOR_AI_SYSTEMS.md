@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [interface design, AI interfaces, conversational UI, multimodal interaction, adaptive interfaces, visualization, feedback design, mixed initiative, agentic UI, streaming output]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/19_HUMAN_COMPUTER_INTERACTION_HUMAN_CENTERED_AI/CH092_INTERFACE_DESIGN_FOR_AI_SYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Interface Design for AI Systems — GUIs, Conversational, Multimodal, and Adaptive Interfaces

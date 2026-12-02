@@ -12,6 +12,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/habitat_and_landscape_geography/mountain_zonation_cases.md
 ---
 
 This document provides additional case-study and mechanism-level detail for mountain zonation cases. It is intended to complement the broader topical files in this domain by emphasizing dated evidence, uncertainty, geographic scope and practical conservation or paleontological interpretation.

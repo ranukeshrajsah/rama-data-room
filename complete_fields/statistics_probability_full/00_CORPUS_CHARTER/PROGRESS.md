@@ -1,3 +1,10 @@
+---
+title: "Generation progress notes (for session continuity)"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/00_CORPUS_CHARTER/PROGRESS.md
+document_type: meta
+last_reviewed: 2026-11-30
+---
 # Generation progress notes (for session continuity)
 
 Corpus: statistics_probability_full, target ~400k words, ~120 chapters CH001-CH120, domain_id STAT-<part>-<ch>.

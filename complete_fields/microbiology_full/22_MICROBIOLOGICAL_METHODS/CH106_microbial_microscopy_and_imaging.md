@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [light microscopy, phase contrast, fluorescence microscopy, confocal microscopy, electron microscopy, cryo-EM, super-resolution microscopy, atomic force microscopy, live-cell imaging, fluorescence in situ hybridization]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/22_MICROBIOLOGICAL_METHODS/CH106_microbial_microscopy_and_imaging.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Microbial Microscopy and Imaging

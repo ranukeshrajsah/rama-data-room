@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/deep_sea_and_polar_ecosystems/polar_marine_mammal_ecology_and_arctic_sea_life.md
 ---
 
 Polar marine mammals—whales, seals, walruses, and other mammals that live in polar oceans—are among the most specialized and charismatic animals on Earth. Polar oceans are characterized by cold temperatures, sea ice, and strong seasonality, and the mammals that live there have evolved remarkable adaptations to survive. This document describes polar marine mammal ecology, their adaptations, and the conservation challenges they face.

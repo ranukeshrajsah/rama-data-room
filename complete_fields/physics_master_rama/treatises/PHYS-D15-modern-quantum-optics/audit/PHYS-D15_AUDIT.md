@@ -1,3 +1,13 @@
+---
+title: "PHYS-D15 MODERN AND QUANTUM OPTICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D15-modern-quantum-optics/audit/PHYS-D15_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass (not the authoring agent)"
+scope: "all 11 installments (52,370 words), plan/ files, 00_metadata.json"
+status_of_inputs: "status was `installments_complete_audit_pending`; all 15 TOC parts confirmed covered in `installments/`."
+---
 # PHYS-D15 MODERN AND QUANTUM OPTICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass (not the authoring agent)

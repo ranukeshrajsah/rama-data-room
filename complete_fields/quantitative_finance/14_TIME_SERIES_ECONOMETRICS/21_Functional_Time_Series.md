@@ -1,3 +1,10 @@
+---
+title: 21. Functional Time Series and Distributional Forecasting
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/21_Functional_Time_Series.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21. Functional Time Series and Distributional Forecasting
 
 ## 21.1 From Scalar to Functional Data

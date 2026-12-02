@@ -1,3 +1,10 @@
+---
+title: Sushruta
+corpus_id: figures
+corpus_path: figures/sushruta.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                SUSHRUTA, c. 6th CENTURY BCE (TRADITIONAL)
      A TREATISE ON THE LIFE, SURGICAL WORK, AND ENDURING

@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/priapulida.md
 ---
 
 Priapulid worms are marine, unsegmented, pseudocoelomate animals with a spiny, eversible introvert and a cylindrical trunk. They are among the most abundant macrofauna in cold-water marine sediments and are important members of benthic communities.

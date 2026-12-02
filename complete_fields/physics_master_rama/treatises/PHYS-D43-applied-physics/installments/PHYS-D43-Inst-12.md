@@ -1,3 +1,21 @@
+---
+title: "PHYSICS DOMAIN 43 — APPLIED PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D43-applied-physics/installments/PHYS-D43-Inst-12.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D43
+department: "IX — Experimental, Computational and Applied Physics"
+domain_number: 43
+domain_title: Applied Physics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (REVISED — see target-revision note below)"
+actual_word_count: "7,107 (this installment; cumulative 91,261/75,000, ~121.7%)"
+completion_status: "PROSE COMPLETE — Installment 12 (of 12; Parts 12–15)."
+---
 # PHYSICS DOMAIN 43 — APPLIED PHYSICS
 
 ```

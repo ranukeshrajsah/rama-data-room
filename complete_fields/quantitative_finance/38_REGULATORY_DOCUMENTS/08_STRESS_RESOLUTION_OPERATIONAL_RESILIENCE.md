@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — Stress Testing, Resolution Planning, TLAC/MREL, and Operational Resilience"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/08_STRESS_RESOLUTION_OPERATIONAL_RESILIENCE.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Supervisory stress-testing regimes (CCAR, EBA), bank resolution and living wills, total loss-absorbing capacity (TLAC) and minimum requirement for own funds and eligible liabilities (MREL), and operational-resilience regulations in the UK and EU."
+---
 # Regulatory Analysis — Stress Testing, Resolution Planning, TLAC/MREL, and Operational Resilience
 
 **Status:** Deep  

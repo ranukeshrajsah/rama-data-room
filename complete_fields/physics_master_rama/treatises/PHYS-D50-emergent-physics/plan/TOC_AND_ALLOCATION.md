@@ -1,3 +1,12 @@
+---
+title: "PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D50-emergent-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24"
+deviation_note_per_blueprint_13: "Part 4 (+1%) and Part 5 (+1%) receive extra weight because D50's mathematics (graph theory, percolation exponents, scaling relations, Markov chains) is heavier than the blueprint default; Part 2 receives +1% for the unusually long disciplinary history (cybernetics→SFI→NKS→network science). Parts 14–15 kept at reference weight. Total = 75,000 exactly."
+---
 # PHYS-D50 EMERGENT PHYSICS AND COMPLEX SYSTEMS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 11 | **Research cutoff:** 2026-11-24

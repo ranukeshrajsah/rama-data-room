@@ -1,3 +1,10 @@
+---
+title: "04. Deposit Insurance and Bank Runs: The Safety Net"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/04_deposit_insurance_bank_runs.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04. Deposit Insurance and Bank Runs: The Safety Net
 
 ## 4.1 Introduction

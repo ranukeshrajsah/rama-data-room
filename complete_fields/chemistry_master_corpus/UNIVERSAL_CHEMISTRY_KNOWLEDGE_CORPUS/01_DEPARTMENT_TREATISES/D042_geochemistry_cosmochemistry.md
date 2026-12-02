@@ -1,3 +1,10 @@
+---
+title: "D042 — Geochemistry and Cosmochemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D042_geochemistry_cosmochemistry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D042 — Geochemistry and Cosmochemistry
 - Domain ID: D042
 - Department: IX — Environmental, Earth and Specialized Chemistry

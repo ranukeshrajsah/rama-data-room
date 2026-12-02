@@ -1,3 +1,10 @@
+---
+title: Aristotle
+corpus_id: figures
+corpus_path: figures/aristotle.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      ARISTOTLE, 384–322 BCE
      A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

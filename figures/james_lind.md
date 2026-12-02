@@ -1,3 +1,10 @@
+---
+title: James Lind
+corpus_id: figures
+corpus_path: figures/james_lind.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # James Lind
 
 ## Early Life and Naval Career

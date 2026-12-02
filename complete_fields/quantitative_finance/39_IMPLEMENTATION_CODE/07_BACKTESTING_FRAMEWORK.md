@@ -1,3 +1,11 @@
+---
+title: "Backtesting Framework: Vectorized and Event-Driven"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/07_BACKTESTING_FRAMEWORK.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `pandas`, `backtrader` or custom"
+---
 # Backtesting Framework: Vectorized and Event-Driven
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `pandas`, `backtrader` or custom

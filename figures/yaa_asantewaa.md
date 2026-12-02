@@ -1,3 +1,10 @@
+---
+title: Yaa asantewaa
+corpus_id: figures
+corpus_path: figures/yaa_asantewaa.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                          YAA ASANTEWAA
              Queen Mother of Ejisu and Leader of the

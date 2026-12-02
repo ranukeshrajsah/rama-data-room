@@ -1,3 +1,10 @@
+---
+title: Vannevar Bush
+corpus_id: figures
+corpus_path: figures/vannevar_bush.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Vannevar Bush
 
 ## Early Career and the Differential Analyzer

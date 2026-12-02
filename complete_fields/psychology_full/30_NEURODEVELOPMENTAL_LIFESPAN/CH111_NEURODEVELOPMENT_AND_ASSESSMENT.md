@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-111
 keywords: [neurodevelopment, developmental-milestones, developmental-assessment, brain-development, lifespan, neurodiversity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH111_NEURODEVELOPMENT_AND_ASSESSMENT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neurodevelopment and Developmental Assessment

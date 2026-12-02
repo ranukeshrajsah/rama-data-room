@@ -1,3 +1,10 @@
+---
+title: 33. Interest Rate Modeling and the Term Structure
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/33_Interest_Rate_Term_Structure.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 33. Interest Rate Modeling and the Term Structure
 
 ## 33.1 The Term Structure Problem

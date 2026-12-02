@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [causal estimation, propensity score, matching, inverse probability weighting, doubly robust, TMLE, sensitivity analysis, synthetic control, mediation, longitudinal causal]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/09_EXPERIMENTAL_DESIGN_CAUSAL/CH036_CAUSAL_ESTIMATION_METHODS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Causal Estimation Methods
 

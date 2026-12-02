@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_fish_diversity_and_systematics.md
 ---
 
 Freshwater fish—fish that live in freshwater habitats such as rivers, lakes, and wetlands—are among the most diverse and important vertebrate groups on Earth. Freshwater fish are found on every continent except Antarctica, and they include thousands of species, many of which are found nowhere else. This document describes freshwater fish diversity, their adaptations, and their conservation challenges.

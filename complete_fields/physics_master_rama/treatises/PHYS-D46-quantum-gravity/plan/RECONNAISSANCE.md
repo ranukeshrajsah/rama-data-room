@@ -1,3 +1,15 @@
+---
+title: "PHYS-D46 QUANTUM GRAVITY — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D46-quantum-gravity/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D46-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (Blueprint standard allocation; D46 omitted from the explicit elevated/compact lists and is therefore assigned the corpus-standard 75,000-word target)"
+research_cutoff: 2026-11-24
+status: Stage-1 planning artifact
+---
 # PHYS-D46 QUANTUM GRAVITY — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D46-RECON

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [encyclopedia, statistical methods, hypothesis tests, resampling, GMM, M-estimation, ANOVA, regression, permutation test, exact test]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/28_REFERENCE_ENCYCLOPEDIAS/ENCYC_B_METHODS_TESTS/CH110_ENCYCLOPEDIA_METHODS_TESTS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Reference Encyclopedia B — Statistical Methods and Statistical Tests
 

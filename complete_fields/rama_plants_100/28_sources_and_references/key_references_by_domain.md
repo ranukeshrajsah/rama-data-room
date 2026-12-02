@@ -9,6 +9,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see source_registry.md; this file maps domains to standard references
+corpus_path: complete_fields/rama_plants_100/28_sources_and_references/key_references_by_domain.md
 ---
 
 # Key References by Domain

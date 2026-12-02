@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_walls/cell_wall_remodeling_and_expansion.md
 ---
 
 The plant cell wall is not a static scaffold but a dynamic structure that is continuously remodeled, loosened, and restructured throughout development. **Wall loosening** — the selective weakening of load-bearing bonds to permit expansion under turgor pressure — is the rate-limiting step of plant cell growth, while **wall remodeling** — the enzymatic restructuring of wall components — occurs during development, ripening, abscission, and defense.

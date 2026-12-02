@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/immune_defense/vertebrate_immune_organs_and_cells.md
 ---
 
 **Vertebrate immune organs** — bone marrow, thymus, spleen, lymph nodes, mucosa-associated lymphoid tissue — produce, train, and deploy immune cells that defend against pathogens. This document covers immune organ structure, function, and cellular composition across vertebrate groups.

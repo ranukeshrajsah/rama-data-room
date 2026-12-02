@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/flowers/floral_morphology_overview.md
 ---
 
 Flowers are the reproductive structures of angiosperms, producing male gametes (pollen) and female gametes (ovules) and facilitating pollination and fertilization. This document provides an overview of floral morphology; detailed topics include perianth (`sepals_petals_and_perianth.md`), androecium (`androecium_stamens_anthers.md`), gynoecium (`gynoecium_carpels_ovules.md`), inflorescences (`inflorescences.md`), symmetry (`floral_symmetry_and_architecture.md`), development (`floral_development_genetics.md`), and pollination (`pollination_related_floral_traits.md`).

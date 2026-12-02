@@ -1,3 +1,10 @@
+---
+title: "Department 21 — Relativistic Astrophysics"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/21_RELATIVISTIC_ASTROPHYSICS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 21 — Relativistic Astrophysics
 
 Index of treatises in this directory. All files follow the corpus

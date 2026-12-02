@@ -10,6 +10,7 @@ geographic_scope: global — all clonally propagated plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/propagation/tissue_culture_propagation.md
 ---
 
 **Tissue culture propagation** (micropropagation) is the production of plants from small pieces of plant tissue — cells, tissues, or organs — grown in sterile culture under controlled conditions. It is a powerful method for producing large numbers of genetically identical plants (clones) rapidly and uniformly. Tissue culture is used for commercial propagation of ornamental plants, fruit trees, vegetables, and forest trees, as well as for conservation of endangered species and production of pathogen-free planting material.

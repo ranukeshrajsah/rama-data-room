@@ -1,3 +1,13 @@
+---
+title: "PHYS-D47 STRING THEORY AND HIGHER-DIMENSIONAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D47-string-theory/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D47-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "90,000 words (9 installments)"
+---
 # PHYS-D47 STRING THEORY AND HIGHER-DIMENSIONAL PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D47-RECON

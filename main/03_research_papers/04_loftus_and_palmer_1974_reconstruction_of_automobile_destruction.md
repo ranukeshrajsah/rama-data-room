@@ -1,3 +1,11 @@
+---
+title: 04 loftus and palmer 1974 reconstruction of automobile destruction
+corpus_id: main
+corpus_path: main/03_research_papers/04_loftus_and_palmer_1974_reconstruction_of_automobile_destruction.md
+document_type: document
+last_reviewed: 2026-11-30
+reconstruction_of_automobile_destruction: AN EXAMPLE OF THE INTERACTION BETWEEN LANGUAGE AND MEMORY
+---
 ================================================================================
 RECONSTRUCTION OF AUTOMOBILE DESTRUCTION: AN EXAMPLE OF THE INTERACTION BETWEEN LANGUAGE AND MEMORY
 A Comprehensive Treatise on Elizabeth Loftus and John Palmer's Landmark Study of Eyewitness Testimony

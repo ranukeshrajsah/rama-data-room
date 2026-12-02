@@ -14,6 +14,10 @@ sources: [Rosenfeld Morville Information Architecture, Krug Don't Make Me Think,
 evidence_class: widely_accepted_practice
 related: [hci-03, hci-04, hci-07]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/06_information_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Information Architecture and Navigation Design

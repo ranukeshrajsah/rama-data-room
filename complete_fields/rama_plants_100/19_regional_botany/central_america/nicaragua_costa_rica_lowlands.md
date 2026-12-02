@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/central_america/nicaragua_costa_rica_lowlands.md
 ---
 
 **The Nicaragua–Costa Rica lowlands flora** comprises the vascular plants of the **Caribbean and Pacific lowlands** of Nicaragua and Costa Rica — including the **Mosquito Coast** of Nicaragua, the **San Juan River basin**, the **Nicaraguan depression**, and the **Costa Rican lowlands** (Guanacaste, the Nicoya Peninsula, and the central Pacific coast). This is one of the most botanically diverse and least-studied regions in Central America, with an estimated **6,000–8,000 vascular plant species** across the two countries, high endemism in the dry forests and wetlands, and a flora shaped by its position at the junction of North and South American floristic elements — see *central_american_flora.md* for the broader regional context and *isthmus_biogeography.md* for the biogeographic significance of the isthmus.

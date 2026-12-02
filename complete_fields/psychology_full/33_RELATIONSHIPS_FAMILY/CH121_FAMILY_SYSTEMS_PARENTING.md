@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-121
 keywords: [family-systems, parenting, family-structure, child-development, family-therapy, parenting-styles]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/33_RELATIONSHIPS_FAMILY/CH121_FAMILY_SYSTEMS_PARENTING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Family Systems and Parenting

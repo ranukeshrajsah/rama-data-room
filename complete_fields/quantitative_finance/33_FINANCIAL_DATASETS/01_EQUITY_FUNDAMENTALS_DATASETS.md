@@ -1,3 +1,12 @@
+---
+title: "Financial Datasets — Equity and Fundamentals"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/33_FINANCIAL_DATASETS/01_EQUITY_FUNDAMENTALS_DATASETS.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "US and global equity datasets: prices, returns, fundamentals, ownership, corporate actions, and alternative equity data."
+---
 # Financial Datasets — Equity and Fundamentals
 
 **Status:** Deep

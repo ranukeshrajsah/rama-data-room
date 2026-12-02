@@ -1,3 +1,10 @@
+---
+title: Ashurbanipal
+corpus_id: figures
+corpus_path: figures/ashurbanipal.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Ashurbanipal
 
 Ashurbanipal (reigned c. 668–627 BCE) was the last great king of the Neo-Assyrian Empire and, in many respects, its most remarkable ruler. He was the son of Esarhaddon and became crown prince through a distinguished career as a military commander and governor, in which he campaigned successfully in Elam and participated in the expedition against Egypt. Upon his father's death he ascended the throne and inherited an empire that stretched from the borders of Egypt and the Mediterranean coast to the Zagros Mountains and the Persian Gulf, one of the largest territorial states of the ancient world.

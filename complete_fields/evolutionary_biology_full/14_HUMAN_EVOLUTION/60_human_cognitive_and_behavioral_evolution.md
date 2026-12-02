@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-humanb
 keywords: [human intelligence, language evolution, FOXP2, social intelligence, cooperation, Machiavellian intelligence, cultural transmission, toolmaking, art, religion, social learning, communication]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/14_HUMAN_EVOLUTION/60_human_cognitive_and_behavioral_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Human Cognitive and Behavioral Evolution

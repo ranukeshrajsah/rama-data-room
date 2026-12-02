@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/urban_insect_ecology_and_city_pollinators.md
 ---
 
 Urban insects—insects that live in and around cities—are among the most diverse and important animals in urban ecosystems. Urban areas support diverse communities of insects that are adapted to urban conditions, and many insects play important roles as pollinators, decomposers, and prey for other animals. This document describes urban insect ecology, the insects that live in cities, and the conservation challenges they face.

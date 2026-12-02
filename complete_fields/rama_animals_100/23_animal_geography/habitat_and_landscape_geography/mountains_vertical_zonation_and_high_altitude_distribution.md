@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary montane distributions
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/habitat_and_landscape_geography/mountains_vertical_zonation_and_high_altitude_distribution.md
 ---
 
 Mountains are among the most biodiverse and threatened environments on Earth. Their steep elevation gradients create a series of climatic and ecological zones, from tropical foothills to alpine meadows and snowfields. Vertical zonation—the change in species composition with elevation—produces distinct communities at different altitudes. Mountain animals face unique challenges including low temperatures, high UV radiation, low oxygen, unpredictable weather and isolation.

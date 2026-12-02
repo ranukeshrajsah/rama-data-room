@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/plant_oils_and_proteins.md
 ---
 
 **Plant oils and proteins** include lipid-rich seeds and fruits (oilseeds, nuts, avocados, olives, coconuts) and protein-rich seeds and legumes (soybean, pulses, oilseed meals). They provide essential fatty acids, fat-soluble vitamins, and protein — nutrients critical for human nutrition.

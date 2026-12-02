@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Hull 2014; Scholthof et al. 2011; King et al. 2012
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/viral_diseases/plant_viruses.md
 ---
 
 **Plant viruses** are submicroscopic infectious agents that replicate inside plant cells, causing a wide range of symptoms including mosaic patterns, stunting, necrosis, and yield loss. They are among the most important plant pathogens, causing billions of dollars in losses annually and affecting a wide range of crops and ornamental plants.

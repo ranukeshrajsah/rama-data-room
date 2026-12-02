@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/cave_cricket_ecology_and_subterranean_invertebrates.md
 ---
 
 Cave crickets—crickets that live in caves and other subterranean habitats—are among the most abundant and important animals in cave ecosystems. They are often the most visible and numerous animals in caves, and they play critical roles in cave food webs. This document describes cave cricket ecology, their adaptations, and their role in cave ecosystems.

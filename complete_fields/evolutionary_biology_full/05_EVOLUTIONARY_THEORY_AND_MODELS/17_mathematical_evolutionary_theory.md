@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-theorya
 keywords: [population genetics, selection models, drift, diffusion approximation, coalescent, adaptive dynamics, quantitative genetics, simulations]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/05_EVOLUTIONARY_THEORY_AND_MODELS/17_mathematical_evolutionary_theory.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Mathematical Evolutionary Theory

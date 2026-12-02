@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [handshake lemma, graph theory, degree, Euler, degree sum]
 sources: [Bondy & Murty "Graph Theory", Diestel "Graph Theory"]
 related: [eq-pigeonhole-principle, dm-graph-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_handshake_lemma.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Handshake Lemma

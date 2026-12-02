@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [information science, semantic web, knowledge graphs, machine-readable science, automated knowledge organization, intelligent libraries, provenance, personal knowledge management]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/24_RESEARCH_FRONTIERS_HISTORY_FUTURE/CH118_EMERGING_INFORMATION_SCIENCE_DIRECTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Emerging Information Science Directions — Semantic Infrastructure, Knowledge Graphs, and Machine-Readable Science

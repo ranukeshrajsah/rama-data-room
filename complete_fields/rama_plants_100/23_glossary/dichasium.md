@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/dichasium.md
 ---
 
 A **dichasium** is a determinate inflorescence where each flower produces two lateral branches, each bearing a flower — creating a Y-shaped branching pattern. The central flower blooms first, followed by the two lateral flowers, then their lateral flowers. Dichasiums are common in Caryophyllaceae (carnations, chickweeds) and other families.

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — REAUDIT (RESIDUAL DISPOSITION)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D34-black-holes/audit/PHYS-D34_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+reaudit_date: "2026-11-24 · **Scope:** residual flags from `audit/PHYS-D34_AUDIT.md` (status audited_with_flags) — bibliography gaps, glossary thinness, word-count shortfall, TOC actuals, cosmetic typo."
+---
 # PHYS-D34 BLACK HOLE PHYSICS & RELATIVISTIC ASTROPHYSICS — REAUDIT (RESIDUAL DISPOSITION)
 
 **Reaudit date:** 2026-11-24 · **Scope:** residual flags from `audit/PHYS-D34_AUDIT.md` (status audited_with_flags) — bibliography gaps, glossary thinness, word-count shortfall, TOC actuals, cosmetic typo.

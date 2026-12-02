@@ -1,3 +1,11 @@
+---
+title: "22.01 — Commodity Pricing Models: Convenience Yield, Storage Theory, and Gibson–Schwartz"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/01_commodity_pricing_models.md
+document_type: document
+last_reviewed: 2026-11-30
+empirical_evidence: "Convenience yield is countercyclical — it rises"
+---
 # 22.01 — Commodity Pricing Models: Convenience Yield, Storage Theory, and Gibson–Schwartz
 
 ## 1. The Unique Economics of Commodities

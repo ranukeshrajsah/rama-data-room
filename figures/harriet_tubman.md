@@ -1,3 +1,10 @@
+---
+title: Harriet tubman
+corpus_id: figures
+corpus_path: figures/harriet_tubman.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 HARRIET TUBMAN, c. 1822–1913 CE
      A TREATISE ON THE LIFE, ABOLITION, AND ENDURING

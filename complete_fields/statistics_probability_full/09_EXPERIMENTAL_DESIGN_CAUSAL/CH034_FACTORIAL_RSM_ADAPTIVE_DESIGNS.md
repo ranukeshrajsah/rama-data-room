@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [factorial design, fractional factorial, response surface methodology, RSM, optimal design, adaptive design, sequential design, clinical trial, cluster RCT]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/09_EXPERIMENTAL_DESIGN_CAUSAL/CH034_FACTORIAL_RSM_ADAPTIVE_DESIGNS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Factorial, Response Surface, and Adaptive Experimental Designs
 

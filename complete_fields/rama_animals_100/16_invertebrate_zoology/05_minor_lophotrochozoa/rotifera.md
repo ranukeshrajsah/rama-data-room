@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/rotifera.md
 ---
 
 Rotifers (wheel animalcules) are microscopic pseudocoelomate animals, typically 0.1–0.5 mm long, characterized by a ciliated corona (wheel organ) used for swimming and feeding. They are among the most abundant multicellular animals in freshwater and marine plankton and are important members of microbial food webs.

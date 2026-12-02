@@ -1,3 +1,11 @@
+---
+title: Stochastic Volatility and Rough Volatility Simulation
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/15_STOCHASTIC_VOLATILITY_ROUGH.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, Cholesky methods"
+---
 # Stochastic Volatility and Rough Volatility Simulation
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, Cholesky methods

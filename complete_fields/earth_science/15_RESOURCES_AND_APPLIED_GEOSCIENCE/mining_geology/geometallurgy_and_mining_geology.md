@@ -8,6 +8,10 @@ date: "2026-11-24"
 word_count: ~5100
 status: "first_pass"
 evidence_notes: "General technical knowledge of mining engineering and geometallurgy; deposit parameters and figures reflect published descriptions of named operations circa 2020–2025 and will evolve."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/15_RESOURCES_AND_APPLIED_GEOSCIENCE/mining_geology/geometallurgy_and_mining_geology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Geometallurgy and Mining Geology: From Ore Deposit to Extracted Product

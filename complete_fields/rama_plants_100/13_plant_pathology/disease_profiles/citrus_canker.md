@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Gottwald et al. 2002; Graham et al. 2004
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/citrus_canker.md
 ---
 
 **Citrus canker** is a bacterial disease of citrus (*Citrus` spp.) caused by *Xanthomonas citri` subsp. *citri` (pathovar A) and related strains. It produces characteristic raised, corky lesions on leaves, fruit, and twigs that reduce fruit quality and marketability; in severe cases it can cause defoliation and dieback.

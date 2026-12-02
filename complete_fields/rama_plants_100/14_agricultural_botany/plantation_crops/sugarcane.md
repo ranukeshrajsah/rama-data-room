@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/sugarcane.md
 ---
 
 **Sugarcane** (*Saccharum* spp.) is a major industrial crop grown on about 27 million hectares worldwide, primarily in Brazil, India, China, Thailand, and Pakistan. It is the world's primary source of sugar and a major source of biofuel.

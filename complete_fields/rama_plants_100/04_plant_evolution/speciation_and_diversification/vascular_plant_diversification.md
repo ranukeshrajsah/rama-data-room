@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/vascular_plant_diversification.md
 ---
 
 **Vascular plants** (tracheophytes) — plants with xylem and phloem — are the dominant group of land plants, comprising ferns, lycophytes, gymnosperms, and angiosperms. They diversified rapidly after the evolution of vascular tissue, exploiting the new possibilities of efficient transport, large size, and complex body plans. This document summarizes the evolutionary history and diversification of vascular plants.

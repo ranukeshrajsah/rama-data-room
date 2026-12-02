@@ -1,3 +1,14 @@
+---
+title: "PHYS-D27 — ERRATA 01 (dated 2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/installments/PHYS-D27-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+location: "`installments/PHYS-D27-Inst-06.md`, worked example \"Derivation of the Debye T³ law\", Step 3, Eq. (W.6.2)."
+error: The intermediate expression reads
+correction: "The prefactor must be **9N** k_B, because the Debye density of states for all three acoustic polarizations is g(ω) = 9Nω²/ω_D³ (normalized to ∫g dω = 3N modes). The corrected chain is:"
+verification: "recomputed independently — 9 × 4π⁴/15 = 12π⁴/5 = 233.78. [Level A]"
+---
 # PHYS-D27 — ERRATA 01 (dated 2026-11-24)
 
 Issued per STANDARDS_ADDENDUM §S4 following `audit/PHYS-D27_AUDIT.md`. Installment prose is not silently rewritten; corrections are recorded here.

@@ -1,3 +1,10 @@
+---
+title: "Information Economics in Finance: Adverse Selection, Akerlof, and Grossman–Stiglitz"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/08_INFORMATION_ECONOMICS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Information Economics in Finance: Adverse Selection, Akerlof, and Grossman–Stiglitz
 
 ## 1. The Information Problem in Financial Markets

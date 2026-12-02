@@ -1,3 +1,11 @@
+---
+title: "PHYS-D17 GENERAL RELATIVITY — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D17-general-relativity/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries verified real works; DOIs/ISBNs included where stable. Nothing below is fabricated; where a citation's exact page range is conventionally cited, the standard form is given."
+---
 # PHYS-D17 GENERAL RELATIVITY — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries verified real works; DOIs/ISBNs included where stable. Nothing below is fabricated; where a citation's exact page range is conventionally cited, the standard form is given.

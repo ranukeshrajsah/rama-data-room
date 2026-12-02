@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/brassicaceae.md
 ---
 
 **Brassicaceae** (the mustard or cabbage family; synonyms *Cruciferae*, *Brassicales*) is a large cosmopolitan family with roughly **3,700–4,000 species** in ~350–370 genera (POWO estimates). Members are predominantly herbs (rarely shrubs) characterized by **alternate leaves**, **4-merous flowers** with a **cruciform corolla** (cross-shaped, with four petals in two pairs), **six stamens** (four long, two short), and **silique or silicle fruits**. The family includes many important food crops, spices, and medicinal plants.

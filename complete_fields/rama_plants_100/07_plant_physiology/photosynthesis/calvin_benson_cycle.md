@@ -1,14 +1,15 @@
 ---
-title: The Calvin–Benson Cycle: Carbon Fixation in C3 Plants
+title: "The Calvin–Benson Cycle: Carbon Fixation in C3 Plants"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/photosynthesis/calvin_benson_cycle.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_plant_physiology
 subdomain: photosynthesis
 topic: calvin_benson_cycle
-document_type: mechanism
-biological_scale: molecular — cellular
+biological_scale: "molecular — cellular"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

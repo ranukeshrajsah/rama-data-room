@@ -1,3 +1,13 @@
+---
+title: "Case Study — March 2020 COVID-19 Market Crash"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/36_CASE_STUDIES/04_MARCH_2020_COVID_CRASH.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+period: "Feb 19 – Mar 23, 2020 (peak to trough: 23 trading days)"
+theme: "Pandemic shock, circuit breakers, liquidity crisis, Fed intervention, and quantitative risk failures."
+---
 # Case Study — March 2020 COVID-19 Market Crash
 
 **Status:** Deep

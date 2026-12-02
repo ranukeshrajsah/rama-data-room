@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; teff pathology literature; Ethiopian Agricultural Research Institute
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/teff_dot_blotch.md
 ---
 
 **Teff dot blotch** is the most important disease of teff (*Eragrostis tef*), a staple cereal in Ethiopia and Eritrea. It is caused by the ascomycete fungus *Pyrenophora etiolata* f.sp. *tef* (syn. *Drechslera etiolata* or *Helminthosporium etiolatum*). The disease causes severe yield losses and is a major constraint to teff production in the highlands of Ethiopia, where teff is the staple food for millions of people.

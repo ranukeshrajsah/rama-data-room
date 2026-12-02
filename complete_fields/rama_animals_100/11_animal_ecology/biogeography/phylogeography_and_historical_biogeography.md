@@ -10,6 +10,8 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: Avise 2000; Hickerson et al. 2010; Lomolino et al. 2016; Brown & Lomolino 2008
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biogeography/phylogeography_and_historical_biogeography.md
+document_type: document
 ---
 
 Phylogeography is the study of the geographic distribution of genetic lineages within species — how historical processes (glaciation, mountain uplift, continental drift, dispersal) have shaped genetic diversity across landscapes. Historical biogeography extends this to deeper time, reconstructing the geographic origins and dispersal histories of entire clades. Together, they explain why species occur where they do and why populations in different regions are genetically distinct. This document covers the methods, patterns, and findings of phylogeographic and historical biogeographic research.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coral_reef_symbiosis_and_mutualistic_relationships.md
 ---
 
 Coral reef symbiosis—the mutually beneficial relationships between corals and other organisms—are among the most important and fascinating ecological relationships on Earth. Coral reefs are built on symbioses, particularly the symbiosis between corals and photosynthetic algae (zooxanthellae), and they support diverse communities of organisms that engage in mutualistic relationships. This document describes coral reef symbiosis, the organisms involved, and the ecological significance of these relationships.

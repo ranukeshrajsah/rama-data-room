@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/01_nonbilaterians/cnidaria.md
 ---
 
 Cnidaria (corals, jellyfish, sea anemones, hydra, and allies) are radially symmetric animals defined by two epithelial layers—the epidermis and gastrodermis—separated by a gelatinous mesoglea, and by the presence of cnidocytes, the stinging cells unique to the phylum. They are among the earliest-diverging animal lineages and include the architects of coral reefs.

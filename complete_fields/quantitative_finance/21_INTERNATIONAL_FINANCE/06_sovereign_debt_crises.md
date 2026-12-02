@@ -1,3 +1,10 @@
+---
+title: "21.06 — Sovereign Debt Crises: Theory, History, and Resolution"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/06_sovereign_debt_crises.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.06 — Sovereign Debt Crises: Theory, History, and Resolution
 
 ## 1. The Sovereign Debt Problem

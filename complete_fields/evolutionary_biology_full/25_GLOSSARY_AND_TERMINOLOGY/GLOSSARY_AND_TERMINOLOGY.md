@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gloss
 keywords: [glossary, terminology, definitions, evolutionary biology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/25_GLOSSARY_AND_TERMINOLOGY/GLOSSARY_AND_TERMINOLOGY.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Glossary and Terminology of Evolutionary Biology

@@ -14,6 +14,10 @@ abstract: "Axiomatic and naive set theory: sets, operations, relations, cardinal
 keywords: [set theory, sets, cardinality, infinite sets, Cantor, ZFC, power set]
 sources: [Enderton "Elements of Set Theory", Halmos "Naive Set Theory", Jech "Set Theory"]
 related: [dm-relations-functions, dm-predicate-logic, mf-information-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/03_set_theory_basics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Set Theory: Foundations and Basic Operations

@@ -9,6 +9,10 @@ date: 2026-11-24
 word_count: 6856
 status: draft
 evidence_notes: Established mathematics and standard practice in computational geoscience; equations verified against canonical forms. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/16_MATHEMATICS_AND_COMPUTATION/mathematical_foundations/mathematical_foundations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # MATHEMATICAL FOUNDATIONS FOR EARTH SCIENCE

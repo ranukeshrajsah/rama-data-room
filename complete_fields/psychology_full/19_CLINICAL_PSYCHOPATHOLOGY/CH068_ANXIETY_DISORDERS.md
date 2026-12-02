@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-068
 keywords: [anxiety-disorders, generalized-anxiety, panic-disorder, phobia, social-anxiety, exposure-therapy]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH068_ANXIETY_DISORDERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Anxiety Disorders

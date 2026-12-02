@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/aerial_insect_migration_and_entomological_phenomena.md
 ---
 
 Aerial insects—insects that fly or are carried by wind in the atmosphere—play important roles in ecosystems and are among the most numerous and diverse animals on Earth. Many insects migrate long distances, and some form enormous swarms that can cover hundreds of square kilometres. This document describes aerial insect ecology, insect migration, and the conservation challenges aerial insects face.

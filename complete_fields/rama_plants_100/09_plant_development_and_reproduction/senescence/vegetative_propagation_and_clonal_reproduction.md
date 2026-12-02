@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/senescence/vegetative_propagation_and_clonal_reproduction.md
 ---
 
 **Vegetative propagation** is the asexual reproduction of plants through vegetative structures — rhizomes, stolons, tubers, bulbs, runners, and other modified organs — producing genetically identical offspring (clones or ramets). It is widespread across plant diversity and is the primary reproductive mode in many species, especially perennials, clonal herbs, and some trees. Vegetative propagation complements or replaces sexual reproduction, providing reliable reproduction without pollinators or seeds (see `alternation_of_generations.md`, `whole_plant_senescence.md`).

@@ -1,3 +1,10 @@
+---
+title: "19.10 — Packaging, Deployment, and Observability for Quant Systems"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/10_packaging_deployment_observability.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.10 — Packaging, Deployment, and Observability for Quant Systems
 
 ## 1. The Packaging Problem in Quantitative Finance

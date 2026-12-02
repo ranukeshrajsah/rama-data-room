@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-caseb
 keywords: [angiosperms, flowering plants, abominable mystery, Darwin, eye evolution, Pax6, convergent evolution, eusociality, haplodiploidy, ants]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/22_CASE_STUDIES_AND_LANDMARK_DISCOVERIES/case_studies_innovation_and_convergence.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Case Studies — Evolutionary Innovation and Convergence

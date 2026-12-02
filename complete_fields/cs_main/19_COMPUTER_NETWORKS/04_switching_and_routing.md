@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["RFC 826, An Ethernet Address Resolution Protocol", "RFC 1812, Requirements for IP Version 4 Routers", "RFC 2328, OSPF Version 2", "RFC 4271, A Border Gateway Protocol 4 (BGP-4)", "Kurose & Ross, Computer Networking: A Top-Down Approach"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/04_switching_and_routing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Switching and Routing

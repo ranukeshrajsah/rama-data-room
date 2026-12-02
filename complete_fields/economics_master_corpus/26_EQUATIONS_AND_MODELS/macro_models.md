@@ -1,3 +1,20 @@
+---
+title: "Macro Models — Equations & Models Archive"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/26_EQUATIONS_AND_MODELS/macro_models.md
+document_type: document
+last_reviewed: 2026-11-30
+formula: "k̇ = sf(k) − (n + g + δ)k, where k = K/L (capital per worker), s = saving rate, f(k) = production per worker, n = population growth, g = technological progress rate, δ = depreciation rate."
+variables: "k = capital-labor ratio; s = saving rate; f(k) = output per worker; n = labor force growth; g = TFP growth; δ = depreciation."
+units: "k, y in currency or physical units per worker; rates dimensionless (per year)."
+assumptions: "Closed economy; constant returns to scale; diminishing returns to capital; exogenous saving rate; no human capital (in basic model); Cobb–Douglas or CES production."
+origin: "Solow (1956), Swan (1956); extended by Mankiw–Romer–Weil (1992) with human capital."
+interpretation: "Capital deepening (k rises) until depreciation + dilution balance investment. Steady state: sf(k*) = (n+g+δ)k*. Growth rate of output per worker = g (exogenous); level effects from saving rate, population growth, depreciation."
+applications: "Growth accounting, convergence analysis, development policy, cross-country income comparisons."
+limitations: "Exogenous saving rate — no optimization; exogenous technological progress; no human capital (in basic model); assumes closed economy."
+extensions: "Endogenous growth (AK, Romer); human capital; open economy (Mundell–Fleming); multiple sectors; human capital (Mankiw–Romer–Weil); quality-adjusted labor."
+numerical_example: "Cobb–Douglas y = k^0.3, s = 0.2, n = 0.01, g = 0.02, δ = 0.05. Steady state: 0.2·k^0.3 = (0.01+0.02+0.05)k = 0.08k ⇒ k^0.7 = 2.5 ⇒ k* = 2.5^{1/0.7} ≈ 2.5^{1.4286} ≈ 3.64. y* = 3.64^0.3 ≈ 1.47. Output growth = g = 2% per year. If s rises to 0.25: 0.25·k^0.3 = 0.08k ⇒ k^0.7 = 3.125 ⇒ k* = 3.125^{1.4286} ≈ 4.86, y* ≈ 1.60 — higher saving rate raises steady-state level but not growth rate."
+---
 # Macro Models — Equations & Models Archive
 
 Scope: growth models, business-cycle models, monetary models, and labor-market models. All formulas assume standard neoclassical or Keynesian conventions. **Every model is conditional on its assumptions; none is a universal law.**

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/27_evaluation/known_limitations.md
 ---
 
 This document honestly records the known gaps, thin domains, uncertainties, and planned expansions of the Rama Plants corpus. It is updated at each evaluation cycle and should be read alongside `coverage_matrix.md` (which tracks structural coverage) — this file tracks *quality* and *substance* gaps that the coverage matrix cannot capture.

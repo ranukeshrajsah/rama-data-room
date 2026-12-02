@@ -11,6 +11,9 @@ status: first_pass
 last_reviewed: null
 source_mix: "established tsunami science (USGS, NOAA/PTWC, UNESCO IOC, peer-reviewed literature) + documented historical events; no fabricated citations"
 notes: "Companion treatise on generation mechanisms (earthquake, landslide, volcanic, impact), shallow-water dynamics c=sqrt(gh), refraction/shoaling, warning systems (PTWC/JMA/INCOIS), landmark events (1755 Lisbon to 2022 Tonga), paleotsunami deposits, models (MOST, COMCOT, GeoClaw), and DRR."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/13_NATURAL_HAZARDS/tsunamis/tsunami_science.md
+document_type: document
 ---
 
 # Tsunami Science: Generation, Propagation, Warning, and Risk Reduction

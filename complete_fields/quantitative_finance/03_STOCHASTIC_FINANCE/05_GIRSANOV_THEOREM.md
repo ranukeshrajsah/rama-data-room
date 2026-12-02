@@ -1,3 +1,10 @@
+---
+title: Girsanov Theorem in Quantitative Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/05_GIRSANOV_THEOREM.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Girsanov Theorem in Quantitative Finance
 
 ## Definition

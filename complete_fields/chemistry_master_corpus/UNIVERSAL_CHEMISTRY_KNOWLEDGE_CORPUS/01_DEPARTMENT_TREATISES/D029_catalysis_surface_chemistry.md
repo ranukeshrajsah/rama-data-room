@@ -1,3 +1,10 @@
+---
+title: "D029 — Catalysis and Surface Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D029_catalysis_surface_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D029 — Catalysis and Surface Chemistry
 - Domain ID: D029
 - Department: VI — Reaction Chemistry and Chemical Dynamics

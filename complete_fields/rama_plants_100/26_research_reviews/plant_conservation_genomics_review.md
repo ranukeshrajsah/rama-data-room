@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_conservation_genomics_review.md
 ---
 
 **Conservation genomics** — the application of genomic tools to the conservation of biodiversity — has transformed our ability to understand, monitor, and protect threatened plant species. This review synthesizes current understanding of conservation genomics: its methods, applications, successes, limitations, and the ongoing debates about its role in plant conservation.

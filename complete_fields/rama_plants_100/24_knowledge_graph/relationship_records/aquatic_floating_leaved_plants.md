@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Aquatic Plants: Floating-Leaved and Emergent Species
+title: "Relationship Records — Aquatic Plants: Floating-Leaved and Emergent Species"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/aquatic_floating_leaved_plants.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: aquatic_floating_leaved_plants
-document_type: dataset
 evidence_type: observational
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

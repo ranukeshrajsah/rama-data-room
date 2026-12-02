@@ -16,6 +16,10 @@ sources:
 evidence_class: empirically_measured
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/28_GENERATIVE_AI/02_large_language_models.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Large Language Models

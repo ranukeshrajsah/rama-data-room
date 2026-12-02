@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/isoetes.md
 ---
 
 *Isoetes* L. is the quillwort genus of the family Isoetaceae, containing roughly 150–200 species of small, aquatic or amphibious lycophytes distributed worldwide. Quillworts are the only living members of the order Isoetales and are important components of freshwater ecosystems.

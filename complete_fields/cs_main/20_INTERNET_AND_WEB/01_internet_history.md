@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["Leiner et al., 'A Brief History of the Internet', Internet Society, 1997/2003", "Abbate, 'Inventing the Internet', MIT Press, 1999", "RFC 1, 'Host Software', 1969", "Berners-Lee, 'Weaving the Web', 1999", "Castells, 'The Rise of the Network Society', 1996"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/01_internet_history.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Internet's History

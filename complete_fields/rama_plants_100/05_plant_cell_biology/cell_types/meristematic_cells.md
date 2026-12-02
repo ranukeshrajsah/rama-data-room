@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_types/meristematic_cells.md
 ---
 
 **Meristematic cells** are the undifferentiated, actively dividing cells that constitute the plant's growth centers — the **meristems**. They are small, densely cytoplasmic cells with large nuclei, small vacuoles, and minimal specialization, capable of indefinite division and differentiation into any cell type. Meristems are the engines of plant growth: the **apical meristems** at root and shoot tips drive primary growth (elongation), while **lateral meristems** (cambium) drive secondary growth (thickening).

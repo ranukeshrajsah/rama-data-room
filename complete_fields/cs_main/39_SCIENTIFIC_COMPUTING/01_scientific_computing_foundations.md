@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["sc-002", "sc-003", "sc-004", "sc-009", "sc-010"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/39_SCIENTIFIC_COMPUTING/01_scientific_computing_foundations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Scientific Computing and Numerical Simulation

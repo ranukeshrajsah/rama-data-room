@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/31_knowledge_graph/relationship_and_trait_records.md
 ---
 
 # Relationship and Trait Records for the Zoological Knowledge Graph

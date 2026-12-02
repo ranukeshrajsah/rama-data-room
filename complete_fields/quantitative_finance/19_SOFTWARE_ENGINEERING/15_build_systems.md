@@ -1,3 +1,10 @@
+---
+title: "19.15 — Build Systems, Dependency Management, and Reproducible Compilation for Quant Code"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/15_build_systems.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.15 — Build Systems, Dependency Management, and Reproducible Compilation for Quant Code
 
 ## 1. The Build Problem in Quantitative Finance

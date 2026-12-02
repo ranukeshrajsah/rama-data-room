@@ -1,3 +1,11 @@
+---
+title: "PHYS-D18 ATOMIC PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are verified real publications/works. DOIs/ISBNs included where stable. In-text citations use the key **[D18-Bnn]**, where `nn` is the entry number below. No fabricated citations — every entry is a known, real publication."
+---
 # PHYS-D18 ATOMIC PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are verified real publications/works. DOIs/ISBNs included where stable. In-text citations use the key **[D18-Bnn]**, where `nn` is the entry number below. No fabricated citations — every entry is a known, real publication.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/remote_sensing_and_vegetation_monitoring.md
 ---
 
 Remote sensing and vegetation monitoring use satellite, aerial, and drone imagery to observe, measure, and track plant cover, health, and dynamics across landscapes and through time. It provides the spatial and temporal data needed for large-scale ecological assessment, agriculture, forestry, and climate change monitoring (see `gis_in_botany.md`, `ecological_and_vegetation_modeling.md`).

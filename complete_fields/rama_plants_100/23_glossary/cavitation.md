@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/cavitation.md
 ---
 
 **Cavitation** is the formation of air bubbles (embolisms) in xylem — it breaks the continuous water column and blocks water transport. Cavitation occurs when xylem water pressure drops below the vapor pressure of water — typically under drought, freeze-thaw cycles, or mechanical stress.

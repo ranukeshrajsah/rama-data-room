@@ -1,19 +1,23 @@
 ---
+title: Definition and Scope of Computer Science
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/01_definition_and_scope.md
+document_type: document
+last_reviewed: 2026-11-24
 id: cs-foundations-definition-scope
 agent: agent_foundations_math
 created: 2026-11-24
 updated: 2026-11-24
-version: "0.1"
-title: "Definition and Scope of Computer Science"
+version: 0.1
 domain: foundations_of_computer_science
 subdomain: discipline_identity
 evidence_class: widely_accepted_practice
 verification_status: reviewed_against_standard_curricula
 status: DRAFT COMPLETE
 abstract: "A rigorous account of what computer science is: its subject matter, boundaries relative to mathematics and engineering, the computer-science-as-discipline debate, and the organizational structure of the field."
-keywords: [computer science, discipline definition, computer-science-as, scope, theory, systems, applications]
-sources: [ACM/IEEE-CS Computer Science Curricula 2013, Denning et al. "What is CS?" 1989, Seymour 1967 "Some philosophical aspects of CS"]
-related: [cs-foundations-history-computation, cs-foundations-philosophy-computation]
+keywords: "[computer science, discipline definition, computer-science-as, scope, theory, systems, applications]"
+sources: "[ACM/IEEE-CS Computer Science Curricula 2013, Denning et al. \"What is CS?\" 1989, Seymour 1967 \"Some philosophical aspects of CS\"]"
+related: "[cs-foundations-history-computation, cs-foundations-philosophy-computation]"
 ---
 
 # Definition and Scope of Computer Science

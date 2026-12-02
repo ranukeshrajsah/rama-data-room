@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-9
 keywords: [bacterial genetics, plasmids, operons, gene regulation, transformation, transduction, conjugation, recombination, mobile genetic elements, horizontal gene transfer, antibiotic resistance]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/009_bacterial_genetics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bacterial Genetics

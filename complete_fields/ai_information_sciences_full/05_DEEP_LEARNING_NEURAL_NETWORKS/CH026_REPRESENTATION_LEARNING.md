@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div04rem-05
 keywords: [representation learning, embeddings, latent space, feature learning, word embeddings, contrastive learning, disentangled representations, dimensionality reduction, manifold learning, word2vec, BERT embeddings]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/05_DEEP_LEARNING_NEURAL_NETWORKS/CH026_REPRESENTATION_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Representation Learning: Embeddings, Latent Spaces, and What Neural Networks Learn

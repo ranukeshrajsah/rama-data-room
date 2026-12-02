@@ -4,6 +4,10 @@ authoring_agent: AG-04
 date: 2026-11-24
 status: Treatise draft
 scope: Geological time scale, Precambrian and Phanerozoic Earth history, mass extinctions, paleogeography, paleoclimate proxies, and the Anthropocene debate
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/historical_geology/earth_history.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 <!-- authoring_agent=AG-04; date=2026-11-24 -->

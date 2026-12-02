@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, with centres in the tropics, southern
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Fabaceae); POWO; Legume Phylogeny Working Group; Lewis et al. 2005; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/fabaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Fabaceae (Leguminosae) — Major Genera Catalogue

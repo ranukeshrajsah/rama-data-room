@@ -11,6 +11,10 @@ format_notes: >
   location | tectonic setting | significance. Ages are approximate; entries
   flagged "uncertain" have published ages that vary. No fabricated citations —
   significance notes are descriptive only.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/20_REFERENCE_DATABASES/formations/geological_formations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Geological Formations Reference Database

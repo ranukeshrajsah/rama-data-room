@@ -1,3 +1,10 @@
+---
+title: "10. XVA Desk Operations: Pricing, Hedging, and Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/10_xva_desk_operations.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10. XVA Desk Operations: Pricing, Hedging, and Management
 
 ## 10.1 Introduction

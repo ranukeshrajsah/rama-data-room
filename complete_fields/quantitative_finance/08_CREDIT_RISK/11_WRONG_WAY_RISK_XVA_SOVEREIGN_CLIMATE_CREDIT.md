@@ -1,3 +1,10 @@
+---
+title: "08.11 Wrong-Way Risk, XVA Credit Components, Sovereign Credit, and Climate Credit Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/11_WRONG_WAY_RISK_XVA_SOVEREIGN_CLIMATE_CREDIT.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08.11 Wrong-Way Risk, XVA Credit Components, Sovereign Credit, and Climate Credit Risk
 
 ## 1. Introduction and Notation

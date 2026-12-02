@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/dung_beetle_ecology_and_nutrient_cycling.md
 ---
 
 Dung beetles—beetles of the superfamily Scarabaeoidea that feed on and use animal dung—are among the most important and fascinating insects on Earth. They play critical roles in nutrient cycling, soil health, and ecosystem function. This document describes dung beetle ecology, their diverse behaviors, and their ecological importance.

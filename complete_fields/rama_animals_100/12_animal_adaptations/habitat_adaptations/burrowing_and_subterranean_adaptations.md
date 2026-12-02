@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Burda et al. 2000; Marsh 1985; Lacey et al. 2000; White 2005
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/burrowing_and_subterranean_adaptations.md
+document_type: document
 ---
 
 Burrowing and subterranean life are widespread strategies in animals — from insects and spiders to mammals, reptiles, amphibians, and even some fish. Burrows provide refuge from predators, extreme temperatures, and desiccation; they also provide stable microclimates and access to underground resources. This document covers the morphological, physiological, and behavioural adaptations for burrowing and life underground.

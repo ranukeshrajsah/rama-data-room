@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/leaf_venation.md
 ---
 
 **Leaf venation** describes the arrangement of veins (vascular bundles) in the leaf blade — their pattern, branching, and connection. The two main types are **reticulate** (net-like, with veins branching and rejoining) and **parallel** (veins running parallel from base to margin). Venation is a key diagnostic character — reticulate venation is typical of eudicots, parallel venation of monocots — though exceptions exist.

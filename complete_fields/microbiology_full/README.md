@@ -1,3 +1,10 @@
+---
+title: "Microbiology Master Corpus (MMC)"
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Microbiology Master Corpus (MMC)
 
 Research-grade microbiology corpus: all microbial groups (bacteria, archaea, viruses, fungi, protozoa, microalgae, communities), molecular → planetary scale.

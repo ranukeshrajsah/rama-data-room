@@ -1,3 +1,10 @@
+---
+title: "DOMAIN INDEX — Universal Physics Knowledge Corpus"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/00_MASTER_INDEX/DOMAIN_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # DOMAIN INDEX — Universal Physics Knowledge Corpus
 
 *Updated 2026-11-25 (regenerated from disk after full audit cycle; supersedes all earlier hand-maintained statuses). Status values: PLANNED | PLANNING | IN PROGRESS | INSTALLMENTS COMPLETE — AUDIT PENDING | COMPLETE (audited) | NEEDS REVISION.*

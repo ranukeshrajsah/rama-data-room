@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/vertebrate_brain_and_spinal_cord_physiology.md
 ---
 
 The vertebrate **central nervous system (CNS)** — brain and spinal cord — is the most sophisticated information-processing system known, coordinating sensation, movement, cognition, homeostasis, and behavior. Its organization reflects both deep evolutionary conservation (the same major regions across all vertebrates) and remarkable species-specific specialization (the enormous variation in relative size and structure across taxa). This document covers CNS anatomy, neuronal signaling, sensory and motor pathways, higher functions, and the comparative diversity of vertebrate brains.

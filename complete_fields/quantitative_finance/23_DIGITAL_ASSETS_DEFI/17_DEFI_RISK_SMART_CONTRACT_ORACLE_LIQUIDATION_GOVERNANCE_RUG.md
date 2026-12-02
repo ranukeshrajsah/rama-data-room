@@ -1,3 +1,10 @@
+---
+title: "23.17 Risk in DeFi: Smart Contract, Oracle, Liquidation, Governance, and Rug Risks"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/17_DEFI_RISK_SMART_CONTRACT_ORACLE_LIQUIDATION_GOVERNANCE_RUG.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.17 Risk in DeFi: Smart Contract, Oracle, Liquidation, Governance, and Rug Risks
 
 ## 1. Introduction and Notation

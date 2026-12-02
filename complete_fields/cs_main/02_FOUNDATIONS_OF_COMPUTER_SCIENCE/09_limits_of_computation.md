@@ -14,6 +14,10 @@ abstract: "The fundamental limits of computation: undecidability (halting proble
 keywords: [undecidability, halting problem, Rice's theorem, complexity lower bounds, physical limits, Church-Turing]
 sources: [Turing 1936, Rice 1953, Sipser "Introduction to the Theory of Computation", Arora & Barak "Computational Complexity"]
 related: [cs-foundations-models-computation, cs-foundations-philosophy-computation]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/09_limits_of_computation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Limits of Computation

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/wallacea_transition.md
 ---
 
 **Wallacea** is the transitional zone between the Asian (Sunda) and Australian (Sahul) biogeographic realms, comprising the islands of **Sulawesi, Maluku (Moluccas), and Nusa Tenggara (Lesser Sunda Islands)**, plus parts of the Philippines. Named for Alfred Russel Wallace, who recognized the faunal discontinuity there in the 1850s, Wallacea is also a major **floristic transition zone** — its plant flora mixes Malesian (Asian) and Australasian elements in varying proportions, creating a distinctive and botanically rich region.

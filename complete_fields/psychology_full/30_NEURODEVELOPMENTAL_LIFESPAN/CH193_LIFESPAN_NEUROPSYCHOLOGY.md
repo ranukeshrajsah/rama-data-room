@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-193
 keywords: [lifespan-neuropsychology, cognitive-aging, dementia, assessment, plasticity]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH193_LIFESPAN_NEUROPSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Lifespan Neuropsychology and Cognitive Aging

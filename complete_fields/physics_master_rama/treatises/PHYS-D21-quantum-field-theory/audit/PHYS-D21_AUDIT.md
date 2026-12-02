@@ -1,3 +1,11 @@
+---
+title: "PHYS-D21 QUANTUM FIELD THEORY — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/audit/PHYS-D21_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** all 12 installments, plan files, 00_metadata.json."
+---
 # PHYS-D21 QUANTUM FIELD THEORY — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent review pass per `standards/AUDIT_PROMPT.md` · **Scope:** all 12 installments, plan files, 00_metadata.json.

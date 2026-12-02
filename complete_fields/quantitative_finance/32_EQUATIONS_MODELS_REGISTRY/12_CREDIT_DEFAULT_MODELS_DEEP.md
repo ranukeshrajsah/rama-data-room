@@ -1,3 +1,12 @@
+---
+title: "Credit and Default Models — Deep Registry"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/12_CREDIT_DEFAULT_MODELS_DEEP.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Structural credit models beyond Merton (Leland, fire-sale), reduced-form intensity models, copula-based portfolio credit (Gaussian/Li, t-copula, Clayton), and hybrid structural–reduced-form. Extends `03_CREDIT_RISK_MODELS.md`."
+---
 # Credit and Default Models — Deep Registry
 
 **Status:** Deep (expanded)

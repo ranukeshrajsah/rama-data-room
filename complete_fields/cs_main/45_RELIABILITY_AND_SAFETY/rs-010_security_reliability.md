@@ -13,6 +13,10 @@ sources: ["Avizienis et al., 'Basic Concepts' (2004)", "NIST Cybersecurity Frame
 evidence_class: widely_accepted_practice
 related: [rs-001, rs-005, rs-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/45_RELIABILITY_AND_SAFETY/rs-010_security_reliability.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Security and Reliability: The Intersection of Cybersecurity and Dependability

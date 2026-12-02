@@ -1,3 +1,10 @@
+---
+title: "Structured Products: Principal-Protected, Reverse Convertibles, Autocallables, and Buffered Notes"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/05_STRUCTURED_PRODUCTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Structured Products: Principal-Protected, Reverse Convertibles, Autocallables, and Buffered Notes
 
 ## 1. Overview

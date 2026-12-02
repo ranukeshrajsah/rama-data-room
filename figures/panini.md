@@ -1,3 +1,10 @@
+---
+title: Panini
+corpus_id: figures
+corpus_path: figures/panini.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                             PANINI
         The Grammarian Who Invented Generative Grammar

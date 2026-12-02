@@ -1,3 +1,10 @@
+---
+title: Antonio Gramsci
+corpus_id: figures
+corpus_path: figures/antonio_gramsci.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Antonio Gramsci
 
 ## Early life and political formation

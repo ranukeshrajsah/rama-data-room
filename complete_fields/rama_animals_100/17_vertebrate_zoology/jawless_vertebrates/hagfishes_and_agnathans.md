@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/jawless_vertebrates/hagfishes_and_agnathans.md
 ---
 
 Hagfishes (class Myxini) are the most basal living craniates, a group of eel-like, scaleless, jawless marine animals known for producing copious slime and for their primitive body plan. They are the only living craniates that lack a vertebral column; the notochord persists as the principal axial skeleton throughout life. Hagfishes are found in deep-sea and shallow-water environments worldwide and are critical for understanding the origin of craniates and vertebrates.

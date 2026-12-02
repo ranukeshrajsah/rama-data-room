@@ -1,17 +1,21 @@
 ---
-id: dm-010
 title: "VR/AR/MR: Immersive Computing and the Metaverse"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-010_vr_ar_mr.md
+document_type: document
+last_reviewed: 2026-11-25
+id: dm-010
 domain: digital_media_and_games
 subdomain: vr_ar_mr
 abstract: "Virtual, augmented, and mixed reality technologies create immersive digital experiences that blend the physical and virtual worlds. This treatise covers the technical foundations of immersive computing (displays, tracking, rendering), VR/AR/MR hardware and platforms, interaction paradigms, the metaverse concept and its challenges, and the current state and future of immersive media."
-keywords: [VR, AR, MR, metaverse, immersive computing, head-mounted display, spatial computing, presence, interaction, Quest, HoloLens]
+keywords: "[VR, AR, MR, metaverse, immersive computing, head-mounted display, spatial computing, presence, interaction, Quest, HoloLens]"
 agent: agent_society_history
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: ["LaViola, '3D User Interfaces" (2017)", "Slater & Wilbur, 'A Framework for Immersive Virtual Environments' (1997)", "Meta Quest documentation", "Apple Vision Pro documentation", "IEEE VR conference proceedings"]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[\"LaViola, '3D User Interfaces\" (2017)\", \"Slater & Wilbur, 'A Framework for Immersive Virtual Environments' (1997)\", \"Meta Quest documentation\", \"Apple Vision Pro documentation\", \"IEEE VR conference proceedings\"]"
 evidence_class: empirically_measured
-related: [dm-001, dm-005, dm-011]
+related: "[dm-001, dm-005, dm-011]"
 status: DRAFT COMPLETE
 ---
 

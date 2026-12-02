@@ -1,3 +1,10 @@
+---
+title: "15 — Futures and Basis Trading Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/15_Futures_Basis_Trading.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15 — Futures and Basis Trading Strategies
 
 ## 15.1 The Futures Market

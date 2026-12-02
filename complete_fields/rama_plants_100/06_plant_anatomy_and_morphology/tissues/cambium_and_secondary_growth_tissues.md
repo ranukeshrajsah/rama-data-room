@@ -10,6 +10,7 @@ geographic_scope: global — gymnosperms and dicots predominantly
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/tissues/cambium_and_secondary_growth_tissues.md
 ---
 
 **Secondary growth** is the increase in girth of stems and roots produced by lateral meristems — primarily the **vascular cambium** and the **phellogen (cork cambium)**. It produces wood (secondary xylem), inner bark (secondary phloem), and periderm. This document focuses on the meristems and their products; see `secondary_growth_and_wood_formation.md` for the developmental process in stems.

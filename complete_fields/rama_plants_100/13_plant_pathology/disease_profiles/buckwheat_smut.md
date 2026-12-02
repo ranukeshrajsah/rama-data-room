@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; buckwheat pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/buckwheat_smut.md
 ---
 
 **Buckwheat flower smut** is a disease of common buckwheat (*Fagopyrum esculentum*) caused by the basidiomycete fungus *Ustilago esculenta* (or more recently classified as *Microbotryum esculentae*; the taxonomy of this pathogen has been revised). It is one of the most important diseases of buckwheat, causing severe yield losses by replacing developing grains with dark, powdery spore masses. The disease is unique among smuts in that it specifically infects the flowers (ovaries) of the host, not the vegetative tissues.

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_mineralized_skeleton.md
 ---
 
 The vertebrate skeleton is one of the most important innovations in animal evolution, providing support, protection, and leverage for locomotion. This document reviews the evolution, structure, and function of the vertebrate skeleton, with emphasis on bone and cartilage.

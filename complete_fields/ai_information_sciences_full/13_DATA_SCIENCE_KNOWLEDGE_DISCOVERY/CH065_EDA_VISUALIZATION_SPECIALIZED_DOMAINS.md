@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div13-15
 keywords: [EDA, exploratory data analysis, data visualization, visual analytics, causal inference, experiment design, dashboards, scientific data, geospatial data, time series, biomedical data]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/13_DATA_SCIENCE_KNOWLEDGE_DISCOVERY/CH065_EDA_VISUALIZATION_SPECIALIZED_DOMAINS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Exploratory Data Analysis, Visualization, Methods, and Specialized Domains

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-071
 keywords: [personality-disorders, borderline-personality, cluster-a, cluster-b, cluster-c, dialectical-behavior-therapy, personality-traits]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH071_PERSONALITY_DISORDERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Personality Disorders

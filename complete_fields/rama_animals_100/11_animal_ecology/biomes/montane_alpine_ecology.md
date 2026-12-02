@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Whittaker 1967; Holdridge 1967; Körner 2003; Price et al. 2011
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/montane_alpine_ecology.md
+document_type: document
 ---
 
 Montane (mountain) and alpine ecosystems are defined by elevation — temperature decreases with altitude, creating compressed climate zones. Montane forests transition to alpine meadows and tundra at high elevations — supporting unique animal communities adapted to cold, thin air, and seasonal extremes. This document examines montane and alpine ecology.

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/boreal_forest_north_america.md
 ---
 
 **The North American boreal forest** (taiga) comprises the coniferous and mixed forests of **Alaska, Canada, and the northern United States** — the southernmost extension of the great **circumboreal belt** that encircles the Northern Hemisphere. It is characterized by cold winters, short growing seasons, and dominant conifers — **spruce, fir, pine, larch, and hemlock** — with a rich understory of shrubs, mosses, and lichens; see *boreal_and_temperate_europe.md* for the European boreal context and *arctic_and_subarctic_north_america.md* for the Arctic tundra north of the treeline.

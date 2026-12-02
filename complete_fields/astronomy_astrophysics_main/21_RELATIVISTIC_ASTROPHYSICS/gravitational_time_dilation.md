@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-relastro
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/21_RELATIVISTIC_ASTROPHYSICS/gravitational_time_dilation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gravitational Time Dilation

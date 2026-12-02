@@ -1,3 +1,11 @@
+---
+title: "21.10 — Safe Haven Currencies, FX Intervention, and International Portfolio Theory"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/10_safe_haven_intervention_portfolios.md
+document_type: document
+last_reviewed: 2026-11-30
+evidence: "During crises (2008, 2020, 2022), USD appreciates sharply"
+---
 # 21.10 — Safe Haven Currencies, FX Intervention, and International Portfolio Theory
 
 ## 1. Safe Haven Currencies and Flight to Quality

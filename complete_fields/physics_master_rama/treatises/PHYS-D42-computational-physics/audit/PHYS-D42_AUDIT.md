@@ -1,3 +1,13 @@
+---
+title: "PHYS-D42 COMPUTATIONAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D42-computational-physics/audit/PHYS-D42_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 | **Auditor:** independent review pass (standards/AUDIT_PROMPT.md)"
+scope: "13 installments, 62,081 words (`wc -w`), all 15 TOC parts claimed complete."
+method: "full read of plan files + spot verification of every worked example's arithmetic; cross-check of section coverage vs. TOC_AND_ALLOCATION.md; bibliography key verification; standards review (all 20 investigation items)."
+---
 # PHYS-D42 COMPUTATIONAL PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 | **Auditor:** independent review pass (standards/AUDIT_PROMPT.md)

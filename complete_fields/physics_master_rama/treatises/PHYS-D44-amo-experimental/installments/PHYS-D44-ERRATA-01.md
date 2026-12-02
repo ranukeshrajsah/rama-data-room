@@ -1,3 +1,11 @@
+---
+title: "PHYS-D44 — ERRATA 01 (dated corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/installments/PHYS-D44-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Authority:** `standards/STANDARDS_ADDENDUM.md` S4 and `standards/AUDIT_PROMPT.md` — corrections are issued as dated errata installments; **the installment prose is not silently edited**. This document is authoritative: wherever an installment contradicts an entry below, the entry below governs. Source audit: `audit/PHYS-D44_AUDIT.md` (ERRATA E1–E11). Severity labels follow the audit."
+---
 # PHYS-D44 — ERRATA 01 (dated corrections)
 
 **Date:** 2026-11-24 · **Authority:** `standards/STANDARDS_ADDENDUM.md` S4 and `standards/AUDIT_PROMPT.md` — corrections are issued as dated errata installments; **the installment prose is not silently edited**. This document is authoritative: wherever an installment contradicts an entry below, the entry below governs. Source audit: `audit/PHYS-D44_AUDIT.md` (ERRATA E1–E11). Severity labels follow the audit.

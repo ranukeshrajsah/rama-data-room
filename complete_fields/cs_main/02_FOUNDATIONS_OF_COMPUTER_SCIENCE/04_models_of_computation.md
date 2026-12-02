@@ -14,6 +14,10 @@ abstract: "The major formal models of computation — Turing machines, lambda ca
 keywords: [models of computation, Turing machine, lambda calculus, finite automaton, pushdown automaton, register machine, cellular automaton]
 sources: [Turing 1936, Church 1936, Sipser "Introduction to the Theory of Computation", Hopcroft & Ullman "Introduction to Automata Theory"]
 related: [cs-foundations-history-computation, cs-foundations-limits-computation]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/04_models_of_computation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Models of Computation

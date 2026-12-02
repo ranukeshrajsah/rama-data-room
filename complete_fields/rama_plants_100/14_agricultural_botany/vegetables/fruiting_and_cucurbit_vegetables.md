@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/vegetables/fruiting_and_cucurbit_vegetables.md
 ---
 
 This document covers **fruiting vegetables** (tomato, pepper, eggplant) and **cucurbit vegetables** (cucumber, squash, melon, pumpkin).

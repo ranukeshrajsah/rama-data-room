@@ -1,3 +1,11 @@
+---
+title: 03 asch 1951 conformity experiments
+corpus_id: main
+corpus_path: main/03_research_papers/03_asch_1951_conformity_experiments.md
+document_type: document
+last_reviewed: 2026-11-30
+asch_conformity_experiments: OPINIONS AND SOCIAL PRESSURE
+---
 ================================================================================
 ASCH CONFORMITY EXPERIMENTS: OPINIONS AND SOCIAL PRESSURE
 A Comprehensive Treatise on Solomon Asch's Landmark Study of Conformity

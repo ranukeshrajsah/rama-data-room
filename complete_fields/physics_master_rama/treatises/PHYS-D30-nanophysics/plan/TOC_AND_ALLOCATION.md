@@ -1,3 +1,12 @@
+---
+title: "PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24"
+structure_note: "The corpus's universal 15-part spine is retained because Parts 13–15 (reference archive, critical synthesis, bibliography) are mandatory and should not be compressed. The requested “~13 parts” is interpreted as the compact blueprint envelope; the domain still uses the 15-part template."
+---
 # PHYS-D30 NANOPHYSICS AND MESOSCOPIC PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 9 | **Research cutoff:** 2026-11-24

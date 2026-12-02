@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Norberg 1990; Dudley et al. 2007; Jackson & Schuerger 2018; Yeaton 1987
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/gliding_and_passive_aerial_locomotion.md
+document_type: document
 ---
 
 Gliding — unpowered aerial locomotion — has evolved independently many times in animals. Gliders move through air without flapping, converting gravitational potential energy into horizontal distance. Gliding allows animals to move between trees, escape predators, access food, and colonize new habitats without the cost of powered flight. This document covers the diversity of gliding adaptations and their ecological significance.

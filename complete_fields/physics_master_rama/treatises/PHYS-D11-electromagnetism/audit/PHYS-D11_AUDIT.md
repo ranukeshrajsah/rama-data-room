@@ -1,3 +1,13 @@
+---
+title: "PHYS-D11 ELECTROMAGNETISM — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D11-electromagnetism/audit/PHYS-D11_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor pass:** post-installment independent review per `standards/AUDIT_PROMPT.md` and S4 protocol."
+scope: "12 installments, ~67,500 words, all 15 TOC parts."
+method: "Full read of all installments; numerical recomputation of every worked example with stated parameters; citation-key verification against `plan/BIBLIOGRAPHY.md`; coverage check against `plan/TOC_AND_ALLOCATION.md`."
+---
 # PHYS-D11 ELECTROMAGNETISM — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor pass:** post-installment independent review per `standards/AUDIT_PROMPT.md` and S4 protocol.

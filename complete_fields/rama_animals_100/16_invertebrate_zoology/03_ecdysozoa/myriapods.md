@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: subphylum
 anatomical_system: integumentary, digestive, nervous, excretory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/myriapods.md
 ---
 
 Myriapoda is a subphylum of arthropods containing centipedes (Chilopoda) and millipedes (Diplopoda), plus smaller groups like pauropods and symphylans. With over 16,000 described species, myriapods are elongated, multi-legged terrestrial animals found in soil, leaf litter, caves, and other moist habitats.

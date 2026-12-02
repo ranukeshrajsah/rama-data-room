@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Day et al. 1989; Kennish 2002; Elliott & Whitfield 2011; Baird & Kenny 1997
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/estuary_coastal_ecology.md
+document_type: document
 ---
 
 Estuaries are semi-enclosed coastal bodies where rivers meet the sea — brackish water, high productivity, and diverse animal communities. Estuaries include bays, lagoons, salt marshes, and mangroves — supporting critical nursery habitat for fish and invertebrates. This document examines estuary and coastal ecosystem ecology.

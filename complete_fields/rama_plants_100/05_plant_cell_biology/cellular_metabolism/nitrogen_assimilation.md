@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_metabolism/nitrogen_assimilation.md
 ---
 
 **Nitrogen assimilation** is the process by which plants convert inorganic nitrogen (nitrate, ammonium) into organic nitrogen (amino acids, proteins, nucleic acids) — a critical bottleneck in plant growth and productivity. Plants obtain nitrogen primarily as nitrate (NO₃⁻) from soil (the dominant form in most soils) or ammonium (NH₄⁺) (preferred form but less abundant); they must reduce nitrate to ammonium and then assimilate it into amino acids through the **GS/GOGAT cycle**.

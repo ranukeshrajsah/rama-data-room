@@ -1,12 +1,16 @@
 ---
+title: "Case Study — Rolls-Royce TotalCare: Predictive Maintenance at Aerospace Scale"
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/31_CASE_STUDIES_APPLICATIONS/predictive_maintenance.md
+document_type: document
+last_reviewed: 2026-11-29
 domain_id: AIIS-31-CASE-09
-title: Case Study — Rolls-Royce TotalCare: Predictive Maintenance at Aerospace Scale
 author_agent: agent-support-collections
 status: draft
 created: 2026-11-29
 last_updated: 2026-11-29
-keywords: [predictive maintenance, aerospace, sensor data, prognostics]
-evidence_labels: [ESTABLISHED]
+keywords: "[predictive maintenance, aerospace, sensor data, prognostics]"
+evidence_labels: "[ESTABLISHED]"
 ---
 
 # Case Study — Rolls-Royce TotalCare: Predictive Maintenance at Aerospace Scale

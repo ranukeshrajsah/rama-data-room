@@ -1,3 +1,12 @@
+---
+title: "PHYS-D24 — QUANTUM INFORMATION PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/audit/PHYS-D24_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` + `standards/STANDARDS_ADDENDUM.md` S4 · **Scope:** all 12 installments, `plan/` artifacts, `00_metadata.json`, `plan/BIBLIOGRAPHY.md` (B01–B159)."
+treated_as_audited: "`installments/PHYS-D24-Inst-01.md` … `PHYS-D24-Inst-12.md` (85,944 words, all 15 parts)."
+---
 # PHYS-D24 — QUANTUM INFORMATION PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` + `standards/STANDARDS_ADDENDUM.md` S4 · **Scope:** all 12 installments, `plan/` artifacts, `00_metadata.json`, `plan/BIBLIOGRAPHY.md` (B01–B159).

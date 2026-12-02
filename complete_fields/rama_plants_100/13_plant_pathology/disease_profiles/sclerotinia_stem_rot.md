@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press Compendium of Canola Diseases; canola pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sclerotinia_stem_rot.md
 ---
 
 **Canola Sclerotinia stem rot**, also called **white mold**, is a serious disease of canola (*Brassica napus* and *B. rapa*) caused by the ascomycete fungus *Sclerotinia sclerotiorum*. It is one of the most important diseases of canola, causing severe yield losses in susceptible cultivars, particularly in cool, humid conditions during flowering and pod development. The disease is characterized by wilting, stem rot, and premature plant death.

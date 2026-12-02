@@ -1,3 +1,10 @@
+---
+title: "11. Order-Flow Toxicity: VPIN and Kyle's Lambda"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/11_Order_Flow_Toxicity_VPIN.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11. Order-Flow Toxicity: VPIN and Kyle's Lambda
 
 ## 11.1 The Concept of Toxicity

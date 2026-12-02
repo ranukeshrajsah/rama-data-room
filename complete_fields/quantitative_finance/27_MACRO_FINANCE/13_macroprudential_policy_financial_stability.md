@@ -1,3 +1,11 @@
+---
+title: "13 — Macroprudential Policy and the Financial Stability Nexus"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/13_macroprudential_policy_financial_stability.md
+document_type: document
+last_reviewed: 2026-11-30
+examples: "UK LTV limits (2014), Canada stress tests, Hong Kong LTV/DTI caps, Australia investor loan caps."
+---
 # 13 — Macroprudential Policy and the Financial Stability Nexus
 
 ## 13.1 The Case for Macroprudential Policy

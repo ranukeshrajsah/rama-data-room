@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/refugia_and_glacial_history.md
 ---
 
 **Glacial refugia** are areas where plant populations survived the coldest phases of the Pleistocene ice ages, serving as sources for the postglacial recolonization of deglaciated terrain. The concept is central to understanding why modern temperate floras have particular geographic structures: many species that are now widespread were once restricted to small, scattered refuges, and the genetic and taxonomic signatures of those refuges persist in today's populations.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/plant_phenotyping_and_image_analysis.md
 ---
 
 Plant phenotyping and image analysis automate the measurement of plant traits from images — extracting morphological, physiological, and developmental parameters from RGB, hyperspectral, thermal, and 3D imaging data. Image-based phenotyping is central to high-throughput phenotyping (HTP), enabling large-scale trait measurement for breeding, genetics, and stress research (see `phenomics.md`).

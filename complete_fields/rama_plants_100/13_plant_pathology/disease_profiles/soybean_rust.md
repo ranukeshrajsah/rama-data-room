@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Hartman et al. 2015; Twengström et al. 1997
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/soybean_rust.md
 ---
 
 **Asian soybean rust** is caused by the basidiomycete *Phakopsora pachyrhizi` Syd. & P. Syd. It is the most important disease of soybean (*Glycine max` (L.) Merr.) worldwide, causing devastating losses in tropical and subtropical regions; it can reduce yield by up to 80% in severe epidemics.

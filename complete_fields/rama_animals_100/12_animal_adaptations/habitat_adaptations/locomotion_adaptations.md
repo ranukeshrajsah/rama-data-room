@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Alexander 2003; Hildebrand 1995; Carrano 1999; Garland & Janis 1993
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/locomotion_adaptations.md
+document_type: document
 ---
 
 Locomotion is fundamental to animal life — finding food, mates, shelter, and avoiding predators. Animals have evolved diverse locomotor adaptations — walking, running, jumping, swimming, flying, climbing — optimized for different habitats, speeds, and efficiency. This document examines locomotion adaptations and their mechanisms.

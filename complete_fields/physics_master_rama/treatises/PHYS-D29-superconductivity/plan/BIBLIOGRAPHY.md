@@ -1,3 +1,11 @@
+---
+title: "PHYS-D29 SUPERCONDUCTIVITY & SUPERFLUIDITY — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. Entries marked *(flagged)* contain a bibliographic detail I could not verify with confidence — treat page numbers, years, or ISBNs as approximate. No fabricated citations: every entry corresponds to a real publication I am confident exists; only secondary details may need checking."
+---
 # PHYS-D29 SUPERCONDUCTIVITY & SUPERFLUIDITY — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. Entries marked *(flagged)* contain a bibliographic detail I could not verify with confidence — treat page numbers, years, or ISBNs as approximate. No fabricated citations: every entry corresponds to a real publication I am confident exists; only secondary details may need checking.

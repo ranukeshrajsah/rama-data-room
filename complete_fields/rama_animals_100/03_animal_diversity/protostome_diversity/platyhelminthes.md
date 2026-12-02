@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/platyhelminthes.md
 ---
 
 Platyhelminthes (flatworms) are a diverse phylum of unsegmented, dorsoventrally flattened worms with over 20,000 described species. They include free-living flatworms (turbellarians), parasitic flukes (trematodes), tapeworms (cestodes), and parasitic monogeneans. Flatworms are characterized by a gastrovascular cavity with a single opening (no through-gut), no body cavity (acoelomate), and a simple nervous system. Many species are important parasites of humans and other animals, while free-living species are important in freshwater and marine ecosystems. Their phylogenetic position — whether they are early-diverging bilaterians or nested within Lophotrochozoa — is debated. This document profiles flatworm diversity, anatomy, ecology, and evolutionary significance.

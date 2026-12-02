@@ -13,6 +13,10 @@ sources: ["Pharr et al. — Physically Based Rendering 3rd ed.", "Kajiya 1986 re
 evidence_class: mathematically_proven
 related: [cg-006, cg-007, cg-011]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/05_ray_tracing_path_tracing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Ray Tracing and Path Tracing

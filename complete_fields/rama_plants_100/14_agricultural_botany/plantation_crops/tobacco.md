@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/tobacco.md
 ---
 
 **Tobacco** (*Nicotiana tabacum* L.) is a major industrial crop grown on about 3 million hectares worldwide, primarily in China, Brazil, India, the United States, and Zimbabwe. It is valued for its leaves used to produce cigarettes, cigars, and other tobacco products.

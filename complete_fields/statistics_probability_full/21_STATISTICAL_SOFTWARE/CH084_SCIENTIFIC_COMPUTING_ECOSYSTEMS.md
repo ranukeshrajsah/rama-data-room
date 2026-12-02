@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [NumPy, SciPy, pandas, Polars, statsmodels, scikit-learn, statsmodels, scientific computing, data frames, machine learning, statistical software ecosystem]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/21_STATISTICAL_SOFTWARE/CH084_SCIENTIFIC_COMPUTING_ECOSYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Statistical Software Ecosystems — NumPy, SciPy, pandas, Polars, statsmodels, scikit-learn, and Visualization

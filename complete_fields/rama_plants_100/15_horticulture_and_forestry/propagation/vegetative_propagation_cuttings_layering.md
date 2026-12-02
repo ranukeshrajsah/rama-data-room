@@ -10,6 +10,7 @@ geographic_scope: global — all clonally propagated plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/propagation/vegetative_propagation_cuttings_layering.md
 ---
 
 **Vegetative propagation** is the production of plants from vegetative parts — stems, leaves, roots, or other plant organs — rather than from seeds. It is used to propagate plants that do not produce viable seeds, to preserve genetic identity (clones), to produce plants faster than seed propagation, and to propagate cultivars that do not breed true from seed. Common methods include cuttings, layering, division, and tissue culture.

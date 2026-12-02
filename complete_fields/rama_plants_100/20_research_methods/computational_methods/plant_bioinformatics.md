@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/20_research_methods/computational_methods/plant_bioinformatics.md
 ---
 
 Plant bioinformatics is the application of computational methods to plant biology — analyzing genomic, transcriptomic, proteomic, metabolomic, and phenotypic data to understand gene function, evolution, diversity, and breeding. It underpins modern plant science: genome assembly, annotation, variant calling, expression analysis, phylogenetics, and predictive modeling all require specialized bioinformatics pipelines adapted to plant-specific challenges (see `plant_genomics.md`, `transcriptomics.md`; see `phylogenomic_analysis.md`, `plant_phenotyping_and_image_analysis.md`).

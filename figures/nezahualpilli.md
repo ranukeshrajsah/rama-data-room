@@ -1,3 +1,10 @@
+---
+title: Nezahualcoyotl
+corpus_id: figures
+corpus_path: figures/nezahualpilli.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Nezahualcoyotl
 
 Nezahualcoyotl, commonly known as Nezahualpilli, was the tlatoani (ruler) of the city-state of Texcoco in the Valley of Mexico during the 15th century. He succeeded his father Tlotzin in 1402 and ruled until 1472, presiding over one of the most intellectually and politically sophisticated states in the pre-Columbian Americas. Under his leadership Texcoco became a major power rivaling Tenochtitlan, and he was remembered by his subjects and later chroniclers as a wise, just, and beloved ruler.

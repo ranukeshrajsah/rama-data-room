@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cell_signaling/plasmodesmatal_transport.md
 ---
 
 **Plasmodesmata** are membrane-lined channels that connect the cytoplasm of adjacent plant cells, forming the **symplast** — a continuous cytoplasmic network through which water, metabolites, hormones, RNAs, proteins, and signals move between cells. Plasmodesmatal transport is the primary route for short-distance intercellular communication in plants and underlies both local tissue coordination and long-distance systemic signaling.

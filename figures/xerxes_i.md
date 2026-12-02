@@ -1,3 +1,10 @@
+---
+title: Xerxes I
+corpus_id: figures
+corpus_path: figures/xerxes_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Xerxes I
 
 ## Rise and Accession

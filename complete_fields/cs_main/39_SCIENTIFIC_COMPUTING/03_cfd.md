@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["sc-001", "sc-004", "sc-008", "sc-010"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/39_SCIENTIFIC_COMPUTING/03_cfd.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Computational Fluid Dynamics

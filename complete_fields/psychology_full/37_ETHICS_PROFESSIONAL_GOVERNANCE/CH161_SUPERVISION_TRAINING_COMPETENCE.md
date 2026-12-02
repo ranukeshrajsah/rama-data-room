@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-161
 keywords: [supervision, clinical-training, professional-competence, competency-based-education, continuing-education, licensure]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH161_SUPERVISION_TRAINING_COMPETENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Supervision, Training, and Professional Competence

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [logistic regression, odds ratio, multinomial logit, ordinal regression, proportional odds, conditional logistic, separation, Firth correction]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/14_CATEGORICAL_COUNT_DATA/CH054_LOGISTIC_ORDINAL_REGRESSION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Logistic, Multinomial, and Ordinal Regression for Categorical Outcomes
 

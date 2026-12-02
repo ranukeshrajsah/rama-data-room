@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.3
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~7,000 (this installment)"
+completion_status: "IN PROGRESS — Installment 4 of 10"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–5 complete; many-body theory (PHYS-D26), topology (PHYS-D20)"
+primary_subjects: "Theoretical frameworks for superconductivity and superfluidity — phenomenological, microscopic, unconventional, vortex, Josephson, superfluid, topological"
+related_domains: As Installment 01
+mathematical_requirements: As Part 4
+experimental_requirements: None assumed
+primary_sources: "London 1935/1938; Ginzburg–Landau 1950; BCS 1957; Gor'kov 1959; Eliashberg 1960; Leggett 1975; Read–Green 2000; Kitaev 2001; Monthoux–Pines–Lonzarich 2007; Fradkin et al. 2015"
+secondary_sources: "Tinkham; Schrieffer; de Gennes; Orlando et al.; Leggett; Vollhardt & Wölfle; Waldram; Annett"
+known_limitations: "Installments 5–10 pending; Parts 7–15 incomplete"
+next_installment: "PHYS-D29-Inst-05.md (Part 7 Part A: superconducting phenomena)"
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

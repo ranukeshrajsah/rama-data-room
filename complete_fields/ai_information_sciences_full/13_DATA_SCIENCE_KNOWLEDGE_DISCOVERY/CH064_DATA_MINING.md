@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div13-15
 keywords: [data mining, association rules, classification, clustering, sequential patterns, anomaly detection, graph mining, text mining, process mining, predictive modeling]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/13_DATA_SCIENCE_KNOWLEDGE_DISCOVERY/CH064_DATA_MINING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Data Mining and Pattern Discovery

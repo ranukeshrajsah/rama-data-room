@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [microbiome, human health, dysbiosis, correlation, causation, disease, probiotics, prebiotics, FMT, uncertainty, evidence]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/14_MICROBIOMES/CH073_microbiome_and_human_health.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbiome and Human Health: Dysbiosis, Evidence, and Uncertainty

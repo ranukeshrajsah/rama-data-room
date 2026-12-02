@@ -1,3 +1,11 @@
+---
+title: 03 russian revolution
+corpus_id: main
+corpus_path: main/01_important_events/03_russian_revolution.md
+document_type: document
+last_reviewed: 2026-11-30
+the_russian_revolution: "CAUSES, COURSE, AND CONSEQUENCES"
+---
 ================================================================================
 THE RUSSIAN REVOLUTION: CAUSES, COURSE, AND CONSEQUENCES
 A Comprehensive Treatise on the Event That Created the Soviet Union

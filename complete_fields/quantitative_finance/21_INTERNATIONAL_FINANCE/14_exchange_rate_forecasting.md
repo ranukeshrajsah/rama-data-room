@@ -1,3 +1,10 @@
+---
+title: "21.14 — Exchange Rate Forecasting: Models, Signals, and Empirical Evidence"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/14_exchange_rate_forecasting.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.14 — Exchange Rate Forecasting: Models, Signals, and Empirical Evidence
 
 ## 1. The Forecasting Problem

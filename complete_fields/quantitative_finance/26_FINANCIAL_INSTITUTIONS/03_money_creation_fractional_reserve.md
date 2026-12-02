@@ -1,3 +1,10 @@
+---
+title: 03. Money Creation and Fractional Reserve Banking
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/03_money_creation_fractional_reserve.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03. Money Creation and Fractional Reserve Banking
 
 ## 3.1 Introduction

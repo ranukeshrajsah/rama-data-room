@@ -10,6 +10,7 @@ geographic_scope: global — native to India and Southeast Asia, now cultivated 
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/species/mucuna_pruriens.md
 ---
 
 ## Identification

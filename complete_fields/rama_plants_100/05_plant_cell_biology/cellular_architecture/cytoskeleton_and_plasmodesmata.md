@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/cytoskeleton_and_plasmodesmata.md
 ---
 
 The **cytoskeleton** of plant cells comprises three polymer systems — **microtubules**, **actin filaments (microfilaments)**, and **intermediate filaments** — that organize the cytoplasm, position organelles, direct intracellular transport, and generate the mechanical forces underlying cell shape and division. **Plasmodesmata** are membrane-lined channels that connect the cytoplasm of adjacent plant cells, forming the symplastic network through which water, metabolites, RNAs, proteins, and signals move between cells. Together, the cytoskeleton and plasmodesmata define how plant cells are internally organized and how they communicate — two functions that are tightly coupled because cytoskeletal elements regulate plasmodesmal transport and plasmodesmal connections coordinate cytoskeletal behavior across cells.

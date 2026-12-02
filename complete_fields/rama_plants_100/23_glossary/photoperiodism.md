@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/photoperiodism.md
 ---
 
 **Photoperiodism** is the physiological response of plants to the length of day and night — the measurement of photoperiod (day length) controls flowering, dormancy, and other developmental processes. Plants are classified as **short-day** (flower when days are short), **long-day** (flower when days are long), or **day-neutral** (flower regardless of photoperiod).

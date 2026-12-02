@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: order
 anatomical_system: integumentary, digestive, nervous, reproductive, respiratory
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/crustacean_orders.md
 ---
 
 Crustaceans are divided into numerous orders and classes, each with distinct body plans, life histories, and ecological roles. This document surveys the major crustacean groups, their defining features, and representative species. For general crustacean anatomy and physiology, see `crustaceans.md`.

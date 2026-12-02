@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/zygomorphic_flower.md
 ---
 
 A **zygomorphic flower** (or **bilaterally symmetric** flower) has bilateral symmetry — it can be divided into two equal halves only by one vertical plane through the center. Examples include orchids, peas, snapdragons, and many other flowers. Zygomorphy is a derived condition that evolved multiple times in angiosperms.

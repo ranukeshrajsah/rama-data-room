@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/bilaterian_zoology/extreme_environment_animals.md
 ---
 
 Earth's most extreme environments — the deep sea, polar regions, deserts, high altitudes, and hydrothermal vents — are home to remarkable animals that have evolved extraordinary adaptations to survive conditions that would be lethal to most life. These extremophile animals challenge our assumptions about the limits of life and provide insights into the evolution of adaptations, the origins of life, and the potential for life elsewhere in the universe. This document reviews the major groups of extreme-environment animals and the adaptations that allow them to survive.

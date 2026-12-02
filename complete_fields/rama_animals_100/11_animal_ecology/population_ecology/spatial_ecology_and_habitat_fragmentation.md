@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Turner, Gardner & O'Neill 2001; Fahrig 2003; Harrison 1992; Laurance et al. 2002
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/population_ecology/spatial_ecology_and_habitat_fragmentation.md
+document_type: document
 ---
 
 Spatial ecology studies how the spatial arrangement of habitats, resources, and populations affects ecological processes. Habitat fragmentation — the breaking of continuous habitat into smaller, isolated patches — is one of the most pervasive consequences of human land use and a major driver of biodiversity loss. This document covers spatial ecology principles, fragmentation effects, and landscape-level processes.

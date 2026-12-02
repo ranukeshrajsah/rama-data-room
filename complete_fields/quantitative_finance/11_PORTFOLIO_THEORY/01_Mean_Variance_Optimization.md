@@ -1,3 +1,10 @@
+---
+title: "01 — Mean-Variance Optimization: Theory, Practice, and Pathologies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/01_Mean_Variance_Optimization.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 01 — Mean-Variance Optimization: Theory, Practice, and Pathologies
 
 ## 1.1 The Markowitz Framework

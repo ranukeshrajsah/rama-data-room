@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/01_nonbilaterians/placozoa.md
 ---
 
 Placozoans are millimeter-scale, flattened marine animals that were discovered only in 1883 and remain among the least understood multicellular organisms. The phylum contains very few described species—historically only *Trichoplax adhaerens*—though molecular work indicates substantial cryptic diversity.

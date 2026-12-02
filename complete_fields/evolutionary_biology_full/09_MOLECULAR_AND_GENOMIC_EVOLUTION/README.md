@@ -1,3 +1,10 @@
+---
+title: 09 Molecular And Genomic Evolution
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/09_MOLECULAR_AND_GENOMIC_EVOLUTION/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 09 Molecular And Genomic Evolution
 
 Part VIII — Molecular evolution, comparative genomics, phylogenomics, horizontal gene transfer, transposable elements, gene duplication.

@@ -1,3 +1,10 @@
+---
+title: Joan of arc
+corpus_id: figures
+corpus_path: figures/joan_of_arc.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       JOAN OF ARC
        A Comprehensive Historical Biography

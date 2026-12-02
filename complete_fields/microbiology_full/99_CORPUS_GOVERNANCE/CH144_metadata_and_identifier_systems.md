@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [metadata, identifiers, NCBI TaxID, GenBank, RefSeq, UniProt, KEGG, LPSN, GTDB, ICTV, MycoBank, BacDive, SILVA]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/99_CORPUS_GOVERNANCE/CH144_metadata_and_identifier_systems.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Metadata and Identifier Systems in Microbial Databases

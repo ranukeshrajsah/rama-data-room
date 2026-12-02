@@ -1,3 +1,10 @@
+---
+title: Edward Said
+corpus_id: figures
+corpus_path: figures/edward_said.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Edward Said
 
 ## Life and Formation

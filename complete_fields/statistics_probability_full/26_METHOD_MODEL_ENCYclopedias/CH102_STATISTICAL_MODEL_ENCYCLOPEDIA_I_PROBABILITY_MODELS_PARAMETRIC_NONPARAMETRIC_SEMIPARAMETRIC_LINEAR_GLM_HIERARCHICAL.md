@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p26
 keywords: [probability models, exponential family, parametric models, nonparametric models, semiparametric models, linear regression, generalized linear models, mixed effects, multilevel models, hierarchical models, likelihood, identifiability]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/26_METHOD_MODEL_ENCYclopedias/CH102_STATISTICAL_MODEL_ENCYCLOPEDIA_I_PROBABILITY_MODELS_PARAMETRIC_NONPARAMETRIC_SEMIPARAMETRIC_LINEAR_GLM_HIERARCHICAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Model Encyclopedia I — Probability Models, Parametric, Nonparametric and Semiparametric Families, Linear and Generalized Linear Models, and Hierarchical Models
 

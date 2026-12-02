@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/nutrition_and_breeding/animal_breeding_systems_and_selection_methods.md
 ---
 
 This document expands on *Animal Breeding and Genetic Improvement* with detailed coverage of breeding systems, selection methods, and breeding programme structures used in livestock production.

@@ -1,3 +1,10 @@
+---
+title: Filippo brunelleschi
+corpus_id: figures
+corpus_path: figures/filippo_brunelleschi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     FILIPPO BRUNELLESCHI
               A Comprehensive Biographical and Architectural Study

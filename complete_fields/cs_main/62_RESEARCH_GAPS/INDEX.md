@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["gaps.json"]
 evidence_class: preliminary
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/62_RESEARCH_GAPS/INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Research Gaps

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Poulton 1890; Cott 1940; Edmunds 1974; Mappes et al. 2005
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/aposematism.md
+document_type: document
 ---
 
 Aposematism is the use of warning signals — bright colours, patterns, sounds, smells — to advertise unprofitability or danger to predators. Aposematic animals are typically toxic, venomous, or unpalatable — the warning signal is honest, deterring predators from attacking. This document examines aposematism in depth.

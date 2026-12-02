@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/llanos_and_orinoco_floodplains.md
 ---
 
 **The Llanos and Orinoco floodplain flora** comprises the vascular plants of the **Llanos** (the vast tropical grasslands of Venezuela and Colombia) and the **Orinoco River floodplains** — a region of ~370,000 km² of seasonally flooded savanna, gallery forest, and wetland that is one of the most distinctive grassland ecosystems in South America. It is characterized by an exceptionally diverse flora of roughly **3,000–4,000 vascular plant species**, high endemism in the floodplain and gallery forest communities, and a flora shaped by the extreme seasonality of flooding — see *amazonian_flora.md* for the adjacent rainforest and *pampas_flora.md* for the temperate grassland analogue.

@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bonan & Shugart 1989; Viereck 1979; Kasischke & Turetsky 2006; Stocks et al. 2002
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/boreal_forest_ecology.md
+document_type: document
 ---
 
 Boreal forest (taiga) is the world's largest terrestrial biome — circumpolar coniferous forests across northern Eurasia and North America. Boreal forests are cold, with long winters and short summers — dominated by spruce, fir, pine, and larch. This document examines boreal forest ecology and its animal communities.

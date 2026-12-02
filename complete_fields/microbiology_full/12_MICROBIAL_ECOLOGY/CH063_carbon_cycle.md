@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [carbon cycle, photosynthesis, respiration, fermentation, methanogenesis, methanotrophy, carbonate, dissolved organic carbon, microbial carbon pump, remineralization]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/12_MICROBIAL_ECOLOGY/CH063_carbon_cycle.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Microbial Carbon Cycle

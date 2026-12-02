@@ -1,3 +1,11 @@
+---
+title: "22.09 — Weather Derivatives and Commodity-Linked Financial Products"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/09_weather_derivatives.md
+document_type: document
+last_reviewed: 2026-11-30
+example: "If daily average temperature is 75°F:"
+---
 # 22.09 — Weather Derivatives and Commodity-Linked Financial Products
 
 ## 1. Weather Risk and the Case for Weather Derivatives

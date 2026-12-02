@@ -1,3 +1,10 @@
+---
+title: "D076 — Agricultural and Soil Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D076_agricultural_soil_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D076 — Agricultural and Soil Chemistry
 
 - Domain ID: D076

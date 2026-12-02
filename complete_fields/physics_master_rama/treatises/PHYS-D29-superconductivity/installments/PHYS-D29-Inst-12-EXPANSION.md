@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/installments/PHYS-D29-Inst-12-EXPANSION.md
+document_type: treatise
+last_reviewed: 2026-11-25
+document_id: PHYS-D29
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 29
+domain_title: "Superconductivity & Superfluidity"
+version: 1.10
+date_created: 2026-11-25
+last_revised: 2026-11-25
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "~9,000 (this installment)"
+completion_status: "EXPANSION — post-audit depth pass (audit finding A3 / recommendations R1, R2, R3)"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Installments 01–11 complete; Parts 2 (history), 6 (unconventional SC), 7a (superfluids), 9 (applications), 13 (archive)"
+primary_subjects: "Unconventional superconductors deep-dive; superfluid ³He/⁴He details; applications engineering; extended glossary"
+related_domains: "As Installments 01–11"
+mathematical_requirements: "As Parts 4–6, 8"
+experimental_requirements: None assumed
+---
 # PHYSICS DOMAIN 29 — SUPERCONDUCTIVITY & SUPERFLUIDITY
 
 ```

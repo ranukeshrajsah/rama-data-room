@@ -1,3 +1,10 @@
+---
+title: "18_GALAXIES — Department Index"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 18_GALAXIES — Department Index
 
 Department of extragalactic astronomy covering galaxy types,

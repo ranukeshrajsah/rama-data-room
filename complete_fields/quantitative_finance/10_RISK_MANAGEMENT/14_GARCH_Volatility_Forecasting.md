@@ -1,3 +1,10 @@
+---
+title: "14 — GARCH Models, Volatility Forecasting, and Time-Series Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/14_GARCH_Volatility_Forecasting.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14 — GARCH Models, Volatility Forecasting, and Time-Series Risk
 
 ## 14.1 Volatility Clustering and GARCH

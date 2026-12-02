@@ -1,3 +1,10 @@
+---
+title: Ampere
+corpus_id: figures
+corpus_path: figures/ampere.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    ANDRÉ-MARIE AMPÈRE
                     A Comprehensive Scientific Biography

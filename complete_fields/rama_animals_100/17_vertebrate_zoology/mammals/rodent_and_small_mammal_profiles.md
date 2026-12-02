@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/rodent_and_small_mammal_profiles.md
 ---
 
 Small mammals—rodents, rabbits and hares, shrews, moles, hedgehogs, tree shrews, colugos, and their relatives—are the most species-rich and ecologically diverse group of mammals. This document provides detailed profiles of the major small mammal orders and families.

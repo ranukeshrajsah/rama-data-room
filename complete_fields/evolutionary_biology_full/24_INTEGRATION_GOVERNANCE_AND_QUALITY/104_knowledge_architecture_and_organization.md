@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-gov
 keywords: [knowledge architecture, master index, cross-references, controlled vocabulary, researcher database, organism database, citation database, update tracking]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/24_INTEGRATION_GOVERNANCE_AND_QUALITY/104_knowledge_architecture_and_organization.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Knowledge Architecture and Organization — Indices, Hierarchies, and Databases

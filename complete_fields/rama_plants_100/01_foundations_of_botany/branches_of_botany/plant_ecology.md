@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/branches_of_botany/plant_ecology.md
 ---
 
 Plant ecology is the study of how plants interact with their environment and with each other — how they are distributed, how they compete for resources, how they respond to disturbance, and how they shape and are shaped by the ecosystems they inhabit. It is the largest-scale branch of botany: where physiology studies individual plants and systematics studies evolutionary relationships, ecology studies patterns at the population, community, and ecosystem levels. For the organismal context see `plant_physiology.md`; for spatial patterns see `phytogeography.md`; for conservation applications see `conservation_botany.md`.

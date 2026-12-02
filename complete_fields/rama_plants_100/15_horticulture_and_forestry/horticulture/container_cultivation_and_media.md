@@ -10,6 +10,7 @@ geographic_scope: global — greenhouse and field container production
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/container_cultivation_and_media.md
 ---
 
 **Container cultivation** is the production of plants in discrete volumes of growing medium — pots, trays, bags, or beds — rather than in field soil. It underpins most modern floriculture, greenhouse vegetable production, and container nursery stock. **Growing media** are engineered substrates formulated to provide physical support, aeration, water retention, and nutrient delivery; they are the critical input determining plant performance.

@@ -1,3 +1,10 @@
+---
+title: Muhammad yunus
+corpus_id: figures
+corpus_path: figures/muhammad_yunus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MUHAMMAD YUNUS
         A Comprehensive Biography of the Banker to the Poor

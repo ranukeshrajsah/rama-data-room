@@ -11,6 +11,8 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: Pickett & White 1985; Connell 1978; Scheffer et al. 2001
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/disturbance/disturbance_dynamics.md
+document_type: document
 ---
 
 Disturbance — any discrete event that disrupts ecosystem structure and function — is a natural and often essential feature of ecosystems. Fires, storms, floods, droughts, insect outbreaks, and volcanic eruptions create openings, reset succession, and maintain biodiversity. This document covers disturbance regimes, ecological succession, and regime shifts — the possibility that ecosystems can flip between alternative stable states.

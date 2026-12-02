@@ -1,3 +1,10 @@
+---
+title: "06 — Professional Certifications: FRM, CFA, PRM, and Alternatives"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/06_certifications_frm_cfa_prm.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06 — Professional Certifications: FRM, CFA, PRM, and Alternatives
 
 ## 6.1 Why Certifications Matter

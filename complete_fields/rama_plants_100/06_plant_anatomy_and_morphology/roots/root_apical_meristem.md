@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_apical_meristem.md
 ---
 
 The **root apical meristem (RAM)** is the zone of cell division at the root tip that produces all root tissues. Unlike the shoot apical meristem, the RAM is protected by the root cap and has a distinct organization optimized for growth through soil and gravity sensing. It is the developmental engine that establishes root tissue organization and produces the root cap, root hairs, and all specialized root structures.

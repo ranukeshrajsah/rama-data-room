@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-ch088
 keywords: [classroom-climate, school-climate, classroom-management, positive-behavior-support, school-safety, belonging, academic-press]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH088_CLASSROOM_SCHOOL_CLIMATE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Classroom and School Climate

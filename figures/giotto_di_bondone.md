@@ -1,3 +1,10 @@
+---
+title: Giotto di bondone
+corpus_id: figures
+corpus_path: figures/giotto_di_bondone.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     GIOTTO DI BONDONE
              A Comprehensive Biography

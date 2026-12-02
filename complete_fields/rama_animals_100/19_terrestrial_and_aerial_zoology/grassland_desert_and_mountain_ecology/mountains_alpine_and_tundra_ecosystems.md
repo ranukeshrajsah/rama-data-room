@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/mountains_alpine_and_tundra_ecosystems.md
 ---
 
 Mountains, alpine zones, and tundra are cold, harsh ecosystems found at high altitudes and high latitudes. They are characterized by low temperatures, short growing seasons, strong winds, and often permafrost (in the Arctic tundra). Despite their severity, these ecosystems support a surprising diversity of life, including plants and animals that have evolved remarkable adaptations to survive in cold, nutrient-poor, and physically demanding environments. This document describes the structure and ecology of mountain, alpine, and tundra ecosystems, the adaptations of their organisms, and the threats they face.

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/mycorrhizal_networks_and_forest_nutrient_exchange.md
 ---
 
 Mycorrhizal networks—underground networks of fungal hyphae that connect plants—are among the most fascinating and important ecological systems on Earth. Mycorrhizal fungi form symbioses with plant roots, exchanging nutrients and water for sugars produced by photosynthesis. These networks connect plants in forests, allowing them to share resources and communicate. This document describes mycorrhizal networks, their function, and their ecological significance.

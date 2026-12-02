@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/aerial_ecology_and_conservation/birds_and_aerial_ecology.md
 ---
 
 Birds are the most diverse and widespread group of flying vertebrates, with over 10,000 described species occupying every terrestrial and marine habitat on Earth except the interiors of Antarctica and the highest mountains. They range from tiny hummingbirds to large ostriches and penguins, and they exhibit an extraordinary diversity of behaviours, adaptations, and ecological roles. This document describes the biology and ecology of birds, their adaptations for flight and life in diverse habitats, their ecological roles, and the conservation challenges they face.

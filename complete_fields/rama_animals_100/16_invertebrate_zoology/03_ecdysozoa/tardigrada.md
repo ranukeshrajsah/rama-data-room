@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/tardigrada.md
 ---
 
 Tardigrades (water bears, moss piglets) are microscopic to near-microscopic animals famous for their extraordinary ability to survive extreme conditions—complete desiccation, freezing, high radiation, vacuum, and even the vacuum of space. They are a major ecdysozoan lineage and have become a model for studying stress tolerance and the limits of animal life.

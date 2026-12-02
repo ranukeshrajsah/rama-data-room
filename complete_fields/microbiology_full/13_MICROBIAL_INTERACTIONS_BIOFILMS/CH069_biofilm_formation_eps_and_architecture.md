@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [biofilm, EPS, extracellular polymeric substances, attachment, adhesion, architecture, microcolony, quorum sensing, surface colonization]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/13_MICROBIAL_INTERACTIONS_BIOFILMS/CH069_biofilm_formation_eps_and_architecture.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Biofilm Formation: Attachment, Extracellular Polymeric Substances, and Architecture

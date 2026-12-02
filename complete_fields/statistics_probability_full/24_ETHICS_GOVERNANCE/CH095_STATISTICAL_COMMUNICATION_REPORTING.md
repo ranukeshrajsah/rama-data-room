@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p24
 keywords: [statistical communication, uncertainty communication, confidence intervals, p-values, natural frequencies, effect sizes, practical significance, reporting standards, TRIPOD, CONSORT, STROBE, reproducible reporting, risk communication, statistical literacy]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/24_ETHICS_GOVERNANCE/CH095_STATISTICAL_COMMUNICATION_REPORTING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Communication and Reporting — Uncertainty, Effect Sizes, Transparency, and Public Risk Communication
 

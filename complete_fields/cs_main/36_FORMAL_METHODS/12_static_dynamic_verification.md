@@ -13,6 +13,10 @@ sources: ["Cousot & Cousot 1977 abstract interpretation", "King 1976 symbolic ex
 evidence_class: mathematically_proven
 related: [fm-002, fm-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/36_FORMAL_METHODS/12_static_dynamic_verification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Static Analysis, Abstract Interpretation, and Dynamic Verification

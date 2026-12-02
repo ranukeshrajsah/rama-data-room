@@ -1,3 +1,10 @@
+---
+title: "08 — Building a Quantitative Research Platform: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/08_building_a_research_platform.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08 — Building a Quantitative Research Platform: End-to-End Case Study
 
 ## 8.1 Situation and Mandate

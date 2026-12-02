@@ -1,3 +1,10 @@
+---
+title: Thomas paine
+corpus_id: figures
+corpus_path: figures/thomas_paine.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    THOMAS PAINE
          A Comprehensive Historical Biography

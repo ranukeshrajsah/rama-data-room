@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p25-27-v2
 keywords: [sufficiency, factorization theorem, completeness, minimal sufficiency, Rao-Blackwell, Lehmann-Scheffe, UMVUE, Fisher information, Cramer-Rao bound, Neyman-Pearson lemma, exponential family, ancillarity]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/25_THEOREM_PROOF_LIBRARY/CH099_STATISTICAL_THEOREMS_SUFFICIENCY_INFORMATION_OPTIMALITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Theorem Library I — Sufficiency, Completeness, Rao–Blackwell, Lehmann–Scheffé, Fisher Information, Neyman–Pearson
 

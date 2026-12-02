@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 6455, The WebSocket Protocol", "RFC 7692, Compression Extensions for WebSocket", "MDN WebSocket API", "Socket.IO documentation"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/14_websockets_realtime.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # WebSockets and Real-Time Web Communication

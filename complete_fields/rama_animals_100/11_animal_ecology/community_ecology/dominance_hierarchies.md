@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schjelderup-Ebbe 1922; de Waal 1989; Chase et al. 2002; Fuzessery et al. 2016
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/dominance_hierarchies.md
+document_type: document
 ---
 
 Dominance hierarchies are ranked social structures — individuals hold positions from dominant to subordinate, determining access to resources, mates, and space. Hierarchies reduce conflict by establishing clear rules — dominant individuals get priority, subordinates defer. This document examines dominance hierarchies in depth.

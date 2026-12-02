@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [pathogens, infectious diseases, bacterial pathogens, viral pathogens, fungal pathogens, protozoan pathogens, virulence, disease profiles, ICD-11, MeSH, pathogens database, VFDB, CDC]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/06_DISEASES_PATHOGENS/CH126_diseases_pathogens_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Diseases and Pathogens Encyclopedia: Human and Animal Pathogen Records

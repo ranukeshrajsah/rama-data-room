@@ -12,6 +12,10 @@ evidence_notes: |
   they are intended as teaching-level approximations rather than a substitute
   for a cited composition table. No fabricated citations are used; Further
   Reading lists canonical published works and datasets.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/04_GEOCHEMISTRY/elemental_geochemistry/elemental_geochemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Elemental Geochemistry

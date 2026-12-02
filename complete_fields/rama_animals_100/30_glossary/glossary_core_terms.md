@@ -1,15 +1,16 @@
 ---
-title: Glossary of Core Zoological Terms (Part 1: General and Taxonomic)
+title: "Glossary of Core Zoological Terms (Part 1: General and Taxonomic)"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/30_glossary/glossary_core_terms.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 30_glossary
 subdomain: glossary
 topic: glossary-core-terms
-document_type: glossary
 biological_scale: multi
 geographic_scope: global
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

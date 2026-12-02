@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [microbiology methods, microscopy, cultivation, PCR, sequencing, MALDI-TOF, antimicrobial susceptibility testing, ELISA, mass spectrometry, flow cytometry, sterile technique, quality control, biosafety]
 evidence_labels: [ESTABLISHED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/07_METHODS_TECHNIQUES/CH127_methods_techniques_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Methods and Techniques Encyclopedia: Laboratory Methods for Microbiology

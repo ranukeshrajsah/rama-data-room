@@ -1,4 +1,4 @@
-\---
+---
 id: "15-04"
 title: "Bus and Interconnect Architectures: PCIe, CXL, AXI, and On-Chip Networks"
 domain: "Hardware Design"
@@ -17,7 +17,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-13", "15-03", "15-05"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/04_bus_and_interconnect_architectures.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Bus and Interconnect Architectures
 

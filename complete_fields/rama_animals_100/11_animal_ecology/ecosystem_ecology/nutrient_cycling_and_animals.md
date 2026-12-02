@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Field et al. 1998; Schimel & Schaeffer 2012; Mooney et al. 2010; Bengtsson et al. 1996
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/ecosystem_ecology/nutrient_cycling_and_animals.md
+document_type: document
 ---
 
 Nutrient cycling describes how elements like nitrogen, phosphorus, carbon, and minerals move through ecosystems — from organisms to the environment and back. Animals are critical nutrient cyclers — consuming, excreting, and transporting nutrients. This document examines how animals participate in nutrient cycling.

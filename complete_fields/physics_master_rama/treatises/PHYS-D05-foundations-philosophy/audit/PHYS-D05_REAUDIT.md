@@ -1,3 +1,12 @@
+---
+title: "PHYS-D05 — RE-AUDIT OF ERRATA DISPOSITION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/audit/PHYS-D05_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** verify disposition of `installments/PHYS-D05-ERRATA-01.md` (first-pass F-1–F-10) and `installments/PHYS-D05-ERRATA-02.md` (second-pass E-1..E-6 / E2-1..E2-5) against `audit/PHYS-D05_AUDIT.md`, `standards/AUDIT_PROMPT.md`, and `standards/STANDARDS_ADDENDUM.md` §S4."
+verdict_up_front: "both errata documents are correctly dispositioned. All audit findings are either (a) corrected by authoritative dated notes/supplements (S4-compliant — installment prose intentionally unchanged), (b) registered as exact corrections for a future revision pass, or (c) already applied to `00_metadata.json`. One overlap tension (Poisson canonical-instance ruling) and two metadata/documentation hygiene items are documented below; none is content-bearing. **Recommended status: `complete_audited`** — a"
+---
 # PHYS-D05 — RE-AUDIT OF ERRATA DISPOSITION
 
 **Date:** 2026-11-24 · **Scope:** verify disposition of `installments/PHYS-D05-ERRATA-01.md` (first-pass F-1–F-10) and `installments/PHYS-D05-ERRATA-02.md` (second-pass E-1..E-6 / E2-1..E2-5) against `audit/PHYS-D05_AUDIT.md`, `standards/AUDIT_PROMPT.md`, and `standards/STANDARDS_ADDENDUM.md` §S4.

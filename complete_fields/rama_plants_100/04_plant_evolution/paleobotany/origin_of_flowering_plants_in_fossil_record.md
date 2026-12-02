@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/origin_of_flowering_plants_in_fossil_record.md
 ---
 
 The **origin of flowering plants** (angiosperms) is one of the most debated topics in plant evolution. The fossil record documents the appearance and early diversification of angiosperms in the Early Cretaceous (~145 million years ago), but the exact timing and mechanism of their origin remain uncertain. This document summarizes the fossil evidence for angiosperm origins and the ongoing debate.

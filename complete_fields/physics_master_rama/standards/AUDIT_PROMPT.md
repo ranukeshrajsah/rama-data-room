@@ -1,3 +1,10 @@
+---
+title: "PHYSICS TREATISE — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/standards/AUDIT_PROMPT.md
+document_type: meta
+last_reviewed: 2026-11-30
+---
 # PHYSICS TREATISE — INDEPENDENT SCIENTIFIC AUDIT
 
 *Run as a separate pass after all installments of a treatise exist. The auditor did not write the document.*

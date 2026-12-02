@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-036
 keywords: [memory-systems, sensory-memory, short-term-memory, long-term-memory, working-memory, episodic-memory, semantic-memory, procedural-memory]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/11_MEMORY_FORGETTING/CH036_MEMORY_SYSTEMS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Memory Systems

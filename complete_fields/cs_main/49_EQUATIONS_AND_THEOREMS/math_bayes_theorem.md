@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Bayes theorem, conditional probability, Bayesian inference, posterior]
 sources: [Feller "An Introduction to Probability Theory", Gelman "Bayesian Data Analysis"]
 related: [eq-shannon-entropy, mf-bayesian-statistics, mf-probability-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/math_bayes_theorem.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Bayes' Theorem

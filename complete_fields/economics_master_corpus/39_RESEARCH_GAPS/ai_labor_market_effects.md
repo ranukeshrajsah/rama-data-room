@@ -1,3 +1,11 @@
+---
+title: "AI, Automation, and Labor Markets: Current Evidence and Open Questions"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/ai_labor_market_effects.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Frontier dossier — mixed evidence; consensus forms slowly. Date compiled: research snapshot 2025–26."
+---
 # AI, Automation, and Labor Markets: Current Evidence and Open Questions
 
 **Status:** Frontier dossier — mixed evidence; consensus forms slowly. Date compiled: research snapshot 2025–26.

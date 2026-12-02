@@ -1,3 +1,10 @@
+---
+title: PHYS-D13-electronics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D13-electronics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D13-electronics
 
 PHYS-D13-electronics — part of the Rama platform.

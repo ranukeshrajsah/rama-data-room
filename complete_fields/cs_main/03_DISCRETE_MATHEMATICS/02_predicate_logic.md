@@ -14,6 +14,10 @@ abstract: "First-order predicate logic: quantifiers, syntax and semantics, proof
 keywords: [predicate logic, first-order logic, quantifiers, forall, exists, completeness, model theory]
 sources: [Enderton "A Mathematical Introduction to Logic", Mendelson "Introduction to Mathematical Logic", Blackburn "Modal Logic"]
 related: [dm-propositional-logic, dm-set-theory-basics, dm-boolean-algebra]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/02_predicate_logic.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Predicate Logic (First-Order Logic)

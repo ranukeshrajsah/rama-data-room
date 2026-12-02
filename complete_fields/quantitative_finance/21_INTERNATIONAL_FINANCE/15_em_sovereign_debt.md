@@ -1,3 +1,10 @@
+---
+title: "21.15 — Emerging Market Sovereign Debt and FX-Linked Instruments"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/15_em_sovereign_debt.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.15 — Emerging Market Sovereign Debt and FX-Linked Instruments
 
 ## 1. The EM Sovereign Debt Universe

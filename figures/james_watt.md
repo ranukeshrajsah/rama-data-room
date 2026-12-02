@@ -1,3 +1,10 @@
+---
+title: James watt
+corpus_id: figures
+corpus_path: figures/james_watt.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         JAMES WATT
                     A Comprehensive Biography

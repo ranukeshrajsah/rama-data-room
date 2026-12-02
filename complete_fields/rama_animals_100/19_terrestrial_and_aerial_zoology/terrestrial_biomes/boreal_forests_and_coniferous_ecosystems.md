@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/boreal_forests_and_coniferous_ecosystems.md
 ---
 
 Boreal forests—also known as taiga or northern coniferous forests—are the largest terrestrial biome on Earth, covering approximately 17 million square kilometres across the northern hemisphere. They are characterized by cold climates, long winters, short growing seasons, and dominance by coniferous trees such as spruce, fir, pine, and larch. Boreal forests support a diverse community of plants and animals that are adapted to the harsh conditions of the north. This document describes boreal forest ecology, its animal communities, and its importance.

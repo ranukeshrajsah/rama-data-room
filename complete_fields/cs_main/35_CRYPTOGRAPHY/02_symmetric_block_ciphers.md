@@ -13,6 +13,10 @@ sources: ["FIPS 197 AES specification", "Daemen & Rijmen — The Design of Rijnd
 evidence_class: officially_specified
 related: [cr-001, cr-003, cr-005]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/02_symmetric_block_ciphers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Symmetric Block Ciphers

@@ -13,6 +13,10 @@ sources: ["Davenport, 'Thinking for a Living' (2004)", "Klaus et al., 'What Is E
 evidence_class: widely_accepted_practice
 related: [is-001, is-004, is-006]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/41_INFORMATION_SYSTEMS/41_erp_systems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Enterprise Resource Planning (ERP): Systems, History, and Integration Architecture

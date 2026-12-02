@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div16-18
 keywords: [data engineering, ETL, ELT, data pipeline, batch processing, stream processing, data lake, data warehouse, data mart, lakehouse, data orchestration, data contracts, data observability]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/17_DATABASES_DATA_ENGINEERING_INFORMATION_SYSTEMS/CH084_DATA_ENGINEERING_PIPELINES_AND_STORAGE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Data Engineering: ETL, Pipelines, Data Lakes, Warehouses, and Lakehouses

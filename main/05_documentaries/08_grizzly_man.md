@@ -1,3 +1,11 @@
+---
+title: 08 grizzly man
+corpus_id: main
+corpus_path: main/05_documentaries/08_grizzly_man.md
+document_type: document
+last_reviewed: 2026-11-30
+grizzly_man: THIRTEEN SUMMERS WITH GRIZZLY BEARS
+---
 ================================================================================
 GRIZZLY MAN: THIRTEEN SUMMERS WITH GRIZZLY BEARS
 A Comprehensive Treatise on the 2005 Documentary

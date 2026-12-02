@@ -1,3 +1,10 @@
+---
+title: 28. Financial Time Series Databases and Data Infrastructure
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/28_Data_Infrastructure.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 28. Financial Time Series Databases and Data Infrastructure
 
 ## 28.1 The Data Problem

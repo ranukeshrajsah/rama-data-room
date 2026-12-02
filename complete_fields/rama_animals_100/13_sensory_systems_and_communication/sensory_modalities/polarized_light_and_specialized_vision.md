@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Cronin et al. 2014; Marshall & Cronin 2011; Wehner 2001; Land 2008
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/polarized_light_and_specialized_vision.md
+document_type: document
 ---
 
 Beyond colour and brightness, many animals can detect **polarized light** — light waves oscillating in a particular plane. Polarized light is invisible to humans but ubiquitous in nature: scattered skylight is polarized in a pattern that varies with the sun's position, and many surfaces reflect polarized light. This document covers polarized light vision and other specialized visual adaptations.

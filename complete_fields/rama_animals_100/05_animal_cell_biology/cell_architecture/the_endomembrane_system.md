@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_architecture/the_endomembrane_system.md
 ---
 
 The **endomembrane system** is the set of membrane-bound organelles — endoplasmic reticulum (ER), Golgi apparatus, endosomes, lysosomes, and associated vesicles — that manufactures, modifies, sorts, transports, and degrades the proteins and lipids of the animal cell. It is functionally unified despite its morphological variety: these compartments are connected by vesicle traffic, share membrane components, and operate as a continuous processing pipeline from synthesis to secretion or disposal. Because animal cells are heterotrophs that must produce large quantities of extracellular proteins (enzymes, hormones, structural proteins, extracellular matrix), the endomembrane system is disproportionately developed relative to its size in many cell types.

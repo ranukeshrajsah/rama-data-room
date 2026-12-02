@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-034
 keywords: [reasoning, decision-making, heuristics, biases, dual-process-theory, prospect-theory, judgment, cognitive-psychology]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/10_COGNITIVE_PSYCHOLOGY/CH034_REASONING_DECISION_MAKING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Reasoning and Decision-Making

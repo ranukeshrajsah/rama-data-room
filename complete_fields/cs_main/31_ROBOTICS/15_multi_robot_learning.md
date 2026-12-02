@@ -14,6 +14,10 @@ sources: [Siciliano & Khatib Handbook of Robotics, Cully et al. 2015 robot learn
 evidence_class: widely_accepted_practice
 related: [rob-04, rob-09, rob-12]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/15_multi_robot_learning.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Multi-Robot Systems and Robot Learning

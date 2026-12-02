@@ -5,6 +5,10 @@ title: "Complete Earth Science Synthesis — Earth as a Dynamic Planetary System
 corpus: north/earth_science
 status: final_synthesis
 word_count_target: 5000-8000
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/26_FINAL_SYNTHESIS/complete_earth_science_synthesis.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Complete Earth Science Synthesis

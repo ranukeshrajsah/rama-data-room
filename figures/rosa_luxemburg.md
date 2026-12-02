@@ -1,3 +1,10 @@
+---
+title: Rosa Luxemburg
+corpus_id: figures
+corpus_path: figures/rosa_luxemburg.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Rosa Luxemburg
 
 Rosa Luxemburg (1871–1919) was a Polish-German Marxist theorist, economist, and revolutionary, one of the most important figures in the history of socialist thought and the international workers' movement. She is celebrated for her contributions to Marxist theory, her fierce advocacy of workers' democracy, and her tragic death at the hands of the Freikorps during the German Revolution.

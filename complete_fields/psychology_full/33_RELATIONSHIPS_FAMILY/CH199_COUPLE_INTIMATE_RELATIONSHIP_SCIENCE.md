@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-199
 keywords: [couple-relationships, intimate-relationships, attachment, communication, satisfaction]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/33_RELATIONSHIPS_FAMILY/CH199_COUPLE_INTIMATE_RELATIONSHIP_SCIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Couple and Intimate Relationship Science

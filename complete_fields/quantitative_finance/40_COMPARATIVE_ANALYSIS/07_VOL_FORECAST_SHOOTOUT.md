@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Volatility Forecasting Shootout: GARCH vs HAR vs Neural Volatility Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/07_VOL_FORECAST_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of volatility forecasting models: GARCH family, HAR-RV, and machine-learning/neural approaches (LSTM, transformers, gradient boosting) for daily and intraday volatility prediction."
+---
 # Comparative Analysis — Volatility Forecasting Shootout: GARCH vs HAR vs Neural Volatility Models
 
 **Status:** Deep (expanded)

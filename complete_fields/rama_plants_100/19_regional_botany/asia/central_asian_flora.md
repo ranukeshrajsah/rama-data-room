@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/central_asian_flora.md
 ---
 
 **Central Asian flora** covers Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, and Mongolia — a region of continental deserts, steppes, and high mountains, with ~10,000–15,000 vascular plant species (estimates vary). The flora is dominated by drought-tolerant shrubs, grasses, and herbs, with high endemism in the Pamir and Tian Shan mountains.

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/south_america/galapagos_flora.md
 ---
 
 **The Galápagos flora** comprises the vascular plants of the **Galápagos Islands** — an archipelago of ~19 volcanic islands ~1,000 km off the coast of Ecuador — famous for its role in the development of evolutionary theory and its flora of **~560–600 native vascular plant species**, with high endemism (~30% of species are endemic), distinctive vegetation types shaped by arid conditions and volcanic soils, and a flora that is a classic example of **oceanic island biogeography** — see *oceanic_vs_continental_flora_patterns.md* and *island_flora_biogeography.md* for the general island context.

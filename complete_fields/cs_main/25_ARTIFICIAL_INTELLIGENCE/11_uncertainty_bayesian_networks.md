@@ -16,6 +16,10 @@ sources:
 evidence_class: mathematically_proven
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/25_ARTIFICIAL_INTELLIGENCE/11_uncertainty_bayesian_networks.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Reasoning Under Uncertainty: Bayesian Networks

@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/symplocaceae.md
 ---
 
 **Symplocaceae** (the sweetleaf family) is a small family of roughly **260–280 species** in 1–2 genera (*Symplocos* and *Dicalyx* depending on treatment) (POWO estimates). Members are predominantly **woody trees or shrubs**, characterized by **alternate, simple leaves** (often with entire margins and aromatic properties), **small, actinomorphic flowers** with **4–5 sepals and petals**, **superior ovaries**, and **berries or drupes**. The family includes *Symplocos* (sweetleafs).

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_functions/stem_cells_and_cell_turnover.md
 ---
 
 Animal bodies are not static collections of cells but dynamic systems maintained by continuous **cell turnover** — the birth, differentiation, and death of cells — powered largely by **stem cells**, undifferentiated cells capable of self-renewal and production of specialized progeny. Stem-cell biology explains how animals maintain tissues, repair injuries, grow, and age, and it is the cellular foundation of regeneration, development, and (pathologically) cancer.

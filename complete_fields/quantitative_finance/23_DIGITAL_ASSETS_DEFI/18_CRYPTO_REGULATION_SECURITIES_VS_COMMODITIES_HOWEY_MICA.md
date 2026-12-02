@@ -1,3 +1,10 @@
+---
+title: "23.18 Crypto Regulation: Securities vs. Commodities, Howey Test, MiCA, and SEC Enforcement"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/18_CRYPTO_REGULATION_SECURITIES_VS_COMMODITIES_HOWEY_MICA.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.18 Crypto Regulation: Securities vs. Commodities, Howey Test, MiCA, and SEC Enforcement
 
 ## 1. Introduction and Notation

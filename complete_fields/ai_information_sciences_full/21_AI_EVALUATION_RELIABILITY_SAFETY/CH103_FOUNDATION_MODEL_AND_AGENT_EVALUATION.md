@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [foundation model evaluation, LLM evaluation, reasoning benchmarks, factuality, instruction following, agent evaluation, tool use, long-horizon tasks, SWE-bench, GAIA, agentic benchmarks]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/21_AI_EVALUATION_RELIABILITY_SAFETY/CH103_FOUNDATION_MODEL_AND_AGENT_EVALUATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Foundation Model and Agent Evaluation — Capabilities, Reasoning, and Agentic Benchmarks

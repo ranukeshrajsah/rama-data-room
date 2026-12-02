@@ -14,6 +14,10 @@ sources: [Hartley & Zisserman Multiple View Geometry, Szeliski Computer Vision, 
 evidence_class: widely_accepted_practice
 related: [cv-01, cv-06, cv-09]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/08_3d_reconstruction.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # 3D Reconstruction and Multi-View Geometry

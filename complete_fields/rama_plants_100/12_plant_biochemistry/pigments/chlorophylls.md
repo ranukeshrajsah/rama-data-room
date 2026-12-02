@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/pigments/chlorophylls.md
 ---
 
 **Chlorophylls** are the green pigments that capture light energy for photosynthesis — tetrapyrrole molecules containing a magnesium ion at the center of a porphyrin ring, with a phytol tail anchoring them to thylakoid membranes. Plants contain several chlorophyll types — chlorophyll *a* (the primary photosynthetic pigment), chlorophyll *b* (accessory pigment in higher plants), chlorophyll *c* (in some algae), and chlorophyll *d* (in some cyanobacteria). Chlorophylls are synthesized from 5-aminolevulinic acid (ALA) via the tetrapyrrole pathway and are essential for photosynthesis.

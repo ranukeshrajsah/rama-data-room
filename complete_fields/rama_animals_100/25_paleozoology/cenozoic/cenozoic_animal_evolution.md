@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Paleogene through Quaternary, approximately 66 million years ago to present
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/cenozoic/cenozoic_animal_evolution.md
 ---
 
 The Cenozoic Era spans the Paleogene, Neogene and Quaternary periods. It began after the Cretaceous–Paleogene extinction and saw the diversification of mammals and birds into the forms familiar today. Cenozoic animals include early primates, whales, bats, rodents, ungulates, carnivores, elephants, horses and many other groups. Climate change, especially the transition from greenhouse to icehouse conditions, played a major role in shaping Cenozoic faunas.

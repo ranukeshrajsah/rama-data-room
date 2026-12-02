@@ -8,6 +8,10 @@ date: 2026-11-24
 word_count: 5017
 status: first_pass
 evidence_notes: "Established paleontological and macroevolutionary results throughout; debated hypotheses (Court Jester vs Red Queen, diversity-dependence) labeled as such. No fabricated citations."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/11_PALEONTOLOGY/diversity_through_time/diversity_and_evolutionary_patterns.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Diversity Through Time and Evolutionary Patterns

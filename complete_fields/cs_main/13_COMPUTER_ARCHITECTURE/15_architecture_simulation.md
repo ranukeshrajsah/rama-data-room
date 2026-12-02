@@ -1,4 +1,4 @@
-\---
+---
 id: "13-15"
 title: "Architecture Simulation: Tools, Techniques, and Research Applications"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-14", "13-16"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/15_architecture_simulation.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Architecture Simulation
 

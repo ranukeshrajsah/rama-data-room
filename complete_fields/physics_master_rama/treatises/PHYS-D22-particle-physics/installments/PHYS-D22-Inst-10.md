@@ -1,3 +1,22 @@
+---
+title: "PHYSICS DOMAIN 22 — PARTICLE PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/installments/PHYS-D22-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D22
+department: "V — Quantum and Fundamental Physics"
+domain_number: 22
+domain_title: Particle Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "2,400 (installment per TOC allocation); 80,000 (treatise)"
+actual_word_count: "3,228 (this installment; wc -w verified)"
+completion_status: "IN PROGRESS — Installment 10 of 11 planned"
+academic_level: "Graduate/research monograph; reference archive assuming"
+---
 # PHYSICS DOMAIN 22 — PARTICLE PHYSICS
 
 ```

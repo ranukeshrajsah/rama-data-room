@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/vertebral_column_and_axial_skeleton.md
 ---
 
 The **vertebral column** (spine) is the defining feature of vertebrates — a segmented series of vertebrae surrounding and protecting the spinal cord, providing attachment for ribs and muscles, and serving as the central axis of the body plan. The axial skeleton — skull, vertebral column, ribs, sternum — protects the nervous system and viscera, supports the head and trunk, and anchors the muscles of posture, respiration, and locomotion. This document covers vertebral column structure, regional specialization, and functional anatomy.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p26
 keywords: [method of moments, maximum likelihood, least squares, GMM, likelihood ratio test, Wald test, score test, permutation test, confidence interval, prediction interval, AIC, BIC, cross-validation, stratified sampling, cluster sampling, bootstrap, jackknife]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/26_METHOD_MODEL_ENCYclopedias/CH100_STATISTICAL_PROCEDURE_CATALOGUE_I_ESTIMATION_TESTING_INTERVALS_REGRESSION_SELECTION_SAMPLING_RESAMPLING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Procedure Catalogue I — Estimation, Testing, Intervals, Regression, Model Selection, Sampling, and Resampling
 

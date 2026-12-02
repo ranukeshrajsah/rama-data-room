@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["ISO/IEC 7498-1:1994, Open Systems Interconnection — Basic Reference Model", "RFC 1122, Requirements for Internet Hosts — Communication Layers", "RFC 3439, Some Internet Architectural Guidelines and Philosophy", "Tanenbaum & Wetherall, Computer Networks (5th ed.), 2011"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/02_osi_tcpip_models.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # OSI and TCP/IP: Two Models of Layered Communication

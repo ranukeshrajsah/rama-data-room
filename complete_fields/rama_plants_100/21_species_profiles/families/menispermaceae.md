@@ -10,6 +10,7 @@ geographic_scope: global — predominantly tropical and subtropical
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/menispermaceae.md
 ---
 
 **Menispermaceae** (the moonseed family) is a family of roughly **420–450 species** in ~70–75 genera (POWO estimates; counts vary). Members are predominantly **woody lianas or shrubs** (some herbs), characterized by **alternate leaves** (often with entire margins), **unisexual or bisexual flowers** with **6 sepals and 6 petals** (often in two whorls), **superior ovaries**, and **drupes** (often with crescent-shaped seeds — hence "moonseed"). The family includes *Chasmanthera*, *Cocculus*, *Tinospora*, and *Cyclea*.

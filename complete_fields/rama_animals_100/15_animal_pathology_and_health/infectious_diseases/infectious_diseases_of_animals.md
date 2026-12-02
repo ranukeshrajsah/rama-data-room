@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/infectious_diseases/infectious_diseases_of_animals.md
 ---
 
 Infectious diseases are caused by pathogenic microorganisms—bacteria, viruses, fungi, protozoa, helminths, and arthropods—that invade and multiply in animal hosts. They are a major cause of morbidity and mortality in domestic animals, wildlife, and humans. Understanding infectious disease requires knowledge of microbial pathogenesis, host immunity, transmission dynamics, and control strategies. This document provides an overview of major infectious disease groups in animals.

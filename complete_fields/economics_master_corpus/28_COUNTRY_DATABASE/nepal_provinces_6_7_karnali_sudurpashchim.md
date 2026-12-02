@@ -1,6 +1,10 @@
 ---
+title: "Nepal — Provinces 6 (Karnali) & 7 (Sudurpashchim): Regional Economic Dossier"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/28_COUNTRY_DATABASE/nepal_provinces_6_7_karnali_sudurpashchim.md
+document_type: document
+last_reviewed: 2026-11-24
 domain_id: COUNTRY_REGION
-title: Nepal — Provinces 6 (Karnali) & 7 (Sudurpashchim): Regional Economic Dossier
 status: DRAFT COMPLETE
 agent: regional-economics-agent
 date: 2026-11-24

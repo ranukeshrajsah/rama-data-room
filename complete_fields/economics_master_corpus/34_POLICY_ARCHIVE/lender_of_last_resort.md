@@ -5,6 +5,10 @@ domain: 11, 10
 date: 2026-11-24
 status: DRAFT COMPLETE
 agent: policy-archive-expansion
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/34_POLICY_ARCHIVE/lender_of_last_resort.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Lender of Last Resort (LOLR)

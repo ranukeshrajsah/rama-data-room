@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/spathe.md
 ---
 
 A **spathe** is a large, often showy bract that encloses or subtends a spadix (the fleshy inflorescence of arums). It may be green, white, or colored and functions in protecting the developing inflorescence and attracting pollinators. It is characteristic of the arum family (Araceae).

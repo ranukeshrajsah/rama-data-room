@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Gonsalves 1998; Tripathi et al. 2008
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/papaya_ringspot.md
 ---
 
 **Papaya ringspot virus** (PRSV) is a devastating viral disease of papaya (*Carica papaya`) caused by a potyvirus transmitted by aphid vectors. It causes characteristic ringspot symptoms on leaves and fruit and can destroy entire crops; it is one of the most important viral diseases of papaya worldwide.

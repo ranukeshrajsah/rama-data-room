@@ -1,3 +1,11 @@
+---
+title: "Exotic Options II: Cliquets, Autocallables, Bermudans, and Structured Products"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/08_EXOTICS_CLIQUETS_AUTOCALLABLES_BERMUDANS.md
+document_type: document
+last_reviewed: 2026-11-30
+market_applications: "cliquets are used in variable annuities (guaranteed minimum accumulation benefits), structured notes (yield enhancement), and equity-linked deposits. They are cheaper than a single long-dated option because the caps limit upside participation."
+---
 # Exotic Options II: Cliquets, Autocallables, Bermudans, and Structured Products
 
 ## 8.1 The Structured-Product Landscape

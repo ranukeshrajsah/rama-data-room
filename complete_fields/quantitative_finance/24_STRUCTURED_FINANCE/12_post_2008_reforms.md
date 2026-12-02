@@ -1,3 +1,10 @@
+---
+title: "12. Post-2008 Reforms: Risk Retention, Volcker, and the Securitization Reset"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/12_post_2008_reforms.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12. Post-2008 Reforms: Risk Retention, Volcker, and the Securitization Reset
 
 ## 12.1 Introduction

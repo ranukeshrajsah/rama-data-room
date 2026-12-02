@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: class
 anatomical_system: integumentary, digestive, nervous, skeletal, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/04_deuterostomes/echinoderm_classes.md
 ---
 
 Echinodermata is divided into five living classes, each with distinct body plans, feeding strategies, and ecological roles. This document surveys the classes in detail; for general echinoderm anatomy and physiology, see `echinodermata.md`.

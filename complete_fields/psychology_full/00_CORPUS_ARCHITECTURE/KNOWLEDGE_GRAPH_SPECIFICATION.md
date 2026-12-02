@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-architect
 keywords: [knowledge-graph, schema, relationships, nodes, edges, semantic-structure]
 evidence_labels: [ESTABLISHED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/00_CORPUS_ARCHITECTURE/KNOWLEDGE_GRAPH_SPECIFICATION.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Knowledge Graph Specification

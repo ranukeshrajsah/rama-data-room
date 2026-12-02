@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/15_animal_pathology_and_health/infectious_diseases/bacterial_diseases_of_animals.md
 ---
 
 Bacteria are single-celled prokaryotes that cause disease through direct damage (toxins, enzymes), immune-mediated damage, or inflammation. This document covers major bacterial diseases of animals, organized by organ system and host species. Treatment protocols are not provided; this is educational content for understanding disease mechanisms.

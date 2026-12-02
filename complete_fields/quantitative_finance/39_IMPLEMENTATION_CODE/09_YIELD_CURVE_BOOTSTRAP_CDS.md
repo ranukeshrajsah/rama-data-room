@@ -1,3 +1,11 @@
+---
+title: Yield Curve Bootstrap and CDS Pricing
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/09_YIELD_CURVE_BOOTSTRAP_CDS.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, `pandas`"
+---
 # Yield Curve Bootstrap and CDS Pricing
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `scipy`, `pandas`

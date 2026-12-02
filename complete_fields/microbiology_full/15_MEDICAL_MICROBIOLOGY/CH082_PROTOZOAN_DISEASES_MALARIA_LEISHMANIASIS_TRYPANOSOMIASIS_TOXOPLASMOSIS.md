@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [malaria, Plasmodium, leishmaniasis, Leishmania, trypanosomiasis, Trypanosoma cruzi, sleeping sickness, toxoplasmosis, Toxoplasma gondii, antiparasitic drugs, neglected tropical diseases]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/15_MEDICAL_MICROBIOLOGY/CH082_PROTOZOAN_DISEASES_MALARIA_LEISHMANIASIS_TRYPANOSOMIASIS_TOXOPLASMOSIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Protozoan Diseases I: Malaria, Leishmaniasis, Trypanosomiasis, and Toxoplasmosis

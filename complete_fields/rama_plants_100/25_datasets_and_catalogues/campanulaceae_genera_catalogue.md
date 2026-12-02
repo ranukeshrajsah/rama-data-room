@@ -9,6 +9,8 @@ geographic_scope: global — cosmopolitan, centres in Mediterranean, Himalaya, a
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Asterales, Campanulaceae); POWO; World Checklist of Campanulaceae; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/campanulaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Campanulaceae (Bellflower Family) — Major Genera Catalogue

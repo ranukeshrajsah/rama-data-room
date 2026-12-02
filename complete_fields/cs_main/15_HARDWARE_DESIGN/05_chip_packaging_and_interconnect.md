@@ -1,4 +1,4 @@
-\---
+---
 id: "15-05"
 title: "Chip Packaging and Interconnect: From Wire Bonds to 2.5D/3D Integration"
 domain: "Hardware Design"
@@ -17,7 +17,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["14-10", "15-04", "15-06"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/05_chip_packaging_and_interconnect.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Chip Packaging and Interconnect
 

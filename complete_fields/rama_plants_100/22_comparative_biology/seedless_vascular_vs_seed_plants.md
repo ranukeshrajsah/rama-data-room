@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/seedless_vascular_vs_seed_plants.md
 ---
 
 **Seedless vascular plants** — lycophytes (clubmosses, quillworts, spike-mosses) and pteridophytes (ferns and fern allies) — reproduce by spores and retain swimming sperm. **Seed plants** (gymnosperms + angiosperms) reproduce by seeds produced after fertilization within a protected ovule, with sperm delivered by pollen tubes rather than swimming. All share lignified vascular tissue; the difference lies in the reproductive syndrome that transformed land-plant ecology and ultimately produced the dominant vegetation of the planet.

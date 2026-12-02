@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: temperate forest, boreal forest, grassland, wetland, alpine and coastal ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/europe/europe_regional_zoology.md
 ---
 
 Europe has been profoundly transformed by human activity over thousands of years. Its modern fauna reflects ancient Pleistocene distributions, Holocene climate changes, deforestation, agriculture, hunting, industrialization and recent conservation efforts. Many species that were once widespread have recovered through legal protection, habitat restoration and reintroduction, while others remain threatened by habitat loss, fragmentation, pollution and climate change.

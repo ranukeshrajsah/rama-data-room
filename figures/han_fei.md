@@ -1,3 +1,10 @@
+---
+title: Han fei
+corpus_id: figures
+corpus_path: figures/han_fei.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         HAN FEI
           A Comprehensive Biography of the Legalist Philosopher

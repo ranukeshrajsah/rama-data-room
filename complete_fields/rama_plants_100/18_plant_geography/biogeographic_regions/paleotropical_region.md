@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/biogeographic_regions/paleotropical_region.md
 ---
 
 The **Paleotropical region** (or Paleotropical kingdom) covers tropical Africa, Madagascar, southern and southeastern Asia, and Malesia up to Wallace's Line. It is one of the most species-rich floristic regions, home to the world's largest tropical rainforests and savannas, with ~150,000+ vascular plant species (estimates vary).

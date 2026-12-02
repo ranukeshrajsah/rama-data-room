@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/auxin.md
 ---
 
 **Auxin** is a plant hormone that promotes cell elongation, apical dominance, and directional growth (phototropism, gravitropism). The most common auxin is indole-3-acetic acid (IAA). Auxin is produced in shoot apices and young leaves, and transported downward through the plant.

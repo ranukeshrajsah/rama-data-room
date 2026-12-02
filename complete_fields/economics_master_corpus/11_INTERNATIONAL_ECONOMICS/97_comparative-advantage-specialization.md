@@ -5,6 +5,10 @@ department: International Economics
 status: DRAFT COMPLETE
 agent: agent-international
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/11_INTERNATIONAL_ECONOMICS/97_comparative-advantage-specialization.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Comparative Advantage and Specialization

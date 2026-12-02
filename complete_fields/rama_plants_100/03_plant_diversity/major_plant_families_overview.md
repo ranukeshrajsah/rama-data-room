@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/major_plant_families_overview.md
 ---
 
 This document provides an overview of the world's most species-rich angiosperm families — those containing the greatest number of described species and playing the largest ecological and economic roles on Earth. It covers diversity statistics, geographic distribution, diagnostic traits, economic importance, and placement in the APG IV classification. Species and genus counts are approximate and vary between sources (Plants of the World Online, World Flora Online, and local floras); figures given here are best-estimate approximations with hedging where appropriate.

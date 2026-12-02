@@ -1,3 +1,12 @@
+---
+title: "PHYS-D32 STELLAR PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D32-stellar-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "84,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+target_justification: "Stellar physics spans structure, microphysics, nucleosynthesis, atmospheres, full evolutionary sequences (pre-MS through remnants), multiplicity, pulsations/asteroseismology, populations, and exoplanet-host context — broader than the 75k index default. Allocation raises Parts 2 (history 1900–2020s), 5 (equation catalog), 6 (frameworks), 7 (phenomena), and 10 (advanced topics); Part 15 absorbs the bibliography. Sums verified at 84,000 words."
+---
 # PHYS-D32 STELLAR PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 84,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

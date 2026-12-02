@@ -13,6 +13,10 @@ sources: ["Banks et al., 'Discrete-Event System Simulation' (2010)", 'Pinedo, "S
 evidence_class: widely_accepted_practice
 related: [dm-001, dm-008, dm-010]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/44_DIGITAL_MEDIA_AND_GAMES/dm-011_interactive_simulation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interactive Simulation and Real-Time Multimedia Systems

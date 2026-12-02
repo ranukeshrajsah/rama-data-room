@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/populus.md
 ---
 
 *Populus* L. is the poplar/aspen/cottonwood genus of the willow family Salicaceae, containing fast-growing trees and shrubs distributed through the Northern Hemisphere. Poplars are among the most widely planted trees in the world and include the quaking aspen, the most widespread tree in North America.

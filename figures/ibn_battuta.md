@@ -1,3 +1,10 @@
+---
+title: Ibn battuta
+corpus_id: figures
+corpus_path: figures/ibn_battuta.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   IBN BATTUTA, 1304–1369 CE
      A TREATISE ON THE LIFE, TRAVEL, AND ENDURING

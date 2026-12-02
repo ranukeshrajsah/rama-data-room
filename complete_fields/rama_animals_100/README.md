@@ -1,3 +1,10 @@
+---
+title: "Rama Animals Corpus (rama_animals_100)"
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Rama Animals Corpus (`rama_animals_100`)
 
 A comprehensive, source-grounded zoological knowledge corpus covering Kingdom Animalia — from molecular and cellular foundations through taxonomy, evolution, anatomy, physiology, development, behaviour, ecology, adaptation, genetics, health, conservation, applied animal science, and paleozoology.

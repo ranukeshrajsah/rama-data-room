@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/juniperus.md
 ---
 
 *Juniperus* L. is the juniper genus of the cypress family Cupressaceae, containing ~70 species of evergreen coniferous trees and shrubs distributed through temperate and subtropical regions worldwide. Junipers are among the most widespread conifers and are famous for their berry-like cones and aromatic wood.

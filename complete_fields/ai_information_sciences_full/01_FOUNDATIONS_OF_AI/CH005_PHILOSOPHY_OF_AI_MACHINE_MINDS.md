@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [philosophy of AI, machine consciousness, understanding, intentionality, Chinese Room, strong AI, weak AI, semantics, grounding, AGI debate]
 evidence_labels: [CONTESTED, ESTABLISHED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/01_FOUNDATIONS_OF_AI/CH005_PHILOSOPHY_OF_AI_MACHINE_MINDS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Philosophy of AI and Machine Minds

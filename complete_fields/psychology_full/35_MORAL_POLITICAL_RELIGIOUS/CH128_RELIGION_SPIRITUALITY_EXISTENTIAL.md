@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-128
 keywords: [religion, spirituality, existential-psychology, meaning, faith, religious-psychology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH128_RELIGION_SPIRITUALITY_EXISTENTIAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Religion, Spirituality, and Existential Psychology

@@ -1,3 +1,10 @@
+---
+title: Mansa musa
+corpus_id: figures
+corpus_path: figures/mansa_musa.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  MANSA MUSA, c. 1280–1337 CE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

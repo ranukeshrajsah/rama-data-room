@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Option Pricing and Volatility Models"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/01_OPTION_PRICING_VOLATILITY_COMPARISON.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "Systematic comparison of option pricing models: Black–Scholes, Heston, local vol, SLV, SABR, Merton JD, VG, rough volatility — assumptions, empirical fit, and when each wins."
+---
 # Comparative Analysis — Option Pricing and Volatility Models
 
 **Status:** Deep

@@ -1,3 +1,10 @@
+---
+title: "19.06 — Event-Driven Architecture for Trading Systems"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/06_event_driven_architecture.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.06 — Event-Driven Architecture for Trading Systems
 
 ## 1. The Event-Driven Paradigm

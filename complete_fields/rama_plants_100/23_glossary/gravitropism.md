@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/gravitropism.md
 ---
 
 **Gravitropism** (or **geotropism**) is the directional growth response of plants to gravity — roots grow downward (positive gravitropism) and shoots grow upward (negative gravitropism). It is mediated by auxin redistribution — auxin accumulates on the lower side, promoting cell elongation in shoots and inhibiting it in roots.

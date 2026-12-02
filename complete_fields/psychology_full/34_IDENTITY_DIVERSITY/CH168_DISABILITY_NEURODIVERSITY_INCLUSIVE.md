@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-168
 keywords: [disability, neurodiversity, inclusive-psychology, accessibility, universal-design, ableism, disability-identity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/34_IDENTITY_DIVERSITY/CH168_DISABILITY_NEURODIVERSITY_INCLUSIVE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Disability, Neurodiversity, and Inclusive Psychology

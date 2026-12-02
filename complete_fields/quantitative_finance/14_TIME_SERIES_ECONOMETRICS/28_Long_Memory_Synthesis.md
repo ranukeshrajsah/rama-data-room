@@ -1,3 +1,10 @@
+---
+title: "28. Long Memory in Financial Markets: A Synthesis"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/28_Long_Memory_Synthesis.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 28. Long Memory in Financial Markets: A Synthesis
 
 ## 28.1 The Long-Memory Debate

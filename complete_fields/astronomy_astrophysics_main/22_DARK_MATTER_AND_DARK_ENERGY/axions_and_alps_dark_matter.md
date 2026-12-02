@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: dark_sector_gapfill_agent
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, SPECULATIVE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/22_DARK_MATTER_AND_DARK_ENERGY/axions_and_alps_dark_matter.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Axions and Axion-Like Particles as Dark Matter

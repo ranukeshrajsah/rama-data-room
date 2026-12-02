@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Whittaker 1975; Bailey 1998; Olson et al. 2001; UNESCO 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/biomes/biomes_overview.md
+document_type: document
 ---
 
 Biomes are large-scale ecological communities defined by characteristic climate, vegetation, and animal life. Earth's biomes include tropical rainforests, savannas, deserts, temperate forests, grasslands, tundra, and boreal forests — each with distinctive animal communities. This document provides an overview of terrestrial biomes and their animal ecology.

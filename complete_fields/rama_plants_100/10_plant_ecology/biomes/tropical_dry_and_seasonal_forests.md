@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/tropical_dry_and_seasonal_forests.md
 ---
 
 **Tropical dry forests** and **seasonal forests** are tropical ecosystems with distinct wet and dry seasons. They occur in regions where rainfall is seasonal (typically 1000–2000 mm annually with a pronounced dry season of 3–6 months) and are characterized by deciduous or semi-deciduous trees that shed leaves during the dry season. They are less biodiverse than rainforests but still support high species richness and unique adaptations (see `tropical_rainforests.md`, `mediterranean_vegetation.md`, `grasslands_and_savannas.md`).

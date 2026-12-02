@@ -14,6 +14,10 @@ abstract: "Formal propositional logic: syntax, semantics, truth tables, logical 
 keywords: [propositional logic, Boolean algebra, truth tables, CNF, DNF, satisfiability, logical equivalence]
 sources: [Enderton "A Mathematical Introduction to Logic", Boolos "The Logic of Boole", Mendelson "Introduction to Mathematical Logic"]
 related: [dm-predicate-logic, dm-boolean-algebra, eq-big-o]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/01_propositional_logic.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Propositional Logic

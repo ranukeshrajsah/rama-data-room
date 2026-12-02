@@ -1,3 +1,10 @@
+---
+title: "16 — Multi-Asset Allocation and Strategic Asset Allocation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/16_Multi_Asset_Allocation.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16 — Multi-Asset Allocation and Strategic Asset Allocation
 
 ## 16.1 Strategic Asset Allocation

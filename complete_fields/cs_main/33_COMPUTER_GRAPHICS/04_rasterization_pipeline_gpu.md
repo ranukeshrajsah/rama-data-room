@@ -13,6 +13,10 @@ sources: ["Vulkan specification", "OpenGL 4.6 specification", "Direct3D 12 funct
 evidence_class: officially_specified
 related: [cg-001, cg-005, cg-011, cg-012]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/04_rasterization_pipeline_gpu.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Rasterization Pipeline and the Modern GPU

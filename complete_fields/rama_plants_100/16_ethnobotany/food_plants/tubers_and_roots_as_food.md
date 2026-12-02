@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References Section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/tubers_and_roots_as_food.md
 ---
 
 **Tubers and roots** are underground plant parts consumed as food. They provide staple carbohydrates for billions of people, especially in tropical and subtropical regions where they often outperform cereals in yield per unit land and labor. This document covers major tuber and root crops.

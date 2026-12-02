@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/ray_finned_fishes/teleosts_diversity_and_biology.md
 ---
 
 Teleosts (infraclass Teleostei) are the most diverse group of vertebrates, comprising roughly 30,000–35,000 species—more than all other vertebrate groups combined. They are characterized by a fully ossified skeleton, a swim bladder, and a mobile maxilla. Teleosts occupy virtually every aquatic niche, from freshwater to marine, from polar to tropical, from shallow to deep-sea.

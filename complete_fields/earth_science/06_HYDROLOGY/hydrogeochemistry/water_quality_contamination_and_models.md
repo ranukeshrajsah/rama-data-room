@@ -9,6 +9,10 @@ date: 2026-11-24
 word_count: ~5200
 status: draft
 evidence_notes: Governing equations (advection–dispersion equation, retardation factor, first-order decay) are standard porous-media transport formulations. Redox zonation follows the classic sequence documented in groundwater literature. Water-quality standards described at the level of WHO guidelines and U.S. EPA MCLs without specific numerical values that could drift; verify against current standards. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/06_HYDROLOGY/hydrogeochemistry/water_quality_contamination_and_models.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Hydrogeochemistry, Water Quality, and Contamination Models

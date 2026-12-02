@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Hamilton 1964; Trivers 1971; Wilson 1975; Nowak 2006
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/social_evolution.md
+document_type: document
 ---
 
 Social evolution examines how cooperative and competitive behaviours evolve — why animals help others, how conflict is resolved, and how social systems arise. Social evolution is driven by kin selection, reciprocal altruism, group selection, and other mechanisms — shaping animal societies. This document examines social evolution in depth.

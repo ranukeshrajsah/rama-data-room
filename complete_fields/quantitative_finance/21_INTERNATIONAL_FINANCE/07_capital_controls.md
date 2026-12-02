@@ -1,3 +1,10 @@
+---
+title: "21.07 — Capital Controls: Theory, Evidence, and Policy"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/07_capital_controls.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.07 — Capital Controls: Theory, Evidence, and Policy
 
 ## 1. Capital Mobility and the Impossible Trinity

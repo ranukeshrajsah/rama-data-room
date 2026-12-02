@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/australian_marsupial_ecology_unique_mammal_communities.md
 ---
 
 Australian marsupials—mammals that carry their young in a pouch—are among the most unique and diverse mammal groups on Earth. Australia and New Guinea support a huge diversity of marsupials, including kangaroos, wallabies, koalas, wombats, possums, and many others. This document describes marsupial ecology, the diverse marsupial communities, and the conservation challenges they face.

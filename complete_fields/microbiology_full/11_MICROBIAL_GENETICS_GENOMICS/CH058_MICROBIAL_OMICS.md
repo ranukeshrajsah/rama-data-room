@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [transcriptomics, RNA-seq, proteomics, mass spectrometry, metabolomics, metabolite profiling, lipidomics, metagenomics, metatranscriptomics, metaproteomics, differential expression, single-cell omics, multi-omics]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/11_MICROBIAL_GENETICS_GENOMICS/CH058_MICROBIAL_OMICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Omics — Transcriptomics, Proteomics, Metabolomics, and Metagenomics Methods

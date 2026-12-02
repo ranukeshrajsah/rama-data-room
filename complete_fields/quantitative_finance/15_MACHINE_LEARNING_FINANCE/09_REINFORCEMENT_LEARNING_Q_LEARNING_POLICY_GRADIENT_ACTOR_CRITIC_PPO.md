@@ -1,3 +1,10 @@
+---
+title: "15.9 Reinforcement Learning for Finance I: Foundations — Q-Learning, Policy Gradients, Actor-Critic, PPO"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/09_REINFORCEMENT_LEARNING_Q_LEARNING_POLICY_GRADIENT_ACTOR_CRITIC_PPO.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.9 Reinforcement Learning for Finance I: Foundations — Q-Learning, Policy Gradients, Actor-Critic, PPO
 
 ## 15.9.1 Overview

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-159
 keywords: [cybersecurity, human-factors, phishing, security-behavior, usable-security, insider-threat]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH159_CYBERSECURITY_HUMAN_FACTORS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cybersecurity Psychology and Human Factors

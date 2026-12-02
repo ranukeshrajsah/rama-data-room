@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-23
 keywords: [plant viruses, plant virology, viral particles, plant viral genomes, replication, transmission, insect vectors, seed transmission, soil transmission, plant viral diseases, crop losses, RNA silencing, antiviral defense, plant viral resistance, virus surveillance, plant virus diagnostics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/05_VIROLOGY/023_plant_and_agricultural_virology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Plant and Agricultural Virology

@@ -1,3 +1,10 @@
+---
+title: "03. Stationarity, Unit Roots, and the Battery of Tests"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/03_Stationarity_Unit_Root_Tests.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03. Stationarity, Unit Roots, and the Battery of Tests
 
 ## 3.1 Why Stationarity Matters

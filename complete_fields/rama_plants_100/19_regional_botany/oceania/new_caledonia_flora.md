@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/new_caledonia_flora.md
 ---
 
 **New Caledonia** is a South Pacific island ~1,200 km east of Australia with ~3,000–3,500 native vascular plant species, ~75% endemic — among the highest endemism rates for its size on Earth. The flora combines ancient Gondwanan relicts with spectacular recent radiations, growing on some of the world's most nutrient-poor and chemically extreme soils (ultramafic rocks).

@@ -14,6 +14,10 @@ sources: [Picard Affective Computing, Ekman basic emotions, Russell circumplex m
 evidence_class: widely_accepted_practice
 related: [hci-02, hci-11, hci-13]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/12_affective_computing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Affective Computing and Emotional Interaction

@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Kleene, 'Representation of events in nerve nets and finite automata' (1956)", "Hopcroft, Motwani, and Ullman", "Sipser"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/03_regular_expressions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Regular Expressions: Syntax, Semantics, and Equivalence with Finite Automata

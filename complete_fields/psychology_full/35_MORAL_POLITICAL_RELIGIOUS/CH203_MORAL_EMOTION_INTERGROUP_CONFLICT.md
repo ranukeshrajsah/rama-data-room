@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-203
 keywords: [moral-emotion, intergroup-conflict, peace-psychology, reconciliation, forgiveness]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH203_MORAL_EMOTION_INTERGROUP_CONFLICT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Moral Emotion, Intergroup Conflict, and Peace Psychology

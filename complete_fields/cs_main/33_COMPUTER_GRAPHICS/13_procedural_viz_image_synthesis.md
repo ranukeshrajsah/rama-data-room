@@ -13,6 +13,10 @@ sources: ["Perlin 1985 noise paper", "Lindenmayer 1968 L-systems", "Ware — Inf
 evidence_class: widely_accepted_practice
 related: [cg-003, cg-006, cg-012]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/13_procedural_viz_image_synthesis.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Procedural Generation, Scientific Visualization, and Image Synthesis

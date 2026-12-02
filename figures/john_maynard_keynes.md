@@ -1,3 +1,10 @@
+---
+title: John maynard keynes
+corpus_id: figures
+corpus_path: figures/john_maynard_keynes.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             JOHN MAYNARD KEYNES, 1883–1946 CE
      A TREATISE ON THE LIFE, ECONOMICS, AND ENDURING

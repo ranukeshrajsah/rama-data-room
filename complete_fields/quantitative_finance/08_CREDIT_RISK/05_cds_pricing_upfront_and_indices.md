@@ -1,3 +1,10 @@
+---
+title: "05. CDS Pricing, Upfront Conventions, and Credit Indices"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/05_cds_pricing_upfront_and_indices.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05. CDS Pricing, Upfront Conventions, and Credit Indices
 
 ## 5.1 Introduction

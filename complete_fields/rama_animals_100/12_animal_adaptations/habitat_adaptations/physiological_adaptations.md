@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Schmidt-Nielsen 1997; Withers 1992; Prosser 1973; Denny & Helmuth 2009
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/physiological_adaptations.md
+document_type: document
 ---
 
 Physiological adaptations are internal mechanisms that enable animals to survive, reproduce, and thrive in specific environments — osmoregulation, thermoregulation, metabolism, respiration, and other physiological processes. This document examines physiological adaptations and their mechanisms.

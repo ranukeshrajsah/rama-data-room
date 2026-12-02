@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/bird_migration_navigation_and_movement_ecology.md
 ---
 
 Bird migration—the seasonal movement of birds between breeding and wintering grounds—is among the most impressive animal movements on Earth. Many birds migrate thousands of kilometres each year, and they use a variety of sensory cues and navigational mechanisms to find their way. This document describes bird migration navigation, the mechanisms birds use, and the ecological significance of migration.

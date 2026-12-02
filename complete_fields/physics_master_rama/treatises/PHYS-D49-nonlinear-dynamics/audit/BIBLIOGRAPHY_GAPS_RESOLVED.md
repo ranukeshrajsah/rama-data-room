@@ -1,3 +1,10 @@
+---
+title: "PHYS-D49 BIBLIOGRAPHY GAPS — RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D49-nonlinear-dynamics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+---
 # PHYS-D49 BIBLIOGRAPHY GAPS — RESOLUTION AUDIT
 
 Date: 2026-11-24. Scope: primaries cited via secondary sources, flagged in

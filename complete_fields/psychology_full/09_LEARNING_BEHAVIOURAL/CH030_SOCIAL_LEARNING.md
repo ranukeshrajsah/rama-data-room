@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-030
 keywords: [social-learning, observational-learning, bandura, modeling, vicarious-learning, self-efficacy, imitative-learning, social-cognitive-theory]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/09_LEARNING_BEHAVIOURAL/CH030_SOCIAL_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Social Learning and Observational Learning

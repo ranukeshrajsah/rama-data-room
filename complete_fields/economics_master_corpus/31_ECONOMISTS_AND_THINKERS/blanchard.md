@@ -6,6 +6,11 @@ country: France/United States
 status: DRAFT COMPLETE
 agent: macroeconomics specialist
 date: 2026-11-24
+title: "Olivier Blanchard (1947–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/blanchard.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Olivier Blanchard (1947–present)

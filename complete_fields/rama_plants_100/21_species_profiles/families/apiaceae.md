@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/apiaceae.md
 ---
 
 **Apiaceae** (the carrot or parsley family; synonym *Umbelliferae*) is a large cosmopolitan family with roughly **3,700–4,000 species** in ~430–450 genera (POWO estimates). Members are primarily herbs (rarely shrubs or trees) characterized by **hollow stems**, **compound inflorescences** (**umbels** — flat-topped clusters where pedicels arise from a common point), **interrupted vascular bundles** in the stem, and **oil canals** in fruits and roots. The family includes many important food crops, spices, and medicinal plants, but also notorious toxic species.

@@ -4,6 +4,10 @@ subtitle: A comprehensive treatise on pedogenesis, soil horizons, classification
 authoring_agent: AG-13
 date: 2026-11-24
 scope: Earth-science corpus; 10_SOIL_AND_BIOGEOCHEMISTRY/pedology
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/10_SOIL_AND_BIOGEOCHEMISTRY/pedology/soil_science_and_pedology.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Soil Science and Pedology

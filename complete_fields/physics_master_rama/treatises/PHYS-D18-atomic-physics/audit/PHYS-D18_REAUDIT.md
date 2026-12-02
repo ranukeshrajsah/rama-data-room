@@ -1,3 +1,12 @@
+---
+title: "PHYS-D18 — RE-AUDIT OF ERRATA (REAUDIT)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D18-atomic-physics/audit/PHYS-D18_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Basis:** `installments/PHYS-D18-ERRATA-01.md` (E-1–E-14 + Mi-4 upgrade), `audit/PHYS-D18_AUDIT.md`, `plan/BIBLIOGRAPHY.md` B01–B71, spot re-checks of every affected installment passage, and independent recomputation of all corrected values."
+scope_of_this_pass: "verify each errata entry is correctly dispositioned; re-verify MAJOR items (Hα, Na D-lines, He first-order PT); verify moderates (detailed balance, TRK, opacity, Dirac /32, CREMA hyperfine, μ_red); verify the new He 1¹S Lamb-shift finding; spot-check B64–B71 against publisher/DOI records; adjudicate the E-10 open item (CREMA decomposition constant)."
+---
 # PHYS-D18 — RE-AUDIT OF ERRATA (REAUDIT)
 
 **Re-audit date:** 2026-11-24 · **Basis:** `installments/PHYS-D18-ERRATA-01.md` (E-1–E-14 + Mi-4 upgrade), `audit/PHYS-D18_AUDIT.md`, `plan/BIBLIOGRAPHY.md` B01–B71, spot re-checks of every affected installment passage, and independent recomputation of all corrected values.

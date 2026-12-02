@@ -1,3 +1,11 @@
+---
+title: "Economics × Artificial Intelligence — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_artificial_intelligence.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "AI/ML as both tool and object of economic analysis; where machine learning transforms economic research and where it cannot resolve economic questions."
+---
 # Economics × Artificial Intelligence — Method Transfer Notes
 
 **Scope:** AI/ML as both tool and object of economic analysis; where machine learning transforms economic research and where it cannot resolve economic questions.

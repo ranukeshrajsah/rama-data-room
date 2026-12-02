@@ -1,3 +1,11 @@
+---
+title: "Shadow Banking & Non-Bank Financial Intermediation (NBFI)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/shadow_banking.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for shadow banking and non-bank financial intermediation — structure, key entities, economic drivers, regulation, trends, and data sources."
+---
 # Shadow Banking & Non-Bank Financial Intermediation (NBFI)
 
 **Purpose:** Sector reference for shadow banking and non-bank financial intermediation — structure, key entities, economic drivers, regulation, trends, and data sources.

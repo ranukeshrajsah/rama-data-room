@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Ploetz 2015; Molina et al. 2019
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/banana_wilt.md
 ---
 
 **Fusarium wilt of banana** is caused by the soil-borne fungus *Fusarium oxysporum` f. sp. *cubense` (Foc), a devastating vascular wilt disease of banana (*Musa` spp.). The **tropical race 4** (TR4) strain is the most destructive, capable of infecting Cavendish bananas (the world's main export cultivar) and causing near-total losses in affected fields. The disease has no known cure.

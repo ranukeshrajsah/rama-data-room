@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [uncertainty quantification, aleatoric uncertainty, epistemic uncertainty, uncertainty propagation, polynomial chaos, conformal prediction, proper scoring rules, calibration, prediction intervals, distribution shift, forecast monitoring]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/20_HIGH_DIMENSIONAL_MODERN/CH081_UNCERTAINTY_QUANTIFICATION_PREDICTIVE_INFERENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Uncertainty Quantification and Modern Predictive Inference — Propagation, Conformal Prediction, Scoring Rules, and Monitoring

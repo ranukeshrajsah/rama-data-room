@@ -11,6 +11,7 @@ evidence_type: model
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/27_evaluation/question_bank.md
 ---
 
 This is the master evaluation question bank for the Rama Plants corpus. Each question is tagged with a **domain** (which corpus area it tests) and a **difficulty** (foundational / intermediate / advanced / synthesis). Questions are designed to be answerable from corpus content alone; questions that probe known gaps are marked `[GAP]` and are expected to be answered with "insufficient corpus coverage" until the gap is filled.

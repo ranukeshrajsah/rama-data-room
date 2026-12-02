@@ -1,3 +1,11 @@
+---
+title: Signatures and Topological Data Analysis for Financial Time Series
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/14_SIGNATURES_TDA_PATH_DATA.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `esig` or `signatory`, `ripser`/`gudhi`, `persim`"
+---
 # Signatures and Topological Data Analysis for Financial Time Series
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** advanced · **Prerequisites:** `numpy`, `esig` or `signatory`, `ripser`/`gudhi`, `persim`

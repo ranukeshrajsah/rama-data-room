@@ -1,3 +1,12 @@
+---
+title: "PHYS-D33 COSMOLOGY — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D33-cosmology/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "85,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+status: "Stage-2 outline; awaits generation. **Note:** DOMAIN_INDEX lists D33 at 100,000 words; this plan allocates 85,000 per Stage-3 instruction range (75–90k). Reconcile index at generation time."
+---
 # PHYS-D33 COSMOLOGY — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 85,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

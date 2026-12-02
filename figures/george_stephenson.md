@@ -1,3 +1,10 @@
+---
+title: George stephenson
+corpus_id: figures
+corpus_path: figures/george_stephenson.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    GEORGE STEPHENSON
           A Comprehensive Engineering Biography

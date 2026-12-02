@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/asia/asian_biodiversity_hotspots.md
 ---
 
 **Asian biodiversity hotspots** are regions in Asia that combine exceptionally high plant endemism with severe habitat loss — a subset of the global **36 biodiversity hotspots** (see *biodiversity_hotspots_concept.md*) that are particularly concentrated in Asia. They represent the most urgent conservation priorities on the continent, holding an outsized share of the world's unique plant species under intense threat.

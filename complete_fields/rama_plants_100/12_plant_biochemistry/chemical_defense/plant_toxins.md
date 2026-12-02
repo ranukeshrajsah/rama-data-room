@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/12_plant_biochemistry/chemical_defense/plant_toxins.md
 ---
 
 **Plant toxins** are toxic secondary metabolites that deter or kill herbivores, pathogens, and other organisms — a major component of plant chemical defense. They include alkaloids, cyanogenic glycosides, cardiac glycosides, protein toxins (e.g., ricin), and many others. Plant toxins range from bitter compounds that deter feeding to lethal compounds that kill predators; they are among the most chemically diverse natural products.

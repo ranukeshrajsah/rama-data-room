@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Precambrian to present
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/methods_and_fossil_record/fossil_record_and_paleozoological_methods.md
 ---
 
 Paleozoology is the study of animals preserved in the fossil record. It reconstructs ancient life from bones, teeth, shells, tracks, burrows, coprolites, impressions, molecular traces and other remains. Because fossils are incomplete and biased, paleozoological inference requires explicit methods: taphonomy, stratigraphy, radiometric dating, comparative anatomy, phylogenetics and ecological modeling. The goal is not simply to name extinct animals but to understand their biology, evolution, extinction and relevance to modern conservation.

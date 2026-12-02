@@ -1,3 +1,10 @@
+---
+title: Lady six sky
+corpus_id: figures
+corpus_path: figures/lady_six_sky.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                      LADY SIX SKY
               A Comprehensive Maya Biography

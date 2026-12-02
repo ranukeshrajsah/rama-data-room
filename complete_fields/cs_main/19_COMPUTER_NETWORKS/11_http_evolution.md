@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["RFC 1945, Hypertext Transfer Protocol — HTTP/1.0", "RFC 2616, Hypertext Transfer Protocol — HTTP/1.1 (obsoleted by RFC 7230–7235)", "RFC 7540, Hypertext Transfer Protocol Version 2 (HTTP/2)", "RFC 9110, HTTP Semantics; RFC 9112, HTTP/1.1; RFC 9113, HTTP/2; RFC 9114, HTTP/3", "Fielding et al., 'Hypertext Transfer Protocol — HTTP/1.1', 1999"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/19_COMPUTER_NETWORKS/11_http_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # HTTP: The Protocol of the Web

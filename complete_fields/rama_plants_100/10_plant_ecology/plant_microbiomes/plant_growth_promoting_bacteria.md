@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_microbiomes/plant_growth_promoting_bacteria.md
 ---
 
 **Plant growth-promoting rhizobacteria (PGPR)** are beneficial bacteria that colonize plant roots and enhance plant growth through various mechanisms: nutrient solubilization, phytohormone production, disease suppression, and stress tolerance. PGPR are a subset of the rhizosphere microbiome (see `rhizosphere_and_phyllosphere.md`) and are widely used in agriculture as biofertilizers and biocontrol agents (see `mycorrhizal_symbioses.md`, `nitrogen_fixing_symbioses.md`, `endophytes.md`).

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D35 GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "100,000 words (maximum tier, multi-volume permitted — BLUEPRINT §13) | **Installments planned:** 40 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D35 GRAVITATIONAL PHYSICS & GRAVITATIONAL WAVES — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 100,000 words (maximum tier, multi-volume permitted — BLUEPRINT §13) | **Installments planned:** 40 | **Research cutoff:** 2026-11-24

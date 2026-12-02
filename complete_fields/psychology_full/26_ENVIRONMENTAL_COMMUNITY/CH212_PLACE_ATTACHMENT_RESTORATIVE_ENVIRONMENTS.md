@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-212
 keywords: [place-attachment, restorative-environments, community-belonging, neighborhood, wellbeing]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH212_PLACE_ATTACHMENT_RESTORATIVE_ENVIRONMENTS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Place Attachment, Restorative Environments, and Community Belonging

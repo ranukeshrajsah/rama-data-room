@@ -1,3 +1,10 @@
+---
+title: "Compound Archive — Drugs, Natural Products & Bioactives (Part C)"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/03_COMPOUND_ARCHIVE/compounds_drugs_natural_c.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Compound Archive — Drugs, Natural Products & Bioactives (Part C)
 - Archive ID: CMP-O (organic/bio prefix)
 - Authoring agent: V6

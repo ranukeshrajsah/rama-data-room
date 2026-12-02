@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-arch
 keywords: [metadata, YAML frontmatter, schema, domain_id, versioning, controlled vocabulary]
 evidence_labels: [ESTABLISHED]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/00_CORPUS_ARCHITECTURE/METADATA_SCHEMA.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Metadata Schema — YAML Frontmatter Specification

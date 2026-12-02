@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/alternate_leaf_arrangement.md
 ---
 
 **Alternate phyllotaxy** is the arrangement of leaves such that only one leaf is produced at each node — successive leaves appear at different heights along the stem in a spiral pattern. This is the most common leaf arrangement in angiosperms and the ancestral condition for most plant lineages.

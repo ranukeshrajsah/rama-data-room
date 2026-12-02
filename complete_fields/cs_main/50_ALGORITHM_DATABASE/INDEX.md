@@ -13,6 +13,10 @@ sources: [internal corpus]
 evidence_class: widely_accepted_practice
 related: [alg.* treatises in 05_ALGORITHMS, ds.* treatises in 06_DATA_STRUCTURES]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/50_ALGORITHM_DATABASE/INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Algorithm Database Index

@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/solanaceae.md
 ---
 
 **Solanaceae** (the nightshade or potato family) is a large cosmopolitan family with roughly **2,500–3,000 species** in ~100–110 genera (POWO estimates). Members are predominantly herbs (rarely shrubs or trees) characterized by **alternate leaves**, **5-merous flowers** with a **fused corolla** (often tubular or funnel-shaped), **epipetalous stamens** (attached to the corolla), and a **bicarpellate ovary** that develops into a **berry** or **capsule**. The family includes many important food crops, medicinal plants, and notorious toxic species.

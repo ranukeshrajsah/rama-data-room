@@ -13,6 +13,10 @@ sources: ["Stallman, 'Free Software, Free Society' (2002)", "Raymond, 'The Cathe
 evidence_class: historically_documented
 related: [ch-005, ch-009]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-010_open_source_history.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Open Source Software: Philosophy, Movement, and Impact

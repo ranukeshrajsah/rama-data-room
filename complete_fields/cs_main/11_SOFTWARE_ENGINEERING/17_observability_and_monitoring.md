@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["se-11-15", "se-11-07", "se-11-14"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/11_SOFTWARE_ENGINEERING/17_observability_and_monitoring.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Observability

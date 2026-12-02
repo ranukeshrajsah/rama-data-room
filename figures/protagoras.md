@@ -1,3 +1,10 @@
+---
+title: Protagoras
+corpus_id: figures
+corpus_path: figures/protagoras.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         PROTAGORAS
             A TREATISE ON THE LIFE, PHILOSOPHY, AND ENDURING

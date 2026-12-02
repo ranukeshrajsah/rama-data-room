@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-2
 keywords: [history, microscopy, spontaneous generation, germ theory, Pasteur, Koch, bacteriology, virology, antibiotics, immunology, archaea, metagenomics, systems biology]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/002_history_and_development_of_microbiology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # History and Development of Microbiology

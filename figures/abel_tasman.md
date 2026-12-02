@@ -1,3 +1,10 @@
+---
+title: Abel tasman
+corpus_id: figures
+corpus_path: figures/abel_tasman.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         ABEL TASMAN
      A Comprehensive Biographical and Historical Study

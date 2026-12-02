@@ -1,3 +1,10 @@
+---
+title: "Market Efficiency: The Efficient Market Hypothesis, Its Tests, and Its Anomalies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/06_MARKET_EFFICIENCY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Market Efficiency: The Efficient Market Hypothesis, Its Tests, and Its Anomalies
 
 ## 1. The Efficient Market Hypothesis in Three Forms

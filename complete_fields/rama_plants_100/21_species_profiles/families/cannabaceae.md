@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/cannabaceae.md
 ---
 
 **Cannabaceae** (the hemp family) is a small family of roughly **170–200 species** in ~11–16 genera (POWO estimates; counts vary). Members are predominantly **herbs, shrubs, or small trees**, characterized by **alternate leaves** (often palmate or compound), **unisexual flowers** (dioecious or monoecious), **inferior ovaries**, and **achenes** (often with fleshy coverings). The family includes *Cannabis sativa* (hemp/marijuana) and *Humulus lupulus* (hops), both of major economic importance.

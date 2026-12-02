@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/fabaceae.md
 ---
 
 **Fabaceae** (the legume or pea family; synonyms *Leguminosae*, *Papilionaceae*) is one of the largest and most economically important flowering-plant families, with roughly **19,500–20,000 species** in ~750–800 genera (POWO estimates). Members are herbs, shrubs, trees, and vines characterized by **compound leaves** (often pinnate or trifoliate) and **legume fruits** (dry, dehiscent or indehiscent pods). The family is defined by its ability to form **root nodules** with nitrogen-fixing bacteria — a key ecological and agricultural innovation.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/ex_situ_conservation/field_gene_banks.md
 ---
 
 **Field gene banks** are collections of living plants maintained in the field for conservation and research. Unlike seed banks, they preserve genetic diversity through living individuals — essential for species with recalcitrant seeds, long-lived trees, or complex reproductive biology.

@@ -1,3 +1,13 @@
+---
+title: "PHYS-D23-ERRATA-01 — Audit Corrections (E-1–E-13)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D23-nuclear-physics/installments/PHYS-D23-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Status:** authoritative correction layer over Inst-01–10 prose."
+basis: "`audit/PHYS-D23_AUDIT.md` errata list E-1–E-13 (audit verdict `audited_with_flags`)."
+rule_standards_addendum_s4: "audited installment prose is NOT silently rewritten. This file is the dated, authoritative correction record; where a correction changes a printed formula or number, the errata entry below supersedes the printed text. Bibliography additions live in `plan/BIBLIOGRAPHY.md` (B127–B142) with verification audit in `audit/BIBLIOGRAPHY_GAPS_RESOLVED.md` (round 2)."
+---
 # PHYS-D23-ERRATA-01 — Audit Corrections (E-1–E-13)
 
 **Date:** 2026-11-24 · **Status:** authoritative correction layer over Inst-01–10 prose.

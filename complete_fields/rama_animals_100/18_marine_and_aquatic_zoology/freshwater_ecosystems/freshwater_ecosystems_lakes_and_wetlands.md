@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_ecosystems_lakes_and_wetlands.md
 ---
 
 Freshwater ecosystems—lakes, ponds, rivers, streams, wetlands, and groundwater—cover less than 1% of Earth's surface but support an extraordinary diversity of life, including approximately 10% of all described animal species and a disproportionate share of global biodiversity. Freshwater habitats range from tiny temporary pools to vast lakes like Lake Baikal and the Great Lakes, and from headwater streams to great rivers like the Amazon and Congo. This document describes the physical and biological structure of freshwater ecosystems, their animal communities, ecological processes, and the severe threats they face from human activity.

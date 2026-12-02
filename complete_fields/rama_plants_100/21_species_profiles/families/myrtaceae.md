@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/myrtaceae.md
 ---
 
 **Myrtaceae** (the myrtle family) is a large pantropical family with roughly **5,000–5,500 species** in ~130–140 genera (POWO estimates). Members are predominantly woody plants (trees and shrubs) and some herbs characterized by **opposite or alternate leaves** with **punctate glands** (oil dots), **5-merous flowers** with numerous stamens, and **fleshy berries** or **capsules**. The family includes many important fruit crops, timber species, and essential oil sources.

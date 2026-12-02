@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/biomechanics_sensory/vertebrate_special_senses_detail.md
 ---
 
 **Special senses** are sensory modalities beyond the standard five — including electroreception, magnetoreception, infrared detection, polarized light vision, and echolocation — that enable vertebrates to perceive stimuli invisible to humans. This document covers these specialized sensory systems across vertebrate groups.

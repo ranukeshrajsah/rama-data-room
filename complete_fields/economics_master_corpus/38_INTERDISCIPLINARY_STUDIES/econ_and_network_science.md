@@ -1,3 +1,11 @@
+---
+title: "Economics × Network Science — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_network_science.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Network analysis applied to economic systems — financial networks, trade networks, social networks, supply chains — where graph theory and network science transform economic analysis."
+---
 # Economics × Network Science — Method Transfer Notes
 
 **Scope:** Network analysis applied to economic systems — financial networks, trade networks, social networks, supply chains — where graph theory and network science transform economic analysis.

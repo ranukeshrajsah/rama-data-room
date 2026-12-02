@@ -7,6 +7,10 @@ created: 2026-11-29
 last_updated: 2026-11-29
 keywords: [GPT, ChatGPT, LLM deployment, RLHF, inference infrastructure]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/31_CASE_STUDIES_APPLICATIONS/gpt_chatgpt_deployment.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Case Study — GPT/ChatGPT Deployment at Consumer Scale

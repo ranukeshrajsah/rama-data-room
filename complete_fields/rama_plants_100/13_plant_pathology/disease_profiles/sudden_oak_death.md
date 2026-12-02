@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Rizzo et al. 2002; Garbelotto et al. 2004
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sudden_oak_death.md
 ---
 
 **Sudden oak death** (SOD) is a devastating oomycete disease of oak (*Quercus` spp.) and other plants, caused by *Phytophthora ramorum` Werres, De Cock & Man. It causes rapid dieback and death of oak trees and has caused extensive damage in California and Oregon; it is also present in Europe.

@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lotka 1925; Volterra 1926; Rosenzweig & MacArthur 1963; Abrams & Ginzburg 2000
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/predator_prey_dynamics.md
+document_type: document
 ---
 
 Predator-prey dynamics describes how predator and prey populations change over time — often oscillating in cycles driven by their interaction. Classic predator-prey models predict oscillations — prey increase, predators increase, prey decline, predators decline — repeating. This document examines predator-prey dynamics in depth.

@@ -1,3 +1,10 @@
+---
+title: 05 Evolutionary Theory And Models
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/05_EVOLUTIONARY_THEORY_AND_MODELS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 05 Evolutionary Theory And Models
 
 Part IV — Modern and extended evolutionary synthesis, mathematical theory, evolutionary game theory, neutral and nearly neutral evolution.

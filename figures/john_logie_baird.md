@@ -1,3 +1,10 @@
+---
+title: John logie baird
+corpus_id: figures
+corpus_path: figures/john_logie_baird.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    JOHN LOGIE BAIRD
      A Comprehensive Biographical and Historical Study

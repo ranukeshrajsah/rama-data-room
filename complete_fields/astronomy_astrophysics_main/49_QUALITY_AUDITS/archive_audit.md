@@ -6,6 +6,10 @@ status: COMPLETE
 audited: 2026-11-25
 auditor: independent quality auditor (subagent)
 scope: departments 31–49 (reference archives, knowledge graph, quality audits)
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/49_QUALITY_AUDITS/archive_audit.md
+document_type: meta
+last_reviewed: 2026-11-30
 ---
 
 # Independent Quality Audit — Archives 31–49

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/food_plants/plant_foods_overview.md
 ---
 
 **Plant foods** are plants or plant parts consumed as food. They provide the vast majority of human dietary energy, protein, and micronutrients worldwide, and their diversity reflects both domesticated crops and wild-harvested species. This document provides an overview; specific categories are covered in dedicated files (edible leaves, fruits, grains, tubers, oils, etc.).

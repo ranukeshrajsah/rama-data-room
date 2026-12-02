@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/chordate_origins/the_vertebral_column.md
 ---
 
 The vertebral column is the defining skeletal feature of vertebrates: a serially repeated series of vertebrae that surrounds, replaces, or supplements the notochord. It provides axial support, protects the spinal cord, serves as attachment points for ribs and muscles, and transmits locomotor forces. Its evolution from notochordal support to a segmented, mineralized axis is one of the major transitions in animal history.

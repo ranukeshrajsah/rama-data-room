@@ -1,3 +1,11 @@
+---
+title: Content Quality Rubric for the Quantitative Finance Corpus
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/02_CONTENT_QUALITY_RUBRIC.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** scoring framework for every document in the corpus · **Applies to:** all divisions 00–43"
+---
 # Content Quality Rubric for the Quantitative Finance Corpus
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** scoring framework for every document in the corpus · **Applies to:** all divisions 00–43

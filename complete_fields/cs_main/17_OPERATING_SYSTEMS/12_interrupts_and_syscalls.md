@@ -13,6 +13,10 @@ sources: ["Intel SDM Vol. 3A", "Linux kernel documentation, interrupts", "POSIX 
 evidence_class: widely_accepted_practice
 related: ["os-001", "os-005", "os-011"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/17_OPERATING_SYSTEMS/12_interrupts_and_syscalls.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interrupts and System Calls

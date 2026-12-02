@@ -1,3 +1,10 @@
+---
+title: "15. Structured Finance Quantitative Methods: Cash Flow Modeling, Copulas, and Deal Analytics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/15_quantitative_methods.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15. Structured Finance Quantitative Methods: Cash Flow Modeling, Copulas, and Deal Analytics
 
 ## 15.1 Introduction

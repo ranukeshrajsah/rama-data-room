@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/psilotum.md
 ---
 
 *Psilotum* Sw. is the whisk fern genus of the family Psilotaceae, containing roughly 10–15 species distributed worldwide. Whisk ferns are primitive, rootless or nearly rootless plants that lack true leaves and are among the most ancient lineages of vascular plants.

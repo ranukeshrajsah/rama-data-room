@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Pearson & Goheen 1988; Elad et al. 2007
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/grape_botrytis.md
 ---
 
 **Botrytis bunch rot** (also called **grey mould** or **Botrytis rot**) of grapevine (*Vitis vinifera`) is caused by the necrotrophic ascomycete *Botrytis cinerea* Pers. It is one of the most important fruit rots of grapevine worldwide, affecting berry quality and wine quality; in some cases it is desirable for making certain dessert wines (e.g. Sauternes, Tokaji).

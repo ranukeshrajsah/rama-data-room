@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/omics/metabolomics.md
 ---
 
 Plant metabolomics is the large-scale study of the metabolome — all small molecules (typically <1500 Da) present in a plant cell, tissue, or organism — using mass spectrometry (GC-MS, LC-MS) and nuclear magnetic resonance (NMR). It captures the chemical phenotype: primary metabolites (sugars, amino acids, organic acids) central to metabolism, and secondary metabolites (alkaloids, terpenoids, phenylpropanoids, glucosinolates) that mediate defense, signaling, and adaptation (Buchanan et al.; see `transcriptomics.md`, `multi_omics_integration.md`).

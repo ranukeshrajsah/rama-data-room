@@ -14,6 +14,10 @@ sources:
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/27_DEEP_LEARNING/02_perceptrons.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # The Perceptron

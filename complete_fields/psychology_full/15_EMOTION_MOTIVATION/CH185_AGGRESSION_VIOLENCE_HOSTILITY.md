@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-185
 keywords: [aggression, violence, hostility, social-learning, frustration-aggression, media-violence, aggression-theories]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH185_AGGRESSION_VIOLENCE_HOSTILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Aggression, Violence, and Hostility

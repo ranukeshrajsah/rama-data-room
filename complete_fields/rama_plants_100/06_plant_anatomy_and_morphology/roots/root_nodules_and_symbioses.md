@@ -10,6 +10,7 @@ geographic_scope: global — legumes and mycorrhizal plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/roots/root_nodules_and_symbioses.md
 ---
 
 Roots form intimate symbioses with microbes that provide nutrients the plant cannot efficiently obtain: **rhizobia** fix atmospheric nitrogen in legume nodules, and **mycorrhizal fungi** extend the root's absorptive reach for phosphorus, water, and other minerals. These symbioses are among the most ecologically and agriculturally important plant-microbe interactions.

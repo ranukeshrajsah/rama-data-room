@@ -1,3 +1,11 @@
+---
+title: 02 aristotle nicomachean ethics
+corpus_id: main
+corpus_path: main/04_philosophical_treatises/02_aristotle_nicomachean_ethics.md
+document_type: document
+last_reviewed: 2026-11-30
+part_i: THE TREATISE AND ITS CONTEXT
+---
 ================================================================================
 ARISTOTLE'S NICOMACHEAN ETHICS
 A Research Treatment of the Treatise's Content, Context, and Significance

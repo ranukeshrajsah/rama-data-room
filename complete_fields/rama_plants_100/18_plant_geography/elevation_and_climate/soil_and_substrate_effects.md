@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/elevation_and_climate/soil_and_substrate_effects.md
 ---
 
 **Soil and substrate** are the second major environmental filter on plant distribution after climate — they determine which species can establish, survive, and reproduce at a site. Many of the world's most distinctive plant communities are defined by unusual substrates: serpentine, limestone, gypsum, quartzite, ultramafic rock, and ancient, nutrient-poor sands.

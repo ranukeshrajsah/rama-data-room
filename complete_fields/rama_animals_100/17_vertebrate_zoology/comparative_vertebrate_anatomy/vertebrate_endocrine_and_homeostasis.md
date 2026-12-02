@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_endocrine_and_homeostasis.md
 ---
 
 The vertebrate endocrine system is a network of glands and hormones that regulates metabolism, growth, reproduction, stress responses, and homeostasis. This document reviews the major endocrine organs, their hormones, and their functions across vertebrate groups, with emphasis on evolutionary diversity and conservation.

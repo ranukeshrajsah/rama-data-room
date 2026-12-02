@@ -10,6 +10,7 @@ geographic_scope: global — especially tropical and montane habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/leafy_liverworts.md
 ---
 
 **Leafy liverworts** are the largest and most morphologically diverse group of liverworts, comprising several orders (most notably Jungermanniales and Porellales) and thousands of species. Unlike their thalloid relatives, they possess upright or prostrate stems with small, delicate leaves arranged in two lateral rows plus a ventral row of **amphigastria** — tiny, usually scale-like leaves on the underside of the stem. They are especially abundant in tropical rainforests, where they are major epiphytes, but also occur in temperate forests, on rocks, and in aquatic habitats.

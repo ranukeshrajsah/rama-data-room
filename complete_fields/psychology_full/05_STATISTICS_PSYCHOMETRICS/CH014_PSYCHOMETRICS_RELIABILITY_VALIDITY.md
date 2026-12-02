@@ -1,13 +1,17 @@
 ---
+title: "Psychometrics: Reliability and Validity"
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/05_STATISTICS_PSYCHOMETRICS/CH014_PSYCHOMETRICS_RELIABILITY_VALIDITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 domain_id: PSY-05-014
-title: Psychometrics: Reliability and Validity
 version: 0.1
 status: DRAFT
 created: 2026-11-29
 last_updated: 2026-11-29
 author_agent: psych-agent-014
-keywords: [psychometrics, reliability, validity, measurement-error, test-retest, internal-consistency]
-evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+keywords: "[psychometrics, reliability, validity, measurement-error, test-retest, internal-consistency]"
+evidence_labels: "[ESTABLISHED, CONTESTED, EMERGING]"
 ---
 
 # Psychometrics: Reliability and Validity

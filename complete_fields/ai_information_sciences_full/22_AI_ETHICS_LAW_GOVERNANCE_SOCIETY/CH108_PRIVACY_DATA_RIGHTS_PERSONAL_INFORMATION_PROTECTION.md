@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [privacy, personal data, GDPR, data protection, consent, data minimization, differential privacy, federated learning, re-identification, contextual integrity]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/22_AI_ETHICS_LAW_GOVERNANCE_SOCIETY/CH108_PRIVACY_DATA_RIGHTS_PERSONAL_INFORMATION_PROTECTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Privacy, Data Rights, and Personal Information Protection in the Age of AI

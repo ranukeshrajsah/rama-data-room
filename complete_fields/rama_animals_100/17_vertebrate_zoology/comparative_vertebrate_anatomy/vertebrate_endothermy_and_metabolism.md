@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_endothermy_and_metabolism.md
 ---
 
 Endothermy—the ability to generate body heat metabolically—is one of the most important innovations in vertebrate evolution. It is a defining feature of birds and mammals, and it has evolved independently at least twice: once in birds and once in mammals. This document reviews the physiology, evolutionary history, and ecological significance of endothermy and metabolism across vertebrates.

@@ -1,3 +1,10 @@
+---
+title: Geronimo
+corpus_id: figures
+corpus_path: figures/geronimo.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Geronimo
 
 Geronimo (Goyaałé, "One Who Yawns") was a Chiricahua Apache leader and medicine man born around 1829 in the Gila River region of present-day Arizona and New Mexico. He became one of the most famous Indigenous resistance figures in North American history through his decades-long struggle against Mexican and later American expansion into Apache territory.

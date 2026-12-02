@@ -13,6 +13,10 @@ sources: [Al.Hussain "Fenwick trees"; competitive-programming canon; Cormen et a
 evidence_class: mathematically_proven
 related: [ds.b_trees, ds.heaps]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/12_segment_trees_and_fenwick.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Segment Trees, Fenwick Trees, and Range Query Structures

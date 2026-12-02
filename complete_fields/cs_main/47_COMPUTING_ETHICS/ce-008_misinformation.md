@@ -13,6 +13,10 @@ sources: ["Vosoughi, Roy & Aral, 'The spread of true and false news online' (201
 evidence_class: empirically_measured
 related: [ce-006, ce-007]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/47_COMPUTING_ETHICS/ce-008_misinformation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Misinformation, Disinformation, and the Post-Truth Era

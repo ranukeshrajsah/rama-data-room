@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-213
 keywords: [wellbeing, measurement, public-policy, flourishing, assessment]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/27_POSITIVE_PSYCHOLOGY/CH213_WELLBEING_MEASUREMENT_PUBLIC_POLICY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Measuring Well-Being for Research, Practice, and Public Policy

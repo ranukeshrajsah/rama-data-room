@@ -18,6 +18,10 @@ sources:
 evidence_class: experimentally_demonstrated
 related: [comp-optimization-passes, comp-interpreters-virtual-machines, pl-runtime-systems]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/10_jit_compilation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Just-In-Time Compilation: Dynamic Optimization and Runtime Code Generation

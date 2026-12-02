@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Fay & Popper 1995; Lewis 1983; Prosen et al. 2000; Wells & Rivers 1987
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/hearing_and_audition.md
+document_type: document
 ---
 
 Hearing is the sense of detecting and interpreting sound — pressure waves in air or water. It is essential for detecting predators, finding prey, recognizing mates, and communicating. This document covers the diversity of auditory systems, their anatomy and physiology, and their ecological functions.

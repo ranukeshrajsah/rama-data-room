@@ -5,6 +5,10 @@ department: "17_PLANETARY_AND_EARLY_EARTH"
 authoring_agent: "AG-18"
 date: 2026-11-24
 status: completed
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/17_PLANETARY_AND_EARLY_EARTH/earth_origin_early_earth.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Earth Origin and Early Earth: From Nebula to the First Continents

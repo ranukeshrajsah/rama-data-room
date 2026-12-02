@@ -8,6 +8,11 @@ country: Canada / United States
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "John Kenneth Galbraith (1908–2006)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/galbraith.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # John Kenneth Galbraith (1908–2006)

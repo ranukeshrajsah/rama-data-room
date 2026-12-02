@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/plant_microbiomes/endophytes.md
 ---
 
 **Endophytes** are microorganisms — bacteria, fungi, and other microbes — that live inside plant tissues without causing visible disease symptoms. They are ubiquitous: virtually all plants examined harbor endophytes, which can be beneficial, neutral, or pathogenic depending on context. Endophytes play important roles in plant nutrition, defense, stress tolerance, and ecosystem function (see `rhizosphere_and_phyllosphere.md`, `mycorrhizal_symbioses.md`, `nitrogen_fixing_symbioses.md`, `plant_growth_promoting_bacteria.md`).

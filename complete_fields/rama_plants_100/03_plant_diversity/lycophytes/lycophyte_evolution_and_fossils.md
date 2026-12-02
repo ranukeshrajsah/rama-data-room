@@ -10,6 +10,7 @@ geographic_scope: global — fossil record from Silurian to present
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/lycophytes/lycophyte_evolution_and_fossils.md
 ---
 
 Lycophytes are the earliest-diverging lineage of extant vascular plants, with a fossil record extending back to the Late Silurian (~420 million years ago). They were the dominant land plants during the Carboniferous period (~360–300 million years ago), forming vast forests that produced the coal deposits of the late Paleozoic. Understanding lycophyte evolution is essential for understanding the origin and early diversification of vascular plants.

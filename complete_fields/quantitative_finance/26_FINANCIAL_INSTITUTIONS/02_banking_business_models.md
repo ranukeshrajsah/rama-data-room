@@ -1,3 +1,10 @@
+---
+title: "02. Banking Business Models: Retail, Investment, Universal, and Shadow Banking"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/02_banking_business_models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 02. Banking Business Models: Retail, Investment, Universal, and Shadow Banking
 
 ## 2.1 Introduction

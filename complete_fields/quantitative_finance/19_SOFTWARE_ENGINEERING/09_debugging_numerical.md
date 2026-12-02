@@ -1,3 +1,10 @@
+---
+title: "19.09 — Debugging Numerical Code"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/19_SOFTWARE_ENGINEERING/09_debugging_numerical.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 19.09 — Debugging Numerical Code
 
 ## 1. The Unique Challenges of Numerical Debugging

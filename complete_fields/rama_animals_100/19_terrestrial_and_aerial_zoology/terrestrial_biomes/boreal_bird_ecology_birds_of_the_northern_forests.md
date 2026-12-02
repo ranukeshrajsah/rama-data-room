@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/boreal_bird_ecology_birds_of_the_northern_forests.md
 ---
 
 Boreal birds—birds that live in boreal forests—are among the most diverse and important bird groups in northern ecosystems. Boreal forests support a huge diversity of bird species, many of which are migratory and use boreal forests as breeding grounds. This document describes boreal bird ecology, the birds that live in boreal forests, and the conservation challenges they face.

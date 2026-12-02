@@ -1,3 +1,10 @@
+---
+title: "23.12 The Oracle Problem: Price Feeds, Manipulation, and TWAP Defense"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/12_ORACLE_PROBLEM_CHAINLINK_PYTH_TWAP_MANIPULATION.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.12 The Oracle Problem: Price Feeds, Manipulation, and TWAP Defense
 
 ## 1. Introduction and Notation

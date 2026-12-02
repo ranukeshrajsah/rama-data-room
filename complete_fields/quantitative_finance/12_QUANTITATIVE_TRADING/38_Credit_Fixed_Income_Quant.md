@@ -1,3 +1,10 @@
+---
+title: "41 — Quantitative Strategies for Credit and Fixed Income"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/38_Credit_Fixed_Income_Quant.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 41 — Quantitative Strategies for Credit and Fixed Income
 
 ## 41.1 Credit Strategies Overview

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D06 THERMODYNAMICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D06-thermodynamics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are verified real works; DOIs/ISBNs included where stable. In-text citation tag format: [D06-Bnn]."
+---
 # PHYS-D06 THERMODYNAMICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are verified real works; DOIs/ISBNs included where stable. In-text citation tag format: [D06-Bnn].

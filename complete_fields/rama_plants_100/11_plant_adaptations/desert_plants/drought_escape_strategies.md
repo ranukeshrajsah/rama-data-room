@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Gurevitch et al. 2011; Lambers et al. 2014; Nobel 2009; Chesson & Gebauer 1990
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/desert_plants/drought_escape_strategies.md
 ---
 
 **Drought escape** is a strategy used by desert plants to avoid unfavorable dry periods by completing their life cycle during brief periods of rainfall. It is one of the three main desert plant strategies, alongside drought tolerance (surviving dry conditions) and drought avoidance (reducing water loss).

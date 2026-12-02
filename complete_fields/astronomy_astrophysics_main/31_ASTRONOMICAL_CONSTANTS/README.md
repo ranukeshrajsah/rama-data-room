@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-constants
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, CONTESTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/31_ASTRONOMICAL_CONSTANTS/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # 31_ASTRONOMICAL_CONSTANTS — Index

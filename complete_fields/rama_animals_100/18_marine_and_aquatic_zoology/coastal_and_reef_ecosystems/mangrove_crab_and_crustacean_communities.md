@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/mangrove_crab_and_crustacean_communities.md
 ---
 
 Mangrove crabs and crustaceans—crustaceans that live in mangrove forests—are among the most abundant and ecologically important animals in mangrove ecosystems. They play critical roles in nutrient cycling, detritus processing, and food webs. This document describes mangrove crustacean communities, their adaptations, and their ecological significance.

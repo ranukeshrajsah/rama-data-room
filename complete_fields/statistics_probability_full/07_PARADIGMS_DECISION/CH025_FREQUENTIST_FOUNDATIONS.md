@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [frequentist inference, repeated sampling, sampling distribution, confidence interval, hypothesis testing, likelihood, p-value, asymptotics, estimation]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/07_PARADIGMS_DECISION/CH025_FREQUENTIST_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Frequentist Foundations and Inference
 

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [propositional logic, first-order logic, resolution, unification, theorem proving, logic programming, answer set programming, description logics, non-monotonic reasoning]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/03_CLASSICAL_SYMBOLIC_AI/CH012_LOGIC_BASED_AI.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Logic-Based AI

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/vanilla.md
 ---
 
 *Vanilla* Mill. ex Perrottet is the vanilla genus of the orchid family Orchidaceae, containing the vanilla orchid (*V. planifolia*) — the source of the world's most popular flavouring — and ~100 wild relatives. Vanilla is the second most valuable spice in the world after saffron.

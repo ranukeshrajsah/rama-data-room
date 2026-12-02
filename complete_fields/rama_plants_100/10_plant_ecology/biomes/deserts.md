@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/deserts.md
 ---
 
 **Deserts** are arid ecosystems receiving very low precipitation (<250 mm annually) with high evaporation. They cover ~20% of Earth's land surface and occur in hot and cold regions worldwide. Despite harsh conditions, deserts support diverse life, including highly adapted plants and animals. Desert plants have evolved remarkable adaptations to water scarcity (see `tropical_dry_and_seasonal_forests.md`, `mediterranean_vegetation.md`, `tundra_and_alpine_vegetation.md`).

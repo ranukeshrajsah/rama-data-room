@@ -1,3 +1,10 @@
+---
+title: "Reflected SDEs, SDEs with Jumps, and Constrained Diffusions"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/16_REFLECTED_SDE_JUMPS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Reflected SDEs, SDEs with Jumps, and Constrained Diffusions
 
 ## 1. Introduction

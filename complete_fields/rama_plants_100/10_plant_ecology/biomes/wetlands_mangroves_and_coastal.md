@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/wetlands_mangroves_and_coastal.md
 ---
 
 **Wetlands** are ecosystems where water covers the soil or is present at or near the surface for significant periods. **Mangroves** are coastal forests of salt-tolerant trees in tropical and subtropical regions. **Coastal vegetation** includes salt marshes, dunes, and other ecosystems at the land-sea interface. These ecosystems are among the most productive and ecologically important, providing flood protection, water purification, and habitat for diverse species (see `freshwater_vegetation.md`, `grasslands_and_savannas.md`, `deserts.md`).

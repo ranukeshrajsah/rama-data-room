@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial and aquatic habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/monocots.md
 ---
 
 **Monocots** are a monophyletic group of angiosperms comprising ~65,000–70,000 species in ~11 orders and ~70 families. They are characterized by a single cotyledon (seed leaf), parallel leaf venation, and flower parts in multiples of three. Monocots include grasses, lilies, palms, orchids, and many other familiar plants. They are found worldwide and are especially diverse in tropical and subtropical regions.

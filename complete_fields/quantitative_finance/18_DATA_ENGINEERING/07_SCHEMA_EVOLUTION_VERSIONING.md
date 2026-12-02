@@ -1,3 +1,11 @@
+---
+title: "07 — Schema Evolution and Data Versioning"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/07_SCHEMA_EVOLUTION_VERSIONING.md
+document_type: document
+last_reviewed: 2026-11-30
+compatibility: "backward-compatible (new code reads old data with defaults), forward-compatible (old code ignores new columns)."
+---
 # 07 — Schema Evolution and Data Versioning
 
 ## 7.1 The schema evolution problem

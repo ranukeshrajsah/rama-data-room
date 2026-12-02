@@ -1,3 +1,10 @@
+---
+title: "16 — Data Contracts"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/16_DATA_CONTRACTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16 — Data Contracts
 
 ## 16.1 What are data contracts?

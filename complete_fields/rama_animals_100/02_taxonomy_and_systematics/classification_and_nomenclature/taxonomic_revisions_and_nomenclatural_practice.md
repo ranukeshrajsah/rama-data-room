@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/classification_and_nomenclature/taxonomic_revisions_and_nomenclatural_practice.md
 ---
 
 Taxonomy is not static. As new specimens are collected, new methods are developed, and new evidence emerges, taxonomists revise their classifications — splitting species, lumping them, moving them between genera, or abandoning names entirely. A taxonomic revision is a comprehensive review of a taxonomic group that may result in new names, synonymies, or changes in classification. This document explains how revisions are conducted, what they involve, and why they are essential for maintaining the accuracy and utility of animal taxonomy.

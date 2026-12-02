@@ -1,3 +1,11 @@
+---
+title: "Research Gaps — Genuinely Unresolved Questions in Economics"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/39_RESEARCH_GAPS/unresolved_questions.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Catalog of open questions where economics lacks consensus or adequate answers. Each entry: the question, why it remains open, what evidence exists, and what would resolve it. Organized by theme."
+---
 # Research Gaps — Genuinely Unresolved Questions in Economics
 
 **Purpose:** Catalog of open questions where economics lacks consensus or adequate answers. Each entry: the question, why it remains open, what evidence exists, and what would resolve it. Organized by theme.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p23
 keywords: [philosophy of statistics, statistical inference, evidence, objectivity, induction, frequentist-Bayesian debate, p-value interpretation, significance, causation, replication, scientific realism, values in statistics, ethics of quantitative evidence]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/23_PHILOSOPHY_FOUNDATIONS/CH091_PHILOSOPHY_OF_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Philosophy of Statistics — Evidence, Inference, Objectivity, and the Logic of Science
 

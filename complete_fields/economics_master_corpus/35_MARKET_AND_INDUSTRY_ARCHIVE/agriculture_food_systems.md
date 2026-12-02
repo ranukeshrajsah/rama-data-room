@@ -1,3 +1,11 @@
+---
+title: "Agriculture & Food Systems"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/agriculture_food_systems.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for agriculture and food systems — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Agriculture & Food Systems
 
 **Purpose:** Sector reference for agriculture and food systems — structure, key firms, economic drivers, regulation, trends, and data sources.

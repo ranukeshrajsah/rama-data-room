@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/carnivore_profiles.md
 ---
 
 Carnivora (order Carnivora) is an order of mammals comprising roughly 280 species of carnivorous and omnivorous mammals, including cats, dogs, bears, weasels, raccoons, seals, sea lions, and walruses. They are characterized by specialized teeth for meat eating, a well-developed sense of smell, and complex social behavior. This document provides detailed profiles of major carnivore families and species.

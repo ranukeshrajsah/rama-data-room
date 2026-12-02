@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/microscopic_identification.md
 ---
 
 **Microscopic identification** uses characters visible only under magnification — pollen morphology, trichome structure, stomatal type, and internal anatomy — to identify plants when macroscopic characters are insufficient. Microscopic characters are especially important for cryptic species, incomplete specimens, and groups where flowers or fruits are absent or reduced. This document describes the microscopic characters used and their taxonomic value; see `morphological_identification.md`, `fruit_and_seed_identification.md`, `dna_barcoding_and_molecular_identification.md`, and `identification_uncertainty.md`.

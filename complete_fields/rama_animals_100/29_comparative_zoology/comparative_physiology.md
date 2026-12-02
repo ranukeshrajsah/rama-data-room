@@ -1,15 +1,16 @@
 ---
-title: Comparative Physiology: Principles and Lineage-Specific Adaptations
+title: "Comparative Physiology: Principles and Lineage-Specific Adaptations"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/29_comparative_zoology/comparative_physiology.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 29_comparative_zoology
 subdomain: comparative_physiology
 topic: comparative-physiology
-document_type: comparative
 biological_scale: organismal
 geographic_scope: global
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

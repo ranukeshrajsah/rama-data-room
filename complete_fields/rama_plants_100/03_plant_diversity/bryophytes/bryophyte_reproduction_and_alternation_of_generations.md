@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/bryophytes/bryophyte_reproduction_and_alternation_of_generations.md
 ---
 
 Bryophytes exhibit **alternation of generations** — the life cycle characteristic of all land plants — with a dominant, free-living **gametophyte** (haploid) generation and a dependent **sporophyte** (diploid) generation. This life cycle is the ancestral condition in land plants, and bryophytes retain many of its original features. Understanding bryophyte reproduction is essential for understanding land-plant evolution, as it reveals the transition from aquatic to terrestrial life and the origin of the seed habit.

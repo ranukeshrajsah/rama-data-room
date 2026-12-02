@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/vertebrate_osmoregulatory_endocrinology.md
 ---
 
 **Osmoregulatory endocrinology** is the study of how hormones regulate water and electrolyte balance in vertebrates. It covers the hormonal control of renal function, salt balance, and water homeostasis — including antidiuretic hormone, aldosterone, natriuretic peptides, and other regulators. This document provides detailed mechanistic coverage of the endocrine control of osmoregulation, complementing `vertebrate_renal_physiology_detail.md` and `vertebrate_nephron_and_urine_formation.md`.

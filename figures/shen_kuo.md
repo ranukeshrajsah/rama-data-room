@@ -1,3 +1,10 @@
+---
+title: Shen Kuo
+corpus_id: figures
+corpus_path: figures/shen_kuo.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Shen Kuo
 
 ## Early Life and Education

@@ -7,6 +7,10 @@ created: 2026-11-29
 last_updated: 2026-11-29
 keywords: [foundational papers, primary sources, research archive]
 evidence_labels: [HISTORICAL, ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/30_RESEARCH_ARCHIVE/foundational_papers.md
+document_type: document
+last_reviewed: 2026-11-29
 ---
 
 # Foundational Papers Registry

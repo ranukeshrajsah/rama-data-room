@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Vlot et al. 2009; Glazebrook 2005; De Boer et al. 2011; Wasternack & Feussner 2018
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/jasmonate_and_salicylic_acid_defense.md
 ---
 
 **Jasmonic acid (JA)** and **salicylic acid (SA)** are the two main signaling molecules in plant defense. They mediate distinct defense responses to different types of pathogens and are central to understanding plant immunity.

@@ -16,6 +16,10 @@ sources:
 evidence_class: officially_specified
 related: [pl-introduction-syntax-semantics, comp-compiler-architecture]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/51_LANGUAGE_DATABASE/INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Language Database Index

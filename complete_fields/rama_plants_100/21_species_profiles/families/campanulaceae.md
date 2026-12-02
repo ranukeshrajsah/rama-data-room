@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/campanulaceae.md
 ---
 
 **Campanulaceae** (the bellflower family) is a large cosmopolitan family with roughly **2,400–2,500 species** in ~80–85 genera (POWO estimates). Members are predominantly herbaceous perennials (rarely shrubs or trees) characterized by **alternate leaves** (often with **milky latex**), **5-merous flowers** with a **fused corolla** (often bell-shaped or tubular), **superior ovaries**, and often **capsules** or **berries** as fruits. The family includes many important ornamental plants, medicinal plants, and alpine species.

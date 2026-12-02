@@ -1,3 +1,10 @@
+---
+title: Malala yousafzai
+corpus_id: figures
+corpus_path: figures/malala_yousafzai.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 MALALA YOUSAFZAI, b. 1997 CE
      A TREATISE ON THE LIFE, EDUCATION ADVOCACY, AND

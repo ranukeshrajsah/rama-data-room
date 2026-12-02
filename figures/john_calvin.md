@@ -1,3 +1,10 @@
+---
+title: John calvin
+corpus_id: figures
+corpus_path: figures/john_calvin.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     JOHN CALVIN, 1509–1564 CE
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

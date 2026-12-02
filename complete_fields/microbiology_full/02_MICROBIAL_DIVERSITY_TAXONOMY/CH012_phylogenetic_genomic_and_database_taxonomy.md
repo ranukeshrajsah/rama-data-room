@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [phylogenetics, phylogenomics, whole-genome taxonomy, GTDB, ANI, metagenome-assembled genomes, taxonomic databases, LPSN, SILVA, NCBI, uncultured microorganisms]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/02_MICROBIAL_DIVERSITY_TAXONOMY/CH012_phylogenetic_genomic_and_database_taxonomy.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Phylogenetic, Genomic, and Database-Driven Taxonomy

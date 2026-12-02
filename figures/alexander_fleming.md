@@ -1,3 +1,10 @@
+---
+title: Alexander fleming
+corpus_id: figures
+corpus_path: figures/alexander_fleming.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                ALEXANDER FLEMING, 1881–1955 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

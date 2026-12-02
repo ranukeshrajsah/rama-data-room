@@ -1,3 +1,10 @@
+---
+title: "Lévy Processes in Quantitative Finance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/07_LEVY_PROCESSES.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Lévy Processes in Quantitative Finance
 
 ## Definition

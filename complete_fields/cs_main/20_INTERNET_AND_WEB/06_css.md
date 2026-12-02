@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["WHATWG CSS specifications", "MDN CSS reference", "CSS-Tricks guides", "W3C CSS Working Group"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/06_css.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # CSS: Cascading Style Sheets

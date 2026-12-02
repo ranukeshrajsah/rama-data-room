@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/31_knowledge_graph/higher_taxa_entity_records_part2.md
 ---
 
 # Knowledge Graph — Entity Records for Higher Taxa and Clades (Part 2)

@@ -1,3 +1,10 @@
+---
+title: Euler
+corpus_id: figures
+corpus_path: figures/euler.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  LEONHARD EULER, 1707–1783 CE
      A TREATISE ON THE LIFE, MATHEMATICAL AND PHYSICAL

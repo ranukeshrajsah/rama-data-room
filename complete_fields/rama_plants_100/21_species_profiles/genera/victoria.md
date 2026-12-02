@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/victoria.md
 ---
 
 *Victoria* Lindl. is the giant water lily genus of the water lily family Nymphaeaceae, containing two species of enormous floating leaves native to South America. They are famous for their massive, circular leaves that can support a child's weight.

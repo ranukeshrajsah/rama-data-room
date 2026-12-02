@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-foundations
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/02_FOUNDATIONS_OF_ASTRONOMY/observational_uncertainty_error_analysis.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Observational Uncertainty and Error Analysis in Astronomy

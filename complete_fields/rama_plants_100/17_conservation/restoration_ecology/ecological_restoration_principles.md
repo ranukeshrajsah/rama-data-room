@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/restoration_ecology/ecological_restoration_principles.md
 ---
 
 **Ecological restoration** is the practice of assisting the recovery of degraded ecosystems toward a natural or historical state. For plants, restoration means reestablishing vegetation, soil processes, and ecological interactions — a complex, long-term undertaking that requires scientific knowledge, practical skill, and adaptive management.

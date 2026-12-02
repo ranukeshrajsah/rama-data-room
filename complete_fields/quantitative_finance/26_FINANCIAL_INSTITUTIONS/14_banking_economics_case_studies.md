@@ -1,3 +1,10 @@
+---
+title: "14. Banking Economics and Institutional Case Studies: NIM, Bank Failures, and the Business of Banking"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/14_banking_economics_case_studies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14. Banking Economics and Institutional Case Studies: NIM, Bank Failures, and the Business of Banking
 
 ## 14.1 Introduction

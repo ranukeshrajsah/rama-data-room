@@ -1,15 +1,15 @@
 ---
-title: What Is a Plant?
+title: "What Is a Plant?"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/introduction_to_plant_biology/what_is_a_plant.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 01_foundations_of_botany
 subdomain: introduction_to_plant_biology
- topic: what_is_a_plant
-document_type: foundations
 biological_scale: organismal
-geographic_scope: global — applies to all Viridiplantae and plant-like organisms worldwide
+geographic_scope: "global — applies to all Viridiplantae and plant-like organisms worldwide"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

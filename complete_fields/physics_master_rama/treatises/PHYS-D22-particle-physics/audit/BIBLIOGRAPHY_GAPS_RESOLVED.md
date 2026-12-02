@@ -1,3 +1,12 @@
+---
+title: "PHYS-D22 — Bibliography Gap Resolution Audit"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: 2026-11-24
+scope: "documented flags in `installments/PHYS-D22-Inst-03.md`, `Inst-04.md`, `Inst-05.md`"
+---
 # PHYS-D22 — Bibliography Gap Resolution Audit
 
 **Date:** 2026-11-24

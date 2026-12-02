@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/01_foundations_of_botany/introduction_to_plant_biology/plant_diversity_overview.md
 ---
 
 Green plants comprise roughly 350,000 currently described species — and possibly more awaiting description — distributed across a nested hierarchy that runs from unicellular green algae through complex marine and freshwater algae to the plants that dominate Earth's terrestrial vegetation. "Diversity" here means both species richness and the morphological, ecological, and genomic variety produced by nearly a billion years of evolution.

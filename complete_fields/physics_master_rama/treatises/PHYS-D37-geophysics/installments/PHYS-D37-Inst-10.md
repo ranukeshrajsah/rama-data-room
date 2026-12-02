@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 37 — GEOPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/installments/PHYS-D37-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D37
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 37
+domain_title: Geophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000 (treatise total; per TOC_AND_ALLOCATION.md)"
+actual_word_count: "~4,700 (this installment; wc -w 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 10; Part 6 complete (Chs. 6.3–6.6 finished Part 6)"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+primary_subjects: "Theoretical frameworks of geodynamics, geomagnetism, gravity/geodesy/rotation, and atmospheric/oceanic/hydrological physics"
+related_domains: "PHYS-D08, D09, D10, D11, D14, D16, D17, D35, D36, D39, D42, D44, D48"
+experimental_requirements: "Plate-motion models (GNSS, marine geodesy), geomagnetic observatories/satellites, gravity satellites, tide gauges, Argo floats, weather satellites"
+secondary_sources: "Morgan 1968; Le Pichon 1968; McKenzie & Parker 1967; Isacks et al. 1968; Wilson 1963/1965/1968; DeMets et al. 1994/2010; IGRF/WMM via D37-B105/B106; IPCC AR6 via D37-B112"
+next_installment: "PHYS-D37-Inst-11.md (Part 7 Physical Phenomena & Mechanisms, Part A: Chs. 7.1–7.3 — seismic wave phenomena, earthquake phenomena, Earth-interior phenomena)"
+---
 # PHYSICS DOMAIN 37 — GEOPHYSICS
 
 ```

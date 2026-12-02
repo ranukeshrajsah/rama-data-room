@@ -9,6 +9,10 @@ date: 2026-11-24
 word_count: 5122
 status: draft
 evidence_notes: Standard ML methods and published geoscience applications; model names and architectures verified. No fabricated citations.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/16_MATHEMATICS_AND_COMPUTATION/machine_learning/ml_in_earth_science.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # MACHINE LEARNING IN EARTH SCIENCE

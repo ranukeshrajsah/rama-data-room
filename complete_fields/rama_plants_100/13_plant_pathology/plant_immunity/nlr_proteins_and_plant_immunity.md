@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Jones & Dangl 2006; Dangl et al. 2013; Cevik et al. 2019; Kourelis & van der Hoorn 2018
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/plant_immunity/nlr_proteins_and_plant_immunity.md
 ---
 
 **Nucleotide-binding leucine-rich repeat (NLR) proteins** are the main intracellular immune receptors in plants. They recognize pathogen effectors and trigger effector-triggered immunity (ETI), making them central to plant disease resistance.

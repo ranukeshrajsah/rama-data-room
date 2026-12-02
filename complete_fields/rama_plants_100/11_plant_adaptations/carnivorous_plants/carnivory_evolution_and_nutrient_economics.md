@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Givnish et al. 2015; Ellison & Gotelli 2001; Lambers et al. 2014; Barthlott et al. 2008
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/carnivorous_plants/carnivory_evolution_and_nutrient_economics.md
 ---
 
 **Carnivory** is the capture and digestion of animals by plants to obtain nutrients. It has evolved independently at least six times in flowering plants, yet all carnivorous plants share a common feature: they grow in habitats where soil nutrients — particularly nitrogen and phosphorus — are severely limiting. Carnivory is not about energy; it is about nutrients.

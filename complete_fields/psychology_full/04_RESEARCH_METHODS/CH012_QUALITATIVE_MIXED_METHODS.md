@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-012
 keywords: [qualitative-research, mixed-methods, grounded-theory, phenomenology, thematic-analysis, case-study]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/04_RESEARCH_METHODS/CH012_QUALITATIVE_MIXED_METHODS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Qualitative and Mixed-Methods Research

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/molecular_biology/translation_and_protein_synthesis.md
 ---
 
 Translation in plants converts mRNA into protein using the same core machinery as other eukaryotes — ribosomes, tRNAs, initiation/elongation/termination factors — but is regulated by plant-specific mechanisms including upstream open reading frames (uORFs), redox control, organelle-specific translation, and integration with photosynthesis and stress responses. Translation efficiency often differs from mRNA abundance, making translational control an important layer of gene regulation (Buchanan et al., *Biochemistry and Molecular Biology of Plants*; Browning & Johnston 2007).

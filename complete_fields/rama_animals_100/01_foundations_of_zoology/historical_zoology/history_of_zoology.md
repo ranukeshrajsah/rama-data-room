@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/historical_zoology/history_of_zoology.md
 ---
 
 Zoology — the scientific study of animals — has a continuous history stretching back more than two millennia. Its development mirrors the broader history of biology: from natural history and classification through comparative anatomy, microscopy, Darwinian evolution, and into the molecular and genomic era. Understanding this history is essential because modern zoological concepts (species, homology, adaptation, phylogeny) are the products of long intellectual debates whose unresolved aspects still shape research.

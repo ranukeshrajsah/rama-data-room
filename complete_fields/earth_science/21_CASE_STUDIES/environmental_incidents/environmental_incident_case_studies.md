@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 scope: "Case studies of major environmental incidents and industrial disasters — chemical poisoning, toxic waste sites, nuclear accidents, oil spills, dam failures, and mining pollution — from the 1950s to the present."
 convention: "Death tolls, release volumes, and costs are approximate and drawn from published investigations; figures labeled uncertain reflect genuine disagreement in the literature."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/21_CASE_STUDIES/environmental_incidents/environmental_incident_case_studies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Environmental Incident Case Studies

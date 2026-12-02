@@ -7,6 +7,10 @@ created: 2026-11-24
 last_updated: 2026-11-24
 author_agent: devin-subagent-elements38
 evidence_labels: [see individual files]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/38_ELEMENTAL_AND_ISOTOPIC_ORIGINS/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # 38_ELEMENTAL_AND_ISOTOPIC_ORIGINS — Index

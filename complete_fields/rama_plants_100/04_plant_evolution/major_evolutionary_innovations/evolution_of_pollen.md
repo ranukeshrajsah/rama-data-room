@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/major_evolutionary_innovations/evolution_of_pollen.md
 ---
 
 **Pollen** is the male gametophyte of seed plants — a desiccation-resistant structure that carries sperm cells to the female gametophyte. The evolution of pollen was a key innovation that freed plant reproduction from dependence on water, enabling seed plants to colonize dry habitats and diversify into the dominant plant groups of modern ecosystems. This document traces the structure, function, and evolutionary history of pollen.

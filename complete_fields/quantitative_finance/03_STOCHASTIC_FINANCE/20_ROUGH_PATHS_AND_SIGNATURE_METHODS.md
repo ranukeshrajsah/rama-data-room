@@ -1,3 +1,10 @@
+---
+title: 03.9 Rough Paths and Signatures in Finance
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/20_ROUGH_PATHS_AND_SIGNATURE_METHODS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 03.9 Rough Paths and Signatures in Finance
 
 ## 1. Introduction

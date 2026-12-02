@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/river_floodplain_ecology_and_dynamic_habitats.md
 ---
 
 River floodplains—the areas adjacent to rivers that are periodically flooded—are among the most dynamic and productive ecosystems on Earth. Floodplains support diverse communities of plants and animals that are adapted to the periodic flooding and drying that characterize these environments. This document describes floodplain ecology, its animal communities, and its conservation challenges.

@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["bloomfilter.py", "tests/test_bloomfilter.py"]
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/61_REFERENCE_IMPLEMENTATIONS/04_bloomfilter/README.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # bloomfilter — reference implementation

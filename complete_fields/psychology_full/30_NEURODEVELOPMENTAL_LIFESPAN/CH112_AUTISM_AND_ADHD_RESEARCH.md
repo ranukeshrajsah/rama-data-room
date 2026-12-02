@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-112
 keywords: [autism, adhd, neurodevelopmental-disorders, social-communication, attention, executive-function, intervention]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH112_AUTISM_AND_ADHD_RESEARCH.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Autism and ADHD Research

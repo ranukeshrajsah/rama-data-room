@@ -1,3 +1,10 @@
+---
+title: 23.3 Tokenomics and Monetary Policy
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/23_DIGITAL_ASSETS_DEFI/03_TOKENOMICS_MONETARY_POLICY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 23.3 Tokenomics and Monetary Policy
 
 ## 1. Analytical Framework

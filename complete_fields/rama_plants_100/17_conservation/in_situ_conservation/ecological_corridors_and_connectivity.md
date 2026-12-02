@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/in_situ_conservation/ecological_corridors_and_connectivity.md
 ---
 
 **Ecological corridors** — strips or patches of habitat connecting isolated populations — and **landscape connectivity** — the degree to which organisms can move through the landscape — are essential for maintaining plant biodiversity in fragmented environments. Connectivity allows gene flow, range shifts, and recolonization; fragmentation without connectivity leads to genetic isolation and local extinctions.

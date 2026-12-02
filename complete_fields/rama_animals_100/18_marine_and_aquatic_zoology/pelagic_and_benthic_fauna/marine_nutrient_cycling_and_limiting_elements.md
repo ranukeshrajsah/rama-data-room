@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/marine_nutrient_cycling_and_limiting_elements.md
 ---
 
 Marine nutrient cycling—the processes by which elements such as nitrogen, phosphorus, iron, and carbon move through the ocean—is fundamental to marine ecosystem function. Nutrient availability limits primary production in most of the ocean, and the supply of limiting nutrients controls patterns of phytoplankton growth, zooplankton abundance, and higher trophic levels. This document describes marine nutrient cycling, the role of limiting elements, and how nutrient supply shapes marine food webs.

@@ -1,3 +1,12 @@
+---
+title: "PHYS-D19 MOLECULAR PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D19-molecular-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24"
+target_justification: "Blueprint §13 assigns D19 the standard 75k band. No elevation needed: molecular physics is deep but compact relative to D20/D33; the breadth flagged in RECON §3A (structure, three spectroscopic pillars, dynamics, complexes) is covered within the standard allocation by shifting ~1.5k from Parts 9/14 into Parts 3, 7 and 13 relative to the blueprint percent table (documented deviation; blueprint table sums to 100% and is used here as absolute word targets, consistent with D01/D23 practice)."
+---
 # PHYS-D19 MOLECULAR PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Installments planned:** 10 | **Research cutoff:** 2026-11-24

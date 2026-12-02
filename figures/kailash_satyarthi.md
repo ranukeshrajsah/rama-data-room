@@ -1,3 +1,10 @@
+---
+title: Kailash satyarthi
+corpus_id: figures
+corpus_path: figures/kailash_satyarthi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        KAILASH SATYARTHI
               A Comprehensive Biographical Account

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/hormones/strigolactones_and_peptide_hormones.md
 ---
 
 **Strigolactones** (SLs) and **peptide hormones** represent two classes of plant signaling molecules that have transformed our understanding of plant development and symbiosis. Strigolactones were originally identified as germination stimulants for parasitic weed seeds (*Striga*) and as mycorrhizal branching factors; they are now recognized as hormones that regulate shoot branching, root architecture, and rhizosphere signaling. Peptide hormones — including CLE peptides, phytosulfokine, systemin, and RALF peptides — mediate cell-to-cell and long-distance signaling in development, stress responses, and symbioses. Together, these molecules illustrate that plant signaling extends far beyond the classical five hormones (auxin, GA, cytokinin, ABA, ethylene).

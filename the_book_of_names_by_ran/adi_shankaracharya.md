@@ -491,6 +491,10 @@ source_note: >
   parent topic record; sub-topics (Advaita Vedanta, Brahman, Maya, the
   Upanishads, rival Vedanta schools, Shankara's hymns, the four mathas)
   should become independent knowledge.topic records.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/adi_shankaracharya.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Adi Shankaracharya
 

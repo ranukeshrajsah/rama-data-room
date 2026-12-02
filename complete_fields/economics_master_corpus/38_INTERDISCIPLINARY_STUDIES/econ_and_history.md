@@ -1,3 +1,11 @@
+---
+title: "Economics × History — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_history.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Cliometrics, institutional history, and the use of historical data — where economic theory illuminates the past and where historical contingency resists economic generalization."
+---
 # Economics × History — Method Transfer Notes
 
 **Scope:** Cliometrics, institutional history, and the use of historical data — where economic theory illuminates the past and where historical contingency resists economic generalization.

@@ -1,3 +1,10 @@
+---
+title: "D009 — Chemical Bonding and Molecular Orbital Theory"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D009_chemical_bonding_mo_theory.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D009 — Chemical Bonding and Molecular Orbital Theory
 - Domain ID: D009
 - Department: II — Atomic, Molecular and Quantum Chemistry

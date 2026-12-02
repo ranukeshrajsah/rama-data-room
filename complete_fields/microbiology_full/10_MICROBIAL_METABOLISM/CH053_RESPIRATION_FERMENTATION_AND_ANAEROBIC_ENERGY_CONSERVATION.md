@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [electron transport chain, ETC, oxidative phosphorylation, ATP synthase, proton motive force, chemiosmosis, fermentation, anaerobic respiration, denitrification, sulfate reduction, methanogenesis, acetogenesis, hydrogenotrophy, electron donor, electron acceptor, P/O ratio]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/10_MICROBIAL_METABOLISM/CH053_RESPIRATION_FERMENTATION_AND_ANAEROBIC_ENERGY_CONSERVATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Respiration, Fermentation, and Anaerobic Energy Conservation — Electron Transport Chains, ATP Synthase, and Methanogenesis

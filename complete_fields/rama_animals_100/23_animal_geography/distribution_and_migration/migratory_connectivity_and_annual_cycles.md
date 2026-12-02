@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 taxonomic_rank: multi
 time_period: contemporary movement ecology
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/23_animal_geography/distribution_and_migration/migratory_connectivity_and_annual_cycles.md
 ---
 
 Migratory connectivity is the spatial and temporal linkage of different stages of an animal’s annual cycle. A migratory species may breed in one region, stage in another, and winter in a third; individuals or populations may use different routes, stopover sites and timing. Understanding migratory connectivity is essential for conservation because threats at any stage can affect the entire population, and protection of only one stage may be insufficient.

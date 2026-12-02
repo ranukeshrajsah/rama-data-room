@@ -1,3 +1,10 @@
+---
+title: Al idrisi
+corpus_id: figures
+corpus_path: figures/al_idrisi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         AL-IDRISI
             A TREATISE ON THE LIFE, WORK, AND ENDURING

@@ -1,3 +1,10 @@
+---
+title: 00 Corpus Architecture
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/00_CORPUS_ARCHITECTURE/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 00 Corpus Architecture
 
 Corpus architecture, master index, evidence system, metadata schema, and knowledge-graph specification.

@@ -1,3 +1,10 @@
+---
+title: Vint cerf
+corpus_id: figures
+corpus_path: figures/vint_cerf.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     VINTON G. CERF
              A Comprehensive Scientific Biography

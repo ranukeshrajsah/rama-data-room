@@ -13,6 +13,10 @@ sources: ["Linux kernel documentation, driver model", "Silberschatz, Galvin & Ga
 evidence_class: widely_accepted_practice
 related: ["os-001", "os-010", "os-012"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/17_OPERATING_SYSTEMS/11_device_drivers_and_io.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Device Drivers and I/O

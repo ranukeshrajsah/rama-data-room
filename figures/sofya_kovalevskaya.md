@@ -1,3 +1,10 @@
+---
+title: Sofya kovalevskaya
+corpus_id: figures
+corpus_path: figures/sofya_kovalevskaya.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    SOFIA KOVALEVSKAYA
        A Comprehensive Biography and Mathematical Life

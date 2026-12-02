@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/wilderness_and_intact_vegetation.md
 ---
 
 **Wilderness** and **intact vegetation** refer to ecosystems that have not been significantly modified by human activity — characterized by the absence of roads, industrial infrastructure, and intensive land use, and retaining natural disturbance regimes. Mapping and monitoring intact vegetation is increasingly important because the remaining wilderness is disproportionately valuable for biodiversity, carbon storage, and ecosystem resilience, yet it is rapidly shrinking.

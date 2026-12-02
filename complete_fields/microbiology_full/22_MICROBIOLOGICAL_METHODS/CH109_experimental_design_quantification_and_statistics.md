@@ -8,6 +8,10 @@ last_updated: 2026-12-15
 author_agent: agent-mmc-p22-26
 keywords: [experimental design, controls, replication, sampling, colony counting, viability assays, growth curves, antimicrobial susceptibility testing, statistical analysis, reproducibility, MIC, disk diffusion, serial dilution]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/22_MICROBIOLOGICAL_METHODS/CH109_experimental_design_quantification_and_statistics.md
+document_type: chapter
+last_reviewed: 2026-12-15
 ---
 
 # Experimental Design, Quantification, and Statistical Methods in Microbiology

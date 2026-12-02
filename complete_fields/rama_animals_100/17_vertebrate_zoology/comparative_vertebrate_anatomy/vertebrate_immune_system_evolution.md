@@ -11,6 +11,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_immune_system_evolution.md
 ---
 
 The vertebrate immune system is one of the most remarkable evolutionary innovations in animal history. This document reviews the evolution of vertebrate immunity—from the innate immune systems of early chordates to the adaptive immune systems of jawless and jawed vertebrates—with emphasis on the major transitions and the molecular mechanisms involved.

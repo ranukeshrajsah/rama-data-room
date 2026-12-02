@@ -14,6 +14,10 @@ abstract: "Discrete probability theory: sample spaces, events, probability axiom
 keywords: [probability, discrete probability, random variables, expectation, variance, conditional probability, independence, randomized algorithms]
 sources: [Feller "An Introduction to Probability Theory", Mitzenmacher & Upfal "Probability and Computing", Ross "A First Course in Probability"]
 related: [dm-combinatorics-counting, mf-probability-theory, mf-information-theory]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/10_discrete_probability.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Discrete Probability: Theory and Applications

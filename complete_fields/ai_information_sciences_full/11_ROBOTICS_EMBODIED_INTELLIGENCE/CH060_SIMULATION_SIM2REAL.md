@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div09-11
 keywords: [robot simulation, digital twin, sim2real, domain randomization, synthetic environments, virtual testing, hardware-in-the-loop, physics simulation, Isaac Sim, MuJoCo]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/11_ROBOTICS_EMBODIED_INTELLIGENCE/CH060_SIMULATION_SIM2REAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Robot Simulation, Digital Twins, and Sim-to-Real Transfer

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/transgenic_plants.md
 ---
 
 Transgenic plants are plants whose genomes have been modified by introducing foreign DNA (transgenes) through genetic engineering — most commonly via *Agrobacterium*-mediated transformation or biolistics (see `agrobacterium_mediated_transformation.md`, `plant_transformation.md`). Transgenic crops are the most commercially successful application of plant biotechnology, with global adoption exceeding 200 million hectares across ~30 countries (ISAAA; see `gene_editing_crispr_in_plants.md`).

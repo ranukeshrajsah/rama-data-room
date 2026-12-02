@@ -1,3 +1,10 @@
+---
+title: "09 — Merger Arbitrage Analysis: End-to-End Case Study"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/09_merger_arbitrage.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09 — Merger Arbitrage Analysis: End-to-End Case Study
 
 ## 9.1 Situation and Mandate

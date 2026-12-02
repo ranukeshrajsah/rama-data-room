@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p20-21
 keywords: [sequential analysis, SPRT, anytime-valid inference, e-values, confidence sequences, bandits, adaptive trials, streaming data, change-point detection, concept drift, optimal transport, topological data analysis, federated learning, differential privacy, quantum statistics]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/20_HIGH_DIMENSIONAL_MODERN/CH082_SEQUENTIAL_ADAPTIVE_ONLINE_FRONTIER.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Sequential, Adaptive, and Online Inference — Anytime-Valid Methods, Bandits, Change-Points, and Statistical Frontiers

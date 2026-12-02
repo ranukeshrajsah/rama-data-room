@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-019
 keywords: [hormones, genetics, behavior, endocrine-system, gene-environment-interaction, heritability]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/06_BIOLOGICAL_PSYCHOLOGY/CH019_HORMONES_GENETICS_BEHAVIOUR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Hormones and Genetics in Behaviour

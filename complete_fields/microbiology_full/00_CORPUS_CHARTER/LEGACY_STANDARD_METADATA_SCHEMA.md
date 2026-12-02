@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-146
 keywords: [metadata schema, document metadata, information architecture, knowledge graph, provenance, evidence classification, controlled vocabulary, corpus design, document types, cross-linking]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/00_CORPUS_CHARTER/LEGACY_STANDARD_METADATA_SCHEMA.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Standard Metadata Schema for Corpus Documents

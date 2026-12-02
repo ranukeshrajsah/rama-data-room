@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p15-17
 keywords: [adaptive immunity, antibodies, immunoglobulins, B cells, T cells, helper T cells, cytotoxic T cells, memory cells, mucosal immunity, IgA, antigen presentation, clonal selection, somatic hypermutation]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/16_IMMUNOLOGICAL_MICROBIOLOGY/CH087_ADAPTIVE_IMMUNITY_ANTIBODIES_T_CELLS_B_CELLS_MEMORY_MUCOSAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Adaptive Immunity Against Microbes: Antibodies, T Cells, B Cells, Memory, and Mucosal Immunity

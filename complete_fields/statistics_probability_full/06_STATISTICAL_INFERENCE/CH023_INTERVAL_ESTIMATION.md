@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [confidence interval, coverage, pivotal quantity, profile likelihood, bootstrap interval, credible interval, prediction interval, tolerance interval, calibration]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/06_STATISTICAL_INFERENCE/CH023_INTERVAL_ESTIMATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Interval Estimation
 

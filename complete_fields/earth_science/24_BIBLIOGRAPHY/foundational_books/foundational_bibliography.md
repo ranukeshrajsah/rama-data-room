@@ -3,6 +3,10 @@ title: "Foundational Bibliography \u2014 Earth Sciences"
 authoring_agent: AG-22
 date: 2026-11-24
 scope: Earth Sciences foundational bibliography
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/24_BIBLIOGRAPHY/foundational_books/foundational_bibliography.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Foundational Bibliography — Earth Sciences

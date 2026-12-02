@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Wyatt 2014; Cardé & Millar 2004; Roelofs & Cardé 1974; Le Magueresse et al. 2011
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/pheromones_and_chemical_communication.md
+document_type: document
 ---
 
 Pheromones are chemical signals released by one individual that affect the behaviour or physiology of another individual of the same species. They are among the most ancient and widespread forms of animal communication, used for mate attraction, alarm, aggregation, territory marking, and social coordination. This document covers the chemistry, diversity, and ecological functions of pheromones.

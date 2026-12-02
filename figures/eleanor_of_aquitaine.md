@@ -1,3 +1,10 @@
+---
+title: Eleanor of Aquitaine
+corpus_id: figures
+corpus_path: figures/eleanor_of_aquitaine.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Eleanor of Aquitaine
 
 Eleanor of Aquitaine (1122–1204) was one of the most powerful and influential women of the medieval period, ruling as queen of France, then of England, and finally as Duchess of Aquitaine in her own right. Born into the wealthy and culturally vibrant court of Aquitaine, she became the heiress to one of the largest and most prosperous regions in Europe and used her position to shape the political landscape of the twelfth and early thirteenth centuries. Her life was marked by two royal marriages, a famous crusade, imprisonment, and a remarkable career as a patron of the arts and a political actor in her own right. She remains one of the most celebrated figures of the medieval world, remembered both for her political acumen and for her role in the cultural flowering of the age.

@@ -18,6 +18,10 @@ evidence_class: widely_accepted_practice
 related: [cl-03-containers, cl-06-iac, cl-07-security, cl-11-scheduling]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/23_CLOUD_COMPUTING/04_kubernetes.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Kubernetes: Container Orchestration at Scale

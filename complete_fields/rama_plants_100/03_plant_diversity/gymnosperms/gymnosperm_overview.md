@@ -10,6 +10,7 @@ geographic_scope: global — all terrestrial habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/gymnosperms/gymnosperm_overview.md
 ---
 
 **Gymnosperms** are a paraphyletic assemblage of seed plants that produce "naked" seeds — seeds not enclosed in a fruit or ovary. They include four living lineages: **cycads** (Cycadales), **Ginkgo** (Ginkgoales), **conifers** (Coniferales), and **gnetophytes** (Gnetales). Together they comprise roughly 1,000 species, of which conifers dominate. Gymnosperms were the dominant land plants during the Mesozoic era (~252–66 million years ago), forming the vast forests that covered much of the world before angiosperms diversified.

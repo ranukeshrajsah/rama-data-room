@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [AGI, ASI, world models, causal inference, neuro-symbolic AI, self-improving AI, continual learning, autonomous research, reasoning architectures]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/24_RESEARCH_FRONTIERS_HISTORY_FUTURE/CH117_EMERGING_AI_DIRECTIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Emerging AI Directions — AGI, ASI, World Models, Causal Reasoning, Neuro-Symbolic AI, and Self-Improvement

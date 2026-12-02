@@ -1,3 +1,10 @@
+---
+title: 43_SCIENTIFIC_INSTITUTIONS
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/43_SCIENTIFIC_INSTITUTIONS/README.md
+document_type: index
+last_reviewed: 2026-11-24
+---
 # 43_SCIENTIFIC_INSTITUTIONS
 
 Institutions of astronomy and astrophysics: space agencies,

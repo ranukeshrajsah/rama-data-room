@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/species_concepts/species_concepts.md
 ---
 
 The species is the fundamental unit of biological classification, yet it remains one of the most contested concepts in all of science. What is a species? Is it a group of interbreeding populations? A lineage on the tree of life? A cluster of similar individuals? An ecological role? The answer depends on which species concept one adopts, and different concepts lead to different numbers of species and different boundaries between them. This document reviews the major species concepts, their strengths and weaknesses, and their applications in different contexts.

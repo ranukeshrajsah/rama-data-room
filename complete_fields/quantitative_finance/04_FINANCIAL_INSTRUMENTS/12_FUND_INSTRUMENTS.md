@@ -1,3 +1,10 @@
+---
+title: "Fund Instruments: Mutual Funds, ETFs, Closed-End Funds, Hedge Funds, and Private Funds"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_INSTRUMENTS/12_FUND_INSTRUMENTS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Fund Instruments: Mutual Funds, ETFs, Closed-End Funds, Hedge Funds, and Private Funds
 
 ## 1. Overview

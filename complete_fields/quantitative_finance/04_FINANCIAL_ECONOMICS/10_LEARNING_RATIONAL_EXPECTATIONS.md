@@ -1,3 +1,10 @@
+---
+title: Learning and Rational Expectations in Financial Markets
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/10_LEARNING_RATIONAL_EXPECTATIONS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Learning and Rational Expectations in Financial Markets
 
 ## 1. From Adaptive to Rational Expectations

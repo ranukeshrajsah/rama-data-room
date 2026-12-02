@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [computational geometry, spatial analysis, Voronoi, Delaunay, k-d trees, HEALPix, point processes, spatial statistics, nearest neighbors, clustering]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/computational_geometry_spatial_analysis.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Computational Geometry and Spatial Analysis in Astronomy

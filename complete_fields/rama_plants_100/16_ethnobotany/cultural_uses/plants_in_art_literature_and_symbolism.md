@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/cultural_uses/plants_in_art_literature_and_symbolism.md
 ---
 
 Plants have served as symbols, metaphors, and subjects in art and literature across all cultures and historical periods. Plant symbolism encodes cultural values, religious beliefs, moral lessons, and aesthetic ideals. This document surveys major patterns in plant symbolism.

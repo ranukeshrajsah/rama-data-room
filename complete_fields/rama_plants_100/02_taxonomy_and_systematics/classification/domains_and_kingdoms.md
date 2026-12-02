@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/classification/domains_and_kingdoms.md
 ---
 
 "Kingdom" and "domain" are the two highest ranks used in biological classification. For green plants — **Viridiplantae** — placement depends on the rank and the underlying evidence: molecular phylogenetics places Viridiplantae firmly within the eukaryotic supergroup **Archaeplastida**, alongside red algae and glaucophytes, and within the domain **Eukarya**. This document explains the domain concept, the kingdom-level treatment of Viridiplantae, and how the modern supergroup framework (replacing older kingdom systems) organizes plant diversity.

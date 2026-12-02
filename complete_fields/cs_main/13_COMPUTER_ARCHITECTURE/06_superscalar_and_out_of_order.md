@@ -1,4 +1,4 @@
-\---
+---
 id: "13-06"
 title: "Superscalar and Out-of-Order Execution: Modern High-Performance Microarchitecture"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-05", "13-07", "13-11"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/06_superscalar_and_out_of_order.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Superscalar and Out-of-Order Execution
 

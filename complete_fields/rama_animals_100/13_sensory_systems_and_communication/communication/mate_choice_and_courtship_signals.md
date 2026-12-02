@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Andersson 1994; Clutton-Brock 1991; Searcy & Andersson 1986; Ryan & Keddy-Hector 2005
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/mate_choice_and_courtship_signals.md
+document_type: document
 ---
 
 Mate choice — the process by which animals select reproductive partners — is one of the most powerful forces in evolution. Sexual selection, driven by mate choice and intrasexual competition, produces the extravagant ornaments, elaborate displays, and complex signals that characterize animal courtship. This document covers the mechanisms of mate choice, the signals used in courtship, and the evolutionary dynamics of sexual selection.

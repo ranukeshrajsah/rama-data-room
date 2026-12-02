@@ -1,3 +1,11 @@
+---
+title: Coverage Gap Methodology
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/41_QUALITY_AUDITS/06_COVERAGE_GAP_METHODOLOGY.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "41_QUALITY_AUDITS · **Purpose:** identify and prioritize missing topics · **Applies to:** corpus planning and quality assurance"
+---
 # Coverage Gap Methodology
 
 **Division:** 41_QUALITY_AUDITS · **Purpose:** identify and prioritize missing topics · **Applies to:** corpus planning and quality assurance

@@ -1,3 +1,10 @@
+---
+title: "09. Regulatory Capital: Basel IRB, Standardized Approach, and CVA Capital"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/09_regulatory_capital_basel_irb_and_cva_capital.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09. Regulatory Capital: Basel IRB, Standardized Approach, and CVA Capital
 
 ## 9.1 Introduction

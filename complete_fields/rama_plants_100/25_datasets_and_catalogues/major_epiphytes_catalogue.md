@@ -9,6 +9,8 @@ geographic_scope: global — pantropical/subtropical, strongest in tropical fore
 confidence: high
 last_reviewed: 2026-11-30
 sources: Benzing 1990; Zotz 2013; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/major_epiphytes_catalogue.md
+document_type: document
 ---
 
 # Major Epiphytes Catalogue

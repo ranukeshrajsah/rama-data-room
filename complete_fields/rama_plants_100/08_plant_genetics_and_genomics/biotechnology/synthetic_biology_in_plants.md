@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/synthetic_biology_in_plants.md
 ---
 
 Synthetic biology in plants applies engineering principles to design, build, and test biological systems — constructing novel genetic circuits, metabolic pathways, and traits in plants. It encompasses standardized DNA parts (BioBricks), genetic circuits (switches, oscillators, logic gates), pathway engineering, and genome-scale design. Plant synthetic biology aims to create crops with novel capabilities — nitrogen fixation, photosynthesis optimization, novel products, and environmental sensing (Purnick & Weiss 2009; see `transgenic_plants.md`, `gene_editing_crispr_in_plants.md`).

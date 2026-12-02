@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/casparian_strip.md
 ---
 
 The **Casparian strip** is a band of **suberin** (a waxy, waterproof substance) deposited in the radial walls of endodermal cells in roots. It forms a barrier that forces water and solutes to pass through the endodermal cell membranes rather than between cells — regulating what enters the vascular cylinder.

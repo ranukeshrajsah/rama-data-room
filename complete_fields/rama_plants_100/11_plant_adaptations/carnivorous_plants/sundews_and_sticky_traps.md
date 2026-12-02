@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Juniper et al. 1989; Barthlott et al. 2008; Lambers et al. 2014; Ellison & Gotelli 2001
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/carnivorous_plants/sundews_and_sticky_traps.md
 ---
 
 **Sundews** (*Drosera*) are carnivorous plants that capture prey with sticky, glandular leaves. They are among the most widespread carnivorous plants, with ~200 species distributed worldwide in nutrient-poor habitats including bogs, fens, sandy soils, and tropical forests.

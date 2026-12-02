@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-157
 keywords: [neuroimaging, fmri, eeg, pet, brain-mapping, reverse-inference, neuroimaging-limitations]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH157_NEUROIMAGING_METHODS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neuroimaging Methods and Their Limits

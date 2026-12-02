@@ -1,3 +1,10 @@
+---
+title: Peter the great
+corpus_id: figures
+corpus_path: figures/peter_the_great.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  PETER THE GREAT, 1672–1725 CE
      A TREATISE ON THE LIFE, CONQUESTS, AND ENDURING

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/guttation.md
 ---
 
 **Guttation** is the exudation of water from plants — droplets of water (or sap) appear on leaf margins or tips, typically at night or in the morning when transpiration is low and root pressure is high. The water is exuded through **hydathodes** — specialized pores at leaf margins.

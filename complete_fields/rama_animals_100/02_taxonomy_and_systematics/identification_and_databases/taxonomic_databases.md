@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/02_taxonomy_and_systematics/identification_and_databases/taxonomic_databases.md
 ---
 
 Taxonomic databases are the digital infrastructure of modern zoology. They store names, classifications, synonyms, distributions, and other information about animal taxa, and they make this information accessible to researchers, conservationists, and the public. This document describes the major taxonomic databases, their contents, their strengths and limitations, and the challenges they face.

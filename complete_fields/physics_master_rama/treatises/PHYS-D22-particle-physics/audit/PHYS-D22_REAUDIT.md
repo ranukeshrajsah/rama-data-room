@@ -1,3 +1,11 @@
+---
+title: "PHYS-D22 PARTICLE PHYSICS — RE-AUDIT OF ERRATA"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D22-particle-physics/audit/PHYS-D22_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+re_audit_date: "2026-11-24 · **Auditor:** independent re-audit pass · **Scope:** `installments/PHYS-D22-ERRATA-01.md` (ERR-01–ERR-15 covering audit findings F-1–F-15), `audit/PHYS-D22_AUDIT.md`, `00_metadata.json`, `standards/AUDIT_PROMPT.md`, spot-checks of every installment location cited by the errata, and independent re-derivation of all corrected physics."
+---
 # PHYS-D22 PARTICLE PHYSICS — RE-AUDIT OF ERRATA
 
 **Re-audit date:** 2026-11-24 · **Auditor:** independent re-audit pass · **Scope:** `installments/PHYS-D22-ERRATA-01.md` (ERR-01–ERR-15 covering audit findings F-1–F-15), `audit/PHYS-D22_AUDIT.md`, `00_metadata.json`, `standards/AUDIT_PROMPT.md`, spot-checks of every installment location cited by the errata, and independent re-derivation of all corrected physics.

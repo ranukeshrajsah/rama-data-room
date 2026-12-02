@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-fronta
 keywords: [evolvability, evolvability_kit, robustness, modularity, capacitors, evolution_of_evolvability, developmental_architecture]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/21_EVOLUTIONARY_FRONTIERS/83_evolvability.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolvability — Definitions, Theory, Measurement, and Evolution of Evolvability

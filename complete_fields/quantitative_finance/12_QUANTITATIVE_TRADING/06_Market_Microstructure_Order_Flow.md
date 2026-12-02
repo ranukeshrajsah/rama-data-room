@@ -1,3 +1,10 @@
+---
+title: "06 — Order Flow, Market Microstructure, and Trading Signals"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/06_Market_Microstructure_Order_Flow.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06 — Order Flow, Market Microstructure, and Trading Signals
 
 ## 6.1 Market Microstructure and Alpha

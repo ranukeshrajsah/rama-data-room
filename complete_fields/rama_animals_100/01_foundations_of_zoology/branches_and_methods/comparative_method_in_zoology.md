@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/branches_and_methods/comparative_method_in_zoology.md
 ---
 
 The comparative method is the principal tool of zoology. Because animals cannot be experimented on freely — and because many questions concern evolutionary history that cannot be repeated — zoologists infer processes by comparing species, populations, and structures across the tree of life. Comparison is how we discover what is universal, what is lineage-specific, and what is evolutionarily derived. This document explains how comparison works, when it succeeds, when it fails, and how modern phylogenetic comparative methods have transformed the field.

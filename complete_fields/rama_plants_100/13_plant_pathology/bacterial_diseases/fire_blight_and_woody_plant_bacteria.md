@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Mansfield et al. 2012; Lemos et al. 2011; Smith 2000
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/bacterial_diseases/fire_blight_and_woody_plant_bacteria.md
 ---
 
 Bacterial diseases of woody plants — including fire blight, bacterial canker, and crown gall — cause significant losses in orchards and forests. This document covers the major bacterial diseases of woody plants not covered elsewhere in this corpus.

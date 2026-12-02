@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~4,800 cumulative (updated per installment)"
+completion_status: IN PROGRESS
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: "Algebra, trigonometry, elementary calculus, basic vectors, elementary ODEs"
+primary_subjects: "Newtonian mechanics, kinematics, dynamics, rigid bodies, gravitation, oscillations, celestial mechanics"
+related_domains: "PHYS-D02, PHYS-D03, PHYS-D08, PHYS-D09, PHYS-D16, PHYS-D20, PHYS-D31, PHYS-D49"
+mathematical_requirements: "Vector calculus, ODEs, variational calculus (introductory), curvilinear coordinates"
+experimental_requirements: None assumed
+primary_sources: "Newton Principia (1687); Kepler (1609/1619); Galileo (1638); Lagrange (1788); Hamilton (1833–34)"
+secondary_sources: "Goldstein et al.; Landau–Lifshitz; Arnold; Whittaker; Morin; Greiner"
+known_limitations: "Parts 4–15 pending"
+next_installment: "PHYS-D01-Inst-03.md (Part 4 Mathematical Foundations)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

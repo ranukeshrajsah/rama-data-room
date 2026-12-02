@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/monophyly_paraphyly_polyphyly.md
 ---
 
 **Monophyly**, **paraphyly**, and **polyphyly** describe the relationship of a taxon to its phylogenetic tree. A **monophyletic** group includes all descendants of a common ancestor; a **paraphyletic** group includes an ancestor but not all descendants; a **polyphyletic** group includes taxa from multiple unrelated lineages.

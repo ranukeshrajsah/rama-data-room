@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Sipser", "Papadimitriou", "Arora and Barak"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/03_space_exptime.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Space Complexity, PSPACE, EXPTIME, and Beyond

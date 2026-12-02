@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Epiphytic Air Plants: Tillandsia
+title: "Relationship Records — Epiphytic Air Plants: Tillandsia"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/epiphyte_airplants_tillandsia.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: epiphyte_airplants_tillandsia
-document_type: dataset
 evidence_type: direct-experimental
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-113
 keywords: [aging, dementia, alzheimers, lifespan, cognitive-aging, clinical-services, older-adults]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/30_NEURODEVELOPMENTAL_LIFESPAN/CH113_AGING_DEMENTIA_LIFESPAN.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Aging, Dementia, and Lifespan Clinical Services

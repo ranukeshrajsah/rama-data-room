@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-070
 keywords: [schizophrenia, psychosis, delusions, hallucinations, dopamine, antipsychotics, early-intervention]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/19_CLINICAL_PSYCHOPATHOLOGY/CH070_SCHIZOPHRENIA_PSYCHOTIC.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Schizophrenia Spectrum and Psychotic Disorders

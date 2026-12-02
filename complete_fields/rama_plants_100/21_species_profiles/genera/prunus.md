@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/prunus.md
 ---
 
 *Prunus* L. is the cherry/plum/peach genus of the rose family Rosaceae, one of the largest and most economically important genera of temperate fruit trees. It includes cherries, plums, peaches, nectarines, apricots, almonds, and their wild relatives.

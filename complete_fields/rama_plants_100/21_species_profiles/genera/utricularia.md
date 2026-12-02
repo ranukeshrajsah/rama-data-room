@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/utricularia.md
 ---
 
 *Utricularia` L. is the bladderwort genus of the bladderwort family Lentibulariaceae, containing ~230 species of carnivorous herbs distributed worldwide. Bladderworts are among the most widespread carnivorous plants, famous for their tiny underwater bladders that trap small aquatic organisms.

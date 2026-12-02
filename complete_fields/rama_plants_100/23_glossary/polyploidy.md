@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/polyploidy.md
 ---
 
 **Polyploidy** is the condition of having more than two complete sets of chromosomes — e.g., triploid (3n), tetraploid (4n), hexaploid (6n). It is extremely common in plants — an estimated 30–80% of angiosperm species have experienced polyploidy in their ancestry. Polyploidy is a major driver of plant evolution and speciation.

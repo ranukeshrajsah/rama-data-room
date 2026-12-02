@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/molecular_biology/rna_interference_and_small_rnas.md
 ---
 
 RNA interference (RNAi) in plants is a conserved gene-silencing system in which small noncoding RNAs (~20–30 nucleotides) guide effector complexes to complementary RNA or DNA targets, resulting in post-transcriptional gene silencing (PTGS), transcriptional gene silencing (TGS), or DNA methylation. Plants have elaborated this system into a major regulatory network — arguably more important than in animals — controlling development, stress responses, transposon suppression, and genome stability (Buchanan et al.; Vaucheret 2006; see `noncoding_rnas_in_plants.md`).

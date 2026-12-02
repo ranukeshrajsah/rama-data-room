@@ -1,3 +1,10 @@
+---
+title: Guglielmo marconi
+corpus_id: figures
+corpus_path: figures/guglielmo_marconi.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     GUGLIELMO MARCONI
            A Comprehensive Biographical History

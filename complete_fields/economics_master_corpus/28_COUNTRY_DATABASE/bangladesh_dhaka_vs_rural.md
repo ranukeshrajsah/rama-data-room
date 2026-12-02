@@ -1,6 +1,10 @@
 ---
+title: "Bangladesh — Dhaka vs Rural Divides: Regional Economic Dossier"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/28_COUNTRY_DATABASE/bangladesh_dhaka_vs_rural.md
+document_type: document
+last_reviewed: 2026-11-24
 domain_id: COUNTRY_REGION
-title: Bangladesh — Dhaka vs Rural Divides: Regional Economic Dossier
 status: DRAFT COMPLETE
 agent: regional-economics-agent
 date: 2026-11-24

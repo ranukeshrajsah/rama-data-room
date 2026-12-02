@@ -8,6 +8,11 @@ country: United Kingdom / United States
 status: DRAFT COMPLETE
 agent: history-of-thought specialist
 date: 2026-11-24
+title: "Ronald Coase (1910–2013)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/coase.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ronald Coase (1910–2013)

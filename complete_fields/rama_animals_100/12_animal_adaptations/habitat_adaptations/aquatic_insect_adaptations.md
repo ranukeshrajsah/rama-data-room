@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Merritt & Cummins 1996; Resh & Cardé 2003; Dijkstra et al. 2014; Williams & Feltmate 1992
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/aquatic_insect_adaptations.md
+document_type: document
 ---
 
 Insects were among the first animals to conquer water, and today many insect groups have aquatic or semi-aquatic life stages. Aquatic insects face challenges of breathing underwater, osmoregulation in fresh water, and movement in a dense medium — and have evolved remarkable solutions. This document covers the adaptations of aquatic and semi-aquatic insects.

@@ -1,4 +1,4 @@
-\---
+---
 id: "13-08"
 title: "Arithmetic Logic Units and Register Files: Datapath Fundamentals"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-05", "13-11"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/08_alu_and_register_files.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # Arithmetic Logic Units and Register Files
 

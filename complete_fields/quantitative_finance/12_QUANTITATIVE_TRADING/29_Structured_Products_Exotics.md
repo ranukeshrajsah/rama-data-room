@@ -1,3 +1,10 @@
+---
+title: "29 — Quantitative Strategies for Structured Products and Exotics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/29_Structured_Products_Exotics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 29 — Quantitative Strategies for Structured Products and Exotics
 
 ## 29.1 Structured Products Overview

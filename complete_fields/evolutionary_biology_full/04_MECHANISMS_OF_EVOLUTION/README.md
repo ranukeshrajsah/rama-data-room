@@ -1,3 +1,10 @@
+---
+title: 04 Mechanisms Of Evolution
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/04_MECHANISMS_OF_EVOLUTION/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 04 Mechanisms Of Evolution
 
 Part III — Natural selection, genetic drift, gene flow, mutation/recombination, sexual selection, and multilevel selection.

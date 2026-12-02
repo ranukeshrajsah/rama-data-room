@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/water_relations/water_use_efficiency.md
 ---
 
 **Water use efficiency** (WUE) is the ratio of plant productivity or carbon gain to water loss, expressed either at the leaf level as the ratio of photosynthesis to transpiration (A/E) or at the whole-plant/ecosystem level as biomass or yield produced per unit water consumed or transpired. WUE integrates the three core processes of plant gas exchange — photosynthetic CO₂ uptake, stomatal conductance, and hydraulic supply — and is therefore both a key determinant of plant performance in water-limited environments and a focal trait in crop improvement and ecosystem water-cycle research.

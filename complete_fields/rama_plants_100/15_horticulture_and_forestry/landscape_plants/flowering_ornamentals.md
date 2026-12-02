@@ -10,6 +10,7 @@ geographic_scope: global — garden and landscape plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/landscape_plants/flowering_ornamentals.md
 ---
 
 **Flowering ornamentals** are plants cultivated for their flowers in gardens, landscapes, and public spaces — providing seasonal color, fragrance, and aesthetic appeal. They include annuals, perennials, bulbs, and flowering shrubs and trees. Flowering ornamentals are a major component of landscape design and garden horticulture, with thousands of species and cultivars available.

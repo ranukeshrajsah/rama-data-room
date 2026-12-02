@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/plant_materials/timber_and_wood_products.md
 ---
 
 **Timber** is wood used for construction, furniture, and other products. It is one of humanity's oldest and most versatile materials, derived from the xylem tissue of trees. This document covers timber species, properties, products, and sustainability.

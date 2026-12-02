@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p12-14
 keywords: [human microbiome, oral microbiome, skin microbiome, respiratory microbiome, urogenital microbiome, vaginal microbiome, development, metabolites, microbiota]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/14_MICROBIOMES/CH072_human_microbiome_body_sites_and_development.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Human Microbiome: Body Sites, Development, and Metabolites

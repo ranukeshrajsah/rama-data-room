@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Shepherdson and Sturgis, 'Computation of discrete sequences' (1963)", "von Neumann, Theory of Self-Reproducing Automata", "Lafont, 'Interaction combinators' (1997)"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/12_alternative_models.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Alternative Models of Computation: Cellular Automata, RAMs, and Interaction Nets

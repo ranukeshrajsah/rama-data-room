@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p18-21
 keywords: [soil microbiology, soil microbial diversity, rhizosphere, soil food web, metagenomics, Actinobacteriota, Acidobacteriota, Verrucomicrobiota, soil health, microbial biomass]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/18_AGRICULTURAL_PLANT_MICROBIOLOGY/CH091_soil_microbial_diversity_and_ecology.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Soil Microbial Diversity and Ecology

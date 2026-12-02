@@ -16,6 +16,10 @@ sources:
 evidence_class: empirically_measured
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/28_GENERATIVE_AI/07_supervised_fine_tuning.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Supervised Fine-Tuning

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/wetland_invertebrate_diversity_and_ecology.md
 ---
 
 Wetland invertebrates—insects, crustaceans, molluscs, and other invertebrates that live in wetlands—are among the most diverse and important animals in wetland ecosystems. They play critical roles in nutrient cycling, food webs, and ecosystem function. This document describes wetland invertebrate diversity, their adaptations, and their ecological importance.

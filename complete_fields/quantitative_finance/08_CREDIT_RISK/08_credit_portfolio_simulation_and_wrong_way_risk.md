@@ -1,3 +1,10 @@
+---
+title: "08. Credit Portfolio Simulation: CreditVaR, Expected Shortfall, and Wrong-Way Risk"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/08_credit_portfolio_simulation_and_wrong_way_risk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08. Credit Portfolio Simulation: CreditVaR, Expected Shortfall, and Wrong-Way Risk
 
 ## 8.1 Introduction

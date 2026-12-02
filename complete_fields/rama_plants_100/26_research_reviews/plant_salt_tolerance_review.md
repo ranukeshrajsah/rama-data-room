@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_salt_tolerance_review.md
 ---
 
 Soil salinity is a major abiotic stress affecting plant growth and productivity, particularly in arid and semi-arid regions where evaporation exceeds precipitation and salts accumulate in the soil. Salinity affects approximately 20% of irrigated agricultural land and 33% of irrigated land worldwide, and it is projected to increase with climate change and poor irrigation practices. Plants have evolved a remarkable diversity of mechanisms to survive high salinity, from morphological and anatomical adaptations (e.g., salt glands, succulence) to physiological and biochemical adaptations (e.g., osmotic adjustment, ion compartmentalization, antioxidant systems). This review synthesizes the mechanisms of salt tolerance, the role of salinity in plant ecology and evolution, and the adaptations that enable plants to survive saline environments.

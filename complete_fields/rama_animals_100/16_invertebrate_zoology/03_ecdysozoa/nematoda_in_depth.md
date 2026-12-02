@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/03_ecdysozoa/nematoda_in_depth.md
 ---
 
 This document expands on the nematode overview in `nematoda.md`, focusing on anatomical detail, life-cycle diversity, and the biology of the most important parasitic genera.

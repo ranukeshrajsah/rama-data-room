@@ -1,3 +1,11 @@
+---
+title: "PHYS-D09 — DATED ERRATA"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D09-continuum-mechanics/installments/PHYS-D09-ERRATA-2026-11-24.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** `audit/PHYS-D09_AUDIT.md` findings A-1 through A-4, F-1 through F-4."
+---
 # PHYS-D09 — DATED ERRATA
 
 **Date:** 2026-11-24 · **Basis:** `audit/PHYS-D09_AUDIT.md` findings A-1 through A-4, F-1 through F-4.

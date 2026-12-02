@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [galaxy clusters, intracluster medium, ICM, virial theorem, Bullet Cluster, Virgo, Coma, gravitational lensing, X-ray, SZ effect, dark matter]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE, DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/galaxy_clusters.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galaxy Clusters

@@ -7,6 +7,10 @@ authoring_agent: "AG-TP3"
 date: "2026-11-25"
 status: "completed"
 evidence_notes: "Descriptive index only; counts verified against the corpus tree and 25_QUALITY_ASSURANCE/coverage_audit.md on 2026-11-25."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/26_FINAL_SYNTHESIS/corpus_navigation_index.md
+document_type: index
+last_reviewed: 2026-11-25
 ---
 
 # Corpus Navigation Index — Master Navigational Guide

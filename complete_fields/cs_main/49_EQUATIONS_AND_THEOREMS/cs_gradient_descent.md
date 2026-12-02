@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [gradient descent, optimization, learning rate, backpropagation]
 sources: [Ruder 2016 "An overview of gradient descent", Goodfellow "Deep Learning"]
 related: [eq-backpropagation, eq-attention-softmax, eq-jensen-inequality]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_gradient_descent.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Gradient Descent

@@ -1,3 +1,10 @@
+---
+title: "Division 7: Fixed Income and Interest Rate Modeling"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/07_FIXED_INCOME/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 7: Fixed Income and Interest Rate Modeling
 
 ## Overview

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div22-24-retry
 keywords: [business AI, economic forecasting, fraud detection, algorithmic management, AI in education, adaptive learning, personalized education, learning analytics, recommendation systems]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HISTORICAL]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/23_APPLIED_AI_DOMAIN_INTELLIGENCE/CH111_AI_FOR_BUSINESS_ECONOMICS_AND_EDUCATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # AI for Business, Economics, and Education — Analytics, Markets, and Learning at Scale

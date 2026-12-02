@@ -13,6 +13,10 @@ sources: ["Kajiya 1986", "Goral et al. 1984 radiosity", "Jensen 1996 photon mapp
 evidence_class: mathematically_proven
 related: [cg-005, cg-007, cg-008]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/33_COMPUTER_GRAPHICS/06_global_illumination.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Global Illumination: Light Transport Beyond Direct Lighting

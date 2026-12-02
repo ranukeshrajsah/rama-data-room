@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [prebiotic chemistry, early Earth atmosphere, Miller-Urey, hydrothermal synthesis, nucleotide formation, amino acid synthesis, mineral catalysis, delivery of organics]
 evidence_labels: [EXPERIMENTALLY ESTABLISHED, THEORETICALLY DERIVED, SPECULATIVE, DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/463_prebiotic_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Prebiotic Chemistry

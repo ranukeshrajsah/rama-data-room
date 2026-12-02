@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [microbial products, antibiotics, vaccines, industrial enzymes, organic acids, amino acids, fermentation, biopolymers, biosurfactants, probiotics, single-cell protein, industrial microbiology, biopharmaceuticals]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/08_PRODUCTS_APPLICATIONS/CH128_products_applications_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Products and Applications Encyclopedia: Microbial Products, Vaccines, Enzymes, and Fermentation Outputs

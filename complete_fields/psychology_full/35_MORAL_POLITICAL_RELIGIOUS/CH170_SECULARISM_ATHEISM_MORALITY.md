@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-170
 keywords: [secularism, atheism, non-religious, religious-identity, secular-humanism, religious-nonreligious]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/35_MORAL_POLITICAL_RELIGIOUS/CH170_SECULARISM_ATHEISM_MORALITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Secularism, Atheism, and Non-Religious Identity

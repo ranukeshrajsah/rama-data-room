@@ -10,6 +10,7 @@ geographic_scope: global — houseplant and foliage industry
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/floriculture/ornamental_foliage.md
 ---
 
 **Ornamental foliage plants** are plants grown for their attractive leaves, stems, and overall form rather than their flowers. They include tropical and subtropical houseplants, foliage plants for interiorscapes and exterior landscaping, and specialty foliage crops for cut foliage and floral design. The foliage plant industry is a major component of the ornamental plant market, with significant growth driven by the popularity of houseplants.

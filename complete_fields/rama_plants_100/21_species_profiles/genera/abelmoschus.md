@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/abelmoschus.md
 ---
 
 *Abelmoschus* Medikus is a genus of flowering plants in the family Malvaceae, comprising roughly 20–25 species of herbaceous perennials, shrubs, and small trees native to tropical and subtropical Asia, Africa, and the Pacific. The genus is best known for *Abelmoschus esculentus* — okra — one of the world's most important vegetable crops.

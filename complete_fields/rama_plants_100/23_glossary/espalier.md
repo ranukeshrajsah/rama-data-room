@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/espalier.md
 ---
 
 An **espalier** is a training system where trees or shrubs are pruned and trained to grow flat against a wall or trellis — it is used in gardens to save space and create ornamental patterns. Espaliers are common in fruit trees and ornamentals.

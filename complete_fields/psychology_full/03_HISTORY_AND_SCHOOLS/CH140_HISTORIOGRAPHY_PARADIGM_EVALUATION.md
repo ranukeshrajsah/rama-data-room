@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-140
 keywords: [historiography, paradigm-evaluation, history-of-psychology, theory-change, scientific-revolutions]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH140_HISTORIOGRAPHY_PARADIGM_EVALUATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Historiography and the Evaluation of Psychological Paradigms

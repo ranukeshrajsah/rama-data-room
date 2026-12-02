@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nutrition_metabolism/vertebrate_gut_microbiome_and_enteric_physiology.md
 ---
 
 The **gut microbiome** — the community of bacteria, archaea, fungi, and viruses living in the gastrointestinal tract — is now recognized as a functional organ of vertebrates, influencing digestion, immunity, metabolism, development, and behavior. This document covers the composition and function of the vertebrate gut microbiome, its role in digestion and nutrition, its effects on host physiology, and how it varies across vertebrate lineages.

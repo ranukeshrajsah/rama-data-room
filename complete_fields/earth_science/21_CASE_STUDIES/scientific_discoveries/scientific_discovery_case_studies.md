@@ -5,6 +5,10 @@ date: 2026-11-24
 status: first_pass
 scope: "Case studies of landmark scientific discoveries in Earth science — from continental drift and plate tectonics to deep-Earth structure, geochronology, early-Earth environments, and modern observatory programs — spanning 1906–present."
 convention: "Dates refer to publication or field discovery as appropriate; key figures and dates are as published in the primary literature. Uncertain details are labeled."
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/21_CASE_STUDIES/scientific_discoveries/scientific_discovery_case_studies.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Scientific Discovery Case Studies

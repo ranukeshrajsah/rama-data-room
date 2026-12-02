@@ -1,3 +1,10 @@
+---
+title: "Statistics and Probability Corpus — Master Index"
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/00_CORPUS_CHARTER/MASTER_INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Statistics and Probability Corpus — Master Index
 
 Target: ~400,000 words, ~120 chapters (`CH###_TOPIC.md`), `domain_id: STAT-<PART>-<CH>`. Spec: `SPECIFICATION.md`.

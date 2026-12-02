@@ -1,3 +1,10 @@
+---
+title: "D058 — Surface Chemistry and Interfaces"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D058_surface_chemistry_interfaces.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D058 — Surface Chemistry and Interfaces
 - Domain ID: D058
 - Department: XII — Solutions, Interfaces and Colloidal Systems

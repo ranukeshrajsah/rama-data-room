@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/competitive_exclusion.md
 ---
 
 **Competitive exclusion** (Gause's law) is the principle that two species competing for the same limited resource cannot coexist indefinitely — one will eventually exclude the other. In plants, competitive exclusion explains species distributions, niche partitioning, and community structure.

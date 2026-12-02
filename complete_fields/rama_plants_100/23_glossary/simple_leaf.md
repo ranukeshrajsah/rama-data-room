@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/simple_leaf.md
 ---
 
 A **simple leaf** has a single undivided blade (lamina) attached to the stem by a petiole — though the margin may be lobed or serrated. It is distinguished from a **compound leaf**, which has multiple leaflets. The axillary bud test confirms the distinction: a simple leaf has one bud at the base of its petiole; a compound leaf has one bud at the base of the petiole, not at the base of each leaflet.

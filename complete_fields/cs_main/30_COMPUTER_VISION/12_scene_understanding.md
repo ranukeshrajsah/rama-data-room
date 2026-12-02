@@ -14,6 +14,10 @@ sources: [Johnson et al. 2015 Visual Genome, Krishna et al. 2017 Visual Genome, 
 evidence_class: widely_accepted_practice
 related: [cv-04, cv-05, cv-15]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/30_COMPUTER_VISION/12_scene_understanding.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Scene Understanding and Visual Recognition

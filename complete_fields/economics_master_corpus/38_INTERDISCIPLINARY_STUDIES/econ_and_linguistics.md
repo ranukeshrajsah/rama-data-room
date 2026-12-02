@@ -1,3 +1,11 @@
+---
+title: "Economics × Linguistics — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_linguistics.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Linguistics' contributions to economics — language as economic infrastructure, linguistic diversity and development, computational linguistics for economic text, and the economics of language itself (language policy, endangered languages, translation)."
+---
 # Economics × Linguistics — Method Transfer Notes
 
 **Scope:** Linguistics' contributions to economics — language as economic infrastructure, linguistic diversity and development, computational linguistics for economic text, and the economics of language itself (language policy, endangered languages, translation).

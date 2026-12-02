@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Flowers & Colmer 2008; Munns & Tester 2008; Lambers et al. 2014; Flowers et al. 2010
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/halophytes/halophyte_adaptations.md
 ---
 
 **Halophytes** are plants that can complete their life cycle in saline environments — habitats where soil or water salinity exceeds roughly 3–4 parts per thousand (ppt) dissolved salts, well above the tolerance of most crop plants (which begin to suffer around 2–4 ppt). They dominate salt marshes, mangrove forests, coastal dunes, sabkhas, and inland salt flats, and their adaptations are among the most remarkable in plant physiology.

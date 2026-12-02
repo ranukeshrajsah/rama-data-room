@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [strain registry, species registry, type strain, culture collection, ATCC, DSMZ, NCTC, BacDive, StrainInfo, LPSN, NCBI TaxID, GTDB, ICTV species demarcation, nomenclature]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/02_SPECIES_STRAIN_REGISTRY/CH122_species_strain_registry_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Species and Strain Registry Encyclopedia: Nomenclature, Type Strains, and Culture Collections

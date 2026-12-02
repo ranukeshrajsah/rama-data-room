@@ -1,3 +1,10 @@
+---
+title: "Spectroscopy Archive — Raman, Electron Paramagnetic Resonance (EPR), and Other Techniques"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/07_SPECTROSCOPY_ARCHIVE/spectroscopy_raman_epr_other.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Spectroscopy Archive — Raman, Electron Paramagnetic Resonance (EPR), and Other Techniques
 
 - Archive: 07_SPECTROSCOPY_ARCHIVE

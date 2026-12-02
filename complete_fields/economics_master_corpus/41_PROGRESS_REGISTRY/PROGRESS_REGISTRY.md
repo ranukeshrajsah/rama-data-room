@@ -1,3 +1,10 @@
+---
+title: "Progress Registry — Economics Master Corpus"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/41_PROGRESS_REGISTRY/PROGRESS_REGISTRY.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # Progress Registry — Economics Master Corpus
 
 Status labels: NOT STARTED / IN PROGRESS / DRAFT COMPLETE / RESEARCH VERIFIED / INTEGRATED / AUDITED / COMPLETE.

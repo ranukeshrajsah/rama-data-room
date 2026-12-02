@@ -6,6 +6,11 @@ country: France/United States
 status: DRAFT COMPLETE
 agent: industrial-organization specialist
 date: 2026-11-24
+title: "Jean Tirole (1953–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/tirole.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Jean Tirole (1953–present)

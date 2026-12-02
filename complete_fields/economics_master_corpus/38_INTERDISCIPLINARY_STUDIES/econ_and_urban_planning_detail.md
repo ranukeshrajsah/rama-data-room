@@ -1,3 +1,11 @@
+---
+title: "Economics × Urban Planning (Methods) — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_urban_planning_detail.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Urban economics and planning methods — land use economics, urban spatial models, transportation economics, housing economics, and the planning-policy interface. Companion to `econ_and_geography.md`; this file covers method."
+---
 # Economics × Urban Planning (Methods) — Method Transfer Notes
 
 **Scope:** Urban economics and planning methods — land use economics, urban spatial models, transportation economics, housing economics, and the planning-policy interface. Companion to `econ_and_geography.md`; this file covers method.

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/vertebrate_evolution/vertebrate_evolution.md
 ---
 
 Vertebrate evolution is one of the most thoroughly documented and well-understood chapters of animal evolution. The vertebrate fossil record spans over 500 million years, from the earliest jawless fishes to the diversity of modern fishes, amphibians, reptiles, birds, and mammals. This document reviews the major events in vertebrate evolution, the key innovations that drove diversification, and the current state of knowledge about vertebrate phylogeny and diversification.

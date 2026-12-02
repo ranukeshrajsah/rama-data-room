@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p13-15
 keywords: [spatial regression, spatial lag, spatial error, spatial Durbin, GMRF, CAR model, BYM model, spatial confounding, INLA, spatial GLMM]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/13_SPATIAL_GEOSTATISTICAL_NETWORK/CH051_SPATIAL_REGRESSION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Spatial Regression, Gaussian Markov Random Fields, and Bayesian Spatial Models
 

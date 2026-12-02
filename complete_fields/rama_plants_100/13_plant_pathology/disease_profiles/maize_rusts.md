@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Ullstrup 1972; Freymark et al. 2015
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/maize_rusts.md
 ---
 
 **Maize rusts** are caused by two obligate biotrophic basidiomycete pathogens — *Puccinia sorghi* Schwein. (common rust) and *Puccinia polysora* H. Sydow & Sydow (southern rust / tropical rust). They are among the most important foliar diseases of maize worldwide. A third species, *Puccinia zeae-maydis*, has been reported sporadically on maize but is not economically significant.

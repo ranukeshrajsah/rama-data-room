@@ -1,3 +1,10 @@
+---
+title: Hafez
+corpus_id: figures
+corpus_path: figures/hafez.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     HAFEZ
          A Comprehensive Biography and Critical Study

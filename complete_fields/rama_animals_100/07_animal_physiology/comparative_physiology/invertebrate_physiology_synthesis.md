@@ -1,16 +1,17 @@
 ---
-title: Invertebrate Physiology: An Integrative Synthesis
+title: "Invertebrate Physiology: An Integrative Synthesis"
 corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/comparative_physiology/invertebrate_physiology_synthesis.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 07_animal_physiology
 subdomain: comparative_physiology
 topic: invertebrate_physiology_synthesis
 anatomical_system: multi
-document_type: review
 biological_scale: multi
-geographic_scope: global — physiology across all invertebrate phyla
+geographic_scope: "global — physiology across all invertebrate phyla"
 evidence_type: consensus
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

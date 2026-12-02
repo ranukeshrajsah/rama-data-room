@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; faba bean pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/chocolate_spot.md
 ---
 
 **Faba bean chocolate spot** is the most important disease of faba bean (*Vicia faba*) in cool, humid climates. It is caused by the ascomycete fungus *Botrytis fabae* (teleomorph *Botryotinia fabae*), which produces characteristic chocolate-brown spots on leaves, stems, and pods. The disease can cause severe yield losses, particularly in regions with frequent cool, wet weather during pod development. The name "chocolate spot" refers to the dark brown colour of the lesions.

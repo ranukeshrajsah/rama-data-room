@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 24, Serban et al. 2018 neural dialogue surve
 evidence_class: widely_accepted_practice
 related: [nlp-05, nlp-10, nlp-13]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/12_dialogue_systems.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Dialogue Systems and Conversational AI

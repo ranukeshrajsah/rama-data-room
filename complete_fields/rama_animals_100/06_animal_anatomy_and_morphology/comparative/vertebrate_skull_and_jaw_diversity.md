@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/vertebrate_skull_and_jaw_diversity.md
 ---
 
 **Vertebrate skulls** are highly diverse structures adapted for feeding, sensory reception, protection, and communication. **Jaws** — the primary feeding apparatus — evolved from anterior gill arches and diversified into forms specialized for different diets. This document covers skull anatomy, jaw mechanics, and feeding specialization across vertebrate groups.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-145
 keywords: [special-education, inclusion, individualized-education-plan, response-to-intervention, universal-design, least-restrictive-environment, assistive-technology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/22_EDUCATIONAL_SCHOOL/CH145_SPECIAL_EDUCATION_INCLUSION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Special Education and Inclusive Practice

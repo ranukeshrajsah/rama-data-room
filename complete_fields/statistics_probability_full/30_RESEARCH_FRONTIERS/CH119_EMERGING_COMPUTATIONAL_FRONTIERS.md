@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [probabilistic programming, differentiable programming, simulation-based inference, neural posterior estimation, neural likelihood, normalizing flows, diffusion models, federated inference, differential privacy, quantum statistics]
 evidence_labels: [EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/30_RESEARCH_FRONTIERS/CH119_EMERGING_COMPUTATIONAL_FRONTIERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Emerging Computational Frontiers — Probabilistic Programming, Neural Estimation, Privacy-Preserving Inference, and Quantum Statistics
 

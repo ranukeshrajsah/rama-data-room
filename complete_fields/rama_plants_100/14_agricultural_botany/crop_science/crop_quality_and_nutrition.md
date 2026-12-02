@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/crop_science/crop_quality_and_nutrition.md
 ---
 
 **Crop quality** refers to the traits that determine the usefulness of a harvested product for its intended purpose — food, feed, fibre, or industrial use. **Crop nutrition** concerns the nutritional composition of crops, which is increasingly a breeding and food-security priority.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/pollination_syndrome.md
 ---
 
 A **pollination syndrome** is a suite of correlated floral traits adapted to a specific pollinator — e.g., bee-pollinated flowers have nectar guides, bee-pollinated scent, and bee-pollinated flower shape. Syndromes reflect co-evolution between plants and pollinators.

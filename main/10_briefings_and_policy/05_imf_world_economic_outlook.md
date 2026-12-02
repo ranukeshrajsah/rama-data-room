@@ -1,3 +1,11 @@
+---
+title: 05 imf world economic outlook
+corpus_id: main
+corpus_path: main/10_briefings_and_policy/05_imf_world_economic_outlook.md
+document_type: document
+last_reviewed: 2026-11-30
+the_imf_world_economic_outlook: FORECASTING THE GLOBAL ECONOMY
+---
 ================================================================================
 THE IMF WORLD ECONOMIC OUTLOOK: FORECASTING THE GLOBAL ECONOMY
 A Comprehensive Treatise on the Twice-Yearly Publication That Shapes

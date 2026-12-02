@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Martens et al. 2002; Fetch 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/wheat_smuts.md
 ---
 
 **Smut diseases** of wheat (*Triticum aestivum` L.) are caused by several basidiomycete fungi in the family Ustilaginaceae, order Ustilaginales. The most important are **common bunt** (*Tilletia tritici` (Bjerk.) Whetzel and *T. laevis` Kühn), **dwarf bunt** (*Tilletia controversa` Kühn), and **loose smut** (*Ustilago tritici` (Pers.) Rostr.). These diseases replace grains with black spore masses, reducing yield and contaminating grain with toxins and spores.

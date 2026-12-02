@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/phaseolus.md
 ---
 
 *Phaseolus` L. is the bean genus of the legume family Fabaceae, containing the common bean (*P. vulgaris`) and its wild relatives — one of the most important food crops in the world. Phaseolus is native to the Americas and is cultivated worldwide.

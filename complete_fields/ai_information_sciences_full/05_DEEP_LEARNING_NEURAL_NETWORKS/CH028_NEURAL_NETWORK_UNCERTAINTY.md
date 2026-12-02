@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-final-gapfill
 keywords: [uncertainty quantification, Bayesian neural networks, deep ensembles, MC dropout, calibration, conformal prediction, out-of-distribution detection, epistemic uncertainty, aleatoric uncertainty]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/05_DEEP_LEARNING_NEURAL_NETWORKS/CH028_NEURAL_NETWORK_UNCERTAINTY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neural Network Uncertainty: Bayesian Deep Learning, Calibration, and Out-of-Distribution Detection

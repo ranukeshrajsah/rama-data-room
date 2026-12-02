@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bradbury & Vehrencamp 2012; Marler 2004; Snowdon 2004; Ficken et al. 1978
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/auditory_communication_vocal_repertoires.md
+document_type: meta
 ---
 
 Acoustic communication — the use of sound for signalling — is widespread across animals. From bird songs to whale songs to frog calls to insect stridulation, sound conveys information about species identity, sex, reproductive state, territory, alarm, and social status. This document covers the diversity of acoustic signals, vocal production mechanisms, and the evolution of acoustic communication.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bertness 1991; Mendelssohn & McKee 1988; Pennings & Callaway 1992; Lambers et al. 2014
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/halophytes/salt_marsh_ecology.md
 ---
 
 **Salt marshes** are coastal wetlands dominated by halophytic (salt-tolerant) vegetation, typically grasses, sedges, and shrubs that grow in intertidal zones flooded twice daily by tides. They are among the most productive ecosystems on Earth and provide critical services including coastal protection, nursery habitat for fish, and carbon sequestration.

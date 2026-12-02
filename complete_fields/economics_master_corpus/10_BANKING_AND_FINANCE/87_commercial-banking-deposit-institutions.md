@@ -5,6 +5,10 @@ department: Banking & Financial Economics
 status: DRAFT COMPLETE
 agent: agent-monetary-finance
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/10_BANKING_AND_FINANCE/87_commercial-banking-deposit-institutions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 87. Commercial Banking and Deposit Institutions

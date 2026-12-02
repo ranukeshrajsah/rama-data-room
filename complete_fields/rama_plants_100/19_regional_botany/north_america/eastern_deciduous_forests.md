@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/north_america/eastern_deciduous_forests.md
 ---
 
 **Eastern deciduous forests** are the dominant forest type of eastern North America — extending from Florida to Maine and west to the Great Plains — characterized by deciduous broadleaf trees, rich herbaceous layers, and high biodiversity (~10,000+ vascular species in the region, estimates vary). These forests are among the most studied and threatened ecosystems on Earth.

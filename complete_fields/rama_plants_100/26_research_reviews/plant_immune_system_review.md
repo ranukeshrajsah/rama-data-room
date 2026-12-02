@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_immune_system_review.md
 ---
 
 Plants lack adaptive immunity in the vertebrate sense — no antibodies, no T cells, no somatic recombination — yet they defend themselves against a vast array of pathogens through an innate system of remarkable sophistication. This review synthesizes current understanding of plant immunity: the layered defense architecture, the molecular recognition machinery, the signaling cascades that translate recognition into response, and the evolutionary dynamics that shape plant–pathogen interactions over time.

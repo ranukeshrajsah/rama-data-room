@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/oceanic_vs_continental_flora_patterns.md
 ---
 
 **Oceanic versus continental floras** is a fundamental contrast in plant biogeography: continental floras are large, old, and species-rich but taxonomically conservative, while oceanic island floras are small, young, and species-poor per unit area but taxonomically distinctive, endemic-rich, and evolutionarily labile. The contrast arises from differences in area, isolation, geological age, and dispersal opportunities — see *island_flora_biogeography.md* and *oceanic_islands.md* for the island side and *phytogeography_overview.md* for the continental framework.

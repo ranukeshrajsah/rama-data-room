@@ -1,3 +1,12 @@
+---
+title: "PHYS-D38 — BIBLIOGRAPHY GAP RESOLUTION AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D38-biophysics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` gap-fill pass for PHYS-D38 Biophysics."
+action: "Appended 27 verified entries (D38-B79–B105) under new \"Tier 5 — Gap-fill additions\" section. No installment or metadata files were modified."
+---
 # PHYS-D38 — BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 **Date:** 2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` gap-fill pass for PHYS-D38 Biophysics.

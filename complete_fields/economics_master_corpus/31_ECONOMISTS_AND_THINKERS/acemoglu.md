@@ -5,6 +5,11 @@ school: Institutional / political economy
 country: Turkey / United States
 status: DRAFT COMPLETE
 agent: archive-expansion
+title: "Daron Acemoglu (1967– )"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/acemoglu.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Daron Acemoglu (1967– )

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/grassland_desert_and_mountain_ecology/deserts.md
 ---
 
 Deserts are ecosystems defined by extreme water scarcity, receiving less than 250 mm of precipitation per year. They cover approximately 20% of Earth's land surface and occur in every continent, from the hot Sahara and Arabian deserts to the cold Gobi and Patagonian deserts. Despite their harsh conditions, deserts support a surprising diversity of life, including plants, animals, and microorganisms that have evolved remarkable adaptations to survive in arid environments. This document describes the structure and ecology of desert ecosystems, the adaptations of desert organisms, and the threats they face.

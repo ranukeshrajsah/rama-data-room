@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 30 — NANOPHYSICS AND MESOSCOPIC PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D30-nanophysics/installments/PHYS-D30-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D30
+department: "VI — Condensed Matter and Materials Physics"
+domain_number: 30
+domain_title: Nanophysics and Mesoscopic Physics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~7,400 (this installment; cumulative updated in continuity record)"
+completion_status: "IN PROGRESS — Installment 4 of 9 planned"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+prerequisite_knowledge: "Quantum mechanics (D20), linear algebra and differential equations (D03/D05), statistical mechanics (D07), condensed-matter physics (D26/D27), mathematical foundations of Part 4 (this treatise)"
+related_domains: "PHYS-D03, D04, D05, D06, D07, D20, D24, D26, D27, D29, D38, D41, D42, D43, D44, D49, D50"
+mathematical_requirements: "Eigenvalue problems, boundary-value problems, Green's functions, master equations, scattering theory, dimensional analysis, unit conversion"
+experimental_requirements: "None directly; equations are the interpretation layer for Part 8 measurement techniques"
+primary_sources: "Landauer 1957/1970; Büttiker 1983/1986; Fulton–Dolan 1987; Averin–Likharev 1986/1991; Kouwenhoven 1997; Goldhaber-Gordon 1998; Newns 1969; Nitzan–Ratner 2003; Kippenberg–Vahala 2008"
+secondary_sources: "Imry 1997; Datta 1995/2005; Nazarov & Blanter 2009; Beenakker 1997; Heinzel 2003; Scheer 2013; Galperin–Ratner–Nitzan 2005"
+known_limitations: "Installments 5–9 pending; Parts 6–15 incomplete; Part 3 depth deficit unresolved (see continuity record)"
+next_installment: "PHYS-D30-Inst-05.md (Part 6 Theoretical Frameworks + Part 7 Part A — coherent transport through Coulomb blockade)"
+---
 # PHYSICS DOMAIN 30 — NANOPHYSICS AND MESOSCOPIC PHYSICS
 
 ```

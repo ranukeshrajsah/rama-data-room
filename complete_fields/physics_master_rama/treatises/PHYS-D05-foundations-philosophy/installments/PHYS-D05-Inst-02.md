@@ -1,3 +1,27 @@
+---
+title: "PHYSICS DOMAIN 05 — FOUNDATIONS AND PHILOSOPHY OF PHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/installments/PHYS-D05-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D05
+department: "I — Foundations of Physics"
+domain_number: 05
+domain_title: Foundations and Philosophy of Physics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); ~8,500 allocated to this installment"
+actual_word_count: "8,660 (this installment; measured by wc -w; cumulative total in continuity record)"
+completion_status: "IN PROGRESS — Installment 2 of 8 planned"
+academic_level: "Postgraduate/research monograph; no formal prerequisites (mathematics developed from scratch in Part 4)"
+prerequisite_knowledge: "Elementary logic and probability (developed in Part 4); no physics prerequisites — physics content is the object of study, not a prerequisite"
+primary_subjects: "Philosophy of physics; epistemology; metaphysics of physics; history of physical thought; methodology of physics"
+related_domains: "PHYS-D01, PHYS-D02, PHYS-D03, PHYS-D04, PHYS-D06, PHYS-D07, PHYS-D17, PHYS-D20, PHYS-D24, PHYS-D25, PHYS-D26, PHYS-D41, PHYS-D42, PHYS-D46, PHYS-D49, PHYS-D50, SUP-01"
+mathematical_requirements: "Minimal — propositional/first-order logic, basic probability (Part 4); equations appear only as objects of philosophical analysis"
+experimental_requirements: "None assumed; experiments discussed as objects of epistemological analysis"
+---
 # PHYSICS DOMAIN 05 — FOUNDATIONS AND PHILOSOPHY OF PHYSICS
 
 ```

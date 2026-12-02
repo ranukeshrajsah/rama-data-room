@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/pistia.md
 ---
 
 *Pistia` L. is a monotypic genus of the arum family Araceae, containing only the water lettuce (*P. stratiotes`) — a floating aquatic plant native to South America and now one of the world's most widespread aquatic weeds.

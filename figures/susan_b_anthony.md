@@ -1,3 +1,10 @@
+---
+title: Susan b anthony
+corpus_id: figures
+corpus_path: figures/susan_b_anthony.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     SUSAN B. ANTHONY
         A Comprehensive Biographical Study

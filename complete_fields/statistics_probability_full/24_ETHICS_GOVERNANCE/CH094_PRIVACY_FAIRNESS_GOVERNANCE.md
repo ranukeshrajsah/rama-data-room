@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p24
 keywords: [statistical confidentiality, anonymization, re-identification, differential privacy, disclosure limitation, fairness metrics, demographic parity, equalized odds, calibration, algorithmic fairness, automated decision-making, data stewardship, algorithmic accountability]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/24_ETHICS_GOVERNANCE/CH094_PRIVACY_FAIRNESS_GOVERNANCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Privacy, Fairness, and Statistical Governance — Confidentiality, Fairness Metrics, and Institutional Oversight
 

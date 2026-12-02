@@ -1,3 +1,10 @@
+---
+title: "Formula Archive — Advanced Physical Chemistry, Kinetics, Solution Thermodynamics, and Free-Energy Methods"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/06_FORMULA_AND_EQUATION_ARCHIVE/formulas_advanced_a.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # Formula Archive — Advanced Physical Chemistry, Kinetics, Solution Thermodynamics, and Free-Energy Methods
 - Archive: 06_FORMULA_AND_EQUATION_ARCHIVE
 - File: formulas_advanced_a.md

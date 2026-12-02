@@ -10,6 +10,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/ferns/fern_reproduction_spores_sori.md
 ---
 
 Ferns reproduce by **spores** rather than seeds, and their life cycle is a classic example of **alternation of generations** with a dominant sporophyte (the leafy plant) and a dependent gametophyte (the prothallus). Understanding fern reproduction is essential for understanding fern ecology, evolution, and diversity.

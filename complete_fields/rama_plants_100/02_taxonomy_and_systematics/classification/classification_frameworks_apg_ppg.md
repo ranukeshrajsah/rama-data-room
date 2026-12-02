@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/classification/classification_frameworks_apg_ppg.md
 ---
 
 Modern plant classification is dominated by **phylogenetic classification systems** that organize taxa according to evolutionary relationships rather than morphology alone. For angiosperms, the **Angiosperm Phylogeny Group (APG)** classification is the global standard; for ferns and fern allies, the **Pteridophyte Phylogeny Group (PPG)** provides the equivalent; and for gymnosperms, several competing systems exist. This document describes these frameworks, how they are constructed and updated, and how they relate to the International Code of Nomenclature.

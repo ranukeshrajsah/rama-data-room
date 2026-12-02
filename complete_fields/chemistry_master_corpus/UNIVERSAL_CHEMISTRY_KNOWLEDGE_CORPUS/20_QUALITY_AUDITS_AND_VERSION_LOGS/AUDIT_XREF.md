@@ -1,3 +1,10 @@
+---
+title: "Cross-Reference Integrity Audit — AUDIT_XREF"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/20_QUALITY_AUDITS_AND_VERSION_LOGS/AUDIT_XREF.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # Cross-Reference Integrity Audit — AUDIT_XREF
 
 - Date: 2026-11-24 · Auditor: QC agent (cross-reference integrity)

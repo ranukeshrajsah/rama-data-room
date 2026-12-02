@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Hochachka & Somero 2002; Marshall 1954; Wilson & Milner 2013; Drazen & Sutton 2017
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/deep_sea_adaptations.md
+document_type: document
 ---
 
 The deep sea — the ocean below the sunlit surface layer — is the largest habitat on Earth, covering ~90% of the ocean floor and extending from ~200 m to ~10,900 m in the deepest trenches. It presents challenges of high pressure, low temperature, darkness, and extremely limited food. This document covers the physiological, morphological, and behavioural adaptations that allow animals to survive in the deep sea.

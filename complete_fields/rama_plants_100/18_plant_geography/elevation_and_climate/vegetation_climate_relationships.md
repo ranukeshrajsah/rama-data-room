@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/elevation_and_climate/vegetation_climate_relationships.md
 ---
 
 **Vegetation–climate relationships** describe how climate determines the distribution, structure, and function of plant communities at regional to global scales. These relationships are the foundation of biome classification, climate modeling, and predictions of vegetation change under climate change.

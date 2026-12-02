@@ -1,3 +1,10 @@
+---
+title: "05. Prepayment Models: PSA, CPR, SMM and the Modeling Challenge"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/05_prepayment_models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 05. Prepayment Models: PSA, CPR, SMM and the Modeling Challenge
 
 ## 5.1 Introduction

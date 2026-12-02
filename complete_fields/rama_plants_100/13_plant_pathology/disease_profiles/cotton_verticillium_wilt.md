@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Bell et al. 2015
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/cotton_verticillium_wilt.md
 ---
 
 **Cotton verticillium wilt** is a vascular wilt disease of cotton caused by the soil-borne ascomycete *Verticillium dahliae* Kleb. It ranks among the most economically damaging diseases of upland cotton (*Gossypium hirsutum*) worldwide, particularly where susceptible cultivars are grown on infested soils. The pathogen also causes wilt in many other hosts, including tomato, potato, olive, and numerous ornamentals, and is known for its persistence in soil for many years.

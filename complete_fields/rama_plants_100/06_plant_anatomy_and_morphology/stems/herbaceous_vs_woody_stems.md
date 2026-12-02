@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/stems/herbaceous_vs_woody_stems.md
 ---
 
 Stems are classified as **herbaceous** (soft, non-woody) or **woody** (hard, lignified) based on their anatomical structure and developmental trajectory. This distinction reflects fundamental differences in life history, growth strategy, and ecological role.

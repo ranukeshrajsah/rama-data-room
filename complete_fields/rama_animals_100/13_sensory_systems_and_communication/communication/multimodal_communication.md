@@ -10,6 +10,8 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: Hebets & Papaj 2005; Partan & Marler 2005; Mappes et al. 2005; Higham & Hebets 2013
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/multimodal_communication.md
+document_type: document
 ---
 
 Multimodal communication is the use of multiple sensory modalities simultaneously — animals combining visual, acoustic, chemical, tactile, or vibrational signals in a single communication event. Multimodal signals may be redundant (reinforcing) or complementary (adding information) — enhancing signal reliability, detection, or information content. This document examines multimodal communication in depth.

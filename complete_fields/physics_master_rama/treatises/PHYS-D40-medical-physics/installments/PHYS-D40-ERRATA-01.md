@@ -1,3 +1,11 @@
+---
+title: "PHYS-D40 — ERRATA 01 (dated 2026-11-25)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D40-medical-physics/installments/PHYS-D40-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+how_to_apply: "each entry gives the original claim and location, the correction with derivation/verification, the evidence level, and the affected file(s). Where an installment carries the same error in prose, continuity record, or flag lists, all occurrences are listed."
+---
 # PHYS-D40 — ERRATA 01 (dated 2026-11-25)
 
 *Status: authoritative correction layer. Per `standards/STANDARDS_ADDENDUM.md` §S4, corrections are recorded here rather than silently editing audited installment prose. Installment text remains as written; this document supersedes it wherever they conflict. Source of items: `audit/PHYS-D40_AUDIT.md` §F (items E1–E12), audit findings A-1–A-12, and adjudication of the five Inst-14 errata notes.*

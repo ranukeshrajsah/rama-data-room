@@ -1,3 +1,10 @@
+---
+title: "63 — Quantitative Strategies for Reinsurance and Insurance-Linked Securities"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/33_Reinsurance_ILS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 63 — Quantitative Strategies for Reinsurance and Insurance-Linked Securities
 
 ## 63.1 Reinsurance Overview

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/05_plant_cell_biology/cellular_architecture/vacuoles_and_turgor.md
 ---
 
 The **vacuole** is a membrane-bound compartment bounded by the **tonoplast** that occupies the majority of the volume of most differentiated plant cells — often 80–90% of the cell's interior. It stores ions, sugars, amino acids, pigments, defense compounds, and waste products, and — by accumulating solutes — generates the **turgor pressure** that presses the protoplast against the cell wall, giving non-woody plant tissues their mechanical rigidity. Vacuoles are simultaneously storage depots, metabolic compartments, and signaling organelles.

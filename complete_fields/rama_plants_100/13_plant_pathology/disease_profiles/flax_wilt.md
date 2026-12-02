@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Bayaa et al. 1998; APS Press
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/flax_wilt.md
 ---
 
 **Flax wilt** is a vascular wilt disease of flax (*Linum usitatissimum*) caused by the soil-borne ascomycete *Fusarium oxysporum* f.sp. *lini* (FOL). It is the most important disease of flax worldwide and has been a model system for studying vascular wilt diseases and host-pathogen interactions. The pathogen is specific to flax and closely related *Linum* species, making it a useful model for host specificity.

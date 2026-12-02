@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-196
 keywords: [usability, accessibility, inclusive-design, user-experience, assistive-technology]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/31_HUMAN_FACTORS_TECHNOLOGY/CH196_USABILITY_ACCESSIBILITY_INCLUSIVE_DESIGN.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Usability, Accessibility, and Inclusive Technology Design

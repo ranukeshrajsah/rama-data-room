@@ -1,3 +1,10 @@
+---
+title: Ibn al nafis
+corpus_id: figures
+corpus_path: figures/ibn_al_nafis.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  IBN AL-NAFIS, 1213–1288 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/cereals/cereal_diseases_and_pests.md
 ---
 
 **Cereal diseases and pests** are the major biotic constraints on cereal production worldwide. They cause significant yield losses and quality reductions, and their management is a central focus of cereal agronomy and breeding.

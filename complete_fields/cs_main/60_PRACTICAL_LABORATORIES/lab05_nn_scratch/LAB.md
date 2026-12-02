@@ -11,6 +11,10 @@ version: "0.1"
 sources: ["nn_from_scratch.py in this directory"]
 evidence_class: experimentally_demonstrated
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/60_PRACTICAL_LABORATORIES/lab05_nn_scratch/LAB.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Lab 05 — Neural Network From Scratch

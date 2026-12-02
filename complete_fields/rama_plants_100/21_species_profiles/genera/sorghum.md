@@ -11,6 +11,7 @@ confidence: medium
 evidence_type: taxonomy
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/sorghum.md
 ---
 
 *Sorghum* Moench is a genus of grasses in the family Poaceae, comprising roughly 20–30 species of annual and perennial grasses native to Africa and Asia. The genus is best known for *Sorghum bicolor* — sorghum — one of the world's most important cereal crops and a staple food for millions of people in Africa and Asia.

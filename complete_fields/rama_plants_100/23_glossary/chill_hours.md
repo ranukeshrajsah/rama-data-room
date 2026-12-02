@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/chill_hours.md
 ---
 
 **Chill hours** are the number of hours below a critical temperature (typically 7°C) required to break dormancy in temperate plants — they are a measure of winter cold requirement. Chill hours determine whether a plant will flower and fruit properly.

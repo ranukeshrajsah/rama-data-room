@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/aquaculture_and_welfare/aquaculture_disease_management.md
 ---
 
 Disease management is critical in aquaculture, where high stocking densities and intensive production create conditions favourable to disease outbreaks. Aquaculture diseases include bacterial, viral, fungal, and parasitic infections. This document covers disease prevention, diagnosis, and management in aquaculture.

@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/rotifera.md
 ---
 
 Rotifers (phylum Rotifera) are microscopic animals — most are 0.05–2 mm long — famous for the ciliated "wheel organ" (corona) at their anterior end that gives them their name (from Latin *rota*, wheel, and *ferre*, to bear). With over 2,000 described species found in virtually every freshwater and many marine habitats, rotifers are among the most abundant animals in aquatic ecosystems and are important indicators of water quality. They are pseudocoelomate animals with a complete digestive tract, and their phylogenetic position — whether they are closer to gastrotrichs/gnathostomulids or to acanthocephalans — is debated. This document profiles rotifer biology, ecology, and evolutionary significance.

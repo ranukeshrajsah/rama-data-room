@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/root_and_tuber_crops/yam.md
 ---
 
 **Yam** (*Dioscorea* spp.) is a group of tuber-bearing plants in the family Dioscoreaceae, grown on about 20 million hectares worldwide, primarily in West Africa and the Caribbean. It is a staple food in many tropical regions and is valued for its carbohydrate content and cultural importance.

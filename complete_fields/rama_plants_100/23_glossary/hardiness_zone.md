@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/hardiness_zone.md
 ---
 
 **Hardiness zones** are geographic regions defined by average annual minimum temperatures — they indicate the coldest temperatures a plant can survive. The USDA Plant Hardiness Zone Map divides North America into zones 1–13; similar systems exist for other regions.

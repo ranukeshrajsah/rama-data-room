@@ -1,3 +1,10 @@
+---
+title: Elizabeth i
+corpus_id: figures
+corpus_path: figures/elizabeth_i.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                  ELIZABETH I, 1533–1603 CE
      A TREATISE ON THE LIFE, REIGN, AND ENDURING

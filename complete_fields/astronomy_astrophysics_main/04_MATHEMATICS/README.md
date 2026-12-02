@@ -1,3 +1,10 @@
+---
+title: "Department 04 — MATHEMATICS OF ASTRONOMY"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Department 04 — MATHEMATICS OF ASTRONOMY
 
 Index of mathematical treatises (domains AA-04-031 through

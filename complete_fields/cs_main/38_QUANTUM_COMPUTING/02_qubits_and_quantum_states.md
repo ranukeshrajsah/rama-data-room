@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "mathematically_proven"
 related: ["qc-001", "qc-003", "qc-010", "qc-011", "qc-012", "qc-013"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/38_QUANTUM_COMPUTING/02_qubits_and_quantum_states.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Qubits and Quantum States

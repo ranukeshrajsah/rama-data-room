@@ -1,3 +1,10 @@
+---
+title: "How the Human Mind Evolved, How the Brain Generates Thought, and Why Humans Possess Such Remarkable Cognitive Capacities"
+corpus_id: human_mind_md
+corpus_path: human_mind.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # How the Human Mind Evolved, How the Brain Generates Thought, and Why Humans Possess Such Remarkable Cognitive Capacities
 
 ## A Comprehensive Report on the Evolution, Mechanisms, and Mysteries of Human Cognition

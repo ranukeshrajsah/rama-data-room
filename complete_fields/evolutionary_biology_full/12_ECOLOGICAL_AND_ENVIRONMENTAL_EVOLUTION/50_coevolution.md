@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-eco
 keywords: [coevolution, arms race, Red Queen, geographic mosaic, host-parasite, mutualism, diversification]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/12_ECOLOGICAL_AND_ENVIRONMENTAL_EVOLUTION/50_coevolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Coevolution

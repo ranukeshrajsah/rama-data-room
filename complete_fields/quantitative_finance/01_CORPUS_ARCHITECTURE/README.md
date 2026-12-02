@@ -1,3 +1,10 @@
+---
+title: 01_CORPUS_ARCHITECTURE
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/01_CORPUS_ARCHITECTURE/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 01_CORPUS_ARCHITECTURE
 
 01_CORPUS_ARCHITECTURE — part of the Rama platform.

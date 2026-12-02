@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 12 — ELECTRODYNAMICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D12-electrodynamics/installments/PHYS-D12-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D12
+department: "III — Electromagnetism and Optics"
+domain_number: 12
+domain_title: Electrodynamics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise target; this errata is unbudgeted correction material)"
+actual_word_count: "~4,900 (this installment only; treatise total unchanged at 71,779 across Inst-01–10)"
+completion_status: "AUDIT CORRECTIONS — RE-AUDIT PENDING"
+academic_level: Graduate-adjacent monograph
+prerequisite_knowledge: "All prior installments of this treatise; audit/PHYS-D12_AUDIT.md Sections A–G"
+primary_subjects: "Corrections to Installments 01–10 per independent audit PHYS-D12_AUDIT.md (findings F-1–F-17, issues A-1–A-23, C-1–C-5)"
+related_domains: "PHYS-D11, PHYS-D13, PHYS-D14, PHYS-D15, PHYS-D16, PHYS-D21, PHYS-D36, PHYS-D41, PHYS-D42, PHYS-D44, PHYS-D45"
+mathematical_requirements: "Vector calculus, relativistic kinematics, special functions (Airy, Bessel-K), dimensional analysis"
+experimental_requirements: None
+secondary_sources: "Rybicki & Lightman; Landau–Lifshitz, The Classical Theory of Fields; plan/BIBLIOGRAPHY.md entries B16, B39, B41"
+known_limitations: "Prior installments are NOT edited; this installment supersedes them wherever they conflict. Re-audit of the errata required before status promotion."
+next_installment: "Re-audit per standards/AUDIT_PROMPT.md (errata scope only); then status update and next corpus domain per BLUEPRINT order"
+---
 # PHYSICS DOMAIN 12 — ELECTRODYNAMICS
 
 ```

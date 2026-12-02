@@ -1,3 +1,11 @@
+---
+title: "Economics × Philosophy — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_philosophy.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "The philosophical foundations of economics — rationality, value, ethics, methodology — and where philosophical analysis challenges or deepens economic assumptions."
+---
 # Economics × Philosophy — Method Transfer Notes
 
 **Scope:** The philosophical foundations of economics — rationality, value, ethics, methodology — and where philosophical analysis challenges or deepens economic assumptions.

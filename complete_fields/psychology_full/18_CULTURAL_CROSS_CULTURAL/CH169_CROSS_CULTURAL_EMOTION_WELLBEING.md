@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-169
 keywords: [cross-cultural-emotion, well-being, values, cultural-scripts, measurement]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/18_CULTURAL_CROSS_CULTURAL/CH169_CROSS_CULTURAL_EMOTION_WELLBEING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Cross-Cultural Emotion, Well-Being, and Values

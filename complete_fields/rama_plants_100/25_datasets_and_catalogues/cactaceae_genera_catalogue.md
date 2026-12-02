@@ -9,6 +9,8 @@ geographic_scope: global — nearly restricted to the Americas; centres in Mexic
 confidence: medium
 last_reviewed: 2026-11-30
 sources: Stevens, Angiosperm Phylogeny Website (Caryophyllales, Cactaceae); POWO; Hunt et al. 2006; Anderson 2001; APG IV 2016
+corpus_path: complete_fields/rama_plants_100/25_datasets_and_catalogues/cactaceae_genera_catalogue.md
+document_type: document
 ---
 
 # Cactaceae (Cactus Family) — Major Genera Catalogue

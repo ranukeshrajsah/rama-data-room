@@ -10,6 +10,7 @@ geographic_scope: global — fossil record from Cretaceous to present
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/angiosperms/flower_evolution.md
 ---
 
 The **flower** is the defining feature of angiosperms — the reproductive structure that distinguishes flowering plants from all other land plants. Understanding flower evolution is essential for understanding angiosperm diversification, pollination biology, and plant evolution.

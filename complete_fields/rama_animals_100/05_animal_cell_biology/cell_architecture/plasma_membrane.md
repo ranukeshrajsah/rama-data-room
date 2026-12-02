@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/05_animal_cell_biology/cell_architecture/plasma_membrane.md
 ---
 
 The **plasma membrane** is the cell's outer boundary: a lipid bilayer studded with proteins that separates intracellular chemistry from the extracellular environment while mediating virtually every exchange between them. In animal cells — which lack a cell wall — the plasma membrane is also the principal load-bearing surface: it resists osmotic stress, anchors the cytoskeleton, forms the apical surface of epithelia, and builds the excitable surfaces of neurons and muscle. This document covers its molecular architecture and the functions that follow from it.

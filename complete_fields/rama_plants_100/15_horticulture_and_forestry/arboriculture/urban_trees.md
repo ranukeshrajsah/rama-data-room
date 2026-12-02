@@ -10,6 +10,7 @@ geographic_scope: global — urban areas worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/arboriculture/urban_trees.md
 ---
 
 **Urban trees** are trees growing in urban and suburban environments — along streets, in parks, in private gardens, and in other managed landscapes within cities and towns. Urban trees provide numerous benefits (shade, air quality, stormwater management, aesthetic value, property value) but face unique challenges: compacted soils, limited rooting space, pollution, heat stress, mechanical damage, and restricted water availability. Urban forestry is the discipline concerned with the planning, planting, care, and preservation of urban tree populations.

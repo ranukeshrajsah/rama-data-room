@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Clough 1984; Tomlinson 1986; Lambers et al. 2014; Kathiresan & Bhat 2008
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/halophytes/mangrove_adaptations.md
 ---
 
 **Mangroves** are woody plants that grow in the intertidal zone of tropical and subtropical coastlines. They face two extreme stresses simultaneously: salt stress (seawater is ~35 ppt salinity) and waterlogging (roots are submerged twice daily by tides). Mangrove adaptations are among the most remarkable in plant biology.

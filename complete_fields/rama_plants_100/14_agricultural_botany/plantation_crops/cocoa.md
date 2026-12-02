@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/cocoa.md
 ---
 
 **Cocoa** (*Theobroma cacao* L.) is a major tropical crop grown on about 4 million hectares worldwide, primarily in West Africa, Southeast Asia, and Latin America. It is valued for its seeds (beans) used to make chocolate and other cocoa products.

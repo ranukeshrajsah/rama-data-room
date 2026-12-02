@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-209
 keywords: [cognitive-revolution, cognitive-psychology, information-processing, chomsky, turing, artificial-intelligence, cognitive-neuroscience, computational-models]
 evidence_labels: [ESTABLISHED, HISTORICAL, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH209_COGNITIVE_REVOLUTION_MODERN_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Cognitive Revolution and Modern Psychology

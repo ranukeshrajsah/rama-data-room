@@ -1,3 +1,10 @@
+---
+title: "D036 — Industrial Chemistry and Technology"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D036_industrial_chemistry.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D036 — Industrial Chemistry and Technology
 - Domain ID: D036
 - Department: VIII — Industrial and Materials Chemistry

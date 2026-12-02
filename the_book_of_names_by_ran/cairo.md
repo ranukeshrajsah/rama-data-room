@@ -860,6 +860,10 @@ source_note: >
   as parent topic record — sub-topics should become independent records.
   Population and economic figures should be refreshed from official
   Egyptian sources (CAPMAS, Cairo Governorate) on revision.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/cairo.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Cairo
 

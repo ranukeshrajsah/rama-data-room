@@ -1,3 +1,10 @@
+---
+title: "15.12 Graph Neural Networks for Finance: Credit Networks, Supply Chains, Fraud Rings, and Contagion"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/15_MACHINE_LEARNING_FINANCE/12_GRAPH_NEURAL_NETWORKS_CREDIT_SUPPLY_CHAIN_FRAUD.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 15.12 Graph Neural Networks for Finance: Credit Networks, Supply Chains, Fraud Rings, and Contagion
 
 ## 15.12.1 Overview

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [major experiments, landmark experiments, Hershey-Chase, Avery transformation, Meselson-Stahl, Luria-Delbruck, Nirenberg, Jacob-Monod, PCR, whole-genome sequencing, Nobel Prize experiments, microbiology experiments]
 evidence_labels: [ESTABLISHED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/28_CASE_STUDIES_RESEARCH_ARCHIVES/64_MAJOR_EXPERIMENTS/CH132_major_experiments_archive.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Major Experiments Archive: Landmark Experiments That Defined Microbiology

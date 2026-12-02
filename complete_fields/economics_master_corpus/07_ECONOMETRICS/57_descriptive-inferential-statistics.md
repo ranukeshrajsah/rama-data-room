@@ -5,6 +5,10 @@ department: Econometrics
 status: DRAFT COMPLETE
 agent: econometrics-research-agent
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/07_ECONOMETRICS/57_descriptive-inferential-statistics.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Descriptive and Inferential Statistics for Economics

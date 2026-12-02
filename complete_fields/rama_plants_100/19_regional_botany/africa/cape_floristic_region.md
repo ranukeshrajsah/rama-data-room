@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/cape_floristic_region.md
 ---
 
 The **Cape Floristic Region (CFR)** is the world's richest temperate flora — ~9,000 vascular plant species in ~90,000 km² (estimates vary), ~70% endemic — making it one of only six plant biodiversity hotspots globally. It occupies southwestern South Africa, a Mediterranean-climate region bounded by the Atlantic and Indian Oceans.

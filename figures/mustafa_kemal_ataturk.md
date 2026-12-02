@@ -1,3 +1,10 @@
+---
+title: Mustafa kemal ataturk
+corpus_id: figures
+corpus_path: figures/mustafa_kemal_ataturk.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               MUSTAFA KEMAL ATATURK
         A Comprehensive Biography of the Founder

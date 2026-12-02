@@ -1,3 +1,14 @@
+---
+title: "PHYS-D49 NONLINEAR DYNAMICS AND CHAOS THEORY — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D49-nonlinear-dynamics/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D49-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (12–14 installments)"
+research_cutoff: 2026-11-24
+---
 # PHYS-D49 NONLINEAR DYNAMICS AND CHAOS THEORY — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D49-RECON

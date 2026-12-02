@@ -1,3 +1,11 @@
+---
+title: 06 industrial revolution
+corpus_id: main
+corpus_path: main/01_important_events/06_industrial_revolution.md
+document_type: document
+last_reviewed: 2026-11-30
+the_industrial_revolution: "CAUSES, COURSE, AND CONSEQUENCES"
+---
 ================================================================================
 THE INDUSTRIAL REVOLUTION: CAUSES, COURSE, AND CONSEQUENCES
 A Comprehensive Treatise on the Transformation That Created the Modern World

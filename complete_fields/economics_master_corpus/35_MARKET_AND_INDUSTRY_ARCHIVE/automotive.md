@@ -1,3 +1,11 @@
+---
+title: "Automotive — Vehicles, Suppliers & Mobility"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/35_MARKET_AND_INDUSTRY_ARCHIVE/automotive.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for the automotive industry — structure, key firms, economic drivers, regulation, trends, and data sources."
+---
 # Automotive — Vehicles, Suppliers & Mobility
 
 **Purpose:** Sector reference for the automotive industry — structure, key firms, economic drivers, regulation, trends, and data sources.

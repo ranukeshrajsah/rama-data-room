@@ -1,3 +1,10 @@
+---
+title: Darwin
+corpus_id: figures
+corpus_path: figures/darwin.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                   CHARLES DARWIN, 1809–1882 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

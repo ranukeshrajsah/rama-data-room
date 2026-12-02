@@ -1,3 +1,10 @@
+---
+title: "24 — Commodity Trading Strategies: Energy, Metals, and Agriculture"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/23_Commodity_Trading_Strategies.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 24 — Commodity Trading Strategies: Energy, Metals, and Agriculture
 
 ## 24.1 Commodity Markets Overview

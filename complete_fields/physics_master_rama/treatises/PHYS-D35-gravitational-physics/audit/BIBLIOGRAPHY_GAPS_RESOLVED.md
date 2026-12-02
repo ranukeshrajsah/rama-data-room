@@ -1,3 +1,13 @@
+---
+title: PHYS-D35 BIBLIOGRAPHY GAP RESOLUTION AUDIT
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D35-gravitational-physics/audit/BIBLIOGRAPHY_GAPS_RESOLVED.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` only. No installment files or `00_metadata.json` were modified."
+sources_of_gap_list: "SESSION CONTINUITY RECORDs in `installments/PHYS-D35-Inst-01.md`–`07.md` and `known_limitations`/`references` in `00_metadata.json`."
+verification_method: "every item below was checked against publisher pages, ADS/INSPIRE/Crossref records, or the LIGO Document Control Center via web search. Nothing was fabricated; DOIs are recorded here for the Stage-2 pass but remain omitted from BIBLIOGRAPHY.md per the file's convention."
+---
 # PHYS-D35 BIBLIOGRAPHY GAP RESOLUTION AUDIT
 
 **Date:** 2026-11-24 · **Scope:** `plan/BIBLIOGRAPHY.md` only. No installment files or `00_metadata.json` were modified.

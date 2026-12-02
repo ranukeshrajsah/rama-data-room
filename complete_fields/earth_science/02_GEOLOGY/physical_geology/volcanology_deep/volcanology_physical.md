@@ -7,6 +7,10 @@ authoring_agent: AG-W3A
 date: 2026-11-24
 status: first_pass
 scope: Physical volcanology, covering magma generation, ascent and storage, rheology, eruption styles, explosive and effusive processes, pyroclastic currents and surges, tephra dispersal, volcanic lightning, collapses, gas geochemistry, forecasting, VEI, and selected case studies.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/physical_geology/volcanology_deep/volcanology_physical.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Physical Volcanology — Magma Systems, Eruption Dynamics, and Volcanic Hazards

@@ -1,3 +1,10 @@
+---
+title: "17 — Insurance and Hedging Instruments in Risk Management"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/10_RISK_MANAGEMENT/17_Insurance_Hedging_Instruments.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 17 — Insurance and Hedging Instruments in Risk Management
 
 ## 17.1 Insurance as a Risk Transfer Mechanism

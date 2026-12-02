@@ -14,6 +14,10 @@ abstract: "Numerical analysis essentials: floating-point arithmetic, error analy
 keywords: [numerical analysis, floating point, error analysis, root finding, interpolation, numerical integration, linear systems]
 sources: [Burden & Faires "Numerical Analysis", Higham "Accuracy and Stability of Numerical Algorithms", Golub & Van Loan "Matrix Computations"]
 related: [mf-real-analysis, mf-linear-algebra, mf-optimization-convex]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/04_MATHEMATICAL_FOUNDATIONS/07_numerical_analysis.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Numerical Analysis: Computation with Approximation

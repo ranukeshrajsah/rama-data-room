@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p28-30
 keywords: [computational statistics, machine learning, data science, information retrieval, distributed computing, scientific computing, social simulation, cybersecurity, unified synthesis, randomness, evidence, causation]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/29_INTERDISCIPLINARY_SYNTHESIS/CH116_STATISTICS_COMPUTATION_UNIFIED_SYNTHESIS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistics and Computation — Computer Science, AI, Machine Learning, Data Science, and Scientific Computing; Unified Conceptual Synthesis
 

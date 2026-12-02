@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, skeletal, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/04_deuterostomes/hemichordata.md
 ---
 
 Hemichordates (acorn worms and pterobranchs) are marine deuterostomes that share features with both echinoderms and chordates, including pharyngeal slits (gill-like openings) and a dorsal nerve cord in some species. They are among the closest living relatives of chordates and provide crucial evidence for understanding the evolution of the chordate body plan.

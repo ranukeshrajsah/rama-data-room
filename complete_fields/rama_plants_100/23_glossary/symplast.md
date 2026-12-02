@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/symplast.md
 ---
 
 The **symplast** is the continuous cytoplasmic network of plant cells connected by plasmodesmata — the living protoplasts of adjacent cells that share cytoplasm through plasmodesmatal connections. It is one of the two major transport pathways in plants (the other being the apoplast).

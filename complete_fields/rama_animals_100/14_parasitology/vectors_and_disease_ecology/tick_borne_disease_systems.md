@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/vectors_and_disease_ecology/tick_borne_disease_systems.md
 ---
 
 Ticks are blood-feeding arachnids that transmit a wide range of pathogens—bacteria, viruses, protozoa, and rickettsiae—to vertebrate hosts. Tick-borne diseases are among the most important vector-borne diseases in temperate regions, affecting humans, domestic animals, and wildlife. This document covers the ecology, transmission, and control of tick-borne disease systems.

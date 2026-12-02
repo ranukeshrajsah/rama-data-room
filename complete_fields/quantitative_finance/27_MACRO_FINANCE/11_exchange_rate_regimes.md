@@ -1,3 +1,11 @@
+---
+title: "11 — Exchange Rate Regimes, FX Markets, and International Monetary Transmission"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/27_MACRO_FINANCE/11_exchange_rate_regimes.md
+document_type: document
+last_reviewed: 2026-11-30
+post_2008_cip_violations: "the **cross-currency basis** — the difference between CIP-implied and actual forward rates — widened dramatically. For USD/EUR, the basis reached ~50 bp in 2008 and ~30 bp in 2020. Causes:"
+---
 # 11 — Exchange Rate Regimes, FX Markets, and International Monetary Transmission
 
 ## 11.1 Exchange Rate Regimes: A Taxonomy

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/regional_floras/field_guide_and_handbook_design.md
 ---
 
 **Field guide and handbook design** refers to the principles and practices used to produce botanical identification guides, floras, and handbooks for specific regions. Where *how_to_use_regional_floras.md* teaches readers how to use existing floras, and *checklist_and_annotated_flora_types.md* and *flora_concepts_and_delimitation.md* define what a flora is, this document covers the *creation* of field guides and handbooks — from taxonomic compilation to illustration, layout, and publication — see *flora_standards_and_nomenclature.md* for the nomenclatural rules that underpin all such works.

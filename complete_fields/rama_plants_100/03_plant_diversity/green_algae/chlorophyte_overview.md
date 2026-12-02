@@ -1,15 +1,16 @@
 ---
-title: Chlorophyta — Green Algae: Overview and Paraphyly
+title: "Chlorophyta — Green Algae: Overview and Paraphyly"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/chlorophyte_overview.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 03_plant_diversity
 subdomain: green_algae
 topic: chlorophyte_overview
-document_type: profile
 biological_scale: organismal
 geographic_scope: global
 evidence_type: review
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

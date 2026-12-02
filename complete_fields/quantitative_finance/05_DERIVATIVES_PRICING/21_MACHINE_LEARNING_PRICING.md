@@ -1,3 +1,10 @@
+---
+title: "Machine-Learning Pricing: Deep Hedging, Neural SDEs, and AI for Derivatives"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/05_DERIVATIVES_PRICING/21_MACHINE_LEARNING_PRICING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Machine-Learning Pricing: Deep Hedging, Neural SDEs, and AI for Derivatives
 
 ## 21.1 The ML Pricing Landscape

@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-syntax-semantics, comp-lexical-analysis, comp-intermediate-representations]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/01_compiler_architecture_front_middle_back_ends.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Compiler Architecture: Front Ends, Middle Ends, Back Ends, and the Compilation Pipeline

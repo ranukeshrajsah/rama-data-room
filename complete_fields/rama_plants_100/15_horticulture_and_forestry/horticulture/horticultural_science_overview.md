@@ -10,6 +10,7 @@ geographic_scope: global — all production systems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/horticulture/horticultural_science_overview.md
 ---
 
 **Horticulture** is the science and art of cultivating garden plants — vegetables, fruits, ornamentals, and plants grown under controlled conditions — in intensively managed systems distinguished from agronomy by the relatively small scale, high value, and diversity of the crops. Horticultural science integrates plant physiology, genetics, pathology, and engineering to manage production systems ranging from open-field vegetable plots to glasshouse floriculture and indoor controlled-environment agriculture (CEA).

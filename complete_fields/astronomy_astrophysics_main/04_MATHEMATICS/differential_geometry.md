@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [differential geometry, Riemannian geometry, manifolds, metrics, curvature, geodesics, Einstein, general relativity, cosmology]
 evidence_labels: [THEORETICALLY DERIVED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/differential_geometry.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Differential Geometry in Astronomy

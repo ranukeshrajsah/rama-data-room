@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-122
 keywords: [interpersonal-processes, social-support, relationships, social-connection, loneliness, social-interaction]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/33_RELATIONSHIPS_FAMILY/CH122_INTERPERSONAL_PROCESSES_SOCIAL_SUPPORT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Interpersonal Processes and Social Support

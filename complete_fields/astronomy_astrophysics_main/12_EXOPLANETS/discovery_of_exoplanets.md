@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: subagent-exoplanets
 keywords: [exoplanets, detection methods, history of exoplanet science, 51 Pegasi b, Kepler mission, TESS, radial velocity, transits, microlensing]
 evidence_labels: [DIRECTLY OBSERVED, OBSERVATIONALLY INFERRED, MULTI-OBSERVATION SUPPORTED, STRONGLY SUPPORTED INCOMPLETE, PRELIMINARY]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/12_EXOPLANETS/discovery_of_exoplanets.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Discovery of Exoplanets

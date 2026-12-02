@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [db-07-transactions, db-09-recovery, ds-05-consensus, ds-07-distributed-transactions]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/11_distributed_transactions.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Distributed Transactions

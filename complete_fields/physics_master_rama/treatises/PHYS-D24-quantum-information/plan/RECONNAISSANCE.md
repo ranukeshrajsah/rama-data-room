@@ -1,3 +1,14 @@
+---
+title: "PHYS-D24 QUANTUM INFORMATION PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D24-RECON
+version: "1.1 — 2026-11-24 (supersedes v1.0 hardware-only framing; scope expanded to full QIP physics)"
+target_treatise_length: "85,000 words (documented deviation above blueprint-standard 75k; see TOC allocation justification)"
+department: "V — Quantum and Fundamental Physics | **Domain number:** 24 | **Blueprint order:** #24"
+---
 # PHYS-D24 QUANTUM INFORMATION PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D24-RECON

@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/working_animals/working_animals.md
 ---
 
 Working animals are animals used for labour, transportation, detection, and other tasks. They have been essential to human civilization for thousands of years and remain important in many parts of the world. This document covers the history, types, and welfare of working animals.

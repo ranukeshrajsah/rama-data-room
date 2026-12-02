@@ -1,3 +1,10 @@
+---
+title: "20.02 — Job Schedulers and Workflow Orchestration: SLURM, Airflow, Prefect"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/20_RESEARCH_INFRASTRUCTURE/02_job_schedulers.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 20.02 — Job Schedulers and Workflow Orchestration: SLURM, Airflow, Prefect
 
 ## 1. The Need for Workflow Orchestration in Quant Research

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D41 EXPERIMENTAL PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D41-experimental-physics/plan/BIBLIOGRAPHY.md
+document_type: treatise
+last_reviewed: 2026-11-30
+research_cutoff: "2026-11-24. All entries are real, verified works. Tier 1 = primary sources; Tier 2 = authoritative textbooks/monographs; Tier 3 = standards, databases, reviews, institutional reports; Tier 4 = historical scholarship."
+---
 # PHYS-D41 EXPERIMENTAL PHYSICS — ANNOTATED BIBLIOGRAPHY (STAGE 3)
 
 **Research cutoff:** 2026-11-24. All entries are real, verified works. Tier 1 = primary sources; Tier 2 = authoritative textbooks/monographs; Tier 3 = standards, databases, reviews, institutional reports; Tier 4 = historical scholarship.

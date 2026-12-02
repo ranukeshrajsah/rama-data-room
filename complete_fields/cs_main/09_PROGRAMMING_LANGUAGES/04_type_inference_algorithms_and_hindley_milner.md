@@ -18,6 +18,10 @@ sources:
 evidence_class: mathematically_proven
 related: [pl-type-systems, comp-type-checking, comp-semantic-analysis]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/04_type_inference_algorithms_and_hindley_milner.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Type Inference: Algorithms, Limits, and Practical Systems

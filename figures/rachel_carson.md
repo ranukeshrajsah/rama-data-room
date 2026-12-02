@@ -1,3 +1,10 @@
+---
+title: Rachel carson
+corpus_id: figures
+corpus_path: figures/rachel_carson.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         RACHEL CARSON
               A Comprehensive Scientific Biography

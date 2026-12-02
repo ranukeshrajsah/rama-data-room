@@ -1,3 +1,10 @@
+---
+title: "Frederick II, Holy Roman Emperor"
+corpus_id: figures
+corpus_path: figures/frederick_ii_hre.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Frederick II, Holy Roman Emperor
 
 Frederick II (1194–1250), known as "Stupor Mundi" (Wonder of the World), was Holy Roman Emperor from 1220 until his death. He was one of the most remarkable rulers of the medieval period, ruling over an empire that stretched from Germany to Sicily and exercising authority over lands in Italy, Burgundy, and the Holy Land. He was simultaneously emperor, king of Sicily, and king of Jerusalem.

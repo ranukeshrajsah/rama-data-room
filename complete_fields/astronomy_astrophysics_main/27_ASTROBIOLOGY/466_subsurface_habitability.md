@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [subsurface habitability, deep biosphere, hydrothermal systems, Mars subsurface, icy moon oceans, extremophiles, geothermal energy]
 evidence_labels: [THEORETICALLY DERIVED, OBSERVATIONALLY INFERRED, PRELIMINARY, DIRECTLY OBSERVED, MULTI-OBSERVATION SUPPORTED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/466_subsurface_habitability.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Subsurface Habitability

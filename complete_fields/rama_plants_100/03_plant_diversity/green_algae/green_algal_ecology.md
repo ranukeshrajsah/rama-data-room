@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/03_plant_diversity/green_algae/green_algal_ecology.md
 ---
 
 **Green algal ecology** encompasses the distribution, abundance, community structure, and ecosystem roles of green algae across freshwater, marine, and terrestrial habitats. Green algae are globally distributed primary producers, forming the base of aquatic food webs, contributing significantly to carbon cycling, and serving as symbionts in lichens and corals. Their ecological roles range from beneficial (primary production, habitat formation) to harmful (harmful algal blooms, invasive species). This document describes the ecological roles, habitats, and ecosystem services of green algae; see `chlorophyte_overview.md`, `chlorophycean_algae.md`, `ulvophycean_algae.md`, `trebouxiophycean_algae.md`, `prasinophytes.md`, and `colonial_and_multicellular_green_algae.md`.

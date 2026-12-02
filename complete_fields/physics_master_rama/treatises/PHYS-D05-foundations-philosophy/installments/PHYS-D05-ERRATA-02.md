@@ -1,3 +1,11 @@
+---
+title: "PHYS-D05 — ERRATA 02: Second-audit-pass corrections and dated supplements"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/installments/PHYS-D05-ERRATA-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Basis:** `audit/PHYS-D05_AUDIT.md` second-pass errata items E-1, E-2, E-3, E-4 (duplication half), E-5, and the metadata half of E-6 · **Authority:** per `standards/STANDARDS_ADDENDUM.md` §S4 these are dated correction notes and supplements, **not** silent edits to audited prose; they are authoritative for the passages they amend until a revision pass inserts them into the installments. This file deliberately covers only findings **new to the second audit pass**; the first-pass fi"
+---
 # PHYS-D05 — ERRATA 02: Second-audit-pass corrections and dated supplements
 
 **Date:** 2026-11-24 · **Basis:** `audit/PHYS-D05_AUDIT.md` second-pass errata items E-1, E-2, E-3, E-4 (duplication half), E-5, and the metadata half of E-6 · **Authority:** per `standards/STANDARDS_ADDENDUM.md` §S4 these are dated correction notes and supplements, **not** silent edits to audited prose; they are authoritative for the passages they amend until a revision pass inserts them into the installments. This file deliberately covers only findings **new to the second audit pass**; the first-pass findings F-1–F-10 and their dispositions live in `installments/PHYS-D05-ERRATA-01.md` (parallel agent) and are not duplicated here.

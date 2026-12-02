@@ -1,4 +1,4 @@
-\---
+---
 id: "15-08"
 title: "Power and Thermal Design: Managing Energy and Heat in Modern Systems"
 domain: "Hardware Design"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-14", "15-06"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/08_power_thermal_design.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Power and Thermal Design
 

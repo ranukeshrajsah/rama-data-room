@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Thomashow 1999; Guy 1990; Larcher 2003; Levitt 1980
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/alpine_plants/freeze_tolerance_in_plants.md
 ---
 
 **Freeze tolerance** is the ability of plants to survive the freezing of their tissues — ice formation within cells and extracellular spaces — without lethal damage. It is a critical adaptation in temperate, boreal, and alpine environments where subzero temperatures are routine. Most temperate woody plants are freeze-tolerant to some degree; many herbaceous alpine plants can survive temperatures well below −20 °C.

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/speciation_and_diversification/angiosperm_origins.md
 ---
 
 **Angiosperms** — flowering plants — are the most diverse and ecologically dominant group of land plants, comprising ~300,000–400,000 species. Their origin in the Early Cretaceous (~145 Ma) was one of the most important events in plant evolution, enabling rapid diversification and dominance of terrestrial ecosystems. This document summarizes the evolutionary history of angiosperms and the ongoing debate about their origins.

@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-02.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "6,835 (this installment, wc -w; cumulative ~11,077)"
+completion_status: "IN PROGRESS — Installment 2 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01 (Newtonian mechanics, kinematics, basic variational intuition); PHYS-D03 tools cited as needed (variational calculus, differential geometry, Lie theory)"
+primary_subjects: "Lagrangian/Hamiltonian mechanics, variational principles, canonical transformations, Hamilton–Jacobi theory, action–angle variables, integrable and constrained systems"
+related_domains: "PHYS-D01 (Classical Mechanics), PHYS-D03 (Mathematical Physics), PHYS-D04, PHYS-D05, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D42, PHYS-D49, PHYS-D31, PHYS-D35"
+mathematical_requirements: "Multivariable calculus, ODEs, variational calculus, PDEs (Hamilton–Jacobi), differential geometry at bundle level, symplectic geometry (introductory)"
+experimental_requirements: "None assumed; evidence is internal consistency + correspondence with PHYS-D01 and quantum/classical limits (Part 8 of the treatise)"
+primary_sources: "Noether \"Invariante Variationsprobleme\" (1918); Dirac \"Generalized Hamiltonian Dynamics\" (1950); Poincaré Les méthodes nouvelles (1892–99); Kolmogorov (1954); Arnold (1963); Moser (1962)"
+secondary_sources: "Abraham & Marsden (1978); Marsden & Ratiu (1999); Arnold Mathematical Methods (1989); Cary & Brizard Phys. Rep. (1990); Brizard & Leonard (1990); Cushman & Bates (1997)"
+known_limitations: "Installments 3–10 pending; Parts 3–15 incomplete; Part 3 here covers §§3.1–3.5 only (continuation in Installment 3)"
+next_installment: "PHYS-D02-Inst-03.md (Part 3 continued — constrained dynamics, geometric concepts, terminology table, misconceptions)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

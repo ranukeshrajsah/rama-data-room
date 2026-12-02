@@ -13,6 +13,10 @@ status: DRAFT COMPLETE
 keywords: [Amdahl law, parallel speedup, serial fraction, scalability]
 sources: [Amdahl 1967, Hennessy-Patterson "Computer Architecture"]
 related: [eq-big-o-definition, eq-master-theorem]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/49_EQUATIONS_AND_THEOREMS/cs_amdahls_law.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Amdahl's Law

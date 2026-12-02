@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/nonbilaterian_animals/porifera.md
 ---
 
 Sponges (phylum Porifera) are the simplest and most ancient of all animals, appearing in the fossil record over 500 million years ago and possibly as early as 800 million years ago or more. They lack true tissues, organs, and a nervous system, yet they are unquestionably animals: multicellular, heterotrophic eukaryotes that develop through a characteristic larval stage. Sponges are crucial for understanding the earliest stages of animal evolution and remain ecologically important as filter feeders in marine and freshwater ecosystems.

@@ -1,3 +1,10 @@
+---
+title: Copernicus
+corpus_id: figures
+corpus_path: figures/copernicus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                 NICOLAUS COPERNICUS, 1473–1543 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND

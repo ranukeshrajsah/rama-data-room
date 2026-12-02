@@ -1,3 +1,10 @@
+---
+title: "18 — Convertible Arbitrage and Capital Structure Arbitrage"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/30_INTEGRATED_APPLICATIONS/18_convertible_arbitrage.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 18 — Convertible Arbitrage and Capital Structure Arbitrage
 
 ## 18.1 Convertible Arbitrage

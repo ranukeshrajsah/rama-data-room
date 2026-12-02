@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-110
 keywords: [neuropsychological-assessment, rehabilitation, brain-injury, dementia, cognitive-testing]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/29_COGNITIVE_NEUROSCIENCE/CH110_NEUROPSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Neuropsychological Assessment and Rehabilitation

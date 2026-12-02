@@ -1,3 +1,10 @@
+---
+title: "16. XVA in Practice: Worked Examples, Desk Case Studies, and Common Pitfalls"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/16_xva_practice_worked_examples.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16. XVA in Practice: Worked Examples, Desk Case Studies, and Common Pitfalls
 
 ## 16.1 Introduction

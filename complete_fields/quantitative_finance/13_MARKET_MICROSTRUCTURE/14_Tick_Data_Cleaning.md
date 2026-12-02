@@ -1,3 +1,10 @@
+---
+title: "14. Tick Data, LOB Reconstruction, and Data Cleaning"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/14_Tick_Data_Cleaning.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 14. Tick Data, LOB Reconstruction, and Data Cleaning
 
 ## 14.1 The Tick-Data Problem

@@ -5,6 +5,10 @@ date: 2026-11-25
 status: first_pass
 country: saudi_arabia
 region: Middle East / Arabian Peninsula
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/18_REGIONAL_EARTH_SCIENCE/country_profiles/saudi_arabia.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Saudi Arabia — Regional Earth Science Profile

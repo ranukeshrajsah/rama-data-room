@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-microbe
 keywords: [microbial evolution, bacteria, archaea, experimental evolution, horizontal gene transfer, pangenome, biofilms, extremophiles]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/15_EVOLUTION_OF_MICROORGANISMS_VIRUSES_AND_PARASITES/63_microbial_evolution.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Evolution of Microorganisms

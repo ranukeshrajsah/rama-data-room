@@ -18,6 +18,10 @@ sources:
 evidence_class: widely_accepted_practice
 related: [pl-paradigms-functional, pl-type-systems, pl-memory-models]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/09_PROGRAMMING_LANGUAGES/06_paradigms_imperative_and_object_oriented.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Imperative and Object-Oriented Paradigms: State, Classes, and Inheritance

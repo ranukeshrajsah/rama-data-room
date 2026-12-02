@@ -1,3 +1,14 @@
+---
+title: "PHYS-D27 SOLID STATE PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D27-solid-state/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D27-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "75,000 words (Blueprint §13 standard band; ~9–10 installments)"
+research_cutoff: 2026-11-24
+---
 # PHYS-D27 SOLID STATE PHYSICS — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D27-RECON

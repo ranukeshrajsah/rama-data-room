@@ -1,3 +1,11 @@
+---
+title: "PHYS-D03 MATHEMATICAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "80,000 words | **Installments planned:** 30 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D03 MATHEMATICAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 80,000 words | **Installments planned:** 30 | **Research cutoff:** 2026-11-24

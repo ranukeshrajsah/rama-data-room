@@ -1,3 +1,12 @@
+---
+title: "16 — FFT and Fast Algorithms"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/16_FFT_FAST_ALGORITHMS.md
+document_type: document
+last_reviewed: 2026-11-30
+mixed_radix_fft: "for composite $N = p_1^{a_1} p_2^{a_2} \\cdots$, use Cooley–Tukey with different radices — efficient for non-power-of-2 sizes."
+bluestein_s_algorithm: "computes DFT of any length $N$ via convolution — useful for prime $N$."
+---
 # 16 — FFT and Fast Algorithms
 
 ## 16.1 The Fast Fourier Transform

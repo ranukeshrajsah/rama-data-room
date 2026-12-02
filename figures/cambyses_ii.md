@@ -1,3 +1,10 @@
+---
+title: Cambyses II
+corpus_id: figures
+corpus_path: figures/cambyses_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Cambyses II
 
 ## Rise and Accession

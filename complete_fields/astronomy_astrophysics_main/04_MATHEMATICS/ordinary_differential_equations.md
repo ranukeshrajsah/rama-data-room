@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [ODEs, differential equations, orbital mechanics, Kepler equation, stellar structure, two-body problem, perturbation theory, numerical integration]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/ordinary_differential_equations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Ordinary Differential Equations in Astronomy

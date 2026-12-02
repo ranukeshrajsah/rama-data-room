@@ -1,3 +1,12 @@
+---
+title: "Equations and Models Registry — Master Catalog"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/32_EQUATIONS_MODELS_REGISTRY/00_MASTER_REGISTRY.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (first pass complete)"
+scope: "Every major quantitative finance equation and model, cataloged with formula, assumptions, when-to-use guidance, limitations, and canonical reference."
+---
 # Equations and Models Registry — Master Catalog
 
 **Status:** Deep (first pass complete)

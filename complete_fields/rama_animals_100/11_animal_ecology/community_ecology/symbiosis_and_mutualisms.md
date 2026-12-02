@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Herre et al. 1999; Douglas 2010; Moran 2006; Zilber-Rosenberg & Rosenberg 2008
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/community_ecology/symbiosis_and_mutualisms.md
+document_type: document
 ---
 
 Symbiosis — close, long-term interaction between two species — is a fundamental feature of animal biology. From gut microbes to coral–algae partnerships to cleaner fish relationships, symbioses shape animal physiology, behaviour, and evolution. This document covers the spectrum of symbiotic interactions — mutualism, commensalism, parasitism — and their ecological and evolutionary significance.

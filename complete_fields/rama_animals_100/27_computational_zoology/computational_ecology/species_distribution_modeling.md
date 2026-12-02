@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/27_computational_zoology/computational_ecology/species_distribution_modeling.md
 ---
 
 # Species Distribution Modeling and Habitat Suitability

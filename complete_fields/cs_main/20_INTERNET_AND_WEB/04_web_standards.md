@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["W3C Process Document", "WHATWG HTML Living Standard", "RFC 9110 HTTP Semantics", "ECMA-262 ECMAScript Language Specification", "Berners-Lee, 'Weaving the Web', 1999"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/04_web_standards.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Web Standards

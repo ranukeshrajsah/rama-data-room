@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/nomenclature/valid_publication_and_legitimacy.md
 ---
 
 A botanical name is **validly published** (*effective publication* under older Codes) when it appears in a publication that meets the formal requirements of the *International Code of Nomenclature* (ICN) for algae, fungi, and plants: it must be published in a work distributed to the public, contain a description or diagnosis (for most taxa), be in Latin (or Latinized form), and satisfy requirements on type designation and priority. A name can be validly published but nonetheless **illegitimate** (*nomen illegitimum*) — for example a later homonym or a tautonym — in which case it must be replaced. This document defines validity, legitimacy, effective publication, priority, and the paths by which names are conserved or rejected; see `binomial_nomenclature.md`, `homonyms.md`, and `nomenclatural_change_management.md`.

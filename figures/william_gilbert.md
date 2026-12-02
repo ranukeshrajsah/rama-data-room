@@ -1,3 +1,10 @@
+---
+title: William Gilbert
+corpus_id: figures
+corpus_path: figures/william_gilbert.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # William Gilbert
 
 ## Early Life and Education

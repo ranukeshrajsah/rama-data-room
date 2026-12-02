@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Norberg 1990; Pennycuick 2008; Alexander 2003; Dial 2003; Dudley 2000
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/habitat_adaptations/aerial_flight_adaptations.md
+document_type: document
 ---
 
 Flight — powered aerial locomotion — is one of the most remarkable animal innovations, having evolved independently in insects, pterosaurs, birds, and bats. It requires overcoming gravity, generating lift and thrust, and coordinating complex aerodynamic surfaces. This document covers the morphological, physiological, and behavioural adaptations for flight, including migration.

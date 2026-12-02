@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-177
 keywords: [behavioral-neuroscience, biological-psychology, neural-systems, brain-behavior, neuropharmacology, psychophysiology]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/03_HISTORY_AND_SCHOOLS/CH177_BEHAVIORAL_NEUROSCIENCE_BIOLOGICAL.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Behavioral Neuroscience and Biological Psychology

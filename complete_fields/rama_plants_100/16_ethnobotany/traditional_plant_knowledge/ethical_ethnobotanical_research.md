@@ -12,6 +12,7 @@ authority_note: ethics review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/16_ethnobotany/traditional_plant_knowledge/ethical_ethnobotanical_research.md
 ---
 
 Ethnobotanical research involves human subjects — often members of indigenous or local communities — and their knowledge. Ethical research requires more than institutional review board approval; it requires recognizing that traditional knowledge is a form of **cultural property** with its own protocols for access, use, and transmission. This document outlines the ethical frameworks governing ethnobotanical research.

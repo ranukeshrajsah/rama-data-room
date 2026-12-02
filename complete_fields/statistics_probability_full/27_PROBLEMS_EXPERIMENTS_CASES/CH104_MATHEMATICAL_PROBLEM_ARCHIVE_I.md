@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p27
 keywords: [worked problems, elementary probability, combinatorics, probability distributions, conditional probability, Bayes theorem, expectation, variance, problem archive]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/27_PROBLEMS_EXPERIMENTS_CASES/CH104_MATHEMATICAL_PROBLEM_ARCHIVE_I.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Worked Mathematical Problems Archive I — Elementary Probability, Combinatorics, Distributions, Conditional Probability, Expectation and Variance
 

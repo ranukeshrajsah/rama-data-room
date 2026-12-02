@@ -1,3 +1,10 @@
+---
+title: Karl landsteiner
+corpus_id: figures
+corpus_path: figures/karl_landsteiner.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             KARL LANDSTEINER, 1868–1943 CE
      A TREATISE ON THE LIFE, MEDICAL WORK, AND ENDURING

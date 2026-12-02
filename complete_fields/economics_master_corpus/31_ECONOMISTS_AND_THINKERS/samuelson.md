@@ -5,6 +5,11 @@ school: Neoclassical synthesis
 country: United States
 status: DRAFT COMPLETE
 agent: archive-expansion
+title: "Paul Samuelson (1915–2009)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/samuelson.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Paul Samuelson (1915–2009)

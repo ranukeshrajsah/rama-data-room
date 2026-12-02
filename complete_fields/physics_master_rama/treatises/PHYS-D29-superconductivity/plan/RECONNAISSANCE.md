@@ -1,3 +1,14 @@
+---
+title: "PHYS-D29 SUPERCONDUCTIVITY & SUPERFLUIDITY — STAGE 1 DOMAIN RECONNAISSANCE"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D29-superconductivity/plan/RECONNAISSANCE.md
+document_type: treatise
+last_reviewed: 2026-11-30
+document_id: PHYS-D29-RECON
+version: "1.0 — 2026-11-24"
+target_treatise_length: "80,000 words (midpoint of the authorized 75,000–85,000 band; within Blueprint §13 standard-75k band with documented justification)"
+research_cutoff: 2026-11-24
+---
 # PHYS-D29 SUPERCONDUCTIVITY & SUPERFLUIDITY — STAGE 1 DOMAIN RECONNAISSANCE
 
 **DOCUMENT ID:** PHYS-D29-RECON

@@ -13,6 +13,10 @@ sources: [Cormen et al., Introduction to Algorithms ch. 4; Akra & Bazzi 1998]
 evidence_class: mathematically_proven
 related: [alg.asymptotic_analysis, alg.divide_and_conquer]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/05_ALGORITHMS/07_master_theorem_and_recurrences.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # The Master Theorem and Recurrence Solving

@@ -10,6 +10,7 @@ geographic_scope: global — seed plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/seeds/embryo_structure.md
 ---
 
 The **embryo** is the young sporophyte that develops from the zygote after fertilization. It is the precursor to the adult plant and contains all the developmental information needed for germination and seedling establishment.

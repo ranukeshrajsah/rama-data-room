@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [genome sequencing, Sanger, Illumina, PacBio, Oxford Nanopore, metagenomics, assembly, annotation, gene calling, pangenome, core genome, accessory genome, comparative genomics, phylogenomics, ANI, digital DNA-DNA hybridization]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/11_MICROBIAL_GENETICS_GENOMICS/CH057_MICROBIAL_GENOMICS_I.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Genomics I — Sequencing Technologies, Assembly, Annotation, Pangenomes, and Comparative Genomics

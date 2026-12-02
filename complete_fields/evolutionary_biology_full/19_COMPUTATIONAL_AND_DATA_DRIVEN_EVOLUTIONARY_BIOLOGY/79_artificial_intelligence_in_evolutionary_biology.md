@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-compphil
 keywords: [machine learning, deep learning, sequence analysis, protein structure, phylogenetics, ancestral reconstruction, generative models, evolutionary forecasting, AI limitations]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/19_COMPUTATIONAL_AND_DATA_DRIVEN_EVOLUTIONARY_BIOLOGY/79_artificial_intelligence_in_evolutionary_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Artificial Intelligence in Evolutionary Biology

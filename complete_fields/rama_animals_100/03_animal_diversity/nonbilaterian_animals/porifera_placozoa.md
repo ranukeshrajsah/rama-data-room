@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/nonbilaterian_animals/porifera_placozoa.md
 ---
 
 Poriferans (phylum Porifera) — commonly called sponges — are the simplest multicellular animals, with over 10,000 described species found in virtually every aquatic habitat on Earth. Placozoans (phylum Placozoa) are even simpler animals — tiny, flat, multicellular organisms with only a few cell types — that were discovered relatively recently and are found in marine environments worldwide. Both are non-bilaterian animals — animals without bilateral symmetry — and they are among the earliest-diverging animal groups, crucial for understanding the origin of animals. This document profiles poriferan and placozoan diversity, anatomy, ecology, and evolutionary significance.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div01-03
 keywords: [discrete mathematics, graph theory, logic, computability, algorithms, complexity theory, P vs NP, approximation, randomized algorithms]
 evidence_labels: [ESTABLISHED, CONTESTED, HYPOTHESIS]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/02_MATHEMATICAL_COMPUTATIONAL_FOUNDATIONS/CH010_DISCRETE_MATH_LOGIC_ALGORITHMS_COMPLEXITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Discrete Mathematics, Logic, Algorithms, and Computational Complexity

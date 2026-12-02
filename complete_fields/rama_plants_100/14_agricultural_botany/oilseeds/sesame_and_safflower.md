@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/oilseeds/sesame_and_safflower.md
 ---
 
 This document covers **sesame** (*Sesamum indicum* L.) and **safflower** (*Carthamus tinctorius* L.), two minor but important oilseeds with distinct characteristics and uses.

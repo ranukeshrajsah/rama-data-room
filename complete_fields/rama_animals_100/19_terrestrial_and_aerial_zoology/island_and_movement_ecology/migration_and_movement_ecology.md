@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/migration_and_movement_ecology.md
 ---
 
 Movement is a fundamental aspect of animal life. All animals move—to find food, mates, shelter, or to escape adverse conditions—but some species undertake spectacular long-distance migrations that span thousands of kilometres and multiple ecosystems. Migration is one of the most energetically demanding and evolutionarily significant behaviours in the animal kingdom, and understanding it requires integrating physiology, sensory biology, ecology, and evolution. This document describes the types and patterns of animal migration, the mechanisms that guide migratory animals, the ecological significance of migration, and the conservation challenges faced by migratory species.

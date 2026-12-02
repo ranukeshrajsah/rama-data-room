@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/voucher_specimen.md
 ---
 
 A **voucher specimen** is a preserved plant specimen collected from the same population or individual that was used for a study — it documents the identity of the material used and allows verification of results. Voucher specimens are deposited in herbaria.

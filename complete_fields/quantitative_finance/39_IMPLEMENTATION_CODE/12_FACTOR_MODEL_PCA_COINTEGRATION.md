@@ -1,3 +1,11 @@
+---
+title: "Factor Models, Cointegration, and PCA Estimation"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/39_IMPLEMENTATION_CODE/12_FACTOR_MODEL_PCA_COINTEGRATION.md
+document_type: document
+last_reviewed: 2026-11-30
+division: "39_IMPLEMENTATION_CODE · **Difficulty:** intermediate–advanced · **Prerequisites:** `numpy`, `pandas`, `statsmodels`, `sklearn`"
+---
 # Factor Models, Cointegration, and PCA Estimation
 
 **Division:** 39_IMPLEMENTATION_CODE · **Difficulty:** intermediate–advanced · **Prerequisites:** `numpy`, `pandas`, `statsmodels`, `sklearn`

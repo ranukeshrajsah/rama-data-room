@@ -1,3 +1,10 @@
+---
+title: "Behavioral Finance: Prospect Theory, Overconfidence, and Sentiment"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/04_FINANCIAL_ECONOMICS/07_BEHAVIORAL_FINANCE.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Behavioral Finance: Prospect Theory, Overconfidence, and Sentiment
 
 ## 1. The Behavioral Challenge to Rational Expectations

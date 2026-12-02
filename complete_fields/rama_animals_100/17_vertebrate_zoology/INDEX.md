@@ -1,3 +1,10 @@
+---
+title: "17 — Vertebrate Zoology"
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 17 — Vertebrate Zoology
 
 This domain covers the subphylum Vertebrata and its closest relatives in the phylum Chordata. It is organized into subdomain folders covering chordate origins and the defining vertebrate innovations (notochord, vertebral column, neural crest, pharyngeal arches), the major vertebrate lineages from jawless fishes to mammals, and comparative anatomy and physiology across vertebrates.

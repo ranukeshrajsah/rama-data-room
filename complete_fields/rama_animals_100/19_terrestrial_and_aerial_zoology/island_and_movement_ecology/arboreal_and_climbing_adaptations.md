@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/arboreal_and_climbing_adaptations.md
 ---
 
 Arboreal life—living in trees—is one of the most widespread and successful adaptations in the animal kingdom. Animals that live in trees have evolved remarkable morphological, physiological, and behavioural adaptations to climb, balance, and move through the complex three-dimensional environment of the forest canopy. Arboreal life provides access to food, shelter, and safety from ground-dwelling predators, and it has shaped the evolution of many animal groups. This document describes the types of arboreal animals, their adaptations, the ecological roles of arboreal life, and the significance of the forest canopy as a habitat.

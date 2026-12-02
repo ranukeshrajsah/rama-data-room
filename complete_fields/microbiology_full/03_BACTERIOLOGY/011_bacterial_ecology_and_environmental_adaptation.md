@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-11
 keywords: [bacterial ecology, soil bacteria, freshwater bacteria, marine bacteria, deep-sea bacteria, atmospheric bacteria, extremophiles, thermophiles, psychrophiles, acidophiles, alkaliphiles, halophiles, barophiles, anaerobes, radiation resistance, microbial communities, nutrient cycling, symbiosis, dispersal]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/03_BACTERIOLOGY/011_bacterial_ecology_and_environmental_adaptation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Bacterial Ecology and Environmental Adaptation

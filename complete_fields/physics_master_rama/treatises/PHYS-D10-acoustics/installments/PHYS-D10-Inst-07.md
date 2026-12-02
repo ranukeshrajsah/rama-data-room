@@ -1,3 +1,21 @@
+---
+title: "PHYSICS DOMAIN 10 — ACOUSTICS AND WAVE MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D10-acoustics/installments/PHYS-D10-Inst-07.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D10
+department: "I — Foundations of Physics"
+domain_number: 10
+domain_title: Acoustics and Wave Mechanics
+version: 1.1
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000 (treatise); 5,500–6,500 (this installment)"
+actual_word_count: "6,266 (this installment, wc -w; cumulative 43,966 incl. Inst-01..07)"
+completion_status: "IN PROGRESS — Installment 7 (Part 7 §§7.1–7.6 complete;"
+---
 # PHYSICS DOMAIN 10 — ACOUSTICS AND WAVE MECHANICS
 
 ```

@@ -1,3 +1,10 @@
+---
+title: 24_STRUCTURED_FINANCE
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/README.md
+document_type: index_stub
+last_reviewed: 2026-11-27
+---
 # 24_STRUCTURED_FINANCE
 
 24_STRUCTURED_FINANCE — part of the Rama platform.

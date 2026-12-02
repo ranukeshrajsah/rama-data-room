@@ -1,3 +1,10 @@
+---
+title: "Diego Velázquez"
+corpus_id: figures
+corpus_path: figures/diego_velazquez.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Diego Velázquez
 
 Diego Rodríguez de Silva y Velázquez (1599–1660) was a Spanish painter, the leading artist of the Spanish Golden Age and court painter to King Philip IV. He is regarded as one of the greatest painters in Western art, celebrated for his technical mastery, psychological depth, and revolutionary approach to portraiture and narrative composition.

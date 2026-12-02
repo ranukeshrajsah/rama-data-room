@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/04_plant_evolution/paleobotany/plant_responses_to_mass_extinctions.md
 ---
 
 **Mass extinctions** are events in which a large fraction of Earth's species go extinct in a geologically short time. Plants have survived five major mass extinctions, but each event has profoundly affected plant evolution. This document summarizes how plants responded to mass extinctions and the evolutionary consequences.

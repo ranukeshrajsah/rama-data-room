@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/marine_sediment_biogeochemistry_and_benthic_nutrient_cycling.md
 ---
 
 Marine sediment biogeochemistry—the study of chemical and biological processes in marine sediments—is fundamental to understanding how nutrients, carbon, and other elements cycle through marine ecosystems. Marine sediments are the largest reservoir of organic carbon on Earth, and they play critical roles in nutrient cycling, carbon sequestration, and ecosystem function. This document describes marine sediment biogeochemistry, the organisms involved, and its importance.

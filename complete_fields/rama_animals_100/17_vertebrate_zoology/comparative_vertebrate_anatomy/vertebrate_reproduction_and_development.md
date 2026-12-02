@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_reproduction_and_development.md
 ---
 
 Vertebrate reproduction and development are among the most diverse and complex of any animal group. Vertebrates exhibit a wide range of reproductive strategies, from external fertilization in water to internal fertilization on land, and a wide range of developmental pathways, from direct development to complex metamorphosis. This document reviews the mechanisms, diversity, and evolutionary significance of vertebrate reproduction and development.

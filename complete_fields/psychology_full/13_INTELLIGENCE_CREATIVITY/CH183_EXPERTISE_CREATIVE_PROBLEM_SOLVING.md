@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-183
 keywords: [expertise, deliberate-practice, creative-problem-solving, insight, algorithms-heuristics, expert-performance]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/13_INTELLIGENCE_CREATIVITY/CH183_EXPERTISE_CREATIVE_PROBLEM_SOLVING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Expertise, Deliberate Practice, and Creative Problem Solving

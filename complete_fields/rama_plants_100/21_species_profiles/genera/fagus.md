@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/fagus.md
 ---
 
 *Fagus* L. is the beech genus of the beech family Fagaceae, comprising the dominant canopy trees of cool temperate forests in the Northern Hemisphere and a smaller number of tropical montane species in Asia. Beeches are among the most ecologically and economically important forest trees of temperate Europe, East Asia, and eastern North America.

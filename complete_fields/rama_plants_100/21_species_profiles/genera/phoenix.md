@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/phoenix.md
 ---
 
 *Phoenix* L. is the date palm genus of the palm family Arecaceae, containing the date palm (*P. dactylifera*) — one of the oldest cultivated trees — and about a dozen wild relatives distributed through the Old World tropics and subtropics.

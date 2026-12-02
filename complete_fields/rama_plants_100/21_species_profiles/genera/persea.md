@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/persea.md
 ---
 
 *Persea* Mill. is a genus of flowering plants in the family Lauraceae, comprising roughly 50–100 species of evergreen trees and shrubs native to North America, Central America, and the Caribbean. The genus is best known for *Persea americana* — the avocado — one of the world's most important fruit crops, and *Persea borbonia* — the red bay — a popular ornamental and culinary plant.

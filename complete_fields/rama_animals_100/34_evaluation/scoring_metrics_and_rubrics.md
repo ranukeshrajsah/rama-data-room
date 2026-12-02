@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/34_evaluation/scoring_metrics_and_rubrics.md
 ---
 
 # Evaluation Metrics, Scoring Rubrics, and Quality Assurance

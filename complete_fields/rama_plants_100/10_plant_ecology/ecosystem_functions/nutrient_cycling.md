@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/ecosystem_functions/nutrient_cycling.md
 ---
 
 **Nutrient cycling** is the movement and transformation of essential elements — carbon, nitrogen, phosphorus, potassium, and others — through ecosystems. Plants are central to nutrient cycling: they take up nutrients from soil, incorporate them into biomass, and return them to soil through litter, decomposition, and death. Nutrient cycling sustains ecosystem productivity and is essential for all life (see `primary_productivity.md`, `carbon_sequestration_by_plants.md`, `soil_stabilization_and_water_regulation.md`).

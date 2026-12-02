@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/01_foundations_of_zoology/conceptual_foundations/animal_nutrition_and_feeding.md
 ---
 
 Nutrition — the acquisition and use of nutrients for growth, maintenance, and reproduction — is fundamental to animal biology. Animals are heterotrophs: they must obtain organic matter from other organisms. How animals feed, digest, and assimilate nutrients shapes their ecology, evolution, and interactions with other species. This document provides an overview of animal nutrition, digestive systems, feeding strategies, and feeding ecology.

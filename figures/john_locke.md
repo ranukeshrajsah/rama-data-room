@@ -1,3 +1,10 @@
+---
+title: John locke
+corpus_id: figures
+corpus_path: figures/john_locke.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        JOHN LOCKE
           A Comprehensive Philosophical Biography

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [decision theory, loss function, risk, Bayes risk, minimax, admissibility, complete class, sequential decision, value of information, estimator comparison]
 evidence_labels: [ESTABLISHED, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/07_PARADIGMS_DECISION/CH028_DECISION_THEORY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Decision Theory
 

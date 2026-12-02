@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-140
 keywords: [remote-work, telework, digital-labor, work-from-home, virtual-teams, boundary-management, digital-wellbeing, flexible-work]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/23_ORGANIZATIONAL_OCCUPATIONAL/CH140_REMOTE_WORK_DIGITAL_LABOR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Remote Work, Digital Labor, and the Changing Nature of Work

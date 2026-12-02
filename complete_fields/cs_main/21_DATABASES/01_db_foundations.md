@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [db-02-relational-model, db-11-nosql, db-14-warehousing]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/01_db_foundations.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Foundations of Database Systems

@@ -1,3 +1,10 @@
+---
+title: 14 Human Evolution
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/14_HUMAN_EVOLUTION/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # 14 Human Evolution
 
 Part XIII — Primate origins, hominin evolution, human anatomy/physiology, cognition and behavior, population genetics, cultural evolution.

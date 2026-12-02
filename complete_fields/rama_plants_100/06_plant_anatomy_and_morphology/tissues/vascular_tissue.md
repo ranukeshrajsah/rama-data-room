@@ -10,6 +10,7 @@ geographic_scope: global — all vascular plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/tissues/vascular_tissue.md
 ---
 
 **Vascular tissue** is the conducting system of tracheophytes, consisting of **xylem** (water and mineral transport upward) and **phloem** (translocation of photosynthates and signaling molecules bidirectionally). Together they form a continuous network from roots to leaves and from sources to sinks throughout the plant body. This document covers tissue structure and development; detailed transport physiology is treated in the plant physiology domain.

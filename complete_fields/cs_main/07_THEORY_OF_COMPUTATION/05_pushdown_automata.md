@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Hopcroft, Motwani, and Ullman", "Sipser", "Aho, Sethi, and Ullman"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/05_pushdown_automata.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Pushdown Automata: Stack Memory and Context-Free Recognition

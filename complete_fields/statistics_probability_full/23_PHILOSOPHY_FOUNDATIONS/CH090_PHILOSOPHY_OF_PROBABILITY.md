@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p23
 keywords: [philosophy of probability, probability interpretations, classical probability, frequentist probability, subjective probability, propensity, logical probability, Dutch book, determinism, physical randomness]
 evidence_labels: [ESTABLISHED, CONTESTED, HISTORICAL]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/23_PHILOSOPHY_FOUNDATIONS/CH090_PHILOSOPHY_OF_PROBABILITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Philosophy of Probability — Interpretations, Rationality, and Physical Randomness
 

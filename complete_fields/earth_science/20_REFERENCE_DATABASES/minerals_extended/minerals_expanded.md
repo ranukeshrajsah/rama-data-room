@@ -16,6 +16,9 @@ coverage_note: >
   Properties are compiled from standard references (Deer/Howie/Zussman,
   mindat.org, IMA-CNMNC lists, Dana's System). Values marked ~ are
   approximate; ? denotes uncertain values pending review.
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/20_REFERENCE_DATABASES/minerals_extended/minerals_expanded.md
+last_reviewed: 2026-11-24
 ---
 
 # Expanded Mineral Database

@@ -1,13 +1,14 @@
 ---
-title: Relationship Records — Carnivorous Plants: Darlingtonia and Heliamphora
+title: "Relationship Records — Carnivorous Plants: Darlingtonia and Heliamphora"
 corpus_id: plants
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/carnivorous_darlingtonia_heliamphora.md
+document_type: document
+last_reviewed: 2026-11-30
 domain: 24_knowledge_graph
 subdomain: relationship_records
 topic: carnivorous_darlingtonia_heliamphora
-document_type: dataset
 evidence_type: direct-experimental
 confidence: high
-last_reviewed: 2026-11-30
 sources: see References section
 ---
 

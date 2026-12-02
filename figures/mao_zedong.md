@@ -1,3 +1,10 @@
+---
+title: Mao zedong
+corpus_id: figures
+corpus_path: figures/mao_zedong.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                     MAO ZEDONG, 1893–1976 CE
      A TREATISE ON THE LIFE, REVOLUTION, AND ENDURING

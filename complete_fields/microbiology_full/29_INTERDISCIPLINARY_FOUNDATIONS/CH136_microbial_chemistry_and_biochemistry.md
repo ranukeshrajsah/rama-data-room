@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [microbial chemistry, biochemistry, metabolites, natural products, enzymes, secondary metabolism, bioactive molecules, biosynthesis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/29_INTERDISCIPLINARY_FOUNDATIONS/CH136_microbial_chemistry_and_biochemistry.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Chemistry and Biochemistry

@@ -1,18 +1,22 @@
 ---
+title: "SRAM and DRAM: The Two Faces of Semiconductor Memory"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/16_MEMORY_AND_STORAGE/02_sram_and_dram.md
+document_type: document
+last_reviewed: 2026-11-24
 id: memstor-002
-title: SRAM and DRAM: The Two Faces of Semiconductor Memory
 domain: memory_and_storage
 subdomain: memory_devices
-abstract: A detailed comparison of static and dynamic random-access memory technologies — cell structure, fabrication, timing characteristics, power behavior, scaling limits, and the roles each plays in caches, main memory, and on-chip buffers.
-keywords: [SRAM, DRAM, 6T cell, 1T1C cell, refresh, sense amplifier, DDR, on-die ECC, row buffer, memory controller]
+abstract: "A detailed comparison of static and dynamic random-access memory technologies — cell structure, fabrication, timing characteristics, power behavior, scaling limits, and the roles each plays in caches, main memory, and on-chip buffers."
+keywords: "[SRAM, DRAM, 6T cell, 1T1C cell, refresh, sense amplifier, DDR, on-die ECC, row buffer, memory controller]"
 agent: agent_systems
-created: "2026-11-24"
-updated: "2026-11-24"
-version: "0.1"
-sources: ["Keeth et al., DRAM Circuit Design", "Rabaey, Digital Integrated Circuits", "ITRS/HBM and DDR5 JEDEC specifications"]
+created: 2026-11-24
+updated: 2026-11-24
+version: 0.1
+sources: "[\"Keeth et al., DRAM Circuit Design\", \"Rabaey, Digital Integrated Circuits\", \"ITRS/HBM and DDR5 JEDEC specifications\"]"
 evidence_class: widely_accepted_practice
-related: ["memstor-001", "memstor-003", "memstor-008"]
-status: "DRAFT COMPLETE"
+related: "[\"memstor-001\", \"memstor-003\", \"memstor-008\"]"
+status: DRAFT COMPLETE
 ---
 
 # SRAM and DRAM: The Two Faces of Semiconductor Memory

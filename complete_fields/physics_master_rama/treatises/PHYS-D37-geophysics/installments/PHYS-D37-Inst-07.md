@@ -1,3 +1,28 @@
+---
+title: "PHYSICS DOMAIN 37 — GEOPHYSICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/installments/PHYS-D37-Inst-07.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D37
+department: "VIII — Specialized and Interdisciplinary Physics"
+domain_number: 37
+domain_title: Geophysics
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "85,000 (treatise total; per TOC_AND_ALLOCATION.md)"
+actual_word_count: "~5,400 (this installment; wc -w 2026-11-24)"
+completion_status: "IN PROGRESS — Installment 7; Part 5 Part A complete (Chs. 5.1–5.3; Chs. 5.4–5.5 scheduled Inst-08)"
+academic_level: "Postgraduate / research monograph; prerequisites stated per section"
+primary_subjects: "Fundamental laws and equations of seismology, Earth structure, and geomagnetism"
+related_domains: "PHYS-D08, D09, D10, D11, D14, D16, D17, D35, D36, D39, D42, D44, D48"
+mathematical_requirements: "Elasticity theory, wave equations, spherical harmonics, potential theory, magnetohydrodynamics, travel-time theory, tomography, spherical harmonic gravity field"
+experimental_requirements: "None assumed; measurement systems documented in Part 8"
+secondary_sources: "Jaeger et al. 1979; Richter 1958; Bolt 1982; Karato 2008; Turcotte & Schubert 2014; Davies 1999; Nolet 2008; Langel 1987 (geomagnetic field models via D37-B105)"
+next_installment: "PHYS-D37-Inst-08.md (Part 5 Chs. 5.4–5.5 complete Part 5: gravity/geodesy equations; fluid dynamics equations — plus Part 6 Chs. 6.1–6.2 if space permits)"
+---
 # PHYSICS DOMAIN 37 — GEOPHYSICS
 
 ```

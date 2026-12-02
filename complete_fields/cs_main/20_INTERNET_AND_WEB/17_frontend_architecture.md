@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["React documentation", "Vue documentation", "Angular documentation", "Svelte documentation", "web.dev"]
 evidence_class: widely_accepted_practice
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/17_frontend_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Frontend Architecture

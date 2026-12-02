@@ -13,6 +13,7 @@ confidence: high
 last_reviewed: 2026-11-30
 time_period: Cambrian through Permian, approximately 541–252 million years ago
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/paleozoic/paleozoic_marine_revolutions.md
 ---
 
 Paleozoic marine ecosystems underwent several major revolutions that transformed the structure and function of ocean life. These revolutions involved the evolution of new body plans, feeding strategies, ecological interactions and ecosystem engineering. Understanding them helps explain how modern marine ecosystems evolved and how they may respond to environmental change.

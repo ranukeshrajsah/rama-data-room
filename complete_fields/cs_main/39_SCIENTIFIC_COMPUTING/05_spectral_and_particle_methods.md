@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["sc-001", "sc-004", "sc-006", "sc-008"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/39_SCIENTIFIC_COMPUTING/05_spectral_and_particle_methods.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Spectral Methods and Particle Methods

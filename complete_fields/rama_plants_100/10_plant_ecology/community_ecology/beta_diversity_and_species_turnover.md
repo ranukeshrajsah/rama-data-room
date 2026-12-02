@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/community_ecology/beta_diversity_and_species_turnover.md
 ---
 
 **Beta diversity** is the turnover in species composition between communities, habitats, or along environmental gradients. It complements **alpha diversity** (species richness within a community) and **gamma diversity** (total species richness across a region). Beta diversity is a fundamental measure of how communities differ, revealing the spatial structure of biodiversity and the processes that generate and maintain it (see `community_composition_and_diversity.md`, `species_richness_and_evenness.md`, `community_assembly.md`).

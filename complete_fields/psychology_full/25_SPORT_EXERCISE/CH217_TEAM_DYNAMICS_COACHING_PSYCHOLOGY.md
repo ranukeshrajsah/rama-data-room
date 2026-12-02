@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-217
 keywords: [team-dynamics, coaching-psychology, team-cohesion, leadership, group-processes, coaching-styles, team-building]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/25_SPORT_EXERCISE/CH217_TEAM_DYNAMICS_COACHING_PSYCHOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Team Dynamics and Coaching Psychology

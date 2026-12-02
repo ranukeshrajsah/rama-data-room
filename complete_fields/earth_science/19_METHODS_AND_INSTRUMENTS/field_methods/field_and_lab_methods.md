@@ -4,6 +4,10 @@ authoring_agent: AG-16
 date: 2026-11-24
 kind: treatise
 department: 29 — Earth Science Methods, Instruments & Experimentation
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/19_METHODS_AND_INSTRUMENTS/field_methods/field_and_lab_methods.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Field and Laboratory Methods in Earth Sciences

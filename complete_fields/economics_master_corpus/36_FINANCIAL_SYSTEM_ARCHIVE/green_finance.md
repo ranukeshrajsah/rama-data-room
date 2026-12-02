@@ -1,3 +1,11 @@
+---
+title: "Green Finance & Sustainable Finance"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/36_FINANCIAL_SYSTEM_ARCHIVE/green_finance.md
+document_type: document
+last_reviewed: 2026-11-30
+purpose: "Sector reference for green finance — structure, key instruments, economic drivers, regulation, trends, and data sources."
+---
 # Green Finance & Sustainable Finance
 
 **Purpose:** Sector reference for green finance — structure, key instruments, economic drivers, regulation, trends, and data sources.

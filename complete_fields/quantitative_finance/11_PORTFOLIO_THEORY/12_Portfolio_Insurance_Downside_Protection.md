@@ -1,3 +1,10 @@
+---
+title: "12 — Portfolio Insurance and Downside Protection"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/11_PORTFOLIO_THEORY/12_Portfolio_Insurance_Downside_Protection.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12 — Portfolio Insurance and Downside Protection
 
 ## 12.1 The Need for Portfolio Insurance

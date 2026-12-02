@@ -1,3 +1,11 @@
+---
+title: "PHYS-D44 AMO EXPERIMENTAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D44-amo-experimental/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words (BLUEPRINT §13 standard tier; range 50–100k) | **Installments planned:** 12 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D44 AMO EXPERIMENTAL PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words (BLUEPRINT §13 standard tier; range 50–100k) | **Installments planned:** 12 | **Research cutoff:** 2026-11-24

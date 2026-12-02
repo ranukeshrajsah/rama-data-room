@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Jones & Stall 1998; Potnis et al. 2015
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/tomato_bacterial_spot.md
 ---
 
 **Bacterial spot** of tomato (*Solanum lycopersicum*) is caused by the bacterium *Xanthomonas vesicatoria` (syn. *Xanthomonas campestris` pv. *vesicatoria`) and related species. It is one of the most important bacterial diseases of tomato, causing leaf spots, fruit lesions, and yield loss; it is a major disease in warm, humid regions.

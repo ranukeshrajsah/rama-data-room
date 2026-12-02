@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Marler & Slabbekoorn 2004; Catchpole & Slater 2003; Bolhuis & Gahr 2006; Petkov & Jarvis 2009
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/vocal_learning_and_song_culture.md
+document_type: document
 ---
 
 Vocal learning — the ability to acquire vocalizations through imitation rather than being born with them — is rare in the animal kingdom and one of the most remarkable cognitive abilities. Only a few lineages have evolved it: humans, cetaceans (whales, dolphins), some birds (songbirds, parrots, hummingbirds), and possibly bats and elephants. Vocal learning enables cultural transmission of vocalizations — songs that change over time and vary among populations — making it a model system for studying animal culture and the evolution of language.

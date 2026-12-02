@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/population_ecology/age_structure_and_life_tables.md
 ---
 
 **Age structure** is the distribution of individuals in a plant population across age or size classes. **Life tables** are demographic tools that track survival and fecundity through life stages, providing the data for population projection models. For plants, age structure and life tables are complicated by modular growth, clonal reproduction, variable growth rates, and the difficulty of determining age — but they remain essential tools for understanding population dynamics and predicting population trajectories (see `plant_population_dynamics.md`, `population_viability.md`).

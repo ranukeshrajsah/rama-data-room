@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/reticulate_venation.md
 ---
 
 **Reticulate venation** is a net-like pattern of veins in the leaf blade where veins repeatedly branch and rejoin, forming closed networks called **areolae** (or areoles). It is the dominant venation pattern in eudicots and most "dicot" leaves, though some monocots and gymnosperms also show reticulate patterns.

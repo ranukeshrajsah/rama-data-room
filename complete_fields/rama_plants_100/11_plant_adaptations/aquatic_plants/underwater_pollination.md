@@ -10,6 +10,7 @@ geographic_scope: global — freshwater and marine habitats
 confidence: high
 last_reviewed: 2026-11-30
 sources: Philibert 1908; Faegri & van der Pijl 1979; Les 1988
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/aquatic_plants/underwater_pollination.md
 ---
 
 **Underwater pollination (hydrophily)** is the transfer of pollen to the stigma while both are submerged. It is rare — fewer than 30 genera of aquatic plants use true hydrophily — but it has evolved independently in several lineages and represents a remarkable solution to the problem of pollen dispersal in water.

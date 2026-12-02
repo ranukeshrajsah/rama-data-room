@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-186
 keywords: [urban-psychology, public-space, walkability, social-cohesion, mental-health]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH186_URBAN_PSYCHOLOGY_PUBLIC_SPACE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Urban Psychology, Public Space, and Well-Being

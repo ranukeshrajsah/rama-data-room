@@ -13,6 +13,10 @@ sources: ["Diffie-Hellman 1976", "RFC 7748 elliptic curves for DH", "NIST SP 800
 evidence_class: mathematically_proven
 related: [cr-009, cr-010, cr-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/08_key_exchange.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Key Exchange

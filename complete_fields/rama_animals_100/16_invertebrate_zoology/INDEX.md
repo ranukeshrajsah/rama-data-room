@@ -1,3 +1,10 @@
+---
+title: "Invertebrate Zoology — Index"
+corpus_id: animals
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/INDEX.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # Invertebrate Zoology — Index
 
 This folder covers the major invertebrate phyla and clades, with emphasis on taxonomy, anatomy, physiology, reproduction/development, ecology, evolution, and representative species.

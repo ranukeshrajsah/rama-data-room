@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [protozoan reproduction, binary fission, schizogony, sporulation, conjugation, encystment, excystment, life cycles, pathogenesis, virulence, host-parasite interactions, antigenic variation, immune evasion, intracellular parasitism]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/07_PROTOZOOLOGY/CH044_protozoan_reproduction_life_cycles_encystment_and_pathogenesis.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Protozoan Reproduction, Life Cycles, Encystment, and Pathogenesis

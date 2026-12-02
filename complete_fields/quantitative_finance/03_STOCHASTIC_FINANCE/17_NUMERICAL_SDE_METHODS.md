@@ -1,3 +1,10 @@
+---
+title: "Numerical Methods for SDEs: Euler, Milstein, Jumps, and Convergence"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/03_STOCHASTIC_FINANCE/17_NUMERICAL_SDE_METHODS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Numerical Methods for SDEs: Euler, Milstein, Jumps, and Convergence
 
 ## 1. Introduction

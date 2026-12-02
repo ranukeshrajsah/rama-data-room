@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/salvia.md
 ---
 
 *Salvia` L. is the sage genus of the mint family Lamiaceae, containing ~1,000 species of herbs and shrubs distributed through temperate and subtropical regions worldwide. Salvia is one of the largest genera of flowering plants and includes culinary sages, ornamental salvias, and medicinal species.

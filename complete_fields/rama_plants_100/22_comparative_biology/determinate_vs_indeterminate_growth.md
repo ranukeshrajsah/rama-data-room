@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/determinate_vs_indeterminate_growth.md
 ---
 
 **Determinate growth** produces structures of fixed final size — the growth stops when the structure reaches its programmed dimensions. **Indeterminate growth** continues throughout the plant's life or growing season — the structure keeps growing as long as conditions permit. In plants, this distinction applies to organs (leaves, flowers, fruits), axes (shoots, roots), and whole-plant architecture. It is a fundamental developmental and life-history trait with ecological consequences for competition, reproduction, and longevity.

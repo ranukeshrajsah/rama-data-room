@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-186
 keywords: [hunger, eating-behavior, obesity, food-psychology, emotional-eating, appetite-regulation, eating-disorders]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH186_HUNGER_EATING_BEHAVIOR.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Hunger, Eating Behavior, and Obesity Psychology

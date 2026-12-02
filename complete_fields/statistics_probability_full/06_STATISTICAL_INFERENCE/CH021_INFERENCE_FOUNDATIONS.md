@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p4-6
 keywords: [likelihood, sufficiency, ancillary statistics, completeness, Fisher information, Rao-Blackwell, Lehmann-Scheffe, Cramer-Rao, identifiability]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/06_STATISTICAL_INFERENCE/CH021_INFERENCE_FOUNDATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Statistical Inference Foundations
 

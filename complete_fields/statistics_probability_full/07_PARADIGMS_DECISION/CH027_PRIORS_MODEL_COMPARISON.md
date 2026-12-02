@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p7-9
 keywords: [prior specification, Jeffreys prior, reference prior, weakly informative, Bayes factor, marginal likelihood, BIC, AIC, Bayesian model averaging, prior predictive check]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/07_PARADIGMS_DECISION/CH027_PRIORS_MODEL_COMPARISON.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Prior Specification and Bayesian Model Comparison
 

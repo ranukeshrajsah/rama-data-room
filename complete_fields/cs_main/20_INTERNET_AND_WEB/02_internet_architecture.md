@@ -12,6 +12,10 @@ updated: "2026-11-25"
 sources: ["RFC 4271, BGP-4", "Claffy et al., 'A Macroscopic View of the Internet Infrastructure', 2009", "Labovitz et al., 'Internet Inter-Domain Traffic', SIGCOMM 2010", "CAIDA Internet Mapping Project", "TeleGeography submarine cable maps"]
 evidence_class: empirically_measured
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/02_internet_architecture.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Internet Architecture

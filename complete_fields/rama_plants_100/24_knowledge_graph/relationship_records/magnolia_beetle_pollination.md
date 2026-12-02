@@ -9,6 +9,7 @@ evidence_type: observational
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/magnolia_beetle_pollination.md
 ---
 
 # Magnoliid Beetle Pollination (Cantharophily)

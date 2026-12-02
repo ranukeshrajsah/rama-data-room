@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/skeleton_and_muscle/vertebrate_skeletal_development_and_growth.md
 ---
 
 **Skeletal development** is the process by which bones and cartilage form from embryonic mesoderm and mature into the adult skeleton. It involves specification of skeletal progenitors, cartilage formation (chondrogenesis), bone formation (ossification), growth, and remodeling throughout life. This document covers the developmental mechanisms of vertebrate skeleton, from embryonic specification to adult bone maintenance and repair.

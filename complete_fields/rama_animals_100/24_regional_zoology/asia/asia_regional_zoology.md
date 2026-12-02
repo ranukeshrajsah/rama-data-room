@@ -15,6 +15,7 @@ taxonomic_rank: multi
 time_period: contemporary with historical and fossil context
 habitat: temperate, tropical, montane, desert, grassland and coastal ecosystems
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/asia/asia_regional_zoology.md
 ---
 
 Asia is the largest and most biologically diverse continent, stretching from the Arctic to the tropics and from the Atlantic to the Pacific. Its animal life reflects complex biogeographic history, including the collision of India with Eurasia, the uplift of the Tibetan Plateau, the formation of Central Asian deserts and steppes, the isolation of islands and the influence of monsoons. This module covers continental Asia broadly; South Asia, Southeast Asia, Central Asia and the Himalayan region receive dedicated regional modules.

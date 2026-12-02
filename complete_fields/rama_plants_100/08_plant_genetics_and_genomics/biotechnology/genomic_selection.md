@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/genomic_selection.md
 ---
 
 Genomic selection (GS) — also called genomic prediction — estimates breeding values for selection candidates using genome-wide marker data, without identifying individual QTLs. A statistical model is trained on a reference population with both genotypes (thousands of SNPs) and phenotypes; the model predicts breeding values for untested candidates from their genotypes alone. GS is now standard in major crops — maize, wheat, rice, soybean — and has transformed breeding by enabling selection on complex traits with high accuracy (Meuwissen et al. 2001; see `marker_assisted_selection.md`, `quantitative_genetics.md`).

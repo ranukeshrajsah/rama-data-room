@@ -13,6 +13,10 @@ sources: ["Ceruzzi, 'A History of Modern Computing' (2003)", "McCartney, 'ENIAC'
 evidence_class: historically_documented
 related: [ch-001, ch-003]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/46_COMPUTING_HISTORY/ch-002_early_electronic.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Early Electronic Computers: Vacuum Tubes and the First Machines

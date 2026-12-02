@@ -1,3 +1,10 @@
+---
+title: Norbert Wiener
+corpus_id: figures
+corpus_path: figures/norbert_wiener.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Norbert Wiener
 
 ## Early Life and Mathematical Training

@@ -1,3 +1,11 @@
+---
+title: "PHYS-D05 FOUNDATIONS AND PHILOSOPHY OF PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D05-foundations-philosophy/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "75,000 words | **Parts:** 15 | **Installments planned:** 8 | **Research cutoff:** 2026-11-24"
+---
 # PHYS-D05 FOUNDATIONS AND PHILOSOPHY OF PHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 75,000 words | **Parts:** 15 | **Installments planned:** 8 | **Research cutoff:** 2026-11-24

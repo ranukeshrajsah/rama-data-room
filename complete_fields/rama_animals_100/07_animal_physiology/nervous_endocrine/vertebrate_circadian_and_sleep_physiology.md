@@ -13,6 +13,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/nervous_endocrine/vertebrate_circadian_and_sleep_physiology.md
 ---
 
 **Circadian rhythms** — endogenous ~24-hour cycles of physiology and behavior — and **sleep** — a reversible state of reduced responsiveness and altered consciousness — are fundamental to vertebrate biology. Nearly all vertebrates exhibit circadian rhythms synchronized to Earth's rotation, and most vertebrates sleep in some form. These rhythms coordinate metabolism, hormone secretion, immune function, cognition, and behavior with the daily light–dark cycle. This document covers the molecular clock mechanism, circadian organization, sleep physiology, and their ecological and clinical significance.

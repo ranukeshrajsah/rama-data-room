@@ -16,6 +16,10 @@ sources:
 evidence_class: preliminary
 status: "DRAFT COMPLETE"
 related: []
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/28_GENERATIVE_AI/21_alignment_control.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Alignment and Control

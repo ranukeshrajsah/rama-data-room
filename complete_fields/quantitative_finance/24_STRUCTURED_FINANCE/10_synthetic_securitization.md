@@ -1,3 +1,10 @@
+---
+title: "10. Synthetic Securitization: CDS-Based Structures and Balance-Sheet Relief"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/10_synthetic_securitization.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10. Synthetic Securitization: CDS-Based Structures and Balance-Sheet Relief
 
 ## 10.1 Introduction

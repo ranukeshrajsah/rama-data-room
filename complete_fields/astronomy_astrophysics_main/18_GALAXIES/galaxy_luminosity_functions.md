@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: galaxies-specialist
 keywords: [luminosity function, Schechter function, galaxy counts, faint-end slope, stellar mass function, redshift evolution, faint-end, dwarf galaxies, luminosity density]
 evidence_labels: [MULTI-OBSERVATION SUPPORTED, THEORETICALLY DERIVED, STRONGLY SUPPORTED INCOMPLETE]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/18_GALAXIES/galaxy_luminosity_functions.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Galaxy Luminosity Functions

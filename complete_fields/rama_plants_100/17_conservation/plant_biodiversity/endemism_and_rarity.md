@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/plant_biodiversity/endemism_and_rarity.md
 ---
 
 **Endemism** is the restriction of a species (or higher taxon) to a defined geographic area — from a single valley to a whole continent. **Rarity** is the low abundance or restricted distribution of a species within its range. Together they identify the plants most vulnerable to extinction and the geographic areas that conservation must prioritize.

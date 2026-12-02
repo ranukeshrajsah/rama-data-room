@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-gaps-05-12-15
 keywords: [scaling laws, neural architecture search, mixture of experts, sparse neural networks, modular neural networks, neural memory, energy-based models, neural ODEs, spiking neural networks]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/05_DEEP_LEARNING_NEURAL_NETWORKS/CH027_ADVANCED_NEURAL_LEARNING.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Advanced Neural Learning: Scaling Laws, Efficient Architectures, and Alternative Neural Paradigms

@@ -1,3 +1,10 @@
+---
+title: Oswald avery
+corpus_id: figures
+corpus_path: figures/oswald_avery.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
             OSWALD AVERY, 1877–1955 CE
      A TREATISE ON THE LIFE, SCIENTIFIC WORK, AND ENDURING

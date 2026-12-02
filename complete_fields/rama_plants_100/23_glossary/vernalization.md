@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/vernalization.md
 ---
 
 **Vernalization** is the requirement for a period of cold (typically winter) to induce flowering or break dormancy in many plants — particularly temperate species. The cold period "vernalizes" the plant, preparing it for spring flowering. It is a form of seasonal adaptation.

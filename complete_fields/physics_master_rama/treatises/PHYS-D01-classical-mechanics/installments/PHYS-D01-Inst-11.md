@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 01 — CLASSICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D01-classical-mechanics/installments/PHYS-D01-Inst-11.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D01
+department: "I — Foundations of Physics"
+domain_number: 01
+domain_title: Classical Mechanics
+version: 2.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "~41,550 cumulative (this installment 5,053 by wc -w)"
+completion_status: "IN PROGRESS — Installment 11 (Parts 11–12)"
+academic_level: "Graduate-adjacent monograph; prerequisites stated per section"
+prerequisite_knowledge: "Parts 1–10 of this treatise"
+primary_subjects: "Relational boundaries of classical mechanics; open problems at the classical frontier"
+related_domains: "PHYS-D02, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D07, PHYS-D08, PHYS-D09, PHYS-D10, PHYS-D11, PHYS-D12, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D25, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D48, PHYS-D49, PHYS-D50"
+mathematical_requirements: "ODEs, variational calculus, canonical mechanics, statistical mechanics, differential geometry (at boundary level)"
+experimental_requirements: "None assumed; experiments referenced where relevant"
+primary_sources: "Newton Principia (1687); Poincaré (1892–99); Hénon–Heiles (1964); Will, Theory and Experiment in Gravitational Physics"
+secondary_sources: "Goldstein, Poole & Safko; Landau–Lifshitz; Arnold; Thorne–Baez–Frolov; BIPM CODATA bulletins; review literature"
+known_limitations: "Installments 07–10 vary in coverage; Part 7 §§7.6–7.12 has no dedicated installment (Inst-07 absent — see continuity record); boundary statements are worked at treatise level"
+next_installment: "PHYS-D01-Inst-12.md (Parts 13–15: Reference Archive, Critical Synthesis, Bibliography)"
+---
 # PHYSICS DOMAIN 01 — CLASSICAL MECHANICS
 
 ```

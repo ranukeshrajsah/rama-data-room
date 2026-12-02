@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/diversification_and_innovations/key_evolutionary_innovations.md
 ---
 
 Animal evolution has been punctuated by major innovations — new structures, processes, and body plans that opened up new ecological opportunities and drove diversification. These innovations range from the evolution of multicellularity itself to the origin of the vertebral column, and each has had profound consequences for the course of animal evolution. This document reviews the most important evolutionary innovations in animals, their origins, and their consequences.

@@ -16,6 +16,10 @@ related_files:
   - ../22_DARK_MATTER_AND_DARK_ENERGY/
   - ../27_ASTROBIOLOGY/
   - ../31_ASTRONOMICAL_CONSTANTS/
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/44_UNSOLVED_PROBLEMS/unsolved_problems.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # UNSOLVED PROBLEMS IN ASTRONOMY AND ASTROPHYSICS

@@ -1,3 +1,10 @@
+---
+title: "D014 — Bioinorganic Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D014_bioinorganic.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D014 — Bioinorganic Chemistry
 - Domain ID: D014
 - Department: III — Inorganic, Coordination and Organometallic Chemistry

@@ -1,3 +1,23 @@
+---
+title: "PHYSICS DOMAIN 11 — ELECTROMAGNETISM"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D11-electromagnetism/installments/PHYS-D11-Inst-06.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D11
+department: "III — Electromagnetism and Optics"
+domain_number: 11
+domain_title: Electromagnetism
+version: 1.5
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000 (cumulative across installments)"
+actual_word_count: "7,211 (this installment; cumulative 37,404 of 80,000)"
+completion_status: "IN PROGRESS — Installment 6 (of 10 planned; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "Vector calculus (∇·, ∇×, ∇²); partial differential equations;"
+---
 # PHYSICS DOMAIN 11 — ELECTROMAGNETISM
 
 ```

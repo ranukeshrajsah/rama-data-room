@@ -1,3 +1,10 @@
+---
+title: 16.19 Hierarchical and Multilevel Bayesian Models for Financial Applications
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/19_HIERARCHICAL_MULTILEVEL_BAYESIAN_MODELS.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.19 Hierarchical and Multilevel Bayesian Models for Financial Applications
 
 ## 16.19.1 Overview

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/population_genetics/population_structure_and_gene_flow.md
 ---
 
 Population structure and gene flow in plants describe how individuals are organized into genetically distinct groups and how alleles move between them. Plants exhibit diverse population structures — from panmictic (randomly mating) populations to highly structured metapopulations — driven by mating systems, dispersal mechanisms, habitat heterogeneity, and geographic barriers. Gene flow via pollen and seeds homogenizes populations; restricted gene flow allows divergence and local adaptation (Hartl & Clark; see `genetic_variation_in_plant_populations.md`, `selection_and_adaptation.md`).

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-152
 keywords: [disaster-psychology, community-resilience, trauma, post-disaster, psychological-first-aid, collective-trauma, recovery]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/26_ENVIRONMENTAL_COMMUNITY/CH152_DISASTER_COMMUNITY_RESILIENCE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Disaster Response and Community Resilience

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-refcollections
 keywords: [acronyms, abbreviations, dictionary, AIIS terms, reference]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/29_GLOSSARIES_DICTIONARIES/CH146_ACRONYMS_ABBREVIATIONS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Acronyms and Abbreviations — AIIS Reference Dictionary

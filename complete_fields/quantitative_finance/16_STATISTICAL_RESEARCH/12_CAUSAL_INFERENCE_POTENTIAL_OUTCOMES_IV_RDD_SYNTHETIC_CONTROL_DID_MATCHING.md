@@ -1,3 +1,10 @@
+---
+title: "16.12 Causal Inference for Financial Research: Potential Outcomes, Instrumental Variables, Regression Discontinuity, Synthetic Control, Difference-in-Differences, and Matching"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/16_STATISTICAL_RESEARCH/12_CAUSAL_INFERENCE_POTENTIAL_OUTCOMES_IV_RDD_SYNTHETIC_CONTROL_DID_MATCHING.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 16.12 Causal Inference for Financial Research: Potential Outcomes, Instrumental Variables, Regression Discontinuity, Synthetic Control, Difference-in-Differences, and Matching
 
 ## 16.12.1 Overview

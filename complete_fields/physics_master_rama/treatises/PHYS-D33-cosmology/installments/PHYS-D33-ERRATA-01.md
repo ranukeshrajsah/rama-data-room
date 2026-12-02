@@ -1,3 +1,11 @@
+---
+title: "PHYS-D33 COSMOLOGY — ERRATA 01 (dated corrections)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D33-cosmology/installments/PHYS-D33-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+date: "2026-11-24 · **Protocol:** S4 — corrections are recorded here; installment prose was amended in place during the pre-audit verification pass and is documented transparently below. No silent rewrites: each change is listed with location, original error, and correction."
+---
 # PHYS-D33 COSMOLOGY — ERRATA 01 (dated corrections)
 
 **Date:** 2026-11-24 · **Protocol:** S4 — corrections are recorded here; installment prose was amended in place during the pre-audit verification pass and is documented transparently below. No silent rewrites: each change is listed with location, original error, and correction.

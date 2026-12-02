@@ -17,6 +17,10 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["st-12-01", "st-12-02", "st-12-04", "se-11-14"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/12_SOFTWARE_TESTING/14_test_automation.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Test Automation

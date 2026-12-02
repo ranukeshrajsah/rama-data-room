@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p5-8
 keywords: [fungi, molds, yeasts, dimorphic fungi, macrofungi, mushrooms, Aspergillus, Penicillium, Candida, Cryptococcus, Histoplasma, Coccidioides, dermatophytes, entomopathogenic fungi, lichens, mycorrhizae]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/06_MYCALOGY/CH038_fungal_diversity_molds_yeasts_dimorphic_and_macrofungi.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Fungal Diversity: Molds, Yeasts, Dimorphic Fungi, and Macrofungi

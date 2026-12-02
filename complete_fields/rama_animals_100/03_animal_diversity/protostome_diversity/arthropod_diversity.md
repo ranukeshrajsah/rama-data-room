@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/arthropod_diversity.md
 ---
 
 Arthropods (phylum Arthropoda) are segmented animals with jointed appendages and an exoskeleton — the most diverse animal phylum, with over 1 million described species and possibly millions more undescribed. Arthropods include insects, arachnids (spiders, mites, scorpions), crustaceans (crabs, shrimp, lobsters), myriapods (centipedes, millipedes), and their relatives. They are found in virtually every habitat on Earth — from the deepest ocean trenches to the highest mountains, from the Arctic to the Antarctic — and they play crucial roles in ecosystems as predators, prey, decomposers, pollinators, and ecosystem engineers. This document profiles arthropod diversity, anatomy, ecology, and evolutionary significance.

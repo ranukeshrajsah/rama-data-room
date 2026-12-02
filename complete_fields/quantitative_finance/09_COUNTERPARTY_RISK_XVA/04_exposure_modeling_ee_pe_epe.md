@@ -1,3 +1,10 @@
+---
+title: "04. Exposure Modeling: EE, PE, EPE Profiles and the Monte Carlo Engine"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/09_COUNTERPARTY_RISK_XVA/04_exposure_modeling_ee_pe_epe.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 04. Exposure Modeling: EE, PE, EPE Profiles and the Monte Carlo Engine
 
 ## 4.1 Introduction

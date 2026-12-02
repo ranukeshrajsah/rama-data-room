@@ -1,3 +1,12 @@
+---
+title: "PHYS-D37 GEOPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D37-geophysics/plan/TOC_AND_ALLOCATION.md
+document_type: treatise
+last_reviewed: 2026-11-30
+target: "85,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24"
+word_allocation_deviation_note: "elevated above the 75k blueprint standard (85k) because geophysics spans ten distinct subfields (seismology, Earth interior, geomagnetism, gravity, tectonics/geodynamics, atmospheric physics, ocean physics, hydrology, rotation, computational geophysics). Deviations documented per-part below; total = 85,000 exactly. (Blueprint §13 permits documented deviation; D37 is not in the explicit 80k/100k lists but the breadth justifies elevation.)"
+---
 # PHYS-D37 GEOPHYSICS — TABLE OF CONTENTS & WORD ALLOCATION
 
 **Target:** 85,000 words | **Installments planned:** 12 | **Research cutoff:** 2026-11-24

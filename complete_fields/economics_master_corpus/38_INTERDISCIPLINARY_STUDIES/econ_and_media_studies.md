@@ -1,3 +1,11 @@
+---
+title: "Economics × Media Studies — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_media_studies.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Media studies' contributions to economics — media economics, media markets, media effects on economic behavior, the economics of news, social media, and the relationship between media and economic outcomes."
+---
 # Economics × Media Studies — Method Transfer Notes
 
 **Scope:** Media studies' contributions to economics — media economics, media markets, media effects on economic behavior, the economics of news, social media, and the relationship between media and economic outcomes.

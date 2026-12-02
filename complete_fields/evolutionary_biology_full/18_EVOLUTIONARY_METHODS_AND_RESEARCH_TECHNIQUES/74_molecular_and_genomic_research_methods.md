@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-metha
 keywords: [DNA sequencing, population genomics, ancient DNA, metagenomics, GWAS, experimental evolution]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/18_EVOLUTIONARY_METHODS_AND_RESEARCH_TECHNIQUES/74_molecular_and_genomic_research_methods.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 # Molecular and Genomic Research Methods in Evolutionary Biology
 

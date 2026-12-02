@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_eel_migration_and_catadromous_life_cycles.md
 ---
 
 Freshwater eels—catadromous fish that live in freshwater but migrate to the ocean to spawn—are among the most fascinating and mysterious fish on Earth. Eels have complex life cycles that involve long-distance migrations between freshwater and marine environments. This document describes freshwater eel ecology, their migrations, and their conservation challenges.

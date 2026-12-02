@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/echiura_sipuncula.md
 ---
 
 Echiurans (phylum Echiura), commonly called spoon worms, and sipunculans (phylum Sipuncula), commonly called peanut worms, are unsegmented marine worms with debated phylogenetic positions. Echiurans have a distinctive spoon-shaped proboscis used for feeding, while sipunculans have a retractable introvert bearing tentacles. Both are lophotrochozoans — protostomes with spiral cleavage — though their exact positions within Lophotrochozoa are debated, and some analyses place them within annelids. This document profiles both phyla.

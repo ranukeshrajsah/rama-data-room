@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/estuarine_invertebrate_diversity_and_ecology.md
 ---
 
 Estuarine invertebrates—insects, crustaceans, molluscs, and other invertebrates that live in estuarine habitats—are among the most diverse and important animals in estuarine ecosystems. They play critical roles in nutrient cycling, food webs, and ecosystem function. This document describes estuarine invertebrate diversity, their adaptations, and their ecological importance.

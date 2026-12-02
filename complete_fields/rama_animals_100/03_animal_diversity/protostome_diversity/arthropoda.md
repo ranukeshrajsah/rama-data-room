@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/protostome_diversity/arthropoda.md
 ---
 
 Arthropoda is the largest and most diverse animal phylum, with over a million described species — more than all other animal phyla combined — and an estimated total diversity that may exceed five million species. Arthropods are characterized by jointed appendages, a segmented body, and a chitinous exoskeleton that is shed periodically (ecdysis). They are found in virtually every habitat on Earth — from the deep sea to the atmosphere, from the Arctic to the tropics, from soil to freshwater to marine environments — and they are the dominant terrestrial animals. This document provides an overview of arthropod diversity, anatomy, physiology, ecology, and evolution.

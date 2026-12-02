@@ -1,3 +1,10 @@
+---
+title: "12 — Neuro-Finance, Behavioral Neuroeconomics, and Neurofinance"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/12_neurofinance_behavioral_neuroeconomics.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 12 — Neuro-Finance, Behavioral Neuroeconomics, and Neurofinance
 
 ## 12.1 What Is Neurofinance?

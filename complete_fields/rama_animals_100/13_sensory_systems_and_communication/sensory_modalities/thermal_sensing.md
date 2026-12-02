@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Caterina et al. 1997; McKemy et al. 2002; Peier et al. 2002; Vay et al. 2012
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/sensory_modalities/thermal_sensing.md
+document_type: document
 ---
 
 Thermal sensing enables animals to detect temperature — warm and cold receptors inform about environmental temperature, enabling thermoregulation, habitat selection, and avoidance of harmful temperatures. Thermal receptors — TRP channels, thermoreceptors — detect temperature changes across a wide range. This document examines thermal sensing in depth.

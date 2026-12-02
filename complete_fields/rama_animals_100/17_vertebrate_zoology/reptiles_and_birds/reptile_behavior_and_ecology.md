@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/reptiles_and_birds/reptile_behavior_and_ecology.md
 ---
 
 Reptiles are a diverse group of amniote vertebrates that includes lizards, snakes, turtles, crocodilians, and tuataras. This document reviews reptile behavior—including feeding, social organization, communication, and mating systems—and reptile ecology, including habitat use, niche, and ecosystem engineering. It also reviews reptile conservation status and threats.

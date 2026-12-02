@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/root_and_tuber_crops/sweet_potato.md
 ---
 
 **Sweet potato** (*Ipomoea batatas* (L.) Lam.) is a major root and tuber crop grown on about 8 million hectares worldwide, primarily in Africa and Asia. It is valued for its carbohydrate content, nutritional value, and resilience to drought and poor soils.

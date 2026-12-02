@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p29-33
 keywords: [knowledge graph, entities, relationships, ontology, taxonomy, graph database, data model]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/30_KNOWLEDGE_GRAPH/CH141_microbial_knowledge_graph_model.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Microbial Knowledge Graph: Entity and Relationship Model

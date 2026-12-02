@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/wetland_cave_and_subterranean_ecosystems/soil_food_webs_and_terrestrial_decomposition.md
 ---
 
 Soil food webs—the complex networks of feeding relationships among organisms in the soil—are among the most diverse and important ecological communities on Earth. Soil organisms—including bacteria, fungi, protists, nematodes, mites, springtails, earthworms, and other invertebrates—play critical roles in nutrient cycling, decomposition, and soil formation. This document describes soil food webs, their structure and function, and their importance.

@@ -1,3 +1,10 @@
+---
+title: "D088 — Infrared, Raman, and UV–Visible Spectroscopy"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D088_ir_raman_uvvis_spectroscopy.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D088 — Infrared, Raman, and UV–Visible Spectroscopy
 - Domain ID: D088
 - Department: XVIII — Analytical, Instrumental and Research Technologies

@@ -14,6 +14,10 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-16", "15-01"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/52_HARDWARE_DATABASE/INDEX.md
+document_type: index
+last_reviewed: 2026-11-24
 ---
 
 # Hardware Database Index

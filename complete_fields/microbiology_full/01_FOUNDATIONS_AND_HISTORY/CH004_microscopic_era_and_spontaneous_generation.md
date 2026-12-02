@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p1-2
 keywords: [history of microbiology, microscopy, Leeuwenhoek, spontaneous generation, Pasteur, swan-neck flask, germ theory, microscopy development]
 evidence_labels: [ESTABLISHED, EMERGING, HISTORICAL, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/01_FOUNDATIONS_AND_HISTORY/CH004_microscopic_era_and_spontaneous_generation.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # The Microscopic Era and the Spontaneous Generation Controversy

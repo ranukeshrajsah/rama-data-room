@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/03_animal_diversity/vertebrate_diversity/fishes.md
 ---
 
 Fishes are the most diverse group of vertebrates, with over 35,000 described species — more than all other vertebrate groups combined — and an estimated total diversity that may exceed 40,000 species. Fishes are found in virtually every aquatic habitat on Earth — marine, freshwater, brackish, and even terrestrial (in some amphibious species). They are characterized by gills for respiration, fins for locomotion, and scales for protection. This document provides an overview of fish diversity, anatomy, physiology, ecology, and evolution.

@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Goldwasser, Micali, Rackoff (1985)", "Lund, Fortnow, Karloff, Nisan (1992)", "Arora and Barak"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/08_COMPUTATIONAL_COMPLEXITY/09_interactive_zero_knowledge.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Interactive Proofs and Zero-Knowledge

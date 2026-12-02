@@ -13,6 +13,10 @@ sources: ["NIST PQC project", "FIPS 203/204/205 (2024)", "RFC 9370 hybrid key ex
 evidence_class: officially_specified
 related: [cr-010, cr-015]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/35_CRYPTOGRAPHY/11_post_quantum_cryptography.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Post-Quantum Cryptography

@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/ginkgo.md
 ---
 
 *Ginkgo* L. is a monotypic genus of the gymnosperm family Ginkgoaceae, containing the maidenhair tree (*G. biloba*) — a living fossil and one of the most distinctive trees on Earth. It is native to China and is widely cultivated as an ornamental.

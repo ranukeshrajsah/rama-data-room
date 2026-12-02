@@ -1,3 +1,10 @@
+---
+title: Al jazari
+corpus_id: figures
+corpus_path: figures/al_jazari.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                       AL-JAZARI
            A Comprehensive Scientific Biography

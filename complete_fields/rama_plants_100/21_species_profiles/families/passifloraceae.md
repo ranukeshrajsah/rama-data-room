@@ -10,6 +10,7 @@ geographic_scope: global — pantropical family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/passifloraceae.md
 ---
 
 **Passifloraceae** (the passionflower family) is a moderate-size pantropical family with roughly **700–900 species** in ~20–25 genera (POWO estimates). Members are predominantly woody vines (lianas) and some herbs characterized by **alternate leaves** (often palmately lobed or compound), **extrafloral nectaries**, **complex, showy flowers** with a prominent **corona** (a ring of filaments), and often **berries** as fruits. The family includes many important food crops, medicinal plants, and ornamental plants.

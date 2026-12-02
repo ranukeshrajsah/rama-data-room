@@ -1,3 +1,14 @@
+---
+title: "PHYS-D20 — ERRATA 01 (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D20-quantum-mechanics/installments/PHYS-D20-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+location: "`installments/PHYS-D20-Inst-09.md`, Worked Example 7.4 (~line 79)."
+erroneous_text: "\"The transition \\(l=0\\to1\\) has energy \\(E_1-E_0=2B=6.42\\times10^{-22}\\) J = 4.0×10⁻³ eV, corresponding to a wavelength \\(\\lambda=hc/E=6.63\\times10^{-34}(3\\times10^8)/(6.42\\times10^{-22})=3.1\\times10^{-4}\\) m = 0.31 mm — submillimeter radiation.\""
+correction: "With \\(B=2.13\\times10^{-22}\\) J (correct as printed), the \\(l=0\\to1\\) transition energy is"
+verification: "Recomputed from first principles; agrees with CODATA HCl rotational constant \\(B_e\\approx10.6\\ \\mathrm{cm^{-1}}\\) (≈318 GHz; \\(2B_e/c\\approx636\\) GHz line)."
+---
 # PHYS-D20 — ERRATA 01 (2026-11-24)
 
 *Protocol S4: corrections to installment prose are recorded here as dated errata; the original installment text is preserved unmodified. Each entry gives: location, erroneous text, corrected value, verification.*

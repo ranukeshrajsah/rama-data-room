@@ -13,6 +13,10 @@ sources: ["Herlihy & Shavit — The Art of Multiprocessor Programming", "C++ Con
 evidence_class: widely_accepted_practice
 related: ["conc-003", "conc-005", "conc-008"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/11_task_parallelism_and_scheduling.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Task Parallelism and Scheduling

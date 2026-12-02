@@ -1,3 +1,10 @@
+---
+title: Georg simmel
+corpus_id: figures
+corpus_path: figures/georg_simmel.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    GEORG SIMMEL
           A Comprehensive Biographical and Intellectual Study

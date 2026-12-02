@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/14_parasitology/life_cycles_and_transmission/parasite_control_and_antiparasitic_resistance.md
 ---
 
 Controlling parasites is essential for animal health, food security, and public health. Strategies range from chemotherapy and vector control to management practices and biological control. However, parasites evolve resistance to drugs and control measures, making resistance management a central challenge. This document covers major control strategies and the problem of antiparasitic resistance.

@@ -1,3 +1,10 @@
+---
+title: "11. Shadow Banking, Non-Bank Financial Intermediation, and Money Market Funds"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/26_FINANCIAL_INSTITUTIONS/11_shadow_banking_nbfi_mmf.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 11. Shadow Banking, Non-Bank Financial Intermediation, and Money Market Funds
 
 ## 11.1 Introduction

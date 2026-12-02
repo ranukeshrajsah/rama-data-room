@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/threatened_plants/extinction_risk_and_conservation_prioritization.md
 ---
 
 **Extinction risk** is the probability that a species will cease to exist. Because conservation resources are limited and most species cannot be saved individually, **conservation prioritization** — deciding which species, populations, and places to protect — is essential. Prioritization must balance extinction risk, evolutionary uniqueness, ecological function, and feasibility.

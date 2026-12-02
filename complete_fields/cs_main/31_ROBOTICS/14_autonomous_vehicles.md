@@ -14,6 +14,10 @@ sources: [Paden et al. 2016 survey autonomous vehicles, Thrun et al. 2006 Stanle
 evidence_class: widely_accepted_practice
 related: [rob-09, rob-10, rob-11]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/31_ROBOTICS/14_autonomous_vehicles.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Autonomous Vehicles and Self-Driving Systems

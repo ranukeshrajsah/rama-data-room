@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [db-12-nosql, db-05-indexing, db-13-olap-stores]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/16_specialized_stores.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Specialized Data Stores: Graph, Spatial, Vector, and RDF

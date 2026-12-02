@@ -1,4 +1,4 @@
-\---
+---
 id: "13-11"
 title: "SIMD, Vector Architectures, and ISA Extensions: Data-Level Parallelism"
 domain: "Computer Architecture"
@@ -17,7 +17,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-12", "13-03"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/11_simd_vector_and_isa_extensions.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # SIMD, Vector Architectures, and ISA Extensions
 

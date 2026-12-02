@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: microbio-agent-41
 keywords: [protein synthesis, ribosome, translation, protein folding, chaperones, protein secretion, secretion systems, protein degradation, proteases, protein complexes, enzymes, protein localization, protein-protein interactions, proteostasis, cytoskeletal proteins]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/09_MICROBIAL_CELL_BIOLOGY/041_microbial_protein_biology.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Microbial Protein Biology

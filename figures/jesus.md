@@ -1,3 +1,10 @@
+---
+title: Jesus
+corpus_id: figures
+corpus_path: figures/jesus.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
               JESUS OF NAZARETH, c. 4 BCE–30 CE
      A TREATISE ON THE LIFE, TEACHINGS, AND ENDURING

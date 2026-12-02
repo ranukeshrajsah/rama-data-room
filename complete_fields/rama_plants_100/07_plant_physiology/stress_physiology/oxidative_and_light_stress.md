@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/07_plant_physiology/stress_physiology/oxidative_and_light_stress.md
 ---
 
 **Oxidative stress** is the physiological state arising when reactive oxygen species (ROS) production exceeds the capacity of antioxidant systems to scavenge them. ROS — superoxide (O₂⁻), hydrogen peroxide (H₂O₂), hydroxyl radical (•OH), and singlet oxygen (¹O₂) — are generated continuously in chloroplasts, mitochondria, peroxisomes, and plasma membranes. At low concentrations, ROS act as signaling molecules; at high concentrations, they damage lipids, proteins, and DNA. Oxidative stress is a common consequence of most abiotic stresses (drought, heat, cold, salinity, high light, nutrient deficiency) and is a central mechanism linking environmental stress to cellular damage. **High light and UV stress** are specific stressors that generate ROS directly through photochemical reactions — this document covers both the general oxidative stress framework and the specific light/UV stress responses.

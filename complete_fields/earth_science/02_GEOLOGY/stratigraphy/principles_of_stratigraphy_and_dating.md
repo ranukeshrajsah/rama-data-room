@@ -4,6 +4,10 @@ authoring_agent: AG-04
 date: 2026-11-24
 status: Treatise draft
 scope: Lithostratigraphy, biostratigraphy, chronostratigraphy, magnetostratigraphy, chemostratigraphy, sequence and event stratigraphy, unconformities, relative dating, radiometric and other absolute dating methods, and uncertainty analysis
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/stratigraphy/principles_of_stratigraphy_and_dating.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 <!-- authoring_agent=AG-04; date=2026-11-24 -->

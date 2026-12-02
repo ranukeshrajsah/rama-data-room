@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/comparative_vertebrate_anatomy/vertebrate_coloration_and_defense.md
 ---
 
 Vertebrate coloration is one of the most diverse and important adaptations in the animal kingdom, serving functions in camouflage, communication, thermoregulation, and defense. This document reviews the mechanisms of vertebrate coloration, the evolutionary significance of color patterns, and the defensive adaptations that vertebrates have evolved to avoid predation.

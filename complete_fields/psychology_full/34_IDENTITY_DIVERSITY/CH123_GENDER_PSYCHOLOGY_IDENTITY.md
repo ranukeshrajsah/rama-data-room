@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-123
 keywords: [gender-psychology, gender-identity, sex-differences, gender-development, transgender, nonbinary, gender-roles]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/34_IDENTITY_DIVERSITY/CH123_GENDER_PSYCHOLOGY_IDENTITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Gender Psychology and Identity Development

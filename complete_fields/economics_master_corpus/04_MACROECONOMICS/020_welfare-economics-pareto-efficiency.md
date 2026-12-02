@@ -5,6 +5,10 @@ department: Macroeconomics
 status: DRAFT COMPLETE
 agent: agent-micro
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/04_MACROECONOMICS/020_welfare-economics-pareto-efficiency.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Welfare Economics and Pareto Efficiency

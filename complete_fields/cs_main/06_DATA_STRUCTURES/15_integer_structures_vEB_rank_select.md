@@ -1,17 +1,21 @@
 ---
+title: "Integer and Bit-Vector Structures: Van Emde Boas, Fusion Trees, Rank/Select"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/06_DATA_STRUCTURES/15_integer_structures_vEB_rank_select.md
+document_type: document
+last_reviewed: 2026-11-25
 id: ds.integer_structures
-title: Integer and Bit-Vector Structures: Van Emde Boas, Fusion Trees, Rank/Select
 domain: computer_science
 subdomain: data-structures
-abstract: Structures exploiting integer key structure for sub-logarithmic operations — van Emde Boas trees (O(log log U)), fusion trees, y-fast tries, and bit-vector rank/select structures underlying succinct data structures.
-keywords: [van-emde-boas, fusion-tree, y-fast-trie, integer-keys, rank-select, bit-vector, succinct, word-ram]
+abstract: "Structures exploiting integer key structure for sub-logarithmic operations — van Emde Boas trees (O(log log U)), fusion trees, y-fast tries, and bit-vector rank/select structures underlying succinct data structures."
+keywords: "[van-emde-boas, fusion-tree, y-fast-trie, integer-keys, rank-select, bit-vector, succinct, word-ram]"
 agent: agent_algorithms_ds
-created: "2026-11-24"
-updated: "2026-11-25"
-version: "0.2"
-sources: [van Emde Boas 1977; Willard "Log-logarithmic worst-case range queries"; Jacobson "Succinct Static Data Structures"]
+created: 2026-11-24
+updated: 2026-11-25
+version: 0.2
+sources: "[van Emde Boas 1977; Willard \"Log-logarithmic worst-case range queries\"; Jacobson \"Succinct Static Data Structures\"]"
 evidence_class: mathematically_proven
-related: [ds.hash_tables, ds.tries, ds.b_trees]
+related: "[ds.hash_tables, ds.tries, ds.b_trees]"
 status: DRAFT COMPLETE
 ---
 

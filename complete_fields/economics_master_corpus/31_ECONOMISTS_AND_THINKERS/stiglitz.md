@@ -6,6 +6,11 @@ country: United States
 status: DRAFT COMPLETE
 agent: information-economics specialist
 date: 2026-11-24
+title: "Joseph Stiglitz (1943–present)"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/31_ECONOMISTS_AND_THINKERS/stiglitz.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Joseph Stiglitz (1943–present)

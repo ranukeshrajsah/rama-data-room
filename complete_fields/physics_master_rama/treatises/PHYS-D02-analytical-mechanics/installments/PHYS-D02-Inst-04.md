@@ -1,3 +1,31 @@
+---
+title: "PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D02-analytical-mechanics/installments/PHYS-D02-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D02
+department: "I — Foundations of Physics"
+domain_number: 02
+domain_title: Analytical Mechanics
+version: 1.3
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "75,000"
+actual_word_count: "4,307 (this installment, wc -w; cumulative ~22,568)"
+completion_status: "IN PROGRESS — Installment 4 (of variable count; see continuity record)"
+academic_level: "Graduate monograph; prerequisites stated per section"
+prerequisite_knowledge: "PHYS-D01 (Newtonian mechanics); PHYS-D03 tools (variational calculus, ODE/PDE theory, differential geometry, Lie theory — Parts 4.1–4.6 already established)"
+primary_subjects: "Variational principles, Lagrange's equations, Hamilton's equations, Poisson bracket formalism"
+related_domains: "PHYS-D01, PHYS-D03, PHYS-D04, PHYS-D05, PHYS-D11, PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D21, PHYS-D31, PHYS-D35, PHYS-D42, PHYS-D49"
+mathematical_requirements: "Variational calculus (Euler–Lagrange equation, second variation), ODE theory, symplectic/Poisson geometry at bundle level"
+experimental_requirements: "None assumed; evidence is internal consistency + correspondence with PHYS-D01"
+primary_sources: "Lagrange 1788; Hamilton 1833–35; Poisson 1811; Jacobi 1866"
+secondary_sources: "Goldstein–Poole–Safko (2002); Landau–Lifshitz (1976); Arnold (1989); Abraham–Marsden (1978); Marsden–Ratiu (1999); Gelfand–Fomin (2000); Lanczos (1970); Fasano–Marmi (2006); Hand–Finch (1998)"
+known_limitations: "Installments 5+ pending; Parts 5 (partial), 6–15 incomplete"
+next_installment: "PHYS-D02-Inst-05.md (Part 5 §§5.5–5.9 — Noether's theorem, canonical transformations, Hamilton–Jacobi, action–angle, equation catalog)"
+---
 # PHYSICS DOMAIN 02 — ANALYTICAL MECHANICS
 
 ```

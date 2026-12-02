@@ -1,3 +1,10 @@
+---
+title: "06. Credit Portfolio Models I: Copulas, CreditMetrics, and the Large Homogeneous Pool"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/08_CREDIT_RISK/06_copulas_creditmetrics_and_large_homogeneous_pool.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 06. Credit Portfolio Models I: Copulas, CreditMetrics, and the Large Homogeneous Pool
 
 ## 6.1 Introduction

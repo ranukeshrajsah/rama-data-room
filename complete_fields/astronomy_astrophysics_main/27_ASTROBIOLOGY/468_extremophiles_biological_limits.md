@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: astrobiology-agent-27
 keywords: [extremophiles, biological limits, thermophiles, psychrophiles, halophiles, acidophiles, alkaliphiles, radiation resistance, deep biosphere]
 evidence_labels: [DIRECTLY OBSERVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, OBSERVATIONALLY INFERRED, SPECULATIVE, THEORETICALLY DERIVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/27_ASTROBIOLOGY/468_extremophiles_biological_limits.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Extremophiles and Biological Limits

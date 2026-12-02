@@ -1,3 +1,10 @@
+---
+title: Jalal al-Din Mangburni
+corpus_id: figures
+corpus_path: figures/mangburni.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Jalal al-Din Mangburni
 
 Jalal al-Din Mangburni (1199–1231) was the last effective ruler of the Khwarazmian Empire, the vast Muslim state that once stretched from the Caspian Sea to the borders of India. His reign coincided with the catastrophic Mongol invasion of Central Asia and Iran, and his long resistance against the Mongols made him one of the most romantic and admired figures of the thirteenth century. Though he could not ultimately preserve his empire, his guerrilla campaigns and dramatic escapes made him a legendary opponent of the Mongol conquerors and earned him praise even from his enemies.

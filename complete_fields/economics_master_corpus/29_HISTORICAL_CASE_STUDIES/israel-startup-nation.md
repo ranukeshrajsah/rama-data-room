@@ -4,6 +4,10 @@ title: Israel's "Startup Nation" Model
 status: DRAFT COMPLETE
 agent: economics-research-agent
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/29_HISTORICAL_CASE_STUDIES/israel-startup-nation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Israel's "Startup Nation" Model

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div19-21
 keywords: [human-AI interaction, trust calibration, human-in-the-loop, human-on-the-loop, oversight, automation bias, explainable AI, appropriate reliance, supervisory control]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/19_HUMAN_COMPUTER_INTERACTION_HUMAN_CENTERED_AI/CH093_HUMAN_AI_INTERACTION_TRUST_OVERSIGHT.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Human-AI Interaction — Trust, Oversight, and HITL/HOTL Patterns

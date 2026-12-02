@@ -12,6 +12,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/24_regional_zoology/south_asia/island_case_studies.md
 ---
 
 This document provides additional case-study and mechanism-level detail for island case studies. It is intended to complement the broader topical files in this domain by emphasizing dated evidence, uncertainty, geographic scope and practical conservation or paleontological interpretation.

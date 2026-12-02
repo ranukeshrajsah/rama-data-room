@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/pulses/groundnut.md
 ---
 
 **Groundnut** (*Arachis hypogaea* L.), also called **peanut**, is a major oilseed and protein crop grown on about 30 million hectares worldwide, primarily in Africa, Asia, and the Americas. It is valued for its oil, protein, and nutritional content.

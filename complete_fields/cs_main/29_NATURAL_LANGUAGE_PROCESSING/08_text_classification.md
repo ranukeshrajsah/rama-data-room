@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 4-6, Manning & Schutze ch. 3, Joulin et al. 
 evidence_class: widely_accepted_practice
 related: [nlp-02, nlp-05, nlp-09]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/08_text_classification.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Text Classification: From Naive Bayes to Transformers

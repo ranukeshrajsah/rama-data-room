@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-hista
 keywords: [Archean biosphere, stromatolites, microfossils, oxygenic photosynthesis, Great Oxidation Event, early metabolism]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/10_EVOLUTIONARY_HISTORY_OF_LIFE/39_early_evolution_of_life.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Early Evolution of Life

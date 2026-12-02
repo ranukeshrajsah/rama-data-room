@@ -14,6 +14,7 @@ last_reviewed: 2026-11-30
 time_period: Phanerozoic mass extinctions and recovery
 taxonomic_rank: multi
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/25_paleozoology/extinction_and_recovery/mass_extinctions_recovery_and_biodiversity.md
 ---
 
 Mass extinctions are rapid, global losses of biodiversity that reshape ecosystems and evolutionary trajectories. The fossil record documents several major extinction events, including the end-Ordovician, end-Devonian, end-Permian, end-Triassic and end-Cretaceous extinctions. Understanding these events helps explain how species and ecosystems respond to environmental change, how recovery occurs and what factors make species vulnerable.

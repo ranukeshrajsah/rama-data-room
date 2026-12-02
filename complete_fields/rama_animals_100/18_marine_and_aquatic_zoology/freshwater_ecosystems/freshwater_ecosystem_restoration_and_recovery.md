@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_ecosystem_restoration_and_recovery.md
 ---
 
 Freshwater ecosystem restoration—the active restoration of freshwater ecosystems that have been degraded or damaged—is an important tool for freshwater conservation. Freshwater ecosystems have been degraded by pollution, habitat loss, and other threats, and their restoration can help recover the ecosystem services they provide. This document describes freshwater ecosystem restoration methods, their effectiveness, and their challenges.

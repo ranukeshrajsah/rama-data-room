@@ -10,6 +10,7 @@ geographic_scope: global — all forest ecosystems
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/forest_regeneration.md
 ---
 
 **Forest regeneration** is the process by which forests establish new trees and restore or maintain forest cover after disturbance, harvest, or natural mortality. Regeneration is the foundation of sustainable forestry — without successful regeneration, harvested or disturbed forests cannot be restored. Regeneration can occur naturally (from seed or sprouts) or artificially (by planting seedlings or direct seeding).

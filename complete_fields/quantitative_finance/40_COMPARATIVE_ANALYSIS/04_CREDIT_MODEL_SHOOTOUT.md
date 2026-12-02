@@ -1,3 +1,12 @@
+---
+title: "Comparative Analysis — Credit Model Shootout: Merton vs Leland vs Reduced-Form vs Copula"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/40_COMPARATIVE_ANALYSIS/04_CREDIT_MODEL_SHOOTOUT.md
+document_type: document
+last_reviewed: 2026-11-30
+status: "Deep (expanded)"
+scope: "Head-to-head comparison of structural (Merton, Leland), reduced-form (Jarrow–Turnbull, Duffie–Singleton), and copula-based (Gaussian, t-copula) credit models for single-name and portfolio credit risk."
+---
 # Comparative Analysis — Credit Model Shootout: Merton vs Leland vs Reduced-Form vs Copula
 
 **Status:** Deep (expanded)

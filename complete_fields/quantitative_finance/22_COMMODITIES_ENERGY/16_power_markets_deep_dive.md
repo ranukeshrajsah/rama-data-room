@@ -1,3 +1,10 @@
+---
+title: "22.16 — Power Markets in Depth: Day-Ahead, Real-Time, and Scarcity Pricing Mechanics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/22_COMMODITIES_ENERGY/16_power_markets_deep_dive.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 22.16 — Power Markets in Depth: Day-Ahead, Real-Time, and Scarcity Pricing Mechanics
 
 ## 1. The Two-Settlement Electricity Market

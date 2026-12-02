@@ -10,6 +10,7 @@ geographic_scope: global — arid regions
 confidence: high
 last_reviewed: 2026-11-30
 sources: Gurevitch et al. 2011; Lambers et al. 2014; Elmqvist et al. 1993
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/desert_plants/desert_seed_bank_strategies.md
 ---
 
 Desert seed banks are reservoirs of dormant seeds that buffer populations against unpredictable rainfall. They are among the most important persistence mechanisms in arid ecosystems and determine both plant community composition and restoration outcomes.

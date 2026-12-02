@@ -18,6 +18,10 @@ sources:
 evidence_class: mathematically_proven
 related: [comp-optimization-passes, comp-code-generation, comp-compiler-architecture]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/10_COMPILERS_AND_INTERPRETERS/05_intermediate_representations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Intermediate Representations: Design, Properties, and Optimization

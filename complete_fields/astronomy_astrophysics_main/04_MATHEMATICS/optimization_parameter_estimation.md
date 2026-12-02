@@ -8,6 +8,10 @@ last_updated: 2026-11-24
 author_agent: math-dept-agent
 keywords: [optimization, parameter estimation, least squares, maximum likelihood, Bayesian inference, MCMC, gradient descent, global optimization, chi-squared, fitting]
 evidence_labels: [THEORETICALLY DERIVED, EXPERIMENTALLY ESTABLISHED, MULTI-OBSERVATION SUPPORTED, DIRECTLY OBSERVED]
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/04_MATHEMATICS/optimization_parameter_estimation.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Optimization and Parameter Estimation in Astronomy

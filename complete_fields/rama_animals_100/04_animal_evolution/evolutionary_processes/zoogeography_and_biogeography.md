@@ -11,6 +11,7 @@ geographic_scope: global
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/04_animal_evolution/evolutionary_processes/zoogeography_and_biogeography.md
 ---
 
 Zoogeography — the study of the geographic distribution of animals — seeks to explain why species occur where they do. Animal distributions are shaped by a combination of historical processes (continental drift, dispersal, vicariance, extinction) and ecological processes (habitat suitability, competition, predation). Understanding zoogeography is essential for understanding evolution, ecology, and conservation. This document reviews the principles of zoogeography, the major biogeographic regions, and the historical processes that have shaped animal distributions.

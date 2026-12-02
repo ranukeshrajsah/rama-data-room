@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/flowering/circadian_control_of_development.md
 ---
 
 **Circadian rhythms** are endogenous ~24-hour oscillations in gene expression, physiology, and behavior that persist under constant conditions but entrain to environmental cycles — primarily light/dark and temperature. In plants, the circadian clock is not merely a timekeeper for daily metabolism; it is a central regulator of development, gating photoperiodic responses, controlling stomatal rhythms, and timing defense and growth processes. It is the mechanistic basis of photoperiodism (see `photoperiodism_in_plants.md`) and interacts with vernalization and hormonal pathways to schedule flowering (see `flowering_time_genes.md`).

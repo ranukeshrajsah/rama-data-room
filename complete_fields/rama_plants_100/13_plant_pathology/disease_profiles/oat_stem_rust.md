@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; oat pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/oat_stem_rust.md
 ---
 
 **Oat stem rust** is a fungal disease of oat (*Avena sativa*) caused by the basidiomycete rust fungus *Puccinia graminis* f.sp. *avenae*. It is one of the most historically destructive diseases of oat and other cereals, having caused devastating epidemics in the early 20th century before resistant cultivars were developed. Stem rust is generally more aggressive than crown rust and can cause complete crop loss under favourable conditions. This profile also covers other oat rusts, including **oat leaf rust** (*Puccinia coronata* var. *avenae* — a form distinct from crown rust in some regions) and **oat stripe rust** (*Puccinia striiformis* f.sp. *avenae*), which have become increasingly important in some regions.

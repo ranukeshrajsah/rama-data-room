@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p18b
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
 keywords: [statistical process control, Shewhart charts, CUSUM, EWMA, process capability, Cp, Cpk, Ppk, acceptance sampling, ANSI Z1.4, ISO 2859, OC curve, Six Sigma, gage R&R, measurement systems analysis, reliability design]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/18_DOMAIN_STATISTICAL_SCIENCES/CH071_INDUSTRIAL_ENGINEERING_SOCIAL_STATISTICS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Industrial, Engineering, and Quality Statistics — SPC, Capability, Acceptance Sampling, and Measurement Systems
 

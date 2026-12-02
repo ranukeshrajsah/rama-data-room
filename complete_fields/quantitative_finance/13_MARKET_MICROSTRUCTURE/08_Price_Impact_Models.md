@@ -1,3 +1,10 @@
+---
+title: "08. Price Impact Models: From Linear Kyle to the Square-Root Law"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/13_MARKET_MICROSTRUCTURE/08_Price_Impact_Models.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 08. Price Impact Models: From Linear Kyle to the Square-Root Law
 
 ## 8.1 What Is Price Impact?

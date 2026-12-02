@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-027
 keywords: [hypnosis, meditation, altered-states, mindfulness, trance, suggestibility]
 evidence_labels: [ESTABLISHED, CONTESTED, EMERGING]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/08_CONSCIOUSNESS_SLEEP/CH027_HYPNOSIS_MEDITATION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Hypnosis, Meditation, and Altered States

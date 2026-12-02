@@ -1,3 +1,30 @@
+---
+title: "PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D21-quantum-field-theory/installments/PHYS-D21-Inst-04.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D21
+department: "V — Quantum and Fundamental Physics"
+domain_number: 21
+domain_title: Quantum Field Theory
+version: 1.0
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000 (treatise); ~7,000–8,000 this installment"
+actual_word_count: "7,029 (this installment; wc -w verified 2026-11-24; cumulative updated in continuity record and 00_metadata.json)"
+completion_status: "IN PROGRESS — Installment 4 (of 12 planned)"
+academic_level: "Postgraduate / research monograph; assumes D16, D20, D11, D02, D03, D07 at statement level"
+prerequisite_knowledge: "Relativistic kinematics, single-particle QM, classical field theory, statistical mechanics, group theory at introductory level"
+related_domains: "PHYS-D16, PHYS-D17, PHYS-D20, PHYS-D22, PHYS-D25, PHYS-D26–D30, PHYS-D33, PHYS-D42, PHYS-D46, PHYS-D47, PHYS-D50"
+mathematical_requirements: "Covariant tensor/spinor notation, functional integrals, Green's functions, loop integrals, dimensional regularization, RG flow equations, topology (survey level)"
+experimental_requirements: "None assumed; experiments documented in Part 8"
+primary_sources: "Feynman 1948–49; Schwinger 1948–51; Faddeev–Popov 1967; Becchi–Rouet–Stora 1974–76; Kugo–Ojima 1979; 't Hooft–Veltman 1972; Wilson 1969–75; Callan–Symanzik 1970; BPST 1975"
+secondary_sources: "Peskin–Schroeder; Weinberg QTF I–III; Itzykson–Zuber; Srednicki; Zinn-Justin; Greiner–Reinhardt; Coleman, Aspects of Symmetry; Zuber 2021"
+known_limitations: "Installments 5–12 pending; Parts 5–15 incomplete; §5.2.4 onward and §§5.3–5.9 deferred to Installment 5"
+next_installment: "PHYS-D21-Inst-05.md (Part 5 remainder §§5.2.2–5.9: interaction-picture evolution, Schwinger–Dyson, LSZ, Ward/Slavnov–Taylor, RG equations, anomaly equations, OPE/factorization/dispersion)"
+---
 # PHYSICS DOMAIN 21 — QUANTUM FIELD THEORY
 
 ```

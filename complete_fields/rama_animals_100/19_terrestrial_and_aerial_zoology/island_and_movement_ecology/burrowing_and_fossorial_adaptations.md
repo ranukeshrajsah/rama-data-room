@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/island_and_movement_ecology/burrowing_and_fossorial_adaptations.md
 ---
 
 Burrowing and fossorial (subterranean) life are among the most widespread and successful adaptations in the animal kingdom. Animals that live in burrows or underground have evolved remarkable morphological, physiological, and behavioural adaptations to survive in environments that are dark, confined, and often oxygen-poor. Burrowing provides protection from predators, extreme temperatures, and desiccation, and it allows animals to exploit resources that are unavailable to surface-dwelling animals. This document describes the types of burrowing animals, their adaptations, the ecological roles of burrowing, and the significance of fossorial life.

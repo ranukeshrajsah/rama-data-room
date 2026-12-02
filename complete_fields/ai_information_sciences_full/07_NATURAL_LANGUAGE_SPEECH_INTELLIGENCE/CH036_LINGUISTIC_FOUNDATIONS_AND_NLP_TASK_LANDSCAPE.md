@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div06-08
 keywords: [linguistics, phonetics, morphology, syntax, semantics, pragmatics, NLP tasks, tokenization, parsing, NER, sentiment analysis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/07_NATURAL_LANGUAGE_SPEECH_INTELLIGENCE/CH036_LINGUISTIC_FOUNDATIONS_AND_NLP_TASK_LANDSCAPE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Linguistic Foundations and the NLP Task Landscape

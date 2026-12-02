@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/moraceae.md
 ---
 
 **Moraceae** (the mulberry family; including former Cecropiaceae) is a moderate-size cosmopolitan family with roughly **1,100–1,200 species** in ~40–45 genera (POWO estimates). Members are predominantly woody plants (trees, shrubs, lianas) and some herbs characterized by **milky latex**, **alternate leaves**, **unisexual flowers** arranged in **heads or spikes**, and **multiple fruits** (e.g., mulberries, figs). The family includes many important food crops, fiber crops, and ecological keystone species.

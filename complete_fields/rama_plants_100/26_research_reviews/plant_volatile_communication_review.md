@@ -11,6 +11,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/26_research_reviews/plant_volatile_communication_review.md
 ---
 
 Plants are not silent. They emit a rich bouquet of **volatile organic compounds (VOCs)** — hundreds of compounds including terpenoids, benzenoids, nitrogen-containing volatiles, and green leaf volatiles — that mediate interactions with other plants, insects, pathogens, and the abiotic environment. This review synthesizes current understanding of plant volatile communication: the chemistry of VOCs, their ecological roles, the mechanisms of emission and perception, and the ongoing debates about their adaptive significance.

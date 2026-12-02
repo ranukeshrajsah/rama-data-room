@@ -1,3 +1,10 @@
+---
+title: "21.05 — Currency Crisis Models: Krugman, Obstfeld, and First/Second-Generation Theory"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/21_INTERNATIONAL_FINANCE/05_currency_crises.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 21.05 — Currency Crisis Models: Krugman, Obstfeld, and First/Second-Generation Theory
 
 ## 1. The Currency Crisis Literature

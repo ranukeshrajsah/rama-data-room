@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/14_agricultural_botany/plantation_crops/rubber.md
 ---
 
 **Rubber** is produced from the latex of rubber trees (*Hevea brasiliensis* Muell. Arg.) and other species in the family Euphorbiaceae. It is a major industrial crop grown on about 13 million hectares worldwide, primarily in Southeast Asia, Africa, and Latin America.

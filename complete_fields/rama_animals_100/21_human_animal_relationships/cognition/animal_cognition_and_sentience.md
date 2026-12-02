@@ -10,6 +10,7 @@ evidence_type: review
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/21_human_animal_relationships/cognition/animal_cognition_and_sentience.md
 ---
 
 Animal cognition is the study of mental processes in animals—including perception, attention, memory, learning, reasoning, problem-solving, and consciousness. Sentience is the capacity to experience feelings and emotions. This document covers the state of knowledge about animal cognition and sentience, with emphasis on the diversity of cognitive abilities across animals.

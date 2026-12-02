@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/ecosystem_functions/decomposition_and_detrital_food_webs.md
 ---
 
 **Decomposition** is the breakdown of dead organic matter — plant litter, dead roots, animal remains — into simpler compounds by microbes and detritivores. It is a fundamental ecosystem process that recycles nutrients, releases carbon, and supports detrital food webs. In most ecosystems, the majority of plant production is not consumed by herbivores but enters the detrital pathway through decomposition (see `primary_productivity.md`, `nutrient_cycling.md`, `carbon_sequestration_by_plants.md`).

@@ -1,3 +1,10 @@
+---
+title: "10. Long Memory: ARFIMA and FIGARCH"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/10_Long_Memory_ARFIMA_FIGARCH.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 10. Long Memory: ARFIMA and FIGARCH
 
 ## 10.1 The Long-Memory Phenomenon

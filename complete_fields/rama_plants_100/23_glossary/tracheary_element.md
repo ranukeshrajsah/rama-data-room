@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/tracheary_element.md
 ---
 
 **Tracheary elements** are the water-conducting cells of xylem — dead at maturity, with lignified walls forming continuous tubes. They include **tracheids** (long, tapered cells with bordered pits) and **vessel elements** (short, wide cells with perforation plates). Tracheary elements are the defining cells of xylem and are found in all vascular plants.

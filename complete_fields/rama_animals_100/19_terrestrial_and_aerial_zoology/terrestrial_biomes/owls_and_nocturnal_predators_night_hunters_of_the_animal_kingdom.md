@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/terrestrial_biomes/owls_and_nocturnal_predators_night_hunters_of_the_animal_kingdom.md
 ---
 
 Owls and nocturnal predators—animals that hunt at night—are among the most fascinating and ecologically important predators on Earth. They have evolved remarkable adaptations to nocturnal life, including exceptional hearing, low-light vision, and silent flight. This document describes owl ecology, nocturnal predator adaptations, and their ecological roles.

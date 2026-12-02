@@ -1,3 +1,11 @@
+---
+title: "12 — Cloud Object Storage"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/18_DATA_ENGINEERING/12_CLOUD_OBJECT_STORAGE.md
+document_type: document
+last_reviewed: 2024-01-15
+in_finance: "S3 for data lakes, market data archives, model artifacts, backups."
+---
 # 12 — Cloud Object Storage
 
 ## 12.1 Object storage fundamentals

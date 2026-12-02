@@ -1,3 +1,10 @@
+---
+title: GLOSSARY AND TERMINOLOGY
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/33_GLOSSARIES_DICTIONARIES/LEGACY_MASTER_GLOSSARY.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # GLOSSARY AND TERMINOLOGY
 
 **Microbiology Master Corpus — Edition 1**

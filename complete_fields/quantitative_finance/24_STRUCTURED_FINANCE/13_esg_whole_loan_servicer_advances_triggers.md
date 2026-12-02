@@ -1,3 +1,10 @@
+---
+title: "13. ESG Securitization, Whole Loans vs. Securitized, Servicer Advances, and Triggers"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/13_esg_whole_loan_servicer_advances_triggers.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 13. ESG Securitization, Whole Loans vs. Securitized, Servicer Advances, and Triggers
 
 ## 13.1 Introduction

@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — SA-CCR, ISDA SIMM, and Collateral/Margin Rules"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/05_SA_CCR_SIMM_COLLATERAL.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "The quantitative mechanics of the Standardised Approach for Counterparty Credit Risk (SA-CCR), ISDA Standard Initial Margin Model (SIMM), variation and initial margin rules, eligible collateral, haircuts, and the impact on XVA and funding."
+---
 # Regulatory Analysis — SA-CCR, ISDA SIMM, and Collateral/Margin Rules
 
 **Status:** Deep  

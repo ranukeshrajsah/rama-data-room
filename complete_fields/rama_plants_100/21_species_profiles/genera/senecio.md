@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/senecio.md
 ---
 
 *Senecio* L. is one of the largest genera of flowering herbs in the family Asteraceae, containing roughly 1,000–1,500 species distributed worldwide. Groundsels are among the most diverse of all plants, with a wide range of growth forms and habitats.

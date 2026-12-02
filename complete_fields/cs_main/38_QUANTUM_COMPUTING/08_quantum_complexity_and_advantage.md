@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "mathematically_proven"
 related: ["qc-001", "qc-005", "qc-006", "qc-007"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/38_QUANTUM_COMPUTING/08_quantum_complexity_and_advantage.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quantum Complexity and Computational Advantage

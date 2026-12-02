@@ -1,3 +1,10 @@
+---
+title: "Changelog — Economics Master Corpus"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/42_VERSION_HISTORY/CHANGELOG.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Changelog — Economics Master Corpus
 
 Per-wave change log. All activity dated **2026-11-24** (single build session; waves are logical phases). Status labels per `01_CORPUS_ARCHITECTURE/ARCHITECTURE_AND_PROTOCOLS.md`.

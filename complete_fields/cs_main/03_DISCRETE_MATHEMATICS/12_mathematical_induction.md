@@ -14,6 +14,10 @@ abstract: "Mathematical induction: weak and strong induction, structural inducti
 keywords: [mathematical induction, strong induction, structural induction, well-ordering, proof technique]
 sources: [Rosen "Discrete Mathematics", Enderton "A Mathematical Introduction to Logic", Cormen "Introduction to Algorithms"]
 related: [dm-recurrence-relations, dm-graph-theory, dm-trees]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/03_DISCRETE_MATHEMATICS/12_mathematical_induction.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Mathematical Induction: Proof Technique

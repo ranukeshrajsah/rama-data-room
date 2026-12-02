@@ -1,4 +1,4 @@
-\---
+---
 id: "15-02"
 title: "Memory Controllers and DRAM Architecture: From DDR to HBM"
 domain: "Hardware Design"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "officially_specified"
 related: ["13-09", "15-04"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/15_HARDWARE_DESIGN/02_memory_controllers_and_dram.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Memory Controllers and DRAM Architecture
 

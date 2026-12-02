@@ -11,6 +11,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Bradbury & Vehrencamp 2012; Wiley 1994; Ruxton et al. 2004; Mitchell & Thompson 1986
+corpus_path: complete_fields/rama_animals_100/13_sensory_systems_and_communication/communication/deception_and_manipulation_in_animal_signals.md
+document_type: document
 ---
 
 Not all animal signals are honest. Deception — sending signals that mislead receivers — is widespread in animal communication, from false alarm calls to mimicry to sexual deception. This document covers the mechanisms, diversity, and evolutionary dynamics of deceptive signalling.

@@ -575,6 +575,10 @@ source_note: >
   Unborn teaching; sub-topics (the Unborn/fushō, the discriminating mind,
   Rinzai Zen, relations to Hakuin/Dōgen/Pure Land/Chan, the Bankei Zenji
   Hōgo) should become independent knowledge.topic records.
+corpus_id: book_of_names
+corpus_path: the_book_of_names_by_ran/bankei.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 # Bankei Yōtaku
 

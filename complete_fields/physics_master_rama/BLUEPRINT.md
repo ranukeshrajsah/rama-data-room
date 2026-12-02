@@ -1,3 +1,15 @@
+---
+title: MASTER PHYSICS CORPUS BLUEPRINT
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/BLUEPRINT.md
+document_type: meta
+last_reviewed: 2026-11-24
+document_id: CORPUS-BLUEPRINT-001
+version: 1.0
+date_created: 2026-11-24
+research_cutoff_date: "2026-11-24 (literature cutoff per-domain; refreshed at each treatise's Part 15)"
+status: "Active — governs all treatise generation"
+---
 # MASTER PHYSICS CORPUS BLUEPRINT
 
 **DOCUMENT ID:** CORPUS-BLUEPRINT-001

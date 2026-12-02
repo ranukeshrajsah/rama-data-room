@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Fry et al. 2009; Whittington & Cochran 1985; Mackessy 2002; Casewell et al. 2013
+corpus_path: complete_fields/rama_animals_100/12_animal_adaptations/defensive_and_specialist_adaptations/venom_and_toxins.md
+document_type: document
 ---
 
 Venom and toxins are chemical weapons — animals producing and delivering toxins for predation or defence. Venom is actively delivered (via fangs, stingers, spines); poison is passively encountered (consumed, contacted). Toxins include proteins, peptides, alkaloids — targeting nervous systems, blood, muscles. This document examines venom and toxins in depth.

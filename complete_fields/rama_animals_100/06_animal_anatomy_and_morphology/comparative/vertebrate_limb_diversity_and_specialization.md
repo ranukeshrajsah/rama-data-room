@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/06_animal_anatomy_and_morphology/comparative/vertebrate_limb_diversity_and_specialization.md
 ---
 
 **Vertebrate limb diversity** reflects the remarkable evolutionary radiation of tetrapod appendages — from fish fins to tetrapod limbs to specialized structures for flight, swimming, digging, climbing, and running. This document covers limb morphology, developmental mechanisms, and functional specialization across vertebrate groups.

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-spec
 keywords: [hybridization, introgression, hybrid zones, adaptive introgression, heterosis, hybrid speciation, conservation genetics]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/06_SPECIATION_AND_ORIGIN_OF_SPECIES/23_hybridization_and_introgression.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Hybridization and Introgression

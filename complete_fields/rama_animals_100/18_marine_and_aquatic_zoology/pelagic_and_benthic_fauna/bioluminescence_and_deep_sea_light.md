@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/bioluminescence_and_deep_sea_light.md
 ---
 
 Bioluminescence—the production of light by living organisms—is one of the most widespread and spectacular adaptations in the animal kingdom. It is found in bacteria, protists, jellyfish, squid, fish, crustaceans, echinoderms, and many other marine animals, and it plays critical roles in predator-prey interactions, communication, camouflage, and reproduction. In the deep sea, where sunlight does not penetrate, bioluminescence is the dominant form of visual communication and is used by the majority of animals. This document describes the chemistry and biology of bioluminescence, its functions, its distribution across animal groups, and its ecological significance.

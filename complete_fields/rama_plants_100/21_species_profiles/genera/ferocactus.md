@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/ferocactus.md
 ---
 
 *Ferocactus* Britton & Rose is a genus of cacti in the family Cactaceae, comprising roughly 25–30 species of large, globose to cylindrical cacti native to Mexico and the southwestern United States. The genus is best known for its "barrel cacti" — large, ribbed, spiny plants — and its importance in cactus horticulture.

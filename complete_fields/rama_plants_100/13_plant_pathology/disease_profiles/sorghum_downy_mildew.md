@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Odvody & Frederick 1983; Thakur & Williams 1980
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/sorghum_downy_mildew.md
 ---
 
 **Sorghum downy mildew** is caused by the oomycete *Peronosclerospora sorghi* (Sacc.) Shaw. It is one of the most important diseases of sorghum (*Sorghum bicolor*) in Africa, India, and the Americas, causing yield losses through stunting, chlorosis, and sterility. See `downy_mildews.md` for general downy-mildew biology and `grape_downy_mildew.md` for the grape form.

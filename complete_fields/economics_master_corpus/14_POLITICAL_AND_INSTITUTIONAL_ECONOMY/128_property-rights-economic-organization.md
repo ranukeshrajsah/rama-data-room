@@ -5,6 +5,10 @@ department: Political and Institutional Economy
 status: DRAFT COMPLETE
 agent: devin-specialist-institutional-economics
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/14_POLITICAL_AND_INSTITUTIONAL_ECONOMY/128_property-rights-economic-organization.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # 128 — Property Rights and Economic Organization

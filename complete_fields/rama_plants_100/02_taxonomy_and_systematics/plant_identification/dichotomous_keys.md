@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/dichotomous_keys.md
 ---
 
 A **dichotomous key** is the most common form of identification key: at each step, the user chooses between two contrasting statements (a couplet) until a single taxon name is reached. Dichotomous keys are used in field guides, floras, and technical manuals because they are simple, require no special equipment, and can be printed in any format. This document describes the structure, construction, and practical use of dichotomous keys; see `identification_keys.md`, `multi_access_and_computer_keys.md`, `morphological_identification.md`, and `identification_uncertainty.md`.

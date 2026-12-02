@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/freshwater_ecosystems/freshwater_crayfish_ecology_and_keystone_species.md
 ---
 
 Freshwater crayfish—crustaceans of the families Astacidae, Cambaridae, and Parastacidae—are among the most diverse and ecologically important animals in freshwater ecosystems. They play critical roles in nutrient cycling, detritus processing, and food webs, and they are considered keystone species in many freshwater ecosystems. This document describes freshwater crayfish ecology, their diversity, and their ecological importance.

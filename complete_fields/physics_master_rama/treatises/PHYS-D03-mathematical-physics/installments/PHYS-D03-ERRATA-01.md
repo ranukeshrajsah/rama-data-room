@@ -1,3 +1,13 @@
+---
+title: "PHYS-D03 — ERRATA 01 (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/installments/PHYS-D03-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-30
+location: "Inst-06 §6.2, displayed formula and following sentence."
+error: "The formula reads `G(x,ξ) = (1/4π){1/|x−ξ| − (|ξ|/a)/|x−ξ*|}` with \"the image has strength −|ξ|/a\". The ratio is inverted."
+correction: "For source at ξ inside sphere |x| = a, image at ξ* = (a²/|ξ|²)ξ with strength −(a/|ξ|) (i.e., image charge −qa/d, d = |ξ|):"
+---
 # PHYS-D03 — ERRATA 01 (2026-11-24)
 
 Corrections issued per S4 protocol following `audit/PHYS-D03_AUDIT.md`. Installment prose is NOT silently rewritten; these dated notes are the authoritative corrections. Where a correction affects a displayed formula, the corrected text below is authoritative.

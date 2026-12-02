@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; Rotem 1994; Small & Rowe 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/early_blight.md
 ---
 
 **Early blight** is a common foliar disease of potato (*Solanum tuberosum*) and tomato (*Solanum lycopersicum*), caused by the ascomycete fungus *Alternaria solani*. Despite its name it often appears mid-season and is frequently confused with late blight (*Phytophthora infestans*); see `late_blight.md`.

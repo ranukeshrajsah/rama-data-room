@@ -6,6 +6,10 @@ path: 02_GEOLOGY/physical_geology/rocks_minerals_field_guide
 authoring_agent: AG-02
 date: 2026-11-24
 status: first_pass
+corpus_id: earth_science
+corpus_path: complete_fields/earth_science/02_GEOLOGY/physical_geology/rocks_minerals_field_guide.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Rocks and Minerals Field Guide

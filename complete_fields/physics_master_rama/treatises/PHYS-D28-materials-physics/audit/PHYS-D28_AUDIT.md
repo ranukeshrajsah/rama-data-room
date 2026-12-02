@@ -1,3 +1,12 @@
+---
+title: "PHYS-D28 MATERIALS PHYSICS — INDEPENDENT SCIENTIFIC AUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D28-materials-physics/audit/PHYS-D28_AUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+audit_date: "2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (the auditor did not write the document) · **Scope:** all 8 installments (`installments/PHYS-D28-Inst-01.md` … `Inst-08.md`), `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `00_metadata.json`, `MASTER_DIRECTIVE.md`, `BLUEPRINT.md`, `standards/STANDARDS_ADDENDUM.md`."
+method: "full read of all 8,858 lines of installment prose; every worked example re-derived with unit checks; every inline `[Bn]` citation key checked against `plan/BIBLIOGRAPHY.md` (53 entries); TOC allocation vs delivered word count reconciled against the ACTUAL MAPPING table; boundary claims checked against Part 11's own boundary map."
+---
 # PHYS-D28 MATERIALS PHYSICS — INDEPENDENT SCIENTIFIC AUDIT
 
 **Audit date:** 2026-11-24 · **Auditor:** independent pass per `standards/AUDIT_PROMPT.md` (the auditor did not write the document) · **Scope:** all 8 installments (`installments/PHYS-D28-Inst-01.md` … `Inst-08.md`), `plan/RECONNAISSANCE.md`, `plan/TOC_AND_ALLOCATION.md`, `plan/BIBLIOGRAPHY.md`, `00_metadata.json`, `MASTER_DIRECTIVE.md`, `BLUEPRINT.md`, `standards/STANDARDS_ADDENDUM.md`.

@@ -1,3 +1,10 @@
+---
+title: Pachacamac
+corpus_id: figures
+corpus_path: figures/pachacamac.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Pachacamac
 
 Pachacamac was both the name of a major pre-Columbian oracle deity and the name of the vast ceremonial center built to venerate that deity on the central coast of Peru. The oracle of Pachacamac, located about 30 kilometers south of modern Lima, was one of the most important religious sites in the Andean world and drew pilgrims from across the region for centuries before European contact.

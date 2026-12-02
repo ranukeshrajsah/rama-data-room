@@ -13,6 +13,10 @@ sources: ["VMware documentation", "KVM documentation", "Docker documentation", "
 evidence_class: widely_accepted_practice
 related: ["os-002", "os-013", "os-016"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/17_OPERATING_SYSTEMS/14_virtualization_and_containers.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Virtualization and Containers

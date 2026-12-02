@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/genomics_omics_biotechnology/genome_assembly_annotation_and_quality.md
 ---
 
 # Genome Assembly and Annotation — Methods and Quality Assessment

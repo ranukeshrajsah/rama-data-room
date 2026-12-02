@@ -4,10 +4,10 @@
  "corpus": "rama_data_room",
  "sections": {
   "complete_fields": {
-   "files": 10943,
-   "bytes": 222220407,
+   "files": 10929,
+   "bytes": 224841985,
    "extensions": {
-    ".md": 9730,
+    ".md": 9716,
     ".png": 615,
     ".json": 221,
     ".jsonl": 200,
@@ -22,29 +22,47 @@
    }
   },
   "default": {
-   "files": 2,
-   "bytes": 72410433,
+   "files": 1,
+   "bytes": 36231614,
    "extensions": {
-    ".jsonl": 2
+    ".jsonl": 1
    }
   },
   "figures": {
-   "files": 536,
-   "bytes": 22576081,
+   "files": 538,
+   "bytes": 22778917,
    "extensions": {
-    ".md": 536
+    ".md": 536,
+    ".tsv": 1,
+    ".json": 1
+   }
+  },
+  "knowledge_source": {
+   "files": 1,
+   "bytes": 0,
+   "extensions": {
+    ".jsonl": 1
+   }
+  },
+  "knowledge_store": {
+   "files": 1,
+   "bytes": 0,
+   "extensions": {
+    ".jsonl": 1
    }
   },
   "main": {
-   "files": 72,
-   "bytes": 4627577,
+   "files": 74,
+   "bytes": 4669317,
    "extensions": {
-    ".md": 72
+    ".md": 72,
+    ".tsv": 1,
+    ".json": 1
    }
   },
   "rich": {
    "files": 113,
-   "bytes": 939598,
+   "bytes": 943037,
    "extensions": {
     ".json": 28,
     ".md": 17,
@@ -58,16 +76,9 @@
     ".html": 3
    }
   },
-  "topics": {
-   "files": 10,
-   "bytes": 1690123,
-   "extensions": {
-    ".txt": 10
-   }
-  },
   "the_book_of_names_by_ran": {
    "files": 60,
-   "bytes": 6841039,
+   "bytes": 6848045,
    "extensions": {
     ".md": 56,
     ".jsonl": 2,
@@ -75,23 +86,18 @@
     ".json": 1
    }
   },
-  "knowledge_source": {
-   "files": 1,
-   "bytes": 36231614,
+  "topics": {
+   "files": 12,
+   "bytes": 1695977,
    "extensions": {
-    ".jsonl": 1
-   }
-  },
-  "knowledge_store": {
-   "files": 1,
-   "bytes": 36231614,
-   "extensions": {
-    ".jsonl": 1
+    ".md": 10,
+    ".tsv": 1,
+    ".json": 1
    }
   }
  },
  "totals": {
-  "files": 11738,
-  "bytes": 403768486
+  "files": 11729,
+  "bytes": 298008892
  }
 }

@@ -1,3 +1,10 @@
+---
+title: Planck
+corpus_id: figures
+corpus_path: figures/planck.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                        MAX PLANCK
                     A Comprehensive Scientific Biography

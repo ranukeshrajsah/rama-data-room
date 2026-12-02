@@ -13,6 +13,10 @@ sources: ["Leslie Lamport — Time, Clocks, and the Ordering of Events", "Herlih
 evidence_class: widely_accepted_practice
 related: ["os-003", "os-006", "conc-004", "conc-005"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/18_CONCURRENCY_AND_PARALLELISM/01_concurrency_foundations.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Concurrency Foundations

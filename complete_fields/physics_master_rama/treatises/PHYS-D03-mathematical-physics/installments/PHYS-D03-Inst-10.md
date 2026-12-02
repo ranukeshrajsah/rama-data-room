@@ -1,3 +1,23 @@
+---
+title: MATHEMATICAL PHYSICS
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D03-mathematical-physics/installments/PHYS-D03-Inst-10.md
+document_type: treatise
+last_reviewed: 2026-11-24
+document_id: PHYS-D03
+department: "I — Foundations of Physics"
+domain_number: 03
+domain_title: Mathematical Physics
+version: 1.9
+date_created: 2026-11-24
+last_revised: 2026-11-24
+research_cutoff_date: 2026-11-24
+target_word_count: "80,000"
+actual_word_count: "4,009 (wc -w, this installment; cumulative 58,288 per verified wc -w totals)"
+completion_status: "IN PROGRESS — Installment 10 of ~30 (see continuity record)"
+academic_level: Graduate / research monograph
+prerequisite_knowledge: "Advanced calculus, complex analysis, linear algebra, ODE/PDE through Ch. 9, special functions"
+---
 # MATHEMATICAL PHYSICS
 
 ```

@@ -8,6 +8,10 @@ last_updated: 2026-11-25
 author_agent: evo-agent-eco
 keywords: [adaptation, temperature, water, salinity, oxygen, light, pressure, nutrients, stress, extreme environments]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED, HISTORICAL]
+corpus_id: evolutionary_biology
+corpus_path: complete_fields/evolutionary_biology_full/12_ECOLOGICAL_AND_ENVIRONMENTAL_EVOLUTION/51_adaptation_to_environmental_conditions.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Adaptation to Environmental Conditions

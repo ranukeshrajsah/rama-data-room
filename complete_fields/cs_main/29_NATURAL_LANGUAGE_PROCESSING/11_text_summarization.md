@@ -14,6 +14,10 @@ sources: [Jurafsky & Martin SLP ch. 22, Nallapati et al. 2016 summarization, See
 evidence_class: widely_accepted_practice
 related: [nlp-10, nlp-05, nlp-07]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/29_NATURAL_LANGUAGE_PROCESSING/11_text_summarization.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Text Summarization: Extractive, Abstractive, and Neural Approaches

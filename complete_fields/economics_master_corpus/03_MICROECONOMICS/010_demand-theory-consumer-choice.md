@@ -5,6 +5,10 @@ department: Microeconomics
 status: DRAFT COMPLETE
 agent: agent-micro
 date: 2026-11-24
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/03_MICROECONOMICS/010_demand-theory-consumer-choice.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Demand Theory and Consumer Choice

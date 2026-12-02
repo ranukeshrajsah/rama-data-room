@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/pelagic_and_benthic_fauna/fish_schooling_and_shoaling_behavior.md
 ---
 
 Fish schooling and shoaling—living in groups—are among the most common and important behaviors in fish. Schooling refers to coordinated swimming in a tight formation, while shoaling refers to loose grouping without coordinated movement. Both behaviors provide benefits such as predator avoidance, foraging efficiency, and reproductive success. This document describes fish schooling and shoaling behavior, the mechanisms that coordinate it, and its ecological significance.

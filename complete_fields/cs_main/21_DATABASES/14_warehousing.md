@@ -19,6 +19,10 @@ evidence_class: widely_accepted_practice
 related: [db-13-olap-stores, ds-06-pipelines, ds-08-big-data-architecture]
 verification_status: reviewed
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/21_DATABASES/14_warehousing.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Data Warehousing, Lakes, and Lakehouses

@@ -1,3 +1,11 @@
+---
+title: "11 — Monte Carlo Simulation: Methods, Variance Reduction, and Quasi-Monte Carlo"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/17_NUMERICAL_METHODS/11_MONTE_CARLO_VARIANCE_REDUCTION.md
+document_type: document
+last_reviewed: 2026-11-30
+central_limit_theorem: "$\\sqrt{N}(\\hat\\mu_N - \\mu) \\xrightarrow{d} N(0, \\sigma_f^2)$ — confidence intervals via $\\hat\\mu_N \\pm z_{\\alpha/2} S_N/\\sqrt{N}$ where $S_N^2$ is the sample variance."
+---
 # 11 — Monte Carlo Simulation: Methods, Variance Reduction, and Quasi-Monte Carlo
 
 ## 11.1 Monte Carlo integration

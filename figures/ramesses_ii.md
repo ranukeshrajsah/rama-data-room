@@ -1,3 +1,10 @@
+---
+title: Ramesses ii
+corpus_id: figures
+corpus_path: figures/ramesses_ii.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    RAMESSES II
       THE GREAT PHARAOH OF THE NEW KINGDOM

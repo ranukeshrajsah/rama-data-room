@@ -11,6 +11,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/06_crosscutting/sensory_ecology.md
 ---
 
 Sensory ecology examines how animals use sensory information to find food, avoid predators, locate mates, and navigate their environment. Invertebrates have evolved diverse sensory systems adapted to their habitats and lifestyles.

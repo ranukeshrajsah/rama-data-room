@@ -14,6 +14,10 @@ abstract: "Jeannette Wing's formulation of computational thinking as a general p
 keywords: [computational thinking, decomposition, pattern recognition, abstraction, algorithmic thinking, Jeannette Wing]
 sources: [Wing 2006 "Computational thinking" Communications of the ACM, Wing 2011 "Research notebook: Computational thinking", CSTA/ISTE K-12 CS Framework]
 related: [cs-foundations-abstraction, cs-foundations-definition-scope]
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/02_FOUNDATIONS_OF_COMPUTER_SCIENCE/06_computational_thinking.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Computational Thinking

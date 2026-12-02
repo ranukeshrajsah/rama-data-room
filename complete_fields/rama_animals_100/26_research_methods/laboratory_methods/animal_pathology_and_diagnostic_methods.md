@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/26_research_methods/laboratory_methods/animal_pathology_and_diagnostic_methods.md
 ---
 
 # Animal Pathology and Diagnostic Methods in Zoological Research

@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/22_comparative_biology/annual_vs_perennial_life_cycles.md
 ---
 
 **Annuals** complete their life cycle — germination, growth, reproduction, death — within a single growing season (or less). **Perennials** live for more than two years, often reproducing repeatedly. The annual–perennial boundary is a life-history continuum: biennials (two-year cycles), short-lived perennials, and perennial herbs blur the categories, and some species shift between strategies depending on conditions. The contrast is a fundamental trade-off between rapid reproduction and long-term persistence.

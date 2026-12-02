@@ -1,3 +1,12 @@
+---
+title: "Regulatory Analysis — MiFID II, MAR, GDPR Financial Data, and PSD2/Open Banking"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/38_REGULATORY_DOCUMENTS/07_MIFID_II_MAR_GDPR_PSD2.md
+document_type: document
+last_reviewed: 2026-11-30
+status: Deep
+scope: "European conduct, market-structure, data-protection, and open-banking rules affecting quantitative finance. The analysis emphasizes practical model implications, data flows, compliance architecture, and quantitative opportunities."
+---
 # Regulatory Analysis — MiFID II, MAR, GDPR Financial Data, and PSD2/Open Banking
 
 **Status:** Deep  

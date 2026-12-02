@@ -1,3 +1,10 @@
+---
+title: Charlemagne
+corpus_id: figures
+corpus_path: figures/charlemagne.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         CHARLEMAGNE
                     A Comprehensive Biography

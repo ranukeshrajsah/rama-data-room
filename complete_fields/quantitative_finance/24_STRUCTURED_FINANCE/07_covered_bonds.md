@@ -1,3 +1,10 @@
+---
+title: "07. Covered Bonds: The Dual-Recourse European Securitization"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/24_STRUCTURED_FINANCE/07_covered_bonds.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 07. Covered Bonds: The Dual-Recourse European Securitization
 
 ## 7.1 Introduction

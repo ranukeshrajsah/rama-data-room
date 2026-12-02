@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/02_taxonomy_and_systematics/plant_identification/identification_keys.md
 ---
 
 An **identification key** is a structured decision tool that leads a user from observable characters of an unknown specimen to its name. Keys are the primary instrument of plant identification: they encode a classification's diagnostic characters into a sequence of couplets that progressively narrow the possibilities. This document covers the principles, types, construction, and limitations of identification keys; see `dichotomous_keys.md`, `multi_access_and_computer_keys.md`, `morphological_identification.md`, and `identification_uncertainty.md`.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p22b
 keywords: [density estimation, contour plots, MDS, t-SNE, UMAP, parallel coordinates, heatmaps, survival curves, forest plots, calibration plots]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/22_STATISTICAL_VISUALIZATION/CH096_ADVANCED_STATISTICAL_VISUALIZATION_I.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 # Advanced Statistical Visualization I — Density, Projection, and Model-Based Displays
 

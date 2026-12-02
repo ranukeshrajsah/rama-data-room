@@ -1,3 +1,10 @@
+---
+title: "09 — Career Development, Mentorship, and Managing Model Failure in Production"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/29_PROFESSIONAL_PRACTICE/09_career_development_mentorship_model_failure.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 09 — Career Development, Mentorship, and Managing Model Failure in Production
 
 ## 9.1 Career Development

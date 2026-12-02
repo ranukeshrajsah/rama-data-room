@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: CABI Compendium; Kelnarová et al. 2011; Stenlid et al. 2011; Skovsgaard et al. 2010
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/ash_dieback.md
 ---
 
 **Ash dieback** (also called **Chalara dieback**) is a devastating fungal disease of European ash (*Fraxinus excelsior` L.) and related *Fraxinus` species, caused by the ascomycete *Hymenoscyphus fraxineus` (T. Kowalski) Baral, Queloz & Hosoya (teleomorph) / *Chalara fraxinea` T. Kowalski (anamorph). It causes crown dieback, leaf loss, and tree death; it is the most serious disease of European ash in recent history.

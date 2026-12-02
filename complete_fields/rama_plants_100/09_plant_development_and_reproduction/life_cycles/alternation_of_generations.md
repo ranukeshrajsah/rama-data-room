@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Graham, Graham & Wilcox 2006; Raven et al. 2013; Goffinet et al. 2009
+corpus_path: complete_fields/rama_plants_100/09_plant_development_and_reproduction/life_cycles/alternation_of_generations.md
 ---
 
 **Alternation of generations** is the reproductive cycle shared by all land plants and their closest algal relatives, in which a multicellular diploid phase (the **sporophyte**) alternates with a multicellular haploid phase (the **gametophyte**). Unlike the simple alternation seen in many algae, in plants the generations differ in size, complexity, and nutrition, and the pattern varies enormously among plant groups — from forms in which the two generations are morphologically nearly identical, to bryophytes in which the gametophyte dominates and is dominant for the plant's whole life, to seed plants in which the gametophyte is reduced to a handful of cells.

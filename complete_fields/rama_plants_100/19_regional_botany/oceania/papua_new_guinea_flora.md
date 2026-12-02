@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/oceania/papua_new_guinea_flora.md
 ---
 
 **Papua New Guinea (PNG) flora** comprises the vascular plants of **Papua New Guinea** — the eastern half of the island of New Guinea plus its offshore islands — the most botanically diverse region in the Pacific and one of the most diverse in the world, with an estimated **15,000–20,000 vascular plant species**, exceptionally high endemism (especially in the highlands and on oceanic islands), and a flora shaped by its position at the junction of the Australian and Pacific biogeographic realms — see *malesian_flora.md* for the Malesian context and *new_caledonia_flora.md* for the adjacent island flora.

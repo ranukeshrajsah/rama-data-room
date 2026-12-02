@@ -1,3 +1,11 @@
+---
+title: "Economics × Information Theory — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_information_theory.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Shannon information theory and its economic applications — prices as information, rational inattention, signaling, data economics — and where syntactic information theory misses economic content."
+---
 # Economics × Information Theory — Method Transfer Notes
 
 **Scope:** Shannon information theory and its economic applications — prices as information, rational inattention, signaling, data economics — and where syntactic information theory misses economic content.

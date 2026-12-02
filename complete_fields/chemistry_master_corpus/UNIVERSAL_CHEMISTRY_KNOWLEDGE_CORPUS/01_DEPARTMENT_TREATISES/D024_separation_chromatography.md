@@ -1,3 +1,10 @@
+---
+title: "D024 — Separation Science and Chromatography"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D024_separation_chromatography.md
+document_type: document
+last_reviewed: 2026-11-24
+---
 # D024 — Separation Science and Chromatography
 - Domain ID: D024
 - Department: V — Analytical and Measurement Chemistry

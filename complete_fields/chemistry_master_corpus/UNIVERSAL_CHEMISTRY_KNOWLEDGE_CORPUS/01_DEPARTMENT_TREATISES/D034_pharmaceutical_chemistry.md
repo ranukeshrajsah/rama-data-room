@@ -1,3 +1,10 @@
+---
+title: "D034 — Pharmaceutical Chemistry"
+corpus_id: chemistry
+corpus_path: complete_fields/chemistry_master_corpus/UNIVERSAL_CHEMISTRY_KNOWLEDGE_CORPUS/01_DEPARTMENT_TREATISES/D034_pharmaceutical_chemistry.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 # D034 — Pharmaceutical Chemistry
 - Domain ID: D034
 - Department: VII — Biological, Medical and Pharmaceutical Chemistry

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/himalayan_elevational_zonation.md
 ---
 
 **Himalayan elevational zonation** describes the systematic change in vegetation with altitude — from tropical foothills to nival zones — compressed within a few hundred kilometers of horizontal distance but spanning 8,000+ meters of relief. The Himalaya shows one of the steepest elevational gradients on Earth.

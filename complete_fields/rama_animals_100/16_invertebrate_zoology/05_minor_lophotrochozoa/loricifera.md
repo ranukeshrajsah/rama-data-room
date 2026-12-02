@@ -13,6 +13,7 @@ last_reviewed: 2026-11-30
 sources: see References section
 taxonomic_rank: phylum
 anatomical_system: integumentary, digestive, nervous, reproductive
+corpus_path: complete_fields/rama_animals_100/16_invertebrate_zoology/05_minor_lophotrochozoa/loricifera.md
 ---
 
 Loriciferans (brush heads) are microscopic, segmented, pseudocoelomate animals, typically 0.1–0.5 mm long, that live in marine sediments. They are among the most recently discovered animal phyla (described in 1983) and are known for their unique "lorica"—a rigid, flower-like head structure.

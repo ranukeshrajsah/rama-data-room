@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; Mansfield et al. 2012; Toth et al. 2003; Carroll et al. 2006
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/bacterial_diseases/soft_rots_and_cankers.md
 ---
 
 **Soft rots** and **cankers** are bacterial plant diseases caused by bacteria that degrade plant cell walls, causing tissue maceration and death. They affect a wide range of crops and are often associated with high humidity and warm temperatures.

@@ -13,6 +13,10 @@ status: "DRAFT COMPLETE"
 sources: ["Church, 'An unsolvable problem of elementary number theory' (1936)", "Kleene, Introduction to Metamathematics", "Barendregt, The Lambda Calculus"]
 evidence_class: "mathematically_proven"
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/07_THEORY_OF_COMPUTATION/10_computable_functions_lambda.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Computable Functions, Recursion, and Lambda Calculus

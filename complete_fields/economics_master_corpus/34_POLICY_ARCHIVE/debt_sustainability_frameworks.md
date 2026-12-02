@@ -5,6 +5,10 @@ domain: 13
 date: 2026-11-24
 status: DRAFT COMPLETE
 agent: policy-archive-expansion
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/34_POLICY_ARCHIVE/debt_sustainability_frameworks.md
+document_type: document
+last_reviewed: 2026-11-24
 ---
 
 # Debt Sustainability Frameworks

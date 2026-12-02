@@ -1,3 +1,10 @@
+---
+title: Jennifer doudna
+corpus_id: figures
+corpus_path: figures/jennifer_doudna.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         JENNIFER DAUDNA
           A Comprehensive Scientific Biography

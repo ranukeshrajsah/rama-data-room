@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-final-gapfill
 keywords: [multilingual terminology, cross-lingual, machine translation, low-resource languages, localization, typology, transliteration, code-switching, multilingual models]
 evidence_labels: [ESTABLISHED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/29_GLOSSARIES_DICTIONARIES/CH148_MULTILINGUAL_TERMINOLOGY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Multilingual Terminology and Cross-Lingual AI Terms

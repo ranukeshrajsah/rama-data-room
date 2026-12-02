@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p9-11
 keywords: [glycolysis, Embden-Meyerhof, Entner-Doudoroff, pentose phosphate pathway, TCA cycle, citric acid cycle, glyoxylate cycle, gluconeogenesis, phosphoenolpyruvate, pyruvate, acetyl-CoA, NADH, carbon metabolism, anaplerosis]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/10_MICROBIAL_METABOLISM/CH052_CENTRAL_CARBON_METABOLISM.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Central Carbon Metabolism in Microbes — Glycolysis, Pentose Phosphate, Entner–Doudoroff, TCA Cycle, and Glyoxylate Shunt

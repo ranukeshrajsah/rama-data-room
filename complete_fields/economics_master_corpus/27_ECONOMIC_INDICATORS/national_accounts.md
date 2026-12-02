@@ -1,3 +1,10 @@
+---
+title: "Economic Indicators — National Accounts"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/27_ECONOMIC_INDICATORS/national_accounts.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Economic Indicators — National Accounts
 
 ## Overview

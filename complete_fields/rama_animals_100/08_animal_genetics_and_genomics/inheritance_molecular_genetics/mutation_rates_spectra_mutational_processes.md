@@ -15,6 +15,7 @@ evidence_type: review
 last_reviewed: 2026-11-30
 taxon_ids: NCBI
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/08_animal_genetics_and_genomics/inheritance_molecular_genetics/mutation_rates_spectra_mutational_processes.md
 ---
 
 # Mutation Rates, Spectra, and Mutational Processes in Animal Genomes

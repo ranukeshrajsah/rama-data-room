@@ -10,6 +10,7 @@ geographic_scope: global — cosmopolitan family
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/families/cyperaceae.md
 ---
 
 **Cyperaceae** (the sedge family) is a large monocot family with roughly **5,500–6,000 species** in ~90–100 genera (POWO estimates). Members are herbaceous perennials (rarely annuals) characterized by **triangular stems** (in many genera), **linear leaves** with parallel venation, and **unimorphic spikelets** (all flowers similar in form). The family is ecologically dominant in wetlands, grasslands, and other moist habitats worldwide.

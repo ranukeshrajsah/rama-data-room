@@ -12,6 +12,7 @@ evidence_type: mixed
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/17_vertebrate_zoology/mammals/ungulate_profiles.md
 ---
 
 Ungulates (hoofed mammals) are the most numerous and diverse large herbivores, comprising roughly 250 species in two orders: Artiodactyla (even-toed ungulates: cattle, deer, pigs, camels, hippos, giraffes, antelopes) and Perissodactyla (odd-toed ungulates: horses, rhinos, tapirs). This document provides detailed profiles of major ungulate families and species.

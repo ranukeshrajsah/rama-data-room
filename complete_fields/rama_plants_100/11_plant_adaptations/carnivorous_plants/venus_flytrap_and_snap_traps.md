@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Juniper et al. 1989; Barthlott et al. 2008; Lambers et al. 2014; Forterre et al. 2005
+corpus_path: complete_fields/rama_plants_100/11_plant_adaptations/carnivorous_plants/venus_flytrap_and_snap_traps.md
 ---
 
 **Snap traps** are one of the most spectacular carnivorous plant mechanisms: modified leaves that close rapidly when trigger hairs are touched. The Venus flytrap (*Dionaea muscipula*) is the most famous example, but snap traps have evolved independently in several lineages.

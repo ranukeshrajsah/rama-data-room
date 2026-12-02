@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/fruits/fruit_development_overview.md
 ---
 
 A **fruit** is a mature, ripened ovary (or ovaries) containing seeds. Fruits develop from fertilized flowers and serve to protect seeds, aid in dispersal, and provide nutrition for seedlings. This document provides an overview of fruit development; detailed classification is in `fruit_classification_simple_aggregate_multiple.md`, specific types in `dry_fruits.md` and `fleshy_fruits.md`, and dispersal in `fruit_dispersal_structures.md`.

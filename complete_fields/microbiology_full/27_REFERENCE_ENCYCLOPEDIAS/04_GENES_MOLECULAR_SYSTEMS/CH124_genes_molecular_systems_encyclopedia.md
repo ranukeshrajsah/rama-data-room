@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-mmc-p27-28
 keywords: [gene organization, operon, regulon, sigma factor, two-component system, riboswitch, CRISPR, restriction-modification, plasmid, mobile genetic element, toxin-antitoxin, antigenic variation, locus tag, UniProt]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: microbiology
+corpus_path: complete_fields/microbiology_full/27_REFERENCE_ENCYCLOPEDIAS/04_GENES_MOLECULAR_SYSTEMS/CH124_genes_molecular_systems_encyclopedia.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Genes and Molecular Systems Encyclopedia: Gene Organization, Regulatory Systems, and Mobile Elements

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/africa/madagascar_flora.md
 ---
 
 **Madagascar's flora** is among the most distinctive and threatened on Earth — ~12,000–13,000 vascular plant species (estimates vary), ~80–90% endemic, including unique families found nowhere else. The island separated from India ~88 million years ago, producing a flora with ancient Gondwanan relicts, spectacular adaptive radiations, and extraordinary habitat specialization.

@@ -1,3 +1,10 @@
+---
+title: "The Causal Inference Frontier: Machine Learning, Policy Evaluation at Scale"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/methodology/causal_inference_frontier.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # The Causal Inference Frontier: Machine Learning, Policy Evaluation at Scale
 
 *Methodology note — Economics Master Corpus, section 38_INTERDISCIPLINARY_STUDIES/methodology*

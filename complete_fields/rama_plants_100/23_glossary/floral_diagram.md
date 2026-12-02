@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/floral_diagram.md
 ---
 
 A **floral diagram** is a schematic drawing of a flower as seen from above, showing the arrangement of floral parts in cross-section. It represents the position, number, and fusion of sepals, petals, stamens, and carpels — providing a visual summary of floral structure that complements the floral formula.

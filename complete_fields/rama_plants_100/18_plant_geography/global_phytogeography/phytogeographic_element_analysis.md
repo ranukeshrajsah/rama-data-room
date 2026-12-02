@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/phytogeographic_element_analysis.md
 ---
 
 **Phytogeographic element analysis** (also called *areographic analysis* or *floristic element analysis*) is the quantitative decomposition of a regional flora into subsets of taxa that share similar geographic distributions or evolutionary origins. Where *floristic_elements_and_affinities.md* treats elements conceptually, this document describes the analytical workflow: defining element classes, extracting range data, classifying taxa, and using the resulting composition to infer the history and affinities of a flora.

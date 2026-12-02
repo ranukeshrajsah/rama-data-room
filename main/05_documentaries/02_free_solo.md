@@ -1,3 +1,11 @@
+---
+title: 02 free solo
+corpus_id: main
+corpus_path: main/05_documentaries/02_free_solo.md
+document_type: document
+last_reviewed: 2026-11-30
+free_solo: THE EL CAPITAN CLIMB AND THE PRICE OF ADVENTURE
+---
 ================================================================================
 FREE SOLO: THE EL CAPITAN CLIMB AND THE PRICE OF ADVENTURE
 A Comprehensive Treatise on the 2018 Documentary

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; jute pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/jute_stem_rot.md
 ---
 
 **Jute stem rot** is a serious disease of jute (*Corchorus capsularis* and *C. olitorius*) caused by the soil-borne ascomycete *Macrophomina phaseolina*. It is one of the most important diseases of jute, causing severe losses in fibre production, particularly in India, Bangladesh, and other South and Southeast Asian countries where jute is a major fibre crop. The disease is characterized by stem rot, wilting, and premature death of plants.

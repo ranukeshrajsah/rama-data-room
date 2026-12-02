@@ -14,6 +14,10 @@ sources: [Shneiderman Designing the User Interface, Nielsen Norman Group touch/v
 evidence_class: widely_accepted_practice
 related: [hci-07, hci-08, hci-10]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/32_HUMAN_COMPUTER_INTERACTION/09_touch_gesture_voice.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Touch, Gesture, Voice, and Conversational Interfaces

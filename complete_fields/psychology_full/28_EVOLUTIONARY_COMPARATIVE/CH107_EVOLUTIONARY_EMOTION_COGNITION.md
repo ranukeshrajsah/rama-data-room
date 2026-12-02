@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-107
 keywords: [evolutionary-psychology, emotion, cognition, adaptation, natural-selection]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED, HYPOTHESIS]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/28_EVOLUTIONARY_COMPARATIVE/CH107_EVOLUTIONARY_EMOTION_COGNITION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Evolutionary Approaches to Emotion and Cognition

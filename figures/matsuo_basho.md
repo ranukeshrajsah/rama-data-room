@@ -1,3 +1,10 @@
+---
+title: Matsuo basho
+corpus_id: figures
+corpus_path: figures/matsuo_basho.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                    MATSUO BASHO
           A Comprehensive Literary Biography

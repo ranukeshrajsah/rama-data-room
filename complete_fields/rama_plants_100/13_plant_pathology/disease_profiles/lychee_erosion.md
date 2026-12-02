@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Agrios 2012; CABI Compendium; APS Press; lychee pathology literature
+corpus_path: complete_fields/rama_plants_100/13_plant_pathology/disease_profiles/lychee_erosion.md
 ---
 
 **Lychee erosion** is a serious disease of lychee (*Litchi chinensis*) caused by the ascomycete fungus *Colletotrichum gloeosporioides* (in its broad sense, often treated as the lychee anthracnose pathogen). It is one of the most important diseases of lychee, causing severe losses in susceptible cultivars, particularly in humid conditions. The disease is characterized by dark, sunken lesions on leaves, flowers, and fruit that cause fruit drop and yield loss.

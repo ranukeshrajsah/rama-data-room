@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/dendrobium.md
 ---
 
 *Dendrobium* Sw. is one of the largest genera of orchids in the family Orchidaceae, containing roughly 1,200–1,800 species distributed worldwide. Dendrobium orchids are among the most diverse and commercially important orchid genera, ranging from tiny epiphytes to large lithophytes and terrestrial species.

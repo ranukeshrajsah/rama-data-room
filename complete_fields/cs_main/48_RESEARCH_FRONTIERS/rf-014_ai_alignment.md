@@ -13,6 +13,10 @@ sources: ["Amodei et al., 'Concrete Problems in AI Safety' (2016)", "Christiano 
 evidence_class: empirically_measured
 related: [rf-013, rf-015, rf-019]
 status: DRAFT COMPLETE
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/48_RESEARCH_FRONTIERS/rf-014_ai_alignment.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # AI Alignment: Making Advanced AI Systems Pursue Intended Goals

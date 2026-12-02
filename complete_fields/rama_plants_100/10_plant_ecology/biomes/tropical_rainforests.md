@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/biomes/tropical_rainforests.md
 ---
 
 **Tropical rainforests** are evergreen forests in tropical regions receiving high rainfall year-round (typically >2000 mm annually) with little seasonal variation. They are the most species-rich terrestrial ecosystems, harboring an estimated half of all terrestrial species on only ~6% of Earth's land surface. They are characterized by tall canopy trees, high biodiversity, rapid nutrient cycling, and complex vertical stratification (see `tropical_dry_and_seasonal_forests.md`, `temperate_forests.md`, `boreal_forests.md`).

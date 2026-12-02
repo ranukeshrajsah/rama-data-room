@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-201
 keywords: [gender-identity, gender-affirming-care, transgender-health, minority-stress, affirmation]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/34_IDENTITY_DIVERSITY/CH201_GENDER_AFFIRMING_PSYCHOLOGY_HEALTHCARE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Gender-Affirming Psychology and Healthcare

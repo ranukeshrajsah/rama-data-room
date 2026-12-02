@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/20_domestication_and_animal_agriculture/production_systems/pasture_rangeland_and_forage_management.md
 ---
 
 Pasture and rangeland are the foundation of extensive livestock production. Forage crops and managed pastures provide feed for ruminants and other herbivores. This document covers the ecology, management, and conservation of pasture and rangeland systems.

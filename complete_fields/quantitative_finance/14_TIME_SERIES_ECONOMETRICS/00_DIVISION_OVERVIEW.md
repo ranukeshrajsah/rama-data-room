@@ -1,3 +1,10 @@
+---
+title: "Division 14: Financial Time Series and Econometrics"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/14_TIME_SERIES_ECONOMETRICS/00_DIVISION_OVERVIEW.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Division 14: Financial Time Series and Econometrics
 
 ## Overview

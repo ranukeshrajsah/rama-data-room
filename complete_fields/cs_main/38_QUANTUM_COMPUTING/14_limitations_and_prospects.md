@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["qc-007", "qc-008", "qc-010", "qc-011", "qc-012"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/38_QUANTUM_COMPUTING/14_limitations_and_prospects.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Quantum Computing Limitations and Future Prospects

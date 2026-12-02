@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div13-15
 keywords: [data, information, knowledge, data types, structured data, unstructured data, metadata, provenance, data lineage, data quality, data lifecycle, FAIR principles]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/13_DATA_SCIENCE_KNOWLEDGE_DISCOVERY/CH061_DATA_FOUNDATIONS_LIFECYCLE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Data Foundations and the Data Lifecycle

@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/19_terrestrial_and_aerial_zoology/forest_and_rainforest_ecology/woodpecker_ecology_and_cavity_nesting_birds.md
 ---
 
 Woodpeckers—birds of the family Picidae—are among the most iconic and ecologically important birds in forest ecosystems. They excavate cavities in trees for nesting and roosting, and their cavities provide habitat for many other species. This document describes woodpecker ecology, their cavity-nesting behavior, and their role in forest ecosystems.

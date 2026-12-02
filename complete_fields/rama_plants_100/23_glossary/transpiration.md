@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/transpiration.md
 ---
 
 **Transpiration** is the loss of water vapor from plants through stomata — primarily from leaves, though stems and flowers also transpire. It is driven by the water vapor pressure gradient between the leaf interior and the atmosphere, and it powers the ascent of sap through xylem (cohesion-tension).

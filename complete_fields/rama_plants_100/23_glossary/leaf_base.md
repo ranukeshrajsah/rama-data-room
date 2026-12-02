@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/leaf_base.md
 ---
 
 **Leaf base** describes the lower part of the leaf blade where it meets the petiole — its shape and symmetry. Standard terms include **cordate** (heart-shaped, with a notch at the base), **hastate** (spearhead-shaped, with two pointed lobes), **sagittate** (arrowhead-shaped, with a single pointed lobe), **attenuate** (tapering to a narrow base), **cuneate** (wedge-shaped), and **rounded** (smoothly curved). The leaf base is a diagnostic character in plant identification.

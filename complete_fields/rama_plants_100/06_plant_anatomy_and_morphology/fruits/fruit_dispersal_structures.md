@@ -10,6 +10,7 @@ geographic_scope: global — angiosperms
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/06_plant_anatomy_and_morphology/fruits/fruit_dispersal_structures.md
 ---
 
 Fruits are primarily adapted for **seed dispersal** — moving seeds away from the parent plant to reduce competition and colonize new habitats. This document covers the structural adaptations that enable different dispersal mechanisms.

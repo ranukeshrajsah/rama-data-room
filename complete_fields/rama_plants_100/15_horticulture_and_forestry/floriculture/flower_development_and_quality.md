@@ -10,6 +10,7 @@ geographic_scope: global — all flowering plants
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/floriculture/flower_development_and_quality.md
 ---
 
 **Flower development** is the process by which plants produce flowers — from floral induction (the physiological switch from vegetative to reproductive growth) through flower organ formation, differentiation, and maturation. **Flower quality** in horticulture refers to the attributes that determine market value: color, size, form, longevity, and uniformity. Understanding the physiology of flower development is essential for manipulating flowering time, controlling flower quality, and optimizing production systems.

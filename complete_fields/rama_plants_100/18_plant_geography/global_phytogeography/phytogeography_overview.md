@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/phytogeography_overview.md
 ---
 
 **Phytogeography** (plant geography) is the study of the geographic distribution of plant species, genera, families, and higher taxonomic groups, and the historical and ecological processes that produced those patterns. It asks two fundamentally different questions: *where* plants occur now (the pattern), and *why* they occur there (the process). Modern phytogeography integrates floristic inventory (checklists, floras, occurrence databases), ecological analysis of climate and soil controls, and historical biogeography reconstructions based on phylogenetics and the fossil record.

@@ -1,3 +1,10 @@
+---
+title: Theodor Adorno
+corpus_id: figures
+corpus_path: figures/theodor_adorno.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Theodor Adorno
 
 ## Early life and the Frankfurt School

@@ -1,3 +1,14 @@
+---
+title: "PHYS-D24-ERRATA-01 — Quantum Information Physics"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D24-quantum-information/installments/PHYS-D24-ERRATA-01.md
+document_type: treatise
+last_reviewed: 2026-11-24
+type: "Errata installment (per `standards/STANDARDS_ADDENDUM.md` S4 — dated corrections; no silent edits to audited installment prose)"
+date: 2026-11-24
+trigger: "`audit/PHYS-D24_AUDIT.md` ERRATA list items 1–7 (audit date 2026-11-24)"
+status_of_underlying_work: "all 12 audited installments unchanged; this file records the corrections to be applied at next revision or re-audit."
+---
 # PHYS-D24-ERRATA-01 — Quantum Information Physics
 
 **Type:** Errata installment (per `standards/STANDARDS_ADDENDUM.md` S4 — dated corrections; no silent edits to audited installment prose)

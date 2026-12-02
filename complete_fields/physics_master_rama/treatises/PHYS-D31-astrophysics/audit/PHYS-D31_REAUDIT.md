@@ -1,3 +1,10 @@
+---
+title: "PHYS-D31 ASTROPHYSICS — REAUDIT"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D31-astrophysics/audit/PHYS-D31_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-24
+---
 # PHYS-D31 ASTROPHYSICS — REAUDIT
 
 *Date: 2026-11-24. Reaudit of audit/PHYS-D31_AUDIT.md findings after filing installments/PHYS-D31-ERRATA-01.md.*

@@ -1,4 +1,4 @@
-\---
+---
 id: "14-10"
 title: "Semiconductor Fundamentals and VLSI: From Transistors to Integrated Circuits"
 domain: "Digital Logic"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "mathematically_proven"
 related: ["14-09", "14-11", "15-06"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/14_DIGITAL_LOGIC/10_semiconductor_and_vlsi_fundamentals.md
+document_type: document
+last_reviewed: 2026-11-25
+---
 
 # Semiconductor Fundamentals and VLSI
 

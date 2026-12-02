@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/leaf_modifications.md
 ---
 
 **Leaf modifications** are structural adaptations where leaves are altered for functions other than photosynthesis — tendrils for climbing, spines for defense, scales for protection, storage organs, or insect traps. Leaves are remarkably plastic — the same organ can be modified for diverse functions while retaining its fundamental identity as a leaf.

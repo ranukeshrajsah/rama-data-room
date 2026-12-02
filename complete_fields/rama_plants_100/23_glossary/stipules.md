@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/stipules.md
 ---
 
 **Stipules** are small, paired appendages at the base of a leaf petiole, typically flanking the leaf insertion point. They may be leaf-like, scale-like, spiny, or entirely absent. Stipules are a diagnostic character in many plant families and may function in protection, photosynthesis, or water conservation.

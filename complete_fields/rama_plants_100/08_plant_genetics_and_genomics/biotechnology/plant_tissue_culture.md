@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/biotechnology/plant_tissue_culture.md
 ---
 
 Plant tissue culture is the aseptic culture of plant cells, tissues, or organs on nutrient media under controlled conditions, exploiting the **totipotency** of plant cells — the ability of a differentiated cell to regenerate a complete plant. Tissue culture underpins micropropagation, genetic transformation, somatic embryogenesis, haploid production, cryopreservation, and secondary metabolite production (Buchanan et al.; Thorpe 2007; see `micropropagation.md`, `somatic_embryogenesis.md`, `plant_transformation.md`).

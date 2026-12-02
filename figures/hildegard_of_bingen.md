@@ -1,3 +1,10 @@
+---
+title: Hildegard of Bingen
+corpus_id: figures
+corpus_path: figures/hildegard_of_bingen.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Hildegard of Bingen
 
 ## Life and Abbey Leadership

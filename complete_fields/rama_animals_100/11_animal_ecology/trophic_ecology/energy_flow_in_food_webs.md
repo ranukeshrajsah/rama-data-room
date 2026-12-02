@@ -10,6 +10,8 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: Lindeman 1942; Odum 1971; Pauly & Christensen 1995; Williams & Martinez 2004
+corpus_path: complete_fields/rama_animals_100/11_animal_ecology/trophic_ecology/energy_flow_in_food_webs.md
+document_type: document
 ---
 
 Energy flow describes how energy moves through ecosystems — from primary producers through trophic levels to decomposers. Energy flow is unidirectional — energy is lost as heat at each trophic level — unlike nutrients, which cycle. This document examines energy flow through food webs and its ecological significance.

@@ -11,6 +11,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/19_regional_botany/himalaya/himalayan_endemics_and_threats.md
 ---
 
 **Himalayan endemics** are plant species found nowhere else — ~2,000–3,000 endemic species in the Himalaya (estimates vary) — concentrated in alpine zones, cloud forests, and remote valleys. These endemics face severe threats from habitat loss, overharvesting, and climate change.

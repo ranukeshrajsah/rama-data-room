@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/drosera.md
 ---
 
 *Drosera* L. is the sundew genus of the sundew family Droseraceae, containing ~190 species of carnivorous herbs distributed worldwide. Sundews are among the most widespread carnivorous plants, famous for their glandular leaves that trap insects with sticky mucilage.

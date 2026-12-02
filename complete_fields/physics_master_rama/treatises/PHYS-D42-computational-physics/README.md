@@ -1,3 +1,10 @@
+---
+title: PHYS-D42-computational-physics
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D42-computational-physics/README.md
+document_type: index_stub
+last_reviewed: 2026-11-30
+---
 # PHYS-D42-computational-physics
 
 PHYS-D42-computational-physics — part of the Rama platform.

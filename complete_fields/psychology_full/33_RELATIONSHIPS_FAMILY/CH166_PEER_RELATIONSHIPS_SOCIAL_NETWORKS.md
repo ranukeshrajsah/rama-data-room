@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-166
 keywords: [peer-relationships, social-networks, friendship, peer-acceptance, rejection, social-media, adolescent-peers]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/33_RELATIONSHIPS_FAMILY/CH166_PEER_RELATIONSHIPS_SOCIAL_NETWORKS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Peer Relationships and Social Networks in Development

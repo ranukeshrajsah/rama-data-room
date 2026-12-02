@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-div12-15
 keywords: [metadata, descriptive metadata, structural metadata, administrative metadata, technical metadata, preservation metadata, rights metadata, provenance, metadata schema, metadata crosswalk]
 evidence_labels: [ESTABLISHED, EMERGING]
+corpus_id: ai_information_sciences
+corpus_path: complete_fields/ai_information_sciences_full/15_INFORMATION_ORGANIZATION_KNOWLEDGE_STRUCTURES/CH073_METADATA_SCHEMAS_CROSSWALKS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Metadata Theory, Schemas, and Crosswalks

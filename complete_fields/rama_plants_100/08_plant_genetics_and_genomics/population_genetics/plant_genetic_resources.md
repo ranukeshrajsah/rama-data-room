@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/08_plant_genetics_and_genomics/population_genetics/plant_genetic_resources.md
 ---
 
 Plant genetic resources are the heritable materials — wild relatives, landraces, traditional varieties, breeding lines, and modern cultivars — that contain the genetic diversity needed for crop improvement, adaptation to climate change, and food security. They are conserved in genebanks, field collections, and in situ reserves, and are the foundation of all plant breeding. Their loss through habitat destruction and genetic erosion is a global conservation concern (FAO; see `genetic_variation_in_plant_populations.md`, `genetic_bottlenecks_and_inbreeding.md`).

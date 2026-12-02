@@ -1,3 +1,11 @@
+---
+title: "Economics × Design — Method Transfer Notes"
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/38_INTERDISCIPLINARY_STUDIES/econ_and_design.md
+document_type: document
+last_reviewed: 2026-11-30
+scope: "Design's economic dimensions — the economics of design practice, design thinking in economics, product design and consumer choice, service design, and the relationship between design quality and economic outcomes."
+---
 # Economics × Design — Method Transfer Notes
 
 **Scope:** Design's economic dimensions — the economics of design practice, design thinking in economics, product design and consumer choice, service design, and the relationship between design quality and economic outcomes.

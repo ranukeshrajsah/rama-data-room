@@ -17,6 +17,10 @@ verification_status: "unverified_draft"
 evidence_class: "widely_accepted_practice"
 related: ["idc-010", "idc-012", "idc-004"]
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/40_INTERDISCIPLINARY_COMPUTING/11_digital_forensics.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # Digital Forensics and Computational Investigation

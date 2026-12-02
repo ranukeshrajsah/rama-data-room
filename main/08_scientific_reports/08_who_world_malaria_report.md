@@ -1,3 +1,11 @@
+---
+title: 08 who world malaria report
+corpus_id: main
+corpus_path: main/08_scientific_reports/08_who_world_malaria_report.md
+document_type: document
+last_reviewed: 2026-11-30
+the_world_malaria_report: "GLOBAL BURDEN, PROGRESS, AND SETBACKS"
+---
 ================================================================================
 THE WORLD MALARIA REPORT: GLOBAL BURDEN, PROGRESS, AND SETBACKS
 A Comprehensive Treatise on WHO's Flagship Annual Assessment of Malaria

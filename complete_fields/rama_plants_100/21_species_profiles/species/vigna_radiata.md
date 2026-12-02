@@ -10,6 +10,7 @@ geographic_scope: global — domesticated in South Asia, now cultivated across t
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/species/vigna_radiata.md
 ---
 
 ## Identification

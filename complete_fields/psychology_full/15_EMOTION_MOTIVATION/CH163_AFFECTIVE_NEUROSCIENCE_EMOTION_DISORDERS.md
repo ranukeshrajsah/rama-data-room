@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-163
 keywords: [affective-neuroscience, emotion-regulation, depression, anxiety, reward-circuitry]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/15_EMOTION_MOTIVATION/CH163_AFFECTIVE_NEUROSCIENCE_EMOTION_DISORDERS.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Affective Neuroscience and Emotion Disorders

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/17_conservation/plant_biodiversity/plant_biodiversity_overview.md
 ---
 
 **Plant biodiversity** is the totality of variation among plants — from the genetic differences within a population to the number of species, functional groups, and evolutionary lineages present in ecosystems worldwide. Estimates of global plant species richness vary widely, from roughly 250,000 to over 400,000 accepted vascular plant species, and the true number remains uncertain because many species are undescribed, especially in tropical regions (see `threatened_plants/` for the consequences of this uncertainty for conservation). This document provides an overview of how plant biodiversity is measured, its major dimensions, and why it is a focal object of conservation science.

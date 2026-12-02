@@ -1,3 +1,11 @@
+---
+title: "PHYS-D42 — REAUDIT (2026-11-24)"
+corpus_id: physics
+corpus_path: complete_fields/physics_master_rama/treatises/PHYS-D42-computational-physics/audit/PHYS-D42_REAUDIT.md
+document_type: meta
+last_reviewed: 2026-11-30
+scope: Disposition check of audit/PHYS-D42_AUDIT.md findings against installments/PHYS-D42-ERRATA-01.md and 00_metadata.json.
+---
 # PHYS-D42 — REAUDIT (2026-11-24)
 
 **Scope:** Disposition check of audit/PHYS-D42_AUDIT.md findings against installments/PHYS-D42-ERRATA-01.md and 00_metadata.json.

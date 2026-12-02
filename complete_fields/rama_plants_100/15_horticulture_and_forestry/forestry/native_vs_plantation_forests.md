@@ -10,6 +10,7 @@ geographic_scope: global — forest ecosystems worldwide
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/15_horticulture_and_forestry/forestry/native_vs_plantation_forests.md
 ---
 
 **Native forests** are forests composed of species that evolved in a region and are naturally adapted to local conditions. **Plantation forests** are artificial forests — typically single-species or few-species stands established for wood production. The comparison between native and plantation forests is central to debates about sustainable forest management, biodiversity conservation, and land use. Both have important roles, but they differ fundamentally in biodiversity, ecosystem services, and management requirements.

@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/10_plant_ecology/population_ecology/metapopulations_in_plants.md
 ---
 
 **Metapopulations** are systems of spatially separated local populations connected by dispersal. In plants, metapopulation structure arises when suitable habitat is patchy — fragmented by natural heterogeneity or human disturbance — and populations in different patches exchange individuals through seed or pollen dispersal. Metapopulation dynamics are critical for understanding persistence in fragmented landscapes, conservation of rare species, and the spread of invasive species (see `plant_population_dynamics.md`, `seed_dispersal_ecology.md`, `population_viability.md`).

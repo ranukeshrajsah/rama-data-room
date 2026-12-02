@@ -10,6 +10,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/18_marine_and_aquatic_zoology/coastal_and_reef_ecosystems/coastal_lagoon_ecology_and_transitional_waters.md
 ---
 
 Coastal lagoons—shallow, coastal bodies of water that are partially separated from the ocean by barriers (e.g., barrier islands, spits, sandbars)—are among the most productive and diverse coastal ecosystems on Earth. Lagoons support diverse communities of plants and animals, and they play important roles in coastal protection, nutrient cycling, and fisheries support. This document describes coastal lagoon ecology, its animal communities, and its conservation challenges.

@@ -12,6 +12,10 @@ version: "0.2"
 sources: ["Fielding, 'Architectural Styles and the Design of Network-based Software Architectures', PhD dissertation, 2000", "RFC 9110 HTTP Semantics", "Richardson Maturity Model", "Microsoft REST API Guidelines"]
 evidence_class: officially_specified
 status: "DRAFT COMPLETE"
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/20_INTERNET_AND_WEB/12_rest_api.md
+document_type: document
+last_reviewed: 2026-11-25
 ---
 
 # REST APIs: Design Principles and Practice

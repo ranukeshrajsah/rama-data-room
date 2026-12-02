@@ -12,6 +12,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_animals_100/07_animal_physiology/excretion_osmoregulation/invertebrate_excretion_and_osmoregulation.md
 ---
 
 **Invertebrate excretion** is the process of eliminating metabolic wastes — nitrogenous compounds, excess water, ions — while maintaining osmotic balance. **Osmoregulation** is the active regulation of internal osmotic pressure. This document covers excretory organs, nitrogenous waste products, and osmoregulatory strategies across invertebrate phyla.

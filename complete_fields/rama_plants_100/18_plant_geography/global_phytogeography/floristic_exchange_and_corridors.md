@@ -10,6 +10,7 @@ evidence_type: review
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/18_plant_geography/global_phytogeography/floristic_exchange_and_corridors.md
 ---
 
 **Floristic exchange and biogeographic corridors** describe the movement of plant taxa between regions through geographic pathways that permit dispersal or range expansion. Corridors — land bridges, mountain chains, river systems, and coastal routes — have shaped the composition of every major flora by enabling the repeated interchange of species across otherwise formidable barriers. Understanding corridors explains why floras that look dissimilar share many species and why apparently similar habitats on different continents can have unrelated floras.

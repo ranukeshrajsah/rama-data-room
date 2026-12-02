@@ -1,3 +1,10 @@
+---
+title: "17 — Trend Following and Time-Series Momentum Strategies"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/12_QUANTITATIVE_TRADING/17_Trend_Following_Time_Series_Momentum.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 17 — Trend Following and Time-Series Momentum Strategies
 
 ## 17.1 The Trend-Following Paradigm

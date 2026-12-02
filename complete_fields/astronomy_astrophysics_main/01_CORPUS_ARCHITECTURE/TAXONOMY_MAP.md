@@ -1,3 +1,10 @@
+---
+title: "TAXONOMY MAP — DOMAIN ID ASSIGNMENT"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/01_CORPUS_ARCHITECTURE/TAXONOMY_MAP.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # TAXONOMY MAP — DOMAIN ID ASSIGNMENT
 
 Format: AA-<DEPT>-<NNN> where DEPT is the two-digit directory number and

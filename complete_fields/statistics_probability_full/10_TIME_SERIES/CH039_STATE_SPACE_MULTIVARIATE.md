@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p10-12
 keywords: [state-space model, Kalman filter, exponential smoothing, structural time series, VAR, VECM, cointegration, dynamic factor, missing data]
 evidence_labels: [ESTABLISHED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/10_TIME_SERIES/CH039_STATE_SPACE_MULTIVARIATE.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # State-Space Models, Exponential Smoothing, and Multivariate Time Series

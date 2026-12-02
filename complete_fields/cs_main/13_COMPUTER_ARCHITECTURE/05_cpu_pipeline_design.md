@@ -1,4 +1,4 @@
-\---
+---
 id: "13-05"
 title: "CPU Pipeline Design: Stages, Hazards, and Performance"
 domain: "Computer Architecture"
@@ -16,7 +16,11 @@ sources:
 evidence_class: "widely_accepted_practice"
 related: ["13-06", "13-07", "13-11"]
 status: "DRAFT COMPLETE"
-\---
+corpus_id: computer_science
+corpus_path: complete_fields/cs_main/13_COMPUTER_ARCHITECTURE/05_cpu_pipeline_design.md
+document_type: document
+last_reviewed: 2026-12-01
+---
 
 # CPU Pipeline Design
 

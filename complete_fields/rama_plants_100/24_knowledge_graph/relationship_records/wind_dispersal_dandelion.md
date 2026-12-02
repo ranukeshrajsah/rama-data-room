@@ -10,6 +10,7 @@ evidence_type: direct-experimental
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/24_knowledge_graph/relationship_records/wind_dispersal_dandelion.md
 ---
 
 # Wind Dispersal: The Dandelion Pappus Model

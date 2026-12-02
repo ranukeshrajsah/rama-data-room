@@ -1,3 +1,10 @@
+---
+title: Ludwig van beethoven
+corpus_id: figures
+corpus_path: figures/ludwig_van_beethoven.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
              LUDWIG VAN BEETHOVEN, 1770–1827 CE
      A TREATISE ON THE LIFE, MUSIC, AND ENDURING

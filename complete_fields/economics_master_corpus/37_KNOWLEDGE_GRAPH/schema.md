@@ -3,6 +3,10 @@ domain_id: 37
 title: Knowledge Graph — Schema & ID Conventions
 status: DRAFT COMPLETE
 agent: economics-specialist
+corpus_id: economics
+corpus_path: complete_fields/economics_master_corpus/37_KNOWLEDGE_GRAPH/schema.md
+document_type: document
+last_reviewed: 2026-11-30
 ---
 
 # Knowledge Graph Seed — Schema & Conventions

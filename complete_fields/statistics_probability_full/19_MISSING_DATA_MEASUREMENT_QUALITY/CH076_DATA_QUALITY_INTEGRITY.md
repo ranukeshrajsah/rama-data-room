@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: agent-stat-p19-21
 keywords: [data quality, data integrity, data cleaning, data validation, outliers, provenance, data lineage, data governance, audit, reconciliation, data revisions, data-centric AI, total survey error]
 evidence_labels: [ESTABLISHED, EMERGING, CONTESTED]
+corpus_id: statistics_probability
+corpus_path: complete_fields/statistics_probability_full/19_MISSING_DATA_MEASUREMENT_QUALITY/CH076_DATA_QUALITY_INTEGRITY.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Data Quality, Integrity, and the Data-Centric View of Statistics

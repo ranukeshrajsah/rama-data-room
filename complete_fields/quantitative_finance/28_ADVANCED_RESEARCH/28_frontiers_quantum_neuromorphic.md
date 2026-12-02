@@ -1,3 +1,10 @@
+---
+title: "28 — Frontiers in Quantitative Finance: Quantum Computing, Neuromorphic Chips, and Beyond"
+corpus_id: quantitative_finance
+corpus_path: complete_fields/quantitative_finance/28_ADVANCED_RESEARCH/28_frontiers_quantum_neuromorphic.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # 28 — Frontiers in Quantitative Finance: Quantum Computing, Neuromorphic Chips, and Beyond
 
 ## 28.1 The Next Computing Paradigms

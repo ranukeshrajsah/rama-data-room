@@ -11,6 +11,7 @@ evidence_type: taxonomy
 confidence: medium
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/21_species_profiles/genera/panax.md
 ---
 
 *Panax* L. is a genus of flowering plants in the family Araliaceae, comprising roughly 11–15 species of herbaceous perennials native to North America, East Asia, and Southeast Asia. The genus is best known for *Panax ginseng* — Asian ginseng — and *Panax quinquefolius* — American ginseng — two of the world's most important medicinal plants.

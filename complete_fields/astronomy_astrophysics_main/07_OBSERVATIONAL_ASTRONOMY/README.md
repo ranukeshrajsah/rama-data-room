@@ -1,3 +1,10 @@
+---
+title: "DEPARTMENT 07 — OBSERVATIONAL ASTRONOMY"
+corpus_id: astronomy_astrophysics
+corpus_path: complete_fields/astronomy_astrophysics_main/07_OBSERVATIONAL_ASTRONOMY/README.md
+document_type: index
+last_reviewed: 2026-11-30
+---
 # DEPARTMENT 07 — OBSERVATIONAL ASTRONOMY
 
 Index of treatises. All files follow `../01_CORPUS_ARCHITECTURE/STANDARDS.md`

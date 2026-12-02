@@ -1,3 +1,10 @@
+---
+title: Double-slit experiment
+corpus_id: rich
+corpus_path: rich/physics/web/wiki_double_slit_clean.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 # Double-slit experiment
 
 The **double-slit experiment** is a famous experiment in physics that shows that light and matter can behave as both waves and particles. It was first performed by Thomas Young in 1801.

@@ -8,6 +8,10 @@ last_updated: 2026-11-29
 author_agent: psych-agent-208
 keywords: [professional-well-being, burnout, compassion-fatigue, resilience, supervision]
 evidence_labels: [ESTABLISHED, EMERGING, HYPOTHESIS, CONTESTED]
+corpus_id: psychology
+corpus_path: complete_fields/psychology_full/37_ETHICS_PROFESSIONAL_GOVERNANCE/CH208_PROFESSIONAL_WELLBEING_BURNOUT_PREVENTION.md
+document_type: chapter
+last_reviewed: 2026-11-29
 ---
 
 # Professional Well-Being, Burnout, and Workforce Sustainability

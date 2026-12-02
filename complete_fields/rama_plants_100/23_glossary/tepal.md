@@ -11,6 +11,7 @@ evidence_type: consensus
 confidence: high
 last_reviewed: 2026-11-30
 sources: see References section
+corpus_path: complete_fields/rama_plants_100/23_glossary/tepal.md
 ---
 
 A **tepal** is a perianth segment that is not differentiated into sepal or petal — it is neither clearly a sepal nor a petal. Tepals occur when the perianth is undifferentiated (homochlamydeous) — the outer whorls are similar in appearance. Common in monocots (lilies, tulips) and some basal angiosperms.

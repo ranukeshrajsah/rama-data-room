@@ -1,3 +1,10 @@
+---
+title: Mendel
+corpus_id: figures
+corpus_path: figures/mendel.md
+document_type: document
+last_reviewed: 2026-11-30
+---
 ================================================================================
                         GREGOR MENDEL
         A Comprehensive Scientific Biography
